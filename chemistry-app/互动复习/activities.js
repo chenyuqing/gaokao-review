@@ -21,12 +21,15 @@ const reactionNotes={
 };
 function activityCatalog(kind){
   const mol=kind==='mol',items=Object.entries(mol?molecules:experiments);
-  let html=mast('课件互动练习',mol?'分子结构':'化学实验',mol?['3D','⌬']:['Lab','⚗']);
+  let html='<header class="catalog-cover"><div><p>'+items.length+(mol?' 个可旋转模型':' 项交互实验')+'</p><h1>'+(mol?'分子结构':'化学实验')+'</h1></div></header>';
   for(const group of new Set(items.map(([,item])=>item.group))){
     const part=items.filter(([,item])=>item.group===group);
     html+='<div class="sectionhead"><h2>'+esc(group)+'</h2><span>'+part.length+(mol?' 个模型':' 项实验')+'</span></div>';
     for(const [key,item] of part){
-      html+='<button class="row activity-row" data-activity="'+key+'">'+(mol?'':'<canvas class="lab-thumb" data-lab-thumb="'+key+'" aria-hidden="true"></canvas>')+'<span class="label"><strong>'+esc(item.name)+'</strong><small>'+esc(item.formula||item.task)+'</small></span><span class="chev">›</span></button>';
+      const thumbnail=mol?'<span class="formula-tile">'+esc(item.formula)+'</span>':
+        '<canvas class="lab-thumb" data-lab-thumb="'+key+'" aria-hidden="true"></canvas>';
+      html+='<button class="row activity-row" data-activity="'+key+'">'+thumbnail+'<span class="label"><strong>'+esc(item.name)+'</strong>'+
+        (mol?'':'<small>'+esc(item.task)+'</small>')+'</span><span class="chev">›</span></button>';
     }
   }
   show(kind,html+resources(mol?pastPapers('05'):galleryLink()+pastPapers('08')));

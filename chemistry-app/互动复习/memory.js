@@ -271,7 +271,7 @@ function curveList(reset=false) {
   if(reset){curveSearch="";curveFilter="all"}
   curveId=null;
   curveReturn=null;
-  show("curve",'<header class="curve-head"><h1>记忆曲线</h1><button class="curve-clear" data-clear-curves="all">清空全部曲线</button></header><p class="curve-summary"></p><p class="clear-feedback" role="status"></p>'+
+  show("curve",'<header class="curve-head"><h1>记忆曲线</h1><button class="curve-clear" data-clear-curves="all">清空全部曲线</button></header><dl class="curve-summary"></dl><p class="clear-feedback" role="status"></p>'+
     '<input id="curve-search" type="search" aria-label="搜索知识点" placeholder="搜索知识点、题型或编号">'+
     '<div class="seg curve-tabs">'+[["all","全部"],["studied","已记录"],["due","待复习"]].map(([k,label])=>
       '<button data-curve-filter="'+k+'" aria-pressed="'+(k===curveFilter)+'">'+label+'</button>').join("")+'</div>'+
@@ -286,7 +286,9 @@ function renderCurveResults() {
   const recorded=cards.filter(c=>records[c.id]);
   const due=recorded.filter(c=>records[c.id].due<=today);
   page.querySelector("[data-clear-curves]").disabled=!recorded.length;
-  page.querySelector(".curve-summary").textContent=cards.length+" 个知识点 · "+recorded.length+" 个已有记录 · "+due.length+" 个待复习";
+  page.querySelector(".curve-summary").innerHTML = [["知识点",cards.length],["已有记录",recorded.length],["待复习",due.length]].map(
+    ([label,value])=>'<div><dt>'+label+'</dt><dd>'+value+'</dd></div>'
+  ).join("");
   const q=curveSearch.trim().toLowerCase();
   const source=curveFilter==="studied"?recorded:curveFilter==="due"?due:cards;
   const rank=c=>!records[c.id]?2:records[c.id].due<=today?0:1;

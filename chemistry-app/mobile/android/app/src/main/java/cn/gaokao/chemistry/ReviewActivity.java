@@ -33,7 +33,9 @@ public final class ReviewActivity extends Activity {
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
-        int background = Color.rgb(21, 34, 31);
+        int background = Color.rgb(248, 249, 253);
+        getWindow().getDecorView().setSystemUiVisibility(
+                android.view.View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | android.view.View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
         FrameLayout frame = new FrameLayout(this);
         frame.setBackgroundColor(background);
         if (Build.VERSION.SDK_INT >= 30) {

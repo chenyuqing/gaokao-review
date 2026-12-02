@@ -6,10 +6,10 @@ struct ChemistryReview: App {
     var body: some Scene {
         WindowGroup {
             ZStack {
-                Color(red: 21/255, green: 34/255, blue: 31/255).ignoresSafeArea()
+                Color(red: 248/255, green: 249/255, blue: 253/255).ignoresSafeArea()
                 ReviewView()
             }
-            .preferredColorScheme(.dark)
+            .preferredColorScheme(.light)
         }
     }
 }

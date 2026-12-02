@@ -28,20 +28,38 @@ function show(screen,markup){
   page.classList.toggle("review-card",screen==="question" || screen==="answer");
   page.innerHTML=(returnToReview&&(screen==="lab"||screen==="mol")?'<div class="top"><button class="back" data-return-review>‹　返回本题解析</button></div>':"")+markup;
   const activeTab=["curve","mol","lab"].includes(screen)?screen:"home";
-  nav.innerHTML=[["home","▤","复习"],["mol","⌬","分子"],["lab","⚗","实验"],["curve","∿","记忆曲线"]].map(([id,icon,title])=>'<button data-go="'+id+'" '+((id===activeTab)?'aria-current="page"':'')+'><b>'+icon+'</b>'+title+'</button>').join("");
+  nav.innerHTML = [["home","复习"],["mol","分子"],["lab","实验"],["curve","记忆曲线"]].map(([id,title]) =>
+    '<button data-go="'+id+'" '+(id===activeTab?'aria-current="page"':'')+'>'+studyIcon(id)+title+'</button>'
+  ).join("");
   page.scrollTop=0;
   window.scrollTo(0,0);
 }
 function mast(k,title,stamp){return '<header class="mast"><div><div class="eyebrow">'+k+'</div><h1>'+title+'</h1></div><div class="stamp" aria-hidden="true"><small>'+stamp[0]+'</small>'+stamp[1]+'</div></header>'}
+function studyIcon(key) {
+  return '<span aria-hidden="true" class="study-icon icon-'+key+'"></span>';
+}
+function studyShortcuts() {
+  const items=[["topics","考点专题"],["mol","分子结构"],["lab","化学实验"],["curve","记忆曲线"]];
+  return '<div class="shortcuts">'+items.map(([key,title])=>
+    '<button data-go="'+key+'"><span class="shortcut-color">'+studyIcon(key)+'</span>'+title+'</button>'
+  ).join("")+'</div>';
+}
 function home(){
   const due=dueQueue(),n=due.filter(c=>records[c.id]).length;
   const overdue = Object.values(records).filter(record=>record.due<=localDay()).length;
   const date=new Intl.DateTimeFormat("zh-CN",{month:"long",day:"numeric",weekday:"long"}).format(new Date());
-  show("home",mast(date,"化学复习",["06","C"])+
-  '<section class="hero"><img src="elephant.webp" alt="小象从卡堆中抽出一张化学卡"><h2>今日复习</h2><strong>'+due.length+'<small>题</small></strong><p class="fine">'+n+' 题待巩固 · '+(due.length-n)+' 道新题'+(overdue>n?' · 另有 '+(overdue-n)+' 题到期':'')+'</p><button data-daily class="start">'+(due.length?'开始复习　→':'查看题库　↓')+'</button></section>'+
-  topicHomeButton()+'<div class="sectionhead" id="topics"><h2>按题型练习</h2><span>共 '+cards.length+' 题</span></div>'+
-  categories.map((name,i)=>'<button class="row" data-group="'+i+'"><span class="tagicon">'+categoryIcons[i]+'</span><span class="label">'+esc(name)+'</span><span class="num">'+cards.filter(c=>c.group===name).length+'</span><span class="chev"> ›</span></button>').join("")+
-  '<div class="tools"><button data-go="lab">实验操作<span>定量测量 · 分离与检验　↗</span></button><button data-go="mol">分子结构<span>空间构型 · 成键与异构　↗</span></button></div>'+resources(galleryLink()+equationLink())+(persistError?'<p class="fine spacer">'+esc(persistError)+'</p>':''));
+  const hero='<section class="hero"><div class="daily-copy"><h2>今日复习</h2>'+
+    '<strong>'+due.length+'<small>题</small></strong><p class="fine">'+n+' 题待巩固 · '+(due.length-n)+' 道新题'+
+    (overdue>n?' · 另有 '+(overdue-n)+' 题到期':'')+'</p>'+
+    '<button data-daily class="start">'+(due.length?'开始复习　→':'查看题库　↓')+'</button></div></section>';
+  const groups=categories.map((name,i)=>
+    '<button class="row" data-group="'+i+'"><span class="tagicon" aria-hidden="true">'+categoryIcons[i]+'</span>'+
+    '<span class="label">'+esc(name)+'</span><span class="num">'+cards.filter(c=>c.group===name).length+' 题</span><span class="chev">›</span></button>'
+  ).join("");
+  show("home",mast(date,"化学复习",["06","C"])+hero+studyShortcuts()+
+    '<div class="sectionhead" id="topics"><h2>按题型练习</h2><span>共 '+cards.length+' 题</span></div>'+
+    '<div class="group-list">'+groups+'</div>'+resources(galleryLink()+equationLink())+
+    (persistError?'<p class="fine spacer">'+esc(persistError)+'</p>':''));
 }
 function library(i){const g=categories[i];origin=i;show("list",'<div class="top"><button class="back" data-go="home">‹　复习首页</button></div>'+mast('题库',g,[categoryIcons[i],'·'])+cards.filter(c=>c.group===g).map(c=>'<button class="row listrow" data-card="'+c.id+'"><span class="label"><span class="fine">'+c.id+'</span>'+esc(c.name)+'</span>›</button>').join(""))}
 function start(items,pos=0){
