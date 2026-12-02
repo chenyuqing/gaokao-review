@@ -3,6 +3,7 @@ plugins {
 }
 
 android {
+    buildFeatures { buildConfig = true }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
@@ -20,10 +21,29 @@ android {
         versionCode 8
         versionName '1.3'
     }
-    sourceSets.main.assets.srcDirs = ['../../../互动复习', 'src/main/assets']
+    flavorDimensions += 'distribution'
+    productFlavors {
+        standard {
+            dimension 'distribution'
+            buildConfigField 'boolean', 'INCLUDES_CODEX', 'false'
+        }
+        codex {
+            dimension 'distribution'
+            buildConfigField 'boolean', 'INCLUDES_CODEX', 'true'
+        }
+    }
+    sourceSets {
+        main {
+            assets.srcDirs = ['../../../互动复习']
+            jniLibs.srcDirs = []
+        }
+        codex {
+            assets.srcDirs = ['src/main/assets', rootProject.file('build/generated/codexAssets')]
+            jniLibs.srcDirs = ['src/main/jniLibs']
+        }
+    }
 }
 
-android.sourceSets.main.assets.srcDir(rootProject.file('build/generated/codexAssets'))
 def codexStage = tasks.register('stageCodex', Exec) {
     inputs.file(rootProject.file('prepare-codex.py'))
     outputs.files(['arm64-v8a','x86_64'].collectMany { abi -> [
@@ -32,4 +52,6 @@ def codexStage = tasks.register('stageCodex', Exec) {
     ] })
     commandLine 'python3', rootProject.file('prepare-codex.py')
 }
-tasks.named('preBuild').configure { dependsOn codexStage }
+tasks.configureEach {
+    if (name.startsWith('preCodex') && name.endsWith('Build')) dependsOn codexStage
+}

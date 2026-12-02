@@ -48,10 +48,11 @@ final class CodexCliClient {
     }
 
     static File executable(Context context) { return new File(context.getApplicationInfo().nativeLibraryDir, "libcodex.so"); }
-    static boolean available(Context context) { return executable(context).canExecute(); }
+    static boolean available(Context context) { return BuildConfig.INCLUDES_CODEX && executable(context).canExecute(); }
 
     public JSONObject chat(JSONArray messages, JSONArray tools) throws Exception {
-        if (!available(context)) throw new IOException("当前设备架构没有可运行的 Codex CLI，请安装含对应 64 位组件的版本");
+        if (!BuildConfig.INCLUDES_CODEX) throw new IOException("Codex CLI 未包含在普通版中，请安装含 CLI 的完整版，或在模型设置中选择 Responses / Chat Completions");
+        if (!available(context)) throw new IOException("Codex CLI 不支持当前设备架构，请使用含对应 64 位组件的版本");
         if (cancelled) throw new InterruptedException();
         File root = Files.createTempDirectory(context.getCacheDir().toPath(), "codex-").toFile();
         try {

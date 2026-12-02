@@ -41,11 +41,19 @@ node --test chemistry-app/tests/tutor*.cjs
 python3 -m http.server 8080 --bind 127.0.0.1 --directory chemistry-app/互动复习
 ```
 
-Android 工程使用 JDK 17 和 Android SDK 35。首次构建会下载并校验 Codex 0.172.0 的 ARM64 和 x86_64 组件。配置好 Android SDK 后，可以构建开发包。
+Android 提供两种安装包，均保留离线复习、题目上下文、公式排版与助教直接接口：
+
+- `gaokao-chemistry-1.3-standard.apk`：普通版，不含 Codex CLI，使用 Responses / Chat Completions；适合多数用户。
+- `gaokao-chemistry-1.3-codex.apk`：完整版，包含 ARM64 和 x86_64 的 Codex CLI，适合需要 CLI 协议的服务商。
+
+两种包使用相同应用标识与签名，可覆盖切换并保留原应用数据，不能同时安装为两个应用。切换到普通版后，已有 CLI 模型配置需要改用直接接口或切回完整版。
+
+Android 工程使用 JDK 17 和 Android SDK 35。仅完整版构建会下载并校验 Codex 0.172.0 组件；普通版构建不会下载或打包 CLI。配置好 Android SDK 后，可以分别构建开发包。
 
 ```sh
 cd chemistry-app/mobile/android
-./gradlew assembleDebug
+./gradlew assembleStandardDebug
+./gradlew assembleCodexDebug
 ```
 
 iOS 工程支持 iOS 16.4 及以上。在 Apple Silicon Mac 上用完整 Xcode 和带 pip 的 Python 3.11 准备运行组件。首次构建需要下载并校验指定版本的 iSH、Alpine 和 Codex 0.130.0。设备和模拟器共用课件和 CLI 文件系统。
