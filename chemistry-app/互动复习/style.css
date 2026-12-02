@@ -167,3 +167,78 @@ button:active:not(:disabled) {filter:brightness(.92)}
   .daily-copy {padding:17px 7px 17px 15px}
   .shortcuts button {font-size:12px}
 }
+
+nav [data-go=tutor] {display:flex;flex-direction:column;justify-content:center;padding-top:28px;line-height:16px}
+.tutor-tab-avatar {position:absolute;top:-20px;left:50%;transform:translateX(-50%);width:48px;height:48px;object-fit:contain;border:3px solid white;border-radius:50%;background:#b9ebf0;box-shadow:0 2px 7px #19264d20}
+nav [data-go=tutor][aria-current=page]::before {display:none}
+.app-version {display:block;margin:-8px 0 10px auto;min-height:36px;color:var(--accent);font-size:12px}
+.app-info {margin:20px 0;padding:4px 16px;border:1px solid var(--line);border-radius:12px;background:white}
+.app-info>div {display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}
+.app-info>div:last-child {border:0}.app-info dt {color:var(--mute)}.app-info dd {margin:0;font-weight:600}
+.tutor-help {position:fixed;z-index:3;right:max(16px,calc((100vw - 440px)/2 + 16px));bottom:calc(68px + env(safe-area-inset-bottom));width:44px;height:44px;border:1px solid #b9c7e1;border-radius:50%;background:#fff;color:var(--accent);box-shadow:0 3px 12px #19264d24;font-size:23px;font-weight:700;line-height:1}
+.tutor-help:active {background:#e3effb}
+.tutor-head {display:flex;align-items:center;gap:12px}
+.scientist {width:56px;height:56px}
+.tutor-head h1 {font-size:27px}
+.tutor-head p,.tutor-context,.tutor-status {font-size:13px;color:var(--mute);line-height:1.6;overflow-wrap:anywhere}
+.tutor-head button {margin-left:auto;min-height:44px;color:var(--accent);font-weight:600}
+.tutor-context {padding:9px 12px;background:#e3effb;border-radius:10px;margin:16px 0 0}
+.tutor-context button {margin-right:9px;min-height:32px;color:var(--accent)}
+.tutor-context strong {display:block;color:var(--ink);font-size:14px}
+.tutor-context-question {margin:7px 0;font-size:15px;color:var(--ink);line-height:1.6}
+.tutor-context summary,.tutor-message-context summary {cursor:pointer;min-height:32px;line-height:32px;color:var(--accent);font-size:12px}
+.tutor-context-detail {white-space:pre-wrap;font-size:12px;line-height:1.65;max-height:240px;overflow:auto;overflow-wrap:anywhere}
+.tutor-message-context {margin-top:5px}
+.tutor-avatar {position:relative;display:block;flex:none;width:56px;height:56px}
+.tutor-avatar.is-thinking .scientist {animation:tutor-think 2s ease-in-out infinite;transform-origin:50% 85%}
+.thinking-dots {position:absolute;display:flex;gap:3px;right:-5px;top:-3px;padding:5px 6px;border-radius:12px;background:white}
+.thinking-dots i {width:4px;height:4px;border-radius:50%;background:var(--accent);animation:tutor-dot 1.2s ease-in-out infinite}
+.thinking-dots i:nth-child(2) {animation-delay:.16s}.thinking-dots i:nth-child(3) {animation-delay:.32s}
+@keyframes tutor-think {0%,100% {transform:translateY(1px) rotate(-5deg)} 50% {transform:translateY(-4px) rotate(5deg)}}
+@keyframes tutor-dot {0%,80%,100% {opacity:.35;transform:translateY(0)} 40% {opacity:1;transform:translateY(-3px)}}
+@media (prefers-reduced-motion:reduce) {.tutor-avatar.is-thinking .scientist,.thinking-dots i {animation:none}}
+.tutor-thread {display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:18px 0;min-width:0}
+.tutor-empty {background:var(--navy);color:white;border-radius:15px;padding:24px 18px}
+.tutor-empty p {margin-top:8px;font-size:14px;color:#d6e6fb}
+.bubble {width:fit-content;min-width:0;max-width:100%;padding:14px 16px;background:#fff;border-radius:12px;border:1px solid var(--line)}
+.bubble.assistant {width:100%}
+.bubble.user {justify-self:end;background:#deeffb}
+.bubble>small {font-weight:650;color:var(--accent)}
+.bubble-content {white-space:normal;overflow-wrap:anywhere;line-height:1.7;margin-top:5px;min-width:0}
+.bubble-content>*:first-child {margin-top:0}
+.bubble-content>*:last-child {margin-bottom:0}
+.bubble-content p {margin:9px 0}
+.bubble-content h1,.bubble-content h2,.bubble-content h3,.bubble-content h4,.bubble-content h5,.bubble-content h6 {color:var(--ink);letter-spacing:-.02em;margin:14px 0 6px}
+.bubble-content h4,.bubble-content h5,.bubble-content h6 {font-size:15px}
+.bubble-content h1 {font-size:22px}.bubble-content h2 {font-size:19px}.bubble-content h3 {font-size:16px}
+.bubble-content ul,.bubble-content ol {margin:8px 0;padding-left:22px}.bubble-content li {margin:4px 0}
+.bubble-content blockquote {margin:10px 0;padding:8px 12px;border-left:3px solid #86b5c3;background:#f1f6fa;color:#405271;border-radius:0 8px 8px 0}
+.bubble-content hr {border:0;border-top:1px solid var(--line);margin:14px 0}
+.bubble-content a {color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.bubble-content code {font:13px/1.5 "IBM Plex Mono",ui-monospace,monospace;background:#edf2f8;color:#283c61;border-radius:5px;padding:2px 5px}
+.bubble-content pre {margin:10px 0;padding:12px;overflow:auto;border-radius:9px;background:#1e2741;color:#edf3ff;text-align:left}
+.bubble-content pre code {display:block;padding:0;background:transparent;color:inherit;border-radius:0;white-space:pre;font-size:12px}
+.bubble-content .tutor-table-wrap {width:100%;margin:10px 0;overflow:auto;border:1px solid var(--line);border-radius:9px}
+.bubble-content table {width:100%;border-collapse:collapse;min-width:260px;font-size:13px;background:#fff}
+.bubble-content th,.bubble-content td {padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.bubble-content th {background:#f2f6fb;color:var(--ink);font-weight:650}.bubble-content tr:last-child td {border-bottom:0}
+.tutor-math {color:#182b56;max-width:100%;line-height:normal}
+.tutor-math .katex {font-size:1.08em;text-indent:0;overflow-wrap:normal}
+.tutor-math-overflow {display:inline-block;overflow-x:auto;overflow-y:hidden;vertical-align:middle;padding:3px 1px}
+.tutor-math-overflow>.katex {display:inline-block;padding-right:.35em}
+.tutor-math-display {display:block;overflow-x:auto;overflow-y:hidden;margin:12px 0;padding:12px 8px;background:#f5f8fc;border-radius:8px;overscroll-behavior-x:contain}
+.tutor-math-display .katex-display {margin:0;overflow:visible;text-align:left}
+.tutor-math-display .katex-display>.katex {text-align:left}
+.tutor-math-error {white-space:pre-wrap;overflow-wrap:anywhere;color:#8a354c}
+.tutor-media {display:block;position:relative;margin:11px 0;padding:0;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:#f3f6fa;text-align:center}
+.tutor-media img,.tutor-media video {display:block;width:100%;max-height:320px;object-fit:contain;background:#eef3f8}.tutor-media video {min-height:120px}
+.tutor-media-caption {display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:8px 10px;color:var(--mute);font-size:12px;text-align:left;background:#f8fafc}
+.tutor-media-caption a {flex-shrink:0;min-height:28px;display:inline-flex;align-items:center}
+.tutor-media-error:not([hidden]) {display:block;padding:10px;text-align:left;color:#8a354c;font-size:13px}
+.tutor-media.is-error>img,.tutor-media.is-error>video {display:none}
+.tutor-animation::after {content:"动画";position:absolute;top:7px;right:7px;padding:2px 6px;border-radius:99px;background:#243f86d9;color:white;font-size:10px}
+#tutor-compose,#tutor-settings {display:grid;gap:12px;margin-top:18px}
+#tutor-settings label,#tutor-compose label {display:grid;gap:6px;font-weight:600;font-size:14px}
+#tutor-settings :is(input,select),#tutor-question {font:inherit;color:var(--ink);background:white;border:1px solid var(--line);border-radius:9px;padding:11px;width:100%;min-height:44px}
+#tutor-question {resize:vertical;font-size:16px}
+#tutor-settings [role=status] {color:#923f38}

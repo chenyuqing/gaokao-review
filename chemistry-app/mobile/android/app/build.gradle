@@ -3,14 +3,33 @@ plugins {
 }
 
 android {
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    packagingOptions.jniLibs {
+        useLegacyPackaging = true
+        keepDebugSymbols += ['**/libcodex.so']
+    }
     namespace 'cn.gaokao.chemistry'
     compileSdk 35
     defaultConfig {
         applicationId 'cn.gaokao.chemistry'
         minSdk 26
         targetSdk 35
-        versionCode 4
-        versionName '1.2'
+        versionCode 8
+        versionName '1.3'
     }
-    sourceSets.main.assets.srcDirs = ['../../../互动复习']
+    sourceSets.main.assets.srcDirs = ['../../../互动复习', 'src/main/assets']
 }
+
+android.sourceSets.main.assets.srcDir(rootProject.file('build/generated/codexAssets'))
+def codexStage = tasks.register('stageCodex', Exec) {
+    inputs.file(rootProject.file('prepare-codex.py'))
+    outputs.files(['arm64-v8a','x86_64'].collectMany { abi -> [
+        file("src/main/jniLibs/${abi}/libcodex.so"),
+        rootProject.file("build/generated/codexAssets/codex/${abi}-support.tar")
+    ] })
+    commandLine 'python3', rootProject.file('prepare-codex.py')
+}
+tasks.named('preBuild').configure { dependsOn codexStage }

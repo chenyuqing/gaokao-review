@@ -8,6 +8,7 @@ struct ChemistryReview: App {
             ZStack {
                 Color(red: 248/255, green: 249/255, blue: 253/255).ignoresSafeArea()
                 ReviewView()
+                    .ignoresSafeArea(.container, edges: .bottom)
             }
             .preferredColorScheme(.light)
         }
@@ -19,9 +20,11 @@ private struct ReviewView: UIViewRepresentable {
 
     func makeUIView(context: Context) -> WKWebView {
         let configuration = WKWebViewConfiguration()
+        configuration.allowsInlineMediaPlayback = true
         configuration.websiteDataStore = .default()
         let assets = Bundle.main.bundleURL.appendingPathComponent("互动复习", isDirectory: true)
         configuration.setURLSchemeHandler(LocalCourseware(root: assets), forURLScheme: LocalCourseware.scheme)
+        configuration.userContentController.add(context.coordinator.tutor, name: "tutor")
         let view = WKWebView(frame: .zero, configuration: configuration)
         view.navigationDelegate = context.coordinator
         view.isOpaque = false
@@ -33,7 +36,13 @@ private struct ReviewView: UIViewRepresentable {
 
     func updateUIView(_ view: WKWebView, context: Context) {}
 
+    static func dismantleUIView(_ view: WKWebView, coordinator: Coordinator) {
+        coordinator.tutor.close()
+        view.configuration.userContentController.removeScriptMessageHandler(forName: "tutor")
+    }
+
     final class Coordinator: NSObject, WKNavigationDelegate {
+        let tutor = TutorBridge()
         func webView(_ webView: WKWebView, decidePolicyFor action: WKNavigationAction,
                      decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) {
             guard let url = action.request.url else {

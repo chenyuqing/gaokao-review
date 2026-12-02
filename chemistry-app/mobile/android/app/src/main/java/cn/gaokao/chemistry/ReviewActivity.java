@@ -30,6 +30,7 @@ public final class ReviewActivity extends Activity {
     private static final String HOST = "appassets.androidplatform.net";
     private static final String START = "https://" + HOST + "/index.html";
     private WebView review;
+    private TutorBridge tutor;
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
@@ -63,6 +64,8 @@ public final class ReviewActivity extends Activity {
         settings.setAllowFileAccess(false);
         settings.setAllowContentAccess(false);
         review.addJavascriptInterface(new ReviewJournal(this), "AndroidReviews");
+        tutor = new TutorBridge(this, review);
+        review.addJavascriptInterface(tutor, "TutorNative");
         review.setWebViewClient(new LocalContent());
         frame.addView(review);
         setContentView(frame);
@@ -86,13 +89,19 @@ public final class ReviewActivity extends Activity {
         @Override public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
             Uri uri = request.getUrl();
             String path = uri.getPath();
+            // Remote media is rendered by the same Markdown layer as the web app.
+            // Main-frame navigation remains in shouldOverrideUrlLoading below.
+            if (!local(uri) && "https".equals(uri.getScheme()) && !request.isForMainFrame()) return null;
             if (local(uri) && path != null && path.matches("/[a-zA-Z0-9_./-]+") && !path.contains("..")) {
                 try {
                     String mime = URLConnection.guessContentTypeFromName(path);
                     if (path.endsWith(".js")) mime = "application/javascript";
                     if (path.endsWith(".css")) mime = "text/css";
                     if (path.endsWith(".webp")) mime = "image/webp";
-                    return new WebResourceResponse(mime, mime != null && mime.startsWith("image/") ? null : "UTF-8",
+                    if (path.endsWith(".woff2")) mime = "font/woff2";
+                    if (path.endsWith(".woff")) mime = "font/woff";
+                    if (path.endsWith(".ttf")) mime = "font/ttf";
+                    return new WebResourceResponse(mime, mime != null && (mime.startsWith("text/") || mime.equals("application/javascript")) ? "UTF-8" : null,
                             getAssets().open(path.substring(1)));
                 } catch (IOException ignored) { /* Return a local 404. */ }
             }
@@ -130,6 +139,7 @@ public final class ReviewActivity extends Activity {
 
     @Override public void onDestroy() {
         ((FrameLayout) review.getParent()).removeView(review);
+        tutor.close();
         review.destroy();
         super.onDestroy();
     }

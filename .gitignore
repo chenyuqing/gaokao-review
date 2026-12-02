@@ -16,3 +16,6 @@ __pycache__/
 /chemistry-app/化学.jpeg
 /chemistry-app/化学卡片复习/
 /chemistry-app/化学知识点复习参考设计图/
+
+**/build/
+**/jniLibs/*/libcodex.so

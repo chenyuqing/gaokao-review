@@ -5,13 +5,33 @@
 | 学科 | 当前内容 | 获取方式 |
 | --- | --- | --- |
 | 化学 | 219 张知识卡、11 个专题、36 组考点、16 个分子模型、12 项交互实验、436 张关联课件原页 | [Android 安装包及版本记录](https://github.com/chenyuqing/gaokao-review/releases) · [iOS 工程](chemistry-app/mobile/ios) |
-| 数学 | 规划中 | 待开发 |
+| 数学 | 应用规划中，已完成同系列西瓜图标 | [图标](math-app/assets/icons/gaokao-math-1024.png) |
 
 ## 化学怎么用
 
 从「今日复习」开始，每轮最多 8 题，到期知识点优先。翻看答案后选择自评，全部完成时可以单独重练薄弱题。每张知识卡都可以打开关联课件原页。分子与实验页也可以直接发起相关考点练习。记忆曲线依据历次自评和复习间隔估算，复习记录保存在当前设备。
 
 题库、模型、实验和课件原页随应用打包。广东真题分类训练、方程式和装置图库的外部链接在联网时使用。课件引用《课堂新坐标》2027 化学；原始 PowerPoint 文件由使用者自行提供。
+
+## 化学助教（1.3）
+
+在底部点「助教 → 模型设置」，新建模型组，填写服务商提供的 HTTPS Base URL、模型 ID 和密钥。只允许 Codex CLI 访问的模型请选择「Codex CLI」。配置支持切换，直接接口可选 Responses 或 Chat Completions。iOS 使用 Keychain，Android 使用 Keystore 加密保存密钥，网页密钥在关闭页面后失效。
+
+从知识卡、分子或实验页面点「助教」会带入当前学习内容。助教可以查阅知识卡，并根据卡片记录引用课件标题和页码。点击「停止回答」可取消当次请求，点击重试会复用本题已查到的知识卡。CLI 模式在手机上启动随包提供的官方程序，iOS 通过应用内 iSH 解释器运行 ARM64 Linux 版。
+
+在题目页点右下角「?」，会带入该题的完整题干、参考解析、考点讲评和课件页码，并预填本题的讲解问题。助教页可以展开检查上下文；每条提问单独附带当时的题目，切换题目后不会覆盖旧提问的资料。等待回答时，顶部原有的助教头像显示思考动效，完成、停止或出错后恢复静止。
+
+在复习首页点标题下方的「版本」可查看版本号、构建号和运行平台；手机端直接读取当前安装包的信息。
+
+首页从底部突出的助教头像进入对话，题目和互动页面保留右下角的疑问入口。iPhone 底部菜单背景延伸至屏幕底边，操作按钮避开系统手势区。
+
+助教回答支持 Markdown 标题、嵌套列表、表格、引用和代码块，数学与化学公式使用随包提供的 KaTeX 和 mhchem 排版，支持 `$...$`、`$$...$$`、`\(...\)`、`\[...\]` 和 `\ce{...}`。长公式和表格可以横向滚动。图片与 GIF 使用 `![说明](HTTPS地址)`，视频使用 `[说明](HTTPS视频地址)`；媒体需联网加载，失败时保留原链接。原始 HTML 按文本显示，公式中的脚本和外部资源命令不启用。两端共用本地解析库及字体，不依赖 CDN。
+
+助教模型与回答排版的离线回归检查：
+
+```sh
+node --test chemistry-app/tests/tutor*.cjs
+```
 
 ## 本地运行
 
@@ -21,14 +41,22 @@
 python3 -m http.server 8080 --bind 127.0.0.1 --directory chemistry-app/互动复习
 ```
 
-Android 工程使用 JDK 17 和 Android SDK 35。配置好 Android SDK 后，可以构建开发包。
+Android 工程使用 JDK 17 和 Android SDK 35。首次构建会下载并校验 Codex 0.172.0 的 ARM64 和 x86_64 组件。配置好 Android SDK 后，可以构建开发包。
 
 ```sh
 cd chemistry-app/mobile/android
 ./gradlew assembleDebug
 ```
 
-iOS 工程支持 iOS 16.4 及以上。用 Xcode 打开工程，选择 Chemistry scheme 和自己的开发团队，即可运行到模拟器或已配对的 iPhone。两端均直接打包同一份复习内容。[Xcode 工程](chemistry-app/mobile/ios/Chemistry.xcodeproj)
+iOS 工程支持 iOS 16.4 及以上。在 Apple Silicon Mac 上用完整 Xcode 和带 pip 的 Python 3.11 准备运行组件。首次构建需要下载并校验指定版本的 iSH、Alpine 和 Codex 0.130.0。设备和模拟器共用课件和 CLI 文件系统。
+
+```sh
+cd chemistry-app/mobile/ios
+python3.11 Scripts/prepare_codex.py --platform all
+python3.11 Scripts/verify_runtime.py --platform all
+```
+
+用 Xcode 打开工程，选择 Chemistry scheme 和自己的开发团队，即可运行到模拟器或已配对的 iPhone。两端均直接打包同一份复习内容。[Xcode 工程](chemistry-app/mobile/ios/Chemistry.xcodeproj)
 
 复习流程的回归检查使用 Python Playwright。在已装有 Chromium 的 Playwright 环境下执行以下命令。也可以通过环境变量 `CHROME_BIN` 指定本地 Chrome 可执行文件。
 
@@ -37,3 +65,9 @@ python3 chemistry-app/tests/review.py
 ```
 
 [化学复习源码](chemistry-app/互动复习) · [按题型整理的知识点](chemistry-app/按题型整理的化学知识点) · [手机设计稿](chemistry-app/手机设计稿)
+
+## 应用图标
+
+化学 1.3 使用抱烧瓶的西瓜图标，数学预留抱三角尺的同系列图标，分别带「高考化学」「高考数学」文字。[化学 1024px 图标](chemistry-app/assets/icons/gaokao-chemistry-1024.png) · [数学 1024px 图标](math-app/assets/icons/gaokao-math-1024.png)
+
+原参考图、角色说明和 Illo 提示词保存在 `branding/watermelon/`。安装 Pillow 后运行 `python3 branding/watermelon/export_icons.py`，可从已生成原图重建 1024px 图标与化学应用的 iOS / Android 图标资源；该命令不调用绘图接口。

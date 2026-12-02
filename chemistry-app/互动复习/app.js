@@ -27,8 +27,9 @@ function show(screen,markup){
   section=screen;
   page.classList.toggle("review-card",screen==="question" || screen==="answer");
   page.innerHTML=(returnToReview&&(screen==="lab"||screen==="mol")?'<div class="top"><button class="back" data-return-review>‹　返回本题解析</button></div>':"")+markup;
-  const activeTab=["curve","mol","lab"].includes(screen)?screen:"home";
-  nav.innerHTML = [["home","复习"],["mol","分子"],["lab","实验"],["curve","记忆曲线"]].map(([id,title]) =>
+  if(!['home','tutor','about'].includes(screen))page.insertAdjacentHTML("beforeend",'<button class="tutor-help" data-go="tutor" aria-label="疑问：就当前内容询问化学助教" title="问助教">?</button>');
+  const activeTab=["curve","mol","lab","tutor"].includes(screen)?screen:"home";
+  nav.innerHTML = [["home","复习"],["mol","分子"],["tutor","助教"],["lab","实验"],["curve","记忆曲线"]].map(([id,title]) =>
     '<button data-go="'+id+'" '+(id===activeTab?'aria-current="page"':'')+'>'+studyIcon(id)+title+'</button>'
   ).join("");
   page.scrollTop=0;
@@ -36,6 +37,7 @@ function show(screen,markup){
 }
 function mast(k,title,stamp){return '<header class="mast"><div><div class="eyebrow">'+k+'</div><h1>'+title+'</h1></div><div class="stamp" aria-hidden="true"><small>'+stamp[0]+'</small>'+stamp[1]+'</div></header>'}
 function studyIcon(key) {
+  if(key==="tutor")return '<img class="tutor-tab-avatar" src="scientist.png" alt="">';
   return '<span aria-hidden="true" class="study-icon icon-'+key+'"></span>';
 }
 function studyShortcuts() {
@@ -56,7 +58,8 @@ function home(){
     '<button class="row" data-group="'+i+'"><span class="tagicon" aria-hidden="true">'+categoryIcons[i]+'</span>'+
     '<span class="label">'+esc(name)+'</span><span class="num">'+cards.filter(c=>c.group===name).length+' 题</span><span class="chev">›</span></button>'
   ).join("");
-  show("home",mast(date,"化学复习",["06","C"])+hero+studyShortcuts()+
+  show("home",mast(date,"化学复习",["06","C"])+
+    '<button class="app-version" data-go="about" data-app-version aria-label="查看版本与关于">'+esc(AppInfo.label())+'　›</button>'+hero+studyShortcuts()+
     '<div class="sectionhead" id="topics"><h2>按题型练习</h2><span>共 '+cards.length+' 题</span></div>'+
     '<div class="group-list">'+groups+'</div>'+resources(galleryLink()+equationLink())+
     (persistError?'<p class="fine spacer">'+esc(persistError)+'</p>':''));
@@ -212,10 +215,11 @@ function molPage(){
   });
 }
 function molFeedback(ok,message){document.querySelector('#molfeedback').innerHTML='<h3>'+(ok?'答对了':'再转一转模型')+'</h3><p>'+esc(message)+'</p>'}
-function go(id){const [kind,key]=id.split('/');if(key && ((kind==='lab'&&Object.hasOwn(experiments,key))||(kind==='mol'&&Object.hasOwn(molecules,key))))return openActivity(key);if(id==='topics')return topicsPage();if(/^topic-\d{2}$/.test(id))return topicPage(id.slice(6));if(id==="curve")return curveList(true);if(id==='lab'||id==='mol')return activityCatalog(id);home()}
+function go(id){const [kind,key]=id.split('/');if(key && ((kind==='lab'&&Object.hasOwn(experiments,key))||(kind==='mol'&&Object.hasOwn(molecules,key))))return openActivity(key);if(id==='about')return AppInfo.open();if(id==='tutor')return Tutor.open();if(id==='topics')return topicsPage();if(/^topic-\d{2}$/.test(id))return topicPage(id.slice(6));if(id==="curve")return curveList(true);if(id==='lab'||id==='mol')return activityCatalog(id);home()}
 document.addEventListener('click',async e=>{
   const b=e.target.closest('button');if(!b||b.disabled)return;
   const d=b.dataset;
+  if(d.go==='tutor')return Tutor.open();
   if(d.go){returnToReview=b.hasAttribute('data-related');return go(d.go)}
   if('topic' in d)return topicPage(d.topic);
   if('unit' in d){const [topic,n]=d.unit.split('/');return practiceUnit(topic,+n,d.startId)}
@@ -281,6 +285,7 @@ function handleReviewBack() {
     closeSlide();
     return true;
   }
+  if(section==="tutor" && Tutor.settingsBack())return true;
   if (!section || section === "home") return false;
   const parent = page.querySelector("[data-return-review], [data-curve-back], [data-back], .back[data-go], [data-back-to-unit]");
   if (parent) parent.click();
@@ -288,6 +293,7 @@ function handleReviewBack() {
   return true;
 }
 async function boot(){
+  AppInfo.load();
   try{await initializeMemory()}catch{persistError="暂时无法读取完整的复习记录。"}
   const target=readSlideRoute();
   if(target){

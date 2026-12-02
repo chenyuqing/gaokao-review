@@ -8,7 +8,8 @@ final class LocalCourseware: NSObject, WKURLSchemeHandler {
     static let start = URL(string: "chemistry://review/index.html")!
     private let root: URL
     private let types = ["html": "text/html", "js": "application/javascript", "css": "text/css",
-                         "webp": "image/webp", "png": "image/png", "svg": "image/svg+xml"]
+                         "webp": "image/webp", "png": "image/png", "svg": "image/svg+xml",
+                         "woff2": "font/woff2", "woff": "font/woff", "ttf": "font/ttf"]
 
     init(root: URL) {
         self.root = root.standardizedFileURL
@@ -27,7 +28,7 @@ final class LocalCourseware: NSObject, WKURLSchemeHandler {
         do {
             let data = try Data(contentsOf: file, options: .mappedIfSafe)
             task.didReceive(URLResponse(url: url, mimeType: mime, expectedContentLength: data.count,
-                                        textEncodingName: mime.hasPrefix("image/") ? nil : "utf-8"))
+                                        textEncodingName: mime.hasPrefix("text/") || mime == "application/javascript" ? "utf-8" : nil))
             task.didReceive(data)
             task.didFinish()
         } catch {
