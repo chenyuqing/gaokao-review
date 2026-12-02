@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application' version '8.8.2'
+}
+
+android {
+    namespace 'cn.gaokao.chemistry'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'cn.gaokao.chemistry'
+        minSdk 26
+        targetSdk 35
+        versionCode 3
+        versionName '1.1'
+    }
+    sourceSets.main.assets.srcDirs = ['../../../互动复习']
+}

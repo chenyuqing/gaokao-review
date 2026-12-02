@@ -1,0 +1,134 @@
+package cn.gaokao.chemistry;
+
+import android.app.Activity;
+import android.content.ActivityNotFoundException;
+import android.content.Intent;
+import android.content.pm.ApplicationInfo;
+import android.graphics.Color;
+import android.graphics.Insets;
+import android.net.Uri;
+import android.os.Build;
+import android.os.Bundle;
+import android.app.AlertDialog;
+import android.content.ClipData;
+import android.content.ClipboardManager;
+import android.view.WindowInsets;
+import android.webkit.WebResourceRequest;
+import android.webkit.WebResourceResponse;
+import android.webkit.WebSettings;
+import android.webkit.WebView;
+import android.webkit.WebViewClient;
+import android.widget.FrameLayout;
+
+
+import java.io.ByteArrayInputStream;
+import java.io.IOException;
+import java.net.URLConnection;
+import java.util.Collections;
+
+public final class ReviewActivity extends Activity {
+    private static final String HOST = "appassets.androidplatform.net";
+    private static final String START = "https://" + HOST + "/index.html";
+    private WebView review;
+
+    @Override public void onCreate(Bundle state) {
+        super.onCreate(state);
+        int background = Color.rgb(21, 34, 31);
+        FrameLayout frame = new FrameLayout(this);
+        frame.setBackgroundColor(background);
+        if (Build.VERSION.SDK_INT >= 30) {
+            getWindow().setDecorFitsSystemWindows(false);
+            frame.setOnApplyWindowInsetsListener((v, insets) -> {
+                Insets space = insets.getInsets(WindowInsets.Type.systemBars()
+                        | WindowInsets.Type.displayCutout() | WindowInsets.Type.ime());
+                v.setPadding(space.left, space.top, space.right, space.bottom);
+                return WindowInsets.CONSUMED;
+            });
+        } else {
+            getWindow().setStatusBarColor(background);
+            getWindow().setNavigationBarColor(background);
+        }
+        review = new WebView(this);
+        review.setBackgroundColor(background);
+        // Some virtual GPUs drop the composited canvas layer while the 2D bitmap remains intact.
+        if (isPryFox()) {
+            review.setLayerType(android.view.View.LAYER_TYPE_SOFTWARE, null);
+        }
+        WebView.setWebContentsDebuggingEnabled((getApplicationInfo().flags & ApplicationInfo.FLAG_DEBUGGABLE) != 0);
+        WebSettings settings = review.getSettings();
+        settings.setJavaScriptEnabled(true);
+        settings.setDomStorageEnabled(true);
+        settings.setAllowFileAccess(false);
+        settings.setAllowContentAccess(false);
+        review.addJavascriptInterface(new ReviewJournal(this), "AndroidReviews");
+        review.setWebViewClient(new LocalContent());
+        frame.addView(review);
+        setContentView(frame);
+        review.loadUrl(START);
+    }
+
+    private boolean isPryFox() {
+        try {
+            getPackageManager().getApplicationInfo("com.pryfox.home", 0);
+            return true;
+        } catch (android.content.pm.PackageManager.NameNotFoundException ignored) {
+            return false;
+        }
+    }
+
+    private static boolean local(Uri uri) {
+        return "https".equals(uri.getScheme()) && HOST.equals(uri.getAuthority());
+    }
+
+    private final class LocalContent extends WebViewClient {
+        @Override public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
+            Uri uri = request.getUrl();
+            String path = uri.getPath();
+            if (local(uri) && path != null && path.matches("/[a-zA-Z0-9_./-]+") && !path.contains("..")) {
+                try {
+                    String mime = URLConnection.guessContentTypeFromName(path);
+                    if (path.endsWith(".js")) mime = "application/javascript";
+                    if (path.endsWith(".css")) mime = "text/css";
+                    if (path.endsWith(".webp")) mime = "image/webp";
+                    return new WebResourceResponse(mime, mime != null && mime.startsWith("image/") ? null : "UTF-8",
+                            getAssets().open(path.substring(1)));
+                } catch (IOException ignored) { /* Return a local 404. */ }
+            }
+            return new WebResourceResponse("text/plain", "UTF-8", 404, "Not Found",
+                    Collections.emptyMap(), new ByteArrayInputStream(new byte[0]));
+        }
+
+        @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
+            Uri uri = request.getUrl();
+            if (local(uri)) return !"/index.html".equals(uri.getPath());
+            if (request.isForMainFrame() && request.hasGesture()
+                    && ("https".equals(uri.getScheme()) || "http".equals(uri.getScheme()))) {
+                try {
+                    startActivity(new Intent(Intent.ACTION_VIEW, uri).addCategory(Intent.CATEGORY_BROWSABLE));
+                } catch (ActivityNotFoundException ex) {
+                    new AlertDialog.Builder(ReviewActivity.this)
+                            .setTitle("此设备没有网页浏览器")
+                            .setMessage(uri.toString())
+                            .setNegativeButton("返回复习", null)
+                            .setPositiveButton("复制链接", (dialog, which) ->
+                                    getSystemService(ClipboardManager.class).setPrimaryClip(
+                                            ClipData.newPlainText("拓展练习", uri.toString())))
+                            .show();
+                }
+            }
+            return true;
+        }
+    }
+
+    @Override public void onBackPressed() {
+        review.evaluateJavascript("typeof handleReviewBack === 'function' && handleReviewBack()", handled -> {
+            if (!"true".equals(handled)) super.onBackPressed();
+        });
+    }
+
+    @Override public void onDestroy() {
+        ((FrameLayout) review.getParent()).removeView(review);
+        review.destroy();
+        super.onDestroy();
+    }
+}
