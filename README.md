@@ -5,7 +5,7 @@
 | 学科 | 当前内容 | 获取方式 |
 | --- | --- | --- |
 | 化学 | 219 张知识卡、11 个专题、36 组考点、16 个分子模型、12 项交互实验、436 张关联课件原页 | [Android 安装包及版本记录](https://github.com/chenyuqing/gaokao-review/releases) · [iOS 工程](chemistry-app/mobile/ios) |
-| 数学 | 广东 2027 届内容预览：706 页打印体、79 组补充解答、基础练习、错题与复习计划、内置 CLI 助教 | [Android 安装包](https://github.com/chenyuqing/gaokao-review/releases/tag/math-v0.3.3) · [数学应用](math-app) · [iOS 工程与安装说明](math-app/mobile/ios) · [设计调研](math-app/docs/广东高考数学产品设计调研.md) |
+| 数学 | 广东 2027 届内容预览：706 页打印体、79 组补充解答、基础练习、错题与复习计划、内置 CLI 助教 | [Android 安装包](https://github.com/chenyuqing/gaokao-review/releases/tag/math-v0.3.4) · [数学应用](math-app) · [iOS 工程与安装说明](math-app/mobile/ios) · [设计调研](math-app/docs/广东高考数学产品设计调研.md) |
 
 ## 化学怎么用
 
@@ -87,9 +87,9 @@ python3 -m http.server 8081 --bind 127.0.0.1 --directory math-app
 
 首版设计依据与广东卷别说明见 [产品设计调研](math-app/docs/广东高考数学产品设计调研.md)。
 
-数学当前版本为 **0.3.3 (1)**。Android 8.0 及以上提供普通版和 Codex CLI 完整版：普通版使用 Responses / Chat Completions，完整版额外内置 ARM64 / x86_64 的真实 Codex CLI 0.172.0。两个 APK 使用相同包名与发布证书，可覆盖切换并保留记录。安装包、构建方法与验证范围见 [Android 说明](math-app/mobile/android) 和 [0.3.3 发布记录](math-app/docs/发布-0.3.3.md)，发布标签为 math-v0.3.3。
+数学当前版本为 **0.3.4 (2)**。Android 8.0 及以上提供普通版和 Codex CLI 完整版：普通版使用 Responses / Chat Completions，完整版额外内置 ARM64 / x86_64 的真实 Codex CLI 0.172.0。两个 APK 使用相同包名与发布证书，可覆盖切换并保留记录。安装包、构建方法与验证范围见 [Android 说明](math-app/mobile/android) 和 [0.3.4 发布记录](math-app/docs/发布-0.3.4.md)，发布标签为 math-v0.3.4。
 
-在「助教 → 模型设置」配置服务商、模型与人格，顶部及底部头像跟随人格选择。教材原页可随提问发送，并保留最近三幅图片用于连续追问。离线教材包含 706 页打印体和 79 组独立补充解答；配图审校和正式真题内容仍在建设。版本可在「首页右上角人物按钮 → 我的与设置 → 应用版本」查看。iOS 17.0 及以上工程使用 CLI 0.130.0，之前已安装到配对设备的 0.3.2 真机记录见 [iOS 说明](math-app/mobile/ios/README.md)；本轮交付 Android APK。
+在「助教 → 模型设置」配置服务商、模型与人格，顶部及底部头像跟随人格选择。教材原页可随提问发送，并保留最近三幅图片用于连续追问。离线教材包含 706 页打印体和 79 组独立补充解答；配图审校和正式真题内容仍在建设。版本可在「首页右上角人物按钮 → 我的与设置 → 应用版本」查看。iOS 17.0 及以上工程使用 CLI 0.130.0，本轮同步更新 iPhone 安装包；安装与验证范围见 [iOS 说明](math-app/mobile/ios/README.md)。0.3.4 修复已读讲义反复进入复习计划及 Android 后台进程回收后的导出空文件问题。
 
 十个核心页面与中央助教已完成首批融合，保留原有配色和突出的中央头像。每章提供一个基础单元、概念、分步例题和三道原创练习；学习分析基于逐次提交，错题可重练，学习计划可顺延。10 题计时自测支持暂存恢复、答题卡、标记和到时交卷。正式广东真题整卷、其他讲次及解答题评分仍在建设，当前自测不换算高考估分。
 

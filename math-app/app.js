@@ -72,15 +72,8 @@
   }
   function openAnswer(id,from=origin){const r=state.records.find(r=>r.id===id);if(!r)return;qid=r.questionId;lessonId=r.lessonId;attemptId=id;origin=from;go('answer');}
   function planTasks(){
-    const date=today();if(!state.plans[date]){
-      const tasks=[], add=(kind,id)=>{const key=kind+':'+id;if(!tasks.some(t=>t.key===key))tasks.push({key,kind,id});};
-      for(const [key,due]of Object.entries(state.deferred)){if(due<=date){const[kind,id]=key.split(':');if((kind==='lesson'&&lessons.some(l=>l.id===id))||(kind==='question'&&questionBy(id))||(kind==='book'&&B.unit(id)))add(kind,id);}}
-      P.dueMistakes(state,date).filter(m=>questionBy(m.questionId)).forEach(m=>add('question',m.questionId));
-      B.units.filter(u=>u.volumeId==='main'&&u.kind==='lecture'&&!state.book.completed[u.id]).forEach(u=>add('book',u.id));
-      if(!tasks.length)questions.slice(0,3).forEach(q=>add('question',q.id));
-      state.plans[date]=tasks.slice(0,Math.max(1,Math.floor(state.settings.dailyMinutes/10)));save();
-    }
-    return state.plans[date].filter(t=>t&&((t.kind==='lesson'&&lessons.some(l=>l.id===t.id))||(t.kind==='question'&&questionBy(t.id))||(t.kind==='book'&&B.unit(t.id))));
+    const {tasks,changed}=P.planTasks(state,{units:B.units,lessons,questions});
+    if(changed)save();return tasks;
   }
   function taskDone(t){return t.kind==='book'?state.book.completed[t.id]?.day===today():t.kind==='lesson'?state.completed[t.id]?.day===today():state.records.some(r=>r.questionId===t.id&&r.day===today());}
   function tasksHTML(tasks,controls=false){return `<div class="task-list">${tasks.map(t=>{
@@ -195,7 +188,7 @@
     else if(a==='book-mode'){state.book.mode=t.dataset.mode;save();render({preserve:true});}
     else if(a==='book-prev'||a==='book-next'){const u=B.unit(bookUnit),r=u?B.reading(u):null;bookPage=Math.max(r?.start||1,Math.min(r?.end||B.volume(bookVolume).pageCount,bookPage+(a==='book-prev'?-1:1)));rememberBook();save();render({scroll:0});}
     else if(a==='book-bookmark'){const key=bookVolume+':'+bookPage;state.book.bookmarks=state.book.bookmarks.includes(key)?state.book.bookmarks.filter(k=>k!==key):[...state.book.bookmarks,key];save();render({preserve:true});}
-    else if(a==='book-complete'){if(state.book.completed[bookUnit])delete state.book.completed[bookUnit];else state.book.completed[bookUnit]={day:today()};save();render({preserve:true});}
+    else if(a==='book-complete'){P.setBookRead(state,bookUnit,!state.book.completed[bookUnit]);save();render({preserve:true});}
     else if(a==='book-reload')render({preserve:true});
     else if(a==='book-download')BookOffline.download(t.dataset.volume,announce);
     else if(a==='book-cancel-download')BookOffline.cancel();

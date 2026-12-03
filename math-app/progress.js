@@ -130,6 +130,32 @@
       elapsedMs:timed.reduce((n,r)=>n+r.elapsedMs,0),timed:timed.length};
   }
   function dueMistakes(s,today=day()) { return Object.values(s.mistakes).filter(m=>m.due<=today); }
+  function setBookRead(s,id,read,today=day()) {
+    if(read){s.book.completed[id]={day:today};delete s.deferred['book:'+id];}
+    else delete s.book.completed[id];
+  }
+  function planTasks(s,{units,lessons,questions},today=day()) {
+    const catalogs={book:new Map(units.map(u=>[u.id,u])),lesson:new Map(lessons.map(l=>[l.id,l])),question:new Map(questions.map(q=>[q.id,q]))};
+    const valid=t=>Boolean(t&&catalogs[t.kind]?.has(t.id));
+    const completed=t=>t.kind==='book'?s.book.completed[t.id]:t.kind==='lesson'?s.completed[t.id]:null;
+    let changed=false;
+    // Repair deferrals saved by older versions, including already cached daily plans.
+    for(const key of Object.keys(s.deferred)){
+      const [kind,id]=key.split(':');if(completed({kind,id})){delete s.deferred[key];changed=true;}
+    }
+    const previous=s.plans[today],tasks=(previous||[]).filter(t=>{
+      const done=completed(t);return valid(t)&&(!done||done.day>=today);
+    });
+    if(!previous||tasks.length!==previous.length){
+      const add=(kind,id)=>{const key=kind+':'+id;if(valid({kind,id})&&!tasks.some(t=>t.key===key))tasks.push({key,kind,id});};
+      for(const [key,due] of Object.entries(s.deferred))if(due<=today){const [kind,id]=key.split(':');add(kind,id);}
+      dueMistakes(s,today).forEach(m=>add('question',m.questionId));
+      units.filter(u=>u.volumeId==='main'&&u.kind==='lecture'&&!s.book.completed[u.id]).forEach(u=>add('book',u.id));
+      if(!tasks.length)questions.slice(0,3).forEach(q=>add('question',q.id));
+      s.plans[today]=tasks.slice(0,Math.max(1,Math.floor(s.settings.dailyMinutes/10)));changed=true;
+    }
+    return {tasks:s.plans[today],changed};
+  }
   function startExam(s,p,now=Date.now()) {
     if(s.activeExam&&!s.activeExam.submittedAt)return s.activeExam;
     return s.activeExam={id:uid(),paperId:p.id,startedAt:now,deadline:now+p.minutes*60000,answers:{},index:0,flags:[],submittedAt:null};
@@ -147,5 +173,5 @@
     e.submittedAt=new Date(now).toISOString();result.score=result.correct*p.pointsPerQuestion;result.maxScore=result.total*p.pointsPerQuestion;
     s.examHistory.push(result);return result;
   }
-  return {KEY,LEGACY_KEY,empty,normalize,load,save,day,addDays,uid,submit,setError,summary,dueMistakes,startExam,examRemaining,finishExam};
+  return {KEY,LEGACY_KEY,empty,normalize,load,save,day,addDays,uid,submit,setError,summary,dueMistakes,setBookRead,planTasks,startExam,examRemaining,finishExam};
 });

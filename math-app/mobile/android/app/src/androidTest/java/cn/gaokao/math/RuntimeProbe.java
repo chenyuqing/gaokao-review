@@ -65,10 +65,40 @@ public final class RuntimeProbe extends Instrumentation {
         for (int i = 0; i < node.getChildCount(); i++) if (saveExport(node.getChild(i))) return true;
         return false;
     }
+    private void exportChecks() throws Exception {
+        String json = new JSONObject().put("app", "gaokao-math").put("note", "恢复导出测试").toString();
+        File destination = File.createTempFile("progress-export-test-", ".json", getTargetContext().getCacheDir());
+        ProgressExport prepared = ProgressExport.prepare(getTargetContext(), json);
+        try {
+            ProgressExport restored = new ProgressExport(getTargetContext(), prepared.id);
+            if (restored.resume() != null) throw new AssertionError("Picker has not returned yet");
+            restored.select(android.net.Uri.fromFile(destination), 0);
+            // Recreate again after the selected destination was journaled.
+            ProgressExport resumed = new ProgressExport(getTargetContext(), prepared.id);
+            ProgressExport.Outcome outcome = resumed.resume();
+            if (!outcome.saved || !json.equals(new String(Files.readAllBytes(destination.toPath()), StandardCharsets.UTF_8))) throw new AssertionError("Export snapshot not recovered");
+            Files.write(destination.toPath(), "already-saved".getBytes(StandardCharsets.UTF_8));
+            if (!new ProgressExport(getTargetContext(), prepared.id).resume().saved
+                    || !"already-saved".equals(new String(Files.readAllBytes(destination.toPath()), StandardCharsets.UTF_8))) throw new AssertionError("Repeated resume rewrote a completed export");
+        } finally { prepared.discard(); destination.delete(); }
+        ProgressExport cancelled = ProgressExport.prepare(getTargetContext(), json);
+        try {
+            cancelled.cancel();
+            ProgressExport.Outcome outcome = new ProgressExport(getTargetContext(), cancelled.id).resume();
+            if (outcome.saved || outcome.error != null) throw new AssertionError("Cancelled export resumed");
+        } finally { cancelled.discard(); }
+        ProgressExport failed = ProgressExport.prepare(getTargetContext(), json);
+        try {
+            failed.select(android.net.Uri.fromFile(getTargetContext().getCacheDir()), 0);
+            ProgressExport.Outcome outcome = new ProgressExport(getTargetContext(), failed.id).resume();
+            if (outcome.saved || outcome.error == null) throw new AssertionError("Write error was not reported");
+        } finally { failed.discard(); }
+    }
     @Override public void onStart() {
         Bundle result = new Bundle(); int status = Activity.RESULT_CANCELED;
         try {
             codecChecks();
+            exportChecks();
             String script;
             try (Socket socket = new Socket("127.0.0.1", Integer.parseInt(arguments.getString("port")))) {
                 socket.setSoTimeout(10000);

@@ -1,17 +1,19 @@
 # 高考数学 Android
 
-显示名「高考数学」，应用标识为 cn.gaokao.math，Android 8.0 及以上，版本 0.3.3（构建 1）。
+显示名「高考数学」，应用标识为 cn.gaokao.math，Android 8.0 及以上，版本 0.3.4（构建 2）。
 
 | 安装包 | 内容 |
 | --- | --- |
-| gaokao-math-0.3.3-standard.apk | 普通版，Responses / Chat Completions，不含 CLI。 |
-| gaokao-math-0.3.3-codex.apk | 完整版，额外内置 ARM64 / x86_64 的真实 Codex CLI 0.172.0。 |
+| gaokao-math-0.3.4-standard.apk | 普通版，Responses / Chat Completions，不含 CLI。 |
+| gaokao-math-0.3.4-codex.apk | 完整版，额外内置 ARM64 / x86_64 的真实 Codex CLI 0.172.0。 |
 
 两种包使用同一应用标识和发布证书，可互相覆盖切换并保留学习记录。需要 CLI 协议的服务商请选择完整版；使用普通版时，模型设置中的 CLI 选项不可用，已有 CLI 配置需要改用直接协议或切回完整版。两种包都可离线阅读全部随包教材：706 页打印体、79 组补充解答，以及原页和配图。模型提问需要联网。
 
 网页资源通过稳定的 https://appassets.androidplatform.net 本地地址加载，模型密钥通过 Android Keystore 加密存储。教材原页由原生桥接读取；Responses、Chat Completions 和 CLI 均支持附图及最近三幅原页的连续追问。CLI 通过真实 image 参数接收图片，不把 base64 图片塞进文字提示词。数学助教不开放 shell、文件修改或应用工具。
 
 「我的与设置」显示实际安装包版本和 Android 平台，并可通过系统文件保存界面导出学习记录 JSON。网页和原生容器共用课程、模型设置、人格选择和头像。
+
+导出先将学习记录快照写入应用私有目录，再打开系统保存界面。等待选择位置时即使后台进程被系统回收，返回后仍可恢复保存；页面重建后使用原生提示反馈结果。保存完成或取消后删除快照，新导出时清理超过七天的遗留文件。
 
 ## 构建
 
@@ -45,6 +47,10 @@ python3 verify-apks.py --sdk "$ANDROID_HOME" --packages /private/path/release-ou
 ./gradlew assembleStandardDebugAndroidTest
 ~~~
 
-RuntimeProbe 在实际安装的 App 内检查图片转换及不完整 CLI 事件拒绝逻辑，再通过 adb reverse 的一次性本地通道接收检查脚本，执行真实 WebView / 原生桥接。运行正式 APK 时，测试 APK 也需使用同一证书签名。测试脚本和服务商密钥不进入 APK、命令参数或公开附件。
+RuntimeProbe 在实际安装的 App 内检查图片转换、不完整 CLI 事件拒绝逻辑，以及导出快照恢复、重复恢复、取消和写入失败，再通过 adb reverse 的一次性本地通道接收检查脚本，执行真实 WebView / 原生桥接。运行正式 APK 时，测试 APK 也需使用同一证书签名。测试脚本和服务商密钥不进入 APK、命令参数或公开附件。
 
-公开发布的验证范围与分发说明见 [0.3.3 发布记录](../../docs/发布-0.3.3.md)。
+导出生命周期回归：打开系统保存界面后执行 `adb shell am kill cn.gaokao.math`，确认原进程退出，再点击保存；检查导出文件非空、JSON 有效、学习记录完整，并确认页面提示成功。不要用 `force-stop` 代替后台进程回收。
+
+计划回归：将一篇讲义设为「明天再学」，次日标记已读，第三日确认不再作为未完成项进入计划；旧版遗留的已完成顺延和缓存计划也应自动清理。对应业务测试可在仓库根目录运行 `node --test math-app/tests/progress.test.cjs`。
+
+公开发布的验证范围与分发说明见 [0.3.4 发布记录](../../docs/发布-0.3.4.md)。

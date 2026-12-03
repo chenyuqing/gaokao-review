@@ -33,3 +33,38 @@ test('malformed nested plans and lesson stages recover without blocking the home
  const s=P.normalize({schema:2,plans:{'2026-12-01':{},'2026-12-02':[null,{kind:'unknown',id:'x'},{kind:'lesson',id:'sets-operations'},{kind:'lesson',id:'sets-operations',key:'wrong'}]},lessonProgress:{x:'broken',y:{stage:'worked',steps:'2'}},deferred:{x:{},y:'2026-12-04'}});
  assert.equal(s.plans['2026-12-01'],undefined);assert.deepEqual(s.plans['2026-12-02'],[{kind:'lesson',id:'sets-operations',key:'lesson:sets-operations'}]);assert.deepEqual(s.lessonProgress.x,{stage:'concept',steps:0});assert.equal(s.lessonProgress.y.steps,2);assert.deepEqual(s.deferred,{y:'2026-12-04'});
 });
+
+const planCatalog={units:['a','b','c','d'].map(id=>({id,volumeId:'main',kind:'lecture'})),lessons:[{id:'lesson'}],questions:[q]};
+test('deferred reading is completed once and does not consume following days',()=>{
+ const db=memory(),s=P.empty();
+ assert.deepEqual(P.planTasks(s,planCatalog,'2026-12-03').tasks.map(t=>t.id),['a','b']);
+ s.deferred['book:a']='2026-12-04';
+ assert.equal(P.planTasks(s,planCatalog,'2026-12-04').tasks[0].id,'a');
+ P.setBookRead(s,'a',true,'2026-12-04');
+ assert.equal(s.deferred['book:a'],undefined);
+ assert.ok(P.planTasks(s,planCatalog,'2026-12-04').tasks.some(t=>t.id==='a'),'today retains its completed task');
+ P.save(s,db);const reloaded=P.load(db);
+ assert.deepEqual(P.planTasks(reloaded,planCatalog,'2026-12-05').tasks.map(t=>t.id),['b','c']);
+ P.setBookRead(reloaded,'a',false);
+ assert.equal(reloaded.deferred['book:a'],undefined);
+ assert.equal(P.planTasks(reloaded,planCatalog,'2026-12-06').tasks[0].id,'a');
+});
+test('old completed deferrals and stale cached plans are repaired without losing today completion or due mistakes',()=>{
+ const s=P.empty();s.settings.dailyMinutes=30;
+ s.book.completed.a={day:'2026-12-03'};s.book.completed.b={day:'2026-12-04'};
+ s.completed.lesson={day:'2026-12-03'};
+ s.deferred={'book:a':'2026-12-03','lesson:lesson':'2026-12-03',['question:'+q.id]:'2026-12-04'};
+ s.plans['2026-12-04']=[{kind:'book',id:'a',key:'book:a'},{kind:'book',id:'b',key:'book:b'}];
+ const plan=P.planTasks(P.normalize(s),planCatalog,'2026-12-04');
+ assert.equal(plan.changed,true);assert.deepEqual(plan.tasks.map(t=>t.id),['b',q.id,'c']);
+ const repaired=P.normalize(s);P.planTasks(repaired,planCatalog,'2026-12-04');
+ assert.deepEqual(repaired.deferred,{['question:'+q.id]:'2026-12-04'});
+ assert.equal(repaired.book.completed.a.day,'2026-12-03');
+ assert.equal(P.planTasks(repaired,planCatalog,'2026-12-04').changed,false);
+});
+test('existing daily plans stay stable after changing daily minutes',()=>{
+ const s=P.empty();const before=P.planTasks(s,planCatalog,'2026-12-03').tasks;
+ s.settings.dailyMinutes=30;
+ assert.deepEqual(P.planTasks(s,planCatalog,'2026-12-03').tasks,before);
+ assert.equal(P.planTasks(s,planCatalog,'2026-12-04').tasks.length,3);
+});

@@ -19,6 +19,7 @@ import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
+import android.widget.Toast;
 
 
 import java.io.ByteArrayInputStream;
@@ -31,11 +32,17 @@ public final class ReviewActivity extends Activity {
     private static final String START = "https://" + HOST + "/index.html";
     private WebView review;
     private TutorBridge tutor;
-    private String exportJson;
+    private ProgressExport progressExport;
+    private boolean preparingExport;
     private java.util.function.BiConsumer<Boolean, String> exportReply;
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
+        if (state != null) {
+            String exportId = state.getString("progress-export-id");
+            if (exportId != null) progressExport = new ProgressExport(this, exportId);
+            else if (state.getBoolean("progress-export-preparing")) Toast.makeText(this, "导出准备已中断，请重新导出", Toast.LENGTH_LONG).show();
+        }
         int background = Color.rgb(248, 249, 253);
         getWindow().getDecorView().setSystemUiVisibility(
                 android.view.View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | android.view.View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
@@ -75,36 +82,70 @@ public final class ReviewActivity extends Activity {
 
     void shareProgress(String json, java.util.function.BiConsumer<Boolean, String> reply) {
         runOnUiThread(() -> {
-            if (exportReply != null) { reply.accept(false, "请先完成上一次导出"); return; }
-            exportJson = json; exportReply = reply;
-            Intent intent = new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE)
-                    .setType("application/json").putExtra(Intent.EXTRA_TITLE, "高考数学-学习记录.json");
-            try { startActivityForResult(intent, 701); }
-            catch (ActivityNotFoundException error) { finishExport(false, "此设备没有文件保存应用"); }
+            if (progressExport != null || preparingExport) { reply.accept(false, "请先完成上一次导出"); return; }
+            preparingExport = true;
+            ProgressExport.WORKER.execute(() -> {
+                try {
+                    ProgressExport pending = ProgressExport.prepare(getApplicationContext(), json);
+                    runOnUiThread(() -> {
+                        preparingExport = false;
+                        if (isDestroyed() || isFinishing()) { ProgressExport.WORKER.execute(pending::discard); return; }
+                        progressExport = pending; exportReply = reply;
+                        Intent intent = new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE)
+                                .setType("application/json").putExtra(Intent.EXTRA_TITLE, "高考数学-学习记录.json");
+                        try { startActivityForResult(intent, 701); }
+                        catch (ActivityNotFoundException error) {
+                            ProgressExport.WORKER.execute(pending::cancel);
+                            finishExport(pending, false, "此设备没有文件保存应用");
+                        }
+                    });
+                } catch (Exception failure) {
+                    runOnUiThread(() -> { preparingExport = false; if (!isDestroyed()) reply.accept(false, ProgressExport.FAILED); });
+                }
+            });
         });
     }
 
-    private void finishExport(boolean saved, String error) {
+    private void finishExport(ProgressExport pending, boolean saved, String error) {
+        if (isDestroyed() || progressExport != pending) return;
         java.util.function.BiConsumer<Boolean, String> reply = exportReply;
-        exportReply = null; exportJson = null;
+        exportReply = null; progressExport = null;
         if (reply != null) reply.accept(saved, error);
+        else Toast.makeText(this, error != null ? error : saved ? "学习记录已导出。" : "导出已取消", Toast.LENGTH_LONG).show();
+    }
+
+    private void resumeExport() {
+        ProgressExport pending = progressExport;
+        if (pending == null) return;
+        ProgressExport.WORKER.execute(() -> {
+            ProgressExport.Outcome outcome = pending.resume();
+            if (outcome != null) runOnUiThread(() -> finishExport(pending, outcome.saved, outcome.error));
+        });
+    }
+
+    @Override protected void onSaveInstanceState(Bundle state) {
+        if (progressExport != null) state.putString("progress-export-id", progressExport.id);
+        state.putBoolean("progress-export-preparing", preparingExport);
+        super.onSaveInstanceState(state);
+    }
+
+    @Override protected void onResume() {
+        super.onResume();
+        resumeExport();
     }
 
     @Override protected void onActivityResult(int request, int result, Intent data) {
         super.onActivityResult(request, result, data);
-        if (request != 701 || exportReply == null) return;
-        if (result != RESULT_OK || data == null || data.getData() == null) { finishExport(false, null); return; }
-        String json = exportJson;
-        Uri uri = data.getData();
-        new Thread(() -> {
-            String error = null;
-            try (java.io.OutputStream out = getContentResolver().openOutputStream(uri, "wt")) {
-                if (out == null) throw new IOException();
-                out.write(json.getBytes(java.nio.charset.StandardCharsets.UTF_8));
-            } catch (Exception failure) { error = "学习记录未保存，请检查存储空间后重试"; }
-            String message = error;
-            runOnUiThread(() -> finishExport(message == null, message));
-        }, "math-progress-export").start();
+        if (request != 701) return;
+        ProgressExport pending = progressExport;
+        if (pending == null) { Toast.makeText(this, "导出内容无法恢复，请重新导出", Toast.LENGTH_LONG).show(); return; }
+        if (result != RESULT_OK || data == null || data.getData() == null) {
+            ProgressExport.WORKER.execute(pending::cancel); finishExport(pending, false, null); return;
+        }
+        try { pending.select(data.getData(), data.getFlags()); resumeExport(); }
+        catch (Exception failure) {
+            ProgressExport.WORKER.execute(pending::cancel); finishExport(pending, false, ProgressExport.FAILED);
+        }
     }
 
     private boolean isPryFox() {
@@ -175,7 +216,7 @@ public final class ReviewActivity extends Activity {
     @Override public void onDestroy() {
         ((FrameLayout) review.getParent()).removeView(review);
         tutor.close();
-        finishExport(false, "导出已取消");
+        exportReply = null;
         review.destroy();
         super.onDestroy();
     }
