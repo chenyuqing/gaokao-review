@@ -1,0 +1,59 @@
+"""Verify signed APK metadata, every courseware asset, and pinned CLI binaries."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import re
+import runpy
+import subprocess
+import zipfile
+
+parser = argparse.ArgumentParser()
+parser.add_argument("--sdk", type=Path, required=True)
+parser.add_argument("--packages", type=Path, required=True)
+parser.add_argument("--certificate-sha256", help="Optional expected release certificate fingerprint")
+args = parser.parse_args()
+root = Path(__file__).resolve().parent
+course = root.parent.parent
+tools = args.sdk.resolve() / "build-tools/35.0.0"
+files = "index.html style.css content.js book.js book-text-index.js book-render.js book-text.js book-ui.js book-offline.js progress.js app.js ios.js tutor.js tutor-personas.js tutor-model.js tutor-render.js tutor-transport.js tutor-settings.js manifest.webmanifest".split()
+files += ["assets/icons/" + n for n in "gaokao-math-1024.png tutor-avatar.png tutor-avatar-female.png".split()]
+files += [str(p.relative_to(course)) for name in ("vendor", "book") for p in (course / name).rglob("*") if p.is_file() and not p.name.startswith(".")]
+shared = runpy.run_path(str(root.parents[2] / "chemistry-app/mobile/android/prepare-codex.py"))
+
+def digest(file):
+    h = hashlib.sha256()
+    with file.open("rb") as stream:
+        for chunk in iter(lambda: stream.read(1024 * 1024), b""): h.update(chunk)
+    return h.hexdigest()
+
+report = []
+certificates = set()
+for flavor in ("standard", "codex"):
+    apk = args.packages / f"gaokao-math-0.3.3-{flavor}.apk"
+    metadata = subprocess.check_output([str(tools / "aapt"), "dump", "badging", str(apk)], text=True)
+    assert "name='cn.gaokao.math' versionCode='1' versionName='0.3.3'" in metadata
+    assert "application-label:'高考数学'" in metadata and "sdkVersion:'26'" in metadata
+    signature = subprocess.check_output([str(tools / "apksigner"), "verify", "--print-certs", str(apk)], text=True)
+    cert = re.search(r"certificate SHA-256 digest: ([0-9a-f]+)", signature).group(1)
+    certificates.add(cert)
+    if args.certificate_sha256: assert cert == args.certificate_sha256
+    with zipfile.ZipFile(apk) as package:
+        for name in files:
+            assert hashlib.sha256(package.read("assets/" + name)).hexdigest() == digest(course / name), name
+        cli = sorted(n for n in package.namelist() if n.startswith("assets/codex/") or n.startswith("lib/"))
+        assert not any(n.startswith("assets/mobile/") or n.startswith("assets/tmp/") or n.startswith("assets/tests/") for n in package.namelist())
+        if flavor == "standard": assert not cli
+        else:
+            for abi, pinned in shared["PACKAGES"].items():
+                h = hashlib.sha256()
+                with package.open(f"lib/{abi}/libcodex.so") as stream:
+                    for chunk in iter(lambda: stream.read(1024 * 1024), b""): h.update(chunk)
+                assert h.hexdigest() == pinned[-1], abi
+                assert package.getinfo(f"assets/codex/{abi}-support.tar").file_size > 0
+            assert "native-code: 'arm64-v8a' 'x86_64'" in metadata
+    report.append(dict(flavor=flavor, bytes=apk.stat().st_size, resources=len(files), cliFiles=len(cli), certificateSHA256=cert, sha256=digest(apk)))
+assert len(certificates) == 1, "The two variants must use the same signing certificate"
+path = args.packages / "package-verification.json"
+path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
+print(path.read_text())

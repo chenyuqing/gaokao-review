@@ -17,7 +17,7 @@ final class MathUITests: XCTestCase {
         app.buttons["首页"].tap()
         capture("01-home")
         app.buttons["我的与设置"].tap()
-        XCTAssertTrue(app.staticTexts["0.3.2 (1)"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.staticTexts["0.3.3 (1)"].waitForExistence(timeout: 8))
         capture("02-native-version")
 
         app.buttons["知识"].tap()

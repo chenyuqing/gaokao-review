@@ -1,0 +1,50 @@
+# 高考数学 Android
+
+显示名「高考数学」，应用标识为 cn.gaokao.math，Android 8.0 及以上，版本 0.3.3（构建 1）。
+
+| 安装包 | 内容 |
+| --- | --- |
+| gaokao-math-0.3.3-standard.apk | 普通版，Responses / Chat Completions，不含 CLI。 |
+| gaokao-math-0.3.3-codex.apk | 完整版，额外内置 ARM64 / x86_64 的真实 Codex CLI 0.172.0。 |
+
+两种包使用同一应用标识和发布证书，可互相覆盖切换并保留学习记录。需要 CLI 协议的服务商请选择完整版；使用普通版时，模型设置中的 CLI 选项不可用，已有 CLI 配置需要改用直接协议或切回完整版。两种包都可离线阅读全部随包教材：706 页打印体、79 组补充解答，以及原页和配图。模型提问需要联网。
+
+网页资源通过稳定的 https://appassets.androidplatform.net 本地地址加载，模型密钥通过 Android Keystore 加密存储。教材原页由原生桥接读取；Responses、Chat Completions 和 CLI 均支持附图及最近三幅原页的连续追问。CLI 通过真实 image 参数接收图片，不把 base64 图片塞进文字提示词。数学助教不开放 shell、文件修改或应用工具。
+
+「我的与设置」显示实际安装包版本和 Android 平台，并可通过系统文件保存界面导出学习记录 JSON。网页和原生容器共用课程、模型设置、人格选择和头像。
+
+## 构建
+
+使用 JDK 17、Android SDK 35 和 Python 3。设置 JAVA_HOME、ANDROID_HOME 后在此目录执行：
+
+~~~sh
+./gradlew assembleStandardRelease
+./gradlew assembleCodexRelease
+~~~
+
+普通版不会下载或打包 CLI。完整版调用 prepare-codex.py，复用化学工程的固定版本清单与 SHA-512 / SHA-256 校验；可用 GAOKAO_CODEX_CACHE 指定已下载的官方归档缓存。请保持同一仓库中的 chemistry-app/mobile/android/prepare-codex.py 可用。
+
+图标可在安装 Pillow 后运行 export-icons.py 从已批准原图重新导出。
+
+stage-web.py 只复制发布白名单和教材目录，不打包临时文件、测试代码、iOS 工程或构建目录。产物在 app/build/outputs/apk/{standard,codex}/release/。
+
+发布前使用自己的持久发布证书签名，密码通过私密文件读取：
+
+~~~sh
+python3 release-apks.py --sdk "$ANDROID_HOME" \
+  --keystore /private/path/release.p12 --pass-file /private/path/release.pass \
+  --output /private/path/release-output
+python3 verify-apks.py --sdk "$ANDROID_HOME" --packages /private/path/release-output
+~~~
+
+两个版本需使用同一发布证书；请在仓库外妥善保存证书和密码，以便后续覆盖升级。
+
+## 运行检查
+
+~~~sh
+./gradlew assembleStandardDebugAndroidTest
+~~~
+
+RuntimeProbe 在实际安装的 App 内检查图片转换及不完整 CLI 事件拒绝逻辑，再通过 adb reverse 的一次性本地通道接收检查脚本，执行真实 WebView / 原生桥接。运行正式 APK 时，测试 APK 也需使用同一证书签名。测试脚本和服务商密钥不进入 APK、命令参数或公开附件。
+
+公开发布的验证范围与分发说明见 [0.3.3 发布记录](../../docs/发布-0.3.3.md)。
