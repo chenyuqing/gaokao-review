@@ -4,6 +4,20 @@ import WebKit
 @testable import Chemistry
 
 @MainActor final class TutorRuntimeTests: XCTestCase {
+    func testGatewayErrorsExplainCauseAndHideCredentials() {
+        let secret = "private-test-credential"
+        let data = Data("""
+        {"error":{"message":"Unsupported value Bearer other-test-credential private-test-credential sk-example123456","code":"invalid_request","param":"input"}}
+        """.utf8)
+        let message = TutorBridge.serviceError(status: 400, data: data, key: secret)
+        XCTAssertTrue(message.contains("HTTP 400"))
+        XCTAssertTrue(message.contains("invalid_request"))
+        XCTAssertTrue(message.contains("参数：input"))
+        for value in [secret, "other-test-credential", "sk-example123456"] { XCTAssertFalse(message.contains(value)) }
+        XCTAssertEqual(TutorBridge.serviceError(status: 502, data: Data("<html>bad gateway</html>".utf8)), "模型服务 HTTP 502")
+        XCTAssertEqual(TutorBridge.serviceError(status: 500, data: Data(repeating: 32, count: 65_537)), "模型服务 HTTP 500")
+    }
+
     func testBundledVersion() async throws {
         let version = try await EmbeddedCodex.shared.version()
         XCTAssertEqual(version, "codex-cli 0.130.0")

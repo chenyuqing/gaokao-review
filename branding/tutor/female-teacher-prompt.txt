@@ -1,0 +1,10 @@
+Use case: a single small app avatar, 1:1 square.
+Generate ONE original adult female high-school teacher avatar for the persona “麻辣一针见血女教师”. No written text in the image.
+
+REFERENCE: the supplied image is a STYLE AND FRAMING reference only. Match its simple flat cartoon illustration, clean shapes, head-and-shoulders composition, rounded outline and readable proportions. Replace the male scientist with the female teacher described below. Do not draw an elephant, animal, ink-drop mascot or any other character from a default preset.
+
+LOCKED CHARACTER: one adult female teacher, front-facing bust, dark navy shoulder-length bob hair with a tidy side part, large round head, small navy rectangular glasses with visible dark dot eyes, two simple gently angled eyebrows, one small closed confident smile. Ivory collared blouse with a navy cardigan and a small warm coral neck scarf. No lab coat, no stethoscope. No props or hands in the frame. Her expression is composed, sharp and approachable; not angry or mocking.
+
+COMPOSITION: face and hair fill the central 65 percent of the square, complete top of hair and complete shoulders visible, shoulders end near 88 percent height, 8 percent clear margin on every side. Centered on one flat pale peach circle; outside the circle is a pure flat white background. The image must remain recognizable when reduced to 48px. No tiny decorative details, no text, numbers, watermark, logo, frame, badge rim, secondary character or scene.
+
+STYLE: match the supplied avatar's original flat color cartoon vocabulary. Bold softly rounded navy outlines, flat opaque fills, no gradients, no shadows, no texture, no 3D rendering, no photorealism. Natural light warm skin. Palette: navy #24385b, slate navy hair #344863, ivory #fffdf8, warm coral scarf #d76851, pale peach circle #ffe7dc, white #ffffff outside the circle. Scarf is the only vivid accent. Maintain a clear, compact silhouette with distinct hair, face and shoulders.

@@ -12,7 +12,7 @@ import javax.crypto.Cipher;
 import javax.crypto.KeyGenerator;
 import javax.crypto.SecretKey;
 import javax.crypto.spec.GCMParameterSpec;
-import javax.net.ssl.HttpsURLConnection;
+import java.net.HttpURLConnection;
 import java.io.*;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
@@ -32,7 +32,7 @@ final class TutorBridge {
     }
     static final class Job {
         volatile boolean stopped;
-        volatile HttpsURLConnection http;
+        volatile HttpURLConnection http;
         volatile CodexCliClient cli;
         void cancel(){stopped=true;if(http!=null)http.disconnect();if(cli!=null)cli.cancel();}
     }
@@ -89,35 +89,69 @@ final class TutorBridge {
         }
         if("capabilities".equals(op))return new JSONObject().put("cli",CodexCliClient.available(context));
         JSONObject p=m.getJSONObject("profile");
-        String ref=p.getString("keyRef"),base=CodexCliClient.providerBase(p.getString("baseUrl"));
+        String ref=p.getString("keyRef"),base=Endpoint.base(p.getString("baseUrl"));
         if(!ref.matches("[a-f0-9]{32}")||job.stopped)throw new IOException();
         if("saveKey".equals(op)){save(ref,base,m.getString("key"));return new JSONObject();}
         if("deleteKey".equals(op)){if(!secrets.edit().remove(ref).commit())throw new IOException();return new JSONObject();}
-        if(!"request".equals(op))throw new IOException();
-        String token=key(ref,base),protocol=p.getString("protocol");
+        if(!"request".equals(op)&&!"models".equals(op))throw new IOException();
+        String token;
+        if("models".equals(op)&&!m.optString("key").isEmpty())token=m.getString("key");
+        else if(p.optBoolean("noAuth")&&Endpoint.localHost(new URL(base).getHost()))token="";
+        else token=key(ref,base);
+        if("models".equals(op)){
+            HttpURLConnection conn=(HttpURLConnection)new URL(base+"/models").openConnection();job.http=conn;
+            if(job.stopped)throw new InterruptedException();
+            conn.setInstanceFollowRedirects(false);conn.setConnectTimeout(12000);conn.setReadTimeout(20000);
+            conn.setRequestMethod("GET");conn.setRequestProperty("Accept","application/json");
+            if(!token.isEmpty())conn.setRequestProperty("Authorization","Bearer "+token);
+            int code=conn.getResponseCode();if(code<200||code>=300)throw new IOException(serviceError(conn,code,token));
+            return new JSONObject().put("raw",read(conn,job));
+        }
+        String protocol=p.getString("protocol");
         JSONObject body=m.getJSONObject("body");
         if("codex_cli".equals(protocol)){
+            if(!base.startsWith("https://")||token.isEmpty())throw new IOException("Codex CLI 需要 HTTPS 和密钥；本地无密钥网关请选择 Chat Completions 或 Responses");
             job.cli=new CodexCliClient(context,base,token,p.getString("model"),p.optString("effort"));
             if(job.stopped)throw new InterruptedException();
             JSONObject result=job.cli.chat(body.getJSONArray("messages"),body.getJSONArray("tools"));
             return new JSONObject().put("raw",result.toString()).put("format","cli");
         }
         if(!"responses".equals(protocol)&&!"chat_completions".equals(protocol))throw new IOException();
-        HttpsURLConnection conn=(HttpsURLConnection)new URL(base+("responses".equals(protocol)?"/responses":"/chat/completions")).openConnection();
+        HttpURLConnection conn=(HttpURLConnection)new URL(base+("responses".equals(protocol)?"/responses":"/chat/completions")).openConnection();
         job.http=conn;
         if(job.stopped)throw new InterruptedException();
         conn.setInstanceFollowRedirects(false);conn.setConnectTimeout(20000);conn.setReadTimeout(120000);
         conn.setDoOutput(true);conn.setRequestMethod("POST");
-        conn.setRequestProperty("Authorization","Bearer "+token);conn.setRequestProperty("Content-Type","application/json");
+        if(!token.isEmpty())conn.setRequestProperty("Authorization","Bearer "+token);conn.setRequestProperty("Content-Type","application/json");
         conn.setRequestProperty("Accept","text/event-stream, application/json");
         try(OutputStream out=conn.getOutputStream()){out.write(body.toString().getBytes(StandardCharsets.UTF_8));}
-        int code=conn.getResponseCode();if(code<200||code>=300)throw new IOException("模型服务 HTTP "+code);
+        int code=conn.getResponseCode();if(code<200||code>=300)throw new IOException(serviceError(conn,code,token));
+        return new JSONObject().put("raw",read(conn,job)).put("format",String.valueOf(conn.getContentType()).contains("text/event-stream")?"sse":"json");
+    }
+    private static String serviceError(HttpURLConnection conn,int code,String token) {
+        String prefix="模型服务 HTTP "+code;
+        try(InputStream in=conn.getErrorStream()) {
+            if(in==null)return prefix;
+            ByteArrayOutputStream out=new ByteArrayOutputStream();byte[] bytes=new byte[4096];int n;
+            while((n=in.read(bytes))!=-1){if(out.size()+n>65536)return prefix;out.write(bytes,0,n);}
+            JSONObject root=new JSONObject(out.toString("UTF-8")),error=root.optJSONObject("error");if(error==null)error=root;
+            String detail=error.optString("message",root.optString("message",root.optString("detail","")));
+            String errorCode=error.optString("code",""),param=error.optString("param","");
+            if(!errorCode.isEmpty()&&!detail.contains(errorCode))detail+=" ["+errorCode+"]";
+            if(!param.isEmpty()&&!detail.contains(param))detail+="（参数："+param+"）";
+            if(!token.isEmpty())detail=detail.replace(token,"[密钥已隐藏]");
+            detail=detail.replaceAll("(?i)Bearer\\s+[^\\s\"'<>]+","Bearer [密钥已隐藏]")
+                .replaceAll("\\bsk-[A-Za-z0-9_-]{8,}","[密钥已隐藏]").replaceAll("[\\s\\p{Cc}]+"," ").trim();
+            return detail.isEmpty()?prefix:prefix+"："+detail.substring(0,Math.min(700,detail.length()));
+        }catch(Exception ignored){return prefix;}
+    }
+    private static String read(HttpURLConnection conn,Job job)throws IOException {
         ByteArrayOutputStream out=new ByteArrayOutputStream();
         try(InputStream in=conn.getInputStream()){
             byte[] bytes=new byte[8192];int n;
             while((n=in.read(bytes))!=-1){if(job.stopped||out.size()+n>4194304)throw new IOException();out.write(bytes,0,n);}
         }
-        return new JSONObject().put("raw",out.toString("UTF-8")).put("format",String.valueOf(conn.getContentType()).contains("text/event-stream")?"sse":"json");
+        return out.toString("UTF-8");
     }
     private void reply(String id,JSONObject result,String error){
         try{

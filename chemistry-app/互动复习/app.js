@@ -37,7 +37,7 @@ function show(screen,markup){
 }
 function mast(k,title,stamp){return '<header class="mast"><div><div class="eyebrow">'+k+'</div><h1>'+title+'</h1></div><div class="stamp" aria-hidden="true"><small>'+stamp[0]+'</small>'+stamp[1]+'</div></header>'}
 function studyIcon(key) {
-  if(key==="tutor")return '<img class="tutor-tab-avatar" src="scientist.png" alt="">';
+  if(key==="tutor")return '<img class="tutor-tab-avatar" src="'+Tutor.avatar()+'" alt="">';
   return '<span aria-hidden="true" class="study-icon icon-'+key+'"></span>';
 }
 function studyShortcuts() {

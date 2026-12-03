@@ -58,7 +58,7 @@ const TutorModel = (() => {
     throw Error('连接在回答完成前中断，请重试');
   }
   async function run(profile,messages,context,cache,signal) {
-    const system=instruction+' 每条用户消息附带的题目资料属于该次提问的上下文，包含应用题干、参考解析和已核对的课件来源。学生说“这题”时指本条消息附带的题目，不要混用之前题目；可以引用所附课件来源。先结合具体题干回应，不要要求学生重复提供已经附带的内容。'+(context?'\n本轮正在复习的内容：\n'+context:'');
+    const system=instruction+TutorPersonas.instruction(profile.persona)+' 每条用户消息附带的题目资料属于该次提问的上下文，包含应用题干、参考解析和已核对的课件来源。学生说“这题”时指本条消息附带的题目，不要混用之前题目；可以引用所附课件来源。先结合具体题干回应，不要要求学生重复提供已经附带的内容。'+(context?'\n本轮正在复习的内容：\n'+context:'');
     const turns=messages.map(message=>({role:message.role,content:message.content+
       (message.role==='user'&&message.context?'\n\n【本次提问附带的页面资料】\n'+message.context+'\n【页面资料结束】':'')}));
     const chat=[{role:'system',content:system},...turns],input=[...turns];

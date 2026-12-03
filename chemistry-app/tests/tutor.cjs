@@ -7,7 +7,7 @@ const vm = require('node:vm');
 
 function tutor(request) {
   const ctx = vm.createContext({TutorTransport: {request}});
-  for (const file of ['cards', 'courseware', 'tutor-model']) {
+  for (const file of ['cards', 'courseware', 'tutor-personas', 'tutor-model']) {
     const source = fs.readFileSync(path.join(__dirname, '../互动复习', file + '.js'), 'utf8');
     vm.runInContext(source, ctx);
   }
@@ -19,6 +19,55 @@ const call = {id:'call1', type:'function', function:{name:'read_card', arguments
 const cliReply = (content, calls = []) => ({format:'cli', raw:JSON.stringify({content, tool_calls:calls})});
 const ask = (model, cache, signal = new AbortController().signal) =>
   model.run(profile, [{role:'user',content:'引用课件'}], '', cache, signal);
+
+test('人格选择持久保存，异常值回退且两个头像均已随包提供', () => {
+  const store = new Map(), ctx = vm.createContext({localStorage:{getItem:k=>store.get(k),setItem:(k,v)=>store.set(k,v)}});
+  const file = path.join(__dirname, '../互动复习/tutor-personas.js');
+  const load = () => vm.runInContext(fs.readFileSync(file, 'utf8') + ';TutorPersonas', vm.createContext({localStorage:ctx.localStorage}));
+  const personas = load();
+  assert.equal(personas.load('chem'), 'gentle');
+  personas.save('chem', 'spicy');
+  assert.equal(load().load('chem'), 'spicy');
+  store.set('chem', '<script>invalid</script>');
+  assert.equal(load().load('chem'), 'gentle');
+  assert.notEqual(personas.avatar('spicy', 'chemistry'), personas.avatar('gentle', 'chemistry'));
+  for (const id of ['spicy', 'gentle']) assert.ok(fs.existsSync(path.join(__dirname, '../互动复习', personas.avatar(id, 'chemistry'))));
+});
+
+for (const protocol of ['responses', 'chat_completions', 'codex_cli']) {
+  test(protocol + ' 每次提问只发送当前选择的人格，并保留题目上下文', async () => {
+    for (const persona of ['spicy', 'gentle']) {
+      const model = tutor(async (p, body) => {
+        const system = body.instructions || body.messages[0].content;
+        assert.match(system, /化学助教/);
+        assert.match(system, persona === 'spicy' ? /麻辣一针见血女教师/ : /温雅耐心男助教/);
+        assert.doesNotMatch(system, persona === 'spicy' ? /温雅耐心男助教/ : /麻辣一针见血女教师/);
+        const turns = body.input || body.messages.slice(1);
+        assert.match(turns[0].content, /本题已知条件/);
+        assert.deepEqual(Object.keys(turns[1]).sort(), ['content', 'role']);
+        if (protocol === 'responses') return {format:'json',raw:JSON.stringify({status:'completed',output:[{type:'message',content:[{type:'output_text',text:'回答'}]}]})};
+        if (protocol === 'chat_completions') return {format:'json',raw:JSON.stringify({choices:[{finish_reason:'stop',message:{content:'回答'}}]})};
+        return cliReply('回答');
+      });
+      const turns = [{role:'user',content:'为什么？',context:'本题已知条件'},{role:'assistant',content:'历史回答',persona:'spicy'}];
+      assert.equal(await model.run({...profile,protocol,persona},turns,'',new Map(),new AbortController().signal), '回答');
+    }
+  });
+}
+
+test('知识卡工具追问沿用本次人格与来源', async () => {
+  const bodies = [];
+  const model = tutor(async (p, body) => {
+    bodies.push(JSON.parse(JSON.stringify(body)));
+    return bodies.length === 1 ? cliReply('', [call]) : cliReply('回答');
+  });
+  await model.run({...profile,persona:'spicy'},[{role:'user',content:'查氧化物分类'}],'',new Map(),new AbortController().signal);
+  assert.equal(bodies.length, 2);
+  assert.equal(bodies[0].messages[0].content, bodies[1].messages[0].content);
+  assert.match(bodies[1].messages[0].content, /麻辣一针见血女教师/);
+  assert.equal(bodies[1].messages.at(-1).role, 'tool');
+  assert.equal(JSON.parse(bodies[1].messages.at(-1).content).ppt[0].pages, '12–14');
+});
 
 test('未完成的事件流不能触发知识卡工具', async () => {
   const fragment = {choices:[{index:0, delta:{tool_calls:[{...call,index:0}]}, finish_reason:'tool_calls'}]};

@@ -253,7 +253,13 @@ struct RelayStreamMonitor {
         guard let http = response as? HTTPURLResponse else { throw RelayIssue(message: "模型接口响应无效") }
         lastStatus = http.statusCode
         guard http.statusCode == 200 else {
-            lastFailure = Self.statusMessage(http.statusCode)
+            var errorData = Data()
+            for try await byte in bytes {
+                guard errorData.count < 65_536 else { errorData.removeAll(); break }
+                errorData.append(byte)
+            }
+            let detail = TutorBridge.serviceError(status: http.statusCode, data: errorData, key: key)
+            lastFailure = detail == "模型服务 HTTP \(http.statusCode)" ? Self.statusMessage(http.statusCode) : detail
             let body = Data("{\"error\":{\"message\":\"Provider returned HTTP \(http.statusCode)\"}}".utf8)
             try await send(Data("HTTP/1.1 \(http.statusCode) Error\r\nContent-Type: application/json\r\nContent-Length: \(body.count)\r\nConnection: close\r\n\r\n".utf8) + body, on: connection)
             return

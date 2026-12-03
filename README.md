@@ -13,13 +13,17 @@
 
 题库、模型、实验和课件原页随应用打包。广东真题分类训练、方程式和装置图库的外部链接在联网时使用。课件引用《课堂新坐标》2027 化学；原始 PowerPoint 文件由使用者自行提供。
 
-## 化学助教（1.3）
+## 化学助教（1.4）
 
-在底部点「助教 → 模型设置」，新建模型组，填写服务商提供的 HTTPS Base URL、模型 ID 和密钥。只允许 Codex CLI 访问的模型请选择「Codex CLI」。配置支持切换，直接接口可选 Responses 或 Chat Completions。iOS 使用 Keychain，Android 使用 Keystore 加密保存密钥，网页密钥在关闭页面后失效。
+手机桌面名称为「高考化学」，当前版本 **1.4（构建 9）**。在「助教 → 模型设置」选择麻辣一针见血女教师或温雅耐心男助教，选择自动保存，顶部和底部菜单头像即时同步；每次回答固定使用发送时的人格。女教师头像采用新的红框眼镜形象。
+
+在底部点「助教 → 模型设置」，新建模型组，填写服务商提供的 Base URL 和密钥，获取模型列表后选择模型，也可以手动输入模型 ID。公网接口使用 HTTPS；本机和局域网网关支持 HTTP 及无密钥模式。只允许 Codex CLI 访问的模型请选择「Codex CLI」。配置支持切换，直接接口可选 Responses 或 Chat Completions。iOS 使用 Keychain，Android 使用 Keystore 加密保存密钥，网页密钥在关闭页面后失效。
 
 从知识卡、分子或实验页面点「助教」会带入当前学习内容。助教可以查阅知识卡，并根据卡片记录引用课件标题和页码。点击「停止回答」可取消当次请求，点击重试会复用本题已查到的知识卡。CLI 模式在手机上启动随包提供的官方程序，iOS 通过应用内 iSH 解释器运行 ARM64 Linux 版。
 
 在题目页点右下角「?」，会带入该题的完整题干、参考解析、考点讲评和课件页码，并预填本题的讲解问题。助教页可以展开检查上下文；每条提问单独附带当时的题目，切换题目后不会覆盖旧提问的资料。等待回答时，顶部原有的助教头像显示思考动效，完成、停止或出错后恢复静止。
+
+模型请求失败会显示服务端提供的原因、错误码或参数名，密钥会隐藏。获取模型列表不会把已选 Codex CLI 自动改成直接协议。手机连接电脑网关时填写电脑的局域网地址，并允许本地网络访问。
 
 在复习首页点标题下方的「版本」可查看版本号、构建号和运行平台；手机端直接读取当前安装包的信息。
 
@@ -43,8 +47,8 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory chemistry-app/互动复
 
 Android 提供两种安装包，均保留离线复习、题目上下文、公式排版与助教直接接口：
 
-- `gaokao-chemistry-1.3-standard.apk`：普通版，不含 Codex CLI，使用 Responses / Chat Completions；适合多数用户。
-- `gaokao-chemistry-1.3-codex.apk`：完整版，包含 ARM64 和 x86_64 的 Codex CLI，适合需要 CLI 协议的服务商。
+- `gaokao-chemistry-1.4-standard.apk`：普通版，不含 Codex CLI，使用 Responses / Chat Completions；适合多数用户。
+- `gaokao-chemistry-1.4-codex.apk`：完整版，包含 ARM64 和 x86_64 的 Codex CLI，适合需要 CLI 协议的服务商。
 
 两种包使用相同应用标识与签名，可覆盖切换并保留原应用数据，不能同时安装为两个应用。切换到普通版后，已有 CLI 模型配置需要改用直接接口或切回完整版。
 
@@ -76,6 +80,6 @@ python3 chemistry-app/tests/review.py
 
 ## 应用图标
 
-化学 1.3 使用抱烧瓶的西瓜图标，数学预留抱三角尺的同系列图标，分别带「高考化学」「高考数学」文字。[化学 1024px 图标](chemistry-app/assets/icons/gaokao-chemistry-1024.png) · [数学 1024px 图标](math-app/assets/icons/gaokao-math-1024.png)
+化学 1.4 使用抱烧瓶的西瓜图标，数学预留抱三角尺的同系列图标，分别带「高考化学」「高考数学」文字。[化学 1024px 图标](chemistry-app/assets/icons/gaokao-chemistry-1024.png) · [数学 1024px 图标](math-app/assets/icons/gaokao-math-1024.png)
 
 原参考图、角色说明和 Illo 提示词保存在 `branding/watermelon/`。安装 Pillow 后运行 `python3 branding/watermelon/export_icons.py`，可从已生成原图重建 1024px 图标与化学应用的 iOS / Android 图标资源；该命令不调用绘图接口。

@@ -1,5 +1,7 @@
 const Tutor = (() => {
   const storage='chem.tutor.profiles.v1';
+  const personaStorage='chem.tutor.persona.v1';
+  let persona=TutorPersonas.load(personaStorage);
   function load(){
     try { const config=JSON.parse(localStorage.getItem(storage)); if(Array.isArray(config?.profiles))return config }catch{}
     return {profiles:[],active:null};
@@ -8,7 +10,8 @@ const Tutor = (() => {
   let cli=false;
   const current=()=>config.profiles.find(p=>p.id===config.active);
   function save(next){localStorage.setItem(storage,JSON.stringify(next));config=next}
-  const avatar='<img class="scientist" src="scientist.png" alt="">';
+  const visiblePersona=()=>active&&failed?failed.persona:persona;
+  const avatar=()=>TutorPersonas.avatar(visiblePersona(),'chemistry');
   function visibleContext(screen,title){
     const copy=page.cloneNode(true);
     copy.querySelectorAll('button,canvas,svg,form,input,select,textarea,.tutor-help').forEach(node=>node.remove());
@@ -73,8 +76,8 @@ const Tutor = (() => {
     }
     settings=false;draw();
   }
-  function head(){return '<header class="tutor-head"><span class="tutor-avatar'+(active?' is-thinking':'')+'" aria-hidden="true">'+avatar+
-    (active?'<span class="thinking-dots"><i></i><i></i><i></i></span>':'')+'</span><div><h1>化学助教</h1><p role="status">'+esc(active?'助教正在思考…':current()?.name||'连接你的模型')+'</p></div><button data-tutor="settings">模型设置</button></header>'}
+  function head(){return '<header class="tutor-head"><span class="tutor-avatar'+(active?' is-thinking':'')+'" aria-hidden="true"><img class="scientist" src="'+avatar()+'" alt="">'+
+    (active?'<span class="thinking-dots"><i></i><i></i><i></i></span>':'')+'</span><div><h1>化学助教</h1><p class="tutor-persona-name">'+TutorPersonas.get(visiblePersona()).name+'</p><p role="status">'+esc(active?'助教正在思考…':current()?.name||'连接你的模型')+'</p></div><button data-tutor="settings">模型设置</button></header>'}
   function contextPanel(){
     if(!contextInfo)return '';
     return '<section class="tutor-context" aria-label="本次提问的上下文">'+
@@ -85,7 +88,7 @@ const Tutor = (() => {
   }
   function draw(){
     if(settings)return edit();
-    const rows=chat.map(m=>'<article class="bubble '+m.role+'"><small>'+(m.role==='user'?'我':'助教')+'</small>'+
+    const rows=chat.map(m=>'<article class="bubble '+m.role+'"><small>'+(m.role==='user'?'我':TutorPersonas.get(m.persona).name)+'</small>'+
       (m.context?'<details class="tutor-message-context"><summary>附带题目：'+esc(m.contextTitle)+'</summary><div class="tutor-context-detail">'+esc(m.context)+'</div></details>':'')+
       '<div class="bubble-content">'+TutorRender.render(m.content)+'</div></article>').join('');
     show('tutor',head()+contextPanel()+
@@ -101,14 +104,14 @@ const Tutor = (() => {
     const p=config.profiles.find(x=>x.id===id);
     const opt=(value,label,selected,disabled=false)=>'<option value="'+esc(value)+'" '+(selected?'selected ':'')+(disabled?'disabled':'')+'>'+esc(label)+'</option>';
     const profileSelect=config.profiles.map(v=>opt(v.id,v.name,v.id===id)).join('')+opt('','新建配置',!p);
-    show('tutor','<button class="back activity-back" data-tutor="chat">‹ 返回对话</button><h1>模型设置</h1><form id="tutor-settings">'+
+    show('tutor','<button class="back activity-back" data-tutor="chat">‹ 返回对话</button><h1>模型设置</h1>'+TutorPersonas.picker(persona,Boolean(active))+'<form id="tutor-settings">'+
       '<label>模型组<select id="tutor-pick">'+profileSelect+'</select></label>'+
       '<label>配置名称<input name="name" required maxlength="60" value="'+esc(p?.name||'')+'" placeholder="我的化学助教"></label>'+
       '<label>协议<select name="protocol">'+[['responses','Responses'],['chat_completions','Chat Completions'],['codex_cli',cli?'Codex CLI':'Codex CLI（需含 CLI 的手机安装包）']].map(([v,n])=>opt(v,n,v===(p?.protocol||'responses'),v==='codex_cli'&&!cli)).join('')+'</select></label>'+
       '<label>Base URL<input type="url" name="baseUrl" required value="'+esc(p?.baseUrl||'https://api.openai.com/v1')+'"></label>'+
-      '<label>模型 ID<input name="model" required maxlength="160" value="'+esc(p?.model||'')+'" placeholder="服务商提供的模型名称"></label>'+
+      TutorSettings.fields(p)+
       '<label>推理强度<select name="effort">'+['','low','medium','high','xhigh'].map(v=>opt(v,v||'服务商默认',v===(p?.effort||''))).join('')+'</select></label>'+
-      '<label>API 密钥<input type="password" name="key" autocomplete="new-password" placeholder="'+(p?'留空沿用已保存的密钥':'输入服务商密钥')+'"></label>'+
+      '<label>API 密钥<input type="password" name="key" autocomplete="new-password" placeholder="'+(p?'留空沿用已保存的密钥':'服务商密钥；无密钥本地网关可留空')+'"></label>'+
       '<p class="fine">'+(TutorTransport.native?'密钥保存在本机安全存储中。':'网页版密钥仅在本次打开期间有效，服务商需允许跨域请求。')+'</p>'+
       '<p role="status"></p><button class="primary">保存并使用</button>'+(p?'<button class="secondary" type="button" data-tutor="delete">删除这组配置</button>':'')+'</form>');
   }
@@ -121,9 +124,9 @@ const Tutor = (() => {
     const old=config.profiles.find(p=>p.id===form.querySelector('#tutor-pick').value);
     const fields=new FormData(form),get=k=>String(fields.get(k)||'').trim(),key=get('key');
     const baseUrl=TutorTransport.baseUrl(get('baseUrl'));
-    if(!get('model')||!get('name'))throw Error('请填写名称和模型 ID');
-    if(!key&&(!old||old.baseUrl!==baseUrl))throw Error('请为这个地址输入密钥');
-    const p={id:old?.id||TutorTransport.uid(),keyRef:key?TutorTransport.uid():old.keyRef,baseUrl,name:get('name'),model:get('model'),protocol:get('protocol'),effort:get('effort')};
+    const model=get('manualModel')||get('model');if(!model||!get('name'))throw Error('请填写名称并获取、选择模型');
+    const keepKey=!key&&old?.baseUrl===baseUrl&&!old.noAuth,noAuth=!key&&!keepKey&&TutorTransport.localBase(baseUrl);if(!key&&!keepKey&&!noAuth)throw Error('请为这个地址输入密钥');
+    const p={id:old?.id||TutorTransport.uid(),keyRef:keepKey?old.keyRef:TutorTransport.uid(),noAuth,baseUrl,name:get('name'),model,protocol:get('protocol'),effort:get('effort')};
     if(p.protocol==='codex_cli'&&!cli)throw Error('此安装包没有可用的 CLI');
     if(key)await TutorTransport.saveKey(p,key);
     try{save({profiles:[...config.profiles.filter(x=>x.id!==p.id),p],active:p.id})}
@@ -139,16 +142,17 @@ const Tutor = (() => {
       const question=draft.trim();if(!question)return;
       if(failed)failed=null;
       chat.push({role:'user',content:question,context,contextTitle:contextInfo?.title||''});draft='';
-      failed={messages:chat.slice(-30),context,cache:new Map()};
+      failed={messages:chat.slice(-30),context,cache:new Map(),persona};
     }
     const turn=failed;if(!turn)return;
     const controller=new AbortController();active=controller;status='助教正在思考…';draw();
     try{
-      const answer=await TutorModel.run(profile,turn.messages,turn.context,turn.cache,controller.signal);
-      chat.push({role:'assistant',content:answer});failed=null;status='';
+      const answer=await TutorModel.run({...profile,persona:turn.persona},turn.messages,turn.context,turn.cache,controller.signal);
+      chat.push({role:'assistant',content:answer,persona:turn.persona});failed=null;status='';
     }catch(e){status=controller.signal.aborted?'已停止回答。':e.message||'请求失败，请检查模型设置。'}
     finally{active=null;if(section==='tutor'&&!settings){draw();page.querySelector('.bubble:last-child')?.scrollIntoView({block:'nearest'})}}
   }
+  TutorSettings.bind(document,()=>config.profiles);
   document.addEventListener('input',e=>{if(e.target.id==='tutor-question')draft=e.target.value});
   document.addEventListener('change',e=>{if(e.target.id==='tutor-pick')edit(e.target.value)});
   document.addEventListener('submit',async e=>{
@@ -159,7 +163,16 @@ const Tutor = (() => {
     try{await submitConfig(form)}catch(error){form.querySelector('[role=status]').textContent=error.message}finally{button.disabled=false}
   });
   document.addEventListener('click',async e=>{
-    const action=e.target.closest('[data-tutor]')?.dataset.tutor;
+    const target=e.target.closest('[data-tutor]'),action=target?.dataset.tutor;
+    if(action==='persona'){
+      if(active)return;
+      try{
+        persona=TutorPersonas.save(personaStorage,target.dataset.persona);
+        page.querySelector('.tutor-personas').outerHTML=TutorPersonas.picker(persona,false);
+        const tabAvatar=document.querySelector('.tutor-tab-avatar');if(tabAvatar)tabAvatar.src=avatar();
+      }catch(_){page.querySelector('.tutor-personas-note').textContent='无法保存人格选择，请检查设备存储后重试。'}
+      return;
+    }
     if(action==='settings')return settingsPage();
     if(action==='chat'){settings=false;draw()}
     if(action==='back'&&back)return back();
@@ -175,5 +188,5 @@ const Tutor = (() => {
       }catch(err){page.querySelector('#tutor-settings [role=status]').textContent=err.message}
     }
   });
-  return {open,settingsBack(){if(!settings)return false;settings=false;draw();return true}};
+  return {open,avatar,settingsBack(){if(!settings)return false;settings=false;draw();return true}};
 })();
