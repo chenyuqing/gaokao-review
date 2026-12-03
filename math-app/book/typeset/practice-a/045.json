@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 45,
+  "kind": "transcription",
+  "markdown": "# 第7讲 正弦定理和余弦定理\n\n## A 基础达标\n\n1. 在$\\triangle ABC$中，内角$A,B,C$所对的边分别为$a,b,c$，若$a=6,c=4,\\sin\\frac{B}{2}=\\frac{\\sqrt{3}}{3}$，则$b=$（ ）\n\nA. 9\nB. 36\nC. $6\\sqrt{2}$\nD. 6\n\n2. 在$\\triangle ABC$中，$a,b,c$分别为内角$A,B,C$所对的边，已知$b=40,c=20,C=60^\\circ$，则此三角形的解的情况是（ ）\n\nA. 有一解\nB. 有两解\nC. 无解\nD. 有解但解的个数不确定\n\n3. (2026·南昌模拟)在$\\triangle ABC$中，内角$A,B,C$的对边分别是$a,b,c$，若$b=3,2a\\cos C+2c\\cos A=3a$，则$a=$（ ）\n\nA. 2\nB. 3\nC. $\\frac{4}{3}$\nD. $\\frac{9}{2}$\n\n4. 在$\\triangle ABC$中，内角$A,B,C$的对边分别为$a,b,c$，若$a-c\\cos B=b-c\\cos A$，则$\\triangle ABC$是（ ）\n\nA. 等腰三角形\nB. 直角三角形\nC. 等腰直角三角形\nD. 等腰三角形或直角三角形\n\n5. (2026·福建联考)已知$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c$，面积为$S$。若$a=1,C=\\frac{\\pi}{4}$且$4S=a\\cos B+b\\cos A$，则$B=$（ ）\n\nA. $\\frac{\\pi}{6}$\nB. $\\frac{\\pi}{3}$\nC. $\\frac{5\\pi}{12}$\nD. $\\frac{7\\pi}{12}$\n\n6. (多选)在$\\triangle ABC$中，下列说法中正确的是（ ）\n\nA. $A>B$是$\\sin A>\\sin B$的充要条件\nB. 若$a\\cos B=b\\cos A$，则$\\triangle ABC$是等腰三角形\nC. 若$B=60^\\circ,b^2=ac$，则$\\triangle ABC$是等边三角形\nD. 若$b=a\\cos C+c\\sin A$，则$A=60^\\circ$\n\n7. 已知在$\\triangle ABC$中，$\\sin A:\\sin B:\\sin C=3:2:4$，则$\\cos B=$________.\n\n8. (2026·佛山模拟)已知$\\triangle ABC$的面积为$\\sqrt{3}$，$A=\\frac{2\\pi}{3},\\overrightarrow{BA}\\cdot\\overrightarrow{BC}=6$，则$AC=$________.\n\n9. (13分)(2026·贵阳摸底考)已知$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c$，且$\\sqrt{3}b+c\\sin A-\\sqrt{3}c\\cos A=0$.\n\n(1)求角$C$的大小；(6分)\n\n(2)若$c=7$，且$a+b=8$，求$\\triangle ABC$的面积。(7分)\n\n## B 综合运用\n\n10. 在$\\triangle ABC$中，内角$A,B,C$的对边分别为$a,b,c$。已知$c+c\\cos A=\\sqrt{3}a\\sin C,a=3,b+c=3\\sqrt{2}$，则$\\triangle ABC$的面积为（ ）\n\nA. $\\frac{3\\sqrt{2}}{4}$\nB. $\\frac{3\\sqrt{3}}{4}$\nC. $\\frac{4\\sqrt{2}}{3}$\nD. $\\frac{4\\sqrt{3}}{3}$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/045.webp",
+    "sha256": "c0408c4278f40fdc6c1d1c184acc51a2b9113e56c20146d8345d6fe0a3d6bae9"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 14450,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 15801
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

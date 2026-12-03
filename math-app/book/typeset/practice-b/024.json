@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 24,
+  "kind": "transcription",
+  "markdown": "13.(本小题满分15分)(2026·河南期中)2025年被称为“智能体元年”，基于AI大模型的智能体技术迎来规模化应用与产业变革.某科技AI研发中心正在研发名为“天穹”的新一代大模型，在模型训练阶段，研发团队发现，模型的综合性能评分 $P(t)$(满分100分)和有效训练时长 $t$(单位:百GPU小时)的关系分为两个阶段.通过对几轮训练数据的拟合分析，得到如下函数关系：\n$$\nP(t)=\\begin{cases}\n-0.4t^2+at+40,&0\\le t\\le 10,\\\\\n-\\frac{720}{t}-1.8t+b,&10<t\\le 60.\n\\end{cases}\n$$\n已知综合性能评分 $P(5)=70$，且在 $t=10$ 处函数 $P(t)$ 的图象是连续不断的.\n(1)求函数 $P(t)$ 的解析式；(7分)\n\n(2)已知大模型的标准化训练效率定义为\n$$\nE(t)=\\frac{P(t)-50}{t},\\ t>0,\n$$\n求训练时长取何值时，“天穹”模型的标准化训练效率最高？(8分)\n\n14.(本小题满分15分)已知函数 $f(x)=\\log_a\\left(\\frac{1}{x}+t\\right)$ $(t\\in\\mathbf{R})$.\n(1)当 $t=0$ 时，解方程 $f(3x)f\\left(\\frac{x}{3}\\right)=3$；(5分)\n(2)若对 $\\forall a\\in\\left[\\frac{1}{3},\\frac{1}{2}\\right]$，函数 $f(x)$ 在区间 $[a,a+1]$ 上总有意义，且最大值与最小值的差不小于2，求实数 $t$ 的取值范围.(10分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/024.webp",
+    "sha256": "2f631ed3e79f72a6fccd49dad2e83f230be3b1bdc181b55f144c3eba2d9d16ba"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 4858,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 6209
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

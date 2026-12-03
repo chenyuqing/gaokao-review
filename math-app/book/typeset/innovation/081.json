@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 81,
+  "kind": "transcription",
+  "markdown": "**1. 象限角**\n\n| 常用结论 | 象限角的集合 |\n| --- | --- |\n| 第一象限角 | $\\{\\alpha \\mid 2k\\pi < \\alpha < 2k\\pi+\\frac{\\pi}{2},k\\in \\mathbf{Z}\\}$ |\n| 第二象限角 | $\\{\\alpha \\mid 2k\\pi+\\frac{\\pi}{2}<\\alpha<2k\\pi+\\pi,k\\in \\mathbf{Z}\\}$ |\n| 第三象限角【待核对】 | $\\{\\alpha \\mid 2k\\pi+\\pi<\\alpha<2k\\pi+\\frac{3\\pi}{2},k\\in \\mathbf{Z}\\}$ |\n| 第四象限角 | $\\{\\alpha \\mid 2k\\pi+\\frac{3\\pi}{2}<\\alpha<2k\\pi+2\\pi,k\\in \\mathbf{Z}\\}$ |\n\n**2. 轴线角**\n\n| 轴线角的集合 |\n| --- |\n| 终边落在$x$轴上的角：$\\{\\alpha \\mid \\alpha=k\\pi,k\\in \\mathbf{Z}\\}$ |\n| 终边落在$y$轴上的角：$\\{\\alpha \\mid \\alpha=\\frac{\\pi}{2}+k\\pi,k\\in \\mathbf{Z}\\}$ |\n| 终边落在坐标轴上的角：$\\{\\alpha \\mid \\alpha=\\frac{k\\pi}{2},k\\in \\mathbf{Z}\\}$ |\n\n**探究 $\\Rightarrow$ 核心题型**\n\n**题型一 任意角与终边相同的角**\n\n1. $-1650^\\circ$角的终边在 (    )\nA. 第一象限　　　　B. 第二象限  \nC. 第三象限　　　　D. 第四象限\n\n2. (多选)下列说法错误的是 (    )\nA. 钝角是第二象限角  \nB. 第二象限角比第一象限角大  \nC. 大于$90^\\circ$的角是钝角  \nD. $-165^\\circ$角是第二象限角\n\n3. 已知角$\\alpha,\\beta$都是锐角，且角$\\alpha+\\beta$的终边与$-280^\\circ$角的终边相同，角$\\alpha-\\beta$的终边与$670^\\circ$角的终边相同，则$\\alpha=\\underline{\\qquad},\\beta=\\underline{\\qquad}$.\n\n4. 已知角$\\alpha$的终边在如图所示的阴影区域内，则角$\\frac{\\alpha}{2}$的集合是$\\underline{\\qquad}$.\n\n![平面直角坐标系中阴影区域，标有 $x$、$y$、$O$、$75^\\circ$、$30^\\circ$。](figure:fig1)\n\n**【素养小结】** 象限角的判断方法  \n(1)图象法：在平面直角坐标系中作出已知角并根据象限角的定义直接判断已知角是第几象限角.  \n(2)转化法：将已知角化为$\\alpha+k\\cdot360^\\circ(k\\in \\mathbf{Z},0^\\circ\\leq\\alpha<360^\\circ)$的形式，即找出与已知角终边相同的角$\\alpha$，由角$\\alpha$为第几象限角判断已知角为第几象限角.\n\n**题型二 弧度制及其应用**\n\n[例1] 如图，在扇形$OCD$中有一个小扇形$OAB$，已知$\\angle AOB=150^\\circ$，$AD=2$，$\\overset{\\frown}{CD}=\\frac{5\\pi}{2}$.  \n![扇形 $OCD$ 内含小扇形 $OAB$，标有 $M,N,D,C,A,O,B$。](figure:fig2)  \n(1)求$\\overset{\\frown}{AB}$的长；  \n(2)若$\\angle CON=\\angle DOM=15^\\circ$，求$\\triangle OMN$和扇形$OMN$的面积之比.\n\n**【素养小结】** 扇形的弧长、面积问题的解题策略  \n(1)明确弧度制下弧长公式$l=\\alpha r$，扇形的面积公式$S=\\frac{1}{2}lr=\\frac{1}{2}\\alpha r^2$(其中$l$是扇形的弧长，$\\alpha$是扇形的圆心角，$r$是扇形的半径).  \n(2)求扇形面积的关键是已知扇形的圆心角、半径、弧长三个量中的任意两个量.\n\n注意 运用弧度制下有关弧长、扇形面积公式的前提是角的度量单位为弧度.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        337,
+        576,
+        476,
+        663
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/081-fig1.svg",
+      "kind": "source-trace",
+      "width": 240,
+      "height": 214,
+      "sourceDetail": "book/typeset/innovation/figures/081-fig1.webp",
+      "cropPixels": [
+        586,
+        1414,
+        826,
+        1628
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "dddb2cf2898f160ec6a4f00b7ad3b6fc9cd27a1ef585ccac711d6ca228048ca3",
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-1.png",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": true,
+      "traceGrayVersion": 2,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-gray-final.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        299,
+        869,
+        478,
+        943
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/081-fig2.svg",
+      "kind": "source-trace",
+      "width": 312,
+      "height": 181,
+      "sourceDetail": "book/typeset/innovation/figures/081-fig2.webp",
+      "cropPixels": [
+        519,
+        2134,
+        831,
+        2315
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "10d9a88732ad2c5ede8fc48fb7ad1b3b3e535f442d7c5c58c201b1c060a1a7ee",
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-1.png",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-1.png"
+    }
+  ],
+  "uncertain": [
+    "左栏“1. 象限角”表格第三行标签扫描较模糊，正文标为“第三象限角【待核对】”。"
+  ],
+  "source": {
+    "asset": "book/innovation/pages/081.webp",
+    "sha256": "3d3bec5f19a0a6a1240523f99980c7100c1366606dd99e3fdd43c996efa3ed61"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 13244,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1024
+      },
+      "total_tokens": 14595
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

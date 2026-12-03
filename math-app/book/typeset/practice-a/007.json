@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 7,
+  "kind": "transcription",
+  "markdown": "班级：\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ 姓名：\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ 学号：\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n\n# 第5讲 基本不等式的应用\n\n## A 基础达标\n\n1. 当 $x>a$ 时，$2x+\\frac{8}{x-a}$ 的最小值为 $10$，则 $a=$（　　）\n\nA. $1$　　B. $\\sqrt{2}$　　C. $2\\sqrt{2}$　　D. $4$\n\n2. 若 $b>a>0$，则下列不等式一定成立的是（　　）\n\nA. $b>\\frac{a+b}{2}>a>\\sqrt{ab}$\n\nB. $b>\\sqrt{ab}>\\frac{a+b}{2}>a$\n\nC. $b>\\frac{a+b}{2}>\\sqrt{ab}>a$\n\nD. $b>a>\\frac{a+b}{2}>\\sqrt{ab}$\n\n3. 若 $a>b>1$，$x=\\ln\\frac{a+b}{2}$，$y=\\frac{1}{2}(\\ln a+\\ln b)$，$z=\\sqrt{\\ln a\\cdot\\ln b}$，则（　　）\n\nA. $x<z<y$　　B. $y<z<x$\n\nC. $z<x<y$　　D. $z<y<x$\n\n4. 若圆柱的上、下底面的圆周都在一个半径为 $2$ 的球面上，则该圆柱侧面积的最大值为（　　）\n\nA. $4\\pi$　　B. $8\\pi$\n\nC. $12\\pi$　　D. $16\\pi$\n\n5.（2026·延边模拟）已知正实数 $x,y$ 满足 $x+y-\\frac{1}{2}xy=0$，且不等式 $x+y-a>0$ 恒成立，则 $a$ 的取值范围是（　　）\n\nA. $\\{a\\mid a<2\\}$　　B. $\\{a\\mid a<8\\}$\n\nC. $\\{a\\mid a<6\\}$　　D. $\\{a\\mid a<4\\}$\n\n6.（多选）（2025·豫西北教研联盟质检）已知 $ab=\\frac{1}{4}$ 且 $a,b\\in(0,1)$，则（　　）\n\nA. $a^2+b^2\\geqslant\\frac{1}{2}$　　B. $b+\\frac{4}{9}a>\\frac{2}{3}$\n\nC. $\\frac{1}{a}+\\frac{1}{b}\\geqslant 4$　　D. $a^2+b\\geqslant\\frac{3}{4}$\n\n7.（2026·运城月考）已知 $x,y,a>0$，且 $x+\\frac{4y}{x}+\\frac{a^2}{xy}\\geqslant 8$ 恒成立，则实数 $a$ 的取值范围是\\_\\_\\_\\_\\_\\_\\_\\_．\n\n8. 对任意 $m,n\\in(0,+\\infty)$，都有 $m^2-amn+2n^2\\geqslant 0$，则实数 $a$ 的最大值为\\_\\_\\_\\_\\_\\_\\_\\_．\n\n9.（13分）已知正实数 $x,y$ 满足等式 $\\frac{1}{x}+\\frac{3}{y}=2$．\n\n（1）求 $xy$ 的最小值；（5分）\n\n（2）若 $3x+y\\geqslant m^2-m$ 恒成立，求实数 $m$ 的取值范围．（8分）\n\n## B 综合运用\n\n10.（2026·北京段考）据市场调查，某超市的某种商品每月的销售量 $y$（单位：百件）与销售价格 $x$（单位：元/件）满足关系式 $y=\\frac{20}{x-20}+2$，其中 $20<x<50$．已知该商品的成本为 $10$ 元/件，则该超市每月销售该商品所获得利润的最小值为（　　）\n\nA. $800$ 元　　B. $8\\,000$ 元\n\nC. $900$ 元　　D. $9\\,000$ 元\n\n11.（2025·重庆一调）已知 $a>0,b>0$，则使 $\\frac{1}{a}+\\frac{1}{b}\\geqslant 4$ 成立的一个必要不充分条件是（　　）\n\nA. $a^2+b^2=1$\n\nB. $a+b\\geqslant 4ab$\n\nC. $a+b=1$\n\nD. $\\frac{1}{a^2}+\\frac{1}{b^2}\\geqslant 8$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/007.webp",
+    "sha256": "f94f2c458487e4b7559844cb8dbdbce6b12b4b666e5c051ab7090578938e86cc"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "prompt_tokens": 5196,
+      "completion_tokens": 961,
+      "total_tokens": 6157,
+      "prompt_tokens_details": {
+        "cached_tokens": 3086
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 94,
+  "kind": "transcription",
+  "markdown": "6. 观察下面各等高堆积条形图,其中两个分类变量 $x,y$ 相关关系最强的是 ______.\n\n![甲、乙、丙、丁四幅等高堆积条形图](figure:fig1)\n\n7. 某兴趣小组的同学想初步探究某微生物的成活率与温度的关系,微生物数量 $y$ 与温度 $x$ 的部分数据如表:\n\n| 温度 $x/^\\circ\\mathrm{C}$ | 4 | 8 | 10 | 18 |\n|---|---:|---:|---:|---:|\n| 微生物数量 $y/$个 | 30 | 22 | 18 | 14 |\n\n由表中数据算得经验回归方程为 $\\hat y=-x+\\hat a$,当温度为 $22\\,^\\circ\\mathrm{C}$ 时,预测微生物数量为 ______ 个.\n\n8. (13分)(2025·广东联考)仙人掌不仅具有极高的观赏价值,还具有一定的药用价值,被誉为“夜间氧吧”,其根茎深入土壤使其能吸收足够多的水分进行储藏来提高生存能力.我国某农业大学植物研究所相关人员为了解仙人掌的植株高度 $y$(单位:$\\mathrm{cm}$)与其根茎长度 $x$(单位:$\\mathrm{cm}$)之间是否存在线性相关的关系,通过采样和数据记录得到如下数据：\n\n| 样本编号 $i$ | 1 | 2 | 3 | 4 |\n|---|---:|---:|---:|---:|\n| 根茎长度 $x_i$ | 10 | 12 | 14 | 16 |\n| 植株高度 $y_i$ | 62 | 86 | 112 | 132 |\n\n参考数据：$\\sum_{i=1}^{4}(x_i-\\bar{x})^2=20,\\sum_{i=1}^{4}(y_i-\\bar{y})^2=2\\,792,\\sqrt{3\\,490}\\approx59.1.$\n\n(1)由上表数据计算样本相关系数 $r$,并说明是否可用线性回归模型拟合 $y$ 与 $x$ 的关系(若 $\\lvert r\\rvert>0.75$,则可用线性回归模型拟合,计算结果精确到 $0.001$);(6分)\n\n(2)求 $y$ 关于 $x$ 的经验回归方程.(7分)\n\n附:对于一组数据 $(x_1,y_1),(x_2,y_2),\\cdots,(x_n,y_n)$,其经验回归直线 $\\hat y=\\hat b x+\\hat a$ 的斜率和截距的最小二乘法估计公式,样本相关系数 $r$ 的公式分别为\n\n$$\n\\hat b=\\frac{\\sum_{i=1}^{n}(x_i-\\bar{x})(y_i-\\bar{y})}{\\sum_{i=1}^{n}(x_i-\\bar{x})^2},\\quad\n\\hat a=\\bar{y}-\\hat b\\bar{x},\\quad\nr=\\frac{\\sum_{i=1}^{n}(x_i-\\bar{x})(y_i-\\bar{y})}{\\sqrt{\\sum_{i=1}^{n}(x_i-\\bar{x})^2}\\sqrt{\\sum_{i=1}^{n}(y_i-\\bar{y})^2}}.\n$$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        190,
+        60,
+        810,
+        180
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-b/figures/094-fig1.svg",
+      "kind": "source-trace",
+      "width": 1114,
+      "height": 334,
+      "sourceDetail": "book/typeset/practice-b/figures/094-fig1.webp",
+      "cropPixels": [
+        322,
+        137,
+        1436,
+        471
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "7cd57ab720afb5a6e63cbe6b1fba5aa53dd8114c3eb7621c5f99604366cf0bf8"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/094.webp",
+    "sha256": "54498c56774270bd33ba58abf75a24278cdf582071f0eb140820db6268105a63"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 6968,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6134
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 8319
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

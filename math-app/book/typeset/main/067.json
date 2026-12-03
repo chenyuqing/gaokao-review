@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 67,
+  "kind": "transcription",
+  "markdown": "### 核心考点·师生共研\n### 考点一　函数的单调性与其导函数的关系\n**例1**　（1）（2026·长沙适应性考试）已知函数 $y=f(x)$ 的图象如图所示，则其导函数 $y=f'(x)$ 的图象可能是（ ）\n![例1(1)原函数图象](figure:fig1)\n![例1(1)选项A-D图象](figure:fig2)\n（2）若定义在 $\\mathbf{R}$ 上的函数 $y=x^3f'(x)$ 的图象如图所示，则函数 $y=f(x)$ 的单调递增区间为（ ）\n![例1(2)中 y=x^3f'(x) 图象](figure:fig3)\nA. $[0,1]$　　B. $[0,2]$\nC. $(-\\infty,0]$　　D. $(-\\infty,2]$\n**【感悟进阶】**　（1）由原函数图象识别导函数图象的依据 若 $f(x)$ 单调递增，则 $f'(x)$ 的图象一定在 $x$ 轴或 $x$ 轴的上方；若 $f(x)$ 单调递减，则 $f'(x)$ 的图象一定在 $x$ 轴或 $x$ 轴的下方；若 $f(x)$ 是常函数，则 $f'(x)=0$.\n（2）由导函数图象识别原函数图象的依据 若 $f'(x)>0$，则 $f(x)$ 单调递增，若 $f'(x)<0$，则 $f(x)$ 单调递减.\n**☑训练**　已知函数 $y=xf'(x)$ 的图象如图所示（其中 $f'(x)$ 是函数 $f(x)$ 的导函数），则函数 $y=f(x)$ 的图象大致是（ ）\n![左栏训练题中 y=xf'(x) 图象](figure:fig4)\n![左栏训练题选项A-D图象](figure:fig5)\n### 考点二　不含参函数的单调性\n**例2**　（1）函数 $f(x)=(x+1)e^{-x}+x^2-1$ 的单调递减区间为（ ）\nA. $(-\\ln 2,0)$　　B. $(-\\infty,-\\ln 2)$\nC. $(-\\ln 2,+\\infty)$　　D. $(0,+\\infty)$\n（2）函数 $f(x)=\\frac{x}{\\sin x}$ 在 $(0,\\pi)$ 上的单调性是（ ）\nA. 先增后减　　B. 先减后增\nC. 单调递增　　D. 单调递减\n**【感悟进阶】**　确定不含参函数的单调性，按照判断函数单调性的步骤即可，但应注意：一是不能漏掉求函数的定义域，二是函数的单调区间不能用并集，要用“逗号”或“和”隔开.\n**☑训练**　1.下列函数在 $(0,+\\infty)$ 上单调递增的是（ ）\nA. $f(x)=\\sin 2x$　　B. $f(x)=xe^x$\nC. $f(x)=x^3-x$　　D. $f(x)=-x+\\ln x$\n2.已知函数 $f(x)=\\frac{2x}{\\ln x}$，则 $f(x)$ 的单调递减区间为________.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        471,
+        111,
+        602,
+        188
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/067-fig1.webp",
+      "kind": "source-detail",
+      "width": 430,
+      "height": 256,
+      "sourceDetail": "book/typeset/main/figures/067-fig1.webp",
+      "cropPixels": [
+        798,
+        268,
+        1228,
+        524
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        199,
+        213,
+        481,
+        383
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/067-fig2.webp",
+      "kind": "source-detail",
+      "width": 519,
+      "height": 592,
+      "sourceDetail": "book/typeset/main/figures/067-fig2.webp",
+      "cropPixels": [
+        326,
+        394,
+        845,
+        986
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        389,
+        422,
+        495,
+        491
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/067-fig3.webp",
+      "kind": "source-detail",
+      "width": 242,
+      "height": 215,
+      "sourceDetail": "book/typeset/main/figures/067-fig3.webp",
+      "cropPixels": [
+        623,
+        1015,
+        865,
+        1230
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        389,
+        579,
+        495,
+        664
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/067-fig4.webp",
+      "kind": "source-detail",
+      "width": 194,
+      "height": 219,
+      "sourceDetail": "book/typeset/main/figures/067-fig4.webp",
+      "cropPixels": [
+        671,
+        1417,
+        865,
+        1636
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        602,
+        111,
+        926,
+        268
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/067-fig5.webp",
+      "kind": "source-detail",
+      "width": 599,
+      "height": 395,
+      "sourceDetail": "book/typeset/main/figures/067-fig5.webp",
+      "cropPixels": [
+        1014,
+        268,
+        1613,
+        663
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/067.webp",
+    "sha256": "452a332cfb1a9f413378ab6b1b3cbef34b2151fe7e82c04dddabf3758a186576"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 11899,
+      "completion_tokens_details": {
+        "reasoning_tokens": 10947
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1152
+      },
+      "total_tokens": 13250
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 103,
+  "kind": "transcription",
+  "markdown": "$\\ln\\frac{2-x}{2+x}=\\ln1=0$，故C正确；对于D，$f(x)=\\ln\\frac{x-3}{x+1}=\\ln(1-\\frac4{x+1})$，因为$y=\\ln u$在定义域内单调递增，$u=1-\\frac4{x+1}$在$(3,+\\infty)$上单调递增，由复合函数的单调性可知，$f(x)$在$(3,+\\infty)$上单调递增，故D正确。\n\n7.解析：令$t=2x-1$，易知$t=2x-1$在$[1,\\frac92]$上单调递增，而$y=\\log_2 t$在$(0,+\\infty)$上单调递增，故函数$f(x)=\\log_2(2x-1)$在$[1,\\frac92]$上单调递增，所以$f(1)\\le f(x)\\le f(\\frac92)$，所以$0\\le f(x)\\le3$，故函数$f(x)$的值域为$[0,3]$。\n答案：$[0,3]$\n\n8.解析：由实数$a>0$，且满足$5^{3a+2}>5^{4a+1}$，根据指数函数的单调性，可得$3a+2>4a+1$，解得$0<a<1$，所以函数$y=\\log_a x$为减函数。由不等式$\\log_a(3x+2)<\\log_a(8-5x)$，\n得\n$$\n\\begin{cases}\n3x+2>0,\\\\\n8-5x>0,\\\\\n3x+2>8-5x,\n\\end{cases}\n$$\n解得$\\frac34<x<\\frac85$，\n即不等式的解集为$(\\frac34,\\frac85)$。\n答案：$(\\frac34,\\frac85)$\n\n9.解：(1)因为$f(1)=1$，所以$\\log_{a+5}4=1$【待核对：原式底数与真数较模糊】，因此$a+5=4$，即$a=-1$，所以$f(x)=\\log_{a+5}(-x^2+2x+3)$【待核对】。由$-x^2+2x+3>0$得$-1<x<3$，即函数$f(x)$的定义域为$(-1,3)$。\n令$g(x)=-x^2+2x+3,x\\in(-1,3)$，则$g(x)$在$(-1,1]$上单调递增，在$[1,3)$上单调递减。又$y=\\log_4 x$在$(0,+\\infty)$上单调递增，所以$f(x)$的单调递增区间是$(-1,1]$，单调递减区间是$[1,3)$。\n(2)若$f(x)$的最小值为0，则$h(x)=ax^2+2x+3$应有最小值1，因此应有\n$$\n\\begin{cases}\na>0,\\\\\n\\frac{3a-1}{a}=1,\n\\end{cases}\n$$\n解得$a=\\frac12$。经检验$a=\\frac12$时满足题意，故实数$a$的值为$\\frac12$。\n\n10.解析：选A. $\\frac{f(a)}a,\\frac{f(b)}b,\\frac{f(c)}c$可分别看作函数$y=f(x)$图象上的点$(a,f(a)),(b,f(b)),(c,f(c))$与坐标原点$O(0,0)$连线的斜率。作出函数$y=f(x)$的图象如图所示，\n![题10中函数 y=f(x) 的图象](figure:fig1)\n由图象可知，当$a>b>c>0$时，$\\frac{f(a)}a<\\frac{f(b)}b<\\frac{f(c)}c$。\n\n11.解析：选C.对于A，函数$f(x)=\\ln(x^2-ax-a-1)$的定义域为$\\mathbf R$时，$x^2-ax-a-1>0$对$x\\in\\mathbf R$恒成立，所以$\\Delta=a^2+4a+4=(a+2)^2<0$，无解，A错误；对于B，因为$y=\\ln x$是增函数，函数$f(x)$在区间$(2,+\\infty)$上单调递增，所以$y=x^2-ax-a-1$在区间$(2,+\\infty)$上单调递增且$x^2-ax-a-1>0$在$x\\in(2,+\\infty)$上恒成立，所以\n$$\n\\begin{cases}\n\\frac a2\\le2,\\\\\n2^2-2a-a-1\\ge0,\n\\end{cases}\n$$\n解得$a\\le1$，B错误；\n对于C，要使$f(x)=\\ln(x^2-ax-a-1)$的值域为$\\mathbf R$，则函数$y=x^2-ax-a-1$的值域$M$需满足$(0,+\\infty)\\subseteq M$，所以$\\Delta=a^2+4a+4=(a+2)^2\\ge0$，得$a\\in\\mathbf R$。故对任意正实数$a$，$f(x)$的值域为$\\mathbf R$，C正确；\n对于D，由C可知，当$a>0$时，$f(x)$的值域为$\\mathbf R$，不存在最小值，D错误。\n\n12.解析：选A. $f(x)$的定义域为$\\mathbf R$，由$f(-x)=\\log_2(3^x+3^{-x})=f(x)$，得$f(x)$为偶函数，则$c=f(\\ln\\frac1e)=f(-1)=f(1)$。\n又$0<\\log_2 2<\\log_2 3<\\log_2 5$【待核对：此处对数比较式多行模糊】，$\\log_2\\frac13=-\\log_2 3$，$\\log_2\\frac15=-\\log_2 5$，$\\log_2\\frac12=-1$【待核对】。\n当$x\\in[0,1]$时，$3^x\\in[1,3]$，令$t=3^x\\in[1,3]$，则由对勾函数性质可得$y=t+\\frac1t,t\\in[1,3]$在$[1,3]$上单调递增，则$f(x)=\\log_2(3^x+3^{-x})$在$(0,1]$上单调递增，则$f(\\log_2 3)<f(\\log_2 5)<f(1)$，即$a<b<c$。\n\n13.解：(1)$h(x)=(4-2\\log_2 x)\\log_2 x=2-2(\\log_2 x-1)^2$。\n因为$x\\in[1,4]$，所以$\\log_2 x\\in[0,2]$，故函数$h(x)$的值域为$[0,2]$。\n(2)由$f(x^2)\\cdot f(\\sqrt x)>k\\cdot g(x)$，得$(5-4\\log_2 x)(3-\\log_2 x)>k\\cdot \\log_2 x$，令$t=\\log_2 x$，因为$x\\in[1,4]$，所以$t\\in[0,2]$，所以$(3-4t)(3-t)>kt$对一切$t\\in[0,2]$恒成立。\n①当$t=0$时，$k\\in\\mathbf R$；\n②当$t\\in(0,2]$时，$k<\\frac{(3-4t)(3-t)}t$恒成立，即$k<4t+\\frac9t-15$，因为$4t+\\frac9t\\ge12$，当且仅当$4t=\\frac9t$，即$t=\\frac32$时取等号，所以$4t+\\frac9t-15$的最小值为$-3$。\n所以$k<-3$。\n综上，实数$k$的取值范围为$(-\\infty,-3)$。\n\n14.解析：选A.根据题意可知当$a>1$时，由复合函数的单调性可得$f(x)=\\log_a(a^x+3t)$单调递增，当$0<a<1$时，由复合函数的单调性可得$f(x)=\\log_a(a^x+3t)$单调递增，因此可知$f(x)$为增函数，\n则\n$$\n\\begin{cases}\nf(m)=\\log_a(a^m+3t)=2m,\\\\\nf(n)=\\log_a(a^n+3t)=2n,\n\\end{cases}\n$$\n即可得\n$$\n\\begin{cases}\na^m+3t=a^{2m},\\\\\na^n+3t=a^{2n},\n\\end{cases}\n$$\n因此可知方程$a^{2x}-a^x-3t=0$有两个不相等的实根$m,n$。\n令$a^x=p(p>0)$，可得关于$p$的一元二次方程$p^2-p-3t=0$有两个不相等的正根$p_1,p_2$，因此\n$$\n\\begin{cases}\n\\Delta=(-1)^2+12t>0,\\\\\np_1+p_2=1>0,\\\\\np_1p_2=-3t>0,\n\\end{cases}\n$$\n解得$-\\frac1{12}<t<0$，可得实数$t$的取值范围为$(-\\frac1{12},0)$。\n\n第9讲 函数的图象\n\n1.解析：选A. $y=\\frac{x}{x-1}=\\frac{x-1+1}{x-1}=1+\\frac1{x-1}$，\n故需将$y=\\frac1x$的图象先向右平移1个单位长度，再向上平移1个单位长度得到$y=\\frac{x}{x-1}$的图象。\n2.解析：选D. 由题图可知函数$f(x)$的定义域为$\\{x\\mid x\\ne\\pm1\\}$，且$f(x)$为偶函数，易得$f(x)=\\frac{x}{1-x^2}$与$f(x)=-\\frac{x}{x^2-1}$均为奇函数，排除选项A,B；由题图可知当$x>1$时，$f(x)>0$，易得当$x>1$时，$f(x)=\\frac{\\lvert x\\rvert}{1-x^2}<0$，$f(x)=\\frac{x}{x^2-1}>0$，排除C，故选D。\n3.解析：选D.依题意，在函数$y=\\lvert x\\rvert$的图象上取点$(0,0)$，点$(0,0)$关于直线$x=1$的对称点$(2,0)$必在函数$y=\\lvert x-m\\rvert$的图象上，则有$\\lvert2-m\\rvert=0$，解得$m=2$。经检验符合题意，故$m=2$。\n4.解析：选A. 函数$g(x)=\\log_2 x+\\log_2(2-x)=\\log_2(2x-x^2)=\\log_2[-(x-1)^2+1]$，\n由$\\begin{cases}x>0,\\\\2-x>0,\\end{cases}$得$0<x<2$，\n所以函数$g(x)$的定义域为$(0,2)$。\n由函数$f(x)=x^r,x\\in(0,+\\infty)$的图象可得$0<a<1$，而$0<-(x-1)^2+1\\le1$，则$g(x)\\ge0$恒成立，所以B,C,D错误，A正确。\n5.解析：选A. 由题知$f(x)=\\frac{\\lvert x\\rvert+x}{2}+1=\\begin{cases}1,x<0,\\\\x+1,x\\ge0,\\end{cases}$ $g(x)=f(x-2)+1=\\begin{cases}2,x<2,\\\\x,x\\ge2.\\end{cases}$\n在同一平面直角坐标系中画出$y=f(x),y=g(x)$的图象如图所示。由图可知$f(x)<g(x)$的解集为$(-\\infty,1)$。\n![题5中 y=f(x) 与 y=g(x) 的图象](figure:fig2)\n6.解析：选BCD. 函数$f(x)=\\ln x$的图象如图1所示，对于A,由函数图象变换可知，$y=\\ln(-x)$的图象如图2所示，函数图象与原函数图象关于$y$轴对称，故A错误；\n![题6图1：y=\\ln x 的图象](figure:fig3)\n![题6图2：y=\\ln(-x) 的图象](figure:fig4)\n对于B,由函数图象变换可知，$f(\\lvert x\\rvert)$的图象如图3所示，函数图象关于$y$轴对称，故B正确；\n![题6图3：y=f(\\lvert x\\rvert) 的图象](figure:fig5)\n对于C,由函数图象变换可知，函数$\\lvert f(x)\\rvert$的图象如图4所示，函数在$(0,+\\infty)$上单调递增，故C正确；\n![题6图4：y=\\lvert f(x)\\rvert 的图象](figure:fig6)\n对于D，$\\lvert f(\\frac13)\\rvert=\\lvert\\ln\\frac13\\rvert=\\ln3$，$\\lvert f(4)\\rvert=\\lvert\\ln4\\rvert=\\ln4$。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        67,
+        636,
+        250,
+        722
+      ],
+      "caption": "题10中函数 y=f(x) 的图象",
+      "src": "book/typeset/answers/figures/103-fig1.webp",
+      "kind": "source-detail",
+      "width": 318,
+      "height": 211
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        833,
+        586,
+        958,
+        660
+      ],
+      "caption": "题5中 y=f(x) 与 y=g(x) 的图象",
+      "src": "book/typeset/answers/figures/103-fig2.webp",
+      "kind": "source-detail",
+      "width": 217,
+      "height": 182
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        717,
+        678,
+        833,
+        748
+      ],
+      "caption": "题6图1：y=ln x 的图象",
+      "src": "book/typeset/answers/figures/103-fig3.webp",
+      "kind": "source-detail",
+      "width": 202,
+      "height": 172
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        858,
+        678,
+        975,
+        748
+      ],
+      "caption": "题6图2：y=ln(-x) 的图象",
+      "src": "book/typeset/answers/figures/103-fig4.webp",
+      "kind": "source-detail",
+      "width": 204,
+      "height": 172
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        717,
+        772,
+        833,
+        848
+      ],
+      "caption": "题6图3：y=f(|x|) 的图象",
+      "src": "book/typeset/answers/figures/103-fig5.webp",
+      "kind": "source-detail",
+      "width": 202,
+      "height": 187
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        858,
+        772,
+        975,
+        848
+      ],
+      "caption": "题6图4：y=|f(x)| 的图象",
+      "src": "book/typeset/answers/figures/103-fig6.webp",
+      "kind": "source-detail",
+      "width": 204,
+      "height": 187
+    }
+  ],
+  "uncertain": [
+    "左栏第9题(1)中“log_{a+5}4=1”及“f(x)=log_{a+5}(...)”的底数与真数模糊",
+    "左栏第10题图中曲线与横轴标注细节略模糊",
+    "中栏第12题中间多行对数比较式模糊",
+    "中栏第14题方程常数项符号及判别式中 +12t 的印刷较模糊",
+    "右栏第6题最后一行绝对值符号是否完整印出较模糊"
+  ],
+  "source": {
+    "asset": "book/answers/pages/103.webp",
+    "sha256": "7241217ef0524061164b3e93ed2f0d5a9070997ea91c3a6a582ac146442fbeca"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19619,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 20970
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

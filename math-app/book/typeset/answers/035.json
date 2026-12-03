@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 35,
+  "kind": "transcription",
+  "markdown": "对于D,把曲线 $C_1:y=\\cos x$ 上各点的横坐标缩短到原来的 $\\frac{1}{2}$,纵坐标不变,得到曲线 $y=\\cos 2x$,再把得到的曲线向左平移 $\\frac{\\pi}{12}$ 个单位长度,得到曲线 $y=\\cos\\left[2\\left(x+\\frac{\\pi}{12}\\right)\\right]=\\cos\\left(2x+\\frac{\\pi}{6}\\right)=\\cos\\left(2x+\\frac{2\\pi}{3}-\\frac{\\pi}{2}\\right)=\\sin\\left(2x+\\frac{2\\pi}{3}\\right)$,故D正确.\n【答案】 AD\n[训练]\n1.解析:选B.方法一:函数 $y=f(x)$ 图象上所有点的横坐标缩短到原来的 $\\frac{1}{2}$,纵坐标不变,得到 $y=f(2x)$ 的图象,再把所得曲线向右平移 $\\frac{\\pi}{3}$ 个单位长度,应当得到 $y=f\\left(2\\left(x-\\frac{\\pi}{3}\\right)\\right)$ 的图象,根据已知得到函数 $y=\\sin\\left(x-\\frac{\\pi}{4}\\right)$ 的图象,所以 $f\\left(2\\left(x-\\frac{\\pi}{3}\\right)\\right)=\\sin\\left(x-\\frac{\\pi}{4}\\right)$,令 $t=2\\left(x-\\frac{\\pi}{3}\\right)$,则 $x=\\frac{t}{2}+\\frac{\\pi}{3}$,$x-\\frac{\\pi}{4}=\\frac{t}{2}+\\frac{\\pi}{12}$,所以 $f(t)=\\sin\\left(\\frac{t}{2}+\\frac{\\pi}{12}\\right)$,所以 $f(x)=\\sin\\left(\\frac{x}{2}+\\frac{\\pi}{12}\\right)$.\n方法二:由已知函数 $y=\\sin\\left(x-\\frac{\\pi}{4}\\right)$ 逆向变换.第一步:向左平移 $\\frac{\\pi}{3}$ 个单位长度,得到 $y=\\sin\\left(x+\\frac{\\pi}{3}-\\frac{\\pi}{4}\\right)=\\sin\\left(x+\\frac{\\pi}{12}\\right)$ 的图象;第二步:图象上所有点的横坐标伸长到原来的2倍,纵坐标不变,得到 $y=\\sin\\left(\\frac{x}{2}+\\frac{\\pi}{12}\\right)$ 的图象,即为 $y=f(x)$ 的图象,所以 $f(x)=\\sin\\left(\\frac{x}{2}+\\frac{\\pi}{12}\\right)$.\n2.解析:选A.因为 $y=\\cos 2x=\\sin\\left(2x+\\frac{\\pi}{2}\\right)$,将函数 $y=\\sin 2x$ 的图象向左平移 $\\varphi$ 个单位长度后得到函数 $y=\\sin 2(x+\\varphi)=\\sin(2x+2\\varphi)$ 的图象,所以 $\\sin\\left(2x+\\frac{\\pi}{2}\\right)=\\sin(2x+2\\varphi)$,则 $\\frac{\\pi}{2}+2k\\pi=2\\varphi$,$k\\in\\mathbb{Z}$,所以 $\\varphi=\\frac{\\pi}{4}+k\\pi$,$k\\in\\mathbb{Z}$.当 $k=0$ 时,$\\varphi=\\frac{\\pi}{4}$,当 $k=1$ 时,$\\varphi=\\frac{5\\pi}{4}$.\n[考点三]\n[例3][解析] 由题图可知 $\\frac{T}{4}=5-2=3$,则 $T=12$,所以 $\\omega=\\frac{2\\pi}{T}=\\frac{\\pi}{6}$.\n所以 $f(x)=A\\sin\\left(\\frac{\\pi}{6}x+\\varphi\\right)$.\n由 $f(5)=A\\sin\\left(\\frac{5\\pi}{6}+\\varphi\\right)=0$,\n得 $\\frac{5\\pi}{6}+\\varphi=2k\\pi+\\pi$,$k\\in\\mathbb{Z}$,\n即 $\\varphi=\\frac{\\pi}{6}+2k\\pi$,$k\\in\\mathbb{Z}$.\n因为 $\\lvert\\varphi\\rvert<\\frac{\\pi}{2}$,所以 $\\varphi=\\frac{\\pi}{6}$,\n则 $f(x)=A\\sin\\left(\\frac{\\pi}{6}x+\\frac{\\pi}{6}\\right)$.\n又 $f(0)=A\\sin\\frac{\\pi}{6}=\\frac{A}{2}$,则 $C\\left(0,\\frac{A}{2}\\right)$.\n又 $\\overrightarrow{BC}=\\left(-2,-\\frac{A}{2}\\right)$,$\\overrightarrow{CD}=\\left(5,-\\frac{A}{2}\\right)$.\n$\\overrightarrow{BC}\\cdot\\overrightarrow{CD}=-10+\\frac{A^2}{4}=0$,\n解得 $A=2\\sqrt{10}$(负值已舍去),所以 $f(x)=2\\sqrt{10}\\sin\\left(\\frac{\\pi}{6}x+\\frac{\\pi}{6}\\right)$,所以 $f(4)=\\sqrt{10}$.\n【答案】 C\n[训练]\n1.解析:选D.如图,由正切函数的周期性可知,①和②面积相等,故阴影部分的面积即为矩形ABCD的面积,易知AB=3,\n![正切函数图象、矩形ABCD及阴影面积示意图](figure:fig1)\n设函数 $f(x)$ 的最小正周期为 $T$,则 $AD=T$,由题意得 $3T=6\\pi$,解得 $T=2\\pi$,故 $\\frac{\\pi}{\\omega}=2\\pi$,得 $\\omega=\\frac{1}{2}$,即 $f(x)=\\tan\\left(\\frac{1}{2}x+\\varphi\\right)$.\n$f(x)$ 的图象过点 $\\left(\\frac{\\pi}{6},-1\\right)$,即 $\\tan\\left(\\frac{1}{2}\\times\\frac{\\pi}{6}+\\varphi\\right)=\\tan\\left(\\frac{\\pi}{12}+\\varphi\\right)=-1$,\n因为 $\\varphi\\in\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$,所以 $\\frac{\\pi}{12}+\\varphi\\in\\left(-\\frac{5\\pi}{12},\\frac{7\\pi}{12}\\right)$,所以 $\\frac{\\pi}{12}+\\varphi=-\\frac{\\pi}{4}$,解得 $\\varphi=-\\frac{\\pi}{3}$,\n则 $f(x)=\\tan\\left(\\frac{1}{2}x-\\frac{\\pi}{3}\\right)$,\n所以 $f\\left(\\frac{2026\\pi}{3}\\right)=\\tan\\left(\\frac{1013\\pi}{3}-\\frac{\\pi}{3}\\right)=\\tan\\frac{1012\\pi}{3}=\\tan\\left(337\\pi+\\frac{\\pi}{3}\\right)=\\tan\\frac{\\pi}{3}=\\sqrt{3}$.\n2.解析:设函数 $f(x)$ 的最小正周期为 $T$,观察题图可得 $\\frac{3}{4}T=\\frac{13\\pi}{12}-\\frac{\\pi}{3}=\\frac{3\\pi}{4}$,所以 $T=\\pi$,因为 $\\omega>0$,所以 $\\omega=\\frac{2\\pi}{T}=2$.\n又 $f\\left(\\frac{13\\pi}{12}\\right)=2$,所以 $2\\cos\\left(\\frac{13\\pi}{6}+\\varphi\\right)=2$,\n所以 $\\varphi=2k\\pi-\\frac{13\\pi}{6}$,$k\\in\\mathbb{Z}$,\n又 $\\lvert\\varphi\\rvert<\\frac{\\pi}{2}$,所以 $\\varphi=-\\frac{\\pi}{6}$,\n所以 $f(x)=2\\cos\\left(2x-\\frac{\\pi}{6}\\right)$.\n答案:$2\\cos\\left(2x-\\frac{\\pi}{6}\\right)$\n[考点四]\n[例4][解析]由题意得,$R=\\sqrt{3^2+\\left(-3\\sqrt{3}\\right)^2}=6$,$T=120$,所以 $\\omega=\\frac{2\\pi}{T}=\\frac{\\pi}{60}$,\n则 $f(t)=6\\sin\\left(\\frac{\\pi}{60}t+\\varphi\\right)$,由已知得 $f(0)=-3\\sqrt{3}$,所以 $-3\\sqrt{3}=6\\sin\\varphi$,解得 $\\sin\\varphi=-\\frac{\\sqrt{3}}{2}$,又 $\\lvert\\varphi\\rvert<\\frac{\\pi}{2}$,所以 $\\varphi=-\\frac{\\pi}{3}$,故A正确;\n由A可知 $f(t)=6\\sin\\left(\\frac{\\pi}{60}t-\\frac{\\pi}{3}\\right)$,当 $t\\in(0,60]$ 时,$\\frac{\\pi}{60}t-\\frac{\\pi}{3}\\in\\left(-\\frac{\\pi}{3},\\frac{2\\pi}{3}\\right]$,所以函数 $f(t)$ 先增后减,$\\sin\\left(\\frac{\\pi}{60}t-\\frac{\\pi}{3}\\right)\\in\\left(-\\frac{\\sqrt{3}}{2},1\\right]$,\n则 $f(t)\\in\\left(-3\\sqrt{3},6\\right]$,则 $\\lvert f(t)\\rvert_{\\max}=6$,故B,C错误;\n当 $t=100$ 时,$\\frac{\\pi}{60}t-\\frac{\\pi}{3}=\\frac{4\\pi}{3}$,所以点P的纵坐标为 $6\\sin\\frac{4\\pi}{3}=-3\\sqrt{3}$,横坐标为 $-3$,所以 $\\lvert PA\\rvert=\\lvert -3-3\\rvert=6$,故D正确.\n【答案】AD\n[训练]解析:设 $y=A\\sin(\\omega x+\\varphi)+B(A>0,\\omega>0)$,由题意得 $A=1$,$B=6$,$T=4$,\n因为 $T=\\frac{2\\pi}{\\omega}$,所以 $\\omega=\\frac{\\pi}{2}$,\n所以 $y=\\sin\\left(\\frac{\\pi}{2}x+\\varphi\\right)+6$.\n因为当 $x=1$ 时,$y=6$,所以 $6=\\sin\\left(\\frac{\\pi}{2}+\\varphi\\right)+6$,即 $\\frac{\\pi}{2}+\\varphi=2k\\pi$,$k\\in\\mathbb{Z}$,\n可取 $\\varphi=-\\frac{\\pi}{2}$,所以 $y=\\sin\\left(\\frac{\\pi}{2}x-\\frac{\\pi}{2}\\right)+6$,\n答案:$y=\\sin\\left(\\frac{\\pi}{2}x-\\frac{\\pi}{2}\\right)+6$(答案不唯一)\n一题一课 三角函数解析式中\n“$\\omega$”的求解\n[探究一]\n[例1][解析] 由 $f(x)=\\sin\\left(\\omega x-\\frac{\\pi}{3}\\right)$,得1是函数 $f(x)$ 的最大值,由题意可知,$\\lvert x_1-x_2\\rvert$ 的最小值是 $\\frac{1}{4}$ 个最小正周期,又 $\\omega>0$,所以 $\\frac{1}{4}\\times\\frac{2\\pi}{\\omega}=\\pi$,得 $\\omega=\\frac{1}{2}$.\n【答案】B\n[探究二]\n[例2][解析] 令 $\\frac{\\pi}{2}+2k\\pi\\leq\\omega x+\\frac{\\pi}{3}\\leq\\frac{3\\pi}{2}+2k\\pi$,$k\\in\\mathbb{Z}$,得 $\\frac{1}{\\omega}\\left(\\frac{\\pi}{6}+2k\\pi\\right)\\leq x\\leq\\frac{1}{\\omega}\\left(\\frac{7\\pi}{6}+2k\\pi\\right)$,$k\\in\\mathbb{Z}$,所以 $f(x)$ 在 $\\left[\\frac{1}{\\omega}\\left(\\frac{\\pi}{6}+2k\\pi\\right),\\frac{1}{\\omega}\\left(\\frac{7\\pi}{6}+2k\\pi\\right)\\right]$($k\\in\\mathbb{Z}$)上单调递减,\n又 $f(x)$ 在 $\\left(\\frac{\\pi}{2},\\pi\\right)$ 上单调递减,\n所以\n$$\n\\begin{cases}\n\\frac{1}{\\omega}\\left(\\frac{\\pi}{6}+2k\\pi\\right)\\leq\\frac{\\pi}{2},\\\\\n\\frac{1}{\\omega}\\left(\\frac{7\\pi}{6}+2k\\pi\\right)\\geq\\pi,\n\\end{cases}\n$$\n$k\\in\\mathbb{Z}$,又 $\\omega>0$,\n即\n$$\n\\begin{cases}\n\\omega\\geq\\frac{1}{3}+4k,\\\\\n\\omega\\leq\\frac{7}{6}+2k,\n\\end{cases}\n$$\n$k\\in\\mathbb{Z}$,所以当 $k=0$ 时,$\\frac{1}{3}\\leq\\omega\\leq\\frac{7}{6}$.\n【答案】$\\left[\\frac{1}{3},\\frac{7}{6}\\right]$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        491,
+        215,
+        632,
+        307
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/035-fig1.webp",
+      "kind": "source-detail",
+      "width": 261,
+      "height": 236,
+      "sourceDetail": "book/typeset/answers/figures/035-fig1.webp",
+      "cropPixels": [
+        847,
+        523,
+        1108,
+        759
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/035.webp",
+    "sha256": "41f19af8a91e38f5981fe127416f345c0790081860d5367bac5c6479d1f6e173"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19896,
+      "completion_tokens_details": {
+        "reasoning_tokens": 16633
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 24364
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 218,
+  "kind": "transcription",
+  "markdown": "# 第 11 讲 培优课——最值(范围)问题\n\n## 技法一 数形结合求最值(范围)\n\n**例 1** (1)(2025·上海卷)已知 $A(0,1),B(1,2)$, 点 $C$ 在 $\\Gamma:x^2-y^2=1(x\\geqslant 1,y\\geqslant 0)$ 上, 则 $\\triangle ABC$ 的面积 $(\\quad)$\nA. 有最大值,但没有最小值\nB. 没有最大值,但有最小值\nC. 既有最大值,也有最小值\nD. 既没有最大值,也没有最小值\n\n(2)著名物理学家、数学家阿基米德利用“逼近法”,得到椭圆的面积除以圆周率 $\\pi$ 等于椭圆的长半轴长与短半轴长的乘积. 已知平面内, 椭圆 $C:\\frac{x^2}{9}+\\frac{y^2}{b^2}=1(0<b<3)$ 经过平移和旋转后, 能得到以 $O(0,0)$ 为一个焦点, 且过点 $A(3,4)$ 的椭圆 $C'$, 则椭圆 $C$ 面积的最大值为 $\\underline{\\qquad\\qquad}$.\n\n【感悟进阶】 若题目的条件和结论能明显体现几何特征和意义, 则考虑利用直线与曲线的定义、图形、几何性质来求解.\n\n**训练** 已知抛物线 $C:y^2=8x$ 的焦点为 $F$, $M$ 为 $C$ 上的动点, $N$ 为圆 $A:x^2+y^2+2x+8y+16=0$ 上的动点, 设点 $M$ 到 $y$ 轴的距离为 $d$, 则 $|MN|+d$ 的最小值为 $(\\quad)$\nA. $1$\nB. $\\frac{\\sqrt{2}}{2}$\nC. $\\frac{3\\sqrt{3}}{2}$\nD. $2$\n\n## 技法二 构建函数求最值(范围)\n\n**例 2** (2026·泰安模拟)已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的离心率为 $\\frac{\\sqrt{2}}{2}$, $F_1$, $F_2$ 分别为椭圆 $E$ 的左、右焦点, $A,B$ 分别为椭圆 $E$ 的上、下顶点, 且 $|AB|=2$.\n\n![椭圆与直线位置关系示意图](figure:fig1)\n\n(1)求椭圆 $E$ 的方程;\n(2)已知过 $F_1$ 的直线 $l$ 与椭圆 $E$ 交于 $M,N$ 两点, 且直线 $l$ 不过椭圆的四个顶点. 设 $\\triangle MF_1F_2$, $\\triangle MAB$ 的面积分别为 $S_1,S_2$, 若 $S_1\\leqslant S_2$, 求 $|AM|$ 的最大值.\n\n【感悟进阶】 函数法求最值(范围)问题就是构建关于变量的目标函数, 将问题转化为求函数的最值(或值域), 解决问题时要注意自变量的取值范围.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        312,
+        798,
+        480,
+        898
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/218-fig1.svg",
+      "kind": "source-trace",
+      "width": 312,
+      "height": 282,
+      "sourceDetail": "book/typeset/main/figures/218-fig1.webp",
+      "cropPixels": [
+        533,
+        1955,
+        845,
+        2237
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "dbef4186cb570dddea678e8ca9dfd10239cdff52cb868604d90147bf196f5fe0"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/218.webp",
+    "sha256": "7484d9f3cc62db485713b4593529f5612a88e0c04328c643c3d984304ea0a708"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 3567,
+      "total_tokens": 4998,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2726
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 44,
+  "kind": "transcription",
+  "markdown": "14.（2024·新课标Ⅱ卷）在如图的 $4\\times4$ 的方格表中选 $4$ 个方格，要求每行和每列均恰有一个方格被选中，则共有 $\\underline{\\hspace{2cm}}$ 种选法。在所有符合上述要求的选法中，选中方格中的 $4$ 个数之和的最大值是 $\\underline{\\hspace{2cm}}$。\n\n| $11$ | $21$ | $31$ | $40$ |\n|---|---|---|---|\n| $12$ | $22$ | $33$ | $42$ |\n| $13$ | $22$ | $33$ | $43$ |\n| $15$ | $24$ | $34$ | $44$ |\n\n15.（2025·全国二卷节选）甲、乙两人进行乒乓球练习，每个球胜者得 $1$ 分，负者得 $0$ 分。设每个球甲胜的概率为 $p\\left(\\frac{1}{2}<p<1\\right)$，乙胜的概率为 $q$，$p+q=1$，且各球的胜负相互独立。对正整数 $k\\geqslant2$，记 $p_k$ 为打完 $k$ 个球后甲比乙至少多得 $2$ 分的概率，$q_k$ 为打完 $k$ 个球后乙比甲至少多得 $2$ 分的概率。\n(1)求 $p_3$，$p_4$（用 $p$ 表示）；\n(2)若 $\\frac{p_4-p_3}{q_4-q_3}=4$，求 $p$。\n\n16.（2022·全国甲卷）甲、乙两个学校进行体育比赛，比赛共设三个项目，每个项目胜方得 $10$ 分，负方得 $0$ 分，没有平局。三个项目比赛结束后，总得分高的学校获得冠军。已知甲学校在三个项目中获胜的概率分别为 $0.5$，$0.4$，$0.8$，各项目的比赛结果相互独立。\n(1)求甲学校获得冠军的概率；\n(2)用 $X$ 表示乙学校的总得分，求 $X$ 的分布列与期望。",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/044.webp",
+    "sha256": "d71843bf568b18bc15ef9a61ac9ba6d020f2ca5e490ffb01ce66074e1a015c5b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 4803,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4290
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9271
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

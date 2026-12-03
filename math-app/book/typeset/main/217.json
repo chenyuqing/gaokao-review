@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 217,
+  "kind": "transcription",
+  "markdown": "**考点三 定线问题**\n\n**例3** （2023·新课标Ⅱ卷）已知双曲线 \\(C\\) 的中心为坐标原点，左焦点为 \\((-2\\sqrt{5},0)\\)，离心率为 \\(\\sqrt{5}\\).\n(1)求 \\(C\\) 的方程；\n(2)记 \\(C\\) 的左、右顶点分别为 \\(A_1,A_2\\)，过点 \\((-4,0)\\) 的直线与 \\(C\\) 的左支交于 \\(M,N\\) 两点，\\(M\\) 在第二象限，直线 \\(MA_1\\) 与 \\(NA_2\\) 交于点 \\(P\\)，证明：点 \\(P\\) 在定直线上.\n\n【感悟进阶】 动点在定直线(曲线)上的问题的解题策略\n(1)从特殊入手，初步确定动点所在的直线(曲线)，再证明一般情况下动点也在该定直线(曲线)上即可.\n(2)从动点的坐标入手，直接推理、计算，并在计算推理的过程中消去变量，从而得到动点的横、纵坐标关系，进而得出定直线(曲线)的方程.\n\n**训练** 已知抛物线 \\(C:y^2=2px(p>0)\\) 的焦点为 \\(F\\)，点 \\(M(m,2)\\) 是 \\(C\\) 上的一点，且 \\(\\lvert MF\\rvert=2\\).\n(1)求 \\(C\\) 的方程；\n(2)设点 \\(A(x_1,y_1),B(x_2,y_2)\\)（其中 \\(x_1<x_2\\)）是 \\(C\\) 上异于 \\(M\\) 的两点，\\(\\angle AMB\\) 的平分线与 \\(x\\) 轴垂直，\\(N\\) 为线段 \\(AB\\) 的中点. 求证：点 \\(N\\) 在定直线上.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/217.webp",
+    "sha256": "b4ef79867cbdfddbfb793c7cf8aa252d6bf1741f0648a14e6d1d440dfcf022c0"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 3047,
+      "completion_tokens_details": {
+        "reasoning_tokens": 2556
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 4398
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

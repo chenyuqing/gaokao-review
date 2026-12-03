@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 32,
+  "kind": "transcription",
+  "markdown": "$$\n=\\sin\\left(2x-\\frac{\\pi}{3}\\right)-2\\sqrt{3}\\sin\\left(x-\\frac{\\pi}{4}\\right)\\cos\\left(x-\\frac{\\pi}{4}\\right)\n$$\n\n$$\n=\\sin\\left(2x-\\frac{\\pi}{3}\\right)-\\sqrt{3}\\sin\\left(2x-\\frac{\\pi}{2}\\right)\n$$\n\n$$\n=\\sin 2x\\cos\\frac{\\pi}{3}-\\cos 2x\\sin\\frac{\\pi}{3}+\\sqrt{3}\\cos 2x\n$$\n\n$$\n=\\frac{1}{2}\\sin 2x+\\frac{\\sqrt{3}}{2}\\cos 2x\n$$\n\n$$\n=\\sin\\left(2x+\\frac{\\pi}{3}\\right),\n$$\n\n故 $f\\left(\\frac{\\pi}{3}\\right)=\\sin\\left(2\\times\\frac{\\pi}{3}+\\frac{\\pi}{3}\\right)=0$.\n\n(2)因为 $a\\in\\left(0,\\frac{\\pi}{2}\\right)$，\n\n所以 $2a+\\frac{\\pi}{3}\\in\\left(\\frac{\\pi}{3},\\frac{4\\pi}{3}\\right)$，\n\n又因为 $f(a)=\\frac{\\sqrt{3}}{3}$，\n\n所以 $f(a)=\\sin\\left(2a+\\frac{\\pi}{3}\\right)=\\frac{\\sqrt{3}}{3}$，\n\n因为 $\\sin\\left(2a+\\frac{\\pi}{3}\\right)=\\frac{\\sqrt{3}}{3}<\\frac{\\sqrt{3}}{2}$，\n\n所以 $2a+\\frac{\\pi}{3}\\in\\left(\\frac{2\\pi}{3},\\pi\\right)$，\n\n所以 $\\cos\\left(2a+\\frac{\\pi}{3}\\right)=-\\sqrt{1-\\left(\\frac{\\sqrt{3}}{3}\\right)^2}=-\\frac{\\sqrt{6}}{3}$，\n\n所以 $\\sin 2a=\\sin\\left[\\left(2a+\\frac{\\pi}{3}\\right)-\\frac{\\pi}{3}\\right]$\n\n$$\n=\\sin\\left(2a+\\frac{\\pi}{3}\\right)\\cos\\frac{\\pi}{3}-\\cos\\left(2a+\\frac{\\pi}{3}\\right)\\sin\\frac{\\pi}{3}\n$$\n\n$$\n=\\frac{\\sqrt{3}}{3}\\times\\frac{1}{2}+\\frac{\\sqrt{6}}{3}\\times\\frac{\\sqrt{3}}{2}=\\frac{\\sqrt{3}+3\\sqrt{2}}{6}.\n$$\n\n[训练]解：(1)因为 $3\\sin a=2\\sin ^2\\frac{a}{2}-1$，\n\n所以 $3\\sin a=-\\cos a$，所以 $\\tan a=-\\frac{1}{3}$，\n\n又因为 $\\sin 2a+\\cos 2a$\n\n$$\n=\\frac{2\\sin a\\cos a+\\cos ^2a-\\sin ^2a}{\\cos ^2a+\\sin ^2a}\n$$\n\n$$\n=\\frac{2\\tan a+1-\\tan ^2a}{1+\\tan ^2a},\n$$\n\n所以 $\\sin 2a+\\cos 2a=\\frac{2\\times\\left(-\\frac{1}{3}\\right)+1-\\frac{1}{9}}{1+\\frac{1}{9}}$\n\n$$\n=\\frac{1}{5}.\n$$\n\n(2)因为 $\\beta\\in\\left(\\frac{\\pi}{2},\\pi\\right)$，所以 $\\tan\\beta<0$，\n\n因为 $2\\tan ^2\\beta-\\tan\\beta-1=(2\\tan\\beta+1)(\\tan\\beta-1)=0$，所以 $\\tan\\beta=-\\frac{1}{2}$（正值已舍去）. 又因为 $a\\in(0,\\pi)$，$\\tan a=-\\frac{1}{3}$，所以 $\\frac{\\pi}{2}<a<\\pi$.\n\n所以 $\\tan(a+\\beta)=\\frac{\\tan a+\\tan\\beta}{1-\\tan a\\tan\\beta}=\\frac{-\\frac{1}{3}-\\frac{1}{2}}{1-\\frac{1}{6}}$\n\n$$\n=-1,\\text{由}\\begin{cases}\\frac{\\pi}{2}<\\beta<\\pi,\\\\\\frac{\\pi}{2}<a<\\pi\\end{cases}\\text{，得}\\pi<a+\\beta<2\\pi,\n$$\n\n所以 $a+\\beta=\\frac{7\\pi}{4}$.\n\n第5讲　三角函数的图象与性质\n\n必备知识　自主排查\n\n【知识梳理】\n\n①$\\left(\\frac{\\pi}{2},1\\right)$　②$\\left(\\frac{3\\pi}{2},-1\\right)$　③$(0,1)$\n\n④$(\\pi,-1)$　⑤$[-1,1]$　⑥$[-1,1]$　⑦$2\\pi$\n\n⑧$\\pi$　⑨奇函数　⑩偶函数　⑪$[-\\pi+2k\\pi,2k\\pi]$\n\n⑫$[2k\\pi,\\pi+2k\\pi]$　⑬$(k\\pi,0)$\n\n⑭$x=k\\pi$\n\n【自我诊断】\n\n1. (1)×　(2)×　(3)×　(4)√\n\n2. 解析：选D. 由 $3x+\\frac{\\pi}{6}\\ne k\\pi+\\frac{\\pi}{2},k\\in\\mathbb{Z}$，得\n\n$x\\ne\\frac{\\pi}{9}+\\frac{k\\pi}{3},k\\in\\mathbb{Z}$，所以函数的定义域\n\n是 $\\{x\\mid x\\ne\\frac{\\pi}{9}+\\frac{k\\pi}{3},k\\in\\mathbb{Z}\\}$. \n\n3. 解析：选ABC. 由题意得 $f(x)=-\\cos x$，对于A，$T=\\frac{2\\pi}{1}=2\\pi$，故A正确；对于B，因为 $y=\\cos x$ 在 $\\left[0,\\frac{\\pi}{2}\\right]$ 上单调递减，所以函数 $f(x)$ 在 $\\left[0,\\frac{\\pi}{2}\\right]$ 上单调递增，故B正确；对于C，$f(-x)=-\\cos(-x)=-\\cos x=f(x)$，所以函数 $f(x)$ 是偶函数，所以其图象关于y轴对称，故C正确，D错误.\n\n4. 解析：因为 $\\frac{2\\pi}{\\lvert a\\rvert}=\\pi$，所以 $\\lvert a\\rvert=2$，所以 $a=\\pm2$.\n\n答案：$\\pm2$\n\n5. 解析：因为函数 $f(x)$ 为偶函数，所以 $\\frac{\\varphi}{2}=\\frac{\\pi}{2}+k\\pi,k\\in\\mathbb{Z}$，所以 $\\varphi=\\pi+2k\\pi,k\\in\\mathbb{Z}$. 又 $0<\\varphi<2\\pi$，所以 $\\varphi=\\pi$.\n\n答案：$\\pi$\n\n第1课时　三角函数的图象与性质（一）\n\n[考点一]\n\n[例1][解析] 方法一：要使函数有意义，则 $\\sin x-\\cos x\\geqslant0$. 在同一平面直角坐标系中画出 $y=\\sin x$ 和 $y=\\cos x$ 在 $[0,2\\pi]$ 上的图象，如图所示.\n\n![图形说明](figure:fig1)\n\n在 $[0,2\\pi]$ 内，满足 $\\sin x=\\cos x$ 的 $x$ 的值为 $\\frac{\\pi}{4},\\frac{5\\pi}{4}$，且在 $\\left[\\frac{\\pi}{4},\\frac{5\\pi}{4}\\right]$ 内，$\\sin x\\geqslant\\cos x$，又正弦、余弦函数的最小正周期是 $2\\pi$，所以函数 $y=\\sqrt{\\sin x-\\cos x}$ 的定义域为 $\\{x\\mid2k\\pi+\\frac{\\pi}{4}\\leqslant x\\leqslant2k\\pi+\\frac{5\\pi}{4},k\\in\\mathbb{Z}\\}$. \n\n方法二：要使函数有意义，则 $\\sin x-\\cos x=\\sqrt{2}\\sin\\left(x-\\frac{\\pi}{4}\\right)\\geqslant0$，将 $x-\\frac{\\pi}{4}$ 视为一个整体，由正弦函数 $y=\\sin x$ 的图象和性质可知 $2k\\pi\\leqslant x-\\frac{\\pi}{4}\\leqslant\\pi+2k\\pi,k\\in\\mathbb{Z}$，解得 $2k\\pi+\\frac{\\pi}{4}\\leqslant x\\leqslant2k\\pi+\\frac{5\\pi}{4},k\\in\\mathbb{Z}$，所以函数 $y=$\n\n$\\sqrt{\\sin x-\\cos x}$ 的定义域为 $\\{x\\mid2k\\pi+\\frac{\\pi}{4}\\leqslant x\\leqslant2k\\pi+\\frac{5\\pi}{4},k\\in\\mathbb{Z}\\}$. \n\n【答案】$\\{x\\mid2k\\pi+\\frac{\\pi}{4}\\leqslant x\\leqslant2k\\pi+\\frac{5\\pi}{4},k\\in\\mathbb{Z}\\}$\n\n[训练]\n\n1. 解析：选A. 由题意得\n\n$$\n\\begin{cases}\nx\\ne k\\pi,\\\\nx\\ne k\\pi+\\frac{\\pi}{2},\\quad k\\in\\mathbb{Z},\\\\\n2x\\ne k\\pi+\\frac{\\pi}{2},\n\\end{cases}\n$$\n\n所以\n\n$$\n\\begin{cases}\nx\\ne\\frac{k\\pi}{2},\\\\\nx\\ne\\frac{k\\pi}{2}+\\frac{\\pi}{4},\n\\end{cases}k\\in\\mathbb{Z},\n$$\n\n所以 $x\\ne\\frac{k\\pi}{4},k\\in\\mathbb{Z}$.\n\n2. 解析：选D. 由 $2\\sin x+1>0$，得 $\\sin x>-\\frac{1}{2}$，所以 $2k\\pi-\\frac{\\pi}{6}<x<2k\\pi+\\frac{7\\pi}{6},k\\in\\mathbb{Z}$，所以函数 $y=\\lg(2\\sin x+1)$ 的定义域为 $\\{x\\mid2k\\pi-\\frac{\\pi}{6}<x<2k\\pi+\\frac{7\\pi}{6},k\\in\\mathbb{Z}\\}$. \n\n[考点二]\n\n[例2][解] (1) 因为 $f(0)=\\cos\\varphi=\\frac{1}{2}$.\n\n且 $0\\leqslant\\varphi<\\pi$，所以 $\\varphi=\\frac{\\pi}{3}$.\n\n(2) 由(1)可知，$f(x)=\\cos\\left(2x+\\frac{\\pi}{3}\\right)$，\n\n则 $g(x)=\\cos\\left(2x+\\frac{\\pi}{3}\\right)+\\cos\\left[2\\left(x-\\frac{\\pi}{6}\\right)+\\frac{\\pi}{3}\\right]=\\cos\\left(2x+\\frac{\\pi}{3}\\right)+\\cos 2x$\n\n$$\n=\\frac{1}{2}\\cos 2x-\\frac{\\sqrt{3}}{2}\\sin 2x+\\cos 2x\n$$\n\n$$\n=\\frac{3}{2}\\cos 2x-\\frac{\\sqrt{3}}{2}\\sin 2x\n$$\n\n$$\n=\\sqrt{3}\\left(\\frac{\\sqrt{3}}{2}\\cos 2x-\\frac{1}{2}\\sin 2x\\right)\n$$\n\n$$\n=\\sqrt{3}\\cos\\left(2x+\\frac{\\pi}{6}\\right).\n$$\n\n因为 $x\\in\\mathbb{R}$，所以 $\\cos\\left(2x+\\frac{\\pi}{6}\\right)\\in[-1,1]$，\n\n所以函数 $g(x)$ 的值域为 $[-\\sqrt{3},\\sqrt{3}]$.\n\n令 $2k\\pi\\leqslant2x+\\frac{\\pi}{6}\\leqslant2k\\pi+\\pi,k\\in\\mathbb{Z}$，解得 $k\\pi-\\frac{\\pi}{12}\\leqslant x\\leqslant k\\pi+\\frac{5\\pi}{12},k\\in\\mathbb{Z}$，所以函数 $g(x)$ 的单调递减区间为 $\\left[k\\pi-\\frac{\\pi}{12},k\\pi+\\frac{5\\pi}{12}\\right],k\\in\\mathbb{Z}$；\n\n令 $2k\\pi-\\pi\\leqslant2x+\\frac{\\pi}{6}\\leqslant2k\\pi,k\\in\\mathbb{Z}$，解得 $k\\pi-\\frac{7\\pi}{12}\\leqslant x\\leqslant k\\pi-\\frac{\\pi}{12},k\\in\\mathbb{Z}$，所以函数 $g(x)$ 的单调递增区间为 $\\left[k\\pi-\\frac{7\\pi}{12},k\\pi-\\frac{\\pi}{12}\\right],k\\in\\mathbb{Z}$.\n\n[变式1] 解析：方法一：$f(x)=\\sin\\left(\\frac{\\pi}{3}-2x\\right)$\n\n的单调递减区间是 $g(x)=\\sin\\left(2x-\\frac{\\pi}{3}\\right)$ 的\n\n单调递增区间.\n\n由 $2k\\pi-\\frac{\\pi}{2}\\leqslant2x-\\frac{\\pi}{3}\\leqslant2k\\pi+\\frac{\\pi}{2},k\\in\\mathbb{Z}$，\n\n得 $k\\pi-\\frac{\\pi}{12}\\leqslant x\\leqslant k\\pi+\\frac{5\\pi}{12},k\\in\\mathbb{Z}$.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        446,
+        665,
+        595,
+        736
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/032-fig1.webp",
+      "kind": "source-detail",
+      "width": 270,
+      "height": 191,
+      "sourceDetail": "book/typeset/answers/figures/032-fig1.webp",
+      "cropPixels": [
+        769,
+        1622,
+        1039,
+        1813
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/032.webp",
+    "sha256": "be68df6de5a35034b42a446e027a3bef3e7fd5f34ceb2bf9a453355e17f983d9"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 17375,
+      "completion_tokens_details": {
+        "reasoning_tokens": 13917
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 21843
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 25,
+  "kind": "transcription",
+  "markdown": "第二章 函数\n\n1.（2022·浙江卷）已知 $2^a=5,\\log_8 3=b$，则 $4^{a-3b}=$（ ）\nA. $25$  B. $5$\nC. $\\frac{25}{9}$  D. $\\frac{5}{3}$\n\n2.（2023·北京卷）下列函数中，在区间 $(0,+\\infty)$ 上单调递增的是（ ）\nA. $f(x)=-\\ln x$  B. $f(x)=\\frac{1}{2^x}$\nC. $f(x)=-\\frac{1}{x}$  D. $f(x)=3^{\\lvert x-1\\rvert}$\n\n3.（2024·全国甲卷）函数 $f(x)=-x^2+(e^x-e^{-x})\\sin x$ 在区间 $[-2.8,2.8]$ 的图象大致为（ ）\n\n![第3题四个函数图象选项](figure:fig1)\n\n4.（2024·北京卷）生物丰富度指数 $d=\\frac{S-1}{\\ln N}$ 是河流水质的一个评价指标，其中 $S,N$ 分别表示河流中的生物种类数与生物个体总数。生物丰富度指数 $d$ 越大，水质越好。如果某河流治理前后的生物种类数 $S$ 没有变化，生物个体总数由 $N_1$ 变为 $N_2$，生物丰富度指数由 $2.1$ 提高到 $3.15$，则（ ）\nA. $3N_2=2N_1$  B. $2N_2=3N_1$\nC. $N_2^2=N_1^3$  D. $N_2^3=N_1^2$\n\n5.（2023·新课标Ⅰ卷）设函数 $f(x)=2^{x(x-a)}$ 在区间 $(0,1)$ 单调递减，则 $a$ 的取值范围是（ ）\nA. $(-\\infty,-2]$  B. $[-2,0)$\nC. $(0,2]$  D. $[2,+\\infty)$\n\n6.（2022·全国乙卷）如图是下列四个函数中的某个函数在区间 $[-3,3]$ 的大致图象，则该函数是（ ）\n\n![第6题函数图象](figure:fig2)\n\nA. $y=\\frac{-x^3+3x}{x^2+1}$  B. $y=\\frac{x^3-x}{x^2+1}$\nC. $y=\\frac{2x\\cos x}{x^2+1}$  D. $y=\\frac{2\\sin x}{x^2+1}$\n\n7.（2024·天津卷）设 $a=4^{0.2},b=4^{0.3}$【待核对】，$c=\\log_{0.2}0.2$，则 $a,b,c$ 的大小关系为（ ）\nA. $a<b<c$  B. $a<c<b$\nC. $c<b<a$  D. $c<a<b$\n\n8.（2023·新课标Ⅱ卷）若 $f(x)=(x+a)\\ln\\frac{2x-1}{2x+1}$ 为偶函数，则 $a=$（ ）\nA. $-1$  B. $0$\nC. $\\frac{1}{2}$  D. $1$\n\n9.（2024·新课标Ⅱ卷）设函数 $f(x)=a(x+1)^2-1$，$g(x)=\\cos x+2ax$，当 $x\\in(-1,1)$ 时，曲线 $y=f(x)$ 与 $y=g(x)$ 恰有一个交点，则 $a=$（ ）\nA. $-1$  B. $\\frac{1}{2}$\nC. $1$  D. $2$\n\n10.（2022·新高考Ⅱ卷）已知函数 $f(x)$ 的定义域为 $\\mathbf{R}$，且 $f(x+y)+f(x-y)=f(x)f(y)$，$f(1)=1$，则 $\\sum_{k=1}^{22}f(k)=$（ ）\nA. $-3$  B. $-2$\nC. $0$  D. $1$\n\n11.（2024·新课标Ⅰ卷）已知函数 $f(x)$ 的定义域为 $\\mathbf{R}$，$f(x)>f(x-1)+f(x-2)$，且当 $x<3$ 时 $f(x)=x$，则下列结论中一定正确的是（ ）\nA. $f(10)>100$  B. $f(20)>1000$\nC. $f(10)<1000$  D. $f(20)<10000$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        98,
+        436,
+        463,
+        647
+      ],
+      "caption": "第3题四个函数图象选项，图内标有A、B、C、D及坐标轴刻度",
+      "src": "book/typeset/extension/figures/025-fig1.svg",
+      "kind": "source-trace",
+      "width": 635,
+      "height": 520,
+      "sourceDetail": "book/typeset/extension/figures/025-fig1.webp",
+      "cropPixels": [
+        170,
+        1070,
+        805,
+        1590
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-3.jpg",
+      "traceSourceSha256": "691d09d165abc576480173e7b1348c158bf153f9317337845971f2ca8d7478ea",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-3.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        638,
+        200,
+        792,
+        277
+      ],
+      "caption": "第6题函数在区间[-3,3]的大致图象，图内标有坐标轴刻度",
+      "src": "book/typeset/extension/figures/025-fig2.svg",
+      "kind": "source-trace",
+      "width": 268,
+      "height": 188,
+      "sourceDetail": "book/typeset/extension/figures/025-fig2.webp",
+      "cropPixels": [
+        1108,
+        492,
+        1376,
+        680
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-3.jpg",
+      "traceSourceSha256": "19adf080721dc65668bdada808d7ed4fc064261fd6a23222946cdafde3406e6a",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-3.png"
+    }
+  ],
+  "uncertain": [
+    "第7题右栏第一行 b=4^{0.3} 的指数末位数字模糊，正文按0.3转录并标注【待核对】"
+  ],
+  "source": {
+    "asset": "book/extension/pages/025.webp",
+    "sha256": "ecf9b1ff09b4051bb292791c2f2113b8ae019f098d988f270e316780d938d9dd"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 14454,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 15805
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "逐幅按源页重新定位配图，核对标签、完整边界、连线和实虚线；裁剪证据在各图sourceReviewEvidence。照片保留源图，线稿按源笔画矢量化，输出另行核对。"
+      }
+    ]
+  }
+}

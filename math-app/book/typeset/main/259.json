@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 259,
+  "kind": "transcription",
+  "markdown": "## 融合问题（一）\n\n**类型一** 以三角函数为背景的融合问题\n\n**例1** （2026·湖北重点中学联考）如图1，在 $\\triangle ABC$ 中，内角 $\\angle BAC,B,C$ 所对的边分别为 $a,b,c$，已知\n$$\n\\frac{\\sin\\angle BAC+\\sin B}{c}=\\frac{\\sin B+\\sin C}{a-b}.\n$$\n(1) 求 $\\angle BAC$；\n(2) 若 $BC=3BD$，$\\overrightarrow{AB}\\cdot\\overrightarrow{AD}=0$，$\\lvert\\overrightarrow{AD}\\rvert=2$，将 $\\triangle ABD$ 沿 $AD$ 折成直二面角 $B'-AD-C$（如图2），求直线 $AB'$ 与平面 $B'CD$ 所成角的正弦值。\n\n![图1 三角形ABC及点D示意图](figure:fig1)\n\n![图2 折叠后直二面角示意图](figure:fig2)\n\n**训练** 已知函数 $f(x)=\\sin(\\omega x+\\varphi)(\\omega>0)$。\n\n(1) 若 $\\omega=\\varphi=\\frac{\\pi}{2}$，求曲线 $y=f(x)$ 的对称中心；\n\n(2) 若 $f(0)=\\frac{\\sqrt{3}}{2}$，$f(1)=0$，将所有符合条件的 $\\omega$ 按从小到大的顺序排列，构成数列 $\\{a_n\\}$，记 $S_n$ 为数列 $\\{a_n\\}$ 的前 $n$ 项和，求 $S_{20}$。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        120,
+        285,
+        213,
+        327
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/259-fig1.webp",
+      "kind": "source-detail",
+      "width": 187,
+      "height": 119,
+      "sourceDetail": "book/typeset/main/figures/259-fig1.webp",
+      "cropPixels": [
+        201,
+        695,
+        388,
+        814
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        275,
+        276,
+        371,
+        324
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/259-fig2.webp",
+      "kind": "source-detail",
+      "width": 184,
+      "height": 171,
+      "sourceDetail": "book/typeset/main/figures/259-fig2.webp",
+      "cropPixels": [
+        473,
+        643,
+        657,
+        814
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/259.webp",
+    "sha256": "858a7343580b29a59cb410a3ef20f1b27edb78716e02b91790bd44256220c275"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 12009,
+      "completion_tokens_details": {
+        "reasoning_tokens": 11535
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 13360
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

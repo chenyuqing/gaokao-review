@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 4,
+  "kind": "transcription",
+  "markdown": "证明：设指数函数 $y=a^x(a>0,\\text{且 }a\\neq1)$ 上的任意一点 $P(x_0,y_0)$ 关于直线 $y=x$ 的对称点为 $Q(m,n)$，\n\n则\n$$\n\\begin{cases}\n\\dfrac{x_0+m}{2}=\\dfrac{y_0+n}{2},\\\\\n\\dfrac{n-y_0}{m-x_0}=-1,\n\\end{cases}\n$$\n解得\n$$\n\\begin{cases}\nm=y_0,\\\\\nn=x_0.\n\\end{cases}\n$$\n代入 $y_0=a^{x_0}$ 得 $m=a^n$，即 $n=\\log_a m$，故点 $Q(m,n)$ 在对数函数 $y=\\log_a x(a>0,\\text{且 }a\\neq1)$ 的图象上，因此指数函数 $y=a^x(a>0,\\text{且 }a\\neq1)$ 的图象与对数函数 $y=\\log_a x(a>0,\\text{且 }a\\neq1)$ 的图象关于直线 $y=x$ 对称。\n\n**典例剖析**\n\n【典例】（2026·贵阳模拟）设 $x_1,x_2$ 分别是函数 $f(x)=x-\\frac{1}{a^x}$ 和 $g(x)=x\\log_a x-1$ 的零点，其中 $a>1$，则 $x_1+81x_2$ 的取值范围是（    ）\n\nA. $(81,+\\infty)$  \nB. $(82,+\\infty)$  \nC. $(83,+\\infty)$  \nD. $(84,+\\infty)$\n\n**方法归纳**\n\n反函数的常用性质\n\n(1) 对称性：原函数与反函数的图象关于直线 $y=x$ 对称。若已知原函数图象上的点 $(a,b)$，则反函数图象上必有对称点 $(b,a)$；\n\n(2) 单调性：原函数与反函数的单调性相同。若原函数是增函数，则反函数也是增函数；\n\n(3) 值域与定义域互换：原函数的值域是反函数的定义域，原函数的定义域是反函数的值域。\n\n**尝试练习**\n\n1. 若函数 $f(x)$ 与 $g(x)=a^x(a>0\\text{ 且 }a\\neq1)$ 互为反函数，且 $g(x)$ 的图象过点 $(-2,9)$，则 $f(1)+f(3)=$ （    ）\n\nA. $-\\frac{1}{2}$  \nB. $-1$  \nC. $\\frac{3}{2}$  \nD. $1$\n\n2. （2026·衡水模拟）已知 $x,y\\in\\mathbf{R},x+2^{2x-1}=1$，$4y+\\log_2 y=0$，则 $\\frac{1}{2}x+y=$ ________.\n\n**拓展3 部分奇偶性**\n\n1. 半奇函数\n\n若函数 $f(x)$ 是奇函数，则称函数 $g(x)=f(x)+c$（$c$ 为常数，$c\\neq0$）为半奇函数。\n\n半奇函数的性质与奇函数性质的区别为，半奇函数满足 $g(x)+g(-x)=2c$，$g(x)$ 的图象关于点 $(0,c)$ 对称，利用此性质可以进行求值。\n\n2. 函数的奇偶性分解\n\n若函数 $f(x)$ 是奇函数，函数 $g(x)$ 为偶函数，若存在函数 $h(x)=f(x)+g(x)$，则称函数 $h(x)$ 具有部分奇偶性。\n\n根据函数 $f(x),g(x)$ 的奇偶性可以得到 $h(-x_0)$ 和 $h(x_0)$ 的关系，可以求出 $h(-x_0)$ 的值。\n\n**典例剖析**\n\n【典例】（2026·上海模拟）已知 $f(x)=e^x-e^{-x}+4$，若 $f(a-2)+f(a^2)<8$，则实数 $a$ 的取值范围是（    ）\n\nA. $(-1,2)$  \nB. $(-2,1)$  \nC. $(-\\infty,-1)\\cup(2,+\\infty)$  \nD. $(-\\infty,-2)\\cup(1,+\\infty)$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/004.webp",
+    "sha256": "a46b16c6c8b08e970d624d063f8b857c6f81b40d947f6da5f61c9da3f36cdd36"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 9106,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 10457
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

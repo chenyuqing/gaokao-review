@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 137,
+  "kind": "transcription",
+  "markdown": "则 $z=-\\frac{1}{2}\\pm\\frac{\\sqrt{3}}{2}\\mathrm{i}$，\n\n所以 $z$ 的实部为 $-\\frac{1}{2}$，虚部为 $\\pm\\frac{\\sqrt{3}}{2}$，\n\n$|z|=1$，$z$ 不可能为纯虚数。\n\n9. 解析：选 AD。因为 $z_1=\\sqrt{3}+\\mathrm{i}$，所以\n\n$$|z_1|=\\sqrt{(\\sqrt{3})^2+1^2}=2，$$\n\nA 正确；\n\n由题意可知，$\\overrightarrow{OZ_1}=(\\sqrt{3},1)$，$\\overrightarrow{OZ_2}=(x,y)$，若\n\n$$\\overrightarrow{OZ_1}\\parallel\\overrightarrow{OZ_2}，$$\n\n则 $\\sqrt{3}y-x=0$，B 错误；\n\n若 $\\overrightarrow{OZ_1}\\perp\\overrightarrow{OZ_2}$，则 $\\sqrt{3}x+y=0$，即 $y=-\\sqrt{3}x$。\n\n故 $z_1z_2=(\\sqrt{3}+\\mathrm{i})(x+y\\mathrm{i})=(\\sqrt{3}x-y)+(x+\\sqrt{3}y)\\mathrm{i}=2\\sqrt{3}x-2x\\mathrm{i}$。\n\n当 $x=0$ 时，$z_1z_2=0$；\n\n当 $x\\ne0$ 时，$z_1z_2\\ne0$，C 错误；\n\n若 $|z_1-z_2|=\\sqrt{3}$，则 $|(\\sqrt{3}+\\mathrm{i})-(x+y\\mathrm{i})|=\\sqrt{3}$，即 $(x-\\sqrt{3})^2+(y-1)^2=3$，则 $|z_2|$ 表示圆 $(x-\\sqrt{3})^2+(y-1)^2=3$ 上的点到原点的距离，故 $|z_2|$ 的最大值为 $\\sqrt{(\\sqrt{3})^2+1^2}+\\sqrt{3}=2+\\sqrt{3}$，D 正确。\n\n10. 解析：因为 $z$ 为纯虚数，所以\n\n$$\\begin{cases}a-\\sqrt{2}=0，\\ a\\ne0。\\end{cases}$$\n\n解得 $a=\\sqrt{2}$，所以\n\n$$\\frac{a+\\mathrm{i}^7}{1+a\\mathrm{i}}=\\frac{\\sqrt{2}-\\mathrm{i}}{1+\\sqrt{2}\\mathrm{i}}=\\frac{(\\sqrt{2}-\\mathrm{i})(1-\\sqrt{2}\\mathrm{i})}{(1+\\sqrt{2}\\mathrm{i})(1-\\sqrt{2}\\mathrm{i})}=-\\mathrm{i}。$$\n\n答案：$-\\mathrm{i}$\n\n11. 解析：因为 $\\overrightarrow{CA}=\\overrightarrow{OA}-\\overrightarrow{OC}$，所以向量 $\\overrightarrow{CA}$ 所对应的复数为 $(3+2\\mathrm{i})-(-2+4\\mathrm{i})=5-2\\mathrm{i}$。\n\n$\\overrightarrow{OB}=\\overrightarrow{OA}+\\overrightarrow{OC}$，所以向量 $\\overrightarrow{OB}$ 所对应的复数为 $(3+2\\mathrm{i})+(-2+4\\mathrm{i})=1+6\\mathrm{i}$。\n\n答案：$5-2\\mathrm{i}$，$1+6\\mathrm{i}$\n\n12. 解析：由题意设 $z=a+b\\mathrm{i}(a,b\\in\\mathbb{R},a<0,b>0)$，则 $\\bar{z}=a-b\\mathrm{i}$。\n\n因为 $|z+\\bar{z}|=|z-\\bar{z}|=|z|^2$，\n\n则 $|2a|=|2b\\mathrm{i}|=a^2+b^2$，\n\n即 $|a|=|b|=\\frac{a^2+b^2}{2}$，解得 $|a|=|b|=1$。\n\n因为 $a<0$，$b>0$，所以 $a=-1$，$b=1$，\n\n所以 $z=-1+\\mathrm{i}$。\n\n答案：$-1+\\mathrm{i}$\n\n13. 解析：选 C。$1-\\sqrt{3}\\mathrm{i}=2\\left(\\frac{1}{2}-\\frac{\\sqrt{3}}{2}\\mathrm{i}\\right)$\n\n$$=2\\left[\\cos\\left(-\\frac{\\pi}{3}\\right)+\\mathrm{i}\\sin\\left(-\\frac{\\pi}{3}\\right)\\right]，$$\n\n所以 $(1-\\sqrt{3}\\mathrm{i})^{2025}$\n\n$$=2^{2025}\\left[\\cos\\left(-\\frac{2025\\pi}{3}\\right)+\\mathrm{i}\\sin\\left(-\\frac{2025\\pi}{3}\\right)\\right]$$\n\n$$=-2^{2025}。$$\n\n14. 解析：设 $z=a+b\\mathrm{i}$，$a,b\\in\\mathbb{R}$，则 $\\bar{z}=a-b\\mathrm{i}$，因为 $z^2=\\bar{z}^2$，即 $(a+b\\mathrm{i})^2=(a-b\\mathrm{i})^2$，\n\n则 $ab=0$，又 $|z|\\le1$，即 $a^2+b^2\\le1$，则复数 $z$ 在复平面内对应的点的轨迹为以 $(0,0)$ 为圆心的单位圆内的两条线段 $BD$，$CE$，而 $|z-2-3\\mathrm{i}|=\\sqrt{(a-2)^2+(b-3)^2}$ 表示点 $(a,b)$ 到点 $A(2,3)$ 的距离，由图可知，$\\min\\{\\lvert AB\\rvert,\\lvert AC\\rvert\\}$ 为 $|z-2-3\\mathrm{i}|$ 的最小值，\n\n![复平面内的线段轨迹及点 A 示意图](figure:fig1)\n\n而 $|AB|=\\sqrt{(2-0)^2+(3-1)^2}=2\\sqrt{2}$，\n\n$|AC|=\\sqrt{(2-1)^2+(3-0)^2}=\\sqrt{10}>2\\sqrt{2}$，\n\n所以 $|z-2-3\\mathrm{i}|$ 的最小值为 $2\\sqrt{2}$。\n\n答案：$2\\sqrt{2}$\n\n15. 解：（1）设 $z_1=a+b\\mathrm{i}(b>0,a,b\\in\\mathbb{R})$，则 $z_2=a-b\\mathrm{i}$，由题意知 $z_1+z_2=2a=2$，$z_1z_2=k$，\n\n所以 $a=1$。\n\n因为 $|z_1-z_2|=2$，所以 $|2b\\mathrm{i}|=2$，解得 $b=1$（负值已舍去），\n\n所以 $z_1=1+\\mathrm{i}$，$z_2=1-\\mathrm{i}$，所以 $k=z_1z_2=2$。\n\n（2）因为 $\\frac{z_1}{z_2}=\\frac{1+\\mathrm{i}}{1-\\mathrm{i}}=\\mathrm{i}$，$\\mathrm{i}^{4n+1}=\\mathrm{i}$，$\\mathrm{i}^{4n+2}=-1$，\n\n$\\mathrm{i}^{4n+3}=-\\mathrm{i}$，$\\mathrm{i}^{4n+4}=1$，$n\\in\\mathbb{N}$，\n\n所以 $\\frac{z_1}{z_2}+\\left(\\frac{z_1}{z_2}\\right)^2+\\left(\\frac{z_1}{z_2}\\right)^3+\\cdots+\\left(\\frac{z_1}{z_2}\\right)^{2025}$\n\n$$=\\mathrm{i}+\\mathrm{i}^2+\\mathrm{i}^3+\\cdots+\\mathrm{i}^{2025}$$\n\n$$=(\\mathrm{i}-1-\\mathrm{i}+1)\\times506+\\mathrm{i}=\\mathrm{i}。$$\n\n周测十\n\n1. 解析：选 C。$(\\boldsymbol{a}+2\\boldsymbol{b})\\cdot(\\boldsymbol{a}-3\\boldsymbol{b})=\\boldsymbol{a}^2-6\\boldsymbol{b}^2-\\boldsymbol{a}\\cdot\\boldsymbol{b}$\n\n$$=|\\boldsymbol{a}|^2-6|\\boldsymbol{b}|^2-|\\boldsymbol{a}||\\boldsymbol{b}|\\cos60^\\circ=4^2-6\\times3^2-4\\times3\\times\\frac{1}{2}=-44。$$\n\n2. 解析：选 C。由 $z\\cdot(1+\\mathrm{i})=2-\\mathrm{i}$，得 $z=\\frac{2-\\mathrm{i}}{1+\\mathrm{i}}$\n\n$$=\\frac{(2-\\mathrm{i})(1-\\mathrm{i})}{(1+\\mathrm{i})(1-\\mathrm{i})}=\\frac{1}{2}-\\frac{3}{2}\\mathrm{i}，$$\n\n则 $\\bar{z}=\\frac{1}{2}+\\frac{3}{2}\\mathrm{i}$，\n\n所以 $z+\\bar{z}=1$。\n\n3. 解析：选 A。如图，设点 $A(3,3)$，$B(0,2)$，$C(2,0)$，由题意知，视风风速对应的向量为 $\\overrightarrow{AB}$，船速对应的向量为 $\\overrightarrow{CA}$，因为船行风风速对应的向量与船速对应的向量为相反向量，所以船行风风速对应的向量为 $\\overrightarrow{AC}$，则真风风速对应的向量为 $\\overrightarrow{AB}-\\overrightarrow{AC}=\\overrightarrow{CB}=(-2,2)$。\n\n![含 A、B、C、视风风速、船速及船行风速标签的坐标向量图](figure:fig2)\n\n$|\\overrightarrow{CB}|=\\sqrt{(-2)^2+2^2}=2\\sqrt{2}$，而 $2\\sqrt{2}\\in(1.6,3.3)$，故该时刻的真风为轻风。\n\n4. 解析：选 D。$\\boldsymbol{a}+\\boldsymbol{b}-2\\boldsymbol{c}=0$，所以 $\\boldsymbol{a}+\\boldsymbol{b}=2\\boldsymbol{c}$，两边平方可得 $\\boldsymbol{a}^2+2\\boldsymbol{a}\\cdot\\boldsymbol{b}+\\boldsymbol{b}^2=4\\boldsymbol{c}^2$。\n\n又 $|\\boldsymbol{a}|=|\\boldsymbol{b}|=1$，$|\\boldsymbol{c}|=\\frac{\\sqrt{3}}{2}$，所以 $1+2\\boldsymbol{a}\\cdot\\boldsymbol{b}+1=3$，得 $\\boldsymbol{a}\\cdot\\boldsymbol{b}=\\frac{1}{2}$，又 $\\boldsymbol{c}=\\frac{1}{2}(\\boldsymbol{a}+\\boldsymbol{b})$，\n\n所以 $\\cos\\langle\\boldsymbol{a},\\boldsymbol{c}\\rangle=\\frac{\\boldsymbol{a}\\cdot\\boldsymbol{c}}{|\\boldsymbol{a}||\\boldsymbol{c}|}=\\frac{\\frac{1}{2}\\boldsymbol{a}\\cdot(\\boldsymbol{a}+\\boldsymbol{b})}{\\frac{\\sqrt{3}}{2}}$\n\n$$=\\frac{\\boldsymbol{a}^2+\\boldsymbol{a}\\cdot\\boldsymbol{b}}{\\sqrt{3}}=\\frac{1+\\frac{1}{2}}{\\sqrt{3}}=\\frac{\\sqrt{3}}{2}。$$\n\n5. 解析：选 C。因为 $\\overrightarrow{AP}=|\\overrightarrow{AB}|\\cdot\\overrightarrow{AC}+|\\overrightarrow{AC}|\\cdot\\overrightarrow{AB}$，所以 $\\overrightarrow{AP}=|\\overrightarrow{AB}||\\overrightarrow{AC}|\\left(\\frac{\\overrightarrow{AC}}{|\\overrightarrow{AC}|}+\\frac{\\overrightarrow{AB}}{|\\overrightarrow{AB}|}\\right)$。根据平行四边形法则知向量 $\\frac{\\overrightarrow{AC}}{|\\overrightarrow{AC}|}+\\frac{\\overrightarrow{AB}}{|\\overrightarrow{AB}|}$ 与三角形中 $\\angle BAC$ 的平分线所在直线的方向向量共线，而向量 $\\overrightarrow{AP}$ 与\n\n$$\\frac{\\overrightarrow{AC}}{|\\overrightarrow{AC}|}+\\frac{\\overrightarrow{AB}}{|\\overrightarrow{AB}|}$$\n\n共线，所以直线 $AP$ 一定经过 $\\triangle ABC$ 的内心。\n\n6. 解析：选 B。如图，取 $AB$ 的中点 $M$，连接 $DM$。\n\n![标有 A、B、C、D、E、M 的几何图](figure:fig3)\n\n因为\n\n$$\\frac{\\overrightarrow{DE}\\cdot\\overrightarrow{DA}}{|\\overrightarrow{DA}|}=\\frac{\\overrightarrow{DE}\\cdot\\overrightarrow{DB}}{|\\overrightarrow{DB}|}，$$\n\n所以 $|\\overrightarrow{DE}|\\cos\\angle EDA=|\\overrightarrow{DE}|\\cos\\angle EDB$，即 $\\cos\\angle EDA=\\cos\\angle EDB$，所以点 $E$ 在 $\\angle BDA$ 的平分线上。\n\n因为 $DA=DB$，所以点 $E$ 在线段 $DM$ 上，设 $\\overrightarrow{DE}=\\lambda\\overrightarrow{DM}$，$\\lambda\\in[0,1]$，所以 $\\overrightarrow{CE}=\\overrightarrow{CD}+\\lambda\\overrightarrow{DM}$。\n\n易知 $\\overrightarrow{DM}=\\overrightarrow{DA}+\\overrightarrow{AM}=\\overrightarrow{CB}-\\frac{1}{2}\\overrightarrow{CD}$，\n\n所以 $\\overrightarrow{CE}=\\overrightarrow{CD}+\\lambda\\left(\\overrightarrow{CB}-\\frac{1}{2}\\overrightarrow{CD}\\right)=\\lambda\\overrightarrow{CB}+\\left(1-\\frac{\\lambda}{2}\\right)\\overrightarrow{CD}$。因为 $\\overrightarrow{CE}=x\\overrightarrow{CB}+y\\overrightarrow{CD}$，所以 $x+y=\\lambda+1-\\frac{\\lambda}{2}=1+\\frac{\\lambda}{2}$。因为 $\\lambda\\in[0,1]$，\n\n所以 $x+y\\in\\left[1,\\frac{3}{2}\\right]$。\n\n7. 解析：选 BC。$z_1+z_2=7+\\mathrm{i}$ 的虚部为 $1$，故 A 错误；$4z_1-3z_2=11\\mathrm{i}$ 为纯虚数，故 B 正确；\n\n$z_1z_2=(3+2\\mathrm{i})(4-\\mathrm{i})=14+5\\mathrm{i}$，其在复平面内对应的点 $(14,5)$ 位于第一象限，故 C 正确；\n\n$$\\left\\lvert\\frac{z_2}{\\mathrm{i}}\\right\\rvert=\\left\\lvert\\frac{4-\\mathrm{i}}{\\mathrm{i}}\\right\\rvert=|-1-4\\mathrm{i}|=\\sqrt{17}，\\quad |z_1|+4=\\sqrt{13}+4，$$\n\n$\\left\\lvert\\frac{z_2}{\\mathrm{i}}\\right\\rvert\\ne|z_1|+4$，故 D 错误。\n\n8. 解析：选 BCD。由题意得 $|\\boldsymbol{a}|=2$，所以与向量 $\\boldsymbol{a}$ 共线的单位向量为 $\\pm\\frac{1}{2}\\boldsymbol{a}$，故 A 错误；\n\n设平面向量 $\\boldsymbol{a}$，$\\boldsymbol{b}$ 的夹角为 $\\theta$，因为 $\\boldsymbol{a}\\perp(\\boldsymbol{a}-\\boldsymbol{b})$，\n\n所以 $\\boldsymbol{a}\\cdot(\\boldsymbol{a}-\\boldsymbol{b})=\\boldsymbol{a}^2-\\boldsymbol{a}\\cdot\\boldsymbol{b}=2^2-2\\times4\\cos\\theta=0$，\n\n所以 $\\cos\\theta=\\frac{1}{2}$，又 $\\theta\\in[0,\\pi]$，所以 $\\theta=\\frac{\\pi}{3}$，故 B 正确；\n\n因为 $|\\boldsymbol{a}-\\boldsymbol{b}|=\\sqrt{(\\boldsymbol{a}-\\boldsymbol{b})^2}=\\sqrt{\\boldsymbol{a}^2-2\\boldsymbol{a}\\cdot\\boldsymbol{b}+\\boldsymbol{b}^2}=2\\sqrt{3}$，故 C 正确；\n\n如图，设 $\\overrightarrow{OA}=\\boldsymbol{a}$，$\\overrightarrow{OB}=\\boldsymbol{b}$，$\\overrightarrow{OC}=\\boldsymbol{c}$，由上可知 $\\angle AOB=\\frac{\\pi}{3}$。\n\n![含 A、B、C、O 的圆与向量图](figure:fig4)\n\n由 $\\boldsymbol{a}\\perp(\\boldsymbol{a}-\\boldsymbol{b})$ 得 $OA\\perp AB$，因为 $|\\boldsymbol{c}-\\boldsymbol{b}|=\\sqrt{3}$，所以 $|BC|=\\sqrt{3}$，可知点 $C$ 在以点 $B$ 为圆心、$\\sqrt{3}$ 为半径的圆上，所以 $|\\boldsymbol{c}-\\boldsymbol{a}|=|AC|\\in[|AB|-\\sqrt{3},|AB|+\\sqrt{3}]$，即 $|\\boldsymbol{c}-\\boldsymbol{a}|=|AC|\\in[\\sqrt{3},3\\sqrt{3}]$，故 D 正确。\n\n9. 解析：如图，因为四边形 $ABCD$ 为平行四边形，$E$ 为 $BD$ 的中点，所以 $E$ 为 $AC$ 的中点，\n\n![标有 A、B、C、D、E 的平行四边形图](figure:fig5)\n\n所以 $\\overrightarrow{AB}=\\overrightarrow{AC}+\\overrightarrow{CB}=2\\overrightarrow{EC}-\\overrightarrow{BC}=2\\overrightarrow{EC}-\\overrightarrow{AD}$，所以 $m=-1$，$n=2$，所以 $m-n=-1-2=-3$。\n\n答案：$-3$\n\n10. 解析：因为 $|\\boldsymbol{b}|=\\sqrt{9^2+18^2}=9\\sqrt{5}$，$\\boldsymbol{a}\\cdot\\boldsymbol{b}=|\\boldsymbol{a}||\\boldsymbol{b}|\\cos\\frac{\\pi}{3}=2\\sqrt{5}\\times9\\sqrt{5}\\times\\frac{1}{2}=45$，",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        255,
+        793,
+        326,
+        876
+      ],
+      "caption": "复平面坐标轴及 O、A、B、C、D、E 示意图",
+      "src": "book/typeset/answers/figures/137-fig1.webp",
+      "kind": "source-detail",
+      "width": 123,
+      "height": 203
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        398,
+        550,
+        569,
+        648
+      ],
+      "caption": "含 A、B、C、坐标轴刻度及视风风速、船速、船行风速标签的坐标向量图",
+      "src": "book/typeset/answers/figures/137-fig2.webp",
+      "kind": "source-detail",
+      "width": 297,
+      "height": 240
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        825,
+        103,
+        943,
+        172
+      ],
+      "caption": "标有 A、B、C、D、E、M 的几何图",
+      "src": "book/typeset/answers/figures/137-fig3.webp",
+      "kind": "source-detail",
+      "width": 205,
+      "height": 169
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        825,
+        651,
+        943,
+        731
+      ],
+      "caption": "含 A、B、C、O 的圆与向量示意图",
+      "src": "book/typeset/answers/figures/137-fig4.webp",
+      "kind": "source-detail",
+      "width": 205,
+      "height": 196
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        842,
+        815,
+        939,
+        872
+      ],
+      "caption": "标有 A、B、C、D、E 的平行四边形图",
+      "src": "book/typeset/answers/figures/137-fig5.webp",
+      "kind": "source-detail",
+      "width": 168,
+      "height": 140
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/137.webp",
+    "sha256": "cb46fbc45da112010f58fa4888bb40d1fd7097a80ac9374aca8427009e9b3f3a"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 16383,
+      "completion_tokens_details": {
+        "reasoning_tokens": 12445
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 20851
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

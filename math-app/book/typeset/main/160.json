@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 160,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】 几何体的表面展开图可以有不同的形状，应多实践，观察并大胆想象立体图形与表面展开图的关系，注意一定要先观察立体图形的每一个面的形状.\n注意 利用空间几何体的表面展开图可求几何体的表面积及表面上两点间的距离.\n\n训练 如图，已知正三棱柱 $ABC\\text{-}A'B'C'$ 的底面边长为 $1\\text{ cm}$，侧面积为 $9\\text{ cm}^2$，则一质点自点 $A$ 出发，沿着三棱柱的侧面绕行一周到达点 $A'$ 的最短路线的长为 ( )\nA. $\\sqrt{2}\\text{ cm}$\nB. $2\\sqrt{2}\\text{ cm}$\nC. $3\\sqrt{2}\\text{ cm}$\nD. $4\\sqrt{2}\\text{ cm}$\n\n![正三棱柱侧面绕行路径示意图](figure:fig1)\n\n温馨提示 巩固提升 $\\Rightarrow$ 请做：第七章 第3讲\n\n# 第4讲 空间直线、平面的平行\n\n**课标要求** 1. 以立体几何的定义和定理为出发点，了解空间中线面平行、面面平行的有关性质与判定定理.\n2. 能运用基本事实、定理和已获得的结论证明一些有关空间图形平行关系的简单命题.\n\n## 必备知识·自主排查\n\n### 知识梳理\n\n#### 1. 线面平行的判定定理和性质定理\n\n| 类别 | 文字语言 | 图形语言 | 符号语言 |\n| :--- | :--- | :--- | :--- |\n| 判定定理 | 如果平面外一条直线与此平面内的 $\\boxed{1}$ 平行，那么该直线与此平面平行 | ![线面平行判定定理示意图](figure:fig2) | $\\left.\\begin{array}{l} l // a \\\\ a \\subset \\alpha \\\\ l \\not\\subset \\alpha \\end{array}\\right\\} \\Rightarrow l // \\alpha$ |\n| 性质定理 | 一条直线与一个平面平行，如果过该直线的平面与此平面相交，那么该直线与 $\\boxed{2}$ 平行 | ![线面平行性质定理示意图](figure:fig3) | $\\left.\\begin{array}{l} l // \\alpha \\\\ l \\subset \\beta \\\\ \\alpha \\cap \\beta = b \\end{array}\\right\\} \\Rightarrow l // b$ |\n\n#### 2. 面面平行的判定定理和性质定理\n\n| 类别 | 文字语言 | 图形语言 | 符号语言 |\n| :--- | :--- | :--- | :--- |\n| 判定定理 | 如果一个平面内的两条 $\\boxed{3}$ 与另一个平面平行，那么这两个平面平行 | ![面面平行判定定理示意图](figure:fig4) | $\\left.\\begin{array}{l} a // \\beta \\\\ b // \\beta \\\\ a \\cap b = P \\\\ a \\subset \\alpha \\\\ b \\subset \\alpha \\end{array}\\right\\} \\Rightarrow \\alpha // \\beta$ |\n| 性质定理 | 两个平面平行，如果另一个平面与这两个平面 $\\boxed{4}$，那么两条 $\\boxed{5}$ 平行 | ![面面平行性质定理示意图](figure:fig5) | $\\left.\\begin{array}{l} \\alpha // \\beta \\\\ \\alpha \\cap \\gamma = a \\\\ \\beta \\cap \\gamma = b \\end{array}\\right\\} \\Rightarrow a // b$ |\n\n#### 常用结论\n\n1. 平行关系中的三个重要结论\n(1) 垂直于同一条直线的两个平面平行.\n(2) 平行于同一平面的两个平面平行.\n(3) 垂直于同一个平面的两条直线平行.\n\n2. 三种平行关系的转化\n\n![三种平行关系的转化流程图](figure:fig6)\n\n### 自我诊断\n\n1. 判断正误(正确的打“$\\checkmark$”，错误的打“$\\times$”)\n(1) 若直线 $l // b$，直线 $b \\subset \\alpha$，则 $l // \\alpha$. ( )\n(2) 若直线 $a // \\text{平面 } \\alpha$，$P \\in \\alpha$，则过点 $P$ 且平行于直线 $a$ 的直线有无数条. ( )\n(3) 如果一个平面内的两条直线平行于另一个平面，那么这两个平面平行. ( )\n(4) 如果两个平面平行，那么分别在这两个平面内的两条直线平行或异面. ( )",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        850,
+        60,
+        928,
+        181
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/160-fig1.svg",
+      "kind": "source-trace",
+      "width": 146,
+      "height": 308,
+      "sourceDetail": "book/typeset/main/figures/160-fig1.webp",
+      "cropPixels": [
+        1471,
+        142,
+        1617,
+        450
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "f89599d288c0d20c00c4c6bc987fbb9d6606f566c517f33bbe0bc35e7da5edf1"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        278,
+        522,
+        388,
+        575
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/160-fig2.svg",
+      "kind": "source-trace",
+      "width": 208,
+      "height": 140,
+      "sourceDetail": "book/typeset/main/figures/160-fig2.webp",
+      "cropPixels": [
+        471,
+        1277,
+        679,
+        1417
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "b6d7825b455da364e8b1c3b917f52e3074936ba5feb0e13284f6a82141cc9e24"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        278,
+        652,
+        368,
+        710
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/160-fig3.svg",
+      "kind": "source-trace",
+      "width": 214,
+      "height": 153,
+      "sourceDetail": "book/typeset/main/figures/160-fig3.webp",
+      "cropPixels": [
+        469,
+        1596,
+        683,
+        1749
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "06d40d2632d303b777498eda2fe00a707140ffc3d5c16c5fbc16d4afc9e0c23f"
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        268,
+        847,
+        378,
+        920
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/160-fig4.svg",
+      "kind": "source-trace",
+      "width": 204,
+      "height": 190,
+      "sourceDetail": "book/typeset/main/figures/160-fig4.webp",
+      "cropPixels": [
+        459,
+        2075,
+        663,
+        2265
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "3083cce60517ee5b7a5bc2323f44feade3b0bac7bf25c7d8a4f8489e789220da"
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        710,
+        432,
+        808,
+        506
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/160-fig5.svg",
+      "kind": "source-trace",
+      "width": 196,
+      "height": 225,
+      "sourceDetail": "book/typeset/main/figures/160-fig5.webp",
+      "cropPixels": [
+        1223,
+        1050,
+        1419,
+        1275
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "e138ce644ad6fba8f82a657671e10894dc570bf0bc3797315e2c91c0b80743da"
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        532,
+        674,
+        917,
+        736
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/160-fig6.svg",
+      "kind": "source-trace",
+      "width": 692,
+      "height": 172,
+      "sourceDetail": "book/typeset/main/figures/160-fig6.webp",
+      "cropPixels": [
+        916,
+        1641,
+        1608,
+        1813
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "ce187a9ced1c18dd5d8c9dc0fc213545f72ed555fa03631006a394dff58606dc"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/160.webp",
+    "sha256": "9ef0f9813ee8973243d3395a5d3d032bc3c4c451bb59f0feb677b9c5b64e634d"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 2821,
+      "total_tokens": 4252,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1531
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

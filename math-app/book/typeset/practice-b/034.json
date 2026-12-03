@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 34,
+  "kind": "transcription",
+  "markdown": "6. (15 分)(2026·温州适应性考试)已知函数 $f(x)=\\ln(x+1)+\\frac{ax}{x+1}(a\\in\\mathbf{R})$.\n(1)讨论 $f(x)$ 的单调性;(6 分)\n(2)若 $f(x)$ 在区间 $(-1,0)$ 上恰有一个零点,求 $a$ 的取值范围.(9 分)\n\n7. (15 分)(2026·合肥质量检测)已知函数 $f(x)=(x-1)e^x-ax-b$,曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线方程为 $x+y+2=0$.\n(1)求 $a,b$ 的值;(4 分)\n(2)讨论 $f(x)$ 的零点个数,并证明所有零点之和为 $0$.(11 分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/034.webp",
+    "sha256": "69645d5fc4f8b0885f7bf1bf3181a52aa91717dba0543ef92fc761c15fac83a8"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 1168,
+      "completion_tokens_details": {
+        "reasoning_tokens": 952
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 2519
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

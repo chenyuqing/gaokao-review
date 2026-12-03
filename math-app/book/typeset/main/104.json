@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 104,
+  "kind": "transcription",
+  "markdown": "C. 把曲线 $C_{1}$ 上各点的横坐标缩短到原来的 $\\dfrac{1}{2}$，纵坐标不变，再把得到的曲线向左平移 $\\dfrac{\\pi}{6}$ 个单位长度，得到曲线 $C_{2}$\n\nD. 把曲线 $C_{1}$ 上各点的横坐标缩短到原来的 $\\dfrac{1}{2}$，纵坐标不变，再把得到的曲线向左平移 $\\dfrac{\\pi}{12}$ 个单位长度，得到曲线 $C_{2}$\n\n**【感悟进阶】** (1)解题时分清原函数与变换后的函数。\n\n(2)异名三角函数图象变换要利用诱导公式 $\\sin\\alpha=\\cos\\left(\\alpha-\\dfrac{\\pi}{2}\\right)$，$\\cos\\alpha=\\sin\\left(\\alpha+\\dfrac{\\pi}{2}\\right)$ 将异名函数转换成同名函数。\n\n(3)无论是先平移再伸缩，还是先伸缩再平移，只要平移 $\\lvert\\varphi\\rvert$ 个单位长度，都是自变量 $x$ 变为 $x\\pm\\lvert\\varphi\\rvert$，而不是 $\\omega x$ 变为 $\\omega x\\pm\\lvert\\varphi\\rvert$。\n\n**【训练】** 1. 把函数 $y=f(x)$ 图象上所有点的横坐标缩短到原来的 $\\dfrac{1}{2}$，纵坐标不变，再把所得曲线向右平移 $\\dfrac{\\pi}{3}$ 个单位长度，得到函数 $y=\\sin\\left(x-\\dfrac{\\pi}{4}\\right)$ 的图象，则 $f(x)=$ ( )\n\nA. $\\sin\\left(\\dfrac{x}{2}-\\dfrac{7\\pi}{12}\\right)$\n\nB. $\\sin\\left(\\dfrac{x}{2}+\\dfrac{\\pi}{12}\\right)$\n\nC. $\\sin\\left(2x-\\dfrac{7\\pi}{12}\\right)$\n\nD. $\\sin\\left(2x+\\dfrac{\\pi}{12}\\right)$\n\n2. (2026·绍兴模拟)将函数 $y=\\sin 2x$ 的图象向左平移 $\\varphi$ 个单位长度后得到函数 $y=\\cos 2x$ 的图象，则 $\\varphi$ 可以是 ( )\n\nA. $\\dfrac{\\pi}{4}$\n\nB. $\\dfrac{\\pi}{2}$\n\nC. $\\dfrac{3\\pi}{4}$\n\nD. $\\pi$\n\n**考点三 求函数 $y=A\\sin(\\omega x+\\varphi)$ 的解析式**\n\n**例3** (2026·稽阳模拟)已知函数 $f(x)=A\\sin(\\omega x+\\varphi)$ $(A>0$，$\\omega>0$，$\\lvert\\varphi\\rvert<\\dfrac{\\pi}{2})$ 的部分图象如图所示，$y=f(x)$ 的图象与 $y$ 轴交于点 $C$，$D(5,0)$，$B(2,A)$，且 $\\overrightarrow{BC}\\cdot\\overrightarrow{CD}=0$，则 $f(4)=$ ( )\n\nA. $4$\n\nB. $2\\sqrt{5}$\n\nC. $\\sqrt{10}$\n\nD. $4\\sqrt{2}$\n\n**【感悟进阶】** 根据三角函数图象求解析式的三个关键\n\n(1)根据最大值或最小值求出 $A$ 的值。\n\n(2)根据周期求出 $\\omega$ 的值。\n\n(3)求 $\\varphi$ 的常用方法如下：①代入法：把图象上一个已知点的坐标代入(此时要注意该点的位置)或把图象的最高点或最低点的坐标代入。②五点法：确定 $\\varphi$ 的值时，往往以寻找“五点法”中的特殊点作为突破口。\n\n**【训练】** 1. 函数 $f(x)=\\tan(\\omega x+\\varphi)$ $(\\omega>0$，$\\lvert\\varphi\\rvert<\\dfrac{\\pi}{2})$ 的图象如图所示，图中阴影部分的面积为 $6\\pi$，则 $f\\left(\\dfrac{2\\ 026\\pi}{3}\\right)=$ ( )\n\nA. $-\\dfrac{\\sqrt{3}}{3}$\n\nB. $-\\sqrt{3}$\n\nC. $\\dfrac{\\sqrt{3}}{3}$\n\nD. $\\sqrt{3}$\n\n![第1题图：正切函数图象与阴影区域](figure:fig2)\n\n![第2题图：余弦函数图象](figure:fig3)\n\n2. 已知函数 $f(x)=2\\cos(\\omega x+\\varphi)$ $(\\omega>0$，$\\lvert\\varphi\\rvert<\\dfrac{\\pi}{2})$ 的部分图象如图所示，其中 $f\\left(\\dfrac{\\pi}{3}\\right)=0$，$f\\left(\\dfrac{13\\pi}{12}\\right)=2$，则 $f(x)=$ ________。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        788,
+        92,
+        932,
+        188
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/104-fig1.webp",
+      "kind": "source-detail",
+      "width": 260,
+      "height": 249,
+      "sourceDetail": "book/typeset/main/figures/104-fig1.webp",
+      "cropPixels": [
+        1364,
+        218,
+        1624,
+        467
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        522,
+        738,
+        682,
+        828
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/104-fig2.webp",
+      "kind": "source-detail",
+      "width": 306,
+      "height": 254,
+      "sourceDetail": "book/typeset/main/figures/104-fig2.webp",
+      "cropPixels": [
+        902,
+        1808,
+        1208,
+        2062
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        742,
+        742,
+        932,
+        828
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/104-fig3.webp",
+      "kind": "source-detail",
+      "width": 345,
+      "height": 247,
+      "sourceDetail": "book/typeset/main/figures/104-fig3.webp",
+      "cropPixels": [
+        1279,
+        1817,
+        1624,
+        2064
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/104.webp",
+    "sha256": "bb33852383393809fb1dbab74fd6d223793f4237c11b1348bab7648c3eae9a91"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-qwen3-8-flash",
+    "usage": {
+      "prompt_tokens": 2885,
+      "completion_tokens": 2529,
+      "total_tokens": 5414,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 256
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 196,
+  "kind": "transcription",
+  "markdown": "# 第 4 讲 直线、圆的几何性质\n\n**课标要求** 1. 能解决与圆有关的切线、弦长、最值问题. 2. 通过求与圆有关的轨迹问题,体会求轨迹方程的一般方法.\n\n### 考点一 圆的切线与弦长问题\n\n#### 角度 1 切线问题\n\n**例 1** (1)(2026·温州模拟)若方向向量为 $(1,-2)$ 的直线 $l$ 与圆 $(x-1)^2+y^2=5$ 相切,则直线 $l$ 的方程可以是 ( )\n\nA. $x+2y+7=0$\nB. $2x+y+3=0$\nC. $x+2y-6=0$\nD. $2x+y-6=0$\n\n(2)(2026·南京六校调研)已知点 $P$ 为直线 $l:x+y-2=0$ 上的一点,过点 $P$ 作圆 $C:(x+1)^2+(y+1)^2=1$ 的切线 $PA$,切点为 $A$,则 $\\cos\\angle PCA$ 的最大值为 ( )\n\nA. $\\frac{\\sqrt{2}}{4}$\nB. $\\frac{\\sqrt{3}}{4}$\nC. $\\frac{\\sqrt{5}}{4}$\nD. $\\frac{\\sqrt{7}}{4}$\n\n【感悟进阶】 当切线方程斜率存在时,求圆的切线方程有以下方法:\n(1)几何法:设圆的切线方程为 $y-y_0=k(x-x_0)$,利用点到直线的距离公式求出圆心到切线的距离 $d$,然后令 $d=r$,进而求出 $k$.\n(2)代数法:设圆的切线方程为 $y-y_0=k(x-x_0)$,与圆的方程联立,消元后得到一个一元二次方程,然后令判别式 $\\Delta=0$ 进而求得 $k$.\n\n**提醒** (1)过圆 $(x-a)^2+(y-b)^2=r^2$ 上一点 $P(x_0,y_0)$ 的圆的切线方程为 $(x_0-a)(x-a)+(y_0-b)(y-b)=r^2$.\n(2)过圆 $(x-a)^2+(y-b)^2=r^2$ 外一点 $M(x_0,y_0)$ 作圆的两条切线,则两切点所在直线方程为 $(x_0-a)(x-a)+(y_0-b)(y-b)=r^2$.\n\n**易错点** 设切线方程时,易忽略斜率不存在的情况.\n\n#### 角度 2 弦长问题\n\n**例 2** (2025·天津卷)已知直线 $l_1:x-y+6=0$ 与 $x$ 轴交于点 $A$,与 $y$ 轴交于点 $B$,与圆 $(x+1)^2+(y-3)^2=r^2(r>0)$ 交于 $C,D$ 两点. 若 $\\lvert AB\\rvert=3\\lvert CD\\rvert$,则 $r=\\underline{\\quad\\quad\\quad\\quad}$.\n\n【感悟进阶】 弦长的两种求法\n(1)代数法:将直线和圆的方程联立,消元后得到一个一元二次方程.在判别式 $\\Delta>0$ 的前提下,利用根与系数的关系,根据弦长公式求弦长.\n(2)几何法:若弦心距为 $d$,圆的半径为 $r$,则弦长 $l=2\\sqrt{r^2-d^2}$.\n\n**训练** 1. (2026·南昌模拟)已知直线 $y=2x$ 与圆 $x^2+y^2-2x-3=0$ 交于 $A,B$ 两点,$O$ 为坐标原点,若 $\\lvert OA\\rvert=\\sqrt{5}$,则 $\\lvert OB\\rvert=$ ( )\n\nA. $\\frac{\\sqrt{5}}{5}$\nB. $\\frac{2\\sqrt{5}}{5}$\nC. $\\frac{3\\sqrt{5}}{5}$\nD. $\\frac{4\\sqrt{5}}{5}$\n\n2. (2026·石家庄质检)若圆 $M:(x-1)^2+(y-m)^2=25$ 被直线 $3x-4y-7=0$ 所截得的弦长为 $10$,过点 $P(-7,5)$ 作圆 $M$ 的切线,其中一个切点为 $A$,则 $\\lvert PA\\rvert$ 的值为 $\\underline{\\quad\\quad\\quad\\quad}$.\n\n### 考点二 与圆有关的最值问题\n\n#### 角度 1 借助几何性质求最值\n\n**例 3** (多选)已知实数 $x,y$ 满足 $x^2+y^2-4y+3=0$,则 ( )\n\nA. 当 $x\\neq 0$ 时, $\\frac{y}{x}$ 的最小值是 $-\\sqrt{3}$\nB. $x^2+y^2$ 的最小值是 $1$\nC. $y-x$ 的最小值是 $2-\\sqrt{2}$\nD. $\\lvert x+y+3\\rvert$ 的最小值为 $2$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/196.webp",
+    "sha256": "c831e96974ec6ed646b8748febf083ea784291cd6b5f16a06b40e91ecfb65797"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 3872,
+      "total_tokens": 5303,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2520
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

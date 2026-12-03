@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 205,
+  "kind": "transcription",
+  "markdown": "**常用结论**\n\n1. 抛物线、椭圆中最短的焦点弦为通径，椭圆、双曲线中通径长为 $\\frac{2b^2}{a}$.\n\n2. 已知 $M,N$ 是椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 上的两点，点 $O$ 为坐标原点，且 $P$ 是 $M,N$ 的中点，则 $k_{MN}\\cdot k_{OP}=-\\frac{b^2}{a^2}$. 若曲线为双曲线（焦点在 $x$ 轴），其余条件不变，则 $k_{MN}\\cdot k_{OP}=\\frac{b^2}{a^2}$.\n\n3. 若点 $P(x_0,y_0)$ 在椭圆上，过点 $P$ 的切线方程为 $\\frac{x_0x}{a^2}+\\frac{y_0y}{b^2}=1$；同理，双曲线中为 $\\frac{x_0x}{a^2}-\\frac{y_0y}{b^2}=1$（以上焦点在 $x$ 轴上）.\n\n4. 设 $P,A,B$ 是椭圆上不同的三点，其中 $A,B$ 关于原点对称，直线 $PA,PB$ 斜率存在且不为 $0$，则当椭圆的焦点在 $x$ 轴上时，直线 $PA$ 与 $PB$ 的斜率之积为定值 $-\\frac{b^2}{a^2}$，当椭圆的焦点在 $y$ 轴上时，直线 $PA$ 与 $PB$ 的斜率之积为定值 $-\\frac{a^2}{b^2}$. 若曲线为双曲线，其余条件不变，则当双曲线的焦点在 $x$ 轴上时，直线 $PA$ 与 $PB$ 的斜率之积为定值 $\\frac{b^2}{a^2}$，当双曲线的焦点在 $y$ 轴上时，直线 $PA$ 与 $PB$ 的斜率之积为定值 $\\frac{a^2}{b^2}$.\n\n**自我诊断**\n\n1. 判断正误（正确的打“√”，错误的打“×”）\n\n(1) 过椭圆外一点只能作一条直线与椭圆相切.　　　　(    )\n\n(2) 直线 $y=x$ 与椭圆 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 一定相交.　　　　(    )\n\n(3) 与双曲线渐近线平行的直线一定与双曲线有公共点.　　　　(    )\n\n2. 直线 $y=2x-1$ 与椭圆 $\\frac{x^2}{9}+\\frac{y^2}{4}=1$ 的位置关系是　　　　(    )\n\nA. 相交　　　　B. 相切\n\nC. 相离　　　　D. 不确定\n\n3. （选择性必修第一册 $P_{114}T_2$ 改编）椭圆 $x^2+4y^2=16$ 被直线 $y=\\frac{1}{2}x+1$ 截得的弦长为________.\n\n4. （用结论）已知点 $A,B$ 是双曲线 $C:\\frac{x^2}{2}-\\frac{y^2}{3}=1$ 上的两点，线段 $AB$ 的中点是 $M(3,2)$，则直线 $AB$ 的斜率为________.\n\n## 核心考点 · 师生共研\n\n### 考点一　位置关系的判断\n\n**例1**　已知双曲线 $3x^2-y^2=1$，直线 $y=ax+1$.\n\n(1) 当 $a$ 为何值时，直线与双曲线只有一个公共点？\n\n(2) 当 $a$ 为何值时，直线与双曲线的两支都有公共点？\n\n【感悟进阶】　研究直线和圆锥曲线的位置关系时，一般转化为研究直线方程与圆锥曲线方程组成的方程组的解的个数，但对于选择题、填空题，常根据几何条件，利用数形结合的方法求解。",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/205.webp",
+    "sha256": "97aeebffcfcd69464cfaa27a994bfc76f34d25717e779524bafefdd88409b218"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7276,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 8627
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

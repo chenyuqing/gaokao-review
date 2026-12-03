@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 28,
+  "kind": "transcription",
+  "markdown": "11. （2025 · 全国二卷）已知函数 $f(x)=\\ln(1+x)-x+\\frac{1}{2}x^2-kx^3$，其中 $0<k<\\frac{1}{3}$。\n\n（1）证明：$f(x)$ 在区间 $(0,+\\infty)$ 存在唯一的极值点和唯一的零点；\n（2）设 $x_1,x_2$ 分别为 $f(x)$ 在区间 $(0,+\\infty)$ 的极值点和零点。\n（i）设函数 $g(t)=f(x_1+t)-f(x_1-t)$。证明：$g(t)$ 在区间 $(0,x_1)$ 单调递减；\n（ii）比较 $2x_1$ 与 $x_2$ 的大小，并证明你的结论。\n\n## 第四章 三角函数与解三角形\n\n1. （2023 · 新课标Ⅱ卷）已知 $\\alpha$ 为锐角，$\\cos\\alpha=\\frac{1+\\sqrt{5}}{4}$，则 $\\sin\\frac{\\alpha}{2}=$（  ）\nA. $\\frac{3-\\sqrt{5}}{8}$    B. $\\frac{-1+\\sqrt{5}}{8}$\nC. $\\frac{3-\\sqrt{5}}{4}$    D. $\\frac{-1+\\sqrt{5}}{4}$\n\n2. （2021 · 新高考Ⅰ卷）下列区间中，函数 $f(x)=7\\sin\\left(x-\\frac{\\pi}{6}\\right)$ 单调递增的区间是（  ）\nA. $\\left(0,\\frac{\\pi}{2}\\right)$    B. $\\left(\\frac{\\pi}{2},\\pi\\right)$\nC. $\\left(\\pi,\\frac{3\\pi}{2}\\right)$    D. $\\left(\\frac{3\\pi}{2},2\\pi\\right)$\n\n3. （2023 · 新课标Ⅰ卷）已知 $\\sin(\\alpha-\\beta)=\\frac{1}{3}$，$\\cos\\alpha\\sin\\beta=\\frac{1}{6}$，则 $\\cos(2\\alpha+2\\beta)=$（  ）\nA. $\\frac{7}{9}$    B. $\\frac{1}{9}$\nC. $-\\frac{1}{9}$    D. $-\\frac{7}{9}$\n\n4. （2023 · 天津卷）函数 $y=f(x)$ 的图象关于直线 $x=2$ 对称，且 $f(x)$ 的一个周期为 $4$，则 $f(x)$ 的解析式可以是（  ）\nA. $f(x)=\\sin\\left(\\frac{\\pi}{2}x\\right)$    B. $f(x)=\\cos\\left(\\frac{\\pi}{2}x\\right)$\nC. $f(x)=\\sin\\left(\\frac{\\pi}{4}x\\right)$    D. $f(x)=\\cos\\left(\\frac{\\pi}{4}x\\right)$\n\n5. （2023 · 全国乙卷）记 $\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$，若 $a\\cos B-b\\cos A=c$，且 $C=\\frac{\\pi}{5}$，则 $B=$（  ）\nA. $\\frac{\\pi}{10}$    B. $\\frac{\\pi}{5}$\nC. $\\frac{3\\pi}{10}$    D. $\\frac{2\\pi}{5}$\n\n6. （2024 · 新课标Ⅰ卷）当 $x\\in[0,2\\pi]$ 时，曲线 $y=\\sin x$ 与 $y=2\\sin\\left(3x-\\frac{\\pi}{6}\\right)$ 的交点个数为（  ）\nA. $3$    B. $4$\nC. $6$    D. $8$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/028.webp",
+    "sha256": "cb8f5a58f20aa5d7fbe03ac520dc046a34c606b91298b566d4d4bfc9ac960fed"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 5480,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4543
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9948
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

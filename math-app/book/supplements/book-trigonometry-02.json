@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "book-trigonometry-02",
+  "markdown": "# 第82页（图片页码76）完整核验解答\n\n本页题目均已覆盖；“拓视野 三角函数线”为定义说明，无填空。\n\n## 82:对点训练1（扇形圆心角）\n题干：扇形半径 $2\\mathrm{cm}$，面积 $\\frac{5\\pi}{3}\\mathrm{cm}^2$，求圆心角（角度制）。\n\n设圆心角为 $\\theta$（弧度）。由 $S=\\frac12 r^2\\theta$：\n$$ \\frac{5\\pi}{3}=\\frac12\\cdot 2^2\\cdot \\theta=2\\theta, $$\n故 $\\theta=\\frac{5\\pi}{6}$。化为角度：\n$$ \\theta=\\frac{5\\pi}{6}\\cdot\\frac{180^\\circ}{\\pi}=150^\\circ. $$\n答案：$150^\\circ$。\n\n## 82:对点训练2（扇形周长与弓形面积）\n题干：扇形周长 $8$。(1) 面积最大时求圆心角 $\\theta$；(2) 此时扇形中所含弓形面积。\n\n设半径 $r$，弧长 $l$，则 $2r+l=8$，$l=8-2r$，且 $0<r<4$。面积\n$$ S=\\frac12 rl=\\frac12 r(8-2r)=r(4-r)=-(r-2)^2+4. $$\n故 $r=2$ 时面积最大为 $4$，此时 $l=4$，$\\theta=\\frac{l}{r}=2$（弧度），即 $\\frac{360^\\circ}{\\pi}\\approx114.59^\\circ$。\n\n弓形面积等于扇形面积减去由两条半径与弦围成的三角形面积：\n$$ S_{\\triangle}=\\frac12 r^2\\sin\\theta=\\frac12\\cdot 2^2\\sin2=2\\sin2, $$\n$$ S_{\\text{弓}}=4-2\\sin2. $$\n答案：(1) $\\theta=2$（弧度）；(2) $4-2\\sin2$ 平方单位。\n\n## 82:例2(1)\n题干：单位圆上点 $P\\left(-\\frac35,\\frac45\\right)$，求 $\\sin\\alpha-\\tan\\alpha$。\n\n$$ \\sin\\alpha=\\frac45,\\quad \\cos\\alpha=-\\frac35,\\quad \\tan\\alpha=\\frac{4/5}{-3/5}=-\\frac43. $$\n$$ \\sin\\alpha-\\tan\\alpha=\\frac45+\\frac43=\\frac{12+20}{15}=\\frac{32}{15}. $$\n答案：A，$\\frac{32}{15}$。\n\n## 82:例2(2)\n题干：$\\alpha$ 为第二象限角，终边上点 $P(-2,\\sqrt2 m)$，且 $\\sin\\alpha=\\frac{\\sqrt2}{4}m$，求 $m$。\n\n第二象限要求 $y=\\sqrt2 m>0$，故 $m>0$。距离\n$$ r=\\sqrt{(-2)^2+(\\sqrt2 m)^2}=\\sqrt{4+2m^2}. $$\n由定义\n$$ \\frac{\\sqrt2 m}{\\sqrt{4+2m^2}}=\\frac{\\sqrt2}{4}m. $$\n因 $m>0$，约去 $\\sqrt2 m$：\n$$ \\frac1{\\sqrt{4+2m^2}}=\\frac14 \\Rightarrow \\sqrt{4+2m^2}=4 \\Rightarrow m^2=6. $$\n结合 $m>0$，得 $m=\\sqrt6$。答案：$\\sqrt6$。\n\n## 82:例3(1)\n题干：$\\alpha$ 是第二象限角，且 $\\left|\\cos\\frac{\\alpha}{2}\\right|=-\\cos\\frac{\\alpha}{2}$，判断 $\\frac{\\alpha}{2}$ 所在象限。\n\n由 $|u|=-u$ 得 $u\\le0$，故 $\\cos\\frac{\\alpha}{2}\\le0$。又\n$$ 2k\\pi+\\frac{\\pi}{2}<\\alpha<2k\\pi+\\pi, $$\n所以\n$$ k\\pi+\\frac{\\pi}{4}<\\frac{\\alpha}{2}<k\\pi+\\frac{\\pi}{2}. $$\n当 $k$ 为偶数时，$\\frac{\\alpha}{2}$ 在第一象限，$\\cos\\frac{\\alpha}{2}>0$，不满足；当 $k$ 为奇数时，$\\frac{\\alpha}{2}$ 在第三象限，$\\cos\\frac{\\alpha}{2}<0$，满足。答案：C，第三象限角。\n\n## 82:例3(2)\n题干：$\\alpha=985^\\circ$，求\n$$ \\frac{\\sin\\alpha}{|\\sin\\alpha|}+\\frac{\\cos\\alpha}{|\\cos\\alpha|}+\\frac{\\tan\\alpha}{|\\tan\\alpha|}. $$\n$$ 985^\\circ=720^\\circ+265^\\circ, $$\n与 $265^\\circ$ 终边相同，位于第三象限，所以 $\\sin\\alpha<0,\\ \\cos\\alpha<0,\\ \\tan\\alpha>0$。故原式\n$$ (-1)+(-1)+1=-1. $$\n答案：$-1$。\n\n## 82:对点训练1（半角三角函数符号）\n题干：$\\theta$ 是第一象限角，判断恒成立的是（ ）\nA. $\\sin\\frac{\\theta}{2}>0$ B. $\\sin\\frac{\\theta}{2}<0$ C. $\\tan\\frac{\\theta}{2}>0$ D. $\\tan\\frac{\\theta}{2}<0$\n\n设\n$$ \\theta\\in\\left(2k\\pi,2k\\pi+\\frac{\\pi}{2}\\right), $$\n则\n$$ \\frac{\\theta}{2}\\in\\left(k\\pi,k\\pi+\\frac{\\pi}{4}\\right). $$\n当 $k$ 为偶数时，$\\frac{\\theta}{2}$ 在第一象限，$\\sin>0,\\tan>0$；当 $k$ 为奇数时，$\\frac{\\theta}{2}$ 在第三象限，$\\sin<0,\\tan>0$。因此 $\\sin\\frac{\\theta}{2}$ 符号不定，而 $\\tan\\frac{\\theta}{2}>0$ 恒成立。答案：C。\n\n## 82:对点训练2（终边点求 $2\\sin\\theta\\cos\\theta$）\n题干：角 $\\theta$ 的终边经过点 $P(-6t,-8t)(t\\ne0)$，求 $2\\sin\\theta\\cos\\theta$。\n\n$$ r=\\sqrt{(-6t)^2+(-8t)^2}=10|t|, $$\n$$ \\sin\\theta=\\frac{-8t}{10|t|}=-\\frac45\\frac{t}{|t|},\\quad \\cos\\theta=\\frac{-6t}{10|t|}=-\\frac35\\frac{t}{|t|}. $$\n于是\n$$ \\sin\\theta\\cos\\theta=\\frac{12}{25}\\left(\\frac{t}{|t|}\\right)^2=\\frac{12}{25}, $$\n$$ 2\\sin\\theta\\cos\\theta=\\frac{24}{25}. $$\n答案：$\\frac{24}{25}$。\n\n## 82:拓视野 三角函数线\n单位圆与 $x$ 轴正半轴交于 $A$，角 $\\alpha$ 终边与单位圆交于 $P$。过 $P$ 作 $x$ 轴垂线 $PM$，垂足为 $M$；过 $A$ 作单位圆切线，交 $OP$ 的延长线或反向延长线于 $T$。有向线段 $MP,OM,AT$ 分别称为角 $\\alpha$ 的正弦线、余弦线、正切线，记作\n$$ \\sin\\alpha=MP,\\quad \\cos\\alpha=OM,\\quad \\tan\\alpha=AT. $$\n本部分为定义说明，无填空。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "82:对点训练1（扇形圆心角）",
+    "82:对点训练2（扇形周长与弓形面积）",
+    "82:例2(1)",
+    "82:例2(2)",
+    "82:例3(1)",
+    "82:例3(2)",
+    "82:对点训练1（半角三角函数符号）",
+    "82:对点训练2（终边点求2sinθcosθ）"
+  ],
+  "checks": [
+    "扇形1：由 $S=\\frac12r^2\\theta$ 得 $\\theta=\\frac{5\\pi}{6}=150^\\circ$。",
+    "扇形2：$S=r(4-r)$ 在 $r=2$ 最大，$\\theta=2$，弓形面积 $4-2\\sin2$。",
+    "例2(1)：$\\sin\\alpha=4/5,\\tan\\alpha=-4/3$，差为 $32/15$，选A。",
+    "例2(2)：$m=\\sqrt6$ 满足第二象限且 $\\sin$ 等式成立。",
+    "例3(1)：条件等价于 $\\cos(\\alpha/2)\\le0$，结合第二象限得 $\\alpha/2$ 在第三象限，选C。",
+    "例3(2)：$985^\\circ$ 与 $265^\\circ$ 同终边，原式 $-1-1+1=-1$。",
+    "对点训练1：$\\theta/2$ 可在第一或第三象限，$\\tan(\\theta/2)>0$ 恒成立，选C。",
+    "对点训练2：$t>0$ 或 $t<0$ 均得 $2\\sin\\theta\\cos\\theta=24/25$。"
+  ],
+  "source": {
+    "digest": "aac123e569e45f9552d4e9c17c6498311082b1f96196dcd353cdffee5088e626",
+    "pages": [
+      {
+        "volume": "innovation",
+        "page": 82,
+        "sha256": "dd2431a9be4fa0bfa676dfee2c84c07e56e8b0e79ed494ae210df4f22ef89453"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 9802,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 2332,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 12134
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 8756,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 5380,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 14136
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [],
+    "unresolved": []
+  }
+}

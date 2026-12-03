@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 37,
+  "kind": "transcription",
+  "markdown": "# 第四章　第2讲　同角三角函数的基本关系与诱导公式\n\n**A 基础达标**\n\n1. 已知角 \\(\\alpha\\) 的顶点为坐标原点 \\(O\\)，始边为 \\(x\\) 轴的非负半轴，点 \\(P\\left(-\\frac{1}{2},1\\right)\\) 在角 \\(\\alpha\\) 的终边上，则 \\(\\sin\\left(\\frac{5\\pi}{2}+\\alpha\\right)=\\) （　）\n\nA. \\(\\frac{\\sqrt{5}}{5}\\)　B. \\(-\\frac{\\sqrt{5}}{5}\\)　C. \\(\\frac{2\\sqrt{5}}{5}\\)　D. \\(-\\frac{\\sqrt{3}}{2}\\)\n\n2. 已知 \\(\\cos(\\pi+\\alpha)=\\frac{1}{3}\\)，\\(\\sin\\alpha<0\\)，则 \\(\\tan\\alpha=\\) （　）\n\nA. \\(-2\\sqrt{2}\\)　B. \\(-\\frac{\\sqrt{2}}{4}\\)　C. \\(\\frac{\\sqrt{2}}{4}\\)　D. \\(2\\sqrt{2}\\)\n\n3. 已知角 \\(\\theta\\) 的终边在直线 \\(y=2x\\) 上，则 \\(\\frac{\\cos\\theta}{\\sin\\theta+\\cos\\theta}\\) 的值为 （　）\n\nA. \\(-\\frac{2}{3}\\)　B. \\(-\\frac{1}{3}\\)　C. \\(\\frac{2}{3}\\)　D. \\(\\frac{1}{3}\\)\n\n4. 已知 \\(0<\\alpha<\\frac{\\pi}{2}\\)，且 \\(\\sin\\left(\\alpha-\\frac{\\pi}{3}\\right)=\\frac{1}{4}\\)，则 \\(\\sin\\left(\\frac{5\\pi}{6}-\\alpha\\right)=\\) （　）\n\nA. \\(-\\frac{\\sqrt{15}}{4}\\)　B. \\(-\\frac{1}{4}\\)　C. \\(\\frac{\\sqrt{15}}{4}\\)　D. \\(\\frac{1}{4}\\)\n\n5. （多选）已知 \\(\\cos\\alpha=\\frac{3}{5}\\)，\\(\\alpha\\in\\left(-\\frac{\\pi}{2},0\\right)\\)，则 （　）\n\nA. \\(\\sin(\\pi+\\alpha)=\\frac{4}{5}\\)　B. \\(\\cos\\left(\\frac{\\pi}{2}+\\alpha\\right)=-\\frac{4}{5}\\)　C. \\(\\tan(\\pi-\\alpha)=\\frac{4}{3}\\)　D. \\(\\sin\\left(\\frac{3\\pi}{2}+\\alpha\\right)=\\frac{3}{5}\\)\n\n6. （多选）已知 \\(\\alpha\\) 满足 \\(\\sin\\alpha\\cos\\alpha\\neq0\\)，则表达式\n$$\n\\frac{\\sin(\\alpha+k\\pi)}{\\sin\\alpha}+\\frac{\\cos(\\alpha+k\\pi)}{\\cos\\alpha}\\quad(k\\in\\mathbb{Z})\n$$\n的取值为 （　）\n\nA. \\(-2\\)　B. \\(-1\\)　C. \\(2\\)　D. \\(1\\)\n\n7. \\(\\sin(-570^\\circ)+\\cos(-2640^\\circ)+\\tan 1665^\\circ=\\underline{\\hspace{3cm}}.\\)\n\n8. 已知 \\(\\sin\\theta=\\frac{1}{3}\\)，则\n$$\n\\frac{\\tan(2\\pi-\\theta)}{\\cos\\left(\\frac{\\pi}{2}-\\theta\\right)\\sin\\left(\\frac{3\\pi}{2}+\\theta\\right)}=\\underline{\\hspace{3cm}}.\n$$\n\n9. （13分）在平面直角坐标系 \\(Oxy\\) 中，锐角 \\(\\alpha\\) 的顶点是坐标原点，始边与 \\(x\\) 轴非负半轴重合，终边交单位圆于点 \\(A\\left(\\frac{1}{3},y_0\\right)\\)，将角 \\(\\alpha\\) 的终边按逆时针方向旋转 \\(\\frac{\\pi}{2}\\) 得到角 \\(\\beta\\)。\n\n（1）求 \\(\\sin\\beta\\)，\\(\\cos\\beta\\)；（5分）\n\n（2）求\n$$\n\\frac{\\sin\\left(\\alpha-\\frac{\\pi}{2}\\right)\\cos(\\pi-\\beta)}{\\sin(\\pi+\\beta)\\cos\\left(\\beta+\\frac{3\\pi}{2}\\right)+\\sin(3\\pi-\\alpha)\\cos\\left(\\frac{\\pi}{2}-\\alpha\\right)}\n$$\n的值.（8分）",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/037.webp",
+    "sha256": "2f2ce20bcd677058f3d72b3ef6e7590e786fd9a23cc9446bfc7845bc6e149123"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 12101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 13452
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

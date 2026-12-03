@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 24,
+  "kind": "transcription",
+  "markdown": "第二部分\n\n[ DI-ER BUFEN ]\n\n真题再练\n\n第一章　集合、常用逻辑用语与不等式\n\n1. (2024·全国甲卷)已知集合 $A=\\{1,2,3,4,5,9\\}$，\n$B=\\{x\\mid\\sqrt{x}\\in A\\}$，则 $\\complement_A(A\\cap B)=$ （　　）\n\nA. $\\{1,4,9\\}$\nB. $\\{3,4,9\\}$\nC. $\\{1,2,3\\}$\nD. $\\{2,3,5\\}$\n\n2. (2023·上海卷)已知集合 $P=\\{1,2\\},Q=\\{2,3\\}$，若 $M=\\{x\\mid x\\in P\\text{ 且 }x\\notin Q\\}$，则 $M=$ （　　）\n\nA. $\\{1\\}$\nB. $\\{2\\}$\nC. $\\{1,2\\}$\nD. $\\{1,2,3\\}$\n\n3. (2024·天津卷)已知 $a,b\\in\\mathbf{R}$，则“$a^3=b^3$”是“$3^a=3^b$”的 （　　）\n\nA. 充分不必要条件\nB. 必要不充分条件\nC. 充要条件\nD. 既不充分也不必要条件\n\n4. (2023·新课标Ⅱ卷)设集合 $A=\\{0,-a\\},B=\\{1,a-2,2a-2\\}$，若 $A\\subseteq B$，则 $a=$ （　　）\n\nA. $2$\nB. $1$\nC. $\\frac{2}{3}$\nD. $-1$\n\n5. (2024·天津卷)已知 $a\\in\\mathbf{R}$，则“$a>6$”是“$a^2>36$”的 （　　）\n\nA. 充分不必要条件\nB. 必要不充分条件\nC. 充要条件\nD. 既不充分也不必要条件\n\n6. (2025·上海卷)已知集合 $A=\\{x\\mid x^2-x-2\\geq0\\}$，$B=\\{x\\mid x>-1\\}$，则 （　　）\n\nA. $A\\subseteq B$\nB. $A\\subseteq\\complement_{\\mathbf{R}}B$\nC. $A\\cap B=\\varnothing$\nD. $A\\cup B=\\mathbf{R}$\n\n7. (2025·北京卷)已知 $a>0,b>0$，则 （　　）\n\nA. $a^2+b^2>2ab$\nB. $\\frac{1}{a}+\\frac{1}{b}\\geq\\frac{1}{ab}$\nC. $a+b>\\sqrt{ab}$\nD. $\\frac{1}{a}+\\frac{1}{b}\\leq\\frac{2}{\\sqrt{ab}}$\n\n8. (2024·北京卷)已知 $(x_1,y_1),(x_2,y_2)$ 是函数 $y=2^x$ 的图象上两个不同的点，则 （　　）\n\nA. $\\log_2\\frac{y_1+y_2}{2}<\\frac{x_1+x_2}{2}$\nB. $\\log_2\\frac{y_1+y_2}{2}>\\frac{x_1+x_2}{2}$\nC. $\\log_2\\frac{y_1+y_2}{2}<x_1+x_2$\nD. $\\log_2\\frac{y_1+y_2}{2}>x_1+x_2$\n\n9. (2023·新课标Ⅰ卷)记 $S_n$ 为数列 $\\{a_n\\}$ 的前 $n$ 项和，设甲：$\\{a_n\\}$ 为等差数列；乙：$\\left\\{\\frac{S_n}{n}\\right\\}$ 为等差数列，则 （　　）\n\nA. 甲是乙的充分条件但不是必要条件\nB. 甲是乙的必要条件但不是充分条件\nC. 甲是乙的充要条件\nD. 甲既不是乙的充分条件也不是乙的必要条件\n\n10. (2025·上海卷)不等式 $\\frac{x-1}{x-3}<0$ 的解集为 $\\underline{\\qquad}$．\n\n11. (2025·上海卷)设 $a,b>0,a+\\frac{1}{b}=1$，则 $b+\\frac{1}{a}$ 的最小值为 $\\underline{\\qquad}$．\n\n12. (2025·天津卷)设 $a,b\\in\\mathbf{R}$，对 $\\forall x\\in[-2,2]$，均有 $(2a+b)x^2+bx-a-1\\leq0$ 恒成立，则 $2a+b$ 的最小值为 $\\underline{\\qquad}$．",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/024.webp",
+    "sha256": "4ec0b29deb24c865b9cf4b7ec938c120863e27349a67c173a7503ed773f4f58b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 8356,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7180
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 12824
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

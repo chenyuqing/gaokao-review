@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 39,
+  "kind": "transcription",
+  "markdown": "## 第4讲 简单的三角恒等变换\n\n**A 基础达标**\n\n1. 已知 $\\sin 2\\alpha=\\frac{2}{3}$，则 $\\cos^2\\left(\\alpha+\\frac{\\pi}{4}\\right)=$ （ ）\n\nA. $\\frac{\\sqrt{3}}{3}$ B. $\\frac{1}{6}$\n\nC. $\\frac{\\sqrt{6}}{6}$ D. $\\frac{\\sqrt{6}}{2}$\n\n2. （2026·河南调研）设 $\\cos 20^\\circ=a$，则 $\\frac{1}{\\sqrt{3}\\tan 50^\\circ-1}=$ （ ）\n\nA. $\\frac{1-a^2}{3}$ B. $\\frac{a^2+1}{2}$\n\nC. $a$ D. $a^2$\n\n3. 已知 $\\alpha$ 是第二象限角，且终边经过点 $(-4,3)$，则 $\\tan\\frac{\\alpha}{2}=$ （ ）\n\nA. $3$ B. $\\frac{1}{2}$\n\nC. $2$ D. $\\frac{1}{2}$ 或 $2$\n\n4. 已知 $\\alpha$ 为锐角，且 $\\tan \\alpha+\\tan\\left(\\frac{\\pi}{4}+\\alpha\\right)=1$，则 $\\frac{\\sin 2\\alpha+1}{\\cos 2\\alpha}=$ （ ）\n\nA. $\\frac{1}{2}$ B. $-3$\n\nC. $-2$ D. $\\frac{1}{3}$\n\n5. 已知 $\\tan(\\beta-\\alpha)=\\frac{1}{2},\\tan\\alpha=-\\frac{1}{7},\\alpha,\\beta\\in(0,\\pi)$，则 $2\\beta-\\alpha=$ （ ）\n\nA. $-\\frac{\\pi}{4}$ B. $\\frac{\\pi}{4}$\n\nC. $\\frac{3\\pi}{4}$ D. $-\\frac{3\\pi}{4}$\n\n6. （多选）（2026·绵阳月考）已知 $\\alpha\\in\\left(\\frac{\\pi}{2},\\pi\\right),\\beta\\in(0,\\pi),\\cos 2\\alpha=-\\frac{3}{5},\\cos(\\beta-\\alpha)=-\\frac{\\sqrt{2}}{10}$，则（ ）\n\nA. $\\tan \\alpha=-\\frac{1}{2}$\n\nB. $\\sin(\\beta-\\alpha)=-\\frac{7\\sqrt{2}}{10}$\n\nC. $\\alpha+\\beta=\\frac{5\\pi}{4}$\n\nD. $\\cos \\alpha \\cos \\beta=-\\frac{3\\sqrt{2}}{10}$\n\n7. 化简：$\\frac{\\sin 2\\alpha}{1+\\cos 2\\alpha}\\cdot\\frac{\\cos \\alpha}{1+\\cos \\alpha}\\cdot\\frac{\\sin \\alpha}{1-\\cos \\alpha}=$ ______.\n\n8. 若 $\\alpha\\in\\left(0,\\frac{\\pi}{2}\\right)$，且 $\\cos 2\\alpha=\\cos\\left(\\alpha-\\frac{\\pi}{4}\\right)$，则 $\\alpha=$ ______.\n\n9. （13分）已知函数 $f(x)=\\sin(2x+\\varphi)\\left(0<\\varphi<\\frac{\\pi}{2}\\right)$，且 $\\cos 2\\varphi+\\cos \\varphi=0$.\n\n(1) 求 $f\\left(\\frac{\\pi}{2}\\right)$ 的值；（6分）\n\n(2) 若 $f\\left(\\frac{\\alpha}{2}\\right)=\\frac{3}{5}(0<\\alpha<\\pi)$，求 $\\sin \\alpha$ 的值.（7分）",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/039.webp",
+    "sha256": "ee0918f92613402259881d6389627c9d29f6e5f8985b878f564ec5b202697a62"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 10784,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 12135
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

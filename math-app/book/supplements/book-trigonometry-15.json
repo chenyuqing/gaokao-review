@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "book-trigonometry-15",
+  "markdown": "## 范围说明\n给定四页中的素养小结为方法说明，没有待填空；未见自我诊断、选择题或填空题。以下按PDF页码给出本节例题与对点训练的完整解答。\n\n## PDF第109页\n\n### 例1（2026·济宁模拟）\n题干：在$\\triangle ABC$中，$a(2-\\cos B)=b(1+\\cos A)$。\n\n**(1) 证明$b+c=2a$**\n\n由正弦定理，令$a=2R\\sin A$，$b=2R\\sin B$，代入已知条件得\n$$\\sin A(2-\\cos B)=\\sin B(1+\\cos A).$$\n整理得\n$$2\\sin A-\\sin B=\\sin A\\cos B+\\cos A\\sin B=\\sin(A+B)=\\sin C.$$\n再由正弦定理可得\n$$2a-b=c,$$\n即$b+c=2a$。\n\n**(2) 证明$\\triangle ABC$为等边三角形**\n\n由面积公式，\n$$\\frac12bc\\sin A=\\frac{\\sqrt3}{4}bc.$$\n因为$b,c>0$，所以\n$$\\sin A=\\frac{\\sqrt3}{2},$$\n从而\n$$A=\\frac\\pi3\\quad\\text{或}\\quad A=\\frac{2\\pi}3.$$\n由第(1)问，$b+c=2a$。结合余弦定理，\n$$(b+c)^2=4a^2=4(b^2+c^2-2bc\\cos A),$$\n即\n$$3b^2+3c^2-(2+8\\cos A)bc=0.$$\n若$A=\\frac{2\\pi}3$，则左边为$3b^2+3c^2+2bc>0$，矛盾；故$A=\\frac\\pi3$。此时\n$$3b^2+3c^2-6bc=3(b-c)^2=0,$$\n所以$b=c$。再由$b+c=2a$得$a=b=c$，故$\\triangle ABC$为等边三角形。\n\n### 对点训练\n题干：$a,b,c$互不相等，且$b\\cos C=(2b-c)\\cos B$。\n\n**(1) 证明$A=2B$**\n\n由正弦定理代入并约去$2R$：\n$$\\sin B\\cos C=(2\\sin B-\\sin C)\\cos B.$$\n因此\n$$\\sin B\\cos C+\\sin C\\cos B=2\\sin B\\cos B,$$\n即\n$$\\sin A=\\sin2B.$$\n又$\\sin A=2\\sin B\\cos B>0$，且$\\sin B>0$，故$\\cos B>0$，于是$0<2B<\\pi$。所以\n$$A=2B\\quad\\text{或}\\quad A=\\pi-2B.$$\n若$A=\\pi-2B$，结合$A+B+C=\\pi$得$C=B$，从而$c=b$，与三边互不相等矛盾。因此\n$$A=2B.$$\n\n**(2) 已知$c=\\sqrt2a$，证明$B=\\frac\\pi{12}$**\n\n由$A=2B$得$C=\\pi-3B$，且$0<B<\\frac\\pi3$。由正弦定理，\n$$\\sqrt2=\\frac ca=\\frac{\\sin C}{\\sin A}=\\frac{\\sin3B}{\\sin2B}.$$\n所以\n$$\\sin3B=\\sqrt2\\sin2B.$$\n因为$\\sin B>0$，两边除以$\\sin B$得\n$$3-4\\sin^2B=2\\sqrt2\\cos B.$$\n令$t=\\cos B\\in(\\frac12,1)$，则\n$$4t^2-1=2\\sqrt2t,$$\n即\n$$4t^2-2\\sqrt2t-1=0.$$\n解得\n$$t=\\frac{\\sqrt2\\pm\\sqrt6}{4}.$$\n负根不合题意，故\n$$\\cos B=\\frac{\\sqrt6+\\sqrt2}{4}=\\cos\\frac\\pi{12}.$$\n因此\n$$B=\\frac\\pi{12}.$$\n\n## PDF第110页\n\n### 例2\n题干：$\\overrightarrow{AB}\\cdot\\overrightarrow{BC}=\\frac{a^2+c^2-b^2}{4\\cos B}$。\n\n**(1) 求$B$**\n\n因为$\\overrightarrow{AB}$与$\\overrightarrow{BC}$的夹角为$\\pi-B$，且$\\cos B\\ne0$，所以\n$$\\overrightarrow{AB}\\cdot\\overrightarrow{BC}=ac\\cos(\\pi-B)=-ac\\cos B.$$\n由余弦定理，\n$$a^2+c^2-b^2=2ac\\cos B,$$\n故等式右边为$\\frac{ac}{2}$。于是\n$$-ac\\cos B=\\frac{ac}{2}.$$\n因$a,c>0$，得\n$$\\cos B=-\\frac12,$$\n所以\n$$B=\\frac{2\\pi}3.$$\n\n**(2) 求周长**\n\n设$AC$边上的中线为$m_b=BD=2\\sqrt3$。由中线公式，\n$$m_b^2=\\frac{2a^2+2c^2-b^2}{4}.$$\n又因$B=\\frac{2\\pi}3$，\n$$b^2=a^2+c^2-2ac\\cos B=a^2+c^2+ac.$$\n所以\n$$12=\\frac{a^2+c^2-ac}{4}.$$\n结合$ac=8$得$a^2+c^2=56$，于是\n$$b^2=56+8=64,\\qquad b=8,$$\n$$(a+c)^2=a^2+c^2+2ac=72,\\qquad a+c=6\\sqrt2.$$\n故周长为\n$$a+b+c=8+6\\sqrt2.$$\n其中$a,c$为方程$t^2-6\\sqrt2t+8=0$的两根，判别式为$40>0$，两根均为正，条件相容。\n\n### 例3（2026·武汉模拟）\n题干：$\\cos B=\\frac79$，$a=4$，$B$的角平分线交$AC$于$D$，且$BD=3\\sqrt2$。\n\n**(1) 求$CD$**\n\n因为$B\\in(0,\\pi)$，\n$$\\cos\\frac B2=\\sqrt{\\frac{1+\\cos B}{2}}=\\sqrt{\\frac89}=\\frac{2\\sqrt2}{3}.$$\n角$B$的角平分线长为\n$$BD=\\frac{2ac\\cos\\frac B2}{a+c}.$$\n代入$a=4$、$BD=3\\sqrt2$：\n$$3\\sqrt2=\\frac{2\\cdot4c\\cdot\\frac{2\\sqrt2}{3}}{4+c},$$\n即$16c=9(4+c)$，解得\n$$c=\\frac{36}{7}.$$\n由余弦定理，\n$$b^2=a^2+c^2-2ac\\cos B=16+\\frac{1296}{49}-32=\\frac{512}{49},$$\n故\n$$b=\\frac{16\\sqrt2}{7}.$$\n由角平分线定理，\n$$\\frac{AD}{CD}=\\frac{AB}{BC}=\\frac ca=\\frac97,$$\n因此\n$$CD=\\frac7{16}b=\\sqrt2.$$\n\n**(2) 求面积**\n\n$$\\sin B=\\sqrt{1-\\cos^2B}=\\sqrt{1-\\frac{49}{81}}=\\frac{4\\sqrt2}{9}.$$\n所以\n$$S_{\\triangle ABC}=\\frac12ac\\sin B=\\frac12\\cdot4\\cdot\\frac{36}{7}\\cdot\\frac{4\\sqrt2}{9}=\\frac{32\\sqrt2}{7}.$$\n\n## PDF第111页\n\n### 例4（2025·新余一模）\n题干：$2a\\cos C=2b-c$。\n\n**(1) 求角$A$**\n\n由余弦定理，\n$$2a\\cos C=\\frac{a^2+b^2-c^2}{b}.$$\n代入已知式并乘以$b$：\n$$a^2+b^2-c^2=2b^2-bc,$$\n所以\n$$a^2=b^2+c^2-bc.$$\n又\n$$a^2=b^2+c^2-2bc\\cos A,$$\n故$\\cos A=\\frac12$，即\n$$A=\\frac\\pi3.$$\n\n**(2) 已知$b=4$，$BC$边上的高为$\\frac{6\\sqrt{39}}{13}$，求周长**\n\n记$BC$边上的高为$h_a$。由等面积法，\n$$\\frac12ah_a=\\frac12bc\\sin A.$$\n代入$b=4$、$A=\\frac\\pi3$、$h_a=\\frac{6\\sqrt{39}}{13}$：\n$$\\frac{3a\\sqrt{39}}{13}=\\sqrt3c,$$\n所以\n$$c=\\frac{3a}{\\sqrt{13}}.$$\n由$a^2=b^2+c^2-bc$得\n$$a^2=16+\\frac{9a^2}{13}-\\frac{12a}{\\sqrt{13}},$$\n即\n$$a^2+3\\sqrt{13}a-52=0.$$\n解得$a=\\sqrt{13}$或$a=-4\\sqrt{13}$，舍去负值，故\n$$a=\\sqrt{13},\\qquad c=3.$$\n因此周长为\n$$a+b+c=7+\\sqrt{13}.$$\n\n### 对点训练（2026·长春质量监测）\n题干：$3c\\sin C=\\frac{S}{a\\cos A}$，$\\sin B=3\\sin C$。\n\n**(1) 求$A$**\n\n由原式左边为正可知$\\cos A>0$。由已知式得\n$$3ac\\sin C\\cos A=S=\\frac12bc\\sin A.$$\n约去$c$，并由正弦定理$a=\\frac{b\\sin A}{\\sin B}$，得\n$$3\\cdot\\frac{b\\sin A}{\\sin B}\\sin C\\cos A=\\frac12b\\sin A.$$\n约去$b\\sin A$：\n$$\\frac{3\\sin C\\cos A}{\\sin B}=\\frac12.$$\n代入$\\sin B=3\\sin C$，得$\\cos A=\\frac12$，所以\n$$A=\\frac\\pi3.$$\n\n**(2) 已知$BC$边上的中线长为$1$，$AD$平分$\\angle BAC$，求$CD$**\n\n由正弦定理及$\\sin B=3\\sin C$，\n$$\\frac bc=\\frac{\\sin B}{\\sin C}=3,$$\n即$b=3c$。由$A=\\frac\\pi3$，\n$$a^2=b^2+c^2-2bc\\cos A=9c^2+c^2-3c^2=7c^2.$$\n设$BC$边上的中线为$m_a=1$，则\n$$1=m_a^2=\\frac{2b^2+2c^2-a^2}{4}=\\frac{13c^2}{4},$$\n故\n$$c=\\frac2{\\sqrt{13}},\\qquad a=\\frac{2\\sqrt7}{\\sqrt{13}}.$$\n由角平分线定理，\n$$\\frac{BD}{CD}=\\frac{AB}{AC}=\\frac cb=\\frac13,$$\n所以\n$$CD=\\frac34a=\\frac{3\\sqrt7}{2\\sqrt{13}}=\\frac{3\\sqrt{91}}{26}.$$\n\n## PDF第112页\n\n### 例5（2026·雅礼月考）\n题干：$\\tan C+\\sqrt3=\\tan B(\\sqrt3\\tan C-1)$，$a=\\sqrt3$，$BC$平分$\\angle ABD$，$\\angle BDC=\\frac{2\\pi}3$，设$\\angle ABC=x$。\n\n**(1) 求$A$**\n\n整理已知等式：\n$$\\tan B+\\tan C=\\sqrt3(\\tan B\\tan C-1).$$\n该等式不可能有$\\tan B\\tan C=1$，故可用正切和角公式，得\n$$\\tan(B+C)=\\frac{\\tan B+\\tan C}{1-\\tan B\\tan C}=-\\sqrt3.$$\n由于$0<B+C<\\pi$，所以\n$$B+C=\\frac{2\\pi}3,$$\n从而\n$$A=\\pi-(B+C)=\\frac\\pi3.$$\n\n**(2)① 求$\\triangle ACD$面积的表达式$\\varphi(x)$**\n\n因为$BC$平分$\\angle ABD$，所以$\\angle ABC=\\angle CBD=x$，点$A,D$位于$BC$两侧。在$\\triangle BCD$中，\n$$\\angle BCD=\\pi-x-\\frac{2\\pi}3=\\frac\\pi3-x>0,$$\n故$0<x<\\frac\\pi3$。\n\n在$\\triangle ABC$中，$A=\\frac\\pi3$，$B=x$，$C=\\frac{2\\pi}3-x$。由正弦定理，\n$$\\frac a{\\sin A}=\\frac{\\sqrt3}{\\sin\\frac\\pi3}=2,$$\n所以\n$$AC=2\\sin x.$$\n在$\\triangle BCD$中同样有\n$$\\frac{BC}{\\sin\\angle BDC}=2,$$\n所以\n$$CD=2\\sin x.$$\n又\n$$\\angle ACD=\\angle ACB+\\angle BCD=\\left(\\frac{2\\pi}3-x\\right)+\\left(\\frac\\pi3-x\\right)=\\pi-2x.$$\n因此\n$$\\varphi(x)=\\frac12AC\\cdot CD\\sin\\angle ACD=\\frac12(2\\sin x)^2\\sin2x=4\\sin^3x\\cos x,$$\n即\n$$\\varphi(x)=4\\sin^3x\\cos x,\\qquad 0<x<\\frac\\pi3.$$\n\n**(2)② 确定面积的取值范围**\n\n$$\\varphi'(x)=4\\sin^2x(3\\cos^2x-\\sin^2x).$$\n当$0<x<\\frac\\pi3$时，$\\tan^2x<3$，故$\\varphi'(x)>0$，函数严格递增。又\n$$\\lim_{x\\to0^+}\\varphi(x)=0,$$\n$$\\lim_{x\\to(\\frac\\pi3)^-}\\varphi(x)=4\\left(\\frac{\\sqrt3}{2}\\right)^3\\cdot\\frac12=\\frac{3\\sqrt3}{4}.$$\n两个端点均不属于定义域，故面积的取值范围为\n$$\\left(0,\\frac{3\\sqrt3}{4}\\right).$$\n\n### 对点训练\n题干：$\\frac a{\\cos A}=\\frac{\\sqrt3b}{\\sin B}$。\n\n**(1) 求$A$**\n\n由正弦定理$a=2R\\sin A$，$b=2R\\sin B$，代入得\n$$2R\\tan A=2\\sqrt3R.$$\n所以$\\tan A=\\sqrt3$。因$0<A<\\pi$，故\n$$A=\\frac\\pi3.$$\n\n**(2) 已知$a=2$**\n\n由正弦定理，\n$$b=\\frac{4}{\\sqrt3}\\sin B,\\qquad c=\\frac{4}{\\sqrt3}\\sin C,\\qquad B+C=\\frac{2\\pi}3.$$\n\n① 面积最大值：\n$$S=\\frac12bc\\sin A=\\frac{4\\sqrt3}{3}\\sin B\\sin C.$$\n而\n$$\\sin B\\sin C=\\frac{\\cos(B-C)-\\cos(B+C)}2=\\frac{\\cos(B-C)+\\frac12}{2}\\le\\frac34,$$\n等号在$B=C=\\frac\\pi3$时成立。因此\n$$S_{\\max}=\\frac{4\\sqrt3}{3}\\cdot\\frac34=\\sqrt3.$$\n\n② 周长范围：\n$$P=2+b+c=2+\\frac4{\\sqrt3}(\\sin B+\\sin C).$$\n又\n$$\\sin B+\\sin C=2\\sin\\frac{B+C}{2}\\cos\\frac{B-C}{2}=\\sqrt3\\cos\\frac{B-C}{2},$$\n故\n$$P=2+4\\cos\\frac{B-C}{2}.$$\n由$B,C>0$且$B+C=\\frac{2\\pi}3$，有\n$$-\\frac\\pi3<\\frac{B-C}{2}<\\frac\\pi3,$$\n所以\n$$\\frac12<\\cos\\frac{B-C}{2}\\le1.$$\n因此周长范围为\n$$4<P\\le6,$$\n即$P\\in(4,6]$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "109:例1",
+    "109:对点训练",
+    "110:例2",
+    "110:例3",
+    "111:例4",
+    "111:对点训练",
+    "112:例5",
+    "112:对点训练"
+  ],
+  "checks": [
+    "例1取$a=b=c$：$a(2-\\cos60^\\circ)=\\frac32a=b(1+\\cos60^\\circ)$，且面积为$\\frac{\\sqrt3}{4}a^2$，满足全部条件；第二问已排除$A=\\frac{2\\pi}3$分支。",
+    "109页对点训练：$B=\\frac\\pi{12},A=\\frac\\pi6,C=\\frac{3\\pi}4$时，$\\frac ca=\\frac{\\sin\\frac{3\\pi}4}{\\sin\\frac\\pi6}=\\sqrt2$；代回$b\\cos C=(2b-c)\\cos B$成立，且三边互不相等。",
+    "例2：$a,c=3\\sqrt2\\pm\\sqrt{10}$，故$ac=8$、$a+c=6\\sqrt2$；$b^2=a^2+c^2+ac=64$，$BD^2=\\frac{a^2+c^2-ac}{4}=12$。",
+    "例3：$\\cos B=\\frac{4^2+(\\frac{36}{7})^2-(\\frac{16\\sqrt2}{7})^2}{2\\cdot4\\cdot\\frac{36}{7}}=\\frac79$；代回角平分线公式得$BD=3\\sqrt2$，面积与$CD$均成立。",
+    "例4：$a=\\sqrt{13},b=4,c=3$时，$\\cos A=\\frac{16+9-13}{24}=\\frac12$，高$h_a=\\frac{bc\\sin A}{a}=\\frac{6\\sqrt{39}}{13}$。",
+    "111页对点训练：$a^2=\\frac{28}{13},b^2=\\frac{36}{13},c^2=\\frac4{13}$，中线平方为$\\frac{72+8-28}{52}=1$；$CD=\\frac34a=\\frac{3\\sqrt{91}}{26}$。",
+    "例5取$x=\\frac\\pi6$：$AC=CD=1$，$\\angle ACD=\\frac{2\\pi}3$，故$\\varphi(x)=\\frac12\\cdot1\\cdot1\\cdot\\frac{\\sqrt3}{2}=\\frac{\\sqrt3}{4}=4\\sin^3\\frac\\pi6\\cos\\frac\\pi6$；定义域为$(0,\\frac\\pi3)$，上确界$\\frac{3\\sqrt3}{4}$不取到。",
+    "112页对点训练：$B=C=\\frac\\pi3$时三边均为$2$，$S=\\sqrt3$、$P=6$；当$B\\to0^+$或$C\\to0^+$时$P\\to4^+$，故$4$不取到。",
+    "源页面核对：第110页图1、图2与中线及倍长中线描述一致，第111页图形与角平分线、$BC$边高线条件一致；本节未见漏题、选项字母或概率题。",
+    "全部反三角相关分支已核验：例1的$A=\\frac{2\\pi}3$和对点训练的$A=\\pi-2B$均被排除，最终角均可由特殊角直接确定。"
+  ],
+  "source": {
+    "digest": "e57f5d81ddbd3d58ac7bf1138f130a024cd6faeb522872c7116243316c0759db",
+    "pages": [
+      {
+        "volume": "innovation",
+        "page": 109,
+        "sha256": "ed93dcbecad5fd4bcca72d670646be904186b1244e955d0134e7417b421523f1"
+      },
+      {
+        "volume": "innovation",
+        "page": 110,
+        "sha256": "082ade0a6043dce422f33b97f5cbcceca030eb9cc2232ec1cbd375347b56b478"
+      },
+      {
+        "volume": "innovation",
+        "page": 111,
+        "sha256": "56c739b27f4b68e331d77d05742afe7b443846974dc66f0c7460ff88b5ed4197"
+      },
+      {
+        "volume": "innovation",
+        "page": 112,
+        "sha256": "13c53b593544cb4b4781b7d14dd43f9ca554da7b35297e775a09a245113b132f"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 21518,
+        "completion_tokens_details": {
+          "reasoning_tokens": 16857
+        },
+        "prompt_tokens": 10241,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 31759
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 14339,
+        "completion_tokens_details": {
+          "reasoning_tokens": 9416
+        },
+        "prompt_tokens": 14843,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 29182
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [],
+    "unresolved": []
+  }
+}

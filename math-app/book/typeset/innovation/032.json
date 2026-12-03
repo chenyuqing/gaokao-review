@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 32,
+  "kind": "transcription",
+  "markdown": "**考向2 中心对称问题**\n[例2] (1)已知函数 $f(x)$ 的图象关于点 $(1,0)$ 成中心对称，当 $x<1$ 时，$f(x)=x(x+1)$，则 $x>1$ 时，$f(x)=$ （ ）\nA. $-(x-2)(x-3)$ B. $(x-2)(x-3)$\nC. $-x(x-1)$ D. $x(x-1)$\n(2)已知函数 $y=f(x+1)-1$ 为定义在 $\\mathbf{R}$ 上的奇函数，则 $f(-1\\,011)+f(-1\\,010)+f(-1\\,009)+\\cdots+f(1\\,012)+f(1\\,013)=$ ________.\n\n**【素养小结】** 中心对称的几种表述形式\n(1)函数 $y=f(x)$ 的图象关于点 $(a,b)$ 对称 $\\Leftrightarrow f(a+x)+f(a-x)=2b\\Leftrightarrow 2b-f(x)=f(2a-x)$；若函数 $y=f(x)$ 满足 $f(a+x)+f(b-x)=c$，则 $y=f(x)$ 的图象关于点 $\\left(\\frac{a+b}{2},\\frac c2\\right)$ 中心对称.\n(2)双曲线型函数 $f(x)=\\frac{cx+d}{ax+b}(a\\ne0)$ 的图象的对称中心为 $\\left(-\\frac ba,\\frac ca\\right)$.\n\n[对点训练] 1. 函数 $f(x)=e^{x-2}-e^{2-x}$ 的图象关于 （ ）\nA. 点 $(-2,0)$ 中心对称\nB. 直线 $x=-2$ 对称\nC. 点 $(2,0)$ 中心对称\nD. 直线 $x=2$ 对称\n2. 若函数 $f(x)=(x^2-2x)(x^2+ax+b)$ 的图象关于直线 $x=-2$ 对称，则 $a+b=$ ________.\n\n**题型二 两个函数的对称问题**\n[例3] 已知函数 $y=f(x)$ 是定义域为 $\\mathbf{R}$ 的函数，则函数 $y=f(x+2)$ 与 $y=f(4-x)$ 的图象 （ ）\nA. 关于直线 $x=1$ 对称\nB. 关于直线 $x=3$ 对称\nC. 关于直线 $y=3$ 对称\nD. 关于点 $(3,0)$ 对称\n\n**【素养小结】** 破解两个函数图象间的对称的方法\n(1)利用函数 $y=f(a+x)$ 与函数 $y=f(b-x)$ 的图象关于直线 $x=\\frac{b-a}{2}$ 对称，即可求出对称轴；\n(2)利用图象的变换进行判断，注意口诀“左加右减”在题中的应用.\n\n[对点训练] 1. 函数 $y=3^x$ 与 $y=3^{2-x}$ 的图象（ ）\nA. 关于直线 $x=\\frac14$ 对称\nB. 关于直线 $x=\\frac12$ 对称\nC. 关于直线 $x=1$ 对称\nD. 关于直线 $x=2$ 对称\n2. 已知 $f(x)=\\ln(1-x)$，函数 $g(x)$ 的图象与 $f(x)$ 的图象关于点 $(1,0)$ 对称，则 $g(x)$ 的解析式为 ________.\n\n**题型三 双对称问题**\n[例4] 已知 $f(x)$ 是定义域为 $\\mathbf{R}$ 的奇函数，满足 $f(1-x)=f(1+x)$. 若 $f(1)=2$，则 $f(1)+f(2)+f(3)+\\cdots+f(50)=$ （ ）\nA. $-50$ B. $0$\nC. $2$ D. $50$\n\n**【素养小结】** (1)若 $f(x)$ 的图象关于直线 $x=a$，$x=b$ 对称，则 $T=2\\lvert a-b\\rvert(a\\ne b)$.\n(2)若 $f(x)$ 的图象关于点 $(a,0),(b,0)$ 对称，则 $T=2\\lvert a-b\\rvert(a\\ne b)$.\n(3)若 $f(x)$ 的图象关于直线 $x=a$，点 $(b,0)$ 对称，则 $T=4\\lvert a-b\\rvert(a\\ne b)$.\n\n[对点训练] 1. 设 $f(x)$ 是定义在 $\\mathbf{R}$ 上的偶函数，且 $f(1+x)=f(1-x)$，当 $-1\\le x\\le 0$ 时，$f(x)=1+x$，则 $f(8.6)=$ ________.\n2. 已知函数 $f(x)$ 的图象关于原点对称，且满足 $f(x+1)+f(3-x)=0$，当 $x\\in(2,4)$ 时，$f(x)=-\\log_{\\frac{1}{2}}(x-1)+m$，若 $\\frac{f(2\\,025)-1}{2}=f(-1)$，则实数 $m$ 的值为 ________.\n\n**温馨提示** 巩固提升$\\to$ 请做：第二章 第4讲",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/032.webp",
+    "sha256": "4d2e2bd069cada3b26d114ce76ffc2ed9362797bd76b28c64ad467cd32e289ad"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "prompt_tokens": 1345,
+      "completion_tokens": 9221,
+      "total_tokens": 10566,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7941,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0,
+        "audio_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

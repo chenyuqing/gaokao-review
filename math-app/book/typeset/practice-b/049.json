@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 49,
+  "kind": "transcription",
+  "markdown": "第五章 第1讲 平面向量的概念及线性运算\n\n**A 基础达标**\n\n1. 在正六边形 $ABCDEF$ 中，$\\overrightarrow{BA}+\\overrightarrow{CD}+\\overrightarrow{FE}=(\\quad)$\nA. $\\mathbf{0}$\nB. $\\overrightarrow{BE}$\nC. $\\overrightarrow{AD}$\nD. $\\overrightarrow{CF}$\n\n2. 已知点 $P$ 为 $\\triangle OAB$ 所在平面内一点，且 $\\overrightarrow{OP}=\\overrightarrow{OA}+\\frac{\\overrightarrow{AB}}{\\lvert\\overrightarrow{AB}\\rvert}$，则（ ）\nA. 点 $P$ 在线段 $AB$ 上\nB. 点 $P$ 在线段 $AB$ 的延长线上\nC. 点 $P$ 在线段 $AB$ 的反向延长线上\nD. 点 $P$ 在射线 $AB$ 上\n\n3. 已知四边形 $ABCD$ 是平行四边形，$\\overrightarrow{EC}=2\\overrightarrow{BE}$，$\\overrightarrow{DF}=2\\overrightarrow{FC}$，记 $\\overrightarrow{AB}=\\boldsymbol{a}$，$\\overrightarrow{AD}=\\boldsymbol{b}$，则 $\\overrightarrow{EF}=(\\quad)$\nA. $-\\frac{1}{3}\\boldsymbol{a}+\\frac{2}{3}\\boldsymbol{b}$\nB. $-\\frac{1}{3}\\boldsymbol{a}-\\frac{2}{3}\\boldsymbol{b}$\nC. $\\frac{2}{3}\\boldsymbol{a}+\\frac{1}{3}\\boldsymbol{b}$\nD. $\\frac{2}{3}\\boldsymbol{a}-\\frac{1}{3}\\boldsymbol{b}$\n\n4. 设 $\\boldsymbol{a},\\boldsymbol{b}$ 是两个非零向量，则下列描述正确的有（ ）\nA. 若 $\\lvert\\boldsymbol{a}\\rvert\\lvert\\boldsymbol{b}\\rvert=\\lvert\\boldsymbol{a}\\rvert-\\lvert\\boldsymbol{b}\\rvert$，则存在实数 $\\lambda>0$，使得 $\\boldsymbol{a}=\\lambda\\boldsymbol{b}$\nB. 若 $\\lvert\\boldsymbol{a}-\\boldsymbol{b}\\rvert=\\lvert\\boldsymbol{a}\\rvert+\\lvert\\boldsymbol{b}\\rvert$，则 $\\boldsymbol{a}$ 与 $\\boldsymbol{b}$ 反向\nC. 若 $\\lvert\\boldsymbol{a}+\\boldsymbol{b}\\rvert=\\lvert\\boldsymbol{a}\\rvert+\\lvert\\boldsymbol{b}\\rvert$，则 $\\boldsymbol{a}$ 与 $\\boldsymbol{b}$ 同向\nD. 若 $\\boldsymbol{a}\\parallel\\boldsymbol{b}$，则 $\\lvert\\boldsymbol{a}+\\boldsymbol{b}\\rvert>\\lvert\\boldsymbol{a}-\\boldsymbol{b}\\rvert$\n\n5. 如图，在 $\\triangle ABC$ 中，点 $D$ 在 $BC$ 边上，且 $CD=2DB$，点 $E$ 在线段 $AD$ 上，且 $AD=3AE$，则用向量 $\\overrightarrow{AB},\\overrightarrow{AC}$ 表示 $\\overrightarrow{CE}=(\\quad)$\n![第5题三角形示意图](figure:fig1)\nA. $\\frac{2}{9}\\overrightarrow{AB}+\\frac{8}{9}\\overrightarrow{AC}$\nB. $\\frac{2}{9}\\overrightarrow{AB}-\\frac{8}{9}\\overrightarrow{AC}$\nC. $\\frac{2}{9}\\overrightarrow{AB}+\\frac{7}{9}\\overrightarrow{AC}$\nD. $\\frac{2}{9}\\overrightarrow{AB}-\\frac{7}{9}\\overrightarrow{AC}$\n\n6.（多选）已知 $4\\overrightarrow{AB}-3\\overrightarrow{AD}=\\overrightarrow{AC}$，则下列结论正确的是（ ）\nA. $A,B,C,D$ 四点共线\nB. $C,B,D$ 三点共线\nC. $\\lvert\\overrightarrow{AC}\\rvert=\\lvert\\overrightarrow{DB}\\rvert$\nD. $\\lvert\\overrightarrow{BC}\\rvert=3\\lvert\\overrightarrow{DB}\\rvert$\n\n7. 如图所示，已知 $B=30^\\circ$，$\\angle AOB=90^\\circ$，点 $C$ 在 $AB$ 上，$OC\\perp AB$，若用 $\\overrightarrow{OA}$ 和 $\\overrightarrow{OB}$ 来表示向量 $\\overrightarrow{OC}$，则 $\\overrightarrow{OC}=$ ______。\n![第7题向量示意图](figure:fig2)\n\n8. 若点 $O$ 是 $\\triangle ABC$ 所在平面内的一点，且满足 $\\lvert\\overrightarrow{OB}-\\overrightarrow{OC}\\rvert=\\lvert\\overrightarrow{OB}+\\overrightarrow{OC}-2\\overrightarrow{OA}\\rvert$，则 $\\triangle ABC$ 的形状为 ______。\n\n9. （13分）如图，在 $\\triangle OBC$ 中，点 $A$ 是线段 $BC$ 的中点，点 $D$ 是线段 $OB$ 上靠近点 $B$ 的三等分点，设 $\\overrightarrow{AB}=\\boldsymbol{a},\\overrightarrow{AO}=\\boldsymbol{b}$。\n![第9题三角形示意图](figure:fig3)\n(1) 用向量 $\\boldsymbol{a}$ 与 $\\boldsymbol{b}$ 表示向量 $\\overrightarrow{OC},\\overrightarrow{CD}$；（6分）\n(2) 若 $\\overrightarrow{OE}=\\frac{3}{5}\\overrightarrow{OA}$，判断 $C,D,E$ 三点是否共线，并说明理由。（7分）",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        315,
+        687,
+        445,
+        792
+      ],
+      "caption": "第5题三角形示意图",
+      "src": "book/typeset/practice-b/figures/049-fig1.webp",
+      "kind": "source-detail",
+      "width": 226,
+      "height": 258
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        750,
+        174,
+        875,
+        290
+      ],
+      "caption": "第7题向量示意图",
+      "src": "book/typeset/practice-b/figures/049-fig2.webp",
+      "kind": "source-detail",
+      "width": 217,
+      "height": 285
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        726,
+        356,
+        878,
+        468
+      ],
+      "caption": "第9题三角形示意图",
+      "src": "book/typeset/practice-b/figures/049-fig3.webp",
+      "kind": "source-detail",
+      "width": 264,
+      "height": 275
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/049.webp",
+    "sha256": "8af61c5cee4eb5b537db803a3978de0f1a55f0ee0b294e41499d02971ee34a3b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 15229,
+      "completion_tokens_details": {
+        "reasoning_tokens": 13821
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 16580
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

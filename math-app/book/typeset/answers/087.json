@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 87,
+  "kind": "transcription",
+  "markdown": "$l_1,l_2$ 都是过原点的直线，则 $P,Q$ 关于原点对称，$M,N$ 关于原点对称，则四边形 $PNQM$ 为平行四边形，又 $S_{\\triangle OMP}=\\sqrt{2}$，则 $S_{\\triangle MNQ}=S_{\\triangle MNP}=2S_{\\triangle OMP}=2\\sqrt{2}$.\n答案：$2\\sqrt{2}$\n\n融合问题（二）\n\n[类型一]\n\n[例1][证明] (1)如图，连接 $AO$，因为 $O$ 为 $BC$ 的中点，$AB=AC$，所以 $AO\\perp BC$.\n因为点 $A_1$ 在平面 $ABC$ 上的射影【待核对】为 $BC$ 的中点 $O$，所以 $A_1O\\perp$ 平面 $ABC$，\n因为 $BC\\subset$ 平面 $ABC$，所以 $A_1O\\perp BC$，\n因为 $AO\\cap A_1O=O$，$AO$，$A_1O\\subset$ 平面 $AOA_1$，所以 $BC\\perp$ 平面 $AOA_1$，\n因为 $AA_1\\subset$ 平面 $AOA_1$，所以 $AA_1\\perp BC$.\n因为 $AA_1\\parallel BB_1$，所以 $BB_1\\perp BC$，\n易知四边形 $BCC_1B_1$ 是平行四边形，所以四边形 $BCC_1B_1$ 是矩形.\n![例1立体几何示意图](figure:fig1)\n\n(2)由题可得 $V_1=V_{\\text{三棱柱}A_1B_1C_1-ABC}=V_{\\text{三棱锥}A_1-ABC}=V_{\\text{三棱锥}B_1-ABC}=\\frac{1}{3}V$，因为 $C_{n-1}$ 为线段 $CC_n$ 的中点，所以 $V_{n+1}=\\frac{1}{2}V_n$，\n所以数列 $\\{V_n\\}$ 是首项为 $\\frac{1}{3}V$，公比为 $\\frac{1}{2}$ 的等比数列，所以 $V_n=\\frac{1}{3}V\\times\\frac{1}{2^{n-1}}=\\frac{V}{3\\times 2^{n-1}}$，\n所以 $T_n=\\frac{(n+2)V_n}{n(n+1)}=\\frac{(n+2)V}{3n(n+1)2^{n-1}}$\n$=\\frac{2V}{3}\\left[\\frac{1}{n\\times2^{n-1}}-\\frac{1}{(n+1)\\times2^n}\\right]$，\n所以 $T_1+T_2+\\cdots+T_n=\\frac{2V}{3}\\left[\\frac{1}{1\\times1}-\\frac{1}{2\\times2}+\\frac{1}{2\\times2}-\\frac{1}{3\\times2^2}+\\cdots+\\frac{1}{n\\times2^{n-1}}-\\frac{1}{(n+1)\\times2^n}\\right]$\n$=\\frac{2V}{3}\\left[1-\\frac{1}{(n+1)\\times2^n}\\right]<\\frac{2V}{3}$.\n\n[训练]解析：选 ACD. 设正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 1，则 $V_{\\text{正方体}ABCD-A_1B_1C_1D_1}=1$. 由题意知，圆柱的上、下底面圆的半径 $r=\\frac{1}{2}$，高 $h=1$，所以圆柱的体积 $V_{\\text{圆柱}}=\\pi\\times\\left(\\frac{1}{2}\\right)^2\\times1=\\frac{\\pi}{4}$，所以 $\\frac{V_{\\text{圆柱}}}{V_{\\text{正方体}ABCD-A_1B_1C_1D_1}}=\\frac{\\pi}{4}$，A正确；\n因为圆柱的上、下底面圆周与正方体 $ABCD-A_1B_1C_1D_1$ 上、下底面的正方形相切，所以圆柱的母线平行于正方体的棱 $BB_1$，所以 $\\angle D_1BB_1$ 的大小与圆柱的母线与 $BD_1$ 所成的角的大小相等.由正方体的性质知，$BB_1\\perp$ 平面 $A_1B_1C_1D_1$，连接 $D_1B_1$（图略），又 $D_1B_1\\subset$ 平面 $A_1B_1C_1D_1$，所以 $D_1B_1\\perp BB_1$，在 $\\triangle D_1BB_1$ 中，$\\lvert BB_1\\rvert=1$，$\\lvert D_1B_1\\rvert=\\sqrt{\\lvert A_1B_1\\rvert^2+\\lvert A_1D_1\\rvert^2}=\\sqrt{2}$，所以 $\\tan\\angle D_1BB_1=\\frac{D_1B_1}{BB_1}=\\sqrt{2}$，显然 $\\angle D_1BB_1\\neq\\frac{\\pi}{4}$，B错误；\n\n由题意知，椭圆 $E$ 的长轴长 $2a=\\lvert A_1B\\rvert=\\sqrt{\\lvert AB\\rvert^2+\\lvert A_1A\\rvert^2}=\\sqrt{2}$，短轴长 $2b=\\lvert BC\\rvert=1$，所以 $a=\\frac{\\sqrt{2}}{2}$，$b=\\frac{1}{2}$，所以半焦距 $c=\\sqrt{a^2-b^2}=\\sqrt{\\left(\\frac{\\sqrt{2}}{2}\\right)^2-\\left(\\frac{1}{2}\\right)^2}=\\frac{1}{2}$，所以椭圆 $E$ 的离心率 $e=\\frac{c}{a}=\\frac{1/2}{\\sqrt{2}/2}=\\frac{\\sqrt{2}}{2}$，C正确；\n由正方体的性质易知，四边形 $A_1BCD$ 为矩形.如图，建立平面直角坐标系，则由C选项的分析得，椭圆 $E$ 的方程为 $\\frac{x^2}{\\frac{1}{2}}+\\frac{y^2}{\\frac{1}{4}}=1$，所以 $B\\left(\\frac{\\sqrt{2}}{2},-\\frac{1}{2}\\right)$，$D_1\\left(-\\frac{\\sqrt{2}}{2},\\frac{1}{2}\\right)$，所以 $k_{NM}=k_{BD_1}=-\\frac{\\sqrt{2}}{2}$，所以直线 $MN$ 的方程为 $y=-\\frac{\\sqrt{2}}{2}x$. 由\n$$\\begin{cases}\ny=-\\frac{\\sqrt{2}}{2}x,\\\\\n\\frac{x^2}{1/2}+\\frac{y^2}{1/4}=1,\n\\end{cases}$$\n解得\n$$\\begin{cases}\nx=\\frac{1}{2},\\\\\ny=-\\frac{\\sqrt{2}}{4}\n\\end{cases}\n\\text{或}\n\\begin{cases}\nx=-\\frac{1}{2},\\\\\ny=\\frac{\\sqrt{2}}{4},\n\\end{cases}$$\n所以 $M\\left(-\\frac{1}{2},\\frac{\\sqrt{2}}{4}\\right)$，$N\\left(\\frac{1}{2},-\\frac{\\sqrt{2}}{4}\\right)$，所以 $\\lvert MN\\rvert=\\sqrt{\\left(-\\frac{1}{2}-\\frac{1}{2}\\right)^2+\\left(\\frac{\\sqrt{2}}{4}+\\frac{\\sqrt{2}}{4}\\right)^2}=\\sqrt{\\frac{3}{2}}$，又 $\\lvert BD_1\\rvert=\\sqrt{\\left(\\frac{\\sqrt{2}}{2}+\\frac{\\sqrt{2}}{2}\\right)^2+\\left(-\\frac{1}{2}-\\frac{1}{2}\\right)^2}=\\sqrt{3}$，所以 $\\frac{\\lvert MN\\rvert}{\\lvert BD_1\\rvert}=\\frac{\\sqrt{3/2}}{\\sqrt{3}}=\\frac{\\sqrt{2}}{2}$，所以 $\\lvert MN\\rvert=\\frac{\\sqrt{2}}{2}\\lvert BD_1\\rvert$，D正确.\n![椭圆坐标系示意图](figure:fig2)\n\n[类型二]\n[例2][解] (1)由题知 $m=4-1=3$，所以 $C:4x^2-y^2=3$，又过点 $P_1(1,1)$，斜率为 1 的直线方程为 $y=x$，由双曲线与直线的对称性可知 $Q_2(-1,-1)$，所以 $P_2(1,-1)$.\n又过点 $P_2(1,-1)$，且斜率为 1 的直线方程为 $y+1=x-1$，即 $y=x-2$.\n联立 $\\begin{cases}y=x-2,\\\\4x^2-y^2=3,\\end{cases}$ 解得 $x=1$（舍去）或 $x=\\frac{7}{3}$，当 $x=\\frac{7}{3}$ 时，$y=\\frac{7}{3}-2=\\frac{1}{3}$，所以 $Q_3\\left(\\frac{7}{3},\\frac{1}{3}\\right)$，所以 $P_3\\left(\\frac{7}{3},-\\frac{1}{3}\\right)$.\n(2)证明：如图，设 $P_{n-1}(x_{n-1},y_{n-1})(n\\geq2,n\\in\\mathbf N^*)$.\n![例2双曲线与点列示意图](figure:fig3)\n\n则过点 $P_{n-1}(x_{n-1},y_{n-1})(n\\geq2,n\\in\\mathbf N^*)$，且斜率为 1 的直线方程为 $y-y_{n-1}=x-x_{n-1}$，联立\n$$\\begin{cases}\ny-y_{n-1}=x-x_{n-1},\\\\\n4x^2-y^2=3,\n\\end{cases}$$\n得 $3x^2+2(x_{n-1}-y_{n-1})x-(x_{n-1}-y_{n-1})^2-3=0$，$\\Delta>0$.\n故 $-x_n+x_{n-1}=-\\frac{2}{3}(x_{n-1}-y_{n-1})$，即 $3x_n=5x_{n-1}-2y_{n-1}$.\n由题知点 $Q_{n-1}(-x_n,y_n)$ 在直线 $y-y_{n-1}=x-x_{n-1}$ 上，即有 $y_n-y_{n-1}=-x_n-x_{n-1}$，所以 $y_n=y_{n-1}-x_n-x_{n-1}$.\n因为 $a_n=2x_n-y_n$，则\n$$\n\\frac{a_n}{a_{n-1}}\n=\\frac{2x_n-y_n}{2x_{n-1}-y_{n-1}}\n=\\frac{2x_n-y_{n-1}+x_n+x_{n-1}}{2x_{n-1}-y_{n-1}}\n=\\frac{3x_n-y_{n-1}+x_{n-1}}{2x_{n-1}-y_{n-1}}\n=\\frac{5x_{n-1}-2y_{n-1}-y_{n-1}+x_{n-1}}{2x_{n-1}-y_{n-1}}\n=\\frac{6x_{n-1}-3y_{n-1}}{2x_{n-1}-y_{n-1}}=3,\n$$\n由题知 $a_1=2-1=1$，所以数列 $\\{a_n\\}$ 是以 1 为首项，3 为公比的等比数列.\n\n[训练]解：(1)设 $F_1(-c,0),F_2(c,0),A(0,b)$，其中 $c^2=a^2-b^2$，因为 $\\triangle ABF_2$ 的周长为 8，所以 $4a=8$，故 $a=2$，又 $\\frac{b}{c}=1$，所以 $b=c=\\sqrt{2}$，故椭圆 $C$ 的方程为 $\\frac{x^2}{4}+\\frac{y^2}{2}=1$.\n所以 $AF_1:y=x+\\sqrt{2}$，联立 $\\begin{cases}y=x+\\sqrt{2},\\\\\\frac{x^2}{4}+\\frac{y^2}{2}=1,\\end{cases}$ 可得 $3x^2+4\\sqrt{2}x=0$，所以 $x_B=-\\frac{4\\sqrt{2}}{3},y_B=-\\frac{\\sqrt{2}}{3}$，故 $\\lvert AB\\rvert=\\sqrt{2}\\times\\left\\lvert0-\\left(-\\frac{4\\sqrt{2}}{3}\\right)\\right\\rvert=\\frac{8}{3}$.\n(2)建立如图所示的空间直角坐标系，\n![训练空间直角坐标系示意图](figure:fig4)\n则 $A(0,0,\\sqrt{2}),B\\left(-\\frac{4\\sqrt{2}}{3},-\\frac{\\sqrt{2}}{3},0\\right)$，$F_1(-\\sqrt{2},0,0),F_2(\\sqrt{2},0,0)$，所以 $\\overrightarrow{F_1A}=(\\sqrt{2},0,\\sqrt{2})$，$\\overrightarrow{F_1B}=\\left(-\\frac{\\sqrt{2}}{3},-\\frac{\\sqrt{2}}{3},0\\right)$，$\\overrightarrow{F_1F_2}=(2\\sqrt{2},0,0)$.\n设平面 $ABF_1$ 的法向量为 $\\boldsymbol n=(x,y,z)$，则 $\\begin{cases}\\overrightarrow{F_1A}\\cdot\\boldsymbol n=0,\\\\\\overrightarrow{F_1B}\\cdot\\boldsymbol n=0,\\end{cases}$ 即 $\\begin{cases}\\sqrt{2}x+\\sqrt{2}z=0,\\\\-\\frac{\\sqrt{2}}{3}x-\\frac{\\sqrt{2}}{3}y=0,\\end{cases}$ 令 $x=-1$，则 $\\boldsymbol n=(-1,1,1)$，所以点 $F_2$ 到平面 $ABF_1$ 的距离 $d=\\frac{\\lvert\\overrightarrow{F_1F_2}\\cdot\\boldsymbol n\\rvert}{\\lvert\\boldsymbol n\\rvert}=\\frac{2\\sqrt{2}}{\\sqrt{3}}=\\frac{2\\sqrt{6}}{3}$.\n\n[类型三]\n[例3][解] (1)乙在第二题得分的事件是甲在第1题答对，第2题答错的事件与甲在第1题答错，第2题答错的事件【待核对】",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        125,
+        97,
+        275,
+        188
+      ],
+      "caption": "例1立体几何示意图",
+      "src": "book/typeset/answers/figures/087-fig1.webp",
+      "kind": "source-detail",
+      "width": 261,
+      "height": 224
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        500,
+        94,
+        650,
+        195
+      ],
+      "caption": "椭圆与矩形坐标系示意图",
+      "src": "book/typeset/answers/figures/087-fig2.webp",
+      "kind": "source-detail",
+      "width": 261,
+      "height": 248
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        375,
+        747,
+        542,
+        853
+      ],
+      "caption": "例2双曲线与点列示意图",
+      "src": "book/typeset/answers/figures/087-fig3.webp",
+      "kind": "source-detail",
+      "width": 290,
+      "height": 260
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        750,
+        659,
+        917,
+        765
+      ],
+      "caption": "训练空间直角坐标系示意图",
+      "src": "book/typeset/answers/figures/087-fig4.webp",
+      "kind": "source-detail",
+      "width": 290,
+      "height": 260
+    }
+  ],
+  "uncertain": [
+    "左栏“点 $A_1$ 在平面 $ABC$ 上的射影”附近字迹模糊",
+    "右栏末尾例3语句在页面底部不完整"
+  ],
+  "source": {
+    "asset": "book/answers/pages/087.webp",
+    "sha256": "d5be21dbfa4a2db88f65405ced9cce10cf74a4ba137851bcb3a3a9dfec68c8ed"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 15318,
+      "completion_tokens_details": {
+        "reasoning_tokens": 11520
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 16669
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

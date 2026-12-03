@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 68,
+  "kind": "transcription",
+  "markdown": "### 考点三 含有参数的函数的单调性\n\n**例 3** (2026·海口模拟节选) 已知函数 $f(x)=(ax+1)\\mathrm{e}^x, a \\in \\mathbf{R}$, 判断函数 $f(x)$ 的单调性.\n\n【感悟进阶】 (1) 研究含参函数的单调性, 要依据参数对不等式解集的影响进行分类讨论.\n(2) 划分函数的单调区间时, 要在函数定义域内讨论, 还要确定导数为零的点和函数的间断点.\n\n**训练** 已知函数 $f(x)=\\frac{1}{2}x^2+a\\ln x-(a+1)x$, 其中 $a>0$, 求 $f(x)$ 的单调区间.\n\n【温馨提示】 巩固提升 $\\Rightarrow$ 请做: 第三章 第 2 讲\n\n---\n\n# 第 3 讲 导数与函数单调性的应用\n\n**课标要求** 1. 会根据函数的单调性求参数的范围. 2. 会利用函数的单调性解不等式、比较函数值的大小.\n\n### 考点一 利用函数单调性求参数 [考教衔接]\n\n**例 1** (2023·新课标Ⅱ卷) 已知函数 $f(x)=a\\mathrm{e}^x-\\ln x$ 在区间 $(1,2)$ 单调递增, 则 $a$ 的最小值为 ( )\n\nA. $\\mathrm{e}^2$\nB. $\\mathrm{e}$\nC. $\\mathrm{e}^{-1}$\nD. $\\mathrm{e}^{-2}$\n\n【细研真题】\n真题源于人教 B 版选择性必修第三册 $\\mathrm{P}_{113}\\mathrm{T}_4$, 已知关于 $x$ 的函数 $y=x^3-t^2x-tx^2+t^3$ 在区间 $(-1,3)$ 上单调递减, 求实数 $t$ 的取值范围.\n\n❖ **相似度** 两题均先对函数求导, 再由单调性得导数不等式, 最后求解不等式得参数, 核心思路一致.\n\n❖ **变式点** 真题可从函数形式、区间范围、单调性、参数位置这几方面进行变式.\n\n[变式 1] 已知函数 $f(x)=a\\mathrm{e}^x-\\ln x$ 的单调递增区间为 $(1,+\\infty)$, 则 $a=\\_\\_\\_\\_\\_\\_$.\n\n[变式 2] 已知函数 $f(x)=a\\mathrm{e}^x-\\ln x$ 在区间 $(1,2)$ 上存在单调递增区间, 则实数 $a$ 的取值范围为 $\\_\\_\\_\\_\\_\\_$.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/068.webp",
+    "sha256": "d4d835c7abb1fdcdf07aff744209be52d4b00054e8da1c7dba228bc98e24d2b7"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 4179,
+      "total_tokens": 5610,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3476
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

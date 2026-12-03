@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 110,
+  "kind": "transcription",
+  "markdown": "8. 若存在实数 $a,b$，使得函数 $y=f(x-a)+b$ 的图象将圆 $C:x^2+y^2+2x-4y-11=0$ 分成周长、面积均相等的两部分，则称函数 $y=f(x)$ 为“美好函数”. 若 $f(x)$ 从“$y=x^2,y=e^x,y=\\ln x,y=\\sin x,y=\\cos x$”这 5 个表达式中随机选一个，则函数 $y=f(x)$ 是“美好函数”的概率为 ______.\n\n9. (15分)(2026·威海模拟节选)已知抛物线 $C:y^2=2px(p>0)$，点 $P_1\\left(\\frac{1}{2},1\\right)$ 在 $C$ 上，$k$ 为常数，$k>0$，按如下方式依次构造点 $P_n(n=2,3,4,\\cdots)$，过点 $P_{n-1}$ 作 $x$ 轴的垂线交 $C$ 于点 $Q_{n-1}$，过点 $Q_{n-1}$ 且斜率为 $k$ 的直线与 $C$ 的另一个交点为 $P_n$. 记 $P_n$ 的坐标为 $(x_n,y_n)$.\n(1)当 $k=2$ 时，求 $x_2,y_2$；(7分)\n(2)设 $a_n=x_{n+1}-x_n$，证明：数列 $\\{a_n\\}$ 是等差数列.(8分)\n\n**B 综合运用**\n\n10. (多选)(2026·武汉模拟)某乒乓球比赛采用单淘汰制，即参赛选手按照随机组合方式逐轮进行比赛，每场比赛负方淘汰，胜方晋级到下一轮，直到最终决出冠亚军. 现有运动员 $k$ ($k\\ge2$ 且 $k\\in \\mathbf{N}^*$) 名，随机编号到对阵位置，且所有运动员在任何一场比赛中获胜的概率均为 $\\frac12$. 若甲、乙是其中的两名运动员，则下列结论正确的有（　　）\n\nA. 若 $k=8$，则甲、乙在第1轮比赛中相遇的概率为 $\\frac17$\n\nB. 若 $k=16$，则甲、乙在第2轮比赛中相遇的概率为 $\\frac{2}{15}$\n\nC. 若 $k=2^n$ ($n\\ge4$ 且 $n\\in \\mathbf{N}^*$)，则甲、乙两人在第4轮比赛中相遇的概率为 $\\frac{1}{8(2^n-1)}$\n\nD. 若 $k=2^n$ ($n\\in \\mathbf{N}^*$)，则甲、乙两人在比赛中相遇的概率为 $\\frac{1}{2^n-1}$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/110.webp",
+    "sha256": "09d89b7e82a1c4549be1d886854bc7e6637de0d4f5bd6bd5acacff958cff0c4f"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 8517,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 9868
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

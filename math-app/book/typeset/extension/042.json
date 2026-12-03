@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 42,
+  "kind": "transcription",
+  "markdown": "28.(2023·全国乙卷)已知椭圆 $C:\\frac{y^{2}}{a^{2}}+\\frac{x^{2}}{b^{2}}=1$\n\n$(a>b>0)$ 的离心率是 $\\frac{\\sqrt{5}}{3}$，点 $A(-2,0)$ 在 $C$ 上.\n\n(1)求 $C$ 的方程；\n\n(2)过点 $(-2,3)$ 的直线交 $C$ 于 $P,Q$ 两点，直线 $AP,AQ$ 与 $y$ 轴的交点分别为 $M,N$，证明：线段 $MN$ 的中点为定点.\n\n29.(2024·上海卷)已知双曲线 $\\Gamma:x^{2}-\\frac{y^{2}}{b^{2}}=1$ $(b>0)$，左、右顶点分别为 $A_{1},A_{2}$，过点 $M(-2,0)$ 的直线交 $\\Gamma$ 于 $P,Q$ 两点.\n\n(1)若离心率 $e=2$，求 $b$ 的值；\n\n(2)若 $b=\\frac{2\\sqrt{6}}{3}$，点 $P$ 在第一象限，$\\triangle MA_{2}P$ 为等腰三角形，求点 $P$ 的坐标；\n\n(3)连接 $QO$（$O$ 为坐标原点）并延长交 $\\Gamma$ 于点 $R$，若 $\\overrightarrow{A_{1}R}\\cdot\\overrightarrow{A_{2}P}=1$，求 $b$ 的取值范围.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/042.webp",
+    "sha256": "590e526ebbc673baa1fcbc76d40210179691a742645275af747ab1ba02b45078"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 3093,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 4444
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

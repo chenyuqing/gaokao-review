@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 135,
+  "kind": "transcription",
+  "markdown": "**角度2 数列的单调性**\n\n**例4** 已知数列$\\{a_n\\}$满足\n$$a_n=\\begin{cases}(a-1)^{n-4},&n\\le5,\\\\(7-a)n-1,&n>5,\\end{cases}$$\n若数列$\\{a_n\\}$为递增数列，则实数$a$的取值范围为（ ）\nA.$(1,7)$　　B.$(2,7)$\nC.$(2,6)$　　D.$(6,7)$\n\n【感悟进阶】 解决数列单调性问题的方法\n(1)作差比较法：根据 $a_{n+1}-a_n$ 的符号判断数列 $\\{a_n\\}$ 是递增数列、递减数列，还是常数列.\n(2)作商比较法：根据 $\\frac{a_{n+1}}{a_n}(a_n\\ne0)$ 与 $1$ 的大小关系进行判断.\n(3)函数法：结合相应的函数图象直观判断.\n\n**角度3 数列的最大(小)项**\n\n**例5** 已知数列$\\{b_n\\}$满足 $b_n=\\frac{3n-7}{2^{n-1}}$，则当 $n=$ ________ 时，$b_n$ 取最大值为 ________.\n\n**微拓展/ 斐波那契数列**\n\n1. 定义：若一个数列，首两项等于 $1$，而从第三项起，每一项是之前两项之和，则称该数列为斐波那契数列. 例：$1,1,2,3,5,8,13,\\cdots$\n2. 递推公式：\n$$\\begin{cases}a_1=a_2=1,\\\\a_{n+2}-a_{n+1}=a_n(n\\ge3,n\\in\\mathbf{N}^*).\\end{cases}$$\n3. 通项公式：\n$$a_n=\\frac{1}{\\sqrt{5}}\\left[\\left(\\frac{1+\\sqrt{5}}{2}\\right)^n-\\left(\\frac{1-\\sqrt{5}}{2}\\right)^n\\right].$$\n4. 性质：\n(1)$a_1^2+a_2^2+\\cdots+a_n^2=a_na_{n+1}$；\n(2)$a_1+a_3+a_5+\\cdots+a_{2n-1}=a_{2n}$；\n(3)$a_2+a_4+a_6+\\cdots+a_{2n}=a_{2n+1}-1$；\n(4)$a_1+a_2+a_3+a_4+\\cdots+a_n=S_n=a_{n+2}-1$.\n\n**典例** （多选）若数列$\\{a_n\\}$满足 $a_1=a_2=1$，$a_n=a_{n-1}+a_{n-2}(n\\ge3,n\\in\\mathbf{N}^*)$，则称该数列为斐波那契数列. 如图所示的“黄金螺旋线”是根据斐波那契数列画出来的曲线. ![黄金螺旋线示意图](figure:fig1) 图中的长方形由以斐波那契数为边长的正方形拼接而成，在每个正方形中作圆心角为 $90^\\circ$ 的扇形，连接起来的曲线就是“黄金螺旋线”. 记以 $a_n$ 为边长的正方形中的扇形面积\n\n【感悟进阶】 求数列的最大项或最小项的常用方法\n(1)函数法：利用函数的单调性求最值.\n(2)利用\n$$\\begin{cases}a_n\\ge a_{n-1},\\\\a_n\\ge a_{n+1}\\end{cases}\\quad(n\\ge2)$$\n确定最大项，利用\n$$\\begin{cases}a_n\\le a_{n-1},\\\\a_n\\le a_{n+1}\\end{cases}\\quad(n\\ge2)$$\n确定最小项.\n\n训练 1.已知数列$\\{a_n\\}$满足 $a_{n+1}=a_n+3n-16$，则数列$\\{a_n\\}$的最小项是（ ）\nA.第5项　　B.第6项\nC.第7项　　D.第8项\n2.设$f(x)$定义如表，数列$\\{x_n\\}$满足 $x_1=5$，$x_{n+1}=f(x_n)$，则 $x_{2021}=$ ________.\n\n| $x$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |\n| $f(x)$ | $4$ | $5$ | $1$ | $2$ | $6$ | $3$ |\n\n温馨提示 巩固提升 → 请做:第六章 第1讲\n\n为 $b_n$，数列$\\{b_n\\}$的前 $n$ 项和为 $S_n$. 下列结论正确的是（ ）\nA. $a_9=34$\nB. $a_{2026}$ 是奇数\nC. $a_2+a_4+a_6+\\cdots+a_{2026}=a_{2027}$\nD. $\\frac{S_{2025}}{a_{2025}a_{2026}}=\\frac{\\pi}{4}$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        298,
+        764,
+        441,
+        850
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/135-fig1.webp",
+      "kind": "source-detail",
+      "width": 356,
+      "height": 222,
+      "sourceDetail": "book/typeset/main/figures/135-fig1.webp",
+      "cropPixels": [
+        498,
+        1871,
+        854,
+        2093
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/135.webp",
+    "sha256": "2bf3457043a159132e1f3b12d7875021a566043734541f5d9fda04a6512dc21d"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 14176,
+      "completion_tokens_details": {
+        "reasoning_tokens": 12910
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 15527
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

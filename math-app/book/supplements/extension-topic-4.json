@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-topic-4",
+  "markdown": "# 类周期函数（拓展4）修订解答\n\n说明：本节为“类周期函数”，只纳入 PDF 第5页“拓展4 类周期函数”的典例与两个尝试练习；页首“半奇函数/部分奇偶性”与第6页“拓展5 对数平均不等式”属于相邻讲次，不纳入。\n\n## PDF第5页·拓展4典例\n\n题干：定义在 $(-\\infty,4]$ 上的函数 $f(x)$ 满足：当 $x\\in(1,4]$ 时，$f(x)=2\\lvert\\log_2 x-1\\rvert$；当 $x\\in(-\\infty,1]$ 时，$f(x)=\\dfrac12 f(x+3)$。若 $g(x)=f(x)-a(4-x)$ 恰有 $3$ 个零点，求 $a$ 的取值范围。\n\n解：因 $x\\le4$ 时 $4-x\\ge0$，且 $f(x)\\ge0$。若 $a<0$，则 $x<4$ 时 $a(4-x)<0$，无零点；$x=4$ 时 $g(4)=f(4)=2\\ne0$。若 $a=0$，则 $g(x)=f(x)$，在每个基本区间对应 $t=2$ 处均为零点，零点无穷多。故恰有 $3$ 个零点必须 $a>0$。\n\n令 $\\varphi(t)=2\\lvert\\log_2 t-1\\rvert$，$t\\in(1,4]$。对第 $k$ 段 $x\\in(1-3k,4-3k]$（$k=0,1,2,\\dots$），有 $f(x)=2^{-k}\\varphi(x+3k)$。令 $t=x+3k\\in(1,4]$，零点方程化为\n$$\\varphi(t)=2^k a(4+3k-t).$$\n记 $A=2^k a$，$C=4+3k$。\n\n右支 $t\\in[2,4]$：$\\varphi(t)=2(\\log_2 t-1)$，差 $h(t)=\\varphi(t)-A(C-t)$ 严格递增，$h(2)<0$，$h(4)=2-3kA$。故右支有 $1$ 解当且仅当 $k=0$，或 $k\\ge1$ 且 $A\\le\\dfrac{2}{3k}$。\n\n左支 $t\\in(1,2]$：$\\varphi(t)=2(1-\\log_2 t)$，$h(t)=\\varphi(t)-A(C-t)$ 为凸函数，$h(2)<0$，且 $h(1^+)=2-3(k+1)A$。若 $h(1^+)>0$，恰有一根；若 $h(1^+)\\le0$，由凸性知 $(1,2]$ 上无根（等号只在 $t=1$ 出现，而 $t=1$ 不取）。故左支有 $1$ 解当且仅当 $A<\\dfrac{2}{3(k+1)}$。\n\n逐段计数：\n- $k=0$：当 $a<\\dfrac23$ 时有 $2$ 解；当 $a\\ge\\dfrac23$ 时有 $1$ 解。\n- $k=1$：当 $a<\\dfrac16$ 时有 $2$ 解；当 $\\dfrac16\\le a\\le\\dfrac13$ 时有 $1$ 解；当 $a>\\dfrac13$ 时无解。\n- $k=2$：当 $a<\\dfrac1{18}$ 时有 $2$ 解；当 $\\dfrac1{18}\\le a\\le\\dfrac1{12}$ 时有 $1$ 解；当 $a>\\dfrac1{12}$ 时无解。\n\n若 $a<\\dfrac16$，则 $k=0$ 与 $k=1$ 已共至少 $4$ 个零点，不符合。若 $\\dfrac16\\le a\\le\\dfrac13$，则 $k=0$ 贡献 $2$ 个，$k=1$ 贡献 $1$ 个，而 $a\\ge\\dfrac16>\\dfrac1{12}$，故 $k\\ge2$ 均无解，总数为 $3$。若 $\\dfrac13<a<\\dfrac23$，总数为 $2$；若 $a\\ge\\dfrac23$，总数不超过 $1$。因此\n$$a\\in\\left[\\dfrac16,\\dfrac13\\right].$$\n\n## PDF第5页·拓展4尝试练习1\n\n题干：已知 $f(x)=\\begin{cases}a\\ln x,&0<x\\le1,\\\\3f(x-1),&x>1,\\end{cases}$ 且 $f\\left(\\dfrac12\\right)=-\\ln2$，求 $f\\left(\\dfrac{10}{3}\\right)$。\n\n由 $0<\\dfrac12\\le1$，得\n$$f\\left(\\dfrac12\\right)=a\\ln\\dfrac12=-a\\ln2=-\\ln2,$$\n故 $a=1$。于是 $f(x)=\\ln x$（$0<x\\le1$），且 $x>1$ 时 $f(x)=3f(x-1)$。\n\n$$f\\left(\\dfrac{10}{3}\\right)=3f\\left(\\dfrac73\\right)=3^2f\\left(\\dfrac43\\right)=3^3f\\left(\\dfrac13\\right)=27\\ln\\dfrac13=-27\\ln3.$$\n\n答案：C。\n\n## PDF第5页·拓展4尝试练习2\n\n题干：定义在 $\\mathbf R$ 上的函数 $f(x)$ 满足 $f(x+1)=2f(x)$，当 $x\\in(0,1]$ 时，$f(x)=-\\dfrac14\\sin\\pi x$。若对任意 $x\\in(-\\infty,m]$，都有 $f(x)\\ge-\\dfrac{\\sqrt3}{2}$，求 $m$ 的取值范围。\n\n对 $x\\in(n,n+1]$（$n\\in\\mathbf Z$），令 $t=x-n\\in(0,1]$，则\n$$f(x)=2^n f(t)=-2^{n-2}\\sin\\pi t.$$\n若 $m\\ge\\dfrac52$，则 $x=\\dfrac52$ 属于 $(-\\infty,m]$，对应 $n=2,t=\\dfrac12$，此时\n$$f\\left(\\dfrac52\\right)=-\\sin\\dfrac\\pi2=-1<-\\dfrac{\\sqrt3}{2},$$\n不满足条件，所以必须 $m<\\dfrac52$。\n\n当 $m\\le2$ 时，包含的最高段为 $n\\le1$，而 $n\\le1$ 时每段最小值不小于 $-\\dfrac12>-\\dfrac{\\sqrt3}{2}$，条件自动满足。\n\n当 $2<m<\\dfrac52$ 时，最高段为 $n=2$，包含的 $t$ 满足 $0<t\\le m-2<\\dfrac12$。该段函数为 $f(x)=-\\sin\\pi(x-2)$。需\n$$-\\sin\\pi t\\ge-\\dfrac{\\sqrt3}{2}\\iff \\sin\\pi t\\le\\dfrac{\\sqrt3}{2}.$$\n因 $t\\in(0,m-2]\\subset(0,\\dfrac12)$，$\\sin\\pi t$ 递增，最大值在 $t=m-2$ 处取得，故只需\n$$\\sin\\pi(m-2)\\le\\dfrac{\\sqrt3}{2}\\iff m-2\\le\\dfrac13\\iff m\\le\\dfrac73.$$\n等号 $m=\\dfrac73$ 时，$f\\left(\\dfrac73\\right)=-\\dfrac{\\sqrt3}{2}$，仍满足。\n\n综上，\n$$m\\in\\left(-\\infty,\\dfrac73\\right].$$\n",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "5:拓展4典例",
+    "5:拓展4尝试练习1",
+    "5:拓展4尝试练习2"
+  ],
+  "checks": [
+    "典例：a<0无零点，a=0有无穷多零点；a>0时按k段计数，a=1/4得k=0两解、k=1一解、k≥2无解，共3解；a=0.1<1/6时k=0与k=1已至少4解；a=0.5在(1/3,2/3)时仅k=0贡献2解；端点a=1/6与a=1/3均恰3解。",
+    "练习1：f(10/3)=3^3 ln(1/3)=27(-ln3)=-27ln3，对应选项C。",
+    "练习2：m=7/3时最高新增段n=2取t≤1/3，最小f(7/3)=-√3/2；m=2.4>7/3时f(2.4)=-sin(0.4π)≈-0.951<-√3/2，违反条件；m≤2时各段最小值不低于-1/2>-√3/2。"
+  ],
+  "source": {
+    "digest": "c7aaa70334f62213ff86b051d749980ae99121c434c38eeecd48dc03cb6a1a06",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 5,
+        "sha256": "a5bfe74f7cd471c20aa6718d6816d7b825f88c7fdb453c86bc6f903446215cca"
+      },
+      {
+        "volume": "extension",
+        "page": 6,
+        "sha256": "60fc53d1f6d62bdb653ed87d9690f1106460b745517a79430338cf1edc2b2741"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 19392,
+        "completion_tokens_details": {
+          "reasoning_tokens": 17308
+        },
+        "prompt_tokens": 1884,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 128
+        },
+        "total_tokens": 21276
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 19448,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 3897,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 23345
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "典例原解未显式讨论a≤0；修订稿补充a<0无零点、a=0有无穷多零点，从而排除a≤0，不影响最终区间。",
+      "典例左支等号排除的理由补充为：h为凸函数且h(2)<0，h(1^+)=0时仅t=1处可能为零，而t=1不在区间内。"
+    ],
+    "unresolved": []
+  }
+}

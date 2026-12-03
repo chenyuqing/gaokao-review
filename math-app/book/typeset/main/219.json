@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 219,
+  "kind": "transcription",
+  "markdown": "训练  若抛物线 $y^2=2px(p>0)$ 与曲线 $C:\\frac{x^2}{6}+y^2=1(y\\neq0)$ 交于点 $A,B$，设 $M(-1,0)$，当 $\\triangle ABM$ 面积最大时，求 $p$ 的值.\n\n技法三  利用基本不等式求最值（范围）\n\n例3  （2026·南京六校调研）已知椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$，$C$ 的上顶点为 $A$，左、右焦点分别为 $F_1,F_2$，离心率为 $\\frac{1}{2}$，$\\triangle AF_1F_2$ 的面积为 $\\sqrt{3}$，直线 $l$ 与椭圆 $C$ 交于 $D,E$ 两点.\n\n(1)求椭圆 $C$ 的方程；\n(2)若 $OD\\perp OE$（$O$ 是坐标原点），求 $\\triangle DOE$ 面积的取值范围.\n\n【感悟进阶】 构造基本不等式求最值的步骤\n\n第一步  把所求问题用代数方法转化为关于某个变量的函数\n第二步  变形\n- 分离常数转化为 $x+\\frac{a}{x}(a>0)$ 的形式\n- 分子分母同除以某个式子后转化为 $x+\\frac{a}{x}(a>0)$ 的形式\n- 先换元再转化为 $x+\\frac{a}{x}(a>0)$ 的形式\n第三步  运用基本不等式求解\n\n训练  （2025·山师附中一模）在平面直角坐标系中，直线 $l$ 与抛物线 $x^2=2py(p>0)$，单位圆 $O$ 分别相切于 $A,B$ 两点，当 $\\lvert AB\\rvert$ 最小时，$p=$ （    ）\nA. $2\\sqrt{3}$    B. $2\\sqrt{2}$    C. $\\sqrt{3}$    D. $\\sqrt{2}$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/219.webp",
+    "sha256": "8a63abdd801a04b5614a7afc9877d7f9acdf1f009965cdd50f580c52a360f2c1"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7120,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 8471
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      "对照原页流程图，保留并核对打印体文字，移除重复的扫描流程图：fig1"
+    ]
+  },
+  "formatCorrections": [
+    "对照原页流程图，保留并核对打印体文字，移除重复的扫描流程图：fig1"
+  ]
+}

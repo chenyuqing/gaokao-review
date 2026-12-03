@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 11,
+  "kind": "transcription",
+  "markdown": "第二章 第1讲 函数的概念及其表示\n\n**A 基础达标**\n\n1. 下列各组函数中表示相同函数的是（　）\nA. $f(x)=\\sqrt{x^2}$ 和 $g(x)=(\\sqrt{x})^2$\nB. $f(x)=1$ 和 $g(x)=x^0$\nC. $f(t)=\\sqrt{t^2}$ 和 $g(x)=\\begin{cases}x,&x\\ge 0,\\\\-x,&x<0\\end{cases}$\nD. $f(x)=x+1$ 和 $g(x)=\\dfrac{x^2-1}{x-1}$\n\n2. (2026·茂名模拟)已知函数\n\n$$\nf(x)=\\begin{cases}\n3^x,&x<1,\\\\\n\\log_3(x+8),&x\\ge 1,\n\\end{cases}\n$$\n\n则 $f(-1)+f(1)=$（　）\nA. $\\dfrac{4}{3}$　　　　B. $3$\nC. $\\dfrac{7}{3}$　　　　D. $\\dfrac{10}{3}$\n\n3. 已知 $f\\left(\\dfrac{1+x}{x}\\right)=\\dfrac{x^2+1}{x^2}+\\dfrac{1}{x}$，则 $f(x)=$（　）\nA. $(x+1)^2(x\\ne 1)$　　　　B. $(x-1)^2(x\\ne 1)$\nC. $x^2-x+1(x\\ne 1)$　　　　D. $x^2+x+1(x\\ne 1)$\n\n4. 已知函数 $f(x)=\\sqrt{mx^2+mx+1}$ 的定义域是 $\\mathbf{R}$，则实数 $m$ 的取值范围是（　）\nA. $(0,4]$　　　　B. $[0,4)$\nC. $[4,+\\infty)$　　　　D. $[0,4]$\n\n5. 已知函数\n\n$$\nf(x)=\\begin{cases}\n\\lvert x-1\\rvert,&x\\ge 0,\\\\\n\\dfrac{2}{x},&x<0,\n\\end{cases}\n$$\n\n若 $f(a)=f(a+1)$，则 $f(-2a)=$（　）\nA. $-1$　　　　B. $-2$\nC. $-3$　　　　D. $-4$\n\n6. (多选)(2026·河南九校联考)若函数 $f(x)$ 满足关系式 $f(x)+2f(1-x)=\\dfrac{3}{x}$，则（　）\nA. $f(-2)=\\dfrac{7}{6}$\nB. $f(3)=-\\dfrac{4}{3}$\nC. $f\\left(-\\dfrac{1}{2}\\right)=f\\left(\\dfrac{1}{2}\\right)$\nD. $f(2)+2f(-1)=\\dfrac{3}{2}$\n\n7. 若函数 $f(x)$ 在闭区间 $[-1,2]$ 上的图象如图所示，则函数 $f(x)$ 的解析式为________．\n\n![函数 $f(x)$ 的图象](figure:fig1)\n\n8. 若函数 $y=f(2x)$ 的定义域为 $[-2,4]$，则 $y=f(x)-f(-x)$ 的定义域为______．\n\n9. (13分)(1)已知 $f(x)$ 是一次函数且 $3f(x+1)-2f(x-1)=2x+17$，求 $f(x)$ 的解析式；(6分)\n(2)已知 $f(0)=1$，对任意的实数 $x,y$ 都有 $f(x-y)=f(x)-y(2x-y+1)$，求 $f(x)$ 的解析式．(7分)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        663,
+        174,
+        812,
+        240
+      ],
+      "caption": "函数 $f(x)$ 在闭区间 $[-1,2]$ 上的图象",
+      "src": "book/typeset/practice-b/figures/011-fig1.webp",
+      "kind": "source-detail",
+      "width": 258,
+      "height": 162
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/011.webp",
+    "sha256": "d3e057352e09ddffd56525ed2144789c6f1e1571116e414eea1ac4e18000f757"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7248,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6270
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11716
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

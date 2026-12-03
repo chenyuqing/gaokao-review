@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 156,
+  "kind": "transcription",
+  "markdown": "对于 $B$，显然 $A_1D\\parallel B_1C$，$A_1D\\not\\subset$ 平面 $EB_1C$，$B_1C\\subset$ 平面 $EB_1C$，可得 $A_1D\\parallel$ 平面 $EB_1C$，所以 $B$ 正确；\n\n对于 $C$，$\\overrightarrow{A_1D}=(-1,0,-1)$，设 $\\overrightarrow{A_1D}$ 在直线 $\\overrightarrow{A_1B}$ 上的投影向量为 $\\overrightarrow{A_1Q}$，则 $\\overrightarrow{A_1Q}=\\frac{\\overrightarrow{A_1D}\\cdot\\overrightarrow{A_1B}}{\\lvert\\overrightarrow{A_1B}\\rvert}\\cdot\\frac{\\overrightarrow{A_1B}}{\\lvert\\overrightarrow{A_1B}\\rvert}=\\frac{1}{5}(0,2,-1)=\\left(0,\\frac{2}{5},-\\frac{1}{5}\\right)$，则点 $D$ 到直线 $A_1B$ 的距离为 $DQ=\\sqrt{\\lvert\\overrightarrow{A_1D}\\rvert^2-\\lvert\\overrightarrow{A_1Q}\\rvert^2}=\\frac{3\\sqrt{5}}{5}$，所以 $C$ 正确；\n\n对于 $D$，设平面 $EB_1C$ 的法向量为 $m=(x,y,z)$，由 $\\overrightarrow{B_1C}=(-1,0,-1)$，$\\overrightarrow{B_1E}=(0,-1,-1)$，则\n$$\n\\begin{cases}\n\\overrightarrow{B_1E}\\cdot m=-y-z=0,\\\\\n\\overrightarrow{B_1C}\\cdot m=-x-z=0,\n\\end{cases}\n$$\n令 $x=1$，可得 $m=(1,1,-1)$，又 $\\overrightarrow{DC}=(0,2,0)$，所以点 $D$ 到平面 $EB_1C$ 的距离 $d=\\frac{\\lvert\\overrightarrow{DC}\\cdot m\\rvert}{\\lvert m\\rvert}=\\frac{2\\sqrt{3}}{3}$，所以 $D$ 错误。\n\n**12. 解析：**取点 $P$ 关于平面 $A_1B_1C_1D_1$ 的对称点为 $P_1$，连接 $P_1M$（图略），则 $PM=P_1M$，设点 $P_1$ 到平面 $ACD_1$ 的距离为 $d$，则 $PM+MN=P_1M+MN\\ge d$。\n\n以 $D_1$ 为坐标原点，$D_1A_1$，$D_1C_1$，$D_1D$ 所在直线分别为 $x$ 轴、$y$ 轴、$z$ 轴建立空间直角坐标系（图略），因为正方体的棱长为 $4$，且 $\\overrightarrow{BP}=3\\overrightarrow{PB_1}$，所以 $P_1(4,4,-1)$，$A(4,0,4)$，$C(0,4,4)$，$D_1(0,0,0)$，所以 $\\overrightarrow{D_1P_1}=(4,4,-1)$，$\\overrightarrow{D_1A}=(4,0,4)$，$\\overrightarrow{D_1C}=(0,4,4)$。\n\n设平面 $ACD_1$ 的法向量为 $m=(x,y,z)$，则\n$$\n\\begin{cases}\n\\overrightarrow{D_1A}\\cdot m=4x+4z=0,\\\\\n\\overrightarrow{D_1C}\\cdot m=4y+4z=0,\n\\end{cases}\n$$\n取 $x=1$，则 $y=1$，$z=-1$，则 $m=(1,1,-1)$，所以点 $P_1$ 到平面 $ACD_1$ 的距离\n$$\nd=\\frac{\\lvert\\overrightarrow{D_1P_1}\\cdot m\\rvert}{\\lvert m\\rvert}=\\frac{\\lvert4+4+1\\rvert}{\\sqrt{1+1+1}}=3\\sqrt{3}.\n$$\n\n即 $PM+MN$ 的最小值为 $3\\sqrt{3}$。\n\n**答案：**$3\\sqrt{3}$\n\n**13. 证明：**(1)根据题意可知平面 $ADEF\\perp$ 平面 $ABCD$，平面 $ADEF\\cap$ 平面 $ABCD=AD$，又四边形 $ADEF$ 是正方形，所以 $AD\\perp ED$。\n\n因为 $ED\\subset$ 平面 $ADEF$，所以 $ED\\perp$ 平面 $ABCD$，又 $AD\\perp CD$，所以 $\\overrightarrow{DA}$，$\\overrightarrow{DC}$，$\\overrightarrow{DE}$ 两两垂直。以 $D$ 为原点，$\\overrightarrow{DA}$，$\\overrightarrow{DC}$，$\\overrightarrow{DE}$ 的方向分别为 $x$ 轴、$y$ 轴、$z$ 轴的正方向建立如图所示的空间直角坐标系。\n\n![空间直角坐标系中的几何体及点的位置示意图](figure:col1-fig1)\n\n则 $D(0,0,0)$，$B(2,2,0)$，$C(0,4,0)$，$E(0,0,2)$。又 $M$ 为 $CE$ 的中点，所以 $M(0,2,1)$，则 $\\overrightarrow{BM}=(-2,0,1)$，且易知平面 $ADEF$ 的一个法向量为 $n=(0,1,0)$，因为 $n\\cdot\\overrightarrow{BM}=0$，所以 $n\\perp BM$，又 $BM\\not\\subset$ 平面 $ADEF$，所以 $BM\\parallel$ 平面 $ADEF$。\n\n(2)由(1)可得 $\\overrightarrow{BC}=(-2,2,0)$，$\\overrightarrow{DB}=(2,2,0)$，$\\overrightarrow{DE}=(0,0,2)$，所以 $\\overrightarrow{BC}\\cdot\\overrightarrow{DB}=0$，$\\overrightarrow{BC}\\cdot\\overrightarrow{DE}=0$，所以 $BC\\perp DB$，$BC\\perp DE$。又 $DB\\cap DE=D$，$DB,DE\\subset$ 平面 $BDE$，所以 $BC\\perp$ 平面 $BDE$。\n\n14. 解：(1)设平面 $BCC_1B_1$ 与平面 $AEB_1$ 的交线为 $l$，因为 $FH\\parallel$ 平面 $AEB_1$，平面 $BCC_1B_1\\cap$ 平面 $AEB_1=l$，$FH\\subset$ 平面 $BCC_1B_1$，所以 $FH\\parallel l$。由正方体 $ABCD-A_1B_1C_1D_1$ 知，平面 $ADD_1E\\parallel$ 平面 $BCC_1B_1$，又平面 $ADD_1E\\cap$ 平面 $AEB_1=AE$，平面 $BCC_1B_1\\cap$ 平面 $AEB_1=l$，所以 $AE\\parallel l$，所以 $AE\\parallel FH$。如图，取 $BC$ 的中点 $G$，连接 $GC_1$，易知 $AE\\parallel GC_1$，所以 $GC_1\\parallel FH$，又 $H$ 为 $CG$ 的中点，所以 $F$ 为 $CC_1$ 的中点。\n\n![图形说明](figure:col2-fig1)\n\n(2)以点 $D$ 为坐标原点，$\\overrightarrow{DA}$，$\\overrightarrow{DC}$，$\\overrightarrow{DD_1}$ 的方向分别为 $x$ 轴、$y$ 轴、$z$ 轴的正方向，建立空间直角坐标系，则 $D(0,0,0)$，$A(2,0,0)$，$E(1,0,2)$，设 $F(0,2,t)$，$t\\in[0,2]$。所以 $\\overrightarrow{AE}=(-1,0,2)$，$\\overrightarrow{AF}=(-2,2,t)$，$\\overrightarrow{DA}=(2,0,0)$。\n\n设平面 $AEF$ 的法向量为 $\\boldsymbol{n}=(x,y,z)$，则\n$$\n\\left\\{\\boldsymbol{n}\\cdot\\overrightarrow{AE}=0,\\quad\\boldsymbol{n}\\cdot\\overrightarrow{AF}=0\\right.\n$$\n即\n$$\n\\left\\{-x+2z=0,\\quad-2x+2y+tz=0\\right.\n$$\n令 $x=2$，则 $y=2-\\frac{t}{2}$，$z=1$，所以 $\\boldsymbol{n}=(2,2-\\frac{t}{2},1)$。\n\n所以点 $D$ 到平面 $AEF$ 的距离\n$$\nd=\\frac{\\lvert\\overrightarrow{DA}\\cdot\\boldsymbol{n}\\rvert}{\\lvert\\boldsymbol{n}\\rvert}\n=\\frac{4}{\\sqrt{5+\\left(2-\\frac{t}{2}\\right)^2}},\n$$\n又 $t\\in[0,2]$，所以 $\\frac{4}{3}\\le d\\le\\frac{2\\sqrt{6}}{3}$。当 $t=2$，即点 $F$ 与点 $C_1$ 重合时，$d$ 取得最大值 $\\frac{2\\sqrt{6}}{3}$。所以点 $D$ 到平面 $AEF$ 的最大距离为 $\\frac{2\\sqrt{6}}{3}$。\n\n第 9 讲　空间向量的应用（二）\n\n1. 解析：选 A.依题意 $x$ 轴的一个方向向量可以为 $\\boldsymbol{m}=(1,0,0)$，设 $x$ 轴与平面 $\\alpha$ 所成的角为 $\\theta$，则\n$$\n\\sin\\theta=\\lvert\\cos\\langle\\boldsymbol{n},\\boldsymbol{m}\\rangle\\rvert=\\frac{\\lvert\\boldsymbol{n}\\cdot\\boldsymbol{m}\\rvert}{\\lvert\\boldsymbol{n}\\rvert\\cdot\\lvert\\boldsymbol{m}\\rvert}=\\frac{1}{1\\times2}=\\frac{1}{2},\n$$\n因为 $\\theta\\in\\left[0,\\frac{\\pi}{2}\\right]$，所以 $\\theta=\\frac{\\pi}{6}$。\n\n2. 解析：选 A.由题意可知，\n$$\n\\langle\\overrightarrow{MC},\\overrightarrow{ON}\\rangle=\\frac{2\\pi}{3}\n$$\n因为 $\\alpha\\in\\left(0,\\frac{\\pi}{2}\\right]$，所以 $\\alpha=\\pi-\\frac{2\\pi}{3}=\\frac{\\pi}{3}$。\n因为 $\\beta\\in[0,\\pi]$，且由题图可知二面角 $C-AB-O$ 为锐角，所以 $\\beta=\\frac{\\pi}{3}$。\n\n3. 解析：选 C.设平面 $ABC$ 的法向量为 $\\boldsymbol{n}=(x,y,z)$，由题知 $\\overrightarrow{AB}=(-2,4,0)$，$\\overrightarrow{AC}=(-2,0,2)$，则\n$$\n\\left\\{\\boldsymbol{n}\\cdot\\overrightarrow{AB}=0,\\quad\\boldsymbol{n}\\cdot\\overrightarrow{AC}=0\\right.\n$$\n即\n$$\n\\left\\{-2x+4y=0,\\quad-2x+2z=0\\right.\n$$\n取 $y=1$，则 $x=2$，$z=2$，所以 $\\boldsymbol{n}=(2,1,2)$。\n又平面 $ABO$ 的法向量可取 $\\overrightarrow{OC}=(0,0,2)$，所以 $\\cos\\theta=\\lvert\\cos\\langle\\boldsymbol{n},\\overrightarrow{OC}\\rangle\\rvert=\\frac{4}{3\\times2}=\\frac{2}{3}$。\n\n4. 解析：选 B. 以点 $O_2$ 为坐标原点，$O_2A,O_2O_1$ 所在直线分别为 $x$ 轴、$z$ 轴，下底面中过点 $O_2$ 且与 $AB$ 垂直的直线为 $y$ 轴建立如图所示的空间直角坐标系，\n\n![圆柱及空间直角坐标系示意图](figure:col3-fig1)\n\n则 $B(-\\sqrt{3},0,0),O_1(0,0,2\\sqrt{2}),D(\\sqrt{3},0,2\\sqrt{2})$。连接 $O_2E$，则 $O_2A=O_2E$，因为 $\\angle BAE=60^\\circ$，所以 $\\triangle AO_2E$ 是等边三角形，故 $E\\left(\\frac{\\sqrt{3}}{2},\\frac{3}{2},0\\right)$，则\n\n$$\\overrightarrow{BD}=(2\\sqrt{3},0,2\\sqrt{2}),\\qquad \\overrightarrow{O_1E}=\\left(\\frac{\\sqrt{3}}{2},\\frac{3}{2},-2\\sqrt{2}\\right),$$\n\n故\n\n$$\\left\\lvert\\cos\\left\\langle\\overrightarrow{BD},\\overrightarrow{O_1E}\\right\\rangle\\right\\rvert=\\frac{\\left\\lvert\\overrightarrow{BD}\\cdot\\overrightarrow{O_1E}\\right\\rvert}{\\left\\lvert\\overrightarrow{BD}\\right\\rvert\\,\\left\\lvert\\overrightarrow{O_1E}\\right\\rvert}=\\frac{\\sqrt{55}}{22},$$\n\n所以异面直线 $BD$ 与 $O_1E$ 所成角的余弦值为 $\\frac{\\sqrt{55}}{22}$。\n\n5. 解析：选 ACD. 因为 $A(1,0,0),B(1,2,-2),C(0,0,-2),O(0,0,0)$，所以 $\\overrightarrow{OC}=(0,0,-2)$，$\\overrightarrow{AB}=(0,2,-2)$，所以\n\n$$\\overrightarrow{OC}\\cdot\\overrightarrow{AB}=(-2)\\times(-2)=4,$$\n\n故 A 正确；\n\n设 $OC$ 与 $AB$ 所成的角为 $\\theta$，则\n\n$$\\cos\\theta=\\frac{\\left\\lvert\\overrightarrow{OC}\\cdot\\overrightarrow{AB}\\right\\rvert}{\\left\\lvert\\overrightarrow{OC}\\right\\rvert\\,\\left\\lvert\\overrightarrow{AB}\\right\\rvert}=\\frac{4}{2\\times2\\sqrt{2}}=\\frac{\\sqrt{2}}{2},$$\n\n且 $\\theta\\in\\left(0,\\frac{\\pi}{2}\\right]$，所以 $\\theta=\\frac{\\pi}{4}$，故 B 不正确；\n\n设平面 $AOC$ 的法向量为 $n=(x,y,z)$，因为 $\\overrightarrow{OA}=(1,0,0),\\overrightarrow{OC}=(0,0,-2)$，所以\n\n$$\\begin{cases}\\overrightarrow{OA}\\cdot n=0,\\\\\\overrightarrow{OC}\\cdot n=0,\\end{cases}$$\n\n即\n\n$$\\begin{cases}x=0,\\\\-2z=0,\\end{cases}$$\n\n解得\n\n$$\\begin{cases}x=0,\\\\z=0,\\end{cases}$$\n\n所以 $n=(0,1,0)$ 符合题意，故 C 正确；\n\n$\\overrightarrow{OB}=(1,2,-2)$，设直线 $OB$ 与平面 $AOC$ 所成的角为 $\\theta$，则\n\n$$\\sin\\theta=\\frac{\\left\\lvert\\overrightarrow{OB}\\cdot n\\right\\rvert}{\\left\\lvert\\overrightarrow{OB}\\right\\rvert\\,\\left\\lvert n\\right\\rvert}=\\frac{2}{3\\times1}=\\frac{2}{3},$$\n\n故 D 正确。\n\n6. 解析：选 ABD. 如图，\n\n![四棱锥及空间直角坐标系示意图](figure:col3-fig2)\n\n连接 $AC,BD$，记 $AC\\cap BD=O$，连接 $PO$，由题意可知 $AO,OB,OP$ 两两垂直。以 $O$ 为坐标原点，$\\overrightarrow{OA},\\overrightarrow{OB},\\overrightarrow{OP}$ 的方向分别为 $x$ 轴、$y$ 轴、$z$ 轴的正方向建立空间直角坐标系，则\n\n$$A(2,0,0),\\ C(-2,0,0),\\ D(0,-2,0),\\ P(0,0,4),\\ E(0,1,2),\\ F\\left(0,-\\frac{2}{3},\\frac{8}{3}\\right),$$\n\n故\n\n$$\\overrightarrow{EF}=\\left(0,-\\frac{5}{3},\\frac{2}{3}\\right),\\qquad \\left\\lvert\\overrightarrow{EF}\\right\\rvert=\\sqrt{0^2+\\left(-\\frac{5}{3}\\right)^2+\\left(\\frac{2}{3}\\right)^2}=\\frac{\\sqrt{29}}{3},$$\n\n故 A 正确；\n\n因为 $\\overrightarrow{AE}=(-2,1,2),\\overrightarrow{CF}=\\left(2,-\\frac{2}{3},\\frac{8}{3}\\right)$，所以\n\n$$\\left\\lvert\\cos\\left\\langle\\overrightarrow{AE},\\overrightarrow{CF}\\right\\rangle\\right\\rvert=\\frac{\\left\\lvert\\overrightarrow{AE}\\cdot\\overrightarrow{CF}\\right\\rvert}{\\left\\lvert\\overrightarrow{AE}\\right\\rvert\\,\\left\\lvert\\overrightarrow{CF}\\right\\rvert}=\\frac{\\sqrt{29}}{29},$$\n\n故 B 正确；$\\overrightarrow{AE}$ 在 $\\overrightarrow{CF}$ 上的投影向量为\n\n$$\\frac{\\overrightarrow{AE}\\cdot\\overrightarrow{CF}}{\\left\\lvert\\overrightarrow{CF}\\right\\rvert^2}\\overrightarrow{CF}=\\frac{9}{58}\\overrightarrow{CF},$$\n\n故 C 不正确；",
+  "figures": [
+    {
+      "id": "col1-fig1",
+      "src": "book/typeset/answers/figures/156-col1-fig1.webp",
+      "bbox": [
+        143.92630972941853,
+        769.5439739413681,
+        299.36672423719057,
+        870.5211726384365
+      ],
+      "caption": "空间直角坐标系中的几何体及点的位置示意图",
+      "kind": "source-detail",
+      "width": 270,
+      "height": 248
+    },
+    {
+      "id": "col2-fig1",
+      "src": "book/typeset/answers/figures/156-col2-fig1.webp",
+      "bbox": [
+        529.0731145653425,
+        192.18241042345278,
+        637.8814047207829,
+        302.11726384364823
+      ],
+      "caption": "正方体与空间直角坐标系示意图",
+      "kind": "source-detail",
+      "width": 189,
+      "height": 270
+    },
+    {
+      "id": "col3-fig1",
+      "src": "book/typeset/answers/figures/156-col3-fig1.webp",
+      "bbox": [
+        840.5296488198043,
+        21.98697068403909,
+        967.7605066206103,
+        151.05863192182412
+      ],
+      "caption": "圆柱及空间直角坐标系示意图",
+      "kind": "source-detail",
+      "width": 221,
+      "height": 317
+    },
+    {
+      "id": "col3-fig2",
+      "src": "book/typeset/answers/figures/156-col3-fig2.webp",
+      "bbox": [
+        822.1070811744387,
+        614.8208469055375,
+        957.9735175590098,
+        801.3029315960912
+      ],
+      "caption": "四棱锥及空间直角坐标系示意图",
+      "kind": "source-detail",
+      "width": 236,
+      "height": 458
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/156.webp",
+    "sha256": "bfbff925e74cc4b4b10f8106131578963a085d3142af8b828a16caa1a2c385a9"
+  },
+  "provenance": {
+    "method": "vision-transcription-regions",
+    "requestedModel": "group/steady-1",
+    "regions": [
+      {
+        "pixels": [
+          52,
+          49,
+          622,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 11447,
+          "completion_tokens_details": {
+            "reasoning_tokens": 10091
+          },
+          "prompt_tokens": 1777,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 13224
+        }
+      },
+      {
+        "pixels": [
+          622,
+          49,
+          1141,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 18058,
+          "completion_tokens_details": {
+            "reasoning_tokens": 16615
+          },
+          "prompt_tokens": 1633,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 19691
+        }
+      },
+      {
+        "pixels": [
+          1141,
+          49,
+          1711,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 11905,
+          "completion_tokens_details": {
+            "reasoning_tokens": 10407
+          },
+          "prompt_tokens": 1777,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 13682
+        }
+      }
+    ]
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

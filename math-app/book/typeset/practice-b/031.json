@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 31,
+  "kind": "transcription",
+  "markdown": "第7讲 培优课——不等式的恒(能)成立\n\n1. 已知函数 $f(x)=\\frac{e^x}{x}-mx$（$e$为自然对数的底数），若 $f(x)>0$ 在 $(0,+\\infty)$ 上恒成立，则实数 $m$ 的取值范围是（　　）\nA. $(-\\infty,2)$\nB. $(-\\infty,0)$\nC. $\\left(\\frac{e^2}{4},+\\infty\\right)$\nD. $\\left(-\\infty,\\frac{e^2}{4}\\right)$\n\n2. 已知 $ax+\\ln x>1$ 有解，则实数 $a$ 的取值范围为（　　）\nA. $\\left(-\\frac{1}{e^2},+\\infty\\right)$\nB. $\\left(-\\frac{1}{e},+\\infty\\right)$\nC. $(-1,+\\infty)$\nD. $\\left(-\\infty,\\frac{1}{e}\\right)$\n\n3. 已知 $f(x)=2x\\ln x$，$g(x)=-x^2+ax-3$，若存在 $x\\in(0,+\\infty)$，使 $f(x)\\leqslant g(x)$ 成立，则实数 $a$ 的取值范围为______.\n\n4. 已知函数 $f(x)=2x+\\frac{1}{x^2}-4$，函数 $g(x)=\\frac{\\ln x}{x}-m$，若对任意的 $x_1\\in[1,2]$，存在 $x_2\\in\\left[\\frac{1}{e^2},e^2\\right]$，使得 $f(x_1)\\leqslant g(x_2)$，则实数 $m$ 的取值范围为______.\n\n5. (13分)(2025·山师附中一模节选)已知函数 $f(x)=x\\ln x-ax$. 若对任意 $x\\in(0,+\\infty)$，$f(x)\\leqslant x^2+2$ 恒成立，求实数 $a$ 的取值范围.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/031.webp",
+    "sha256": "df664c01330deff8162c63db57f9ced59091e7b64747a30948960fdd4490c635"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6876,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 8227
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

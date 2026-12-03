@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 257,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】 统计图表与概率综合问题的求解策略\n(1)正确识读统计图表，从图表中提取有效信息及样本数据；\n(2)根据统计原理即用样本数字特征估计总体的思想，结合样本中各统计量之间的关系构造数学模型（函数模型、不等式模型、二项分布模型、超几何分布模型或正态分布模型等）；\n(3)正确进行运算，求出样本数据中能够说明问题的特征值，从而用此数据估计总体或作出科学的决策与判断.\n训练 （2025·北京模拟）已知近10年某市12月和1月历史气温分别如图所示.\n\n![该市12月历史气温](figure:fig1)\n\n图1 该市12月历史气温\n\n![该市1月历史气温](figure:fig2)\n\n图2 该市1月历史气温\n\n(1)从2016年至2024年这9年中随机抽取一年，求该年12月平均高温和平均低温都低于前一年的概率；\n(2)将当年12月和次年1月作为当年的冬季周期，记当年12月平均高温与平均低温的差值为 $a$(单位:℃)，次年1月平均高温与平均低温的差值为 $b$(单位:℃). 从2015年至2024年这10个冬季周期中随机抽取3个，求至少有2个冬季周期中 $a=b$ 的概率.\n\n考点二 统计分析与概率\n\n例2 （2026·重庆开学考）电影《哪吒 2》上映以来引起了全社会甚至全世界的关注，全球票房突破百亿.“跟着吒儿去旅游”成为热门出游方式，某景点宣传投入金额(单位:万元)与游客满意度评分(满分:100分)之间可能存在一定的关系，以下是随机抽取的6个不同线上宣传投入金额和游客满意度评分的数据：\n\n|  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|\n| 线上宣传投入金额 $x$/万元 | 20 | 30 | 40 | 50 | 60 | 70 |\n| 游客满意度评分 $y$/分 | 60 | 65 | 70 | 78 | 80 | 85 |\n\n(1)根据表中所给数据，用样本相关系数 $r$ 判断 $y$ 与 $x$ 两个变量线性相关性的强弱(精确到小数点后两位);\n(2)《哪吒 2》中蕴含着丰富的中国传统文化，某校举办中国传统文化比赛，甲、乙两人进入决赛，决赛采用“五局三胜制”(无平局)，已知在每局比赛中，甲获胜的概率为 $p(0<p<1)$：\n①当 $p=\\frac{1}{3}$ 时，设比赛结束时甲、乙比赛的局数为 $\\xi$，求 $\\xi$ 的分布列和期望；",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        118,
+        313,
+        520,
+        492
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/257-fig1.webp",
+      "kind": "source-detail",
+      "width": 726,
+      "height": 464,
+      "sourceDetail": "book/typeset/main/figures/257-fig1.webp",
+      "cropPixels": [
+        200,
+        764,
+        926,
+        1228
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        118,
+        506,
+        520,
+        696
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/257-fig2.webp",
+      "kind": "source-detail",
+      "width": 750,
+      "height": 551,
+      "sourceDetail": "book/typeset/main/figures/257-fig2.webp",
+      "cropPixels": [
+        195,
+        1163,
+        945,
+        1714
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/257.webp",
+    "sha256": "3398909038645885f6eeb89b13c2915b319493439765eddabbdf7d391122b58f"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 11307,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 12658
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

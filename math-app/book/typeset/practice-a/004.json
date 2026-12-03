@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 4,
+  "kind": "transcription",
+  "markdown": "8.（多选）已知全集 $U=\\mathbb{Z}$，集合 $A=\\{x\\mid 2x+1\\ge 0,\\ x\\in\\mathbb{Z}\\}$，$B=\\{-1,0,1,2\\}$，则下列结论正确的是（    ）\n\nA. $A\\cap B=\\{0,1,2\\}$\n\nB. $A\\cup B=\\{x\\mid x\\ge 0\\}$\n\nC. $(\\complement_U A)\\cap B=\\{-1\\}$\n\nD. $A\\cap B$ 的真子集个数是 $7$\n\n9.（多选）（2026·哈尔滨段考）已知集合 $A=\\{x\\mid 1<x<4\\}$，$B=\\{x\\mid x^2-(a+1)x+a<0\\}$，则下列结论正确的是（    ）\n\nA. 若 $A\\cup B=B$，则 $a\\ge 4$\n\nB. 若 $A\\cup B=A$，则 $1\\le a\\le 4$\n\nC. 若 $B\\cap A=B$，则 $1\\le a\\le 4$\n\nD. 若 $A\\cap B=\\varnothing$，则 $a<1$\n\n10. 已知集合 $A=\\{x\\mid (x-1)(x-3)<0\\}$，$B=\\{x\\mid 2<x<4\\}$，则 $A\\cap B=$______，$(\\complement_{\\mathbb{R}}A)\\cup B=$______．\n\n11. 戴德金分割，是指将有理数集 $\\mathbb{Q}$ 划分为两个非空子集 $A$ 与 $B$，且满足 $A\\cup B=\\mathbb{Q}$，$A\\cap B=\\varnothing$，$A$ 中的每一个元素都小于 $B$ 中的每一个元素。请给出一组满足 $A$ 中无最大元素且 $B$ 中无最小元素的戴德金分割______．\n\n12.（2026·大同检测）已知集合 $A=\\{x\\mid x\\le -2\\text{ 或 }x>1\\}$，$B=\\{x\\mid ax+2\\le 0\\}$，且 $B\\subseteq A$，则实数 $a$ 的取值范围是______．\n\nB 综合运用\n\n13.（2026·新乡期中）定义非空数集 $M$ 的“和睦数”$H$ 如下：将 $M$ 中的元素按照递减的次序排列，然后将第一个元素交替地加上、减去后继的数所得的结果。例如，集合 $\\{1,2,3,4,5\\}$ 的“和睦数”是 $5+4-3+2-1=7$，$\\{2,4\\}$ 的“和睦数”是 $4+2=6$，$\\{1\\}$ 的“和睦数”是 $1$。对于集合 $A=\\left\\{n\\mid \\frac{6-n}{n}\\in\\mathbb{N},\\ n\\in\\mathbb{N}\\right\\}$，其所有非空子集的“和睦数”的总和为（    ）\n\nA. $82$　　B. $74$　　C. $12$　　D. $70$\n\n14.（科创数融）（2026·沧州月考）“量子计算机原型机·九章三号”、“可重复使用试验航天器”、“新一代人工智能大模型·紫东太初3.0”是我国前沿科技成果。某校高一（1）班共有 $28$ 名同学，每名同学至少关注其中一项科技成果，其中有 $15$ 人关注了“九章三号”，有 $8$ 人关注了“可重复使用试验航天器”，有 $14$ 人关注了“紫东太初3.0”，有 $3$ 人同时关注了“九章三号”和“可重复使用试验航天器”，有 $3$ 人同时关注了“九章三号”和“紫东太初3.0”，没有人同时关注这三大科技成果。则只关注了“紫东太初3.0”的人数为（    ）\n\nA. $6$　　B. $7$　　C. $8$　　D. $9$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/004.webp",
+    "sha256": "883a54382c4e63b01a277261f35e697d2ad0f0f64ee73c9973c22f6d043eaaf8"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6786,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5819
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11254
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

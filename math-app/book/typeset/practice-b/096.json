@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 96,
+  "kind": "transcription",
+  "markdown": "（2）根据（1）中的列联表，依据 $\\alpha=0.1$ 的独立性检验，能否认为观众对该档节目的喜爱情况与性别有关？\n（10分）\n附：$\\chi^2=\\frac{n(ad-bc)^2}{(a+b)(c+d)(a+c)(b+d)},n=a+b+c+d.$\n\n| $\\alpha$ | 0.1 | 0.05 | 0.01 |\n| --- | --- | --- | --- |\n| $x_\\alpha$ | 2.706 | 3.841 | 6.635 |\n\n**素养提升**\n\n12. 若变量 $x$ 和 $y$ 的 4 对观测数据为 $(-2,-10),(-1,-5),(1,4),(2,11)$，两个变量满足一元线性回归模型\n$$\n\\begin{cases}\nY=bx+e,\\\\\nE(e)=0,D(e)=\\sigma^2\n\\end{cases}\n$$\n（随机误差 $e_i=y_i-bx_i$），则参数 $b$ 的最小二乘估计值为______.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/096.webp",
+    "sha256": "24f33bbfbcd7efc30dd502cc337329bd1879380bd32f8d205461338290024fa7"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 4004,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 5355
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

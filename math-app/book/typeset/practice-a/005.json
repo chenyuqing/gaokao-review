@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 5,
+  "kind": "transcription",
+  "markdown": "第3讲　等式性质与不等式性质\n\nA 基础达标\n\n1. 已知 $p\\in\\mathbf{R}$，$M=(2p+1)(p-3)$，$N=(p-6)\\cdot(p+3)+10$，则 $M,N$ 的大小关系为（　　）\n\nA. $M<N$　　B. $M>N$\n\nC. $M\\le N$　　D. $M\\ge N$\n\n2. 已知 $-1<a<0$，则 $-a,-a^3,a^2$ 的大小关系是（　　）\n\nA. $a^2>-a^3>-a$　　B. $-a>a^2>-a^3$\n\nC. $-a^3>-a>a^2$　　D. $a^2>-a>-a^3$\n\n3. 已知 $-3<a<-2,3<b<4$，则 $\\frac{a^2}{b}$ 的取值范围为（　　）\n\nA. $(1,3)$　　B. $\\left(\\frac{4}{3},\\frac{9}{4}\\right)$\n\nC. $\\left(\\frac{2}{3},\\frac{3}{4}\\right)$　　D. $\\left(\\frac{1}{2},1\\right)$\n\n4. 若 $a<b<0$，则下列不等式成立的是（　　）\n\nA. $a^2<b^2$　　B. $a+b<b+c$\n\nC. $\\frac{1}{a}<\\frac{1}{b}$　　D. $\\frac{1}{\\lvert a\\rvert}<\\frac{1}{\\lvert b\\rvert}$\n\n5. 若 $a<b<0,c>d>0$，则一定有（　　）\n\nA. $\\frac{a}{c}>\\frac{b}{d}$　　B. $\\frac{a}{c}<\\frac{b}{d}$\n\nC. $\\frac{a}{d}>\\frac{b}{c}$　　D. $\\frac{a}{d}<\\frac{b}{c}$\n\n6. 某班有学生参加才艺比赛，已知每人只参加一项比赛，且参加书法比赛的人数多于参加唱歌比赛的人数，参加唱歌比赛的人数多于参加折纸比赛的人数，参加折纸比赛的人数的 $2$ 倍多于参加书法比赛的人数，则参加这三项比赛的总人数至少为（　　）\n\nA. $7$　　B. $9$\n\nC. $12$　　D. $15$\n\n7. （多选）已知 $-1<a<6,3<b<8$，则下列结果正确的有（　　）\n\nA. $-\\frac{1}{3}<\\frac{a}{b}<2$\n\nB. $2<a+b<14$\n\nC. $-4<a-b<-2$\n\nD. $-3<ab<48$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/005.webp",
+    "sha256": "9b07b3945879c88de84f48dc9ba421a1aedce00221e5f2fa846835bd67ea3b66"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 4447,
+      "completion_tokens_details": {
+        "reasoning_tokens": 3756
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 8915
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

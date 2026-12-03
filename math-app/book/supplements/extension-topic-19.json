@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-topic-19",
+  "markdown": "以下为当前讲次“拓展19 分组分配问题”的独立审校解答。范围：PDF第21页页首轨迹题及知识梳理后夹入的轨迹填空题属于上一讲残题；PDF第22页下半“拓展20”属于下一讲，均不列入本讲。第21页本讲知识梳理没有需要作答的编号题。\n\n## PDF第22页｜典例（多选）\n\n题干：甲、乙、丙、丁、戊5名同学安排翻译、导游、礼仪、司机四项工作。\n\n### A项\n每人独立选择一项工作，人数不限，方法数为\n$$4^5=1024,$$\n故A正确。\n\n### B项\n每项至少1人，5人分4项工作，人数型只能是$2,1,1,1$。先选双人岗位，再选该岗位的2人，余下3人分配到其余3项工作：\n$$C_4^1C_5^2A_3^3=4\\times10\\times6=240.$$\n题给$A_5^4C_4^1=480$，双人岗位的两人被重复计算一次，故B错误。\n\n### C项\n司机只能由丙、丁、戊中的人承担。按司机岗位人数分类：\n司机恰1人：$C_3^1C_4^2A_3^3=3\\times6\\times6=108$；\n司机恰2人：$C_3^2A_3^3=3\\times6=18$。\n合计$108+18=126$，与选项C表达式一致，故C正确。\n\n### D项\n不安排司机，只安排其余3项工作，5人全部分配且每项至少1人。人数型为$3,1,1$或$2,2,1$。等大的组需除序：\n$$\\frac{C_5^3C_2^1}{2!}=10,\\qquad \\frac{C_5^2C_3^2}{2!}=15.$$\n再分配到3项不同工作：\n$$(10+15)A_3^3=150.$$\n题给表达式未除等大组的顺序，值为$300$，故D错误。\n\n结论：正确选项为$\\mathrm{A},\\mathrm{C}$。\n\n## PDF第22页｜尝试练习1\n\n10人分两组，不区分两组顺序，每组至少4人，且3名女生不能在同一组。两组人数型为$4+6$或$5+5$。\n\n$4+6$型：两组人数不同，4人组含1名或2名女生即可：\n$$C_3^1C_7^3+C_3^2C_7^2=105+63=168.$$\n\n$5+5$型：两组等大，但含1名女生与含2名女生的两组可由女生人数区分，选含1名女生的5人组即可：\n$$C_3^1C_7^4=3\\times35=105.$$\n\n总数$168+105=273$，选$\\mathrm{D}$。\n\n## PDF第22页｜尝试练习2\n\n先选甲、乙所在办公室：$C_3^1=3$。该办公室仅有甲、乙两人。其余4人分到另外两个不同办公室，且两室均非空：\n$$2^4-2=14.$$\n故总数为\n$$3(2^4-2)=42.$$\n\n答案：$42$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "22:典例",
+    "22:尝试练习1",
+    "22:尝试练习2"
+  ],
+  "checks": [
+    "范围核对：第21页轨迹题与“拓展19”知识内容不符，第22页“拓展20”另起讲次，均不纳入；本讲可作答题为典例、尝试练习1、尝试练习2，无漏题。",
+    "典例A：$4^5=1024$，A正确。",
+    "典例B：$C_4^1C_5^2A_3^3=240$，题给$A_5^4C_4^1=480$，B错误。",
+    "典例C：$C_3^1C_4^2A_3^3+C_3^2A_3^3=108+18=126$，C正确。",
+    "典例D：正确值为$\\left(\\frac{C_5^3C_2^1}{2!}+\\frac{C_5^2C_3^2}{2!}\\right)A_3^3=150$，题给值为$300$，D错误；结论为AC。",
+    "尝试练习1：$4+6$型有$168$种，$5+5$型有$105$种，总数$273$种，选D。",
+    "尝试练习2：$3(2^4-2)=42$；按人数型复核为$3(2C_4^1+C_4^2)=42$。"
+  ],
+  "source": {
+    "digest": "920724f82ed0166ceeb345babf33a2b3fdebc7f9a812fd7565828c63b526472c",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 21,
+        "sha256": "cdae5276f65b947a540436a8eddbd21caafb9a7d15809357129efd13f4814be3"
+      },
+      {
+        "volume": "extension",
+        "page": 22,
+        "sha256": "1e533abb0ff213fa78e3b486933d5cdf7f59179c5161cb9b48609e34dfefa953"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 10364,
+        "completion_tokens_details": {
+          "reasoning_tokens": 8815
+        },
+        "prompt_tokens": 6012,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 16376
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 7931,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 4431,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 12362
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [],
+    "unresolved": []
+  }
+}

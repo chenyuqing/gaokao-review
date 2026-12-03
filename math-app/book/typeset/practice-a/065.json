@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 65,
+  "kind": "transcription",
+  "markdown": "# 第七章 第2讲 培优课——球的切、接\n\n## A 基础达标\n\n1. 已知一个三棱锥的各棱长均相等，其内部有一个内切球，即球与三棱锥的各面均相切（球在三棱锥的内部，且球与三棱锥的各面只有一个交点），过一条侧棱和对边的中点作三棱锥的截面，所得截面是下列图形中的(    )\n\nA ![第1题A图](figure:fig1)　B ![第1题B图](figure:fig2)　C ![第1题C图](figure:fig3)　D ![第1题D图](figure:fig4)\n\n2. 已知直三棱柱 $ABC-A_1B_1C_1$ 的 6 个顶点都在球 $O$ 的球面上，若 $AB=3,AC=4,AB\\perp AC,AA_1=12$，则球 $O$ 的半径为(    )\n\nA. $\\frac{3\\sqrt{17}}{2}$　B. $2\\sqrt{10}$　C. $\\frac{13}{2}$　D. $3\\sqrt{10}$\n\n3. (2026·黄冈模拟)将一个棱长为 10 cm 的正方体铁块磨制成一个零件，能够磨制成的零件可以是(    )\n\nA. 底面半径为 8 cm，高为 10 cm 的圆柱体　B. 底面直径为 8 cm，高为 8 cm 的圆锥体\nC. 半径为 6 cm 的球体　D. 各棱长均为 15 cm 的四面体\n\n4. (2026·南京联合调研)已知圆锥的侧面展开图是圆心角为直角，半径为 4 的扇形，则此圆锥内切球的表面积为(    )\n\nA. $\\frac{12\\pi}{5}$　B. $\\frac{52\\pi}{81}$　C. $\\frac{4\\sqrt{15}\\pi}{25}$　D. $52\\pi$\n\n5. (2026·嘉兴模拟)若某正四面体的内切球的表面积为 $4\\pi$，则该正四面体的外接球的体积为(    )\n\nA. $9\\pi$　B. $27\\pi$　C. $36\\pi$　D. $64\\pi$\n\n6. (2026·沈阳模拟)已知三棱锥 $P-ABC$ 的体积为 $18\\sqrt{2}$，$\\triangle ABC$ 和 $\\triangle PBC$ 都是等边三角形，$\\angle PBA=\\angle PCA=90^\\circ$，则三棱锥 $P-ABC$ 的外接球的表面积为(    )\n\nA. $36\\pi$　B. $54\\pi$　C. $72\\pi$　D. $108\\pi$\n\n7. (2026·日照模拟)已知一个圆台的上、下底面半径分别为 1 和 4，高为 $3\\sqrt{3}$。若该圆台内有一个球，则该球的表面积的最大值为(    )\n\nA. $9\\pi$　B. $\\frac{64\\pi}{3}$　C. $27\\pi$　D. $\\frac{27\\sqrt{3}\\pi}{2}$\n\n8. 已知有一个底面边长分别为 3,4,5 的直三棱柱，如果该三棱柱存在内切球，即该球与三棱柱的各个面都相切，那么该三棱柱的体积为______.\n\n9. (2025·济宁一模)已知正四棱台的高为 3，其顶点都在同一球面上。若该球的半径为 5，球心在正四棱台的一个底面上，则该正四棱台的体积为______.\n\n## B 综合运用\n\n10. 已知圆柱 $OO_1$ 的下底面在半球的底面 $O$ 上，上底面圆周在半球的球面上，记半球 $O$ 的底面圆面积与圆柱 $OO_1$ 的侧面积分别为 $S,S_1$，半球 $O$ 与圆柱 $OO_1$ 的体积分别为 $V,V_1$，则当 $\\frac{S}{S_1}$ 的值最小时，$\\frac{V}{V_1}$ 的值为(    )\n\nA. $\\frac{4\\sqrt{2}}{3}$　B. $\\sqrt{3}$　C. $\\frac{3\\sqrt{3}}{4}$　D. $\\sqrt{2}$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        153,
+        220,
+        242,
+        285
+      ],
+      "caption": "第1题A选项截面示意图",
+      "src": "book/typeset/practice-a/figures/065-fig1.webp",
+      "kind": "source-detail",
+      "width": 154,
+      "height": 160
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        347,
+        220,
+        427,
+        285
+      ],
+      "caption": "第1题B选项截面示意图",
+      "src": "book/typeset/practice-a/figures/065-fig2.webp",
+      "kind": "source-detail",
+      "width": 139,
+      "height": 160
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        556,
+        220,
+        637,
+        285
+      ],
+      "caption": "第1题C选项截面示意图",
+      "src": "book/typeset/practice-a/figures/065-fig3.webp",
+      "kind": "source-detail",
+      "width": 140,
+      "height": 160
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        750,
+        220,
+        839,
+        285
+      ],
+      "caption": "第1题D选项截面示意图",
+      "src": "book/typeset/practice-a/figures/065-fig4.webp",
+      "kind": "source-detail",
+      "width": 154,
+      "height": 160
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/065.webp",
+    "sha256": "a3eec45cf91e06c7bc74b96c05f365ec23e82684fb4db5f0fe65b5f67deecf51"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 12629,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 13980
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-topic-10",
+  "markdown": "按讲次“单位圆·向量·三角函数”（拓展10）只解第12页；第11页上半部分属于三角形中线长公式讲次，第13页属于等和线定理讲次，均不纳入。\n\n### 第12页 典例\n题干：锐角 $\\alpha,\\beta$（$\\beta>\\alpha$）终边与单位圆交于 $A,B$，$A(4/5,3/5)$。\n(1) $B(5/13,12/13)$，求 $\\cos(\\alpha-\\beta)\\cos2\\beta+\\sin(\\beta-\\alpha)\\sin2\\beta$；\n(2) $\\vec{OA}\\cdot\\vec{OB}=3\\sqrt{10}/10$，求 $\\sin\\beta$。\n\n解：(1) 由单位圆得 $\\cos\\alpha=4/5,\\sin\\alpha=3/5$；$\\cos\\beta=5/13,\\sin\\beta=12/13$。原式 $=\\cos(\\alpha-\\beta)\\cos2\\beta-\\sin(\\alpha-\\beta)\\sin2\\beta=\\cos[(\\alpha-\\beta)+2\\beta]=\\cos(\\alpha+\\beta)$。故值 $=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta=20/65-36/65=-16/65$。\n\n(2) $\\vec{OA}\\cdot\\vec{OB}=\\cos(\\alpha-\\beta)=3\\sqrt{10}/10$。因 $0<\\beta-\\alpha<\\pi/2$，设 $\\delta=\\beta-\\alpha$，则 $\\cos\\delta=3\\sqrt{10}/10$，$\\sin\\delta=\\sqrt{10}/10$。于是 $\\sin\\beta=\\sin(\\alpha+\\delta)=\\sin\\alpha\\cos\\delta+\\cos\\alpha\\sin\\delta=(3/5)(3\\sqrt{10}/10)+(4/5)(\\sqrt{10}/10)=13\\sqrt{10}/50$。且 $\\cos\\beta=9\\sqrt{10}/50>0$，符合锐角条件；另一交点解不满足 $\\beta>\\alpha$。\n\n### 第12页 尝试练习1\n题干：点 $A,B$ 在单位圆 $O$ 上，$\\vec{OA},\\vec{OB}$ 夹角 $120^{\\circ}$，$P$ 为单位圆上动点，$C$ 为 $OA$ 上靠近 $A$ 的三等分点，$D$ 为 $OB$ 上靠近 $B$ 的四等分点，$\\vec{OP}=3x\\vec{OC}+4y\\vec{OD}$，求 $4x+6y$ 最大值。结论：$4$。\n解：设 $\\vec{OA}=a,\\vec{OB}=b$，则 $|a|=|b|=1$，$a\\cdot b=-1/2$。由靠近条件 $\\vec{OC}=2a/3$，$\\vec{OD}=3b/4$，故 $\\vec{OP}=2x a+3y b$。令 $u=2x,v=3y$，则 $4x+6y=2(u+v)$。由 $|u a+v b|=1$ 得 $u^2+v^2-uv=1$。令 $s=u+v$，则 $s^2-3uv=1$，且 $(u-v)^2=(4-s^2)/3\\ge0$，故 $s\\le2$。当 $u=v=1$（即 $x=1/2,y=1/3$）时取等号，此时 $4x+6y=4$。\n\n### 第12页 尝试练习2\n题干：$M$ 为单位圆与 $x$ 轴正半轴交点，$P$ 在单位圆上，$\\angle MOP=x$，四边形 $OMQP$ 为平行四边形，$f(x)=\\vec{OM}\\cdot\\vec{OQ}+\\sin x$。\n(1) $M=(1,0)$，$P=(\\cos x,\\sin x)$，$\\vec{OQ}=\\vec{OM}+\\vec{OP}=(1+\\cos x,\\sin x)$，故 $f(x)=1+\\sin x+\\cos x=\\sqrt2\\sin(x+\\pi/4)+1$。周期形式递减区间为 $x\\in[\\pi/4+2k\\pi,5\\pi/4+2k\\pi]$，$k\\in\\mathbf Z$；按角 $x\\in[0,2\\pi]$ 取一个周期，则为 $[\\pi/4,5\\pi/4]$。\n(2) $f(x)=0\\iff\\sin(x+\\pi/4)=-\\sqrt2/2$，得 $x=\\pi+2k\\pi$ 或 $x=3\\pi/2+2k\\pi$。在 $[0,t]$ 内零点依次为 $\\pi,3\\pi/2,3\\pi,\\dots$。恰有两个零点需 $t\\in[3\\pi/2,3\\pi)$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "12:典例",
+    "12:尝试练习1",
+    "12:尝试练习2"
+  ],
+  "checks": [
+    "第11页上半部分与第13页分属相邻讲次，不纳入；本节只核第12页三题。",
+    "典例(1)独立代入得原式=-16/65。",
+    "典例(2)独立解得 sinβ=13√10/50，且另一交点解不满足β>α。",
+    "练习1化为 u^2+v^2-uv=1，得 u+v≤2，目标最大4，取等 u=v=1。",
+    "练习2(1) f=1+sinx+cosx，递减区间为 [π/4+2kπ,5π/4+2kπ]，在[0,2π]上为[π/4,5π/4]。",
+    "练习2(2) 零点为 π+2kπ,3π/2+2kπ，故 t∈[3π/2,3π)。"
+  ],
+  "source": {
+    "digest": "11bbae941d7009e0bfa1ed45a5fc23cad43accc2b7aa685a57e13de7498aeff7",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 11,
+        "sha256": "5e02a899e50a3122f39d0b4d19d836fdff2d00fead3f8ec54cbc208c2d5e8dc9"
+      },
+      {
+        "volume": "extension",
+        "page": 12,
+        "sha256": "894bf5580d54e8bb1efb7cd907d31aaf715fa449c408a635cb13d216e6dc9f39"
+      },
+      {
+        "volume": "extension",
+        "page": 13,
+        "sha256": "67655ca69fc620c6b1502aff0e4ec58497d0686e7f7c5b4f4276e1b77b39ef62"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 13037,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 5542,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 18579
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 9630,
+        "completion_tokens_details": {
+          "reasoning_tokens": 8144
+        },
+        "prompt_tokens": 7027,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 16657
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [],
+    "unresolved": []
+  }
+}

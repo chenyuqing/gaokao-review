@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 98,
+  "kind": "transcription",
+  "markdown": "8.（多选）现安排小明、小红、小兵三名志愿者到甲、乙、丙、丁四个场馆进行服务.每名志愿者只能选择一个场馆，且允许多人选择同一个场馆，下列说法中正确的有 （    ）\nA. 所有不同的安排方法有 $3^4$ 种\nB. 若甲场馆必须有志愿者去，则不同的安排方法有 37 种\nC. 若志愿者小明必须去甲场馆，则不同的安排方法有 16 种\nD. 若三名志愿者所选场馆各不相同，则不同的安排方法有 24 种\n\n9.（多选）下列说法正确的是 （    ）\nA. 若 $A_{2n}^3=10A_n^3$，则 $n=8$\nB. 某单位有7个连在一起的车位，现有3辆不同型号的车需停放，如果要求剩余的4个空车位连在一起，则不同的停放方法的种数为24\nC. 从 $1,3,5,7,9$ 这五个数中，每次取出两个不同的数分别记为 $a,b$，共可得到 $\\lg a-\\lg b$ 的不同值的个数是20\nD. 用 $0,1,\\cdots,9$ 十个数字，可以组成有重复数字的三位数的个数为261\n\n10. 已知直线方程 $Ax+By=0$，若从 $0,1,2,3,5,7$ 这六个数中每次取两个不同的数分别作为 $A,B$ 的值，则 $Ax+By=0$ 可表示________条不同的直线.\n\n11.（2026·烟台模拟）第九届亚洲冬季运动会于2025年2月在哈尔滨成功举行.4名大学生到冰球、速滑以及体育中心三个场馆做志愿者，每名大学生只去1个场馆，每个场馆至少安排1人，则所有不同的安排种数为________.（用数字作答）\n\n12.（2025·湘豫名校联考模拟）某同学收集了第一届全国学生（青年）运动会吉祥物“壮壮”和“美美”的卡片各一张，第19届亚运会吉祥物“宸宸”“琮琮”和“莲莲”的卡片各一张.现该同学准备将这5张卡片贴在墙上，若将“壮壮”和“美美”的卡片贴在“宸宸”和“莲莲”之间，则不同的贴法种数为________.（用数字作答）\n\n### B 综合运用\n\n13.（多选）下列等式正确的有 （    ）\nA. $C_n^m=\\dfrac{n!}{m!(n-m)!}$\nB. $C_n^m=C_n^{n-m}$\nC. $C_n^m=\\dfrac{m+1}{n+1}C_{n+1}^{m+1}$\nD. $C_n^m=C_{n+1}^{m+1}$\n\n14.（2026·广州模拟）将 $1,2,3,\\cdots,9$ 这9个数字填在 $3\\times 3$ 的方格表中，要求每一行从左到右、每一列从上到下的数字依次变小.若将4填在如图所示的位置上，则填写方格表的方法共有________种.\n![3×3方格表，中央格填有4](figure:fig1)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        812,
+        686,
+        953,
+        748
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-b/figures/098-fig1.svg",
+      "kind": "source-trace",
+      "width": 259,
+      "height": 302,
+      "sourceDetail": "book/typeset/practice-b/figures/098-fig1.webp",
+      "cropPixels": [
+        1401,
+        1680,
+        1660,
+        1982
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "61d52424dcaab4f1420b07d844217376f65e5a2994a71c3d3ab96e1b12d4a390"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/098.webp",
+    "sha256": "5b7b00c272516dc2fce9e33c5b881bc23ffc5079463b2bc1972e9f177b99b5c3"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9795,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 11146
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

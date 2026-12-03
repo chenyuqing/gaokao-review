@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 10,
+  "kind": "transcription",
+  "markdown": "**B 综合运用**\n\n10. 关于 $x$ 的方程 $x^2-2ax+1=0$ 的两根分别在 $(0,1)$ 与 $(1,3)$ 内，则实数 $a$ 的取值范围为（　　）\nA. $1<a<\\frac{5}{3}$\nB. $a<1$ 或 $a>\\frac{5}{3}$\nC. $-1<a<\\frac{5}{3}$\nD. $-\\frac{5}{3}<a<-1$\n\n11. 若关于 $x$ 的不等式 $x^2-(m+2)x+2m<0$ 的解集中恰有 4 个整数，则实数 $m$ 的取值范围为（　　）\nA. $(6,7]$\nB. $[-3,-2)$\nC. $[-3,-2)\\cup(6,7]$\nD. $[-3,7]$\n\n12. （多选）已知关于 $x$ 的不等式 $a(x-1)(x+3)+2>0$ 的解集是 $(x_1,x_2)$，则下列结论正确的有（　　）\nA. $x_1+x_2+2=0$\nB. $x_1x_2+3<0$\nC. $\\lvert x_1-x_2\\rvert<4$\nD. $x_1<-3,x_2>1$\n\n13. （15分）已知函数 $f(x)=x^2+2ax-a+2$。\n（1）若 $\\exists x\\in[-1,1]$，使得 $f(x)\\ge 0$ 成立，求实数 $a$ 的取值范围；（7分）\n\n（2）若对于 $\\forall a\\in[-1,1]$，$f(x)>0$ 恒成立，求实数 $x$ 的取值范围。（8分）\n\n**C 素养提升**\n\n14. （新定义）在 $\\mathbf{R}$ 上定义运算：$a\\oplus b=a(b+1)$。已知 $-1\\le x\\le1$ 时，存在 $x$ 使不等式 $(m-x)\\oplus(m+x)<0$ 成立，则实数 $m$ 的取值范围为（　　）\nA. $\\{m\\mid -2<m<1\\}$\nB. $\\{m\\mid 1<m<2\\}$\nC. $\\{m\\mid -3<m<1\\}$\nD. $\\{m\\mid -1<m<2\\}$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/010.webp",
+    "sha256": "36f69445829eccc13bfd58e08254b418877162d7ee3b28cfe4c7b8a0a33fd64b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6900,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 8251
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

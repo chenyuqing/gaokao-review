@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 42,
+  "kind": "transcription",
+  "markdown": "## B 综合运用\n\n10.(2026·嘉兴模拟)已知函数 $f(x)=\\sin\\left(2\\omega x-\\frac{\\pi}{6}\\right)+b(\\omega>0)$ 的最小正周期为 $T$，且 $\\frac{2\\pi}{3}<T<\\frac{3\\pi}{2}$，函数 $y=f\\left(x+\\frac{\\pi}{12}\\right)+1$ 为奇函数，则 $f\\left(\\frac{\\pi}{4}\\right)=$（ ）\n\nA. $\\frac{1}{2}$\nB. $\\frac{\\sqrt{3}}{2}-1$\nC. $\\frac{\\sqrt{3}}{2}+1$\nD. $\\frac{3}{2}$\n\n11.(2025·天津卷)已知 $f(x)=\\sin(\\omega x+\\varphi)(\\omega>0,-\\pi<\\varphi<\\pi)$ 在 $\\left[-\\frac{5\\pi}{12},\\frac{\\pi}{12}\\right]$ 上单调递增，且直线 $x=\\frac{\\pi}{12}$ 为 $f(x)$ 图象的一条对称轴，$\\left(\\frac{\\pi}{3},0\\right)$ 为 $f(x)$ 图象的一个对称中心，当 $x\\in\\left[0,\\frac{\\pi}{2}\\right]$ 时，$f(x)$ 的最小值为（ ）\n\nA. $-\\frac{\\sqrt{3}}{2}$\nB. $-\\frac{1}{2}$\nC. $1$\nD. $0$\n\n12.(多选)已知函数 $f(x)=\\tan\\left(\\omega x-\\frac{\\omega}{2}\\pi\\right)(\\omega>0)$ 的最小正周期为 $2\\pi$，则（ ）\n\nA. $\\omega=1$\nB. $f(x)$ 图象的对称中心为 $(2k\\pi+\\pi,0)(k\\in\\mathbf{Z})$\nC. $f(x)$ 在 $\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$ 上单调递增\nD. $f\\left(x+\\frac{\\pi}{2}\\right)$ 是奇函数\n\n13.(13分)已知函数 $f(x)=4\\sin\\omega x\\sin\\left(\\omega x+\\frac{\\pi}{3}\\right)-1(\\omega>0)$ 的最小正周期为 $\\pi$。求：\n(1)$\\omega$及$f(x)$的单调递增区间；(7分)\n\n(2)$f(x)$图象的对称中心.(6分)\n\n## C 素养提升\n\n14.(15分)已知函数 $f(x)=2\\sin x\\cos x+\\sqrt{3}\\cos 2x$.\n(1)求 $f(x)$ 的单调递减区间；(7分)\n(2)若函数 $g(x)=f(x)-k$ 在 $\\left[0,\\frac{\\pi}{4}\\right]$ 上有两个不同的零点，求实数 $k$ 的取值范围.(8分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/042.webp",
+    "sha256": "870ee982a79abbecefe35c366a14c5522b48bb44fa8b383167ccf48e41a9ef3b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 8048,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 9399
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 211,
+  "kind": "transcription",
+  "markdown": "一题一课　抛物线中的焦点弦问题\n\n近两年新高考中抛物线问题较多出现在多选题，从备考出发需要加深对抛物线二级结论和模型的研究，解题思路和解题步骤相对固定，在冲刺阶段的教学过程中尽量淡化解题技巧，强调通性通法，当涉及抛物线的弦长、中点、距离等问题时，要注意“设而不求”“整体代入”“点差法”以及定义的灵活应用．\n\n【母题】 人教A版选择性必修第一册 $P_{146}T_{16}$ 节选\n过抛物线 $y^2=2px(p>0)$ 的焦点 $F$ 作直线与抛物线交于 $A,B$ 两点，以 $AB$ 为直径画圆，观察它与抛物线的准线 $l$ 的关系，你能得到什么结论？你能证明你的结论吗？\n\n感悟　由母题我们可以得到结论：以 $AB$ 为直径的圆与抛物线的准线 $l$ 相切．\n抛物线中的此类结论较多，与过焦点的弦有关的常用结论如下：\n设 $AB$ 是过抛物线 $y^2=2px(p>0)$ 焦点 $F$ 的弦，若 $A(x_1,y_1)$，$B(x_2,y_2)$，则：\n![图形说明](figure:fig1)\n(1) $x_1x_2=\\frac{p^2}{4}, y_1y_2=-p^2$．\n(2) 焦半径 $\\lvert AF\\rvert=x_1+\\frac{p}{2}, \\lvert BF\\rvert=x_2+\\frac{p}{2}, \\lvert AB\\rvert=x_1+x_2+p=\\frac{2p}{\\sin^2\\alpha}$（$\\alpha$ 为直线 $AB$ 的倾斜角）．\n(3) $\\frac{1}{\\lvert AF\\rvert}+\\frac{1}{\\lvert BF\\rvert}=\\frac{2}{p}$（定值）．\n下面我们对抛物线中的焦点弦问题进一步探究．\n\n探究一　焦点弦与圆有关的结论\n\n例 1　若 $AB$ 是过抛物线 $y^2=2px(p>0)$ 的焦点 $F$ 的弦，过点 $A,B$ 分别向抛物线的准线引垂线，垂足分别为 $A_1,B_1$，准线与 $x$ 轴相交于点 $K$．证明：以焦半径 $AF$ 为直径的圆与 $y$ 轴相切．\n\n【技法点拨】 \n![图形说明](figure:fig2)\n如图，已知抛物线的焦点为 $F$，准线为 $l$，经过点 $F$ 的直线交抛物线于 $A,B$ 两点，$AA'\\perp l,BB'\\perp l$，则焦点弦与圆的其他结论如下：\n(1) 以 $AB$ 为直径的圆与准线相切；\n(2) 以 $A'B'$ 为直径的圆与 $AB$ 切于焦点 $F$；\n(3) 以焦半径 $BF$ 为直径的圆与 $y$ 轴相切．\n\n探究二　焦点弦与角有关的结论\n\n例 2　若 $AB$ 是过抛物线 $y^2=2px(p>0)$ 的焦点 $F$ 的弦，过 $A,B$ 分别作准线 $l$ 的垂线，垂足分别为 $A_1,B_1$，准线 $l$ 与 $x$ 轴相交于点 $K$，证明：$KF$ 是 $\\angle AKB$ 的平分线．\n![图形说明](figure:fig3)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        355,
+        355,
+        495,
+        465
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/211-fig1.webp",
+      "kind": "source-detail",
+      "width": 265,
+      "height": 454,
+      "sourceDetail": "book/typeset/main/figures/211-fig1.webp",
+      "cropPixels": [
+        611,
+        867,
+        876,
+        1321
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        748,
+        218,
+        930,
+        326
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/211-fig2.webp",
+      "kind": "source-detail",
+      "width": 342,
+      "height": 354,
+      "sourceDetail": "book/typeset/main/figures/211-fig2.webp",
+      "cropPixels": [
+        1294,
+        530,
+        1636,
+        884
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        748,
+        380,
+        935,
+        505
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/211-fig3.webp",
+      "kind": "source-detail",
+      "width": 361,
+      "height": 501,
+      "sourceDetail": "book/typeset/main/figures/211-fig3.webp",
+      "cropPixels": [
+        1277,
+        928,
+        1638,
+        1429
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/211.webp",
+    "sha256": "42750ad94292ec54d8e1f3161e92162e94472d89c0bcf00d69a7b63799e947c3"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 12757,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 14108
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

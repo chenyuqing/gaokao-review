@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 53,
+  "kind": "transcription",
+  "markdown": "2. 下列图象是函数 $y=\\begin{cases} x^2, & x<0, \\\\ x-1, & x\\ge 0 \\end{cases}$ 的图象的是（    ）\n\nA. ![题2选项A的函数图象](figure:fig1)\nB. ![题2选项B的函数图象](figure:fig2)\nC. ![题2选项C的函数图象](figure:fig3)\nD. ![题2选项D的函数图象](figure:fig4)\n\n3. （多选）（2025·浙江名校协作体适应考）为得到函数 $y=\\ln(ex)$ 的图象，可将函数 $y=\\ln x$ 的图象（    ）\nA. 向上平移一个单位长度\nB. 向下平移一个单位长度\nC. 纵坐标不变，横坐标伸长为原来的 $e$ 倍\nD. 纵坐标不变，横坐标缩短为原来的 $\\frac{1}{e}$\n\n4. （必修第一册 $P_{85}$ 练习 $T_1$ 改编）已知图1中的图象是函数 $y=f(x)$ 的图象，则图2中的图象对应的函数可能是（    ）\n\n![图1](figure:fig5) ![图2](figure:fig6)\n\nA. $y=f(\\lvert x\\rvert)$\nB. $y=\\lvert f(x)\\rvert$\nC. $y=f(-\\lvert x\\rvert)$\nD. $y=-f(-\\lvert x\\rvert)$\n\n5. （用结论）函数 $y=f(-4-x)$ 与 $y=f(x)$ 的图象关于直线________对称.\n\n**核心考点 师生共研**\n\n**类型一  函数图象的画法**\n\n**例1** 画出下列函数的图象.\n(1) $y=\\lvert\\log_2(x+1)\\rvert$；\n(2) $f(x)=\\frac{2x-1}{x-1}$.\n\n【感悟进阶】 函数图象的画法\n(1) 直接法：当函数表达式(或变形后的表达式)是熟悉的基本初等函数时，就可以根据这些函数的特征直接作出函数图象；\n(2) 转化法：对于含有绝对值符号的函数，可以脱掉绝对值符号，转化为分段函数来画图象；\n(3) 变换法：若函数图象可由某个基本初等函数的图象经过平移、翻折、对称得到，则可利用图象变换作出函数图象，但要注意变换的顺序.\n\n**训练** 作出下列函数的图象.\n(1) $y=\\left(\\frac{1}{2}\\right)^{\\lvert x\\rvert}$；\n(2) $y=\\lvert x^2-4x-5\\rvert$.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        78,
+        88,
+        170,
+        145
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/053-fig1.svg",
+      "kind": "source-trace",
+      "width": 204,
+      "height": 318,
+      "sourceDetail": "book/typeset/main/figures/053-fig1.webp",
+      "cropPixels": [
+        130,
+        185,
+        334,
+        503
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "33508497a645d48c83b4b83765ea1d210660707464a1aee5c1a6da7365c96ab3"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        195,
+        88,
+        289,
+        145
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/053-fig2.svg",
+      "kind": "source-trace",
+      "width": 176,
+      "height": 317,
+      "sourceDetail": "book/typeset/main/figures/053-fig2.webp",
+      "cropPixels": [
+        331,
+        185,
+        507,
+        502
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "59f0963165601442c3d6f5db22bddb0c4052a732d690f44676f5e405dbafcba7"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        305,
+        88,
+        398,
+        145
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/053-fig3.svg",
+      "kind": "source-trace",
+      "width": 206,
+      "height": 316,
+      "sourceDetail": "book/typeset/main/figures/053-fig3.webp",
+      "cropPixels": [
+        500,
+        185,
+        706,
+        501
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "97b23e60e8b17fb85c967b6322892f502c41e8e20f5446dd297a110c833513a6"
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        414,
+        88,
+        508,
+        145
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/053-fig4.svg",
+      "kind": "source-trace",
+      "width": 216,
+      "height": 317,
+      "sourceDetail": "book/typeset/main/figures/053-fig4.webp",
+      "cropPixels": [
+        671,
+        184,
+        887,
+        501
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "38fa45644865f9ae1e4ef35638739cfe3f9260a5ff326959ff8cc9cd63cc93a0"
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        548,
+        92,
+        680,
+        150
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/053-fig5.svg",
+      "kind": "source-trace",
+      "width": 324,
+      "height": 362,
+      "sourceDetail": "book/typeset/main/figures/053-fig5.webp",
+      "cropPixels": [
+        924,
+        212,
+        1248,
+        574
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "7ddaf8b305bbbf152a0ff3a435b40aec3a660cff36df85b22e24be1834aa4a55"
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        727,
+        92,
+        859,
+        150
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/053-fig6.svg",
+      "kind": "source-trace",
+      "width": 356,
+      "height": 333,
+      "sourceDetail": "book/typeset/main/figures/053-fig6.webp",
+      "cropPixels": [
+        1247,
+        209,
+        1603,
+        542
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "23deee8827d98c292018b6ab1f8a71a286e13fe7e31897b10cf51a44b8631db6"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/053.webp",
+    "sha256": "e73b1d256a559f6505a62646e7a3f5ed845e22e319754bee28bf231910172fa0"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 8817,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8019
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 10168
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 214,
+  "kind": "transcription",
+  "markdown": "角度 2 位置关系的证明\n\n**例3** （2026·石家庄质量检测）已知椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的一个焦点为 $F(-2,0)$，短轴长为 $2\\sqrt{2}$。\n(1) 求椭圆 $C$ 的标准方程；\n(2) 直线 $l:x=-\\frac{a^2}{2}$ 与 $x$ 轴交于点 $Q$，过焦点 $F(-2,0)$ 的直线与椭圆交于 $M,N$ 两点。\n证明：点 $Q$ 在以 $MN$ 为直径的圆外。\n\n【感悟进阶】 树立“转化”意识，证明位置关系\n\n![位置关系证明的转化关系示意图](figure:fig1)\n\n| 几何性质 | 代数实现 |\n|---|---|\n| 对边平行 | 斜率相等或向量平行 |\n| 两边相等 | 横、纵坐标差的平方和相等 |\n| 对角线互相平分 | 中点重合 |\n| 两边垂直 | 向量的数量积为 $0$ |\n\n**训练** 已知抛物线 $C:y^2=2px(p>0)$ 的焦点为 $F$，准线为 $l$，$O$ 为坐标原点，$G$ 是 $C$ 上一点，且 $G$ 到 $l$ 的距离为 $4p$，$\\triangle OFG$ 的面积为 $\\sqrt{7}$。\n(1) 求 $C$ 的方程；\n(2) 已知过点 $F$ 且不与坐标轴垂直的直线与 $C$ 交于 $A,B$ 两点。设直线 $OA,OB$ 分别与 $l$ 交于点 $M,N$，证明：$AN\\parallel BM$。\n\n**温馨提示** 巩固提升→ 请做:第八章 第9讲",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        72,
+        712,
+        395,
+        832
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/214-fig1.webp",
+      "kind": "source-detail",
+      "width": 707,
+      "height": 476,
+      "sourceDetail": "book/typeset/main/figures/214-fig1.webp",
+      "cropPixels": [
+        120,
+        1744,
+        827,
+        2220
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/214.webp",
+    "sha256": "83dcef6d916a80804ebc3e4c9025be3b1903dd830c6c7ed86b27e104a11030cf"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7064,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 8415
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

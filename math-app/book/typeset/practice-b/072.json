@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 72,
+  "kind": "transcription",
+  "markdown": "### B 综合运用\n\n10. 已知正方体 $ABCD-A_1B_1C_1D_1$ 中，点 $M$ 在棱 $DD_1$ 上，直线 $AC_1\\perp$ 平面 $A_1BM$，则点 $M$ 的位置是（　　）\nA. 点 $D$\nB. 点 $D_1$\nC. $DD_1$ 的中点\nD. 不存在\n\n11.（多选）在长方体 $ABCD-A_1B_1C_1D_1$ 中，$AB=2$，$AA_1=AD=1$，$E$ 为 $AB$ 的中点，则（　　）\nA. $A_1B\\perp B_1C$\nB. $A_1D\\parallel$ 平面 $EB_1C$\nC. 点 $D$ 到直线 $A_1B$ 的距离为 $\\frac{3\\sqrt{5}}{5}$\nD. 点 $D$ 到平面 $EB_1C$ 的距离为 $\\sqrt{3}$\n\n12. 在棱长为 4 的正方体 $ABCD-A_1B_1C_1D_1$ 中，$M,N$ 分别是平面 $A_1B_1C_1D_1$ 和平面 $ACD_1$ 内的动点，$BP=3PB_1$，则 $PM+MN$ 的最小值为 ______.\n\n![题12正方体示意图](figure:fig1)\n\n13.（13分）如图，正方形 $ADEF$ 与梯形 $ABCD$ 所在的平面互相垂直，$AD\\perp CD$，$AB\\parallel CD$，$AB=AD=2$，$CD=4$，$M$ 为 $CE$ 的中点. 求证：\n(1) $BM\\parallel$ 平面 $ADEF$；（8分）\n(2) $BC\\perp$ 平面 $BDE$.(5分)\n\n![题13正方形与梯形所在平面垂直示意图](figure:fig2)\n\n### C 素养提升\n\n14.（15分）在正方体 $ABCD-A_1B_1C_1D_1$ 中，$E$ 为 $A_1D_1$ 的中点，过点 $A,B_1,E$ 的平面截正方体，得到如图所示的多面体，$F$ 为棱 $CC_1$ 上的动点.\n\n![题14正方体截得多面体示意图](figure:fig3)\n\n(1) 点 $H$ 在棱 $BC$ 上，当 $CH=\\frac{1}{4}CB$ 时，$FH\\parallel$ 平面 $AEB_1$，试确定动点 $F$ 在棱 $CC_1$ 上的位置，并说明理由；（7分）\n(2) 若 $AB=2$，求点 $D$ 到平面 $AEF$ 的最大距离.(8分)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        342,
+        259,
+        472,
+        356
+      ],
+      "caption": "题12正方体示意图",
+      "src": "book/typeset/practice-b/figures/072-fig1.webp",
+      "kind": "source-detail",
+      "width": 226,
+      "height": 238
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        226,
+        376,
+        472,
+        498
+      ],
+      "caption": "题13正方形与梯形所在平面垂直示意图",
+      "src": "book/typeset/practice-b/figures/072-fig2.webp",
+      "kind": "source-detail",
+      "width": 427,
+      "height": 300
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        752,
+        49,
+        964,
+        200
+      ],
+      "caption": "题14正方体截得多面体示意图",
+      "src": "book/typeset/practice-b/figures/072-fig3.webp",
+      "kind": "source-detail",
+      "width": 368,
+      "height": 371
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/072.webp",
+    "sha256": "2ffb2875a63068a4231c1a1bda80d0f6d660690211eafdf94de51d8fb34b5263"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 10536,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 11887
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

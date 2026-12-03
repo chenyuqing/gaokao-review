@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 82,
+  "kind": "transcription",
+  "markdown": "# 第 9 讲 培优课——函数的零点\n\n### 技法一 数形结合法\n\n**例 1** (2025·天津卷节选)已知函数 $f(x)=ax-(\\ln x)^2$.\n\n(1)$a=1$ 时,求曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线方程;\n\n(2)若 $f(x)$ 有 3 个零点 $x_1,x_2,x_3$,且 $x_1<x_2<x_3$,求 $a$ 的取值范围.\n\n【感悟进阶】 在借助函数图象研究函数零点问题时,要准确画出函数的图象,不仅要研究函数的单调性与极值的情况,还要关注函数值的正负以及变化趋势,把函数图象与 $x$ 轴有无交点,哪一区间在 $x$ 轴上方,哪一区间在 $x$ 轴下方等情况分析清楚,这样才能准确地研究直线与函数图象交点的个数情况.\n\n**训练** 已知函数 $f(x)=ax-\\ln x-2$. 讨论函数 $f(x)$ 的零点个数.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/082.webp",
+    "sha256": "32025d07c96f65c8cb759788655f6e77531b7137a28db703e876557be844f175"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 1358,
+      "total_tokens": 2789,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1055
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

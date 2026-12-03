@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 149,
+  "kind": "transcription",
+  "markdown": "# 第 6 讲 培优课——数列中的综合问题\n\n## 考点一 等差、等比数列的综合\n\n**例 1** （2026·嵇阳模拟）已知整数数列 $\\{a_n\\}$ 满足 $2a_n=a_{n+1}+a_{n-1}(n\\ge 2)$，数列 $\\{b_n\\}$ 是公比大于 $1$ 的等比数列，且 $b_1+b_2+b_3=14$，$b_1b_2b_3=64$。数列 $\\{c_n\\}$ 满足 $a_n=c_nb_n$。数列 $\\{a_n\\}$，$\\{c_n\\}$ 前 $n$ 项和分别为 $S_n$，$T_n$，其中 $n^2<2S_n<(n+1)^2$。\n\n(1) 求 $S_n$ 和 $b_n$；\n\n(2) 求 $T_n$。\n\n**【感悟进阶】** 在数列的通项公式问题中第一项和后面的项能否用同一个公式表示等，这些细节对解题的影响也是巨大的。\n\n**训练** 已知数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，且 $a_1=2$，$a_{n+1}=S_n+2$。\n\n(1) 求数列 $\\{a_n\\}$ 的通项公式；\n\n(2) 设 $b_n=\\log_2 a_n^2-11$，求数列 $\\{\\lvert b_n\\rvert\\}$ 的前 $n$ 项和 $T_n$。\n\n## 考点二 数列与不等式、函数\n\n### 角度 1 数列与函数\n\n**例 2** （2025·全国一卷）已知数列 $\\{a_n\\}$ 中，$a_1=3$，\n\n$$\n\\frac{a_{n+1}}{n}=\\frac{a_n}{n+1}+\\frac{1}{n(n+1)}.\n$$\n\n(1) 证明：数列 $\\{na_n\\}$ 是等差数列；\n\n(2) 给定正整数 $m$，设函数 $f(x)=a_1x+a_2x^2+\\cdots+a_mx^m$，求 $f'(-2)$。",
+  "figures": [],
+  "uncertain": [
+    "例1出处“嵇阳模拟”首字或为“稽”，字迹略模糊，位置在左栏例1题干开头"
+  ],
+  "source": {
+    "asset": "book/pages/149.webp",
+    "sha256": "b521f0b401b8c1392d9d494a14a338d3d0d782fb8da3e9a0e51ef043abee2a0d"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 1300,
+      "completion_tokens_details": {
+        "reasoning_tokens": 701
+      },
+      "prompt_tokens": 1951,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 768
+      },
+      "total_tokens": 3251
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

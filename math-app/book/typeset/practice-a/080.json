@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 80,
+  "kind": "transcription",
+  "markdown": "**B 综合运用**\n\n10. (2025·安徽十校联考)已知圆 $C_1:(x-1)^2+y^2=1$,圆 $C_2:(x-a)^2+(y-b)^2=4$,其中 $a,b\\in\\mathbf{R}$.若两圆外切,则 $\\dfrac{b-3}{a-5}$ 的取值范围为(    )\n\nA. $\\left[-\\dfrac{24}{7},0\\right]$\n\nB. $\\left[-\\dfrac{12}{5},0\\right]$\n\nC. $\\left[0,\\dfrac{24}{7}\\right]$\n\nD. $\\left[0,\\dfrac{12}{5}\\right]$\n\n11. (多选)(2026·邢台模拟)已知 $a\\neq 0,a\\in\\mathbf{R}$,圆 $C:x^2+y^2-2ax-4y+a^2=0$ 与直线 $x=ty$ 交于 $A,B$ 两点,$O$ 为坐标原点,则(    )\n\nA. 当 $a=1,t=0$ 时,$\\lvert AB\\rvert=2$\n\nB. 过点 $O$ 向圆 $C$ 所引的切线长为 $\\lvert a\\rvert$\n\nC. 当 $a=2$ 时,弦 $AB$ 中点的轨迹长度为 $\\sqrt{2}\\pi$\n\nD. $\\lvert OA\\rvert\\cdot\\lvert OB\\rvert=a^2$\n\n12. (2026·昆明质检)已知点 $A(4,0),B(2,2)$,若直线 $l$ 过 $O(0,0)$ 且平分 $\\triangle OAB$ 的面积,则 $l$ 被 $\\triangle OAB$ 外接圆截得的弦长为______.\n\n13. (15分)已知圆 $C$ 关于 $y$ 轴对称,圆心在直线 $y=x+2$ 上,与 $x$ 轴相交的弦长为 4.\n\n(1)求圆 $C$ 的方程;(6分)\n\n(2)若点 $P$ 是圆 $C$ 上的动点,动点 $Q$ 与两个定点 $A(1,-1),B\\left(\\dfrac{5}{2},-1\\right)$ 的距离之比为 2,求 $\\lvert PQ\\rvert$ 的最大值和最小值.(9分)\n\n**C 素养提升**\n\n14. (2025·豫西北教研联盟质检)已知曲线 $\\Omega:x^2+y^2=\\lvert x\\rvert+\\lvert y\\rvert$,点 $P(m,n)$ 在曲线 $\\Omega$ 上,则下列结论错误的是(    )\n\nA. 曲线 $\\Omega$ 围成的图形的面积为 $\\pi+2$\n\nB. $\\dfrac{n}{m-2}$ 的最小值为 $-1$\n\nC. 点 $P(m,n)$ 到直线 $x+y+3=0$ 的距离的最大值为 $\\dfrac{5\\sqrt{2}}{2}$\n\nD. 曲线 $\\Omega$ 有且仅有 2 条对称轴",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/080.webp",
+    "sha256": "15f9a502ccab91747c98ba2bcfebedb0decf92864ef71979a33b92d42d3c70b0"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "prompt_tokens": 1367,
+      "completion_tokens": 1989,
+      "total_tokens": 3356,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1218
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

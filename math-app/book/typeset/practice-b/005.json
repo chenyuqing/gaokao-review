@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 5,
+  "kind": "transcription",
+  "markdown": "## 第4讲 基本不等式\n\n**A 基础达标**\n\n1. 已知 $x>0,y>0$,且 $x+2y=2$,则 $xy$ （    ）\n\nA. 有最大值为 1\n\nB. 有最小值为 1\n\nC. 有最大值为 $\\frac{1}{2}$\n\nD. 有最小值为 $\\frac{1}{2}$\n\n2. 若 $x>-3$,则 $2x+\\frac{1}{x+3}$ 的最小值是 （    ）\n\nA. $2\\sqrt{2}+6$\n\nB. $2\\sqrt{2}-6$\n\nC. $2\\sqrt{2}$\n\nD. $2\\sqrt{2}+2$\n\n3. 已知 $x>0,y>0$,且 $x+2y=4$,则 $(1+x)(1+2y)$ 的最大值为 （    ）\n\nA. 36\n\nB. 4\n\nC. 16\n\nD. 9\n\n4. (2025·安徽师范大学附属中学模拟)已知 $x>0$,\n$y>0,2x+y=2$,则 $\\frac{1}{x}+\\frac{2}{y}$ 的最小值为 （    ）\n\nA. 4\n\nB. 2\n\nC. $\\sqrt{2}$\n\nD. $\\frac{1}{2}$\n\n5. （2026·福安月考）已知 $5m^2n^2+n^4=1$,则 $m^2+n^2$ 的最小值为 （    ）\n\nA. $\\frac{\\sqrt{6}}{3}$\n\nB. $\\sqrt{6}$\n\nC. $\\frac{4}{5}$\n\nD. $\\frac{5}{4}$\n\n6. (2026·齐鲁名校大联考)设正实数 $a,b$ 满足 $a+2b=1$,则 $\\frac{(a+1)^2+b^2}{ab}$ 的最小值为 （    ）\n\nA. $\\frac{37}{2}$\n\nB. 17\n\nC. $8+4\\sqrt{5}$\n\nD. 16\n\n7. (2026·石家庄质检)已知 $x\\in(0,4)$,则 $f(x)=\\frac{1}{x}+\\frac{16}{4-x}$ 的最小值为 （    ）\n\nA. $\\frac{49}{3}$\n\nB. $\\frac{17}{2}$\n\nC. $\\frac{19}{3}$\n\nD. $\\frac{25}{4}$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/005.webp",
+    "sha256": "d8fda71168dd3dd003f3f6f8d3bcff4f1bb302fce4581927a0bc28816e664602"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 4813,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4168
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 6164
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

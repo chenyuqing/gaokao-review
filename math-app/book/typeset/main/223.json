@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 223,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】 在分层随机抽样中，如果第一层的样本量为 $m$，平均数为 $\\overline{x}$；第二层的样本量为 $n$，平均数为 $\\overline{y}$，则样本的平均数为 $\\frac{m\\overline{x}+n\\overline{y}}{m+n}$.\n\n训练 1.（2026·辽宁联考）某厂质检员利用随机数表对生产的600个产品进行抽样调查，先将这600个产品进行编号：001,002,003,$\\cdots$,600. 从中抽取120个样本，下表是随机数表的第2行到第3行，若从随机数表的第2行第5列开始从左向右读取数据，则得到的第5个编号是（    ）\n\n|  |  |  |  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|---|---|---|\n| 32 | 12 | 67 | 12 | 31 | 02 | 37 | 02 | 14 | 72 | 31 |\n| 09 | 81 | 47 | 80 | 25 | 13 | 25 | 46 | 08 |  |  |\n| 71 | 20 | 34 | 51 | 19 | 72 | 01 | 38 | 47 | 18 | 04 |\n| 92 | 51 | 28 | 02 | 31 | 27 | 46 | 51 | 30 |  |  |\n\nA. 098\nB. 147\nC. 513\nD. 310\n\n2. 一工厂生产了16 800件某种产品，它们分别来自甲、乙、丙3条生产线. 为检查这批产品的质量，决定采用分层随机抽样（按比例分配样本）的方法进行抽样. 已知从甲、乙、丙3条生产线抽取的产品个数分别是 $a,b,c$，且 $2b=a+c$，则乙生产线生产了______件产品.\n\n## 考点二 统计图表\n\n### 角度1 扇形图\n\n例3 （多选）某学校组建了合唱、朗诵、脱口秀、舞蹈、太极拳五个社团，该校共有2 000名学生，每名学生依据自己的兴趣爱好最多可参加其中一个社团，各个社团的人数比例的扇形图如图所示，其中参加朗诵社团的学生有8名，参加太极拳社团的学生有12名，则（    ）\n\n![扇形图](figure:fig1)\n\nA. 这五个社团的总人数为100\nB. 脱口秀社团的人数占五个社团总人数的20%\nC. 这五个社团的总人数占该校学生人数的5%\nD. 从这五个社团中任选一人，其来自脱口秀社团或舞蹈社团的概率为45%\n\n### 角度2 条形图与折线图\n\n例4 我国共进行了七次人口普查，这七次人口普查的城乡人口数据如图：\n\n![条形图与折线图](figure:fig2)\n\n根据该图数据，下列说法中不正确的是（    ）\nA. 城镇人口总数逐次增加\nB. 乡村人口数达到最高峰是第四次人口普查\nC. 和前一次人口普查相比，城镇人口比重增量最大的是第七次人口普查\nD. 城镇人口数均少于乡村人口数\n\n### 角度3 频率分布直方图\n\n例5 （多选）为了了解苗圃中树苗的生长情况，林业部门从一个苗圃中的10 000棵树苗中随机抽取了 $y$ 棵，按照树苗的高度（单位 cm）进行了分组，并绘制了如图所示的频率分布直方图，已知高度在 $[80,90)$ 内的树苗有10棵，将样本频率当作概率，则以下结论正确的是（    ）\n\n![频率分布直方图](figure:fig3)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        335,
+        410,
+        475,
+        540
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/223-fig1.webp",
+      "kind": "source-detail",
+      "width": 278,
+      "height": 371,
+      "sourceDetail": "book/typeset/main/figures/223-fig1.webp",
+      "cropPixels": [
+        574,
+        981,
+        852,
+        1352
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        590,
+        150,
+        950,
+        310
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/223-fig2.webp",
+      "kind": "source-detail",
+      "width": 645,
+      "height": 666,
+      "sourceDetail": "book/typeset/main/figures/223-fig2.webp",
+      "cropPixels": [
+        1010,
+        363,
+        1655,
+        1029
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        600,
+        780,
+        920,
+        940
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/223-fig3.webp",
+      "kind": "source-detail",
+      "width": 575,
+      "height": 413,
+      "sourceDetail": "book/typeset/main/figures/223-fig3.webp",
+      "cropPixels": [
+        1028,
+        1902,
+        1603,
+        2315
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/223.webp",
+    "sha256": "bde2425050361254d3e3fe73223a88acf019d45f61f83f3ffa3dd0344e604530"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 12589,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 13940
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "practice-a-analytic-40",
+  "markdown": "# 第5讲 椭圆——完整修订解答\n## 基础达标\n1. 由2a=4得a=2；e=c/a=1/2得c=1；b=√(a²-c²)=√3，短轴长2b=2√3。选B。\n2. 代入(√7,0),(0,2)得a²=7,b²=4；c²=3，焦距2c=2√3。选D。\n3. a=√5,b=1,c=2，F1F2=4。由向量PF1·PF2=0得u²+v²=16，又u+v=2√5，故uv=((u+v)²-(u²+v²))/2=2。选B。\n4. |BF2|=a=4，|F1F2|=2c=4，故c=2，b²=16-4=12，方程为x²/16+y²/12=1。选A。\n5. 内切圆半径为b。两条切线垂直时OP=√2b；椭圆上存在这样的P需a≥√2b，即e≥√2/2，且e<1。选B。\n6. a=3,c=2,b²=5，F=(-2,0),F'=(2,0)。A项|PF|+|PF'|=6正确；B项方程为x²/9+y²/5=1正确；C项|AF'|=√2≠2√2；D项|PA|+|PF|=6+|PA|-|PF'|≤6+|AF'|=6+√2，且从F'经A的射线与椭圆的交点P可取等。选A、B、D。\n7. 例如x²/9+y²/8=1：中心原点，焦点在x轴，a=3,c=1,e=1/3。答案不唯一。\n8. a=4，u+v=8，1/u+1/v=8/(uv)≥8/16=1/2，P在短轴端点时取等。最小值为1/2。\n9. (1) B在AF2延长线上，∠F1AB=90°即AF1⊥AF2。AF1=(-c,-b),AF2=(c,-b)，点积b²-c²=0，故b=c，e=√2/2。\n(2) c=1，由AF2=2F2B得B=(3/2,-b/2)。代入椭圆得9/(4a²)+1/4=1，a²=3，b²=2，方程为x²/3+y²/2=1。\n## 综合运用\n10. C在x=a²/c>a，等腰顶角只能是B：BA=BC=2a，∠ABC=120°，得a²/c-a=a，c=a/2；|t|=√3a；面积√3a²=4√3，故a=2，b²=3，方程为x²/4+y²/3=1。选B。\n11. 以CF为直径的圆上点到O的最大距离为(|CF0|+|CF|)/2=a（F0为另一焦点），故a=4。又c=1，e=1/4。选B。\n12. P=(-c,±h)，h=b²/a。A项取b=c即e=√2/2，可；B项由PO=PA得c=a/2，可；C项由PO=PB得h=b/2，即b/a=1/2，e=√3/2，可；D项△PAF在F处为直角，PF=h>a-c=AF，两直角边不等，不可能。选A、B、C。\n13. (1) PA=PN，MP+PA=8，故MP+PN=8。M(-3,0),N(3,0)，2a=8,c=3,b²=7，轨迹为x²/16+y²/7=1。\n(2) 设MQ=t，Q=(-3+t/2,±√3t/2)，NQ=8-t。由距离平方得(8-t)²=t²-6t+36，解得t=14/5。高为√3t/2=7√3/5，面积=1/2·6·7√3/5=21√3/5。\n## 素养提升\n14. 光学性质：F2→A→F1，F2→B→F1。AB⊥AD且D在AF1上，故AB⊥AF1；C在BF1上，故∠ABC=∠ABF1。直角三角形ABF1中cos∠ABF1=4/5，故AF1:AB:BF1=3:4:5。|AF1|=a，所以BF1=5a/3，BF2=a/3。设φ=∠AF1B，则cosφ=3/5，sinφ=4/5；设α=∠F2F1A，则cosα=e，sinα=√(1-e²)。β=∠F2F1B=α-φ，cosβ=(3e+4√(1-e²))/5。在△F1BF2用余弦定理：a²/9=25a²/9+4a²e²-2·(5a/3)·(2ae)·cosβ，化简得e√(1-e²)=1/2，故e²=1/2，e=√2/2。选C。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "81:1",
+    "81:2",
+    "81:3",
+    "81:4",
+    "81:5",
+    "81:6",
+    "81:7",
+    "81:8",
+    "81:9",
+    "82:10",
+    "82:11",
+    "82:12",
+    "82:13",
+    "82:14"
+  ],
+  "checks": [
+    "第1题：a=2,c=1,b=√3，短轴长2b=2√3。",
+    "第2题：a²=7,b²=4,c²=3，焦距2c=2√3。",
+    "第3题：u+v=2√5，u²+v²=16，uv=2。",
+    "第4题：a=4,c=2,b²=12，方程x²/16+y²/12=1。",
+    "第5题：需a≥√2b，故e≥√2/2且e<1。",
+    "第6题：A、B、D正确，C项|AF'|=√2。",
+    "第7题：x²/9+y²/8=1满足e=1/3。",
+    "第8题：uv≤16，倒数和≥1/2。",
+    "第9题： (1)e=√2/2；(2)方程x²/3+y²/2=1。",
+    "第10题：a=2,c=1,b²=3，方程x²/4+y²/3=1。",
+    "第11题：最大距离恒为a，a=4，e=1/4。",
+    "第12题：A取e=√2/2，B取e=1/2，C取e=√3/2，D不可能。",
+    "第13题：(1)x²/16+y²/7=1；(2)面积21√3/5。",
+    "第14题：由余弦定理化简得e=√2/2。"
+  ],
+  "source": {
+    "digest": "9340b572af32fe86cef6ae6f79f4fd593a8810e37c2646a342f474060a3aa87f",
+    "pages": [
+      {
+        "volume": "practice-a",
+        "page": 81,
+        "sha256": "2992fc3165566239c21822754554faa527f97717e2a939b0bc829aea548ca2a8"
+      },
+      {
+        "volume": "practice-a",
+        "page": 82,
+        "sha256": "42b9f598ff53e7e83cbcbcdc00e945812d3fe3dff6ccbf2a85ce5daa64ea90bc"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 27580,
+        "completion_tokens_details": {
+          "reasoning_tokens": 21494
+        },
+        "prompt_tokens": 10505,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 10368
+        },
+        "total_tokens": 38085
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 13698,
+        "completion_tokens_details": {
+          "reasoning_tokens": 11966
+        },
+        "prompt_tokens": 10742,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 24440
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "未发现答案错误；仅将第6题D的取等条件表述精确为“从F'经A的射线与椭圆的交点P”，并整理全部解答为完整版。"
+    ],
+    "unresolved": []
+  }
+}

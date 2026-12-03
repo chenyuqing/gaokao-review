@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-topic-14",
+  "markdown": "仅覆盖当前讲次“拓展14 祖暅原理及其应用”：第16页典例、第17页尝试练习1、2。第16页页首“方法归纳”及尝试练习1、2属于上一讲内容，第17页页尾“拓展15”不属于本讲次，均未列入。\n\n## PDF第16页｜拓展14 典例\n\n**题干定位**：双曲线 $\\frac{x^2}{2}-\\frac{y^2}{4}=1(-2\\le y\\le 1)$ 绕虚轴旋转所得冷却塔外形，求体积。\n\n**结论**：$V=\\frac{15\\pi}{2}$。\n\n**推导**：\n- 高度 $y$ 处截面半径平方为 $x^2=2+\\frac{y^2}{2}$，故\n$$S(y)=\\pi x^2=\\pi\\left(2+\\frac{y^2}{2}\\right).$$\n- 直接积分：\n$$V=\\int_{-2}^{1}\\pi\\left(2+\\frac{y^2}{2}\\right)dy=\\pi\\left[2y+\\frac{y^3}{6}\\right]_{-2}^{1}=\\frac{15\\pi}{2}.$$\n- 祖暅构造校验：取半径 $\\sqrt2$、高 $3$ 的圆柱，并在其旁并排拼接下段圆锥（高 $2$、底半径 $\\sqrt2$）与上段圆锥（高 $1$、底半径 $\\frac{1}{\\sqrt2}$），使同一高度截面积相加；圆柱截面积为 $2\\pi$，两段圆锥在对应高度的截面积均为 $\\frac{\\pi y^2}{2}$，故辅助体截面积为 $2\\pi+\\frac{\\pi y^2}{2}=S(y)$。其体积为\n$$6\\pi+\\frac{4\\pi}{3}+\\frac{\\pi}{6}=\\frac{15\\pi}{2}.$$\n\n## PDF第17页｜拓展14 尝试练习1\n\n**题干定位**：$C:y=1-x^2(-1\\le x\\le1)$ 绕 $y$ 轴旋转成抛物体，求体积。选项为 A. $\\frac{\\pi}{3}$，B. $\\frac{\\pi}{2}$，C. $\\frac{2\\pi}{3}$，D. $\\frac{3\\pi}{4}$。\n\n**结论**：B，$V=\\frac{\\pi}{2}$。\n\n**推导**：\n由 $y=1-x^2$ 得 $x^2=1-y$，高度 $0\\le y\\le1$，截面半径平方 $r^2=1-y$，所以\n$$S(y)=\\pi(1-y).$$\n直接积分：\n$$V=\\int_0^1\\pi(1-y)dy=\\frac{\\pi}{2}.$$\n祖暅构造：取长度为 $\\pi$、横截面为直角边 $1$ 与 $1$ 的直角三角形的直三棱柱；水平面 $y=\\text{const}$ 截得长 $\\pi$、宽 $1-y$ 的矩形，面积 $\\pi(1-y)$，体积 $=\\frac12\\cdot1\\cdot1\\cdot\\pi=\\frac{\\pi}{2}$。\n\n## PDF第17页｜拓展14 尝试练习2\n\n**题干定位**：椭圆球形瓷凳轴截面为椭圆 $\\frac{x^2}{9}+\\frac{y^2}{a^2}=1(a>3)$ 的两段实线弧，底面圆直径 $4$，高 $6$，求 $a^2$ 与体积。\n\n**结论**：$a^2=\\frac{81}{5}$，体积 $V=44\\pi$。\n\n**推导**：\n- 高为 $6$，取上下底面为 $y=\\pm3$；底面半径 $2$。在 $y=-3$（或 $y=3$）处代入椭圆：\n$$\\frac{2^2}{9}+\\frac{(-3)^2}{a^2}=1\\Rightarrow \\frac{9}{a^2}=\\frac{5}{9}\\Rightarrow a^2=\\frac{81}{5}.$$\n且 $a^2=\\frac{81}{5}>9$，满足 $a>3$。\n- 任一高度 $y\\in[-3,3]$，截面半径平方\n$$r^2=9\\left(1-\\frac{y^2}{a^2}\\right)=9-\\frac{5}{9}y^2,$$\n故\n$$S(y)=\\pi\\left(9-\\frac{5}{9}y^2\\right).$$\n- 祖暅构造：取半径 $3$、高 $6$ 的圆柱，其截面积为 $9\\pi$；在圆柱内部挖去上、下两个圆锥，上圆锥顶点在 $y=0$、底在 $y=3$，下圆锥顶点在 $y=0$、底在 $y=-3$，底半径均为 $\\sqrt5$。在 $y>0$ 只截得上圆锥，在 $y<0$ 只截得下圆锥，每个截面积为 $\\frac{5\\pi}{9}y^2$，故剩余截面积为\n$$9\\pi-\\frac{5\\pi}{9}y^2=S(y).$$\n于是\n$$V=9\\pi\\cdot6-2\\cdot\\frac13\\pi(\\sqrt5)^2\\cdot3=54\\pi-10\\pi=44\\pi.$$\n- 边界校验：$y=\\pm3$ 时 $r^2=4$，直径 $4$；$y=0$ 时 $r^2=9$，截面不退化。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "PDF第16页:拓展14 典例",
+    "PDF第17页:拓展14 尝试练习1",
+    "PDF第17页:拓展14 尝试练习2"
+  ],
+  "checks": [
+    "第16页典例：截面面积 $\\pi(2+\\frac{y^2}{2})$ 的积分为 $\\pi[2y+\\frac{y^3}{6}]_{-2}^{1}=\\frac{15\\pi}{2}$，辅助体体积 $6\\pi+\\frac{4\\pi}{3}+\\frac{\\pi}{6}$ 与之一致。",
+    "第17页练习1：$y=0$ 时截面积 $\\pi$，$y=1$ 时截面积 $0$，积分为 $\\frac{\\pi}{2}$，对应选项 B。",
+    "第17页练习2：由底面点 $(\\pm2,-3)$ 得 $a^2=\\frac{81}{5}$；体积积分 $\\int_{-3}^{3}\\pi(9-\\frac{5}{9}y^2)\\,dy=44\\pi$，边界 $y=\\pm3$ 时半径 $2$、直径 $4$。",
+    "第16页页首练习1、2及第17页页尾拓展15不属于本讲次，未纳入。"
+  ],
+  "source": {
+    "digest": "bdfbb8f7a82d84bbf34fff358b487e6c3fb4f5abca9da3f11a4e26f52fccdce6",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 16,
+        "sha256": "fd65029e5d43261dcbff0dc122137f4abd87d3950158d1ee228b2659c2482f84"
+      },
+      {
+        "volume": "extension",
+        "page": 17,
+        "sha256": "9970f1faa6dd2ab4f9df2da3861526c9e647de325563c1456cfb6243e7b9d165"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 13618,
+        "completion_tokens_details": {
+          "reasoning_tokens": 11955
+        },
+        "prompt_tokens": 10097,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 23715
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 9992,
+        "completion_tokens_details": {
+          "reasoning_tokens": 8195
+        },
+        "prompt_tokens": 5565,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 15557
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "第17页尝试练习2中，候选将“两个圆锥在对应高度处的截面积”表述得不够严谨；实际在 $y>0$ 或 $y<0$ 时只与一个圆锥相交，每个截面积为 $\\frac{5\\pi}{9}y^2$，圆柱挖去后截面积为 $9\\pi-\\frac{5\\pi}{9}y^2$。体积结论 $44\\pi$ 不变。",
+      "第16页典例的辅助体应说明为圆柱与两段圆锥并排拼接、截面积相加，避免误读为包含关系；体积结论不变。"
+    ],
+    "unresolved": [],
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "method": "source-preserving-layout-change",
+        "previousDigest": "b900dbd68fe0d71e910cfa5e4c99cde6f98ba040a434843b3774588630abd9ec",
+        "currentDigest": "bdfbb8f7a82d84bbf34fff358b487e6c3fb4f5abca9da3f11a4e26f52fccdce6",
+        "note": "第16页补回原页冷却塔照片，双曲线图仍按原图裁剪；方程、y的范围、渐近线及第17页题目条件均未改变。"
+      }
+    ]
+  }
+}

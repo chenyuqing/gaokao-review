@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "practice-b-analytic-42",
+  "markdown": "【PDF 87页 第1题】\n\n(1) 设焦距为 $2c$，则 $c=\\sqrt3$。由 $e=\\frac ca=\\frac{\\sqrt3}{2}$ 得 $a=2$，于是 $b^2=a^2-c^2=1$。故\n$$C:\\frac{x^2}{4}+y^2=1,$$\n左顶点为 $A(-2,0)$。\n\n(2) 设外心 $P(u,v)$。等边三角形的外心也是重心，故\n$$M+N=3P-A=(3u+2,3v).$$\n令\n$$Q=\\frac{M+N}{2}=\\left(\\frac{3u+2}{2},\\frac{3v}{2}\\right),\\qquad w=\\frac{M-N}{2}.$$\n等边三角形中 $MN\\perp AP$，且 $\\lvert w\\rvert=\\frac{\\sqrt3}{2}\\lvert AP\\rvert$，可取\n$$w=\\frac{\\sqrt3}{2}(-v,u+2).$$\n将 $M,N=Q\\pm w$ 代入椭圆方程，两式相加、相减得\n$$\\frac{Q_x^2}{4}+Q_y^2+\\frac{w_x^2}{4}+w_y^2=1,$$\n$$\\frac{Q_xw_x}{4}+Q_yw_y=0.$$\n第二式化为\n$$\\frac{\\sqrt3}{16}v(9u+22)=0.$$\n若 $v\\ne0$，则 $u=-\\frac{22}{9}$，代入第一式得\n$$\\frac{52}{27}+\\frac{39}{16}v^2=1\\Longleftrightarrow 1053v^2+400=0,$$\n无实解。\n若 $v=0$，则第一式化为\n$$7u^2+20u+12=0,$$\n解得 $u=-\\frac67$ 或 $u=-2$。其中 $u=-2$ 使 $P=A$、三角形退化，舍去。故\n$$P\\left(-\\frac67,0\\right).$$\n验证：此时 $M,N=\\left(-\\frac27,\\pm\\frac{4\\sqrt3}{7}\\right)$，且 $P$ 到 $A,M,N$ 的距离均为 $\\frac87$，三点构成等边三角形。\n\n【PDF 87页 第2题】\n\n(1) 设 $l:y=k(x-4)$，$k>0$，交抛物线于 $A(x_1,y_1),B(x_2,y_2)$。代入 $y^2=4x$ 得\n$$k^2x^2-(8k^2+4)x+16k^2=0.$$\n于是\n$$x_1x_2=16,\\qquad x_1+x_2=8+\\frac4{k^2}.$$\n又\n$$y_1y_2=k^2(x_1-4)(x_2-4)\n=k^2[x_1x_2-4(x_1+x_2)+16]=-16.$$\n所以\n$$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=x_1x_2+y_1y_2=16-16=0,$$\n故 $OA\\perp OB$。\n\n(2) 直线 $AB$ 为 $kx-y-4k=0$。原点 $O$ 关于它的对称点为\n$$M\\left(\\frac{8k^2}{k^2+1},-\\frac{8k}{k^2+1}\\right).$$\n由 $M$ 在 $y^2=4x$ 上，得\n$$\\frac{64k^2}{(k^2+1)^2}=\\frac{32k^2}{k^2+1}.$$\n因 $k>0$，得 $k^2=1$，即 $k=1$。此时 $l:y=x-4$，$M(4,-4)$。\n与 $y^2=4x$ 联立得\n$$x^2-12x+16=0,$$\n故 $\\lvert x_1-x_2\\rvert=4\\sqrt5$，从而\n$$\\lvert AB\\rvert=\\sqrt2\\lvert x_1-x_2\\rvert=4\\sqrt{10}.$$\n点 $M$ 到直线 $x-y-4=0$ 的距离为\n$$d=\\frac{\\lvert4-(-4)-4\\rvert}{\\sqrt2}=2\\sqrt2.$$\n故\n$$S_{\\triangle ABM}=\\frac12\\lvert AB\\rvert d=\\frac12\\cdot4\\sqrt{10}\\cdot2\\sqrt2=8\\sqrt5.$$\n\n【PDF 88页 第3题】\n\n(1) 焦距为 $2$，故 $c=1$，且 $a^2=b^2+1$。将 $A\\left(1,\\frac32\\right)$ 代入椭圆方程：\n$$\\frac1{b^2+1}+\\frac9{4b^2}=1\n\\Longleftrightarrow 4b^4-9b^2-9=0,$$\n解得 $b^2=3$，从而 $a^2=4$。故\n$$C:\\frac{x^2}{4}+\\frac{y^2}{3}=1.$$\n右焦点为 $F(1,0)$，且 $A\\left(1,\\frac32\\right)$，所以直线 $FA$ 为 $x=1$。\n\n(2) 先讨论斜率不存在的情形。若 $l:x=t$，交点为 $P(t,\\pm y_0)$。要使射线 $FP,FQ$ 关于竖直线 $FA:x=1$ 对称，必须 $t=1$。此时 $P,Q$ 分别为 $\\left(1,\\pm\\frac32\\right)$，$\\angle PFQ$ 为平角，且 $FA$ 与其中一边重合，不是内角平分线，故舍去。\n\n设 $l:y=k(x-t)$，$k\\ne0$，交椭圆于 $P(x_1,y_1),Q(x_2,y_2)$。代入椭圆得\n$$(3+4k^2)x^2-8k^2tx+4k^2t^2-12=0,$$\n故\n$$x_1+x_2=\\frac{8k^2t}{3+4k^2},\\qquad x_1x_2=\\frac{4(k^2t^2-3)}{3+4k^2}.$$\n若 $FA$ 平分 $\\angle PFQ$，则直线 $FP,FQ$ 关于竖直线 $x=1$ 对称，因此其斜率互为相反数：\n$$\\frac{y_1}{x_1-1}+\\frac{y_2}{x_2-1}=0.$$\n代入 $y_i=k(x_i-t)$，整理得\n$$2x_1x_2-(1+t)(x_1+x_2)+2t=0.$$\n将韦达定理代入：\n$$8(k^2t^2-3)-8k^2t(1+t)+2t(3+4k^2)=0,$$\n化简得\n$$6t-24=0,$$\n所以 $t=4$。\n当 $t=4$ 时，取 $k<0$ 且 $\\lvert k\\rvert<\\frac12$，判别式 $144(1-4k^2)>0$，且两交点在 $x=1$ 两侧、均在 $x$ 轴上方，此时射线 $FA$ 确实为内角平分线。因此\n$$t=4.$$\n\n【PDF 88页 第4题】\n\n(1) 设双曲线\n$$E:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1.$$\n焦点到渐近线 $bx-ay=0$ 的距离为\n$$\\frac{bc}{\\sqrt{a^2+b^2}}=\\frac{bc}{c}=b=\\sqrt5.$$\n又离心率 $e=\\frac ca=\\frac32$，故 $c=\\frac32a$，于是\n$$b^2=c^2-a^2=\\frac54a^2=5,$$\n得 $a^2=4$。所以\n$$E:\\frac{x^2}{4}-\\frac{y^2}{5}=1.$$\n\n(2) 记 $Q(x,y)=\\frac{x^2}{4}-\\frac{y^2}{5}$。双曲线为 $Q=1$，两条渐近线为 $Q=0$。设直线 $l$ 上从 $P$ 向 $D$ 方向的点为 $P+te$（$e$ 为单位方向向量），令\n$$f(t)=Q(P+te).$$\n则 $f(t)$ 是关于 $t$ 的二次函数。设 $A,D$ 对应参数 $a,d$，$B,C$ 对应参数 $b,c$。由 $f(t)=1$ 的两根为 $a,d$，$f(t)=0$ 的两根为 $b,c$，两方程仅常数项不同，故根和相等：\n$$a+d=b+c.$$\n按题设顺序 $P,A,B,C,D$ 有\n$$\\lvert AB\\rvert=b-a,\\qquad \\lvert CD\\rvert=d-c.$$\n由 $a+d=b+c$ 得 $d-c=b-a$，所以\n$$\\lvert AB\\rvert=\\lvert CD\\rvert.$$\n\n(3) 由 (2) 设 $a=\\lvert PA\\rvert$，$b=\\lvert PB\\rvert$，$d=\\lvert PD\\rvert$。又 $\\lvert CD\\rvert=\\lvert AB\\rvert=b-a$，故\n$$S_{\\triangle OPA}+S_{\\triangle OCD}\n=\\frac12h(a+\\lvert CD\\rvert)=\\frac12h(a+b-a)=\\frac12hb=S_{\\triangle OPB},$$\n其中 $h$ 为 $O$ 到直线 $l$ 的距离。\n设 $P(p,0)$，$p>2$，直线 $l$ 斜率 $k<0$，从 $P$ 向 $D$ 的单位方向向量为\n$$e=\\frac{(-1,-k)}{\\sqrt{1+k^2}}.$$\n令 $s=\\sqrt{1+k^2}$，则\n$$Q(P+te)=\\frac{5-4k^2}{20s^2}t^2-\\frac{p}{2s}t+\\frac{p^2}{4}.$$\n双曲线交点 $a,d$ 满足 $Q-1=0$，渐近线交点 $b,c$ 满足 $Q=0$。由等差条件\n$$\\frac1a,\\frac1b,\\frac1d\\ \\text{成等差数列},$$\n得\n$$\\frac2b=\\frac1a+\\frac1d\n\\Longleftrightarrow 2ad=b(a+d).$$\n由韦达定理\n$$a+d=\\frac{p}{2sA_0},\\qquad ad=\\frac{p^2-4}{4A_0},\\qquad A_0=\\frac{5-4k^2}{20s^2},$$\n代入得\n$$b=\\frac{(p^2-4)s}{p}.$$\n又 $b$ 满足 $A_0b^2-\\frac{p}{2s}b+\\frac{p^2}{4}=0$，代入化简得\n$$k^2(p^2-4)^2=20.$$\n由 $A_0>0$ 得 $p^2>8$。又 $k<0$，故\n$$-k(p^2-4)=2\\sqrt5.$$\n而 $B$ 的纵坐标为\n$$y_B=\\frac{-k}{s}b=\\frac{-k}{s}\\cdot\\frac{(p^2-4)s}{p}.$$\n于是\n$$S_{\\triangle OPA}+S_{\\triangle OCD}\n=S_{\\triangle OPB}\n=\\frac12p\\,y_B\n=\\frac12(-k)(p^2-4)\n=\\sqrt5.$$\n所以面积的和为 $\\sqrt5$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "PDF 87页:1",
+    "PDF 87页:2",
+    "PDF 88页:3",
+    "PDF 88页:4"
+  ],
+  "checks": [
+    "题1：a=2，b=1，c=√3；外心P=(-6/7,0)，对应M,N=(-2/7,±4√3/7)，到三顶点距离均为8/7。",
+    "题2：k=1，交点横坐标为6±2√5，AB=4√10，M到l距离2√2，面积=8√5。",
+    "题3：b²=3，a²=4；由斜率互为相反数代入韦达得t=4，并需取k<0且|k|<1/2保证FA为内角平分线。",
+    "题4：a²=4，b²=5；由根和相等证|AB|=|CD|；等差条件推出k²(p²-4)²=20且p²>8，面积和化为√5。"
+  ],
+  "source": {
+    "digest": "8b7c47770738067abeae943d0997167027a5b930c045543c9d09194eb2582ae8",
+    "pages": [
+      {
+        "volume": "practice-b",
+        "page": 87,
+        "sha256": "e2ac7972985cd9ec76c6cdf16a0f619707e88e75c88decff757d7f66e04ed824"
+      },
+      {
+        "volume": "practice-b",
+        "page": 88,
+        "sha256": "20ee66237defcbd9f627b841bad6abc23118d167ba3afa21ea741a99c0b5165a"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 27098,
+        "completion_tokens_details": {
+          "reasoning_tokens": 24044
+        },
+        "prompt_tokens": 1999,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 128
+        },
+        "total_tokens": 29097
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 18751,
+        "completion_tokens_details": {
+          "reasoning_tokens": 15471
+        },
+        "prompt_tokens": 4985,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 23736
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "第1题(2)中候选将v≠0代入后的无实解方程写错；正确化简为1053v²+400=0，仍无实解，结论不变。",
+      "第3题(2)补充了斜率不存在与t=1退化情形的排除，并说明t=4时需取k<0且|k|<1/2，才能保证FA是内角平分线；候选仅由斜率相反得到t=4，方向性讨论不完整。",
+      "第4题(3)明确区分二次函数系数与交点B，并补充A0>0推出p²>8及k<0取号，确保面积取正值√5。"
+    ],
+    "unresolved": []
+  }
+}

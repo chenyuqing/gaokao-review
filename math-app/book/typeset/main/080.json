@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 80,
+  "kind": "transcription",
+  "markdown": "## 技法二 双函数最值法\n\n**例2** 已知函数 $f(x)=x\\ln x+x$.\n\n(1)求函数 $f(x)$ 的最小值；\n\n(2)证明：$\\ln x+1>\\dfrac{1}{e^{x+1}}-\\dfrac{2}{e^{2}x}$.\n\n【感悟进阶】 若直接求证比较复杂或无从下手时，可将待证式进行变形，构造两个函数，从而找到可以传递的中间量，达到证明的目的. 一般地，$e^{x}$ 与 $\\ln x$ 要分离，常构造 $x^{n}$ 与 $\\ln x$，$x^{n}$ 与 $e^{x}$ 的积、商的形式.\n\n**训练** 已知函数 $f(x)=e x^{2}-x\\ln x$，求证：当 $x>0$ 时，$f(x)<x e^{x}+\\dfrac{1}{e}$.\n\n温馨提示 巩固提升 请做：第三章 第8讲\n\n## 微拓展 与 $e^{x}$、$\\ln x$ 有关的不等式\n\n1. 两个经典不等式：$e^{x}\\geqslant x+1$；$\\ln x\\leqslant x-1$.\n\n2. 若两个经典不等式作适当交换，可变为下列不等式链：\n\n![不等式链示意图：由 $e^x\\geqslant 1+x$ 经“用$-x$替换$x$”得 $e^x\\leqslant\\dfrac{1}{1-x}(x<1)$，经“用$\\ln x$替换$x$”“用$x-1$替换$x$”“两边同时取对数”“用$\\ln x$替换$x$”“用$\\frac{1}{x}$替换$x$”“用$x-1$替换$x$”“用$x+1$替换$x$”等变换，依次得到 $e^x\\geqslant ex$、$\\ln x\\leqslant\\dfrac{1}{e}x$、$-\\dfrac{1}{e}x\\leqslant\\ln x$、$\\ln(1+x)\\leqslant x$、$\\ln x\\leqslant x-1$、$1-\\dfrac{1}{x}\\leqslant\\ln x$、$\\dfrac{x}{x+1}\\leqslant\\ln(1+x)\\leqslant x$、$1-\\dfrac{1}{x}\\leqslant\\ln x\\leqslant x-1$ 等不等式](figure:fig1)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        90,
+        780,
+        920,
+        950
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/080-fig1.webp",
+      "kind": "source-detail",
+      "width": 1465,
+      "height": 427,
+      "sourceDetail": "book/typeset/main/figures/080-fig1.webp",
+      "cropPixels": [
+        138,
+        1911,
+        1603,
+        2338
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/080.webp",
+    "sha256": "c99de40de2150011ccc2e52866b088b40a6511f07031d8b2d908a78634f6ae6f"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-qwen3-8-flash",
+    "usage": {
+      "prompt_tokens": 2885,
+      "completion_tokens": 1331,
+      "total_tokens": 4216,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 256
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

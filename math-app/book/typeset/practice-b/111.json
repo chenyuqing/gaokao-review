@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 111,
+  "kind": "transcription",
+  "markdown": "新定义问题\n\n1. 若双曲线 $C_1$ 与 $C_2$ 关于直线 $y=x$ 对称，且 $C_1$ 的离心率 $e_1$ 与 $C_2$ 的离心率 $e_2$ 之积为常数 $m$（$m>1$），则称 $C_1$ 与 $C_2$ 互为 $m$ 型双曲线。已知双曲线 $E:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$，则 $E$ 的 $3$ 型双曲线的渐近线方程为（    ）\nA. $y=\\pm 2x$        B. $y=\\pm \\sqrt{2}x$\nC. $y=\\pm x$        D. $y=\\pm \\frac{\\sqrt{2}}{2}x$\n\n2. （多选）(2026·泉州月考) 类似平面解析几何中的曲线与方程，在空间直角坐标系中，可以定义曲面（含平面）$S$ 的方程，若曲面 $S$ 和三元方程 $F(x,y,z)=0$ 之间满足：①曲面 $S$ 上任意一点的坐标均为三元方程 $F(x,y,z)=0$ 的解；②以三元方程 $F(x,y,z)=0$ 的任意解 $(x_0,y_0,z_0)$ 为坐标的点均在曲面 $S$ 上，则称曲面 $S$ 的方程为 $F(x,y,z)=0$，方程 $F(x,y,z)=0$ 表示的曲面为 $S$。已知曲面 $C$ 的方程 $x^2+y^2-\\frac{z^2}{4}=1$，则下列选项中正确的是（    ）\nA. 坐标平面 $xOz$ 的方程为 $y=0$\nB. 平面 $xOz$ 截曲面 $C$ 所得交线是双曲线\nC. 平面 $xOy$ 截曲面 $C$ 所得交线是椭圆\nD. 若直线 $l$ 过曲面 $C$ 上一点 $Q(-1,-1,-2)$，且以 $\\mathbf{d}=(1,0,2)$ 为方向向量，则直线 $l$ 在曲面 $C$ 上\n\n3. （多选）许多与统计学、人工智能相关领域的重要概念都与矩阵或矩阵乘法有关，矩阵乘法运算规则为\n$$(a_1\\quad a_2)\\times \\begin{pmatrix} b_{11}&b_{12}\\\\ b_{21}&b_{22}\\end{pmatrix}=(c_1\\quad c_2),$$\n其中 $c_1=a_1b_{11}+a_2b_{21},c_2=a_1b_{12}+a_2b_{22}$。已知定义在 $\\mathbf{R}$ 上且不恒为 $0$ 的函数 $f(x)$，对任意的 $a,b\\in \\mathbf{R}$，有\n$$(y_1\\quad y_2)=(f(a)\\quad f(b))\\times \\begin{pmatrix} -1&b+1\\\\ a-1&1\\end{pmatrix},$$\n且满足 $f(ab)=y_1+y_2$，则以下四个选项正确的是（    ）\nA. $f(0)=0$        B. $f(-1)=1$\nC. $f(x)$ 是偶函数        D. $f(x)$ 是奇函数\n\n4. （多选）(2026·黄冈期中) 在工程技术中，常用到双曲正弦函数 $\\left(\\sinh x=\\frac{1}{2}(e^x-e^{-x})\\right)$ 和双曲余弦函数 $\\left(\\cosh x=\\frac{1}{2}(e^x+e^{-x})\\right)$，它们的很多\n性质与正弦函数和余弦函数类似。记 $f(x)=\\sinh x,g(x)=\\cosh x$，下面关于这两支函数的说法正确的有（    ）\nA. $f(x),g(x)$ 在定义域上均为增函数\nB. $f(2x)=2f(x)g(x)$\nC. $f(x)-f(y)=2f\\left(\\frac{x-y}{2}\\right)g\\left(\\frac{x+y}{2}\\right)$\nD. $f(g(x))$ 与 $g(f(x))$ 均为偶函数\n\n5. (2026·福州月考) 人脸识别就是利用计算机检测样本之间的相似度，余弦距离是检测相似度的常用方法。假设二维空间中有两个点 $A(x_1,y_1)$，$B(x_2,y_2)$，$O$ 为坐标原点，定义余弦相似度为\n$$\\cos(A,B)=\\cos(\\overrightarrow{OA},\\overrightarrow{OB}),$$\n余弦距离为 $1-\\cos(A,B)$。已知点 $P(\\sin\\alpha,\\cos\\alpha),Q(1,0)$，若 $P,Q$ 的余弦距离为 $\\frac{5+\\sqrt{5}}{5}$，则 $\\cos2\\alpha=$______。\n\n6. (13分) 如果数列 $\\{a_n\\}$ 对 $\\forall n\\in\\mathbf{N}^*$，$a_{n+2}+a_n>2a_{n+1}$ 恒成立，则称 $\\{a_n\\}$ 为“中值偏大数列”。\n(1) 若数列 $\\{a^n\\}$【待核对】为“中值偏大数列”，求正实数 $a$ 的取值范围；(5分)\n(2) 若数列 $\\{a_n\\}$ 为“中值偏大数列”，且任意项 $a_n\\in\\mathbf{Z},a_1=1,a_2=2,a_m=2\\,027$，求正整数 $m$ 的最大值。(8分)",
+  "figures": [],
+  "uncertain": [
+    "第6题(1)中数列记号的上标/下标位置略模糊，正文已标【待核对】。"
+  ],
+  "source": {
+    "asset": "book/practice-b/pages/111.webp",
+    "sha256": "532aade2152ed2ba5b4847f4fb4a55cea9948ba8d9dccb09d426a0d44a1ba189"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 13587,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 14938
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

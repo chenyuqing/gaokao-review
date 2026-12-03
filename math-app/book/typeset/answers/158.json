@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 158,
+  "kind": "transcription",
+  "markdown": "即直线 $A_1E$ 与平面 $ABCD$ 所成的角的最大值为 $\\frac{\\pi}{4}$，故 D 不正确。\n\n13. 解：(1)证明：连接 $OM$，因为 $\\angle AOB=120^\\circ$，$M$ 为 $\\overset{\\frown}{AB}$ 的中点，\n则 $\\angle AOM=\\angle BOM=\\frac{1}{2}\\angle AOB=60^\\circ$。\n因为 $OA=OB=OM$，则 $\\triangle AOM$ 和 $\\triangle BOM$ 均为等边三角形，\n所以 $AM=OM=BM=OA=OB$，\n故四边形 $OAMB$ 为菱形，所以 $OA\\parallel MB$。\n因为 $OA\\parallel MB$，$MB\\subset$ 平面 $PMB$，\n所以 $OA\\parallel$ 平面 $PMB$。\n\n(2)由题意可知，$PO\\perp$ 底面 $OAMB$，圆锥的体积为\n$$\\frac{1}{3}\\pi\\times1^2\\cdot PO=\\frac{2}{3}\\pi,$$\n可得 $PO=2$。\n![第13题圆锥示意图](figure:fig1)\n设 $\\angle AOM=\\theta$，则 $\\angle BOM=\\frac{2\\pi}{3}-\\theta$，其中 $0<\\theta<\\frac{2\\pi}{3}$。\n四边形 $OAMB$ 的面积为 $S=S_{\\triangle AOM}+S_{\\triangle BOM}$\n$$=\\frac{1}{2}\\sin\\theta+\\frac{1}{2}\\sin\\left(\\frac{2\\pi}{3}-\\theta\\right)$$\n$$=\\frac{1}{2}\\sin\\theta+\\frac{1}{2}\\left(\\frac{\\sqrt{3}}{2}\\cos\\theta+\\frac{1}{2}\\sin\\theta\\right)$$\n$$=\\frac{3}{4}\\sin\\theta+\\frac{\\sqrt{3}}{4}\\cos\\theta$$\n$$=\\frac{\\sqrt{3}}{2}\\sin\\left(\\theta+\\frac{\\pi}{6}\\right)。$$\n因为 $0<\\theta<\\frac{2\\pi}{3}$，则 $\\frac{\\pi}{6}<\\theta+\\frac{\\pi}{6}<\\frac{5\\pi}{6}$，\n故当 $\\theta+\\frac{\\pi}{6}=\\frac{\\pi}{2}$，即 $\\theta=\\frac{\\pi}{3}$ 时，$S$ 取最大值 $\\frac{\\sqrt{3}}{2}$。\n\n以点 $O$ 为坐标原点，$OB,OP$ 所在直线分别为 $y$ 轴、$z$ 轴，平面 $OAMB$ 内过点 $O$ 且垂直于 $OB$ 的直线为 $x$ 轴建立如图所示的空间直角坐标系，\n则 $A\\left(\\frac{\\sqrt{3}}{2},-\\frac{1}{2},0\\right)$，$M\\left(\\frac{\\sqrt{3}}{2},\\frac{1}{2},0\\right)$，\n$B(0,1,0)$，$P(0,0,2)$，$\\overrightarrow{AM}=(0,1,0)$，$\\overrightarrow{AP}=\\left(-\\frac{\\sqrt{3}}{2},\\frac{1}{2},2\\right)$，$\\overrightarrow{BM}=\\left(\\frac{\\sqrt{3}}{2},-\\frac{1}{2},0\\right)$，$\\overrightarrow{BP}=(0,-1,2)$。\n设平面 $APM$ 的法向量为 $\\boldsymbol{m}=(x_1,y_1,z_1)$，\n$$\\begin{cases}\\boldsymbol{m}\\cdot\\overrightarrow{AM}=y_1=0,\\\\\\boldsymbol{m}\\cdot\\overrightarrow{AP}=-\\frac{\\sqrt{3}}{2}x_1+\\frac{1}{2}y_1+2z_1=0,\\end{cases}$$\n取 $z_1=\\sqrt{3}$，则 $\\boldsymbol{m}=(4,0,\\sqrt{3})$。\n设平面 $BPM$ 的法向量为 $\\boldsymbol{n}=(x_2,y_2,z_2)$，\n$$\\begin{cases}\\boldsymbol{n}\\cdot\\overrightarrow{BM}=\\frac{\\sqrt{3}}{2}x_2-\\frac{1}{2}y_2=0,\\\\\\boldsymbol{n}\\cdot\\overrightarrow{BP}=-y_2+2z_2=0,\\end{cases}$$\n取 $y_2=2\\sqrt{3}$，可得 $x_2=2,z_2=\\sqrt{3}$，则 $\\boldsymbol{n}=(2,2\\sqrt{3},\\sqrt{3})$。\n所以\n$$|\\cos\\langle \\boldsymbol{m},\\boldsymbol{n}\\rangle|=\\frac{|\\boldsymbol{m}\\cdot\\boldsymbol{n}|}{|\\boldsymbol{m}||\\boldsymbol{n}|}=\\frac{11}{\\sqrt{19}\\times\\sqrt{19}}=\\frac{11}{19}。$$\n因此当四边形 $OAMB$ 面积最大时，平面 $APM$ 与平面 $BPM$ 夹角的余弦值为 $\\frac{11}{19}$。\n\n## 第10讲 培优课——翻折、探索、最值(范围)\n\n1.解析：选 C. 易知 $\\angle AMD$ 即为二面角 $A-MN-C$ 的平面角，因为 $\\overrightarrow{AC}=\\overrightarrow{AM}+\\overrightarrow{MD}+\\overrightarrow{DC}$，所以\n$$AC^2=AM^2+MD^2+DC^2+2\\overrightarrow{AM}\\cdot\\overrightarrow{MD}+2\\overrightarrow{AM}\\cdot\\overrightarrow{DC}+2\\overrightarrow{MD}\\cdot\\overrightarrow{DC}。$$\n所以 $6=2+2+4-2\\overrightarrow{MA}\\cdot\\overrightarrow{MD}+0+0$，即 $2\\sqrt{2}\\times\\sqrt{2}\\times\\cos\\angle AMD=-1$【待核对】，所以 $\\cos\\angle AMD=-\\frac{1}{2}$，所以 $\\angle AMD=60^\\circ$，即二面角 $A-MN-C$ 的大小为 $60^\\circ$。\n\n2.解析：选 B. 当圆柱体零件的侧面积最大时，圆柱体零件与铁球相内切，记铁球的球心为 $O$，铁球与圆柱体零件的一个公共点为 $A$，圆柱体零件的上底面圆的圆心为 $O'$，半径为 $r(0<r<R)$。如图，连接 $OO'$，$O'A$，$OA$，在 $Rt\\triangle OO'A$ 中，$OO'^2+O'A^2=OA^2$，则 $OO'=\\sqrt{R^2-r^2}$，所以圆柱体零件的侧面积\n$$S=2\\pi r\\cdot 2\\sqrt{R^2-r^2}=4\\pi r\\sqrt{R^2-r^2}\\le 4\\pi\\cdot\\frac{r^2+R^2-r^2}{2}=2\\pi R^2,$$\n当且仅当 $r=\\sqrt{R^2-r^2}$，即 $r=\\frac{\\sqrt{2}}{2}R$ 时，等号成立，所以可能制作的圆柱体零件的侧面积的最大值为 $2\\pi R^2$。\n![第2题圆柱与球内切示意图](figure:fig2)\n\n3.解析：选 ABD. 对于 A，$(\\overrightarrow{DA}+\\overrightarrow{DC}+\\overrightarrow{DD_1})\\cdot\\overrightarrow{AB}=\\overrightarrow{DA}\\cdot\\overrightarrow{AB}+\\overrightarrow{DC}\\cdot\\overrightarrow{AB}+\\overrightarrow{DD_1}\\cdot\\overrightarrow{AB}=0+4+0=4$，故 A 正确；\n对于 B，如图 1，取 $A_1B_1$ 的中点 $G$【待核对】，连接 $BG$，$FG$，由正方体性质可得，$BG\\parallel CE$，所以 $\\angle GBF$ 或其补角为 $CE$ 与 $BF$ 所成的角，由正方体的棱长为 $2$，可得 $BF=\\sqrt{5},BG=\\sqrt{5},FG=\\sqrt{6}$，由余弦定理的推论可得\n$$\\cos\\angle GBF=\\frac{5+5-6}{2\\times\\sqrt{5}\\times\\sqrt{5}}=\\frac{2}{5},$$\n故 B 正确；\n![第3题图1](figure:fig3)\n对于 C，封闭正方体容器内有两个半径相等的铁球，如图 2，摆放两个球，根据正方体的中心对称性，可知两球的球心 $O_1,O_2$ 一定在体对角线上，且两球相外切，每个球还与正方体的三个面相切，此时两球半径最大，不妨设球的半径为 $R$，根据正方体的性质可得 $AO_1=\\sqrt{3}R$，$AC_1=2\\sqrt{3}$，由图可得，\n$$AC_1=2AO_1+O_1O_2=2\\sqrt{3}R+2R=2\\sqrt{3},$$\n解得\n$$R=\\frac{2\\sqrt{3}}{2\\sqrt{3}+2}=\\frac{\\sqrt{3}}{\\sqrt{3}+1}=\\frac{3-\\sqrt{3}}{2}>\\frac{1}{2},$$\n故 C 错误；\n![第3题图2](figure:fig4)\n对于 D，由 $D_1M=DN$【待核对】，分别作 $MP\\perp DD_1$，$NQ\\perp CD$，垂足分别为 $P,Q$，可得 $D_1P=NQ=PM=DQ$，则不妨设 $D_1P=NQ=PM=DQ=a,a\\in[0,2]$，\n![第3题图3](figure:fig5)\n\n建立如图所示的空间直角坐标系，所以有 $M(a,0,2-a),N(a,a,0)$，$\\overrightarrow{MN}=(0,a,a-2)$，即\n$$|MN|=\\sqrt{a^2+(a-2)^2}=\\sqrt{2a^2-4a+4}。$$\n根据二次函数的性质可知，当 $a=1$ 时，\n$$|MN|_{\\min}=\\sqrt{2-4+4}=\\sqrt{2},$$\n故 D 正确。\n\n4.解析：如图，分别以 $AB,AD,AA_1$ 为 $x$ 轴、$y$ 轴、$z$ 轴建立空间直角坐标系。\n![第4题正方体示意图](figure:fig6)\n则 $D_1(0,2,2),C(2,2,0),B(2,0,0),P(0,0,1)$。\n设 $M(x,0,z)(x,z\\in[0,2])$，\n则 $\\overrightarrow{DM}=(x,-2,z-2),\\overrightarrow{CP}=(-2,-2,1)$，\n$\\overrightarrow{BM}=(x-2,0,z)$，由 $D_1M\\perp CP$ 得\n$$\\overrightarrow{D_1M}\\cdot\\overrightarrow{CP}=-2x+4+z-2=0,$$\n得 $z=2x-2$，\n故\n$$BM=\\sqrt{(x-2)^2+z^2}=\\sqrt{(x-2)^2+(2x-2)^2}=\\sqrt{5x^2-12x+8}。$$\n故由二次函数的性质可知，当 $x=\\frac{6}{5}$ 时，$BM$ 取得最小值 $\\frac{2\\sqrt{5}}{5}$。\n根据正方体的性质可知 $BC\\perp$ 平面 $AA_1B_1B$，因为 $BM\\subset$ 平面 $AA_1B_1B$，故 $BC\\perp BM$，故\n$$S_{\\triangle BCM}=\\frac{1}{2}\\times BC\\times BM=BM,$$\n故 $\\triangle BCM$ 面积的最小值为 $\\frac{2\\sqrt{5}}{5}$。\n\n答案：$\\frac{2\\sqrt{5}}{5}$\n\n5.解：(1)证明：取 $BD$ 的中点 $E$，连接 $AE,CE$，因为 $AB=AD$，所以 $AE\\perp BD$，因为 $BC=CD$，所以 $CE\\perp BD$，$AE\\cap CE=E$，$AE,CE\\subset$ 平面 $AEC$，所以 $BD\\perp$ 平面 $AEC$，因为 $AC\\subset$ 平面 $AEC$，所以 $BD\\perp AC$。\n![第5题四面体示意图](figure:fig7)\n(2)设 $BE=DE=x(x>0)$，所以\n$$S_{\\triangle BCD}=\\frac{1}{2}\\cdot BD\\cdot CE=\\frac{1}{2}\\cdot 2x\\sqrt{1-x^2}=x\\sqrt{1-x^2},$$\n设三棱锥 $A-BCD$ 的高为 $h$，即点 $A$ 到平面 $BCD$ 的距离为 $h$，所以\n$$h=AE\\sin\\langle\\overrightarrow{EA},\\overrightarrow{EC}\\rangle=\\sqrt{1-x^2}\\sin\\angle AEC$$\n【待核对】，所以三棱锥 $A-BCD$ 的体积为\n$$V=\\frac{1}{3}\\cdot S_{\\triangle BCD}\\cdot h=\\frac{1}{3}\\cdot x\\sqrt{1-x^2}\\cdot\\sqrt{1-x^2}\\sin\\langle\\overrightarrow{EA},\\overrightarrow{EC}\\rangle=\\frac{1}{3}\\cdot x(1-x^2)\\sin\\langle\\overrightarrow{EA},\\overrightarrow{EC}\\rangle\\le\\frac{1}{3}x(1-x^2)。$$\n令 $g(x)=\\frac{1}{3}x(1-x^2),x>0$，则\n$$g'(x)=\\frac{1}{3}[1-x^2+x(-2x)]=\\frac{1}{3}(1-3x^2)，$$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        140,
+        195,
+        275,
+        305
+      ],
+      "caption": "第13题圆锥与底面示意图",
+      "src": "book/typeset/answers/figures/158-fig1.webp",
+      "kind": "source-detail",
+      "width": 235,
+      "height": 270
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        455,
+        185,
+        575,
+        260
+      ],
+      "caption": "第2题圆柱与球内切示意图",
+      "src": "book/typeset/answers/figures/158-fig2.webp",
+      "kind": "source-detail",
+      "width": 209,
+      "height": 185
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        475,
+        350,
+        610,
+        455
+      ],
+      "caption": "第3题图1",
+      "src": "book/typeset/answers/figures/158-fig3.webp",
+      "kind": "source-detail",
+      "width": 235,
+      "height": 257
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        500,
+        475,
+        615,
+        585
+      ],
+      "caption": "第3题图2",
+      "src": "book/typeset/answers/figures/158-fig4.webp",
+      "kind": "source-detail",
+      "width": 200,
+      "height": 270
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        465,
+        655,
+        600,
+        760
+      ],
+      "caption": "第3题图3",
+      "src": "book/typeset/answers/figures/158-fig5.webp",
+      "kind": "source-detail",
+      "width": 234,
+      "height": 258
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        760,
+        135,
+        920,
+        260
+      ],
+      "caption": "第4题正方体示意图",
+      "src": "book/typeset/answers/figures/158-fig6.webp",
+      "kind": "source-detail",
+      "width": 278,
+      "height": 307
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        795,
+        555,
+        935,
+        665
+      ],
+      "caption": "第5题四面体示意图",
+      "src": "book/typeset/answers/figures/158-fig7.webp",
+      "kind": "source-detail",
+      "width": 243,
+      "height": 270
+    }
+  ],
+  "uncertain": [
+    "中栏第1题解析中 $2\\sqrt{2}\\times\\sqrt{2}\\times\\cos\\angle AMD=-1$ 处系数与后续结果不一致，疑为 $-2$，正文已标【待核对】",
+    "中栏第3题B中“取 $A_1B_1$ 的中点 $G$”的下标较模糊，正文已标【待核对】",
+    "中栏第3题D中“由 $D_1M=DN$”处原文下标略模糊，正文已标【待核对】",
+    "右栏第5题中 $h=AE\\sin\\langle\\overrightarrow{EA},\\overrightarrow{EC}\\rangle$ 的向量箭头/角度记号略模糊，正文已标【待核对】"
+  ],
+  "source": {
+    "asset": "book/answers/pages/158.webp",
+    "sha256": "91ef81e7aad0edff8393557c3ae090ee8b9aea34347837fe47e254e6f31dc147"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19414,
+      "completion_tokens_details": {
+        "reasoning_tokens": 15715
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 20765
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

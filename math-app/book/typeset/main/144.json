@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 144,
+  "kind": "transcription",
+  "markdown": "第 4 讲 数列求和\n\n课标要求 1. 熟练掌握等差数列、等比数列的前 $n$ 项和公式，能够利用公式求数列的前 $n$ 项和. 2. 会求一些非等差、等比数列的前 $n$ 项和.\n\n**必备知识·自主排查**\n\n**知识梳理**\n\n数列求和的常用方法\n(1)公式法\n①等差数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n=\\frac{n(a_1+a_n)}{2}=na_1+\\frac{n(n-1)d}{2}$.\n②等比数列 $\\{a_n\\}$ 的前 $n$ 项和\n$$S_n=\\begin{cases}na_1,&q=1,\\\\ \\frac{a_1(1-q^n)}{1-q}=\\frac{a_1-a_nq}{1-q},&q\\ne1.\\end{cases}$$\n(2)分组转化法:一个数列的通项公式是由若干个等差数列或等比数列或可求和的数列组成的,则求和时可用分组求和法,分别求和后再相加减.\n(3)裂项相消法:把数列的通项公式拆成两项之差,在求和时中间的一些项可以相互抵消,从而求得前 $n$ 项和.\n(4)错位相减法:如果一个数列的各项是由一个等差数列和一个等比数列的对应项之积构成的,那么求这个数列的前 $n$ 项和时可用错位相减法求解.\n提醒 用错位相减法求和时,注意最后一项的符号.\n(5)倒序相加法:如果一个数列 $\\{a_n\\}$ 的前 $n$ 项中,与首末两端等“距离”的两项的和等于同一个常数,那么求这个数列的前 $n$ 项和即可用倒序相加法求解.\n\n常用结论\n裂项求和常用的变形\n(1) $\\frac{1}{n(n+1)}=\\frac{1}{n}-\\frac{1}{n+1}$.\n(2) $\\frac{1}{n(n+k)}=\\frac{1}{k}\\left(\\frac{1}{n}-\\frac{1}{n+k}\\right)$,\n(3) $\\frac{1}{4n^2-1}=\\frac{1}{2}\\left(\\frac{1}{2n-1}-\\frac{1}{2n+1}\\right)$.\n(4) $\\frac{1}{\\sqrt{n+1}+\\sqrt{n}}=\\sqrt{n+1}-\\sqrt{n}$.\n(5) $\\frac{1}{\\sqrt{2n-1}+\\sqrt{2n+1}}=\\frac{1}{2}(\\sqrt{2n+1}-\\sqrt{2n-1})$.\n\n**自我诊断**\n1. 判断正误(正确的打“√”,错误的打“×”)\n(1)若数列 $\\{a_n\\}$ 为等比数列,且公比不为1,则数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n=\\frac{a_1-a_{n+1}}{1-q}$. ( )\n(2)当 $n\\ge2$ 时, $\\frac{1}{n^2-1}=\\frac{1}{2}\\left(\\frac{1}{n-1}-\\frac{1}{n+1}\\right)$. ( )\n(3)求 $S_n=a+2a^2+3a^3+\\cdots+na^n$ 时只要把等号两边同时乘以 $a$ 即可根据错位相减法求得. ( )\n2. 已知数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$, $a_n=\\begin{cases}2,&n\\text{为奇数},\\\\ n+1,&n\\text{为偶数},\\end{cases}$ 则 $S_{22}=$ ( )\nA. 44 \\quad B. 143\nC. 165 \\quad D. 502\n3. (用结论)已知数列 $\\{a_n\\}$ 的通项公式为 $a_n=\\frac{1}{\\sqrt{n}+\\sqrt{n+1}}$, 则数列 $\\{a_n\\}$ 的前99项和为( )\nA. 10 \\quad B. 9\nC. 99 \\quad D. 100\n4. 已知数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$, 若 $S_n=1-2+3-4+\\cdots+(-1)^{n-1}\\cdot n$, 则 $S_{17}=$ ______.\n5. (选择性必修第二册 $P_{40}$ 习题 4.3 $T_{3(2)}$改编) $1+2x+3x^2+\\cdots+nx^{n-1}=$ ______ $(x\\ne0\\text{且}x\\ne1)$.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/144.webp",
+    "sha256": "cc54e306e0b46946110e59dda77adedc92d72f28fff1da91518b92ef8644e3a2"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "prompt_tokens": 1345,
+      "completion_tokens": 10067,
+      "total_tokens": 11412,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8920,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0,
+        "audio_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

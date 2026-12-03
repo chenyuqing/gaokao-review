@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 42,
+  "kind": "transcription",
+  "markdown": "**B 综合运用**\n\n10. 已知函数 $f(x)=\\cos x$，若 $A,B$ 是锐角三角形的两个内角，则一定有（　　）\nA. $f(\\sin A)>f(\\sin B)$\nB. $f(\\cos A)>f(\\cos B)$\nC. $f(\\sin A)>f(\\cos B)$\nD. $f(\\cos A)>f(\\sin B)$\n\n11. 已知函数 $f(x)=(\\sin x-\\sqrt{3}\\cos x)\\cos x$，若 $f(x)$ 在区间 $\\left[-\\frac{\\pi}{3},\\theta\\right]$ 上是单调函数，则实数 $\\theta$ 的取值范围是（　　）\nA. $\\left[\\frac{\\pi}{6},\\frac{\\pi}{3}\\right)$\nB. $\\left[-\\frac{\\pi}{6},\\frac{\\pi}{3}\\right)$\nC. $\\left(-\\frac{\\pi}{3},-\\frac{\\pi}{12}\\right]$\nD. $\\left(-\\frac{\\pi}{3},\\frac{\\pi}{12}\\right]$\n\n12. (多选) 已知函数 $f(x)=\\frac{1}{2}\\sin\\left(2x-\\frac{\\pi}{6}\\right)$. 若当 $x\\in[m,n](m<n)$ 时，$f(x)\\in\\left[-\\frac{1}{2},\\frac{1}{4}\\right]$，则 $n-m$ 的值可能为（　　）\nA. $\\frac{5\\pi}{12}$\nB. $\\frac{\\pi}{2}$\nC. $\\frac{7\\pi}{12}$\nD. $\\frac{3\\pi}{4}$\n\n13. (13分) 已知函数 $f(x)=\\frac{1}{2}\\sin 2x-\\frac{\\sqrt{3}}{2}\\cos 2x-\\frac{\\sqrt{3}}{2}$.\n(1) 求函数 $f(x)$ 的最小正周期和最大值；(6分)\n\n(2) 讨论函数 $f(x)$ 在 $\\left[\\frac{\\pi}{6},\\frac{2\\pi}{3}\\right]$ 上的单调性.(7分)\n\n**C 素养提升**\n\n14. (15分)(2026·富阳联考) 已知函数 $f(x)=\\sqrt{3}\\cos^2\\omega x+\\sin\\omega x\\cos\\omega x-\\frac{\\sqrt{3}}{2}(\\omega>0)$ 的最小正周期为 $\\pi$.\n(1) 求 $f(x)$ 的解析式；(7分)\n(2) 将 $f(x)$ 图象上所有的点向左平移 $\\frac{\\pi}{4}$ 个单位长度，得到函数 $y=g(x)$ 的图象，若对于任意的 $x_1,x_2\\in\\left(-\\frac{\\pi}{6}-\\varphi,-\\frac{\\pi}{6}+\\varphi\\right)$，当 $x_1>x_2$ 时，$f(x_1)-f(x_2)>g(x_1)-g(x_2)$ 恒成立，求 $\\varphi$ 的取值范围.(8分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/042.webp",
+    "sha256": "901522cc88f2c26ae5d601b18b9b8f7f786d41aeee0a4a054726790175f77d9a"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 4714,
+      "completion_tokens_details": {
+        "reasoning_tokens": 3914
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 6065
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

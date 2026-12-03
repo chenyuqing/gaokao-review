@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 83,
+  "kind": "transcription",
+  "markdown": "$$P(X=4)=\\frac{C_4^1\\cdot C_4^1\\cdot C_4^1\\cdot A_4^1\\cdot A_4^1}{A_5^4}=\\frac{2}{5}.$$\n所以$X$的分布列为\n| $X$ | 2 | 3 | 4 |\n| $P$ | $\\frac15$ | $\\frac25$ | $\\frac25$ |\n$$E(X)=2\\times\\frac15+3\\times\\frac25+4\\times\\frac25=\\frac{16}{5}.$$\n答案：$\\frac{16}{5}$\n\n[考点三]\n【例3】【解】 设投资项目一、二的获利分别为$X,Y$万元，则$X$的可能取值有$30,-15$，且$P(X=30)=\\frac79,P(X=-15)=\\frac29$，$Y$的可能取值有$50,-30,0$，且$P(Y=50)=\\frac35$，\n$P(Y=-30)=\\frac13,P(Y=0)=\\frac1{15}$，所以\n$$E(X)=30\\times\\frac79+(-15)\\times\\frac29=20,\\quad E(Y)=50\\times\\frac35+(-30)\\times\\frac13+0\\times\\frac1{15}=20,$$\n所以\n$$E(X)=E(Y),D(X)=(30-20)^2\\times\\frac79+(-15-20)^2\\times\\frac29=350,$$\n$$D(Y)=(50-20)^2\\times\\frac35+(-30-20)^2\\times\\frac13+(0-20)^2\\times\\frac1{15}=1400.$$\n则$D(X)<D(Y)$。这说明虽然项目一、项目二获得利润的期望相等，但项目一更稳妥，因此，选择项目一较好。\n\n[训练]解：(1)第3次停留在网页$D$上的事件有$A\\to B\\to D,A\\to C\\to D$，故所求概率为$P=\\frac12\\times\\frac12+\\frac12\\times\\frac12=\\frac12$。\n(2)应选择网页$C$。理由如下：由题意知，用$A_i,B_i,C_i,D_i(1\\le i\\le4,i\\in\\mathbf{N}^*)$表示第$i$次停留在网页$A,B,C,D$的事件，树状图如图所示。\n![树状图](figure:fig1)\n则$P(B_1)=P(C_1)=0$，\n$$P(B_2)=P(C_2)=\\frac12,P(B_3)=0,P(C_3)=\\frac12\\times\\frac12=\\frac14,$$\n$$P(B_4)=\\frac12\\times\\frac12\\times\\frac12+\\frac12\\times\\frac12\\times\\frac12=\\frac{7}{24}【待核对】,$$\n$$P(C_4)=\\frac12\\times\\frac12\\times\\frac12+\\frac12\\times\\frac12\\times\\frac12=\\frac{7}{24},$$\n所以$E(B)=\\frac12+\\frac{7}{24},E(C)=\\frac12+\\frac14+\\frac{7}{24}>E(B)$，故该公司应该选择网页$C$。\n\n第7讲 超几何分布、二项分布与正态分布\n必备知识 自主排查\n[知识梳理]\n①两个 ②$n$重伯努利试验\n③$C_n^k p^k(1-p)^{n-k}$ ④$X\\sim B(n,p)$ ⑤$np$\n⑥$np(1-p)$ ⑦$\\frac{C_M^k C_{N-M}^{n-k}}{C_N^n}$ ⑧$X\\sim N(\\mu,\\sigma^2)$\n⑨$x=\\mu$ ⑩$x=\\mu$【待核对】\n\n[自我诊断]\n1. (1)$\\surd$ (2)$\\surd$ (3)$\\surd$ (4)$\\surd$\n2. 解析：选A。设5只接种了疫苗的鸡中没有感染病毒的只数为$X$，则$X\\sim B(5,0.9)$，所以$P(X=4)=C_5^4\\times0.9^4\\times0.1\\approx0.33$。\n3. 解析：选B。因为$X\\sim B(n,\\frac12)$，\n所以$E(X)=n\\times\\frac12=2$，解得$n=4$，\n即$X\\sim B(4,\\frac12)$，所以$P(X=2)=C_4^2\\times(\\frac12)^2\\times(1-\\frac12)^2=\\frac38$。\n4. 解析：由题意可知，正态曲线关于直线$x=10$对称，因为$P(X\\le8)=P(X\\ge m+7)$，所以$\\frac{8+m+7}{2}=10$，解得$m=5$。\n答案：$5$\n5. 解析：由题意知，随机变量$X$服从超几何分布，其中$N=10,M=3,n=2$，故$E(X)=\\frac{nM}{N}=\\frac{2\\times3}{10}=\\frac35$。\n答案：$\\frac35$\n核心考点 师生共研\n[考点一]\n【例1】【解析】 依题意，这三个安检入口每天通过的旅客人数至少有两个超过$1\\,100$人的概率为$P=C_3^2\\times0.2^2\\times(1-0.2)+C_3^3\\times0.2^3\\times(1-0.2)^0=0.104$。\n【答案】$0.104$\n【例2】【解】 (1)设甲恰好比乙多击中目标2次为事件$A$，甲击中目标2次且乙击中目标0次为事件$B_1$，甲击中目标3次且乙击中目标1次为事件$B_2$，\n则\n$$P(A)=P(B_1)+P(B_2)=C_3^2\\times(\\frac14)^2\\times(\\frac34)^1\\times C_3^0\\times(\\frac12)^0\\times(\\frac12)^3+C_3^3\\times(\\frac14)^3\\times C_3^1\\times(\\frac12)^1\\times(\\frac12)^2=\\frac{3}{128},$$\n所以甲恰好比乙多击中目标2次的概率为$\\frac{3}{128}$。\n(2)由题可知$X$的所有可能取值为$0,1,2,3$，\n$X\\sim B(3,\\frac14)$，\n$$P(X=0)=(1-\\frac14)^3=\\frac{27}{64},$$\n$$P(X=1)=C_3^1\\times(\\frac14)^1\\times(1-\\frac14)^2=\\frac{27}{64},$$\n$$P(X=2)=C_3^2\\times(\\frac14)^2\\times(1-\\frac14)^1=\\frac{9}{64},$$\n$$P(X=3)=(\\frac14)^3=\\frac{1}{64},$$\n所以$X$的分布列为\n| $X$ | 0 | 1 | 2 | 3 |\n| $P$ | $\\frac{27}{64}$ | $\\frac{27}{64}$ | $\\frac{9}{64}$ | $\\frac{1}{64}$ |\n所以$E(X)=0\\times\\frac{27}{64}+1\\times\\frac{27}{64}+2\\times\\frac{9}{64}+3\\times\\frac{1}{64}=\\frac34$。\n\n[训练]\n1.解析：选B。当$\\xi=12$时，表示前11次中取到9次红球，第12次取到红球，所以\n$$P(\\xi=12)=C_{11}^9\\left(\\frac38\\right)^9\\left(\\frac58\\right)^2\\cdot\\frac38.$$\n2.解：(1)设事件$A=$“智能客服的回答被采纳”，$B=$“输入的问题表达不清晰”。\n依题意，$P(B)=\\frac15,P(\\overline B)=\\frac45,P(A\\mid B)=\\frac12,P(A\\mid\\overline B)=\\frac78$，\n因此$P(A)=P(B)P(A\\mid B)+P(\\overline B)P(A\\mid\\overline B)=\\frac15\\times\\frac12+\\frac45\\times\\frac78=\\frac45$，\n所以智能客服的回答被采纳的概率为$\\frac45$。\n(2)依题意，$X$的所有可能取值为$0,1,2,3$，\n$X\\sim B(3,\\frac45)$，\n$$P(X=0)=C_3^0\\times(\\frac45)^0\\times(\\frac15)^3=\\frac{1}{125},$$\n$$P(X=1)=C_3^1\\times(\\frac45)^1\\times(\\frac15)^2=\\frac{12}{125},$$\n$$P(X=2)=C_3^2\\times(\\frac45)^2\\times(\\frac15)^1=\\frac{48}{125},$$\n$$P(X=3)=C_3^3\\times(\\frac45)^3\\times(\\frac15)^0=\\frac{64}{125},$$\n所以$X$的分布列为\n| $X$ | 0 | 1 | 2 | 3 |\n| $P$ | $\\frac{1}{125}$ | $\\frac{12}{125}$ | $\\frac{48}{125}$ | $\\frac{64}{125}$ |\n则均值$E(X)=3\\times\\frac45=\\frac{12}{5}$，方差$D(X)=3\\times\\frac45\\times\\frac15=\\frac{12}{25}$。\n[考点二]\n【例3】【解】 (1)依题意知$X$服从超几何分布，且\n$$P(X=k)=\\frac{C_4^k C_2^{2-k}}{C_6^2}\\quad(k=0,1,2),【待核对】$$\n$$P(X=0)=\\frac{C_4^2}{C_6^2}=\\frac25,\\quad P(X=1)=\\frac{C_4^1C_2^1}{C_6^2}=\\frac{8}{15},$$\n$$P(X=2)=\\frac{C_2^2}{C_6^2}=\\frac{1}{15},$$\n所以$X$的分布列为\n| $X$ | 0 | 1 | 2 |\n| $P$ | $\\frac25$ | $\\frac{8}{15}$ | $\\frac{1}{15}$ |\n$$E(X)=0\\times\\frac25+1\\times\\frac{8}{15}+2\\times\\frac{1}{15}=\\frac23.$$\n(2)设1名女员工参加活动可获得分数为$X_1$，1名男员工参加活动可获得分数为$X_2$，则$X_1$的所有可能取值为$3,6$，$X_2$的所有可能取值为$6,9$。\n$$P(X_1=3)=P(X_1=6)=\\frac12,$$\n$$E(X_1)=3\\times\\frac12+6\\times\\frac12=\\frac92,$$\n$$P(X_2=6)=P(X_2=9)=\\frac12,$$\n$$E(X_2)=6\\times\\frac12+9\\times\\frac12=\\frac{15}{2},$$\n由(1)知有$X$名女员工参加活动，\n则有$(2-X)$名男员工参加活动，$Y=\\frac92X+\\frac{15}{2}(2-X)=15-3X$。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        205,
+        365,
+        335,
+        490
+      ],
+      "caption": "第(2)问停留网页选择树状图",
+      "src": "book/typeset/answers/figures/083-fig1.webp",
+      "kind": "source-detail",
+      "width": 226,
+      "height": 307
+    }
+  ],
+  "uncertain": [
+    "左栏下部 P(B_4) 与 P(C_4) 的等号右侧分数及后续 E(B) 中的 7/24 扫描较模糊，已标【待核对】",
+    "左栏底部知识梳理⑩处公式扫描较模糊，已标【待核对】",
+    "右栏例3(1)超几何分布通项中组合数下标、上标较模糊，已按上下文转录并标【待核对】"
+  ],
+  "source": {
+    "asset": "book/answers/pages/083.webp",
+    "sha256": "298db0cc106786071e419dcae2d3c9721b87405a4bbcbf3321770fe8852d020e"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 14535,
+      "completion_tokens_details": {
+        "reasoning_tokens": 11560
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 15886
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

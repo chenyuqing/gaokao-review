@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 96,
+  "kind": "transcription",
+  "markdown": "14.(本小题满分15分)扬子鳄是中国特有的一种小型鳄类,是国家一级重点保护野生动物,活动区域主要在长江下游流域.研究人员为了了解扬子鳄的生长发育情况,随机抽取了6只扬子鳄,测量它们的头长$x$(单位:cm)与体长$y$(单位:cm),得到如下数据:\n\n| 样本编号 $i$ | 1 | 2 | 3 | 4 | 5 | 6 |\n|---|---|---|---|---|---|---|\n| $x$ | 15 | 15.3 | 15.3 | 16.6 | 16.8 | 17 |\n| $y$ | 125 | 128 | 130 | 138 | 142 | 153 |\n\n并计算得$\\sum_{i=1}^{6}(x_i-\\bar{x})^2\\approx4$,$\\sum_{i=1}^{6}(y_i-\\bar{y})^2=550$,$\\sum_{i=1}^{6}(x_i-\\bar{x})(y_i-\\bar{y})\\approx44$.\n\n(1)求这6只扬子鳄的平均头长与平均体长;(5分)\n\n(2)求扬子鳄的头长与体长的样本相关系数;(精确到0.01)(5分)\n\n(3)已知$x$与$y$之间的相关关系可以用模型$\\hat{y}=\\hat{b}x-40$进行拟合,若某只扬子鳄的头长为20 cm,利用所给数据估计这只扬子鳄的体长.(5分)\n\n附:样本相关系数$r=\\frac{\\sum_{i=1}^{6}(x_i-\\bar{x})(y_i-\\bar{y})}{\\sqrt{\\sum_{i=1}^{6}(x_i-\\bar{x})^2}\\sqrt{\\sum_{i=1}^{6}(y_i-\\bar{y})^2}}$,$\\sqrt{5.5}\\approx2.35$.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/096.webp",
+    "sha256": "faf31174647e8e006f15e04156dee15fcba52fde1a9345419535b144650fef19"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 2157,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1693
+      },
+      "prompt_tokens": 1951,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 4108
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

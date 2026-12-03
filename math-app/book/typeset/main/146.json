@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 146,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】 裂项相消法求和的步骤\n\n- 裂项：观察数列的通项，将通项拆成两项之差的形式\n- 累加：将数列裂项后的各项相加\n- 消项：将中间可以消去的项相互抵消，将剩余的有限项相加，得到数列的前$n$项和\n\n![裂项相消法求和步骤示意图](figure:fig1)\n\n注意 消项后前边剩几项，后边就剩几项，前边剩第几项，后边就剩倒数第几项.\n\n☑ 训练 已知等差数列$\\{a_n\\}$的前$n$项和为$S_n$，且\n$$2S_n=2a_n+n^2-1.$$\n(1)求$a_n$；\n(2)求数列$\\left\\{\\frac{1}{a_n a_{n+1}}\\right\\}$的前$n$项和$T_n$.\n\n考点三 错位相减法求和\n\n例3 （2026·北京模拟）已知数列$\\{a_n\\}$满足\n$$a_1=2,a_{n+1}=2a_n-n+1(n\\in\\mathbb{N}^{*}).$$\n(1)证明：数列$\\{a_n-n\\}$是等比数列，并求出数列$\\{a_n\\}$的通项公式；\n(2)数列$\\{b_n\\}$满足：$b_n=\\frac{n}{2a_n}-\\frac{n}{2^n}(n\\in\\mathbb{N}^{*})$，求数列$\\{b_n\\}$的前$n$项和$S_n$.\n\n【感悟进阶】 用错位相减法求和的步骤\n\n- 第一步 展开：$S_n=a_1b_1+a_2b_2+\\cdots+a_{n-1}b_{n-1}+a_nb_n$①\n- 第二步 乘公比：$qS_n=a_1b_2+a_2b_3+\\cdots+a_{n-1}b_n+a_nb_{n+1}$②\n- 第三步 错位相减：①-②得$(1-q)S_n=a_1b_1+d(b_2+b_3+\\cdots+b_n)-a_nb_{n+1}$\n- 第四步 求和：$S_n=\\frac{a_1b_1+d(b_2+b_3+\\cdots+b_n)-a_nb_{n+1}}{1-q}$\n\n![错位相减法求和步骤示意图](figure:fig2)\n\n☑ 训练 （2026·江西名校联考）已知等差数列$\\{a_n\\}$满足$a_1=1,a_3=5$，数列$\\{b_n\\}$的前$n$项和$S_n$满足$S_n=2b_n-1(n\\in\\mathbb{N}^{*})$，则数列$\\{(-1)^n a_n b_n\\}$的前$n$项和$T_n=$________.\n\n温馨提示 巩固提升 → 请做：第六章 第4讲",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        50,
+        50,
+        375,
+        140
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/146-fig1.webp",
+      "kind": "source-detail",
+      "width": 759,
+      "height": 265,
+      "sourceDetail": "book/typeset/main/figures/146-fig1.webp",
+      "cropPixels": [
+        82,
+        118,
+        841,
+        383
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        500,
+        660,
+        900,
+        830
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/146-fig2.webp",
+      "kind": "source-detail",
+      "width": 724,
+      "height": 427,
+      "sourceDetail": "book/typeset/main/figures/146-fig2.webp",
+      "cropPixels": [
+        863,
+        1616,
+        1587,
+        2043
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/146.webp",
+    "sha256": "3c8ce88263fef4370efaf38f33c12996c1c9231ea07627f9b3ed75aa8f3e0fbb"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 8173,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7402
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 9524
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

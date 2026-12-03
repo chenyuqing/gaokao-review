@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 208,
+  "kind": "transcription",
+  "markdown": "**训练**\n\n1. (多选)(2026·吉林期中)已知点 $A(-1,0)$ 和 $B(1,0)$，直线 $AM, BM$ 相交于点 $M$，若直线 $AM, BM$ 的斜率分别为 $k_{AM}, k_{BM}$，则 (　　)\nA. 若 $k_{AM} \\cdot k_{BM} = 2$，则点 $M$ 的轨迹是双曲线(除 $A, B$ 两点)\nB. 若 $\\frac{k_{AM}}{k_{BM}} = 2$，则点 $M$ 的轨迹是椭圆(除 $A, B$ 两点)\nC. 若 $k_{AM} + k_{BM} = 2$，则点 $M$ 的轨迹方程是 $x^2 - xy - 1 = 0(x \\neq \\pm 1)$\nD. 若 $k_{AM} - k_{BM} = 2$，则点 $M$ 的轨迹方程是 $y = -x^2 + 1$\n\n2. (2026·淄博模拟)数学中有许多形状优美的曲线，例如曲线: $\\lvert x \\rvert^n + \\lvert y \\rvert^n = 1(n > 0)$，当 $n = 2$ 时，是我们熟知的圆；当 $n = \\frac{2}{3}$ 时，曲线 $E$: $\\lvert x \\rvert^{\\frac{2}{3}} + \\lvert y \\rvert^{\\frac{2}{3}} = 1$ 是形状如“四角星”的曲线，称为星形线，常用于超轻材料的设计. 则下列关于曲线 $E$ 说法错误的是 (　　)\nA. 曲线 $E$ 关于 $x$ 轴对称\nB. 曲线 $E$ 上的点到 $x$ 轴、$y$ 轴的距离之积不超过 $\\frac{1}{8}$\nC. 曲线 $E$ 与 $\\lvert x \\rvert + \\lvert y \\rvert = 1$ 有 8 个交点\nD. 曲线 $E$ 所围成图形的面积小于 2\n\n3. (多选)(2026·成都段考)如图，曲线 $C$ 是一条双纽线，曲线 $C$ 上的点满足：到点 $F_1(-3,0)$ 与 $F_2(3,0)$ 的距离之积为 9，已知点 $P(x_0, y_0)$ 是双纽线 $C$ 上一点，则下列结论正确的是 (　　)\n\n![双纽线](figure:fig1)\n\nA. 点 $(3\\sqrt{2}, 0)$ 在曲线 $C$ 上\nB. 双纽线 $C$ 的方程为 $(x^2 + y^2)^2 = 9(x^2 - y^2)$\nC. $-1 \\leqslant y_0 \\leqslant 1$\nD. 点 $D$ 在椭圆 $\\frac{2x^2}{27} + \\frac{2y^2}{9} = 1$ 上，若 $DF_1 \\perp DF_2$，则 $D \\in C$\n\n**温馨提示** 巩固提升 $\\rightarrow$ 请做：周测十六\n\n# 第8讲 抛物线\n\n**课标要求** 1. 了解抛物线的实际背景，感受抛物线在刻画现实世界和解决实际问题中的作用. 2. 了解抛物线的定义、几何图形和标准方程，以及它的简单几何性质. 3. 了解抛物线的简单应用.\n\n## 必备知识·自主排查\n\n### 知识梳理\n\n1. 抛物线的概念\n(1) 定义：平面内与一个定点 $F$ 和一条定直线 $l$ ($l$ 不经过点 $F$) 的距离 $\\boxed{\\phantom{0}1\\phantom{0}}$ 的点的轨迹.\n(2) 焦点：$\\boxed{\\phantom{0}2\\phantom{0}}$ 叫做抛物线的焦点.\n(3) 准线：$\\boxed{\\phantom{0}3\\phantom{0}}$ 叫做抛物线的准线.\n**提醒** 当定点在定直线上时，轨迹为过定点 $F$ 且与定直线 $l$ 垂直的一条直线.\n\n2. 抛物线的标准方程和简单几何性质\n\n| 标准方程 | $y^2 = 2px$<br>($p > 0$) | $y^2 = -2px$<br>($p > 0$) | $x^2 = 2py$<br>($p > 0$) | $x^2 = -2py$<br>($p > 0$) |\n| :---: | :---: | :---: | :---: | :---: |\n| 图形 | ![y^2=2px图形](figure:fig2) | ![y^2=-2px图形](figure:fig3) | ![x^2=2py图形](figure:fig4) | ![x^2=-2py图形](figure:fig5) |\n\n| 范围 | $\\boxed{\\phantom{0}4\\phantom{0}}$ | $\\boxed{\\phantom{0}5\\phantom{0}}$ | $\\boxed{\\phantom{0}6\\phantom{0}}$ | $\\boxed{\\phantom{0}7\\phantom{0}}$ |\n| :---: | :---: | :---: | :---: | :---: |\n| 焦点 | $\\boxed{\\phantom{0}8\\phantom{0}}$ | $\\boxed{\\phantom{0}9\\phantom{0}}$ | $\\boxed{10}$ | $\\boxed{11}$ |\n| 准线方程 | $\\boxed{12}$ | $\\boxed{13}$ | $\\boxed{14}$ | $\\boxed{15}$ |\n| 对称轴 | $\\boxed{16}$ ________ | | $\\boxed{17}$ ________ | |\n| 顶点 | $\\boxed{18}$ ________________ | | | |\n| 离心率 | $e = \\boxed{19}$ ________ | | | |",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        775,
+        180,
+        923,
+        254
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/208-fig1.svg",
+      "kind": "source-trace",
+      "width": 289,
+      "height": 201,
+      "sourceDetail": "book/typeset/main/figures/208-fig1.webp",
+      "cropPixels": [
+        1330,
+        428,
+        1619,
+        629
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "8b29072006e53d454015ebdce76860dc21cefdf42a40f10c62572a764668a2ee"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        128,
+        888,
+        218,
+        948
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/208-fig2.svg",
+      "kind": "source-trace",
+      "width": 167,
+      "height": 161,
+      "sourceDetail": "book/typeset/main/figures/208-fig2.webp",
+      "cropPixels": [
+        217,
+        2176,
+        384,
+        2337
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "95dbf6df014c1a90b2b8ee6fde8ed7f6b8da981dbe4a3af9a9cba33507bb2a93"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        218,
+        888,
+        308,
+        948
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/208-fig3.svg",
+      "kind": "source-trace",
+      "width": 171,
+      "height": 157,
+      "sourceDetail": "book/typeset/main/figures/208-fig3.webp",
+      "cropPixels": [
+        374,
+        2176,
+        545,
+        2333
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "7cf76ae880daf74ecb6275458765692baadeb588a50602dd5c1bea87066d8797"
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        308,
+        888,
+        398,
+        948
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/208-fig4.svg",
+      "kind": "source-trace",
+      "width": 166,
+      "height": 157,
+      "sourceDetail": "book/typeset/main/figures/208-fig4.webp",
+      "cropPixels": [
+        530,
+        2176,
+        696,
+        2333
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "86b897d380184117746847f7da2fb45ce6761ed52eeecedf07667780455c15c3"
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        398,
+        888,
+        488,
+        948
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/208-fig5.svg",
+      "kind": "source-trace",
+      "width": 167,
+      "height": 157,
+      "sourceDetail": "book/typeset/main/figures/208-fig5.webp",
+      "cropPixels": [
+        686,
+        2176,
+        853,
+        2333
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "decdf985306c90b65011b8494da4c0ce21ff85b868f31107f26dd8bc6ebbedcd"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/208.webp",
+    "sha256": "74a034062562329a5a383cdc7f79c06be6b316d987bca79ef1db69f3b2f3b4c8"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 7205,
+      "total_tokens": 8636,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5547
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

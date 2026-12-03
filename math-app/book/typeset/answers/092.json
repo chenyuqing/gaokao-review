@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 92,
+  "kind": "transcription",
+  "markdown": "8. 解析：因为对任意 $m,n\\in(0,+\\infty)$，都有\n$m^2-amn+2n^2\\ge0$，所以 $m^2+2n^2\\ge amn$，\n即 $a\\le \\frac{m^2+2n^2}{mn}=\\frac{m}{n}+\\frac{2n}{m}$ 恒成立。\n因为 $\\frac{m}{n}+\\frac{2n}{m}\\ge2\\sqrt{\\frac{m}{n}\\cdot\\frac{2n}{m}}=2\\sqrt2$，\n当且仅当 $\\frac{m}{n}=\\frac{2n}{m}$，即 $m=\\sqrt2 n$ 时，取等号，\n所以 $a\\le2\\sqrt2$，故实数 $a$ 的最大值为 $2\\sqrt2$。\n答案：$2\\sqrt2$\n\n9. 解：(1)由题意知 $2=\\frac1x+\\frac3y\\ge2\\sqrt{\\frac3{xy}}$，即 $xy\\ge3$，当且仅当 $\\frac1x=\\frac3y$，即 $x=1,y=3$ 时，等号成立，所以 $xy$ 的最小值为 $3$。\n(2) $3x+y=\\frac12(3x+y)\\left(\\frac1x+\\frac3y\\right)$\n$=\\frac12\\left(6+\\frac{9x}{y}+\\frac yx\\right)$\n$\\ge\\frac12\\left(6+2\\sqrt{\\frac{9x}{y}\\cdot\\frac yx}\\right)=6$，当且仅当 $\\frac{9x}{y}=\\frac yx$，即 $x=1,y=3$ 时，等号成立。\n即 $3x+y$ 的最小值为 $6$。\n所以 $m^2-m\\le6$，解得 $-2\\le m\\le3$。\n所以实数 $m$ 的取值范围是 $[-2,3]$。\n\n10. 解析：选 B。设该超市每月销售该商品所获得利润为 $L$，因为每件利润为 $(x-10)$ 元，每月的销售量为 $100y$ 件，所以 $L=100y(x-10)=100\\left(\\frac{20}{x-20}+2\\right)(x-20+10)$，$20<x<50$，\n令 $t=x-20$，则 $0<t<30$，\n所以 $L=100\\left(\\frac{20}{t}+2\\right)(t+10)=200\\left(\\frac{100}{t}+t+20\\right)\\ge200\\left(2\\sqrt{\\frac{100}{t}\\cdot t}+20\\right)=200\\times40=8000$，当且仅当 $\\frac{100}{t}=t$，即 $t=10$，即 $x=30$ 时取等号，所以该超市每月销售该商品所获得利润的最小值为 $8000$ 元。\n\n11. 解析：选 D。令 $a=\\frac12,b=\\frac13$，显然有 $\\frac1a+\\frac1b\\ge4$，但 $a^2+b^2\\ne1$，故 A 错误；当 $a>0,b>0$ 时，$a+b\\ge4ab\\Leftrightarrow\\frac1a+\\frac1b\\ge4$，故 B 错误；令 $a=\\frac12,b=\\frac13$，显然有 $\\frac1a+\\frac1b\\ge4$，但 $a+b\\ne1$，故 C 错误；当 $\\frac1a+\\frac1b\\ge4$ 时，$\\frac1{a^2}+\\frac1{b^2}\\ge\\frac12\\left(\\frac1a+\\frac1b\\right)^2\\ge4$，则 $\\frac1{a^2}+\\frac1{b^2}\\ge8$，当且仅当 $a=b=\\frac12$ 时，等号成立，反过来，令 $a=\\frac13,b=2$，不等式 $\\frac1{a^2}+\\frac1{b^2}\\ge8$ 成立，但 $\\frac1a+\\frac1b=\\frac72<4$，故 D 正确。\n\n12. 解析：选 C。由题得 $\\frac yx+\\frac{16x}{2x+y}=\\frac yx+\\frac{16}{2+\\frac yx}$，设 $\\frac yx=t(t>0)$，令 $f(t)=t+\\frac{16}{2+t}=t+2+\\frac{16}{2+t}-2\\ge2\\sqrt{(t+2)\\cdot\\frac{16}{2+t}}-2=8-$\n\n2=6，当且仅当 $t+2=\\frac{16}{2+t}$，即 $t=2,y=2x$ 时取等号。所以 $\\frac yx+\\frac{16x}{2x+y}$ 的最小值为 $6$。\n\n13. 解：(1)由题意，得可变成本为 $\\frac14v^2$ 元，固定成本为 $a$ 元，所用时间为 $\\frac{1000}{v}\\,\\mathrm{h}$。所以 $y=\\frac{1000}{v}\\left(\\frac14v^2+a\\right)=1000\\left(\\frac14v+\\frac av\\right)$，定义域为 $(0,80]$。\n(2) $y=1000\\left(\\frac14v+\\frac av\\right)\\ge1000\\times2\\sqrt{\\frac14v\\cdot\\frac av}=1000\\sqrt a$ 元，当且仅当 $\\frac14v=\\frac av$，即 $v=2\\sqrt a$ 时，取等号。因为 $0<v\\le80$，所以当 $0<a\\le1600$ 时，货车以 $v=2\\sqrt a\\,\\mathrm{km/h}$ 的速度行驶，全程运输成本最低；当 $a>1600$ 时，函数 $y=1000\\left(\\frac14v+\\frac av\\right)$ 在 $(0,80]$ 上单调递减，故货车以 $80\\,\\mathrm{km/h}$ 的速度行驶，全程运输成本最低。\n\n14. 解：由 $x^2-3xy+4y^2-z=0$，得 $z=x^2-3xy+4y^2$，又 $x,y,z$ 均为正实数，所以 $\\frac{xy}{z}=\\frac{xy}{x^2-3xy+4y^2}=\\frac{1}{\\frac xy+\\frac{4y}{x}-3}$，而 $\\frac xy+\\frac{4y}{x}\\ge2\\sqrt{\\frac xy\\cdot\\frac{4y}{x}}=4$，当且仅当 $\\frac xy=\\frac{4y}{x}$，即 $x=2y$ 时，取等号，得到 $\\frac{xy}{z}=\\frac{1}{\\frac xy+\\frac{4y}{x}-3}\\le1$，当且仅当 $x=2y$ 时取等号。所以当 $\\frac{xy}{z}$ 取得最大值 $1$ 时，$x=2y$，则 $z=2y^2$，进而 $\\frac2x+\\frac1y-\\frac2z=\\frac2{2y}+\\frac1y-\\frac2{2y^2}=-\\left(\\frac1y-1\\right)^2+1\\le1$，当且仅当 $y=1$，$x=2,z=2$ 时取等号。因此当 $\\frac{xy}{z}$ 取得最大值时，$\\frac2x+\\frac1y-\\frac2z$ 的最大值为 $1$。\n\n周测一\n\n1. 解析：选 C。集合 $A=\\{-1,0,1\\}$，集合 $B=\\{x\\mid0\\le x<3,x\\in\\mathbf N\\}=\\{0,1,2\\}$，所以 $A\\cup B=\\{-1,0,1,2\\}$。\n\n2. 解析：选 B。因为 $0<x<2$，所以 $y=2x\\sqrt{4-x^2}=2\\sqrt{x^2(4-x^2)}\\le2\\times\\frac{x^2+4-x^2}{2}=4$，当且仅当 $x^2=4-x^2$，即 $x=\\sqrt2$ 时取等号。\n\n3. 解析：选 C。由题意得 $\\complement_R B=\\{x\\mid x<1\\text{ 或 }x\\ge2\\}$。因为 $A\\cup(\\complement_R B)=\\{x\\mid x<a\\}\\cup\\{x\\mid x<1\\text{ 或 }x\\ge2\\}=\\mathbf R$，所以 $a\\ge2$。\n\n4. 解析：选 C。因为 $a<b<c,a+b+c=0$，所以 $a<0<c$，$b$ 的符号不能确定，当 $b=0$ 时，$ab=b^2$，故 A 错误；因为 $a<b<c$，所以 $ac<bc$，故 B 错误；因为 $a<0<c$，所以 $\\frac1a<\\frac1c$，故 C 正确；因为 $a<b$，所以 $-a>-b$，所以 $c-a>c-b>0$，所以 $\\frac{c-a}{c-b}>1$，故 D 错误。\n\n5. 解析：选 C。当 $ab<0$ 时，$\\begin{cases}a>0\\\\b<0\\end{cases}$ 或 $\\begin{cases}a<0\\\\b>0\\end{cases}$，则 $\\frac a{\\lvert a\\rvert}+\\frac b{\\lvert b\\rvert}=0$，即充分性成立；当 $\\frac a{\\lvert a\\rvert}+\\frac b{\\lvert b\\rvert}=0$ 时，$\\frac b{\\lvert b\\rvert}=-\\frac a{\\lvert a\\rvert}$，则 $ab<0$，即必要性成立。综上可知，“$ab<0$”是“$\\frac a{\\lvert a\\rvert}+\\frac b{\\lvert b\\rvert}=0$”的充要条件。\n\n6. 解析：选 D。因为 $(x+ay)\\left(\\frac1x+\\frac1y\\right)=1+a+\\frac{ay}{x}+\\frac xy\\ge1+a+2\\sqrt{\\frac{ay}{x}\\cdot\\frac xy}=1+a+2\\sqrt a$，当且仅当 $\\frac{ay}{x}=\\frac xy$ 且 $x>0,y>0$ 时取等号，所以 $1+a+2\\sqrt a\\ge16$，整理得 $(\\sqrt a+5)(\\sqrt a-3)\\ge0$，解得 $a\\ge9$，故正实数 $a$ 的最小值为 $9$。\n\n7. 解析：选 AD。对于 A，$x^2+y^2-4x+2y+5=(x-2)^2+(y+1)^2=0$，解得 $x=2,y=-1$，即存在 $x=2,y=-1$ 使 $x^2+y^2-4x+2y+5=0$，故 A 正确；对于 B，根据存在量词命题的否定是全称量词命题，命题“$\\exists x\\in\\mathbf R,3x^2-2x-1>0$”的否定为“$\\forall x\\in\\mathbf R,3x^2-2x-1\\le0$”，故 B 错误；对于 C，$\\forall x\\in\\mathbf R,x^2+x=\\left(x+\\frac12\\right)^2-\\frac14\\ge-\\frac14$，故 C 错误；对于 D，若 $a>b$，则 $a>b+1$ 不一定成立，如 $a=1>b=0.5$，但 $a=1<b+1=1.5$；反之，若 $a>b+1$，则 $a>b$，所以“$a>b$”是“$a>b+1$”的必要不充分条件，故 D 正确。【待核对】\n\n8. 解析：选 ABD。对于 A，因为 A 为一个“封闭集”，所以由定义可知若 $a\\in A$，则 $\\frac1a\\in A$，那么 $a\\times\\frac1a=1\\in A$，A 正确；对于 B，因为 A 为一个“封闭集”，$a,b\\in A$，所以 $\\frac1b\\in A$，所以 $\\frac ab\\in A$，B 正确；对于 C，不妨取 $A=\\{\\frac12,1,2\\}$，$B=\\{\\frac13,1,3\\}$，则 $A,B,A\\cap B=\\{1\\}$ 都是“封闭集”，显然 $A\\subseteq B$ 或 $B\\subseteq A$ 不成立，C 错误；对于 D，充分性：$A,B$ 都是“封闭集”，若 $A\\subseteq B$ 或 $B\\subseteq A$，易知 $A\\cup B$ 是“封闭集”，必要性：若 $A\\cup B$ 是“封闭集”，令 $A\\cup B=C$，假设 $A\\subseteq B$ 或 $B\\subseteq A$ 不成立，则存在 $a\\in A,a\\notin B$，$b\\in B,b\\notin A$，同时 $a\\in C,b\\in C$，因为 $A\\cup B=C$ 是“封闭集”，所以 $ab\\in C$，$\\frac1{ab}\\in C$，分两类情况讨论，若 $ab\\in A$，又当 $a\\in A$ 时，$\\frac1a\\in A$，所以 $ab\\times\\frac1a=b\\in A$，这与假设矛盾，若 $ab\\in B$，又当 $b\\in B$ 时，$\\frac1b\\in B$，所以 $ab\\times\\frac1b=a\\in B$，这与假设矛盾，故假设不成立，原结论 $A\\cup B$ 是“封闭集”，则 $A\\subseteq B$ 或 $B\\subseteq A$ 成立，即必要性成立，D 正确。\n\n9. 解析：由 $-2<b<3$ 得 $-3<-b<2$，又 $-2<a<3$，所以由不等式的性质可得 $-5<a-b<5$，又因为 $a<b$，所以 $a-b<0$，因此 $-5<a-b<0$。\n答案：$-5<a-b<0$\n\n10. 解析：方法一：设矩形的一组邻边长为 $a,b$，则该矩形的周长为 $2(a+b)$，且 $a^2+b^2=8$。",
+  "figures": [],
+  "uncertain": [
+    "第7题A中配方与代入式的正负号扫描略模糊，已按上下文转录"
+  ],
+  "source": {
+    "asset": "book/answers/pages/092.webp",
+    "sha256": "33cafccc3095e8873f00561571a70cf0c420e7e2f59919168688f855a5d64e02"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 12745,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9142
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1152
+      },
+      "total_tokens": 14096
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 112,
+  "kind": "transcription",
+  "markdown": "核心考点 · 师生共研\n\n考点一 解三角形的实际应用\n\n角度1 距离问题\n\n**例1** （2026·武汉月考）海上某货轮在 $A$ 处看灯塔 $B$，在货轮的北偏东 $75^\\circ$，距离为 $30\\sqrt{6}$ 海里处；在 $A$ 处看灯塔 $C$，在货轮的北偏西 $30^\\circ$，距离为 $20\\sqrt{3}$ 海里处，货轮由 $A$ 处向正北航行到 $D$ 处时看灯塔 $B$ 在东偏南 $30^\\circ$，则灯塔 $C$ 与 $D$ 处之间的距离为 ________ 海里.\n\n![例1距离问题示意图](figure:fig1)\n\n【感悟进阶】 解决距离问题的两个注意事项\n(1)选定或确定要创建的三角形，首先确定所求量所在的三角形，若其他量已知，则直接求解；若有未知量，则把未知量放在另一个确定的三角形中求解。\n(2)确定用正弦定理还是余弦定理，如果都可以用，就选便于计算的定理.\n\n角度2 高度问题\n\n**例2** （2026·重庆联考）某中学研究性学习小组为测量如图所示的雕塑的高度，在和它底部 $O$ 位于同一水平高度的三点 $A,B,C$ 处测得雕塑顶端 $P$ 处仰角均为 $\\frac{\\pi}{4}$，且 $AB=BC=5\\text{ m},AC=6\\text{ m}$，则该雕塑的高度为 ________ m.\n\n![例2高度问题几何示意图](figure:fig2)\n\n【感悟进阶】 （1）在处理有关高度问题时，理解仰角、俯角（在铅垂面上所成的角）、方向（位）角（在水平面上所成的角）是关键.\n(2)注意山或塔垂直于地面或海平面，把空间问题转化为平面问题.\n\n角度3 角度问题\n\n**例3** 如图，一艘海轮从 $A$ 处出发，沿北偏东 $75^\\circ$ 的方向航行 $(2\\sqrt{3}-2)\\text{ n mile}$ 到达海岛 $B$，然后从 $B$ 处出发，沿北偏东 $15^\\circ$ 的方向航行 $4\\text{ n mile}$ 到达海岛 $C$.\n\n![例3角度问题示意图](figure:fig3)\n\n(1)求点 $A$ 到海岛 $C$ 的直线距离 $AC$ 的长；\n(2)如果下次航行直接从 $A$ 出发到达 $C$，求 $\\angle CAB$ 的大小.\n\n【感悟进阶】 （1）测量角度时，首先应明确方位角及方向角的含义.\n（2）求角的大小时，先在三角形中求出其正弦值或余弦值.\n（3）在解应用题时，要根据题意正确画出示意图，通过这一步可将实际问题转化为数学问题.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        300,
+        155,
+        460,
+        270
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/112-fig1.webp",
+      "kind": "source-detail",
+      "width": 311,
+      "height": 292,
+      "sourceDetail": "book/typeset/main/figures/112-fig1.webp",
+      "cropPixels": [
+        514,
+        376,
+        825,
+        668
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        295,
+        665,
+        420,
+        750
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/112-fig2.webp",
+      "kind": "source-detail",
+      "width": 245,
+      "height": 278,
+      "sourceDetail": "book/typeset/main/figures/112-fig2.webp",
+      "cropPixels": [
+        507,
+        1628,
+        752,
+        1906
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        775,
+        145,
+        905,
+        260
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/112-fig3.webp",
+      "kind": "source-detail",
+      "width": 252,
+      "height": 293,
+      "sourceDetail": "book/typeset/main/figures/112-fig3.webp",
+      "cropPixels": [
+        1334,
+        351,
+        1586,
+        644
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/112.webp",
+    "sha256": "8efd561322be86d5deacadd89987b0129753480d7a56ee2081d73da2135efdca"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9701,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 11052
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

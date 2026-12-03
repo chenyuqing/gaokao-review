@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 51,
+  "kind": "transcription",
+  "markdown": "微拓展 / 指、对、幂的大小比较\n\n指数与对数是高中重要的知识点，也是高考必考考点之一，其中指数、对数及幂的大小比较是近几年的高考热点和难点，主要考查指数、对数的互化、运算性质，以及指数函数、对数函数和幂函数的性质，一般以选择题或填空题的形式出现.\n\n**类型一 特殊值法比较大小**\n\n**例1** （2025·全国一卷）已知 \\(2+\\log_2 x=3+\\log_3 y=5+\\log_5 z\\)，则 \\(x,y,z\\) 的大小关系不可能为（　　）\n\nA. \\(x>y>z\\)　　B. \\(x>z>y\\)\n\nC. \\(y>x>z\\)　　D. \\(y>z>x\\)\n\n【技法点拨】 当要比较大小的几个量不是具体数值，而是具有某种等量关系的几个字母时，可以将其中的字母取一组符合等量关系的特殊的简单数值，通过这组特殊数值来确定它们的大小关系.\n\n**训练** 已知 \\(a>b>1,0<c<\\frac{1}{2}\\)，则下列结论正确的是（　　）\n\nA. \\(a^c<b^c\\)　　B. \\(ab^c<ba^c\\)\n\nC. \\(a\\log_b c<b\\log_a c\\)　　D. \\(\\log_a c<\\log_b c\\)\n\n**类型二 中间值法比较大小**\n\n**例2** 设 \\(a=2^{1.2},b=\\lg 3,c=\\ln\\frac{1}{3}\\)，则 \\(a,b,c\\) 的大小关系为（　　）\n\nA. \\(a>b>c\\)　　B. \\(a>c>b\\)\n\nC. \\(b>a>c\\)　　D. \\(c>a>b\\)\n\n【技法点拨】 因为幂函数、指数函数、对数函数的特殊性，往往可以借助于临界值 \\(0\\) 与 \\(1\\)（或者 \\(-1\\)）比较大小.\n\n**训练** 已知 \\(a=2^{-1.1},b=\\log_{\\frac{1}{2}}\\frac{1}{3},c=\\log_2 3\\)，则三者的大小关系为________.（用“\\(<\\)”连接）\n\n**类型三 函数单调性比较大小**\n\n**例3** 已知 \\(a=0.3^{\\frac{1}{2}},b=2^{0.2},c=0.3^{0.2}\\)，则 \\(a,b,c\\) 的大小关系为（　　）\n\nA. \\(a>c>b\\)　　B. \\(c>a>b\\)\n\nC. \\(b>c>a\\)　　D. \\(a>b>c\\)\n\n【技法点拨】 （1）底数相同，指数不同时，如 \\(a^{x_1}\\) 和 \\(a^{x_2}\\)，利用指数函数 \\(y=a^x\\) 的单调性比较大小；\n\n（2）指数相同，底数不同时，如 \\(x_1^a\\) 和 \\(x_2^a\\)，利用幂函数 \\(y=x^a\\) 的单调性比较大小；\n\n（3）底数相同，真数不同时，如 \\(\\log_a x_1\\) 和 \\(\\log_a x_2\\)，利用对数函数 \\(y=\\log_a x\\) 的单调性比较大小.\n\n**训练** 1.已知 \\(a=\\log_2 3,b=\\log_3 6,c=\\log_8 9\\)，则 \\(a,b,c\\) 的大小关系为（　　）\n\nA. \\(a<b<c\\)　　B. \\(a<c<b\\)\n\nC. \\(c<b<a\\)　　D. \\(b<c<a\\)\n\n2.设 \\(a=\\left(\\frac{3}{2}\\right)^{-\\frac{1}{3}},b=\\left(\\frac{3}{4}\\right)^{\\frac{1}{3}},c=\\left(\\frac{2}{3}\\right)^{\\frac{2}{3}}\\)，则 \\(a,b,c\\) 的大小关系为________.（用“\\(<\\)”连接）\n\n**类型四 构造法比较大小**\n\n**例4** 设 \\(x,y,z\\) 为正实数，且 \\(\\log_2 x=\\log_3 y=\\log_5 z>1\\)，则 \\(\\frac{x}{2},\\frac{y}{3},\\frac{z}{5}\\) 的大小关系是（　　）\n\nA. \\(\\frac{z}{5}<\\frac{y}{3}<\\frac{x}{2}\\)　　B. \\(\\frac{x}{2}<\\frac{y}{3}<\\frac{z}{5}\\)\n\nC. \\(\\frac{y}{3}<\\frac{x}{2}<\\frac{z}{5}\\)　　D. \\(\\frac{x}{2}=\\frac{y}{3}=\\frac{z}{5}\\)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/051.webp",
+    "sha256": "5fed00dbf7c2308eeee2162c8857cc5572ed3e886fad6db90e3aa0892677f224"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "prompt_tokens": 1345,
+      "completion_tokens": 7534,
+      "total_tokens": 8879,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6259,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0,
+        "audio_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

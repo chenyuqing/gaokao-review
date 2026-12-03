@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 5,
+  "kind": "transcription",
+  "markdown": "### 方法归纳\n\n对于半奇函数或部分奇偶性函数，要认真观察函数解析式，分析哪部分是奇函数，哪部分是偶函数，哪部分是常数，进而构建函数，确定求值思路。另外，还要注意函数的定义域是否关于原点对称。\n\n### 尝试 练习\n\n1.（2026·保定模拟）已知函数 $f(x)=\\dfrac{4^x+3\\times 2^x-1}{2^x}$，$f(a)=4$，则 $f(-a)=$ （ ）\n\nA. $2$\n\nB. $1$\n\nC. $-1$\n\nD. $3$\n\n2.（2026·信阳模拟）已知函数 $f(x)=\\log_2(\\sqrt{x^2+1}+x)+x^3+3$，则不等式 $f(3x+8)+f(2-x)\\ge 6$ 的解集为 （ ）\n\nA. $(-\\infty,-5]$\n\nB. $\\left(-\\infty,-\\dfrac{3}{2}\\right]$\n\nC. $[-5,+\\infty)$\n\nD. $\\left[-\\dfrac{3}{2},+\\infty\\right)$\n\n## 拓展 4 类周期函数\n\n从周期函数 $f(x+T)=f(x)$ 进行延伸拓展，若函数 $g(x)$ 满足 $g(x+T)=ag(bx)+c$ $(a,b>0,c\\in\\mathbf R)$，我们可称函数 $g(x)$ 为类周期函数。其中 $a=b=1,c=0$ 的情形就是周期函数。\n\n### 典例 剖析\n\n【典例】定义在 $(-\\infty,4]$ 上的函数 $f(x)$ 满足：\n$$f(x)=\\begin{cases}2\\lvert\\log_2 x-1\\rvert, & x\\in(1,4],\\\\ \\dfrac{1}{2}f(x+3), & x\\in(-\\infty,1],\\end{cases}$$\n若函数 $g(x)=f(x)-a(4-x)$ 恰有 $3$ 个零点，则实数 $a$ 的取值范围是________.\n\n### 方法归纳\n\n**对于类周期函数问题的处理策略**\n\n第一步：利用函数 $g(x)$ 的类周期性，找到函数 $g(x)$ 各段值域之间的关系，如涉及精细分析则需要将函数 $g(x)$ 各段的解析式求出来，如有必要，画出函数 $g(x)$ 各段的图象。\n\n第二步：对函数 $g(x)$ 各段开展分类讨论，或根据函数 $g(x)$ 各段的图象来解决问题。\n\n### 尝试 练习\n\n1.（2026·衡水模拟）已知函数 $f(x)=\\begin{cases}a\\ln x, & 0<x\\le 1,\\\\ 3f(x-1), & x>1,\\end{cases}$ 若 $f\\left(\\dfrac{1}{2}\\right)=-\\ln 2$，则 $f\\left(\\dfrac{10}{3}\\right)=$ （ ）\n\nA. $-9\\ln 3$\n\nB. $9\\ln 3$\n\nC. $-27\\ln 3$\n\nD. $27\\ln 3$\n\n2. 已知定义在 $\\mathbf R$ 上的函数 $f(x)$ 满足 $f(x+1)=2f(x)$，当 $x\\in(0,1]$ 时，$f(x)=-\\dfrac{1}{4}\\sin \\pi x$。若对任意 $x\\in(-\\infty,m]$，都有 $f(x)\\ge -\\dfrac{\\sqrt{3}}{2}$，则 $m$ 的取值范围是________.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/005.webp",
+    "sha256": "a5bfe74f7cd471c20aa6718d6816d7b825f88c7fdb453c86bc6f903446215cca"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 17908,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 19259
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

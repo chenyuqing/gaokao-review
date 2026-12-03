@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 125,
+  "kind": "transcription",
+  "markdown": "### 细研真题\n\n真题源自人教B版必修第三册P113 T2. 已知向量 $\\boldsymbol{a}=(2,1)$，$\\boldsymbol{a}\\cdot\\boldsymbol{b}=10$，$\\lvert\\boldsymbol{a}+\\boldsymbol{b}\\rvert=5\\sqrt{2}$，求$\\lvert\\boldsymbol{b}\\rvert$。\n\n❖相似度 两题解题思路和方法几乎完全相同，只是已知条件的呈现方式和具体数值不同，属于同一类型题。\n\n❖变式点 真题可以从变换垂直条件或模长（比如换向量的系数或模长），也可变换设问（比如求夹角或参数）。\n\n[变式1] 已知向量 $\\boldsymbol{a},\\boldsymbol{b}$ 满足 $\\lvert\\boldsymbol{a}\\rvert=2\\lvert\\boldsymbol{b}\\rvert=2$，且 $\\lvert2\\boldsymbol{a}-\\boldsymbol{b}\\rvert=\\sqrt{15}$，则 $\\lvert\\boldsymbol{b}-\\boldsymbol{a}\\rvert=$（ ）\nA. $1$ B. $2$ C. $\\sqrt{3}$ D. $4$\n\n[变式2] 已知向量 $\\boldsymbol{a},\\boldsymbol{b}$ 满足 $\\lvert\\boldsymbol{a}\\rvert=2$，$\\lvert\\boldsymbol{a}-2\\boldsymbol{b}\\rvert=4$，且 $(\\boldsymbol{b}+2\\boldsymbol{a})\\cdot\\boldsymbol{b}=6$，则 $\\lvert\\boldsymbol{b}\\rvert=$______。\n\n【感悟进阶】 求平面向量的模的方法\n\n(1)公式法：利用 $\\lvert\\boldsymbol{a}\\rvert=\\sqrt{\\boldsymbol{a}\\cdot\\boldsymbol{a}}$ 及 $(\\boldsymbol{a}\\pm\\boldsymbol{b})^2=\\lvert\\boldsymbol{a}\\rvert^2\\pm2\\boldsymbol{a}\\cdot\\boldsymbol{b}+\\lvert\\boldsymbol{b}\\rvert^2$；\n\n(2)几何法：利用向量的几何意义。\n\n### 角度2 平面向量的垂直与夹角\n\n**例3** (1)(2026·无锡期末)已知向量 $\\boldsymbol{a},\\boldsymbol{b}$ 满足 $\\boldsymbol{a}=(1,-\\sqrt{3})$，$\\lvert2\\boldsymbol{a}-\\boldsymbol{b}\\rvert=4$，且 $(3\\boldsymbol{a}-\\boldsymbol{b})\\perp\\boldsymbol{a}$，则向量 $\\boldsymbol{a}$ 与 $\\boldsymbol{b}$ 的夹角是（ ）\nA. $\\frac{\\pi}{6}$ B. $\\frac{\\pi}{3}$ C. $\\frac{2\\pi}{3}$ D. $\\frac{5\\pi}{6}$\n\n(2)已知向量 $\\boldsymbol{a},\\boldsymbol{b},\\boldsymbol{c}$ 满足 $\\lvert\\boldsymbol{a}\\rvert=\\lvert\\boldsymbol{b}\\rvert=1$，$\\lvert\\boldsymbol{c}\\rvert=\\sqrt{2}$，且 $\\boldsymbol{a}+\\boldsymbol{b}+\\boldsymbol{c}=\\boldsymbol{0}$，则 $\\cos\\langle\\boldsymbol{a}-\\boldsymbol{c},\\boldsymbol{b}-\\boldsymbol{c}\\rangle=$（ ）\nA. $-\\frac{4}{5}$ B. $-\\frac{2}{5}$ C. $\\frac{2}{5}$ D. $\\frac{4}{5}$\n\n【感悟进阶】 (1)求平面向量的夹角的方法\n\n①定义法：$\\cos\\theta=\\frac{\\boldsymbol{a}\\cdot\\boldsymbol{b}}{\\lvert\\boldsymbol{a}\\rvert\\lvert\\boldsymbol{b}\\rvert}$；\n\n②坐标法.\n\n(2)两个向量垂直的充要条件\n\n$\\boldsymbol{a}\\perp\\boldsymbol{b}\\Leftrightarrow\\boldsymbol{a}\\cdot\\boldsymbol{b}=0\\Leftrightarrow\\lvert\\boldsymbol{a}-\\boldsymbol{b}\\rvert=\\lvert\\boldsymbol{a}+\\boldsymbol{b}\\rvert$（其中 $\\boldsymbol{a}\\ne\\boldsymbol{0},\\boldsymbol{b}\\ne\\boldsymbol{0}$）.\n\n### 训练\n\n1.(2026·吉林期中)已知向量 $\\boldsymbol{a}=(1,-1)$，$\\boldsymbol{b}=(-2,t)$. 若 $\\boldsymbol{a}\\perp(\\boldsymbol{a}-\\boldsymbol{b})$，则 $\\cos\\langle\\boldsymbol{a},\\boldsymbol{b}\\rangle=$（ ）\nA. $-\\frac{\\sqrt{5}}{5}$ B. $-\\frac{\\sqrt{2}}{2}$ C. $\\frac{2\\sqrt{5}}{5}$ D. $\\frac{\\sqrt{10}}{10}$\n\n2.(2026·长沙月考)若平面单位向量 $\\boldsymbol{a},\\boldsymbol{b},\\boldsymbol{c}$ 满足 $\\langle\\boldsymbol{a},\\boldsymbol{b}\\rangle=\\frac{\\pi}{6}$，$\\boldsymbol{b}\\cdot\\boldsymbol{c}=0$，$\\boldsymbol{a}\\cdot\\boldsymbol{c}<0$，则 $\\frac{\\lvert\\boldsymbol{b}+2\\boldsymbol{c}\\rvert}{\\lvert\\boldsymbol{a}+\\boldsymbol{c}\\rvert}=$（ ）\nA. $\\sqrt{5}$ B. $\\sqrt{3}$ C. $\\frac{\\sqrt{15}}{3}$ D. $\\frac{\\sqrt{5}}{3}$\n\n3.在菱形 $ABCD$ 中，$AB=2$，$\\angle ABC=60^\\circ$，点 $E$ 是线段 $BC$ 上的一点，已知 $\\overrightarrow{AE}\\cdot\\overrightarrow{AD}=-1$，则线段 $CE$ 的长为______.\n\n### 考点三 投影向量\n\n**例4** (2026·成都诊断性检测)已知两个非零向量 $\\boldsymbol{a},\\boldsymbol{b}$ 满足 $\\lvert\\boldsymbol{a}+\\boldsymbol{b}\\rvert=\\lvert\\boldsymbol{a}-\\boldsymbol{b}\\rvert$，则向量 $2\\boldsymbol{a}-\\boldsymbol{b}$ 在向量 $\\boldsymbol{a}$ 上的投影向量为（ ）\nA. $\\boldsymbol{b}$ B. $-\\boldsymbol{b}$ C. $2\\boldsymbol{a}$ D. $-2\\boldsymbol{a}$\n\n【感悟进阶】 投影向量的求法\n\n(1)用几何法作出恰当的垂线，直接得到投影向量.\n\n(2)利用公式，向量 $\\boldsymbol{a}$ 在向量 $\\boldsymbol{b}$ 上的投影向量为 $\\lvert\\boldsymbol{a}\\rvert\\cdot\\cos\\langle\\boldsymbol{a},\\boldsymbol{b}\\rangle\\cdot\\frac{\\boldsymbol{b}}{\\lvert\\boldsymbol{b}\\rvert}$.\n\n### 训练\n\n1.(2025·广东六校联考)在菱形 $ABCD$ 中，若 $\\lvert\\overrightarrow{AB}-\\overrightarrow{AD}\\rvert=\\lvert\\overrightarrow{AB}\\rvert$，且 $\\overrightarrow{AD}$ 在 $\\overrightarrow{AB}$ 上的投影向量为 $\\lambda\\overrightarrow{AB}$，则 $\\lambda=$（ ）\nA. $-\\frac{1}{2}$ B. $\\frac{1}{2}$ C. $-\\frac{\\sqrt{2}}{2}$ D. $\\frac{\\sqrt{2}}{2}$\n\n2.(2026·耒阳模拟)若非零向量 $\\boldsymbol{a},\\boldsymbol{b}$ 满足 $\\lvert\\boldsymbol{a}\\rvert=2\\lvert\\boldsymbol{b}\\rvert$，且向量 $\\boldsymbol{b}$ 在向量 $\\boldsymbol{a}$ 上的投影向量是 $-\\frac{\\sqrt{3}}{4}\\boldsymbol{a}$，则向量 $\\boldsymbol{a}$ 与 $\\boldsymbol{b}$ 的夹角为______.\n\n**温馨提示** 巩固提升 $\\to$ 请做：第五章 第3讲",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/125.webp",
+    "sha256": "f16f34505f7c495099d317299784f35c4efc58d8a05aa7aa3455af7f357bd05a"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9460,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7656
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 10811
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 89,
+  "kind": "transcription",
+  "markdown": "周测十七\n\n（满分：100分 时间：80分钟）\n\n一、单项选择题（本题共6小题，每小题5分，共30分。在每小题给出的四个选项中，只有一项是符合题目要求的。）\n\n1. （2026·北京模拟）已知抛物线 $C:y^2=2px(p>0)$ 的焦点为 $F$，点 $M(\\frac{3}{2},y_0)$ 在 $C$ 上，$\\lvert MF\\rvert=2$，则 $\\lvert y_0\\rvert=$ （ ）\nA. $1$  B. $\\sqrt{2}$  C. $\\sqrt{3}$  D. $2$\n\n2. 若点 $M(x,y)$ 满足 $\\sqrt{x^2+y^2}=\\frac{\\lvert 3x+4y-1\\rvert}{5}$，则动点 $M$ 的轨迹是 （ ）\nA. 直线  B. 圆  C. 椭圆  D. 抛物线\n\n3. 已知点 $P$ 为双曲线 $\\frac{x^2}{3}-y^2=1$ 上一点，$A(4,0)$，则 $\\lvert PA\\rvert$ 的最小值为 （ ）\nA. $3$  B. $4-\\sqrt{3}$  C. $\\frac{\\sqrt{39}}{3}$  D. $\\sqrt{3}$\n\n4. （2026·绍兴模拟）已知直线 $l$ 与抛物线 $C:y^2=2px(p>0)$ 交于 $A,B$ 两点，$O$ 为坐标原点，且 $OA\\perp OB$，过点 $O$ 作 $l$ 的垂线，垂足为 $E(2,1)$，则 $p=$ （ ）\nA. $\\frac{5}{2}$  B. $\\frac{3}{2}$  C. $\\frac{5}{4}$  D. $\\frac{3}{4}$\n\n5. （2026·岳阳质量监测）已知椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ $(a>b>0)$，$F_1(-1,0),F_2(1,0)$ 分别为椭圆的左、右焦点，离心率为 $\\frac{1}{2}$，$P$ 为直线 $x=a^2$ 上的一点，当 $\\triangle PF_1F_2$ 的外接圆周长取最小值时，该圆的半径为 （ ）\nA. $1$  B. $2$  C. $4$  D. $8$\n\n6. 过抛物线 $y^2=4x$ 的焦点 $F$ 的直线交抛物线于 $A,B$ 两点，交其准线于点 $C$，且 $A,C$ 位于 $x$ 轴同侧，若 $\\lvert AC\\rvert=2\\lvert AF\\rvert$，则 $\\lvert BF\\rvert=$ （ ）\nA. $2$  B. $3$  C. $4$  D. $5$\n\n二、多项选择题（本题共2小题，每小题6分，共12分。在每小题给出的选项中，有多项符合题目要求。全部选对的得6分，部分选对的得部分分，有选错的得0分。）\n\n7. 已知直线 $l:x=my+2m+1$，抛物线 $C:x^2=4y$，则下列结论正确的是 （ ）\nA. 直线 $l$ 过定点 $(-2,1)$\nB. 当 $m=-1$ 时，直线 $l$ 与抛物线 $C$ 相切\nC. 当 $-1<m<\\frac{1}{2}$ 时，直线 $l$ 与抛物线 $C$ 有两个公共点\nD. 当直线 $l$ 与抛物线 $C$ 无公共点时，$m<-1$ 或 $m>\\frac{1}{2}$\n\n8. （2026·济宁模拟）若双曲线 $C:x^2-\\frac{y^2}{8}=1$ 的左、右焦点分别为 $F_1,F_2$，过 $C$ 的右支上一点 $P$ 作圆 $(x-3)^2+y^2=1$ 的切线，切点为 $A,B$，则下列结论正确的是 （ ）\nA. 若 $\\overrightarrow{PF_1}\\cdot\\overrightarrow{PF_2}=0$，则 $\\triangle PF_1F_2$ 的面积为 $9$\nB. 若 $Q$ 为圆 $(x-3)^2+y^2=1$ 上的一动点，则 $\\lvert PF_2\\rvert+\\lvert PQ\\rvert$ 的最小值为 $3$\nC. 四边形 $PAF_2B$ 面积的最小值为 $\\sqrt{3}$\nD. $\\lvert\\overrightarrow{PA}\\rvert\\cdot\\lvert\\overrightarrow{PB}\\rvert$ 的最小值为 $2\\sqrt{2}-3$\n\n三、填空题（本题共3小题，每小题5分，共15分。请把正确答案填在题中横线上。）\n\n9. （2026·厦门模拟）已知抛物线 $C:2x^2+my=0$ 恰好经过圆 $M:x^2+y^2-2x+4y+4=0$ 的圆心，则 $C$ 的准线方程为 ______.\n\n10. 已知椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$，过椭圆 $C$ 的焦点 $F(-\\sqrt{2},0)$ 的直线与椭圆 $C$ 交于 $A,B$ 两点，当线段 $AB$ 取得的最小值为 $2$ 时，椭圆 $C$ 的离心率是 ______.\n\n11. （2026·南阳月考）已知抛物线 $E:y=\\frac{x^2}{4}$，直线 $l_1:y=-2$，$l_2:3x-4y-6=0$，$M$ 为 $E$ 上的动点，则点 $M$ 到 $l_1$ 与 $l_2$ 的距离之和的最小值为 ______.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/089.webp",
+    "sha256": "90cf362910fab8b906d30a7c87b2027a06250386d5ef8608382e7871b31d741a"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 11862,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 13213
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

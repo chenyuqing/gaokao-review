@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 34,
+  "kind": "transcription",
+  "markdown": "3.(15分)(2026·南昌模拟节选)已知 $f(x)=xa^x-e^x+1(a>1)$.\n\n(1)当 $a=e$ 时，求函数 $f(x)$ 的单调区间；(7分)\n(2)当 $a\\geqslant e$ 时，求证：$f(x)\\geqslant0$.(8分)\n\n4.(17分)(2026·赣州模拟)已知函数 $f(x)=e^x-mx$(其中 $e$ 为自然对数的底数)有两个零点 $x_1,x_2$.\n(1)求 $m$ 的取值范围；(5分)\n(2)①证明：对一切的 $a,b\\in(0,+\\infty)$ 且 $a\\neq b$，都有 $\\frac{a-b}{\\ln a-\\ln b}<\\frac{a+b}{2}$；(6分)\n②证明：$x_1^2+x_2^2+x_1x_2>3$.(6分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/034.webp",
+    "sha256": "b7b2b370dcc9bd2bf35ff3aa68ccd092962c143033768de0610c7524ee5765d1"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 2773,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 4124
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

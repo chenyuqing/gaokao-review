@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "book-vectors-03",
+  "markdown": "## 第3讲 平面向量的数量积及应用（PDF第118—120页）\n\n### 主干知识1(2) [1]\n结论：$\\theta\\in[0,\\pi]$。\n推导：两个非零向量的夹角按定义取从同向的$0$到反向的$\\pi$之间的角，包含端点$0$与$\\pi$。\n\n### 主干知识2 [2][3]\n结论：$[2]=\\lvert\\boldsymbol{a}\\rvert\\lvert\\boldsymbol{b}\\rvert\\cos\\theta$，$ [3]=\\lvert\\boldsymbol{a}\\rvert\\lvert\\boldsymbol{b}\\rvert\\cos\\theta$。\n推导：数量积的定义为两向量模长与夹角余弦的乘积，即$\\boldsymbol{a}\\cdot\\boldsymbol{b}=\\lvert\\boldsymbol{a}\\rvert\\lvert\\boldsymbol{b}\\rvert\\cos\\theta$。\n\n### 主干知识3 [4][5]\n结论：$[4]=\\overrightarrow{OM_1}$，$[5]=(\\lvert\\boldsymbol{a}\\rvert\\cos\\theta)\\boldsymbol{e}=\\frac{\\boldsymbol{a}\\cdot\\boldsymbol{b}}{\\lvert\\boldsymbol{b}\\rvert}\\boldsymbol{e}$。\n推导：$M_1$是$M$在直线$ON$上的垂足，所以$\\overrightarrow{OM_1}$就是$\\boldsymbol{a}$在$\\boldsymbol{b}$上的投影向量；投影的有向长度为$\\lvert\\boldsymbol{a}\\rvert\\cos\\theta$，故投影向量为该长度乘以$\\boldsymbol{b}$方向上的单位向量$\\boldsymbol{e}$。\n\n### 主干知识4(3) [6]\n结论：$[6]=\\boldsymbol{a}\\cdot\\boldsymbol{c}+\\boldsymbol{b}\\cdot\\boldsymbol{c}$。\n推导：数量积满足分配律，$(\\boldsymbol{a}+\\boldsymbol{b})\\cdot\\boldsymbol{c}=\\boldsymbol{a}\\cdot\\boldsymbol{c}+\\boldsymbol{b}\\cdot\\boldsymbol{c}$。\n\n## PDF第119页\n\n### 主干知识5 [7][8]\n结论：$[7]=\\sqrt{x_1^2+y_1^2}$，$[8]=\\frac{\\boldsymbol{a}\\cdot\\boldsymbol{b}}{\\lvert\\boldsymbol{a}\\rvert\\lvert\\boldsymbol{b}\\rvert}$。\n推导：$\\boldsymbol{a}\\cdot\\boldsymbol{a}=x_1^2+y_1^2$，所以$|\\boldsymbol{a}|=\\sqrt{\\boldsymbol{a}\\cdot\\boldsymbol{a}}=\\sqrt{x_1^2+y_1^2}$；由数量积定义得$\\cos\\theta=\\frac{\\boldsymbol{a}\\cdot\\boldsymbol{b}}{\\lvert\\boldsymbol{a}\\rvert\\lvert\\boldsymbol{b}\\rvert}$。\n\n### 练·基本技能 1\n结论：D，$\\lambda=2$。\n推导：$\\boldsymbol{a}\\cdot\\boldsymbol{b}=1\\cdot\\lambda+2\\cdot(-1)=\\lambda-2$。由$\\boldsymbol{a}\\perp\\boldsymbol{b}$，得$\\lambda-2=0$，所以$\\lambda=2$。\n\n### 题型一 例1(1)\n结论：C，$-72$。\n推导：$\\boldsymbol{a}\\cdot\\boldsymbol{b}=6\\times4\\times\\cos60^\\circ=12$。\n$$(\\boldsymbol{a}+2\\boldsymbol{b})\\cdot(\\boldsymbol{a}-3\\boldsymbol{b})=\\boldsymbol{a}^2-\\boldsymbol{a}\\cdot\\boldsymbol{b}-6\\boldsymbol{b}^2=36-12-6\\times16=-72.$$ \n\n### 题型一 例1(2)\n结论：$\\overrightarrow{MN}\\cdot\\overrightarrow{CB}=\\frac52$。\n推导：取$D(0,0)$，$B(-r,0)$，$C(r,0)$，其中$r>0$。因为$N$在中线$AD$上，设$N(0,t)$；设$M(u,v)$。\n由$MB=3$，$MC=2$得\n$$(u+r)^2+v^2=9,\\qquad (u-r)^2+v^2=4.$$ \n两式相减得$4ru=5$。又$\\overrightarrow{MN}=(-u,t-v)$，$\\overrightarrow{CB}=(-2r,0)$，所以\n$$\\overrightarrow{MN}\\cdot\\overrightarrow{CB}=(-u)(-2r)+(t-v)\\cdot0=2ru=\\frac52.$$ \n\n### 题型一 2\n结论：A，$1$。\n推导：设$x=|\\boldsymbol{b}|\\ge0$。由$|\\boldsymbol{a}+\\boldsymbol{b}|^2=\\boldsymbol{a}^2+2\\boldsymbol{a}\\cdot\\boldsymbol{b}+\\boldsymbol{b}^2$，得\n$$3=1+2\\cdot1\\cdot x\\cdot\\cos60^\\circ+x^2=1+x+x^2.$$ \n所以$x^2+x-2=0$，解得$x=1$或$x=-2$。因$x\\ge0$，故$|\\boldsymbol{b}|=1$。\n\n### 题型一 3（多选）\n结论：C、D。\n推导：\nA项，若$|\\boldsymbol{b}|=2$，则$n^2+2=4$，所以$n=\\pm\\sqrt2$，不一定是$\\sqrt2$，错误。\nB项，当$n=0$时，$\\boldsymbol{b}=(0,\\sqrt2)$，不是$\\boldsymbol{a}=(2,0)$的实数倍，故不平行，错误。\nC项，与$\\boldsymbol{a}=(2,0)$垂直的单位向量为$(0,1)$和$(0,-1)$，共两个，正确。\nD项，当$n=-2$时，$\\boldsymbol{b}=(-2,\\sqrt2)$，$\\boldsymbol{b}$在$\\boldsymbol{a}$上的投影向量为\n$$\\frac{\\boldsymbol{b}\\cdot\\boldsymbol{a}}{\\lvert\\boldsymbol{a}\\rvert^2}\\boldsymbol{a}=\\frac{-4}{4}\\boldsymbol{a}=-\\boldsymbol{a}.$$ \n正确。\n\n### 题型一 4\n结论：$12$。\n推导：取$A(0,0)$，$B(4,0)$，$C(4,4)$，$D(0,4)$。$E$为$DC$中点，故$E(2,4)$；又$BF=\\frac13FC$，所以$BF:FC=1:3$，而$BC=4$，故$BF=1$，$F(4,1)$。\n于是$\\overrightarrow{AE}=(2,4)$，$\\overrightarrow{AF}=(4,1)$，所以\n$$\\overrightarrow{AE}\\cdot\\overrightarrow{AF}=2\\times4+4\\times1=12.$$ \n\n### 题型一 5\n结论：$\\lambda\\in\\left(-\\frac53,0\\right)\\cup(0,+\\infty)$。\n推导：$\\boldsymbol{a}+\\lambda\\boldsymbol{b}=(1+\\lambda,2+\\lambda)$，且\n$$\\boldsymbol{a}\\cdot(\\boldsymbol{a}+\\lambda\\boldsymbol{b})=1(1+\\lambda)+2(2+\\lambda)=5+3\\lambda.$$ \n锐角要求数量积大于$0$，故$5+3\\lambda>0$，即$\\lambda>-\\frac53$。\n还需排除夹角为$0$的情形。若$\\boldsymbol{a}$与$\\boldsymbol{a}+\\lambda\\boldsymbol{b}$共线，则\n$$1(2+\\lambda)-2(1+\\lambda)=-\\lambda=0,$$ \n即$\\lambda=0$，此时两向量同向，夹角为$0$，不是锐角，应排除。\n故$\\lambda\\in\\left(-\\frac53,0\\right)\\cup(0,+\\infty)$。\n\n### 题型一 对点训练 1\n结论：C，$17$。\n推导：$\\boldsymbol{a}+\\boldsymbol{b}=(-2,3)+(1,2)=(-1,5)$，所以\n$$\\boldsymbol{a}\\cdot(\\boldsymbol{a}+\\boldsymbol{b})=(-2)\\times(-1)+3\\times5=2+15=17.$$ \n\n### 题型一 对点训练 2\n结论：$2\\sqrt2$。\n推导：正八边形边长为$1$，相邻两边方向向量的夹角是外角\n$$\\frac{2\\pi}{8}=\\frac\\pi4,$$ \n不是内角$\\frac{3\\pi}{4}$。因此每一组相邻边向量的数量积均为\n$$1\\times1\\times\\cos\\frac\\pi4=\\frac{\\sqrt2}{2}.$$ \n共有四项，故原式为\n$$4\\times\\frac{\\sqrt2}{2}=2\\sqrt2.$$ \n\n## PDF第120页\n\n### 题型二 考向1 例2(1)\n结论：C，$\\sqrt6$。\n推导：\n$$(\\boldsymbol{a}-\\boldsymbol{b})\\cdot(\\boldsymbol{a}+2\\boldsymbol{b})=\\boldsymbol{a}^2+\\boldsymbol{a}\\cdot\\boldsymbol{b}-2\\boldsymbol{b}^2=1+\\boldsymbol{a}\\cdot\\boldsymbol{b}-2\\times3=\\boldsymbol{a}\\cdot\\boldsymbol{b}-5.$$ \n由题设得$\\boldsymbol{a}\\cdot\\boldsymbol{b}-5=-6$，所以$\\boldsymbol{a}\\cdot\\boldsymbol{b}=-1$。\n于是\n$$|\\boldsymbol{a}-\\boldsymbol{b}|^2=1+3-2(-1)=6,$$ \n故$|\\boldsymbol{a}-\\boldsymbol{b}|=\\sqrt6$。\n\n### 题型二 考向1 例2(2)\n结论：$AD=\\frac{6\\sqrt7}{5}$。\n推导：$AB=3AC=6$，所以$AB=6$，$AC=2$。设$\\boldsymbol{u}=\\overrightarrow{AB}$，$\\boldsymbol{v}=\\overrightarrow{AC}$，则\n$$\\boldsymbol{u}\\cdot\\boldsymbol{v}=6\\times2\\times\\cos60^\\circ=6.$$ \n由$3CD=2DB$得$BD:DC=3:2$，所以\n$$\\overrightarrow{AD}=\\frac25\\boldsymbol{u}+\\frac35\\boldsymbol{v}.$$ \n因此\n$$AD^2=\\left|\\frac25\\boldsymbol{u}+\\frac35\\boldsymbol{v}\\right|^2=\\frac1{25}(4\\times36+12\\times6+9\\times4)=\\frac{252}{25}.$$ \n故$AD=\\frac{6\\sqrt7}{5}$。\n\n### 题型二 考向2 例3(1)\n结论：D，$-\\frac{\\sqrt2}{2}$。\n推导：由$\\boldsymbol{a}\\perp\\boldsymbol{b}$得\n$$1\\times2+m\\times(-1)=0,$$ \n所以$m=2$，$\\boldsymbol{a}=(1,2)$。\n此时$\\boldsymbol{a}-\\boldsymbol{b}=(-1,3)$，于是\n$$(\\boldsymbol{a}-\\boldsymbol{b})\\cdot\\boldsymbol{b}=(-1)\\times2+3\\times(-1)=-5,$$ \n$|\\boldsymbol{a}-\\boldsymbol{b}|=\\sqrt{10}$，$|\\boldsymbol{b}|=\\sqrt5$。所以\n$$\\cos\\langle\\boldsymbol{a}-\\boldsymbol{b},\\boldsymbol{b}\\rangle=\\frac{-5}{\\sqrt{10}\\sqrt5}=-\\frac{\\sqrt2}{2}.$$ \n\n### 题型二 考向2 例3(2)\n结论：$\\frac\\pi2$，即$90^\\circ$。\n推导：取正方形$A(0,0)$，$B(1,0)$，$C(1,1)$，$D(0,1)$。$M$为$AB$中点，故$M\\left(\\frac12,0\\right)$；$AE=3EC$，故$E\\left(\\frac34,\\frac34\\right)$。\n$$\\overrightarrow{EM}=\\left(-\\frac14,-\\frac34\\right),\\qquad \\overrightarrow{ED}=\\left(-\\frac34,\\frac14\\right).$$ \n$$\\overrightarrow{EM}\\cdot\\overrightarrow{ED}=\\frac3{16}-\\frac3{16}=0,$$ \n所以$EM\\perp ED$，故$\\angle MED=\\frac\\pi2$。\n\n### 题型二 考向2 对点训练\n结论：A，$\\sqrt2$。\n推导：$\\boldsymbol{a}-\\boldsymbol{b}=(x-(x-1),1-2x)=(1,1-2x)$。\n由$\\boldsymbol{a}\\perp(\\boldsymbol{a}-\\boldsymbol{b})$得\n$$x\\times1+1\\times(1-2x)=0,$$ \n即$1-x=0$，所以$x=1$。此时$\\boldsymbol{a}=(1,1)$，故$|\\boldsymbol{a}|=\\sqrt2$。\n\n### 题型三 例4(1)\n结论：A，$(0,3)$。\n推导：$\\boldsymbol{a}+\\boldsymbol{b}=(\\sqrt3,3)$。$\\boldsymbol{a}+\\boldsymbol{b}$在$\\boldsymbol{b}$上的投影向量为\n$$\\frac{(\\boldsymbol{a}+\\boldsymbol{b})\\cdot\\boldsymbol{b}}{\\lvert\\boldsymbol{b}\\rvert^2}\\boldsymbol{b}=\\frac{3\\times2}{2^2}(0,2)=\\frac32(0,2)=(0,3).$$ \n\n### 题型三 例4(2)\n结论：$\\frac{3\\sqrt2}{2}$。\n推导：$\\overrightarrow{AB}=(2,1)$，$\\overrightarrow{CD}=(5,5)$。$\\overrightarrow{AB}$在$\\overrightarrow{CD}$上的投影向量为\n$$\\frac{\\overrightarrow{AB}\\cdot\\overrightarrow{CD}}{\\lvert\\overrightarrow{CD}\\rvert^2}\\overrightarrow{CD}=\\frac{2\\times5+1\\times5}{5^2+5^2}(5,5)=\\frac{15}{50}(5,5)=\\left(\\frac32,\\frac32\\right).$$ \n其模长为\n$$\\sqrt{\\left(\\frac32\\right)^2+\\left(\\frac32\\right)^2}=\\frac{3\\sqrt2}{2}.$$ \n\n### 题型三 对点训练\n结论：D，$\\frac{5\\pi}{6}$。\n推导：$\\boldsymbol{a}$在$\\boldsymbol{b}$上的投影向量为\n$$\\frac{\\boldsymbol{a}\\cdot\\boldsymbol{b}}{\\lvert\\boldsymbol{b}\\rvert^2}\\boldsymbol{b}=-\\frac16\\boldsymbol{b},$$ \n所以$\\frac{\\boldsymbol{a}\\cdot\\boldsymbol{b}}{\\lvert\\boldsymbol{b}\\rvert^2}=-\\frac16$。\n又$|\\boldsymbol{b}|=3\\sqrt3$，故$|\\boldsymbol{b}|^2=27$，从而\n$$\\boldsymbol{a}\\cdot\\boldsymbol{b}=-\\frac{27}{6}=-\\frac92.$$ \n设夹角为$\\theta$，则\n$$\\cos\\theta=\\frac{-\\frac92}{1\\cdot3\\sqrt3}=-\\frac{\\sqrt3}{2}.$$ \n因为$\\theta\\in[0,\\pi]$，故$\\theta=\\frac{5\\pi}{6}$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "118:主干知识1(2)[1]",
+    "118:主干知识2[2]",
+    "118:主干知识2[3]",
+    "118:主干知识3[4]",
+    "118:主干知识3[5]",
+    "118:主干知识4(3)[6]",
+    "119:主干知识5[7]",
+    "119:主干知识5[8]",
+    "119:练·基本技能1",
+    "119:题型一例1(1)",
+    "119:题型一例1(2)",
+    "119:题型一2",
+    "119:题型一3",
+    "119:题型一4",
+    "119:题型一5",
+    "119:题型一对点训练1",
+    "120:题型一对点训练2",
+    "120:题型二考向1例2(1)",
+    "120:题型二考向1例2(2)",
+    "120:题型二考向2例3(1)",
+    "120:题型二考向2例3(2)",
+    "120:题型二考向2对点训练",
+    "120:题型三例4(1)",
+    "120:题型三例4(2)",
+    "120:题型三对点训练"
+  ],
+  "checks": [
+    "[1]：向量夹角按定义取$[0,\\pi]$，端点包含同向与反向。",
+    "[2]：数量积定义核对为$|\\boldsymbol{a}||\\boldsymbol{b}|\\cos\\theta$。",
+    "[3]：公式核对为$\\boldsymbol{a}\\cdot\\boldsymbol{b}=|\\boldsymbol{a}||\\boldsymbol{b}|\\cos\\theta$。",
+    "[4]：垂足$M_1$对应的向量$\\overrightarrow{OM_1}$就是投影向量。",
+    "[5]：有向投影长度为$|\\boldsymbol{a}|\\cos\\theta$，故投影向量为$(|\\boldsymbol{a}|\\cos\\theta)\\boldsymbol{e}$。",
+    "[6]：分配律展开核对为$\\boldsymbol{a}\\cdot\\boldsymbol{c}+\\boldsymbol{b}\\cdot\\boldsymbol{c}$。",
+    "[7]：$\\boldsymbol{a}\\cdot\\boldsymbol{a}=x_1^2+y_1^2$，所以模为$\\sqrt{x_1^2+y_1^2}$。",
+    "[8]：由数量积定义得$\\cos\\theta=\\frac{\\boldsymbol{a}\\cdot\\boldsymbol{b}}{|\\boldsymbol{a}||\\boldsymbol{b}|}$。",
+    "练·基本技能1：代回$(1,2)\\cdot(2,-1)=2-2=0$，$\\lambda=2$，选D。",
+    "例1(1)：$\\boldsymbol{a}\\cdot\\boldsymbol{b}=12$，展开得$36-12-96=-72$，选C。",
+    "例1(2)：距离平方相减得$4ru=9-4=5$，点积为$2ru=\\frac52$。",
+    "题型一2：$x^2+x-2=0$且$x\\ge0$，得$x=1$，选A。",
+    "题型一3：A中$n=\\pm\\sqrt2$，B中不平行，C、D正确，选CD。",
+    "题型一4：$\\overrightarrow{AE}=(2,4)$，$\\overrightarrow{AF}=(4,1)$，点积为$12$。",
+    "题型一5：$5+3\\lambda>0$给出$\\lambda>-\\frac53$，再排除夹角为$0$的$\\lambda=0$。",
+    "题型一对点训练1：$\\boldsymbol{a}+\\boldsymbol{b}=(-1,5)$，点积为$17$，选C。",
+    "题型一对点训练2：四个点积均为$\\cos\\frac\\pi4=\\frac{\\sqrt2}{2}$，和为$2\\sqrt2$。",
+    "例2(1)：$\\boldsymbol{a}\\cdot\\boldsymbol{b}=-1$，$|\\boldsymbol{a}-\\boldsymbol{b}|^2=6$，选C。",
+    "例2(2)：$AD^2=\\frac{252}{25}$，所以$AD=\\frac{6\\sqrt7}{5}$。",
+    "例3(1)：垂直得$m=2$，余弦为$-\\frac{\\sqrt2}{2}$，选D。",
+    "例3(2)：$\\overrightarrow{EM}\\cdot\\overrightarrow{ED}=0$，故$\\angle MED=\\frac\\pi2$。",
+    "考向2对点训练：垂直条件给出$x=1$，故$|\\boldsymbol{a}|=\\sqrt2$，选A。",
+    "例4(1)：投影向量为$(0,3)$，选A。",
+    "例4(2)：投影向量为$\\left(\\frac32,\\frac32\\right)$，模长为$\\frac{3\\sqrt2}{2}$。",
+    "题型三对点训练：$\\cos\\theta=-\\frac{\\sqrt3}{2}$且$\\theta\\in[0,\\pi]$，故$\\theta=\\frac{5\\pi}{6}$，选D。"
+  ],
+  "source": {
+    "digest": "a6158d9007e9366dedc640527f5666719e66f1d78bcc608af593f6981cd3994d",
+    "pages": [
+      {
+        "volume": "innovation",
+        "page": 118,
+        "sha256": "33494926a57fef95f7e2ab0ee7b6b0a67a1859e1aee11db5a442c3ec6d77f099"
+      },
+      {
+        "volume": "innovation",
+        "page": 119,
+        "sha256": "184c7f5f76af8830b60ffce6cc22e30648cd6c240c4c5671c907e98de84d71e8"
+      },
+      {
+        "volume": "innovation",
+        "page": 120,
+        "sha256": "c09ced5f547bc4c59d1fcdb1ad973f16f2ecbee76ad181772fba470ea1969d21"
+      },
+      {
+        "volume": "innovation",
+        "page": 121,
+        "sha256": "783770389b8bf7e6aaff5f0e628e0b142ce73b4e153ffcf55b94de0a725e86df"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 14133,
+        "completion_tokens_details": {
+          "reasoning_tokens": 10337
+        },
+        "prompt_tokens": 21244,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 35377
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 14101,
+        "completion_tokens_details": {
+          "reasoning_tokens": 9370
+        },
+        "prompt_tokens": 25379,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 39480
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "候选正文遗漏了主干知识5的[7][8]两空，本次补入模长与夹角余弦的坐标表示。",
+      "候选题型一对点训练1的中间书写出现坐标笔误，已改为$(-2,3)+(1,2)=(-1,5)$；最终答案$17$原已正确。",
+      "候选逐题核验清单未覆盖全部小题，本次按questionIds逐项补齐。"
+    ],
+    "unresolved": [],
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "method": "source-preserving-diagram-transcription",
+        "previousDigest": "03759d7cd871098c77d98e34d126104f338ad2a31a9ab352c23a3224a744b68c",
+        "currentDigest": "a6158d9007e9366dedc640527f5666719e66f1d78bcc608af593f6981cd3994d",
+        "note": "第119页完整转录数量积求法：平移归直接法，补齐几何法的长度与夹角表示；核对既有逐题解析仅使用定义或坐标法，题目条件与答案未变，沿用已有复核，不表示新增模型调用。"
+      }
+    ]
+  }
+}

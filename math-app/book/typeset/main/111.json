@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 111,
+  "kind": "transcription",
+  "markdown": "# 第8讲 正弦、余弦定理的应用(一)\n\n**课标要求** 能够运用正弦定理、余弦定理等知识和方法解决一些图形中的计算问题及实际问题.\n\n### 必备知识·自主排查\n\n#### 知识梳理\n\n测量中的有关术语\n\n| 术语名称 | 术语意义 | 图形表示 |\n| :--- | :--- | :--- |\n| 仰角与俯角 | 在目标视线与水平视线(两者在同一铅垂平面内)所成的角中,目标视线在水平视线上方的角叫做仰角,目标视线在水平视线下方的角叫做俯角 | ![仰角与俯角](figure:fig1) |\n| 方位角 | 从某点的指北方向线起按顺时针方向到目标方向线之间的夹角叫做方位角.方位角 $\\theta$ 的范围是 $0^\\circ \\leqslant \\theta < 360^\\circ$ | ![方位角](figure:fig2) |\n| 方向角 | 正北或正南方向线与目标方向线所成的角(一般为锐角),通常表达为北(南)偏东(西)$\\alpha$ | (1)北偏东 $\\alpha$:<br>![北偏东](figure:fig3)<br>(2)南偏西 $\\alpha$:<br>![南偏西](figure:fig4) |\n| 坡角与坡比 | 坡面与水平面所成的锐二面角叫坡角($\\theta$ 为坡角);坡面的垂直高度与水平长度之比叫坡比(坡度),即 $i=\\frac{h}{l}=\\tan \\theta$ | ![坡角与坡比](figure:fig5) |\n\n#### 自我诊断\n\n1. 判断正误(正确的打“$\\surd$”,错误的打“$\\times$”)\n(1)从 $A$ 处望 $B$ 处的仰角为 $\\alpha$,从 $B$ 处望 $A$ 处的俯角为 $\\beta$,则 $\\alpha,\\beta$ 的关系为 $\\alpha+\\beta=180^\\circ$.　(　　)\n(2)俯角是铅垂线与视线所成的角,其范围为 $\\left[0,\\frac{\\pi}{2}\\right]$.　(　　)\n(3)方位角与方向角的实质是一样的,均是确定观察点与目标点之间的位置关系.　(　　)\n(4)方位角大小的范围是 $[0,2\\pi)$,方向角大小的范围一般是 $\\left[0,\\frac{\\pi}{2}\\right)$.　(　　)\n\n2. (多选)如图所示,两座灯塔 $A$ 和 $B$ 与海岸观察站 $C$ 的距离相等,灯塔 $A$ 在观察站南偏西 $40^\\circ$ 方向上,灯塔 $B$ 在观察站南偏东 $60^\\circ$ 方向上,则灯塔 $A$ 在灯塔 $B$ 的 (　　)\n\n![灯塔与观察站示意图](figure:fig6)\n\nA. 西偏南 $20^\\circ$ 方向上\nB. 西偏南 $10^\\circ$ 方向上\nC. 南偏西 $70^\\circ$ 方向上\nD. 南偏西 $80^\\circ$ 方向上\n\n3. (必修第二册 $\\mathrm{P}_{49}$ 例 9 改编)如图,在高速公路建设中需要确定隧道的长度,工程技术人员已测得隧道两端的两点 $A,B$ 到点 $C$ 的距离 $AC=BC=1\\text{ km}$,且 $C=120^\\circ$,则 $A,B$ 两点间的距离为 $\\underline{\\qquad}\\text{ km}$.\n\n![隧道测量示意图](figure:fig7)\n\n4. 如图,在塔底 $D$ 的正西方 $A$ 处测得塔顶的仰角为 $45^\\circ$,在塔底 $D$ 的南偏东 $60^\\circ$ 的 $B$ 处测得塔顶的仰角为 $30^\\circ$,$A,B$ 间的距离是 $84\\text{ m}$,则塔高 $CD=\\underline{\\qquad}\\text{ m}$.\n\n![塔高测量示意图](figure:fig8)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        344,
+        354,
+        428,
+        477
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/111-fig1.svg",
+      "kind": "source-trace",
+      "width": 203,
+      "height": 349,
+      "sourceDetail": "book/typeset/main/figures/111-fig1.webp",
+      "cropPixels": [
+        593,
+        839,
+        796,
+        1188
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "c37819c855a8145b9c9653bfe459109f9328948fef84ba8a58a77fcda3783ae3"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        457,
+        378,
+        520,
+        457
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/111-fig2.svg",
+      "kind": "source-trace",
+      "width": 131,
+      "height": 213,
+      "sourceDetail": "book/typeset/main/figures/111-fig2.webp",
+      "cropPixels": [
+        777,
+        914,
+        908,
+        1127
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "859e5e84a31587626f8afcf0cf62feccf3d688cca036eacd12516c89643740c3"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        552,
+        374,
+        604,
+        456
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/111-fig3.svg",
+      "kind": "source-trace",
+      "width": 114,
+      "height": 211,
+      "sourceDetail": "book/typeset/main/figures/111-fig3.webp",
+      "cropPixels": [
+        951,
+        914,
+        1065,
+        1125
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "420df4da6078f1890057362f64bac43ab9870fbd1b1d25372a32d0bd33ea3249"
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        625,
+        374,
+        679,
+        456
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/111-fig4.svg",
+      "kind": "source-trace",
+      "width": 113,
+      "height": 211,
+      "sourceDetail": "book/typeset/main/figures/111-fig4.webp",
+      "cropPixels": [
+        1074,
+        914,
+        1187,
+        1125
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "9fe1cd0764d90fce503303248b925c77ffe84ec93078df33abde893de21e9755"
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        700,
+        355,
+        768,
+        471
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/111-fig5.svg",
+      "kind": "source-trace",
+      "width": 266,
+      "height": 343,
+      "sourceDetail": "book/typeset/main/figures/111-fig5.webp",
+      "cropPixels": [
+        1138,
+        867,
+        1404,
+        1210
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "149173be6b135a8130b454edd4db6adbf24dd55d37fcdfd4772a8e6bd1fa2cc2"
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        428,
+        642,
+        513,
+        812
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/111-fig6.svg",
+      "kind": "source-trace",
+      "width": 282,
+      "height": 457,
+      "sourceDetail": "book/typeset/main/figures/111-fig6.webp",
+      "cropPixels": [
+        614,
+        1542,
+        896,
+        1999
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "d7b83cb3f252912f6ccd23afa4ce2da77fc969729ae074dae1870b4a8016089c"
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        675,
+        640,
+        757,
+        815
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/111-fig7.svg",
+      "kind": "source-trace",
+      "width": 314,
+      "height": 474,
+      "sourceDetail": "book/typeset/main/figures/111-fig7.webp",
+      "cropPixels": [
+        1094,
+        1548,
+        1408,
+        2022
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "25a713f8c9f5f1f81f65e4a88b443df3afc5706f7431736037d6acb8c8110262"
+    },
+    {
+      "id": "fig8",
+      "bbox": [
+        852,
+        646,
+        946,
+        804
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/111-fig8.svg",
+      "kind": "source-trace",
+      "width": 180,
+      "height": 398,
+      "sourceDetail": "book/typeset/main/figures/111-fig8.webp",
+      "cropPixels": [
+        1468,
+        1582,
+        1648,
+        1980
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "104523c13f141bdf4e67aef5975f41df5cf5834c5b9b962ca1617e5b622eb531"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/111.webp",
+    "sha256": "c184015b4de9e5fe048a16e7524cba33d1ad1ce2ba5129cfa47da8942867bc78"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 3787,
+      "total_tokens": 5218,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2462
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

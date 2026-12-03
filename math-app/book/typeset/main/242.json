@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 242,
+  "kind": "transcription",
+  "markdown": "### 2. 事件的关系和运算\n\n| 事件的关系或运算 | 含义 | 符号表示 |\n|---|---|---|\n| 包含 | $A$ 发生导致 $B$ 发生 | $A\\subseteq B$ |\n| 相等 | $B\\supseteq A$ 且 $A\\supseteq B$ | $A=B$ |\n| 并事件<br>（和事件） | $A$ 与 $B$ 至少一个发生 | $A\\cup B$ 或 $A+B$ |\n| 交事件<br>（积事件） | $A$ 与 $B$ 同时发生 | $A\\cap B$ 或 $AB$ |\n| 互斥（互<br>不相容） | $A$ 与 $B$ 不能同时发生 | $A\\cap B=\\varnothing$ |\n| 互为<br>对立 | $A$ 与 $B$ 有且<br>仅有一个发生 | $A\\cap B=\\varnothing$,<br>$A\\cup B=\\Omega$ |\n\n**提醒** 互斥与对立都是两个事件的关系，互斥事件是不可能同时发生的两个事件，而对立事件除要求这两个事件不同时发生外，还要求二者必有一个发生，因此，对立事件是互斥事件的特殊情况，而互斥事件未必是对立事件.\n\n### 3. 概率的几个基本性质\n\n(1) 概率的取值范围：对于任意的事件 $A$，都有 [1] ______.\n(2) $P(\\Omega)=[2]\\underline{\\qquad}$，$P(\\varnothing)=[3]\\underline{\\qquad}$.\n(3) 如果事件 $A$ 与事件 $B$ 互斥，那么 $P(A\\cup B)=[4]\\underline{\\qquad}$.\n(4) 如果事件 $A$ 与事件 $B$ 互为对立事件，则 $P(A)=[5]\\underline{\\qquad}$，$P(B)=[6]\\underline{\\qquad}$.\n(5) 如果 $A\\subseteq B$，那么 $P(A)[7]\\underline{\\qquad}P(B)$.\n(6) $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$.\n\n### 4. 古典概型\n\n(1) 定义：具有以下两个特征的试验称为古典概型试验，其数学模型称为古典概率模型，简称古典概型.\n\n①有限性\n\n样本空间的样本点只有[8] ______；\n\n②等可能性\n\n每个样本点发生的可能性[9] ______.\n\n(2) 公式：$P(A)=\\frac{k}{n}=\\frac{n(A)}{n(\\Omega)}$，其中，样本空间 $\\Omega$ 包含 $n$ 个样本点，事件 $A$ 包含其中的 $k$ 个样本点，$n(A)$ 和 $n(\\Omega)$ 分别表示事件 $A$ 和样本空间 $\\Omega$ 包含的样本点个数.\n\n**常用结论**\n\n1. $A,B$ 都发生的事件为 $AB$；$A,B$ 都不发生的事件为 $\\overline{A}\\overline{B}$.\n2. $A,B$ 恰有一个发生的事件为 $A\\overline{B}+\\overline{A}B$.\n3. $A,B$ 至多有一个发生的事件为 $\\overline{A}\\overline{B}+A\\overline{B}+\\overline{A}B$.\n4. 若事件 $A_1,A_2,\\cdots,A_n$ 两两互斥，则\n\n$$P(A_1\\cup A_2\\cup\\cdots\\cup A_n)=P(A_1)+P(A_2)+\\cdots+P(A_n).$$\n\n**自我诊断**\n\n1. 判断正误(正确的打“√”，错误的打“×”)\n\n(1) 事件发生的频率与概率是相同的. （ ）\n\n(2) 若 $A\\cup B$ 是必然事件，则 $A$ 与 $B$ 是对立事件. （ ）\n\n(3) 两个事件的和事件是指两个事件都得发生. （ ）\n\n(4) 抛掷一枚硬币两次，出现“两个正面”“一正一反”“两个反面”，这三个结果是等可能的. （ ）\n\n2. (必修第二册 $P_{235}T_1$ 改编) 某人打靶时连续射击两次，则事件“至多有一次中靶”的互斥事件是 （ ）\n\nA. 至少有一次中靶 \\quad B. 两次都中靶\n\nC. 只有一次中靶 \\quad D. 两次都不中靶\n\n3. 小林观看了冬奥会后，打算从冰壶、短道速滑、花样滑冰、冬季两项这四个项目中任意选两项进行系统的学习，则小林没有选择冰壶的概率为 （ ）\n\nA. $\\frac{1}{4}$ \\quad B. $\\frac{1}{3}$\n\nC. $\\frac{1}{2}$ \\quad D. $\\frac{2}{3}$\n\n4. 容量为 $20$ 的样本数据，分组后的频数如表：\n\n| 分组 | $[10,20)$ | $[20,30)$ | $[30,40)$ |\n|---|---|---|---|\n| 频数 | 2 | 3 | 4 |\n| 分组 | $[40,50)$ | $[50,60)$ | $[60,70)$ |\n| 频数 | 5 | 4 | 2 |\n\n用频率估计概率，则样本数据落在区间 $[10,40)$ 内的概率为 ______.\n\n5. 已知在一次随机试验 $E$ 中，定义两个随机事件 $A,B$，且 $P(A)=0.4$，$P(\\overline{B})=0.3$，$P(AB)=0.3$，则 $P(A\\cup B)=$ ______.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/242.webp",
+    "sha256": "44aa29d965bd625cf283e22a5350a102187cd8d50db13aae7feb40ebae861d31"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 14842,
+      "completion_tokens_details": {
+        "reasoning_tokens": 13453
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 16193
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

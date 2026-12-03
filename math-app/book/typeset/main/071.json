@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 71,
+  "kind": "transcription",
+  "markdown": "角度2 双变量构造函数\n\n例5 若 $\\ln x-\\ln y<\\frac{1}{\\ln x}-\\frac{1}{\\ln y}(x>1,y>1)$.\n则（ ）\nA. $e^{y-x}>1$\nB. $e^{y-x}<1$\nC. $e^{y-x-1}>1$\nD. $e^{y-x-1}<1$\n\n【感悟进阶】 若题目所给的条件含有两个变量,可通过变形使两个变量分别置于等号或不等号两边,即可构造函数,并且利用函数的单调性求解.\n\n微拓展/ 指、对同构\n\n在解决指对混合不等式时,如恒成立求参数或证明不等式,部分试题是命题者利用函数单调性构造出来的,如果我们能找到这个函数模型(即不等式两边对应的是同一函数),会大大加快解决问题的速度.找到这个函数模型的方法,我们称为同构法,其实质是指数、对数恒等式的变换.\n\n几种常见变形: $xe^x=e^{x+\\ln x}$; $\\frac{e^x}{x}=e^{x-\\ln x}$; $\\frac{x}{e^x}=e^{\\ln x-x}$; $x+\\ln x=\\ln(xe^x)$; $x-\\ln x=\\ln\\frac{e^x}{x}$.\n\n类型一 和、差型同构\n\n例1 若 $e^a+a>b+\\ln b$（$a,b$ 为变量）成立,则下列选项正确的是（ ）\nA. $a>\\ln b$\nB. $a<\\ln b$\nC. $\\ln a>b$\nD. $\\ln a<b$\n\n【技法点拨】 和、差型 $e^a\\pm a>b\\pm\\ln b$ 的两种同构方式\n(1)同左构造: $e^a\\pm a>e^{\\ln b}\\pm\\ln b$,构造函数 $f(x)=e^x\\pm x$.\n(2)同右构造: $e^a\\pm\\ln e^a>b\\pm\\ln b$,构造函数 $f(x)=x\\pm\\ln x$.\n\n训练 1.对不等式 $ax+e^{ax}>\\ln(bx)+bx$ 进行指对同构时,可以构造的函数是（ ）\nA. $f(x)=\\ln x+x$\nB. $f(x)=x\\ln x$\nC. $f(x)=xe^x$\nD. $f(x)=\\frac{x}{e^x}$\n2.对于任意的 $x>0$, $e^x\\geqslant(a-1)x+\\ln(ax)$ 恒成立,则 $a$ 的最大值是______.\n\n训练 1.已知 $a=\\frac{1}{e^2},b=\\frac{\\ln 2}{4},c=\\frac{\\ln 3}{9}$,则（ ）\nA. $a<b<c$\nB. $c<a<b$\nC. $b<a<c$\nD. $c<b<a$\n2.已知函数 $f(x)=\\ln x+ax^2$,若对任意两个不相等的正实数 $x_1,x_2$,都有 $\\frac{f(x_1)-f(x_2)}{x_1-x_2}>2$,则实数 $a$ 的取值范围为______.\n\n温馨提示 巩固提升 请做:第三章 第4讲\n\n类型二 积型同构\n\n例2 设实数 $a>0$,若不等式 $ae^{ax}-1\\geqslant\\ln\\frac{x}{e}$ 对任意 $x>0$ 恒成立,则 $a$ 的最小值为（ ）\nA. $e$\nB. $2e$\nC. $\\frac{1}{e}$\nD. $\\frac{1}{2e}$\n\n【技法点拨】 积型 $ae^a\\leqslant b\\ln b$ 的三种同构方式\n(1)同左构造: $ae^a\\leqslant e^{\\ln b}\\ln b$,构造函数 $f(x)=xe^x$.\n(2)同右构造: $e^a\\ln e^a\\leqslant b\\ln b$,构造函数 $f(x)=x\\ln x$.\n(3)取对构造: $a+\\ln a\\leqslant\\ln b+\\ln(\\ln b)(a>0,b>1)$,构造函数 $f(x)=x+\\ln x$.\n\n训练 设 $a,b$ 都为正数, $e$ 为自然对数的底数,若 $ae^a<b\\ln b$,则（ ）\nA. $ab>e$\nB. $b>e^a$\nC. $ab<e$\nD. $b<e^a$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/071.webp",
+    "sha256": "0005c00cf88d969c47457fdc147a4805d7fab542fe37c1012c6d72f851ad0511"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9109,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7994
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 10460
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

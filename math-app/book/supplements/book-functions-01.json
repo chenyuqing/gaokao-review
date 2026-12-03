@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "book-functions-01",
+  "markdown": "# 第1讲 函数的概念及其表示（PDF22—PDF24）独立审校后完整解答\n\n说明：本讲只处理第1讲内容；PDF25页首的“第2讲 函数的单调性与最值”不纳入本讲。\n\n## PDF22｜知识梳理\n分段函数定义中的空填“不同”。即：若函数在其定义域的不同子集上，因对应关系不同而分别用几个不同的式子来表示，这种函数称为分段函数。\n\n## PDF22｜练⇒基本技能\n1. 选 B。同一函数要求定义域和对应关系都相同。A的定义域为$x≥-1$；C要求$x≠0$；D为$y=|x|+1$；只有B满足$y=√[3]{x^3}+1=x+1$，定义域为$R$。\n2. 选 C。$f(-1)=0$，故$f(f(-1))=f(0)=π$。\n3. 答案：C、D。依据：用竖直线检验，同一条竖直线与图象至多有一个实际交点（空心点不计）才是 y 关于 x 的函数图象。A 为横向抛物线，同一 x 有两个 y；B 在 x=x0 处有两个实心点，同一 x 有两个 y；C、D 均通过竖直线检验。\n4. 定义域为$(2/3,1)∪(1,+∞)$。需$3x-2>0$且$x-1≠0$。\n5. $f(x)=x^2-2x$（$x≥1$）。令$t=√x+1$，则$t≥1$，$x=(t-1)^2$，故$f(t)=(t-1)^2-1=t^2-2t$。\n\n## PDF23｜题型一 函数的定义域\n1. 选 A。需$x+5≥0$且$x^2-4≠0$，即$x≥-5$且$x≠±2$。\n2. 选 C，$a∈(-3,1]$。分母需恒不为0：当$a=1$时成立；当$a≠1$时，判别式$Δ=(a-1)(a+3)<0$，得$-3<a<1$，合并得$(-3,1]$。\n3. 定义域为$(-1,0)∪(0,5]$。由$y=f(2x+1)$定义域$[-1,2]$得$f$的定义域为$[-1,5]$；再需$x+1>0$且$log_2(x+1)≠0$，即$x>-1$且$x≠0$。\n4. $y=12-2x$，定义域为$(3,6)$。由周长$2x+y=12$；边长为正且能成三角形，需$x>0$，$12-2x>0$，$2x>12-2x$，解得$3<x<6$。\n\n## PDF23｜题型二 函数的解析式\n### 例1\n(1) $f(x)=2x-x^2$，$x∈[0,2]$。令$t=1-sin x$，则$t∈[0,2]$，且$cos^2x=1-sin^2x=2t-t^2$。\n(2) $f(x)=x^2-5x+9$。令$t=2x+1$，则$x=(t-1)/2$，代入得$f(t)=(t-1)^2-3(t-1)+5=t^2-5t+9$。\n(3) $f(x)=2x-1/x$，$x≠0$。以$1/x$代$x$，联立得$2f(x)+f(1/x)=3x$，$f(x)+2f(1/x)=3/x$，消去$f(1/x)$得$f(x)=2x-1/x$。\n\n## PDF24｜对点训练（题型二）\n1. 选 D，$f(x)=x^2$（$x≠1$）。令$t=(x-1)/x=1-1/x$，则$1/x=1-t$，且$t≠1$；右边$=(1/x-1)^2=t^2$。\n2. 选 A，$f(x)=2x/3-3$。设$f(x)=kx+b$，则左边$=3kx+2b$，比较$2x-6$得$k=2/3$，$b=-3$。\n3. $f(x)=3x+1$。以$-x$代入得$f(-x)-3f(x)=-12x-2$，与原式联立解得。\n\n## PDF24｜题型三 分段函数\n### 例2\n(1) 选 B，值为$256$。由递推$f(-1/1024)=2^{10}f(-1)$，而$f(-1)=1/4$，故$2^{10}·1/4=256$。\n(2) $a=±1$。$f(1)=2$，故$f(a)=2$；当$a>0$时$2^a=2$得$a=1$；当$a≤0$时$-a+1=2$得$a=-1$。\n\n### 例3\n(1) 选 C，$m=1/9$。当$0<m<1$时，$m+1≥1$，由$√m=3m$得$m=1/9$；当$m≥1$时无解。\n(2) 解集为$(-∞,3/4)$。分三段：$x≤0$时恒成立；$0<x≤1/2$时也恒成立；$x>1/2$时，$-2x+5/2>1$，得$x<3/4$。合并得$(-∞,3/4)$。\n\n## PDF24｜对点训练（题型三）\n1. $f(-2)=11/4$。由$f(2)=10-2a=6$得$a=2$，故$f(-2)=3-2^{-2}=11/4$。\n2. $a=2$；不等式$f(x)≤2$的解集为$[1-√3,0)∪[1/2,+∞)$。当$a<0$时方程无满足解，当$a≥0$时$-2a+3=-1$得$a=2$。解不等式时分$x<0$与$x≥0$讨论：$x<0$得$[1-√3,0)$；$x≥0$得$[1/2,+∞)$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "PDF22:知识梳理-分段函数定义",
+    "PDF22:基本技能1",
+    "PDF22:基本技能2",
+    "PDF22:基本技能3",
+    "PDF22:基本技能4",
+    "PDF22:基本技能5",
+    "PDF23:题型一1",
+    "PDF23:题型一2",
+    "PDF23:题型一3",
+    "PDF23:题型一4",
+    "PDF23:例1(1)",
+    "PDF23:例1(2)",
+    "PDF23:例1(3)",
+    "PDF24:对点训练（题型二）1",
+    "PDF24:对点训练（题型二）2",
+    "PDF24:对点训练（题型二）3",
+    "PDF24:例2(1)",
+    "PDF24:例2(2)",
+    "PDF24:例3(1)",
+    "PDF24:例3(2)",
+    "PDF24:对点训练（题型三）1",
+    "PDF24:对点训练（题型三）2"
+  ],
+  "checks": [
+    "PDF22知识梳理：分段函数定义空应为“不同”。",
+    "PDF22基本技能1：只有B的定义域和对应关系都与y=x+1相同。",
+    "PDF22基本技能2：f(-1)=0，f(f(-1))=f(0)=π。",
+    "PDF22基本技能3：A、C、D满足竖直线检验，B不满足。",
+    "PDF22基本技能4：3x-2>0且x-1≠0，得(2/3,1)∪(1,+∞)。",
+    "PDF22基本技能5：令t=√x+1，t≥1，得f(x)=x^2-2x（x≥1）。",
+    "PDF23题型一1：x≥-5且x≠±2，选A。",
+    "PDF23题型一2：a=1或判别式小于0，得a∈(-3,1]，选C。",
+    "PDF23题型一3：f定义域[-1,5]，再需x>-1且x≠0，得(-1,0)∪(0,5]。",
+    "PDF23题型一4：y=12-2x，三角形条件给3<x<6。",
+    "PDF23例1(1)：t=1-sin x∈[0,2]，f(x)=2x-x^2。",
+    "PDF23例1(2)：代入t=2x+1得f(x)=x^2-5x+9。",
+    "PDF23例1(3)：联立消元得f(x)=2x-1/x（x≠0）。",
+    "PDF24对点训练题型二1：t=(x-1)/x≠1，f(x)=x^2（x≠1），选D。",
+    "PDF24对点训练题型二2：比较系数得f(x)=2x/3-3，选A。",
+    "PDF24对点训练题型二3：以-x代入联立得f(x)=3x+1。",
+    "PDF24例2(1)：递推10次到f(-1)，值256，选B。",
+    "PDF24例2(2)：f(1)=2，f(a)=2得a=1或-1。",
+    "PDF24例3(1)：m∈(0,1)时√m=3m得m=1/9，选C。",
+    "PDF24例3(2)：分三段讨论，合并解集(-∞,3/4)。",
+    "PDF24对点训练题型三1：a=2，f(-2)=3-2^{-2}=11/4。",
+    "PDF24对点训练题型三2：a=2；解f(x)≤2得[1-√3,0)∪[1/2,+∞)。"
+  ],
+  "source": {
+    "digest": "f9a87082a1be2902fe363b35bed45cfbdae3b54bb818e3ca2e9a56a739e53651",
+    "pages": [
+      {
+        "volume": "innovation",
+        "page": 22,
+        "sha256": "f0db7e6d27c36c78437be7e7a1bcfb05cce8678a8a1e86210b42a3ac37b1528e"
+      },
+      {
+        "volume": "innovation",
+        "page": 23,
+        "sha256": "10277a7c335f0df3b3e5213c5cc6fe9b5d1952f991298c0501fd6c214a39e664"
+      },
+      {
+        "volume": "innovation",
+        "page": 24,
+        "sha256": "77b34739e863df4e844947dfc8944e9d9aceccce88f1952df14bb9ac0bb8152f"
+      },
+      {
+        "volume": "innovation",
+        "page": 25,
+        "sha256": "131ee2ea7812ecfdf502a6f1c89d17462b8465a8fcfe85552746337c808f70a6"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 14885,
+        "completion_tokens_details": {
+          "reasoning_tokens": 10267
+        },
+        "prompt_tokens": 6774,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 128
+        },
+        "total_tokens": 21659
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 10963,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 11336,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 22299
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "PDF22基本技能3：原答案错误纳入A；原图A为横向开口抛物线，B在x0处有两个实心点，均不符合函数定义，正确答案C、D。"
+    ],
+    "unresolved": [],
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "method": "source-preserving-editorial-change",
+        "previousDigest": "d5faa3fcc47e635bb36ff3b49a32b5f8cbd3759bdb517baef5b9a17ba42186d7",
+        "currentDigest": "bd0ccfc2357762a0ac2e9c1e6d5fc748f4afd6240f254e1193edaae0ae81585b",
+        "pages": [
+          "innovation/023"
+        ],
+        "note": "逐项核对改动只涉及方法流程图转录、重复图移除及标点；练习、例题条件和答案未变，沿用已有模型复核，不表示新增模型复核。"
+      },
+      {
+        "date": "2026-12-03",
+        "method": "source-preserving-diagram-transcription",
+        "previousDigest": "bd0ccfc2357762a0ac2e9c1e6d5fc748f4afd6240f254e1193edaae0ae81585b",
+        "currentDigest": "f9a87082a1be2902fe363b35bed45cfbdae3b54bb818e3ca2e9a56a739e53651",
+        "note": "第22页函数定义框图完整转录为正文，题目条件未变。但图像选项题的既有答案与本轮清楚裁剪不符，先降为draft，等待专项复算。"
+      }
+    ],
+    "targetedChecks": [
+      {
+        "date": "2026-12-03",
+        "question": "PDF22:基本技能3",
+        "evidence": "tmp/typeset/review-detail/remaining-round8/innovation022-answer-check.json",
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 1174,
+            "completion_tokens_details": {
+              "reasoning_tokens": 902
+            },
+            "prompt_tokens": 4302,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 5476
+          }
+        },
+        "checks": {
+          "A": "不能。A 是向右开口的横向抛物线，同一条竖直线会与上下两支相交于两个点，即同一个 x 对应两个 y，不满足函数定义。",
+          "B": "不能。B 中在 x=x0 处上下各有一个实心点，两个点都属于图象，所以同一个 x 对应两个 y；原点的空心点只表示原点不属于图象，不能消除 x0 处的冲突。",
+          "C": "能。C 虽有尖峰、不是单调曲线，但任意竖直线至多与图象相交一次，每个 x 至多对应一个 y，故是函数图象。",
+          "D": "能。D 是分段的折线图象，各段按 x 的方向依次连接，任意竖直线至多与图象相交一次，故是函数图象。"
+        }
+      }
+    ]
+  }
+}

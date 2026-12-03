@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 51,
+  "kind": "transcription",
+  "markdown": "### 第 3 讲 平面向量的数量积及应用\n\n**A 基础达标**\n\n1. (2026·杭州质检)已知向量 $\\boldsymbol{a}=(1,-2)$，$\\boldsymbol{b}=(-3,2)$，$\\boldsymbol{c}=(1,1)$，则 $(\\boldsymbol{a}+\\boldsymbol{b})\\cdot\\boldsymbol{c}=$ （    ）\nA. $2$\nB. $0$\nC. $-2$\nD. $-7$\n\n2. (2026·宁波模拟)已知向量 $\\boldsymbol{a},\\boldsymbol{b}$ 满足 $\\lvert\\boldsymbol{a}\\rvert=\\lvert\\boldsymbol{b}\\rvert=1,\\boldsymbol{a}\\perp\\boldsymbol{b}$，则 $\\lvert\\boldsymbol{a}-3\\boldsymbol{b}\\rvert=$ （    ）\nA. $\\sqrt{3}$\nB. $\\sqrt{7}$\nC. $\\sqrt{10}$\nD. $\\sqrt{13}$\n\n3. (2026·惠州调研)已知向量 $\\boldsymbol{a},\\boldsymbol{b}$ 满足 $\\boldsymbol{a}=(\\sqrt{3},1)$，$\\lvert\\boldsymbol{b}\\rvert=\\sqrt{2}$，$(2\\boldsymbol{a}-\\boldsymbol{b})\\cdot\\boldsymbol{b}=3$，则向量 $\\boldsymbol{b}$ 在向量 $\\boldsymbol{a}$ 上的投影向量为 （    ）\nA. $\\left(\\frac{5\\sqrt{3}}{8},\\frac{5}{8}\\right)$\nB. $\\left(\\frac{5\\sqrt{3}}{4},\\frac{5}{4}\\right)$\nC. $\\left(\\frac{\\sqrt{3}}{8},\\frac{1}{8}\\right)$\nD. $\\left(\\frac{\\sqrt{3}}{4},\\frac{1}{4}\\right)$\n\n4. (2025·南京六校联合调研)已知向量 $\\boldsymbol{a},\\boldsymbol{b}$ 为单位向量，$\\boldsymbol{a}+2\\boldsymbol{b}+\\boldsymbol{c}=\\boldsymbol{0}$ 且 $\\lvert\\boldsymbol{c}\\rvert=\\sqrt{7}$，则 $\\boldsymbol{a}$ 与 $\\boldsymbol{b}$ 的夹角为 （    ）\nA. $\\frac{\\pi}{6}$\nB. $\\frac{\\pi}{4}$\nC. $\\frac{\\pi}{3}$\nD. $\\frac{2\\pi}{3}$\n\n5. 如图，在直角梯形 $ABCD$ 中，$AD\\parallel BC$，$AB\\perp BC$，$AB=BC=2$，$AD=1$，点 $E$ 在边 $AB$ 上，且 $\\overrightarrow{CD}\\cdot\\overrightarrow{CE}=3$，则 $BE=$ （    ）\n![第5题直角梯形示意图](figure:fig1)\nA. $1$\nB. $2$\nC. $\\frac{1}{2}$\nD. $\\frac{3}{2}$\n\n6. (多选)(2025·安徽皖南八校联考)已知向量 $\\boldsymbol{a},\\boldsymbol{b}$ 满足 $\\lvert\\boldsymbol{a}-2\\boldsymbol{b}\\rvert=\\sqrt{7}$，$\\lvert\\boldsymbol{a}\\rvert=\\lvert\\boldsymbol{b}\\rvert=1$，则 （    ）\nA. $\\boldsymbol{a}$ 与 $\\boldsymbol{b}$ 的夹角为 $\\frac{2\\pi}{3}$\nB. $\\boldsymbol{a}$ 与 $\\boldsymbol{b}$ 的夹角为 $\\frac{5\\pi}{6}$\nC. $\\lvert2\\boldsymbol{a}-3\\boldsymbol{b}\\rvert=\\sqrt{19}$\nD. $\\boldsymbol{a}\\perp(\\boldsymbol{a}+2\\boldsymbol{b})$\n\n7. 已知向量 $\\boldsymbol{a}=(-1,1)$，$\\boldsymbol{b}=(-2,4)$，若 $\\boldsymbol{a}\\parallel\\boldsymbol{c}$，$\\boldsymbol{a}\\perp(\\boldsymbol{b}+\\boldsymbol{c})$，则 $\\lvert\\boldsymbol{c}\\rvert=$ ________.\n\n8. (2025·安徽六校教育研究会开学考)在平面四边形 $ABCD$ 中，$AB=3$，$BC=5$，$CD=6$，$DA=7$，则 $\\overrightarrow{AC}\\cdot\\overrightarrow{BD}=$ ________.\n\n9. (13分)已知向量 $\\boldsymbol{a},\\boldsymbol{b}$ 满足 $\\lvert\\boldsymbol{a}\\rvert=\\sqrt{2}$，$\\lvert\\boldsymbol{b}\\rvert=4$，$\\boldsymbol{a}\\cdot(\\boldsymbol{b}-\\boldsymbol{a})=2$.\n(1)求向量 $\\boldsymbol{a}$ 与 $\\boldsymbol{b}$ 的夹角；(6分)\n(2)若 $\\lvert t\\boldsymbol{a}-\\boldsymbol{b}\\rvert=2\\sqrt{2}$，求实数 $t$ 的值。(7分)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        414,
+        400,
+        585,
+        535
+      ],
+      "caption": "第5题直角梯形示意图",
+      "src": "book/typeset/practice-b/figures/051-fig1.webp",
+      "kind": "source-detail",
+      "width": 297,
+      "height": 332
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/051.webp",
+    "sha256": "546761878277eadf6df6dc8679ddce2c7fdd3b88e0ebadc51bdb5b6fbc7795da"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 12428,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 13779
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "source": "优化方案-高考总复习-数学(创新版).pdf",
+  "offset": 6,
+  "ranges": {
+    "book-functions-01": [16, 19],
+    "book-functions-02": [19, 22],
+    "book-functions-03": [22, 25],
+    "book-functions-04": [25, 27],
+    "book-functions-13": [45, 48],
+    "book-functions-14": [47, 48],
+    "book-functions-15": [48, 50],
+    "book-trigonometry-01": [74, 77],
+    "book-trigonometry-02": [76, 76],
+    "book-trigonometry-03": [77, 80],
+    "book-trigonometry-04": [80, 82],
+    "book-trigonometry-05": [82, 84],
+    "book-trigonometry-13": [100, 102],
+    "book-trigonometry-14": [100, 102],
+    "book-trigonometry-15": [103, 106],
+    "book-vectors-01": [107, 110],
+    "book-vectors-02": [110, 112],
+    "book-vectors-03": [112, 115]
+  },
+  "note": "按对应知识点补充完整讲次；不沿用新高考版该讲例题的答案链接。原书和原学习记录保留。"
+}

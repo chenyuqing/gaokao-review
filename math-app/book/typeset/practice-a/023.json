@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 23,
+  "kind": "transcription",
+  "markdown": "第 11 讲　函数模型及应用\n\nA 基础达标\n\n1. 设甲、乙两地的距离为 $a$（$a>0$），小王骑自行车匀速从甲地到乙地用了 $20$ 分钟，在乙地休息 $10$ 分钟后，他又匀速从乙地返回到甲地用了 $30$ 分钟，则小王从出发到返回原地所经过的路程 $y$ 和其所用的时间 $x$ 的函数图象为（　　）\nA. ![函数图象选项A](figure:fig1)\nB. ![函数图象选项B](figure:fig2)\nC. ![函数图象选项C](figure:fig3)\nD. ![函数图象选项D](figure:fig4)\n\n2. （$2026$·贵阳质量监测）有关资料显示，某品牌蓄电池的容量 $C$（单位：$\\mathrm{Ah}$）、放电时间 $t$（单位：$\\mathrm{h}$）与放电电流 $I$（单位：$\\mathrm{A}$）之间存在关系 $C=I^k\\cdot t$，其中 $k$ 为常数。在电池容量不变的条件下，当 $I=15\\ \\mathrm{A}$ 时，$t=32\\ \\mathrm{h}$；当 $I=20\\ \\mathrm{A}$ 时，$t=18\\ \\mathrm{h}$，则电池的容量 $C$ 为（　　）\nA. $6\\,600\\ \\mathrm{Ah}$　　B. $6\\,800\\ \\mathrm{Ah}$\nC. $7\\,000\\ \\mathrm{Ah}$　　D. $7\\,200\\ \\mathrm{Ah}$\n\n3. 设某批产品的产量为 $x$（单位：万件），总成本 $c(x)=100+13x$（单位：万元），销售单价 $p(x)=\\frac{800}{x+2}-3$（单位：元/件）。若该批产品全部售出，则总利润（总利润$=$销售收入$-$总成本）最大时的产量为（　　）\nA. $7$ 万件　　B. $8$ 万件\nC. $9$ 万件　　D. $10$ 万件\n\n4. （多选）（$2026$·辽宁模拟）震级是以地震仪测定的每次地震活动释放的能量多少来确定的，我国目前使用的震级标准是国际上通用的里氏分级表，共分 $9$ 个等级，其中能量 $E$（单位：焦耳）与里氏震级 $M$ 的对应关系为 $\\lg E=4.8+1.5M$，则（　　）\nA. 若某次地震的震级不超过 $2$ 级，则产生的能量低于 $10^8$ 焦耳\nB. 若某次地震的震级超过 $4$ 级，则产生的能量高于 $10^{10}$ 焦耳\nC. $5$ 级地震产生的能量是 $4$ 级地震产生的能量的 $100$ 倍\nD. $3$ 级地震产生的能量是 $7$ 级地震产生的能量的 $\\frac{1}{10^6}$\n\n5. 已知水中某生物体内抗生素的残留量 $y$（单位：$\\mathrm{mg}$）与时间 $t$（单位：年）近似满足关系式 $y=\\lambda(1-3^{-\\lambda t})$，$\\lambda\\ne0$，其中 $\\lambda$ 为抗生素的残留系数，当 $t=8$ 时，$y=\\frac{8}{9}\\lambda$，则 $\\lambda=\\underline{\\qquad}$．\n\n6. （$13$ 分）某科研单位在研发钛合金产品的过程中发现了一种新合金材料，由大数据测得该产品的性能指标值 $y$（$y$ 值越大产品的性能越好）与这种新合金材料的含量 $x$（单位：克）的关系：当 $0\\leq x<7$ 时，$y$ 是 $x$ 的二次函数；当 $x\\geq7$ 时，$y=\\left(\\frac{1}{3}\\right)^{x-m}$．测得的部分数据如表所示。\n\n| $x$ | $0$ | $2$ | $6$ | $10$ | $\\cdots$ |\n|---|---:|---:|---:|---:|:---:|\n| $y$ | $-4$ | $8$ | $8$ | $\\frac{1}{9}$ | $\\cdots$ |\n\n（1）求 $y$ 关于 $x$ 的函数关系式；（$7$ 分）\n（2）求该新合金材料的含量 $x$ 为何值时产品的性能达到最佳．（$6$ 分）",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        131,
+        266,
+        255,
+        335
+      ],
+      "caption": "题1选项A的函数图象",
+      "src": "book/typeset/practice-a/figures/023-fig1.webp",
+      "kind": "source-detail",
+      "width": 215,
+      "height": 170
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        310,
+        266,
+        445,
+        335
+      ],
+      "caption": "题1选项B的函数图象",
+      "src": "book/typeset/practice-a/figures/023-fig2.webp",
+      "kind": "source-detail",
+      "width": 235,
+      "height": 170
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        131,
+        358,
+        256,
+        427
+      ],
+      "caption": "题1选项C的函数图象",
+      "src": "book/typeset/practice-a/figures/023-fig3.webp",
+      "kind": "source-detail",
+      "width": 217,
+      "height": 170
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        312,
+        358,
+        446,
+        427
+      ],
+      "caption": "题1选项D的函数图象",
+      "src": "book/typeset/practice-a/figures/023-fig4.webp",
+      "kind": "source-detail",
+      "width": 233,
+      "height": 170
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/023.webp",
+    "sha256": "34919ba2745c4d4807ad344679954013374620c8b3fe8ae0dbeeb98cdaa6a21e"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 12553,
+      "completion_tokens_details": {
+        "reasoning_tokens": 11380
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 17021
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

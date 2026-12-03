@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 76,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】 已知函数的最值求参数，可先求出函数在给定区间上的极值及函数在区间端点处的函数值，通过比较它们的大小，判断出哪个是最大值，哪个是最小值，结合已知求出参数，进而使问题得以解决。\n\n训练 已知函数 $f(x)=-\\frac{1}{3}x^3+x$ 在 $(a,10-a^2)$ 上有最大值，则实数 $a$ 的取值范围是 ______.\n\n考点三 生活中的优化问题\n\n例3 某个个体户计划同时销售 $A,B$ 两种商品，当投资额为 $x(x\\ge0)$ 千元时，销售 $A,B$ 商品所获收益分别为 $f(x)$ 千元与 $g(x)$ 千元，其中 $f(x)=2x,g(x)=4\\ln(2x+1)$，如果该个体户准备投入 $5$ 千元销售 $A,B$ 两种商品，为使总收益最大，则 $B$ 商品需投 ______ 千元.\n\n【感悟进阶】 （1）设出变量，列出函数关系式，确定定义域.\n（2）在实际应用问题中，若函数 $f(x)$ 在定义域内只有一个极值点，则它就是最值点.\n\n训练 （2026·重庆模拟）在我国古代建筑中，梁一直是重要的组成部分，现代工程科学常用抗弯截面系数 $W$ 来刻画梁的承重能力.若梁的截面形状是圆，且圆形截面的半径为 $r$，则抗弯截面系数 $W_1=\\frac{\\pi}{4}r^3$；若梁的截面形状是正方形，且正方形截面的边长为 $m$，则抗弯截面系数 $W_2=\\frac{1}{6}m^3$；若梁的截面形状是长方形，且长方形截面的长为 $a$，宽为 $b(b<a<2b)$，则抗弯截面系数 $W_3=\\frac{1}{6}ba^2$. 若上述三种截面形状的梁的截面周长相同，则 （    ）\nA. $W_2<W_1<W_3$\nB. $W_1<W_3<W_2$\nC. $W_3<W_2<W_1$\nD. $W_2<W_3<W_1$\n\n温馨提示 巩固提升 请做：第三章 第6讲\n\n微拓展 / 三次函数的图象与性质\n\n1. 定义：形如 $f(x)=ax^3+bx^2+cx+d(a\\ne0)$ 的函数，称为“三次函数”.\n2. 三次函数的图象和性质\n\n| 类别 | $a>0$ | $a>0$ | $a<0$ | $a<0$ |\n| --- | --- | --- | --- | --- |\n| | $\\Delta>0$ | $\\Delta<0$ | $\\Delta>0$ | $\\Delta<0$ |\n| $f(x)$ 图象 | ![a大于0且Δ大于0时f(x)图象](figure:fig1) | ![a大于0且Δ小于0时f(x)图象](figure:fig2) | ![a小于0且Δ大于0时f(x)图象](figure:fig3) | ![a小于0且Δ小于0时f(x)图象](figure:fig4) |\n| $f'(x)$ 图象 | ![a大于0且Δ大于0时f'(x)图象](figure:fig5) | ![a大于0且Δ小于0时f'(x)图象](figure:fig6) | ![a小于0且Δ大于0时f'(x)图象](figure:fig7) | ![a小于0且Δ小于0时f'(x)图象](figure:fig8) |\n| 单调区间 | 单调递增区间：$(-\\infty,x_1)$ 和 $(x_2,+\\infty)$，<br>单调递减区间：$(x_1,x_2)$ | 单调递增区间：$(-\\infty,+\\infty)$ | 单调递增区间：$(x_1,x_2)$，<br>单调递减区间：$(-\\infty,x_1)$ 和 $(x_2,+\\infty)$ | 单调递减区间：$(-\\infty,+\\infty)$ |\n| 极值 | $f(x_1)$ 为极大值，<br>$f(x_2)$ 为极小值 | 无极值 | $f(x_1)$ 为极小值，<br>$f(x_2)$ 为极大值 | 无极值 |\n| 对称中心 | 任何三次函数的图象都有对称中心，且对称中心的坐标为 $\\left(-\\frac{b}{3a},f\\left(-\\frac{b}{3a}\\right)\\right)$ | | | |\n\n提醒 三次函数要么无极值点，要么有两个，不可能只有一个。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        250,
+        585,
+        365,
+        650
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/076-fig1.webp",
+      "kind": "source-detail",
+      "width": 231,
+      "height": 177,
+      "sourceDetail": "book/typeset/main/figures/076-fig1.webp",
+      "cropPixels": [
+        408,
+        1424,
+        639,
+        1601
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        410,
+        585,
+        530,
+        650
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/076-fig2.webp",
+      "kind": "source-detail",
+      "width": 233,
+      "height": 219,
+      "sourceDetail": "book/typeset/main/figures/076-fig2.webp",
+      "cropPixels": [
+        693,
+        1432,
+        926,
+        1651
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        570,
+        585,
+        690,
+        650
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/076-fig3.webp",
+      "kind": "source-detail",
+      "width": 219,
+      "height": 200,
+      "sourceDetail": "book/typeset/main/figures/076-fig3.webp",
+      "cropPixels": [
+        985,
+        1432,
+        1204,
+        1632
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        730,
+        585,
+        850,
+        650
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/076-fig4.webp",
+      "kind": "source-detail",
+      "width": 287,
+      "height": 223,
+      "sourceDetail": "book/typeset/main/figures/076-fig4.webp",
+      "cropPixels": [
+        1263,
+        1424,
+        1550,
+        1647
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        250,
+        655,
+        365,
+        725
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/076-fig5.webp",
+      "kind": "source-detail",
+      "width": 280,
+      "height": 320,
+      "sourceDetail": "book/typeset/main/figures/076-fig5.webp",
+      "cropPixels": [
+        359,
+        1486,
+        639,
+        1806
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        410,
+        655,
+        530,
+        725
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/076-fig6.webp",
+      "kind": "source-detail",
+      "width": 224,
+      "height": 292,
+      "sourceDetail": "book/typeset/main/figures/076-fig6.webp",
+      "cropPixels": [
+        702,
+        1596,
+        926,
+        1888
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        570,
+        655,
+        690,
+        725
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/076-fig7.webp",
+      "kind": "source-detail",
+      "width": 225,
+      "height": 222,
+      "sourceDetail": "book/typeset/main/figures/076-fig7.webp",
+      "cropPixels": [
+        985,
+        1564,
+        1210,
+        1786
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig8",
+      "bbox": [
+        730,
+        655,
+        850,
+        725
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/076-fig8.webp",
+      "kind": "source-detail",
+      "width": 280,
+      "height": 299,
+      "sourceDetail": "book/typeset/main/figures/076-fig8.webp",
+      "cropPixels": [
+        1263,
+        1604,
+        1543,
+        1903
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/076.webp",
+    "sha256": "65fa3aff563ca13b186b6bf7d9a203dffc1b691b667180a17f1479169ea2af65"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 15926,
+      "completion_tokens_details": {
+        "reasoning_tokens": 14407
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1152
+      },
+      "total_tokens": 17277
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

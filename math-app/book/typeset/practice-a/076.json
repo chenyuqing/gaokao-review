@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 76,
+  "kind": "transcription",
+  "markdown": "11. 在四棱锥 $P-ABCD$ 中，$PA\\perp$ 平面 $ABCD$，\n$\\angle BAD=90^\\circ$，$PA=AB=BC=\\frac{1}{2}AD=1$，\n$BC\\parallel AD$，$Q$ 是四边形 $ABCD$ 内一点（不含边界），且二面角 $Q-PD-A$ 的平面角的大小为 $\\frac{\\pi}{4}$，\n则动点 $Q$ 的轨迹长度为 ______。\n\n四、解答题（本题共3小题，共43分。解答应写出必要的文字说明、证明过程或演算步骤。）\n12.（本小题满分13分）(2026·衢州、丽水、湖州模拟)如图，在直角梯形 $ABCD$ 中，$AD\\parallel BC$，$AB\\perp AD$，$BD\\perp CD$。将 $\\triangle ABD$ 沿 $BD$ 折起，连接 $AC$，得到三棱锥 $A-BCD$，且 $AB\\perp AC$。\n![第12题图](figure:fig1)\n(1)求证：$CD\\perp$ 平面 $ABD$；（5分）\n(2)在三棱锥 $A-BCD$ 中，点 $E$ 是 $BC$ 的中点，连接 $AE,DE$，若 $AB=AD=\\sqrt{2}$，求二面角 $B-AD-E$ 的正切值。（8分）\n\n13.（本小题满分15分）(2025·全国一卷)如图，在四棱锥 $P-ABCD$ 中，$PA\\perp$ 底面 $ABCD$，$AB\\perp AD$，$BC\\parallel AD$。\n![第13题图](figure:fig2)\n(1)证明：平面 $PAB\\perp$ 平面 $PAD$；（4分）\n\n(2)设 $PA=AB=\\sqrt{2},BC=2,AD=1+\\sqrt{3}$，且点 $P,B,C,D$ 均在球 $O$ 的球面上。\n①证明：点 $O$ 在平面 $ABCD$ 内；（6分）\n②求直线 $AC$ 与 $PO$ 所成角的余弦值。（5分）\n\n14.（本小题满分15分）(2026·北京模拟)如图，在四棱锥 $A-BCFG$ 中，$\\triangle ABC$ 是边长为4的等边三角形，四边形 $BCFG$ 为菱形，$\\angle CBG=60^\\circ$，平面 $ABC\\perp$ 平面 $BCFG$，$D$ 为棱 $AB$ 的中点，记平面 $ABC$ 和平面 $AFG$ 的交线为 $l$。\n![第14题图](figure:fig3)\n(1)证明：$l\\parallel BC$；（3分）\n(2)求点 $D$ 到平面 $ACF$ 的距离；（6分）\n(3)在线段 $CG$（不含端点）上是否存在一点 $E$，使得直线 $DE$ 与平面 $ACF$ 所成角的正弦值为 $\\frac{\\sqrt{6}}{10}$？若存在，求 $E$ 的位置；若不存在，请说明理由。（6分）",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        40,
+        235,
+        350,
+        295
+      ],
+      "caption": "第12题折叠前后几何图",
+      "src": "book/typeset/practice-a/figures/076-fig1.webp",
+      "kind": "source-detail",
+      "width": 539,
+      "height": 148
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        140,
+        590,
+        235,
+        655
+      ],
+      "caption": "第13题四棱锥图",
+      "src": "book/typeset/practice-a/figures/076-fig2.webp",
+      "kind": "source-detail",
+      "width": 165,
+      "height": 160
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        560,
+        165,
+        705,
+        280
+      ],
+      "caption": "第14题四棱锥图",
+      "src": "book/typeset/practice-a/figures/076-fig3.webp",
+      "kind": "source-detail",
+      "width": 252,
+      "height": 283
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/076.webp",
+    "sha256": "b8cfe7b7124817b19ed091769c909a2a06a3483b257d52c819931c909425607d"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 17224,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 18575
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

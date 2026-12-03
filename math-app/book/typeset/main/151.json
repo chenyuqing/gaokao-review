@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 151,
+  "kind": "transcription",
+  "markdown": "# 第七章 立体几何与空间向量\n\nDI QI ZHANG\n\n## 第 1 讲 基本立体图形及其表面积与体积\n\n**课标要求** 1. 掌握柱体、锥体、台体、球及简单组合体的结构特征，并能运用这些特征描述现实生活中简单物体的结构. 2. 知道球、棱柱、棱锥、棱台、圆柱、圆锥和圆台的表面积和体积的计算公式，能用公式解决简单的实际问题. 3. 能用斜二测画法画出简单空间图形(球、柱体、锥体、台体及其简单组合体)的直观图.\n\n### 必备知识·自主排查\n\n#### 知识梳理\n\n1. 空间几何体的结构特征\n\n(1) 多面体的结构特征\n\n| 名称 | 棱柱 | 棱锥 | 棱台 |\n| :---: | :---: | :---: | :---: |\n| 图形 | ![棱柱](figure:fig1) | ![棱锥](figure:fig2) | ![棱台](figure:fig3) |\n| 底面 | 互相 $\\underline{\\quad\\boxed{1}\\quad}$<br>且 $\\underline{\\quad\\boxed{2}\\quad}$ | 多边形 | 互相 $\\underline{\\quad\\boxed{3}\\quad}$<br>且 $\\underline{\\quad\\boxed{4}\\quad}$ |\n| 侧棱 | $\\underline{\\quad\\boxed{5}\\quad}$ | 相交于 $\\underline{\\quad\\boxed{6}\\quad}$，<br>但不一定相等 | 延长线交于<br>$\\underline{\\quad\\boxed{7}\\quad}$ |\n| 侧面<br>形状 | $\\underline{\\quad\\boxed{8}\\quad}$ | $\\underline{\\quad\\boxed{9}\\quad}$ | $\\underline{\\quad\\boxed{10}\\quad}$ |\n\n(2) 旋转体的结构特征\n\n| 名称 | 圆柱 | 圆锥 | 圆台 | 球 |\n| :---: | :---: | :---: | :---: | :---: |\n| 图形 | ![圆柱](figure:fig4) | ![圆锥](figure:fig5) | ![圆台](figure:fig6) | ![球](figure:fig7) |\n| 母线 | 互相平行且相等，$\\underline{\\quad\\boxed{11}\\quad}$<br>于底面 | 相交于<br>一点 | 延长线<br>交于一点 | |\n\n| 轴截面 | $\\underline{\\quad\\boxed{12}\\quad}$ | $\\underline{\\quad\\boxed{13}\\quad}$ | $\\underline{\\quad\\boxed{14}\\quad}$ | $\\underline{\\quad\\boxed{15}\\quad}$ |\n| :---: | :---: | :---: | :---: | :---: |\n| 侧面<br>展开<br>图 | $\\underline{\\quad\\boxed{16}\\quad}$ | $\\underline{\\quad\\boxed{17}\\quad}$ | $\\underline{\\quad\\boxed{18}\\quad}$ | |\n\n2. 直观图\n\n(1) 画法：常用 $\\underline{\\quad\\boxed{19}\\quad}$\n\n(2) 规则：① 原图形中 $x$ 轴、$y$ 轴、$z$ 轴两两垂直，直观图中，$x'$ 轴、$y'$ 轴相交于点 $O'$，且 $\\angle x'O'y' = \\underline{\\quad\\boxed{20}\\quad}$，$z'$ 轴与 $x'$ 轴和 $y'$ 轴所在平面 $\\underline{\\quad\\boxed{21}\\quad}$。② 原图形中平行于坐标轴的线段，直观图中仍 $\\underline{\\quad\\boxed{22}\\quad}$，平行于 $x$ 轴和 $z$ 轴的线段在直观图中保持原长度 $\\underline{\\quad\\boxed{23}\\quad}$，平行于 $y$ 轴的线段在直观图中长度变为原来的 $\\underline{\\quad\\boxed{24}\\quad}$。\n\n3. 圆柱、圆锥、圆台的侧面展开图及侧面积公式\n\n| 名称 | 圆柱 | 圆锥 | 圆台 |\n| :---: | :---: | :---: | :---: |\n| 侧面<br>展开图 | ![圆柱侧面展开图](figure:fig8) | ![圆锥侧面展开图](figure:fig9) | ![圆台侧面展开图](figure:fig10) |\n| 侧面积<br>公式 | $S_{\\text{圆柱侧}} = \\underline{\\quad\\boxed{25}\\quad}$ | $S_{\\text{圆锥侧}} = \\underline{\\quad\\boxed{26}\\quad}$ | $S_{\\text{圆台侧}} = \\underline{\\quad\\boxed{27}\\quad}$ |\n\n**提醒** 几何体的侧面积是指(各个)侧面面积之和，而表面积是侧面积与所有底面面积之和.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        134,
+        495,
+        240,
+        590
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/151-fig1.svg",
+      "kind": "source-trace",
+      "width": 194,
+      "height": 243,
+      "sourceDetail": "book/typeset/main/figures/151-fig1.webp",
+      "cropPixels": [
+        228,
+        1211,
+        422,
+        1454
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "22677ac49c4416901286dbb4f383ae3671812a222544c4554b311bc7633ce925"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        255,
+        494,
+        368,
+        590
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/151-fig2.svg",
+      "kind": "source-trace",
+      "width": 206,
+      "height": 246,
+      "sourceDetail": "book/typeset/main/figures/151-fig2.webp",
+      "cropPixels": [
+        438,
+        1208,
+        644,
+        1454
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "83faa1734f2076fe3ddea435528db2a0018b69e698aed05ad9c592338219c71a"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        380,
+        499,
+        478,
+        588
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/151-fig3.svg",
+      "kind": "source-trace",
+      "width": 180,
+      "height": 228,
+      "sourceDetail": "book/typeset/main/figures/151-fig3.webp",
+      "cropPixels": [
+        655,
+        1221,
+        835,
+        1449
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "ec9f13dcf82d7acb996021e65428bfefeebd1f9315bf00f84fad272a7a6f2e25"
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        135,
+        804,
+        218,
+        876
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/151-fig4.svg",
+      "kind": "source-trace",
+      "width": 162,
+      "height": 196,
+      "sourceDetail": "book/typeset/main/figures/151-fig4.webp",
+      "cropPixels": [
+        229,
+        1970,
+        391,
+        2166
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "5a4fd7d1cc13d70d407cb8f26e101c9e18b7215db8408f0835e072f38cb99912"
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        238,
+        801,
+        316,
+        876
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/151-fig5.svg",
+      "kind": "source-trace",
+      "width": 155,
+      "height": 194,
+      "sourceDetail": "book/typeset/main/figures/151-fig5.webp",
+      "cropPixels": [
+        404,
+        1962,
+        559,
+        2156
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "cc4add656dedb3aad9810f7947d04126ec17a027cbb82630bae2009b3c91cdb7"
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        324,
+        803,
+        402,
+        874
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/151-fig6.svg",
+      "kind": "source-trace",
+      "width": 154,
+      "height": 185,
+      "sourceDetail": "book/typeset/main/figures/151-fig6.webp",
+      "cropPixels": [
+        557,
+        1967,
+        711,
+        2152
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "4b4bbeda62020f2835323af7184bc27da3f0bd60a24fb4bef36a35f8e4940bbf"
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        408,
+        809,
+        490,
+        875
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/151-fig7.svg",
+      "kind": "source-trace",
+      "width": 170,
+      "height": 175,
+      "sourceDetail": "book/typeset/main/figures/151-fig7.webp",
+      "cropPixels": [
+        698,
+        1979,
+        868,
+        2154
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "574bdc6bd85201ecbfa75930cfc671d94fa7d67c320bb21071d66ae2f114dba5"
+    },
+    {
+      "id": "fig8",
+      "bbox": [
+        595,
+        780,
+        708,
+        844
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/151-fig8.svg",
+      "kind": "source-trace",
+      "width": 210,
+      "height": 167,
+      "sourceDetail": "book/typeset/main/figures/151-fig8.webp",
+      "cropPixels": [
+        1025,
+        1911,
+        1235,
+        2078
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "65e39a34a221b1a088d2d0598c814b68d7e6b749e54b5b44f3ab1dbc83f828ea"
+    },
+    {
+      "id": "fig9",
+      "bbox": [
+        726,
+        780,
+        810,
+        849
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/151-fig9.svg",
+      "kind": "source-trace",
+      "width": 169,
+      "height": 183,
+      "sourceDetail": "book/typeset/main/figures/151-fig9.webp",
+      "cropPixels": [
+        1243,
+        1911,
+        1412,
+        2094
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "01b971038c625eff2cf4f5f8e34d7f06ceb23557bfe06607e2637601305b6d11"
+    },
+    {
+      "id": "fig10",
+      "bbox": [
+        823,
+        778,
+        920,
+        849
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/151-fig10.svg",
+      "kind": "source-trace",
+      "width": 191,
+      "height": 188,
+      "sourceDetail": "book/typeset/main/figures/151-fig10.webp",
+      "cropPixels": [
+        1414,
+        1906,
+        1605,
+        2094
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "b11bbea25e83234920e883cc07bab952c8a91808cf54161e9d752077b0f4e84f"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/151.webp",
+    "sha256": "d39847602dbedc99a7edfc973aab540a605be9a5d8d636496fd2b80e288c1771"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 11185,
+      "total_tokens": 12616,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9647
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

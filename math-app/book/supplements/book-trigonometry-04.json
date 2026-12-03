@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "book-trigonometry-04",
+  "markdown": "# 第3讲 两角和、差及倍角公式——修订解答\n\n> 只处理 PDF 第86—88页中第3讲；第88页出现的第4讲内容不纳入。源图核对：题型一例1(1)条件为 $\\cos(\\alpha+\\beta)=\\sin(\\alpha-\\beta)$，不是减号；题型三例3(1)按原题条件无解，详见该题。\n\n## PDF第86页\n\n### 主干知识\n\n差角公式：$\\sin(\\alpha-\\beta)=\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta$，$\\cos(\\alpha-\\beta)=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta$，$\\tan(\\alpha-\\beta)=\\dfrac{\\tan\\alpha-\\tan\\beta}{1+\\tan\\alpha\\tan\\beta}$。\n\n和角公式：$\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta$，$\\cos(\\alpha+\\beta)=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta$，$\\tan(\\alpha+\\beta)=\\dfrac{\\tan\\alpha+\\tan\\beta}{1-\\tan\\alpha\\tan\\beta}$。\n\n二倍角公式：$\\sin2\\alpha=2\\sin\\alpha\\cos\\alpha$，$\\cos2\\alpha=\\cos^2\\alpha-\\sin^2\\alpha=2\\cos^2\\alpha-1=1-2\\sin^2\\alpha$，$\\tan2\\alpha=\\dfrac{2\\tan\\alpha}{1-\\tan^2\\alpha}$。\n\n关系：把差角公式中的 $\\beta$ 换成 $-\\beta$ 得和角公式；把和角公式中的 $\\beta$ 取为 $\\alpha$ 得二倍角公式；正弦式除以余弦式得相应正切公式。正切公式需在各正切及相应分母有意义时使用。\n\n### 练基本技能1\n\n$$\\sin15^\\circ\\sin45^\\circ-\\cos15^\\circ\\cos45^\\circ=-\\cos(15^\\circ+45^\\circ)=-\\cos60^\\circ=-\\frac12.$$\n\n答案：C。\n\n### 练基本技能2\n\n$$\\cos2\\alpha=1-2\\sin^2\\alpha=\\frac13\\Rightarrow \\sin^2\\alpha=\\frac13.$$\n\n$\\alpha$ 为第四象限角，故 $\\sin\\alpha<0$，所以\n\n$$\\sin\\alpha=-\\sqrt{\\frac13}=-\\frac{\\sqrt3}{3}.$$\n\n答案：C。\n\n### 练基本技能3\n\nA项：$\\sin^26^\\circ-\\cos^26^\\circ=-\\cos12^\\circ\\ne\\cos12^\\circ$，错误。\n\nB项：$4\\sin15^\\circ\\cos15^\\circ=2\\sin30^\\circ=1$，正确。\n\nC项：$\\sin6^\\circ-\\cos6^\\circ=\\sqrt2\\sin(6^\\circ-45^\\circ)=-\\sqrt2\\sin39^\\circ$，正确。\n\nD项：$\\dfrac{\\sqrt3-\\tan15^\\circ}{1+\\sqrt3\\tan15^\\circ}=\\tan(60^\\circ-15^\\circ)=\\tan45^\\circ=1$，正确。\n\n答案：B、C、D。\n\n### 练基本技能4\n\n设每个正方形边长为 $1$。由图可得\n\n$$\\tan\\alpha=\\frac13,\\qquad \\tan\\beta=\\frac12.$$\n\n因此\n\n$$\\tan(\\beta-\\alpha)=\\frac{\\tan\\beta-\\tan\\alpha}{1+\\tan\\alpha\\tan\\beta}=\\frac{\\frac12-\\frac13}{1+\\frac16}=\\frac17.$$\n\n答案：$\\dfrac17$。\n\n### 练基本技能5\n\n展开得\n\n$$\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta=\\frac16,\\qquad \\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta=\\frac13.$$\n\n相加、相减得\n\n$$\\cos\\alpha\\cos\\beta=\\frac14,\\qquad \\sin\\alpha\\sin\\beta=-\\frac1{12}.$$\n\n所以\n\n$$\\tan\\alpha\\tan\\beta=\\frac{\\sin\\alpha\\sin\\beta}{\\cos\\alpha\\cos\\beta}=\\frac{-\\frac1{12}}{\\frac14}=-\\frac13.$$\n\n答案：$-\\dfrac13$。\n\n## PDF第87页\n\n### 题型一 例1(1)\n\n源图条件为 $\\cos(\\alpha+\\beta)=\\sin(\\alpha-\\beta)$。展开：\n\n$$\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta=\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta.$$\n\n整理得\n\n$$(\\cos\\beta+\\sin\\beta)(\\cos\\alpha-\\sin\\alpha)=0.$$\n\n因 $\\beta$ 为锐角，$\\cos\\beta+\\sin\\beta>0$，故 $\\cos\\alpha=\\sin\\alpha$。又 $\\alpha$ 为锐角，所以 $\\alpha=\\dfrac\\pi4$。于是\n\n$$2\\cos^2\\alpha-\\sin^2\\alpha=2\\cdot\\frac12-\\frac12=\\frac12,$$\n\n$$\\frac1{2\\cos^2\\alpha-\\sin^2\\alpha}=2.$$\n\n答案：C。\n\n### 题型一 例1(2)\n\n令 $u=\\tan^2\\beta>0$。由 $\\dfrac{\\tan\\alpha}{\\tan\\beta}=3$ 得 $\\tan\\alpha=3\\tan\\beta$。于是\n\n$$\\sin^2(\\alpha-\\beta)=\\frac{(3\\tan\\beta-\\tan\\beta)^2}{(1+9\\tan^2\\beta)(1+\\tan^2\\beta)}=\\frac{4u}{(1+9u)(1+u)}=\\frac19.$$\n\n所以\n\n$$9u^2-26u+1=0.$$\n\n又\n\n$$\\tan(\\alpha+\\beta)=\\frac{4\\tan\\beta}{1-3u},$$\n\n且 $u\\ne\\dfrac13$。因此\n\n$$\\cos(2\\alpha+2\\beta)=\\frac{(1-3u)^2-16u}{(1-3u)^2+16u}=\\frac{9u^2-22u+1}{9u^2+10u+1}=\\frac{4u}{36u}=\\frac19.$$\n\n答案：$\\dfrac19$。\n\n### 题型一 对点训练1\n\n条件即 $\\tan\\alpha=3\\tan\\beta$。因为 $\\sin(\\alpha\\pm\\beta)=\\cos\\alpha\\cos\\beta(\\tan\\alpha\\pm\\tan\\beta)$，所以\n\n$$\\frac{\\sin(\\alpha-\\beta)}{\\sin(\\alpha+\\beta)}=\\frac{3\\tan\\beta-\\tan\\beta}{3\\tan\\beta+\\tan\\beta}=\\frac12.$$\n\n故\n\n$$\\sin(\\alpha-\\beta)=\\frac12\\cdot\\frac13=\\frac16.$$\n\n答案：C。\n\n### 题型一 对点训练2\n\n$$\\sqrt2\\sin a=\\sin\\left(a-\\frac\\pi4\\right)=\\frac{\\sqrt2}{2}(\\sin a-\\cos a).$$\n\n所以 $2\\sin a=\\sin a-\\cos a$，即 $\\sin a=-\\cos a$。因此 $\\cos2a=0$，$\\cos^2a=\\dfrac12$，从而\n\n$$\\cos2a+\\cos^2a=\\frac12.$$\n\n答案：$\\dfrac12$。\n\n### 题型二 例2(1)\n\n因为 $10^\\circ+50^\\circ=60^\\circ$，所以\n\n$$\\frac{\\tan10^\\circ+\\tan50^\\circ}{1-\\tan10^\\circ\\tan50^\\circ}=\\tan60^\\circ=\\sqrt3.$$\n\n于是原式\n\n$$=\\sqrt3(1-\\tan10^\\circ\\tan50^\\circ)+\\sqrt3\\tan10^\\circ\\tan50^\\circ=\\sqrt3.$$\n\n答案：B。\n\n### 题型二 例2(2)\n\n$$\\sin\\alpha-\\cos\\left(\\alpha-\\frac\\pi6\\right)=\\sin\\alpha-\\left(\\frac{\\sqrt3}{2}\\cos\\alpha+\\frac12\\sin\\alpha\\right)=\\sin\\left(\\alpha-\\frac\\pi3\\right).$$\n\n所以 $\\sin\\left(\\alpha-\\dfrac\\pi3\\right)=\\dfrac13$，从而\n\n$$\\cos\\left(2\\alpha-\\frac{2\\pi}{3}\\right)=1-2\\sin^2\\left(\\alpha-\\frac\\pi3\\right)=1-\\frac29=\\frac79.$$\n\n答案：$\\dfrac79$。\n\n### 题型二 对点训练1\n\n因为 $\\cos(110^\\circ-x)=\\sin(x-20^\\circ)$，所以原式为\n\n$$\\sin(65^\\circ-x)\\cos(x-20^\\circ)+\\cos(65^\\circ-x)\\sin(x-20^\\circ)=\\sin45^\\circ=\\frac{\\sqrt2}{2}.$$\n\n答案：C。\n\n### 题型二 对点训练2\n\n对 $k=1,2,\\ldots,22$，有\n\n$$\\tan(45^\\circ-k^\\circ)=\\frac{1-\\tan k^\\circ}{1+\\tan k^\\circ},$$\n\n所以\n\n$$(1+\\tan k^\\circ)[1+\\tan(45^\\circ-k^\\circ)]=2.$$\n\n将 $1^\\circ$ 与 $44^\\circ$、$2^\\circ$ 与 $43^\\circ$、……、$22^\\circ$ 与 $23^\\circ$ 配对，共 $22$ 对，故原式为\n\n$$2^{22}=4194304.$$\n\n答案：$4194304$。\n\n### 题型三 例3(1)\n\n先检查原题边界。由 $\\cos2\\alpha=\\dfrac{\\sqrt{10}}{10}>0$ 且 $\\alpha$ 为钝角，得\n\n$$\\alpha\\in\\left(\\frac{3\\pi}{4},\\pi\\right).$$\n\n又 $\\alpha<\\beta<\\pi$，所以\n\n$$0<\\beta-\\alpha<\\pi-\\alpha<\\frac\\pi4,$$\n\n从而\n\n$$\\cos(\\alpha-\\beta)=\\cos(\\beta-\\alpha)>\\cos\\frac\\pi4=\\frac{\\sqrt2}{2}.$$\n\n但题设给出 $\\cos(\\alpha-\\beta)=\\dfrac{\\sqrt5}{5}<\\dfrac{\\sqrt2}{2}$，矛盾。因此按原题条件无满足条件的 $\\alpha,\\beta$，四个选项均不成立。\n\n若忽略 $\\beta<\\pi$ 这一边界，仅形式地取 $\\sin(\\alpha-\\beta)=-\\dfrac{2\\sqrt5}{5}$、$\\sin2\\alpha=-\\dfrac{3\\sqrt{10}}{10}$，会算出 $\\cos(\\alpha+\\beta)=\\dfrac{7\\sqrt2}{10}$，但对应 $\\beta>\\pi$，不是钝角，故不能作为严格答案。\n\n### 题型三 例3(2)\n\n因为 $\\alpha,\\beta$ 为锐角，$\\alpha+\\beta\\in(0,\\pi)$。又\n\n$$\\cos(\\alpha+\\beta)=-\\frac{\\sqrt5}{5},$$\n\n所以\n\n$$\\sin(\\alpha+\\beta)=\\frac{2\\sqrt5}{5},\\qquad \\tan(\\alpha+\\beta)=-2.$$\n\n令 $t=\\tan\\beta>0$。由和角公式\n\n$$\\frac{\\frac43+t}{1-\\frac43t}=-2\\Rightarrow t=2.$$\n\n于是\n\n$$\\tan(\\alpha-\\beta)=\\frac{\\frac43-2}{1+\\frac43\\cdot2}=-\\frac{2}{11}.$$\n\n答案：$-\\dfrac{2}{11}$。\n\n## PDF第88页本讲部分\n\n### 题型三 对点训练1\n\n令 $\\theta=\\alpha+\\dfrac\\pi4$。由 $\\alpha\\in\\left(0,\\dfrac\\pi2\\right)$ 得 $\\theta\\in\\left(\\dfrac\\pi4,\\dfrac{3\\pi}{4}\\right)$。又 $\\cos\\theta=\\dfrac35>0$，故 $\\theta\\in\\left(\\dfrac\\pi4,\\dfrac\\pi2\\right)$，$\\sin\\theta=\\dfrac45$。\n\n$$\\sin\\alpha=\\sin\\left(\\theta-\\frac\\pi4\\right)=\\frac45\\cdot\\frac{\\sqrt2}{2}-\\frac35\\cdot\\frac{\\sqrt2}{2}=\\frac{\\sqrt2}{10}.$$\n\n答案：A。\n\n### 题型三 对点训练2\n\n令 $x=2\\alpha\\in(0,\\pi)$。由题设\n\n$$\\sin x\\cos\\beta+\\cos x\\sin\\beta=3\\sin\\beta.$$\n\n因为 $\\beta$ 为锐角，$\\cos\\beta>0$，两边除以 $\\cos\\beta$ 得\n\n$$\\tan\\beta=\\frac{\\sin x}{3-\\cos x}.$$\n\n设 $f(x)=\\dfrac{\\sin x}{3-\\cos x}$，则\n\n$$f'(x)=\\frac{3\\cos x-1}{(3-\\cos x)^2}.$$\n\n故最大值在 $\\cos x=\\dfrac13$ 时取得，此时\n\n$$\\tan\\beta=\\frac{\\frac{2\\sqrt2}{3}}{3-\\frac13}=\\frac{\\sqrt2}{4}.$$\n\n端点处 $f(x)\\to0$，且 $\\cos x=\\dfrac13$ 时对应的 $\\beta$ 为锐角，故最大值可取。\n\n答案：$\\dfrac{\\sqrt2}{4}$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "PDF86:理主干知识填空",
+    "PDF86:练基本技能1",
+    "PDF86:练基本技能2",
+    "PDF86:练基本技能3",
+    "PDF86:练基本技能4",
+    "PDF86:练基本技能5",
+    "PDF87:题型一例1(1)",
+    "PDF87:题型一例1(2)",
+    "PDF87:题型一对点训练1",
+    "PDF87:题型一对点训练2",
+    "PDF87:题型二例2(1)",
+    "PDF87:题型二例2(2)",
+    "PDF87:题型二对点训练1",
+    "PDF87:题型二对点训练2",
+    "PDF87:题型三例3(1)",
+    "PDF87:题型三例3(2)",
+    "PDF88:题型三对点训练1",
+    "PDF88:题型三对点训练2"
+  ],
+  "checks": [
+    "PDF86:理主干知识填空：已核对差角、和角、二倍角公式及推导关系，正切公式的定义域条件已注明。",
+    "PDF86:练基本技能1：$-\\cos(15^\\circ+45^\\circ)=-\\cos60^\\circ=-\\frac12$，选C。",
+    "PDF86:练基本技能2：由 $1-2\\sin^2\\alpha=\\frac13$ 得 $|\\sin\\alpha|=\\frac{\\sqrt3}{3}$，第四象限取负，选C。",
+    "PDF86:练基本技能3：A为 $-\\cos12^\\circ$，错；B为1，C为 $-\\sqrt2\\sin39^\\circ$，D为 $\\tan45^\\circ=1$，故选BCD。",
+    "PDF86:练基本技能4：由图得 $\\tan\\alpha=\\frac13$、$\\tan\\beta=\\frac12$，差正切为 $\\frac17$。",
+    "PDF86:练基本技能5：$\\cos\\alpha\\cos\\beta=\\frac14$、$\\sin\\alpha\\sin\\beta=-\\frac1{12}$，比值为 $-\\frac13$。",
+    "PDF87:题型一例1(1)：源图条件为等号，化简得 $(\\cos\\beta+\\sin\\beta)(\\cos\\alpha-\\sin\\alpha)=0$，故 $\\alpha=\\frac\\pi4$，所求为2，选C。",
+    "PDF87:题型一例1(2)：由 $9u^2-26u+1=0$ 代入 $\\cos(2\\alpha+2\\beta)=\\frac{9u^2-22u+1}{9u^2+10u+1}$，得 $\\frac19$。",
+    "PDF87:题型一对点训练1：$\\tan\\alpha=3\\tan\\beta$，故 $\\sin(\\alpha-\\beta)=\\frac12\\sin(\\alpha+\\beta)=\\frac16$，选C。",
+    "PDF87:题型一对点训练2：$\\sin a=-\\cos a$，故 $\\cos2a=0$、$\\cos^2a=\\frac12$，和为 $\\frac12$。",
+    "PDF87:题型二例2(1)：用 $\\tan60^\\circ$ 逆用和角正切公式，原式为 $\\sqrt3$，选B。",
+    "PDF87:题型二例2(2)：原式化为 $\\sin(\\alpha-\\frac\\pi3)=\\frac13$，故所求 $\\cos2(\\alpha-\\frac\\pi3)=\\frac79$。",
+    "PDF87:题型二对点训练1：$\\cos(110^\\circ-x)=\\sin(x-20^\\circ)$，原式为 $\\sin45^\\circ=\\frac{\\sqrt2}{2}$，选C。",
+    "PDF87:题型二对点训练2：$1^\\circ$ 与 $44^\\circ$ 等配成22对，每对乘积为2，结果 $2^{22}=4194304$。",
+    "PDF87:题型三例3(1)：边界检验显示 $\\alpha>\\frac{3\\pi}{4}$ 且 $\\beta<\\pi$ 推出 $\\cos(\\alpha-\\beta)>\\frac{\\sqrt2}{2}$，与 $\\frac{\\sqrt5}{5}$ 矛盾；原题无解，形式值 $\\frac{7\\sqrt2}{10}$ 不可作为严格答案。",
+    "PDF87:题型三例3(2)：$\\tan(\\alpha+\\beta)=-2$ 解得 $\\tan\\beta=2$，故 $\\tan(\\alpha-\\beta)=-\\frac{2}{11}$。",
+    "PDF88:题型三对点训练1：$\\sin(\\alpha+\\frac\\pi4)=\\frac45$，差角计算得 $\\sin\\alpha=\\frac{\\sqrt2}{10}$，选A。",
+    "PDF88:题型三对点训练2：$f'(x)=\\frac{3\\cos x-1}{(3-\\cos x)^2}$，最大值在 $\\cos x=\\frac13$，为 $\\frac{\\sqrt2}{4}$，且可取。"
+  ],
+  "source": {
+    "digest": "f897fb5baf54805e8ede0f2c7845b347b3d64e45c314bf94a5a273f6afd1528c",
+    "pages": [
+      {
+        "volume": "innovation",
+        "page": 86,
+        "sha256": "21341d0c47f634a1a3c53dc552323845805109ab205f2f29b3c795545a5b3f16"
+      },
+      {
+        "volume": "innovation",
+        "page": 87,
+        "sha256": "80b0fcae952be0a3e5eecb43514b46b2a6db5c4d7018c4cc5ed201367a44a514"
+      },
+      {
+        "volume": "innovation",
+        "page": 88,
+        "sha256": "d9e26d2d759036b7fcce1a983caffa5a90f1319d9e3fb205ca486b95f058fb1a"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 22835,
+        "completion_tokens_details": {
+          "reasoning_tokens": 16322
+        },
+        "prompt_tokens": 11580,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 34415
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 17693,
+        "completion_tokens_details": {
+          "reasoning_tokens": 12914
+        },
+        "prompt_tokens": 18043,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 35736
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "PDF87:题型一例1(1)：源图中条件符号为等号，候选依据OCR减号将其列入 unresolved 错误；重新计算得 $\\alpha=\\frac\\pi4$，答案C，$2$。",
+      "PDF87:题型三例3(1)：候选只作形式计算，未检查 $\\alpha,\\beta$ 均为钝角且 $\\alpha<\\beta$ 的边界；原题条件实际矛盾，严格结论为无解，形式值C不成立。",
+      "PDF86:练基本技能2：候选对A项的说明中把 $|\\sin\\alpha|$ 误写成 $\\frac{\\sqrt6}{3}$；应为 $|\\sin\\alpha|=\\frac{\\sqrt3}{3}$，最终答案C不变。"
+    ],
+    "unresolved": [],
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "method": "source-preserving-editorial-change",
+        "previousDigest": "b787bff8075d46bf09cd28b37b060691becbe996acd60fc52703089cbdc5dc51",
+        "currentDigest": "83f9bb5f1ad1b89e562dec0c57b368926409b5019bc282f9a27546b17b2edfaa",
+        "pages": [
+          "innovation/086"
+        ],
+        "note": "逐项核对改动只涉及方法流程图转录、重复图移除及标点；练习、例题条件和答案未变，沿用已有模型复核，不表示新增模型复核。"
+      },
+      {
+        "date": "2026-12-03",
+        "method": "source-preserving-layout-change",
+        "pages": [
+          "innovation/086"
+        ],
+        "previousDigest": "83f9bb5f1ad1b89e562dec0c57b368926409b5019bc282f9a27546b17b2edfaa",
+        "currentDigest": "f897fb5baf54805e8ede0f2c7845b347b3d64e45c314bf94a5a273f6afd1528c",
+        "note": "源图灯笼照片补回或公式表拆为段落，题目条件、计算和答案未变；沿用已有模型复核，不表示重新调用模型。"
+      }
+    ]
+  }
+}

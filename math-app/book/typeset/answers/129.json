@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 129,
+  "kind": "transcription",
+  "markdown": "![△ABD与△ACD示意图](figure:fig1)\n4.解析：选 ABD. 如图，在 $\\triangle ABD$ 中，易知 $B=45^\\circ$，由 $\\frac{AD}{\\sin 45^\\circ}=\\frac{AB}{\\sin 60^\\circ}=\\frac{12\\sqrt6}{\\frac{\\sqrt3}{2}}=24\\sqrt2$，得 $AD=24$ 海里，A 正确；在 $\\triangle ACD$ 中，由余弦定理得 $CD^2=AC^2+AD^2-2AC\\cdot AD\\cos 30^\\circ=(12\\sqrt3)^2+24^2-2\\times12\\sqrt3\\times24\\times\\frac{\\sqrt3}{2}=144$，所以 $CD=12$ 海里，B 正确；由正弦定理得 $\\frac{CD}{\\sin 30^\\circ}=\\frac{AC}{\\sin\\angle CDA}$，得 $\\sin\\angle CDA=\\frac{\\sqrt3}{2}$，故 $\\angle CDA=60^\\circ$ 或 $\\angle CDA=120^\\circ$，因为 $AD>AC$，故 $\\angle CDA$ 为锐角，所以 $\\angle CDA=60^\\circ$，C 错误，D 正确。\n\n![△MON示意图](figure:fig2)\n5.解析：由题意画示意图，如图所示，$OM=AO\\tan45^\\circ=30\\text{ m}$，$ON=AO\\tan30^\\circ=10\\sqrt3\\text{ m}$，在 $\\triangle MON$ 中，由余弦定理得，$MN=\\sqrt{900+300-2\\times30\\times10\\sqrt3\\times\\frac{\\sqrt3}{2}}=10\\sqrt3\\text{ m}$。即两条船相距 $10\\sqrt3\\text{ m}$。\n答案：$10\\sqrt3$\n\n6.解析：在 $\\triangle PBC$ 中，$C=45^\\circ$，$\\angle BPC=75^\\circ-45^\\circ=30^\\circ$，由正弦定理得 $\\frac{PB}{\\sin C}=\\frac{BC}{\\sin\\angle BPC}$，即 $PB=\\frac{BC\\cdot\\sin C}{\\sin\\angle BPC}=\\frac{800\\sqrt3\\times\\frac{\\sqrt2}{2}}{\\frac12}=800\\sqrt6\\text{ m}$，在 $\\triangle PAB$ 中，$A=60^\\circ$，$\\angle APB=180^\\circ-75^\\circ-60^\\circ=45^\\circ$，由正弦定理得 $\\frac{AB}{\\sin\\angle APB}=\\frac{PB}{\\sin A}$，即 $AB=\\frac{PB\\cdot\\sin\\angle APB}{\\sin A}=\\frac{800\\sqrt6\\times\\frac{\\sqrt2}{2}}{\\frac{\\sqrt3}{2}}=1600\\text{ m}$，所以 $DE=AB-AD-EB=1600-500-300=800\\text{ m}$。\n答案：800\n\n7.解析：(1)由题意知，圆形木板的直径 $2R=\\sqrt{5^2+10^2}=5\\sqrt5\\text{ (cm)}$。由于 $\\triangle ABC$ 为该圆的内接三角形，所以由正弦定理得 $\\sin C=\\frac{c}{2R}=\\frac{4\\sqrt5}{5\\sqrt5}=\\frac45$。\n(2)由于 $S_{\\triangle ABC}=\\frac12 ab\\sin C=8$，所以 $ab=20$。又 $a>c$，所以 $A>C$，则 $C\\in(0,\\frac{\\pi}{2})$，所以 $\\cos C=\\frac35$。由余弦定理得 $(4\\sqrt5)^2=a^2+b^2-2ab\\times\\frac35$，所以 $a^2+b^2=104$，则 $(a+b)^2=144$，故 $a+b=12$（负值已舍去）。所以 $\\triangle ABC$ 的周长为 $(12+4\\sqrt5)\\text{ cm}$。\n\n8.解析：由题意知 $AB\\perp$ 平面 $BCD$，则点 $A$ 到平面 $BCD$ 的距离即为 $AB$ 的长度，设 $BC=x\\text{ m}$，则 $AB=x\\text{ m}$，故 $BD=\\sqrt3 x\\text{ m}$。\n\n在 $\\triangle BCD$ 中，由余弦定理得 $BD^2=BC^2+CD^2-2BC\\cdot CD\\cos\\angle BCD$，即 $3x^2=x^2+600^2-2\\times600x\\times\\cos120^\\circ$，整理得 $x^2-300x-180000=0$，解得 $x=-300$（舍去）或 $x=600$。$BF=\\frac12 EF=600\\sqrt3\\text{ m}$，设圆弧所在圆的半径为 $R\\text{ m}$，圆心为 $O$，如图，则 $(R-600)^2+BF^2=R^2$，所以 $R=1200$，所以 $\\angle EOF=\\frac{2\\pi}{3}$，故彩虹（$\\widehat{EAF}$）的长度为 $\\frac{2\\pi}{3}\\times1200=800\\pi\\text{ m}$。\n答案：$1200$  $800\\pi$\n\n![圆弧EAF与弦EF示意图](figure:fig3)\n9.解析：(1)因为 $b\\cos C+\\sqrt3 c\\sin B=1+2c=a+2c$【待核对】，所以在 $\\triangle ABC$ 中，由正弦定理得，$\\sin B\\cos C+\\sqrt3\\sin C\\sin B=\\sin A+2\\sin C$，由三角形内角和为 $180^\\circ$ 可得 $\\sin A=\\sin(B+C)$，所以 $\\sin B\\cos C+\\sqrt3\\sin C\\sin B=\\sin(B+C)+2\\sin C=\\sin B\\cos C+\\cos B\\sin C+2\\sin C$，即 $\\sqrt3\\sin C\\sin B-\\cos B\\sin C=2\\sin C$，因为 $0^\\circ<C<180^\\circ$，所以 $\\sin C\\neq0$，所以 $\\sqrt3\\sin B-\\cos B=2$，$\\frac{\\sqrt3}{2}\\sin B-\\frac12\\cos B=1$，即 $\\sin(B-30^\\circ)=1$，又因为 $0^\\circ<B<180^\\circ$，所以 $B-30^\\circ=90^\\circ$，即 $B=120^\\circ$。\n(2)设 $\\angle CDA=\\angle CDA=\\alpha$【待核对】，$\\angle CAD=180^\\circ-2\\alpha$，$\\angle BCA=120^\\circ-\\alpha$，在 $\\triangle ACD$ 中，由正弦定理得 $\\frac{AC}{\\sin D}=\\frac{CD}{\\sin\\angle CAD}$，$CD=\\sqrt3$，所以 $AC=\\frac{\\sqrt3\\sin\\alpha}{\\sin2\\alpha}=\\frac{\\sqrt3}{2\\cos\\alpha}$。在 $\\triangle ABC$ 中，由正弦定理得，$\\frac{AC}{\\sin B}=\\frac{BC}{\\sin\\angle BAC}$，$\\angle BAC=60^\\circ-(120^\\circ-\\alpha)=\\alpha-60^\\circ$，$BC=1$，所以 $AC=\\frac{\\sin120^\\circ}{\\sin(\\alpha-60^\\circ)}$，所以 $\\sin(\\alpha-60^\\circ)=\\cos\\alpha=\\sin(90^\\circ-\\alpha)$【待核对】，解得 $\\alpha=75^\\circ$，所以 $\\sin\\angle BCA=\\sin(120^\\circ-75^\\circ)=\\frac{\\sqrt2}{2}$。\n\n![Rt△HEF与Rt△HFA示意图](figure:fig4)\n10.解析：(1)由题意得，设 $AB=m$ 米，在 $Rt\\triangle ABC$ 中，$\\angle ACB=45^\\circ$，则 $BC=m$。在 $Rt\\triangle ABD$ 中，$\\angle ADB=30^\\circ$，则 $BD=\\sqrt3 m$。在 $\\triangle BCD$ 中，由余弦定理得，$3m^2=m^2+36+2\\times m\\times 6\\times\\frac12$【待核对】，整理得 $2m^2-6m-36=0$，解得 $m=27$ 或 $m=-24$（舍去），所以重兴塔高 $AB=27$ 米。\n(2)过点 $F$ 作 $FH\\perp AB$ 交 $AB$ 于点 $H$，设 $HF=x$，则在 $Rt\\triangle HEF$ 中，$\\tan\\angle EFH=\\frac{20}{x}$，在 $Rt\\triangle HFA$ 中，$\\tan\\angle AFH=\\frac{25}{x}$，$\\tan\\theta=\\tan(\\angle AFH-\\angle EFH)=\\frac{\\frac{25}{x}-\\frac{20}{x}}{1+\\frac{25}{x}\\cdot\\frac{20}{x}}=\\frac{5x}{x^2+500}=\\frac{5}{x+\\frac{500}{x}}\\leq\\frac{5}{2\\sqrt{500}}=\\frac{\\sqrt5}{20}$。\n\n当且仅当 $x=\\frac{500}{x}$，即 $x=10\\sqrt5$ 时等号成立，所以 $\\tan\\theta$ 的最大值为 $\\frac{\\sqrt5}{20}$。\n\n第9讲 正弦、余弦定理的应用(二)\n\n1.解：(1)在 $\\triangle ABC$ 中，$A=\\pi-(B+C)$，所以 $\\sin A=\\sin[\\pi-(B+C)]=\\sin(B+C)=\\sin B\\cos C+\\sin C\\cos B$。由正弦定理，得 $a=b\\cos C+c\\cos B$，又 $a=b\\cos C+c\\sin B$，所以 $\\sin B=\\cos B$，又 $B\\in(0,\\pi)$，所以 $B=\\frac{\\pi}{4}$。\n(2)设 $AB$ 边上的高为 $CD$，则 $CD=\\frac{c}{4}$，且 $\\triangle BCD$ 和 $\\triangle ACD$ 都是直角三角形。又因为 $B=\\frac{\\pi}{4}$，所以 $\\triangle BCD$ 是等腰直角三角形，所以 $BD=CD=\\frac{c}{4}$，$BC=\\frac{\\sqrt2}{4}c$，$A$ 为锐角，如图所示。因为 $AD=AB-BD=\\frac{3}{4}c$，由勾股定理得，$AC^2=AD^2+CD^2$，所以 $AC=\\frac{\\sqrt{10}}{4}c$。在 $\\triangle ABC$ 中，由余弦定理的推论得 $\\cos\\angle ACB=\\frac{a^2+b^2-c^2}{2ab}=\\frac{(\\frac{\\sqrt2}{4}c)^2+(\\frac{\\sqrt{10}}{4}c)^2-c^2}{2\\cdot\\frac{\\sqrt2}{4}c\\cdot\\frac{\\sqrt{10}}{4}c}=-\\frac{\\sqrt5}{5}$。\n\n![△ABC及高CD示意图](figure:fig5)\n2.解：(1)$2c-b=2a\\sin(C-\\frac{\\pi}{6})=a(\\sqrt3\\sin C-\\cos C)$，结合正弦定理得 $2\\sin C-\\sin B=\\sin A(\\sqrt3\\sin C-\\cos C)$，所以 $2\\sin C-\\sin(A+C)=\\sqrt3\\sin A\\sin C-\\sin A\\cos C$，整理得 $2\\sin C=\\sqrt3\\sin A\\sin C+\\cos A\\sin C$。又 $\\sin C\\neq0$，所以 $\\sqrt3\\sin A+\\cos A=2$，即 $\\sin(A+\\frac{\\pi}{6})=1$。又 $0<A<\\pi$，所以 $A=\\frac{\\pi}{3}$。\n(2)$S_{\\triangle ABD}+S_{\\triangle ACD}=S_{\\triangle ABC}$，即 $\\frac12(b+c)\\cdot AD\\cdot\\sin\\frac{\\pi}{6}=\\frac12 bc\\sin\\frac{\\pi}{3}$。整理得 $b+c=\\sqrt3 bc$。由余弦定理 $a^2=b^2+c^2-2bc\\cos\\angle BAC$，得 $b^2+c^2-bc=6$，即 $(b+c)^2-3bc=6$，将 $b+c=\\sqrt3 bc$ 代入得 $3b^2c^2-3bc=6$，$(bc-2)(bc+1)=0$，所以 $bc=2$。所以 $S_{\\triangle ABC}=\\frac12 bc\\sin\\frac{\\pi}{3}=\\frac{\\sqrt3}{2}$。\n\n3.解：(1)由正弦定理得，$\\frac{\\sin C}{\\sin A}=\\frac{2\\cos B}{2\\cos A-\\cos C}$，所以 $2\\sin C\\cos A=2\\sin A\\cos B+\\sin A\\cos C$，即 $2\\sin C=2\\sin A\\cos B+\\sin(A+C)$。又 $A+B+C=\\pi$，所以 $2\\sin(A+B)=2\\sin A\\cos B+\\sin B$，即 $2\\sin B\\cos A=\\sin B$，",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        150,
+        14,
+        215,
+        85
+      ],
+      "caption": "△ABD与△ACD示意图",
+      "src": "book/typeset/answers/figures/129-fig1.webp",
+      "kind": "source-detail",
+      "width": 112,
+      "height": 175
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        155,
+        188,
+        210,
+        231
+      ],
+      "caption": "△MON示意图",
+      "src": "book/typeset/answers/figures/129-fig2.webp",
+      "kind": "source-detail",
+      "width": 96,
+      "height": 105
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        338,
+        96,
+        419,
+        144
+      ],
+      "caption": "圆弧EAF与弦EF示意图",
+      "src": "book/typeset/answers/figures/129-fig3.webp",
+      "kind": "source-detail",
+      "width": 141,
+      "height": 118
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        338,
+        394,
+        439,
+        462
+      ],
+      "caption": "Rt△HEF与Rt△HFA示意图",
+      "src": "book/typeset/answers/figures/129-fig4.webp",
+      "kind": "source-detail",
+      "width": 176,
+      "height": 167
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        680,
+        180,
+        750,
+        260
+      ],
+      "caption": "△ABC及高CD示意图",
+      "src": "book/typeset/answers/figures/129-fig5.webp",
+      "kind": "source-detail",
+      "width": 122,
+      "height": 197
+    }
+  ],
+  "uncertain": [
+    "中栏第9题(2)“设∠CDA=∠CDA=α”处重复，疑为“设∠CDA=α”，位置中栏中部",
+    "中栏第9题(1)“=1+2c=a+2c”处第一个式子疑为“a+2c”，位置中栏中上部",
+    "中栏第10题(1)余弦定理式中“+2×m×6×1/2”字迹稍糊，位置中栏底部",
+    "中栏第9题(2)“sin(α-60°)=cosα=sin(90°-α)”等号稍糊，位置中栏中部"
+  ],
+  "source": {
+    "asset": "book/answers/pages/129.webp",
+    "sha256": "32e7ab70464aaa706a423bccc8a65a8af74a85d3c6bd07a2fd2c07d554b09ca3"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 17217,
+      "completion_tokens_details": {
+        "reasoning_tokens": 13622
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 18568
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

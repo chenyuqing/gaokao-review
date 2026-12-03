@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 21,
+  "kind": "transcription",
+  "markdown": "则\n$$\\begin{cases}\n\\frac{1}{x_1^2}=\\ln x_2+1,\\\\\n\\frac{2}{x_1}=x_2,\n\\end{cases}$$\n可得 $x_2^2-4\\ln x_2-4=0$。\n\n$(x_2>0)$，设 $h(x)=x^2-4\\ln x-4(x>0)$，则\n\n$h'(x)=2x-\\frac{4}{x}=\\frac{2x^2-4}{x}$，令 $h'(x)>0$，解得 $x>\\sqrt{2}$，即 $h(x)$ 在 $(\\sqrt{2},+\\infty)$ 上单调递增；令 $h'(x)<0$，解得 $0<x<\\sqrt{2}$，即 $h(x)$ 在 $(0,\\sqrt{2})$ 上单调递减。\n\n当 $x\\to0$ 时，$h(x)\\to+\\infty$，又 $h(\\sqrt{2})=2-4\\ln\\sqrt{2}-4=-2-2\\ln2<0$，$h(4)>0$，因此函数 $h(x)$ 在 $(0,+\\infty)$ 上有两个零点，即公切线有 $2$ 条。\n\n【答案】$2$\n\n【尝试训练】\n\n1. 解析：选 C。设切线 $l$ 与曲线 $f(x)=e^x$ 的切点为 $(x_1,e^{x_1})$，与曲线 $g(x)=\\ln x+2$ 的切点为 $(x_2,2+\\ln x_2)$，$x_2>0$，$f'(x)=e^x$，$g'(x)=\\frac1x$，则\n\n$$\\begin{cases}\\ne^{x_1}=\\frac1{x_2},\\\\\n2+\\ln x_2-e^{x_1}=e^{x_1}(x_2-x_1),\n\\end{cases}$$\n\n消去 $x_1$，得 $(x_2-1)(1+\\ln x_2)=0$，故\n\n$$\\begin{cases}x_1=0,\\\\x_2=1\\end{cases}\\quad\\text{或}\\quad\\begin{cases}x_1=1,\\\\x_2=\\frac1e,\\end{cases}$$\n\n所以切线 $l$ 的方程为 $y=x+1$ 或 $y=ex$，共 $2$ 条。\n\n2. 解析：选 A。设直线与函数 $f(x)=x^2(x>0)$ 及 $g(x)=ae^x$ 的图象分别相切于点 $A(s,s^2)$，$s>0$，$B(t,ae^t)$，因为 $f'(x)=2x$，$g'(x)=ae^x$，所以切线的斜率 $k=2s=ae^t=\\frac{ae^t-s^2}{t-s}$，整理得 $s=2t-2(t>1)$，代入 $2s=ae^t$，得 $a=\\frac{4t-4}{e^t}$。设 $h(t)=\\frac{4t-4}{e^t}$，$t>1$，问题转化为 $h(t)$ 在 $(1,+\\infty)$ 上的图象与直线 $y=a$ 有两个不同的交点。因为 $h'(t)=\\frac{8-4t}{e^t}$，当 $t\\in(1,2)$ 时，$h'(t)>0$，$h(t)$ 单调递增，当 $t\\in(2,+\\infty)$ 时，$h'(t)<0$，$h(t)$ 单调递减，又 $h(1)=0$，$h(2)=\\frac4{e^2}$，当 $t\\to+\\infty$ 时，$h(t)>0$，且 $h(t)\\to0$。\n\n所以实数 $a$ 的取值范围是 $\\left(0,\\frac4{e^2}\\right)$。\n\n3. 解析：选 A。设切点为 $(x_0,y_0)$，$x_0>0$，因为 $f'(x)=\\frac ax$，$g'(x)=-\\frac1{x^2}$，所以\n\n$$\\begin{cases}\n\\frac{a}{x_0}=-\\frac1{x_0^2},\\\\\ny_0=a\\ln x_0,\\\\\ny_0=\\frac1{x_0}-b,\n\\end{cases}$$\n\n解得 $a=-\\frac1{x_0}$，$b=\\frac1{x_0}+\\frac1{x_0}\\ln x_0$。令 $h(x)=\\frac1x+\\frac1x\\ln x=\\frac{1+\\ln x}{x}$，$x>0$，所以\n\n$$h'(x)=\\frac{\\frac1x\\cdot x-(1+\\ln x)}{x^2}=-\\frac{\\ln x}{x^2},$$\n\n令 $h'(x)=0$，得 $x=1$，由 $h'(x)>0$，得 $0<x<1$，由 $h'(x)<0$，得 $x>1$，所以 $h(x)$ 在 $(0,1)$ 上单调递增，在 $(1,+\\infty)$ 上单调递减，所以 $h(x)_{\\max}=h(1)=1$，所以 $b\\leq1$，故 $b$ 的最大值为 $1$。\n\n4. 解析：由 $y=x^2+2\\ln x$，$x>0$，得 $y'=2x+\\frac2x$，由题意可得 $2x+\\frac2x=4$，解得 $x=1$，$y=1^2+2\\ln1=1$，则直线 $y=4x+m$ 与曲线 $y=x^2+2\\ln x$ 相切于点 $(1,1)$，所以 $4+m=1$，得 $m=-3$，所以直线 $y=4x-3$ 是曲线 $y=x^3-nx+13$ 的切线，由 $y=x^3-nx+13$，得 $y'=3x^2-n$，设切点为 $(t,t^3-nt+13)$，则 $3t^2-n=4$，且 $t^3-nt+13=4t-3$。联立得 $t^3-(3t^2-4)t+13=4t-3$，解得 $t=2$，所以 $n=8$。所以 $n-m=8-(-3)=11$。\n\n答案：$11$\n\n第 $2$ 讲　导数与函数的单调性\n\n必备知识　自主排查\n\n【知识梳理】\n\n①递增　②递减\n\n【自我诊断】\n\n1. $(1)\\times$　$(2)\\sqrt{}$　$(3)\\times$\n\n2. 解析：选 D。因为在区间 $(0,\\pi)$ 上，$f'(x)=-\\sin x-1<0$ 恒成立，所以 $f(x)$ 在 $(0,\\pi)$ 上单调递减。\n\n3. 解析：选 C。由题图可知，$f(x)$ 在区间 $(-2,1)$，$(1,3)$，$(3,5)$ 上均不单调，故 A，B，D 错误；在区间 $(4,5)$ 上，$f'(x)>0$ 恒成立，所以 $f(x)$ 在区间 $(4,5)$ 上单调递增，故 C 正确。\n\n4. 解析：函数 $f(x)$ 的定义域为 $\\{x\\mid x>0\\}$，由 $f'(x)=1-\\frac1x<0$，得 $0<x<1$，所以函数 $f(x)$ 的单调递减区间为 $(0,1)$。\n\n答案：$(0,1)$\n\n核心考点　师生共研\n\n[考点一]\n\n[例1][解析] (1)由题图可知，函数 $f(x)$ 在 $\\mathbb{R}$ 上单调递增，所以 $f'(x)\\geq0$ 在 $\\mathbb{R}$ 上恒成立，即 $f'(x)$ 的图象不能在 $x$ 轴下方，排除选项 A，D。又函数 $f(x)$ 在 $x=0$ 处切线的斜率为 $0$，所以 $f'(0)=0$，排除选项 C。\n\n(2)由题图可得，当 $0\\leq x\\leq2$ 时，由 $y=x^3f'(x)\\geq0$ 得 $f'(x)\\geq0$，$y=f(x)$ 在 $[0,2]$ 上单调递增；\n\n当 $x>2$ 时，由 $y=x^3f'(x)<0$ 得 $f'(x)<0$，$y=f(x)$ 在 $(2,+\\infty)$ 上单调递减；\n\n当 $x<0$ 时，由 $y=x^3f'(x)>0$ 得 $f'(x)<0$，$y=f(x)$ 在 $(-\\infty,0)$ 上单调递减。综上，函数 $y=f(x)$ 的单调递增区间为 $[0,2]$。\n\n【答案】(1)B　(2)B\n\n[训练]解析：选 C。由题图可得，当 $x\\in(0,1)$ 时，$y=xf'(x)<0$，则 $f'(x)<0$，$f(x)$ 单调递减；当 $x\\in(1,+\\infty)$ 时，$y=xf'(x)>0$，则 $f'(x)>0$，$f(x)$ 单调递增；当 $x\\in(-1,0)$ 时，$y=xf'(x)>0$，则 $f'(x)<0$，$f(x)$ 单调递减；当 $x\\in(-\\infty,-1)$ 时，$y=xf'(x)<0$，则 $f'(x)>0$，$f(x)$ 单调递增。结合选项可知 C 符合题意。\n\n[考点二]\n\n[例2][解析] (1)$f'(x)=x(2-e^{-x})$，令 $f'(x)<0$，则\n\n$$\\begin{cases}x<0,\\\\2-e^{-x}>0\\end{cases}$$\n\n或\n\n$$\\begin{cases}x>0,\\\\2-e^{-x}<0,\\end{cases}$$\n\n解得 $-\\ln2<x<0$，所以 $f(x)$ 的单调递减区间为 $(-\\ln2,0)$。\n\n(2)由题可得，$f'(x)=\\frac{\\sin x-x\\cos x}{\\sin^2x}$，令 $g(x)=\\sin x-x\\cos x$，$x\\in(0,\\pi)$，\n\n则 $g'(x)=\\cos x-\\cos x+x\\sin x=x\\sin x$，因为 $g'(x)>0$ 在 $(0,\\pi)$ 上恒成立，所以函数 $g(x)$ 在 $(0,\\pi)$ 上单调递增，所以 $g(x)>g(0)=0$，即 $f'(x)>0$ 在 $(0,\\pi)$ 上恒成立，所以函数 $f(x)$ 在 $(0,\\pi)$ 上单调递增。\n\n【答案】(1)A　(2)C\n\n[训练]\n\n1. 解析：选 B。由题意知，$f'(x)\\geq0$ 在 $(0,+\\infty)$ 上恒成立。对于 A，$f'(x)=2\\cos2x$，$f'\\left(\\frac{\\pi}{3}\\right)=-1<0$，不符合题意；对于 B，$f'(x)=(x+1)e^x>0$ 在 $(0,+\\infty)$ 上恒成立，符合题意；对于 C，$f'(x)=3x^2-1$，$f'\\left(\\frac13\\right)=-\\frac23<0$，不符合题意；对于 D，$f'(x)=-1+\\frac1x$，$f'(2)=-\\frac12<0$，不符合题意。\n\n2. 解析：$f(x)=\\frac{2x}{\\ln x}$ 的定义域为 $(0,1)\\cup(1,+\\infty)$，$f'(x)=\\frac{2\\ln x-2}{(\\ln x)^2}$，令 $f'(x)<0$，则 $0<x<1$ 或 $1<x<e$，故 $f(x)$ 的单调递减区间为 $(0,1)$，$(1,e)$。\n\n答案：$(0,1)$，$(1,e)$\n\n[考点三]\n\n[例3][解] $f'(x)=(ax+a+1)e^x$，若 $a=0$，则 $f'(x)>0$ 恒成立，$f(x)$ 在 $\\mathbb{R}$ 上单调递增；若 $a>0$，则当 $x>-\\frac{a+1}{a}$ 时，$f'(x)>0$，当 $x<-\\frac{a+1}{a}$ 时，$f'(x)<0$，故 $f(x)$ 在 $\\left(-\\frac{a+1}{a},+\\infty\\right)$ 上单调递增，在 $\\left(-\\infty,-\\frac{a+1}{a}\\right)$ 上单调递减；若 $a<0$，则当 $x>-\\frac{a+1}{a}$ 时，$f'(x)<0$，当 $x<-\\frac{a+1}{a}$ 时，$f'(x)>0$，故 $f(x)$ 在 $\\left(-\\frac{a+1}{a},+\\infty\\right)$ 上单调递减，在 $\\left(-\\infty,-\\frac{a+1}{a}\\right)$ 上单调递增。\n\n[训练]解：函数 $f(x)=\\frac12x^2+a\\ln x-(a+1)x$ 的定义域是 $(0,+\\infty)$，$f'(x)=x+\\frac ax-(a+1)=\\frac{(x-1)(x-a)}x$。若 $0<a<1$，当 $0<x<a$ 或 $x>1$ 时，$f'(x)>0$，函数 $f(x)$ 单调递增，当 $a<x<1$ 时，$f'(x)<0$，函数 $f(x)$ 单调递减，故 $f(x)$ 的单调递增区间是 $(0,a)$ 和 $(1,+\\infty)$，单调递减区间是 $(a,1)$；\n\n若 $a=1$，$f'(x)=\\frac{(x-1)^2}{x}\\geq0$，当且仅当 $x=1$ 时取等号，故 $f(x)$ 的单调递增区间是 $(0,+\\infty)$，无单调递减区间；\n\n若 $a>1$，当 $0<x<1$ 或 $x>a$ 时，$f'(x)>0$，函数 $f(x)$ 单调递增，当 $1<x<a$ 时，$f'(x)<0$，函数 $f(x)$ 单调递减，故 $f(x)$ 的单调递增区间是 $(0,1)$ 和 $(a,+\\infty)$，单调递减区间是 $(1,a)$。\n\n综上所述，\n\n当 $0<a<1$ 时，$f(x)$ 的单调递增区间是 $(0,a)$ 和 $(1,+\\infty)$，单调递减区间是 $(a,1)$；",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/021.webp",
+    "sha256": "31a7938c34da3216bbe9fe3a2b9696801d48c5d05b9ea248b8fe541e1cee258d"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 17185,
+      "completion_tokens_details": {
+        "reasoning_tokens": 13726
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 21653
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 97,
+  "kind": "transcription",
+  "markdown": "9.解：(1)$y=f(x)$，$y=g(x)$的图象如图所示。\n\n![第9题函数 y=f(x) 与 y=g(x) 的图象](figure:fig1)\n\n(2)由(1)及$M(x)$的定义得，$M(x)$在$(-\\infty,0]$上单调递减，在$[0,2]$上单调递增，在$[2,+\\infty)$上单调递减. 所以当$a\\le0$时，$M(x)$在$(-\\infty,a]$上单调递减；当$0<a\\le2$时，$M(x)$在$(-\\infty,0]$上单调递减，在$[0,a]$上单调递增；当$a>2$时，$M(x)$在$(-\\infty,0]$上单调递减，在$[0,2]$上单调递增，在$[2,a]$上单调递减.\n\n10.解析：选B. 设$f(n)=f(m)=t$，则$m,n$为直线$y=t$与函数$y=f(x)$图象的两个交点的横坐标，如图，则$\\frac14\\le t\\le2$，\n\n![第10题函数 y=f(x) 与直线 y=t 的图象](figure:fig2)\n\n由$f(n)=f(m)$且$m<n$，得$\\begin{cases}m+2=t,\\\\\\frac1n=t,\\end{cases}$则$n+m=t+\\frac1t-2$，令$g(t)=t+\\frac1t-2$，根据对勾函数的性质可知$g(t)=t+\\frac1t-2$在$\\left[\\frac14,1\\right]$上单调递减，在$(1,2]$上单调递增，且$g\\left(\\frac14\\right)=\\frac14+4-2=\\frac94$，$g(1)=1+1-2=0$，$g(2)=2+\\frac12-2=\\frac12$，所以$n+m$的取值范围是$\\left[0,\\frac94\\right]$.\n\n11.解析：选A. 由题设，$\\forall x_1,x_2\\in(1,3)$，且$x_1\\ne x_2$，都有$\\frac{[f(x_2)-x_2]-[f(x_1)-x_1]}{x_2-x_1}<0$，所以$f(x)-x=ax^2-2x-1$【待核对】在$(1,3)$上单调递减，易知$y=ax^2-2x-1$在$(1,3)$上单调递减，当$a=0$时，$y=-2x-1$满足题设，当$a\\ne0$时，$\\begin{cases}a>0,\\\\\\frac1a>3\\end{cases}$或$\\begin{cases}a<0,\\\\\\frac1a\\le1\\end{cases}$\n\n$\\Rightarrow0<a\\le\\frac13$或$\\begin{cases}a<0,\\\\\\frac1a\\le1\\end{cases}\\Rightarrow a<0$，综上，$a\\le\\frac13$.\n\n12.解析：当$x\\ge1$时，$f(x)=x(x-1)=x^2-x$；当$x<1$时，$f(x)=x(1-x)=-x^2+x$，所以$f(x)$在$\\left(-\\infty,\\frac12\\right]$，$[1,+\\infty)$上单调递增，在$\\left(\\frac12,1\\right)$上单调递减. 令$f(x)=0$，解得$x=1$或$x=0$；当$x\\ge1$时，令$f(x)=2$，解得$x=2$，所以只需$1\\in[a,2],0\\le a<1$或$1\\in[b,2],0<b<1$，故$I$可以为$[0,2]$. 答案：$[0,2]$(答案不唯一)\n\n13.解析：(1)由题意知，当$x\\ge0$时，$f(x)=4-3x$单调递减；当$x<0$时，$f(x)=ax^2-2x+c$，所以$a<0$，二次函数$y=ax^2-2x+c$的图象的对称轴为直线$x=-\\frac{-2}{2a}=-2$，\n\n解得$a=-\\frac12$.\n\n即$f(x)=\\begin{cases}-\\frac12x^2-2x+c,&x<0,\\\\4-3x,&x\\ge0,\\end{cases}$且$c\\ge4-3\\times0=4$，即$c$的取值范围是$[4,+\\infty)$.\n\n(2)由(1)可得$f(x)_{\\max}=f(-2)=c+2$，所以$c+2\\le6$，解得$c\\le4$. 又$c\\in[4,+\\infty)$，所以$c=4$.\n\n此时$f(x)=\\begin{cases}-\\frac12x^2-2x+4,&x<0,\\\\4-3x,&x\\ge0,\\end{cases}$\n\n则不等式$f(x)>0$等价于$\\begin{cases}x\\ge0,\\\\4-3x>0\\end{cases}$或$\\begin{cases}x<0,\\\\-\\frac12x^2-2x+4>0,\\end{cases}$\n\n解得$0\\le x<\\frac43$或$-2-2\\sqrt3<x<0$.\n\n综上可得，不等式$f(x)>0$的解集为$\\left(-2-2\\sqrt3,\\frac43\\right)$.\n\n14.解析：选BCD. 易知$f(x)=2\\sin x$的最大值为$m=2$，最小值为$n=-2$，则$m-n=4$，所以A错误；\n\n因为$f(x)=\\frac{x+1}{x-1}=1+\\frac{2}{x-1}$在区间$[2,5]$上单调递减，所以$f(x)=\\frac{x+1}{x-1}$的最大值为$m=1+\\frac{2}{2-1}=3$【待核对】，最小值为$n=\\frac32$，则$m-n=\\frac32$，所以B正确；\n\n$f(x)=\\sqrt{-x^2+4x}=\\sqrt{-(x-2)^2+4}$，令$u=-(x-2)^2+4$，$y=\\sqrt u$，当$x\\in[0,4]$时，$u\\in[0,4]$，又$u=-(x-2)^2+4$在区间$[0,2]$上单调递增，在区间$[2,4]$上单调递减，$y=\\sqrt u$在区间$[0,4]$上单调递增，所以$f(x)=\\sqrt{-x^2+4x}$的最大值为$m=2$，最小值为$n=0$，则$m-n=2$，所以C正确；\n\n令$t=2^x$，$x\\in[0,1]$，则$y=t^2-t$，且$t=2^x\\in[1,2]$，易知$y=t^2-t$在区间$[1,2]$上单调递增，所以$y=t^2-t$在区间$[1,2]$上的最大值为$m=2$，最小值为$n=0$，则$m-n=2$，所以D正确.\n\n第3讲 函数的奇偶性与周期性\n\n1.解析：选A. 因为$f(x)$为定义在$\\mathbf R$上的奇函数且周期为4，所以$f(0)=0$，$f(2)=f(-2)=f(0)-f(1)=-f(1)=-2$.\n\n2.解析：选B. 函数$f(x)=\\begin{cases}x-1,&x\\ge0,\\\\-x-1,&x<0,\\end{cases}$定义域为$\\mathbf R$. 当$x>0$时，$-x<0$，有$f(x)=x-1$，$f(-x)=-(-x)-1=x-1=f(x)$. 当$x<0$时，$-x>0$，有$f(x)=-x-1$，$f(-x)=-x-1=f(x)$. 综上所述，$f(-x)=f(x)$成立，所以函数$f(x)$为偶函数.\n\n3.解析：选A. 因为函数$f(x)=(2^x+a\\cdot2^{-x})\\cos x$为$\\mathbf R$上的奇函数，则$f(0)=1+a=0$，解得$a=-1$. 若$a=-1$，则$f(x)=(2^x-2^{-x})\\cos x$，且定义域为$\\mathbf R$，则$f(-x)=(2^{-x}-2^x)\\cos(-x)=-(2^x-2^{-x})\\cos x=-f(x)$，所以函数$f(x)=(2^x-2^{-x})\\cos x$为$\\mathbf R$上的奇函数. 综上所述，$a=-1$.\n\n4.解析：选D. 方法一：因为$f(x)$是奇函数，所以$f(-x)=-f(x)$，$f(-x)-f(x)<0$，即$-f(x)-f(x)<0$，即$f(x)>0$. ①当$x>0$时，由$\\log_2 x-1>0$，得$x>2$；②当$x<0$时，$-x>0$，$f(x)=-f(-x)=-\\log_2(-x)+1$，由$-\\log_2(-x)+1>0$，得$\\log_2(-x)<1$，解得$0<-x<2$，所以$-2<x<0$. ③当$x=0$时，$f(0)=0$，不满足$f(x)>0$. 综上，集合$\\{x\\mid f(-x)-f(x)<0\\}$可表示为$(-2,0)\\cup(2,+\\infty)$.\n\n方法二(数形结合法)：因为函数$f(x)$是奇函数，所以$f(-x)=-f(x)$，则$f(-x)-f(x)<0$可以转化为$-f(x)-f(x)=-2f(x)<0$，即$f(x)>0$. 当$x>0$时，$f(x)=\\log_2 x-1$，$f(2)=0$，作出其图象，如图所示，将这部分图象关于原点对称，得到$x<0$部分的图象，又$f(0)=0$，所以得到函数$f(x)$在$\\mathbf R$上的图象，由图可知，$f(x)>0$的解集为$(-2,0)\\cup(2,+\\infty)$.\n\n![第4题方法二数形结合的函数图象](figure:fig3)\n\n5.解析：选AC. 方法一：由$f(x)-g(x)=x^3+x^2-1$，得$f(-x)-g(-x)=-x^3+x^2-1$，又$f(x),g(x)$分别是定义在$\\mathbf R$上的奇函数和偶函数，所以$f(-x)-g(-x)=-f(x)-g(x)=-x^3+x^2-1$.\n\n由$f(x)-g(x)=x^3+x^2-1$，得$f(-x)-g(-x)=-x^3+x^2-1$，得$f(x)=x^3$，$g(x)=-x^2+1$. 对于A，$f(-1)=(-1)^3=-1$，故A正确；对于B，$g(-1)=-(-1)^2+1=0$，故B错误；对于C,D，$f(1)+g(1)=1$【待核对】，故C正确，D错误.\n\n方法二：因为$f(x)-g(x)=x^3+x^2-1$，且$f(x)$为奇函数，$g(x)$为偶函数，将$x=-1$代入得$f(-1)-g(-1)=-1$，所以$-f(1)-g(1)=-1$，即$f(1)+g(1)=1$，故C正确，D错误；将$x=1$代入得$f(1)-g(1)=1$，又$f(1)+g(1)=1$，所以$f(1)=1,g(1)=0$，所以$f(-1)=-1,g(-1)=0$，故A正确，B错误.\n\n6.解析：选CD. 对于A，因为$f(x)$是定义域为$\\mathbf R$的偶函数，所以$f(x)=f(-x)$，又当$x\\in[0,+\\infty)$时，$f(x)=x^2+x$，所以$f(-1)=f(1)=2$，故A错误；\n\n对于B，由二次函数$y=x^2+x=\\left(x+\\frac12\\right)^2-\\frac14$可知，$f(x)$在$[0,+\\infty)$上单调递增，又因为函数$f(x)$是定义在$\\mathbf R$上的偶函数，即$f(x)$的图象关于$y$轴对称，所以$f(x)$在$(-\\infty,0]$上单调递减，故B错误；\n\n对于C，当$x\\in(-\\infty,0)$时，$-x\\in(0,+\\infty)$，则$f(x)=f(-x)=x^2-x$，故C正确；\n\n对于D，由$f(x)$的奇偶性与单调性可知，$f(x-1)<2$可化为$f(\\lvert x-1\\rvert)<f(1)$，所以$\\lvert x-1\\rvert<1$，解得$0<x<2$，故D正确.\n\n7.解析：因为$f(x+2)f(x)=1$，所以$f(x+2)=\\frac{1}{f(x)}$，所以$f(x+4)=\\frac{1}{f(x+2)}=\\frac{1}{\\frac{1}{f(x)}}=f(x)$，所以4是函数$f(x)$的一个周期，所以$f(2024)=f(0)$. 因为$f(0)\\in(1,2)$，所以$f(2026)=\\frac{1}{f(2024)}=\\frac{1}{f(0)}\\in\\left(\\frac12,1\\right)$. 答案：$\\left(\\frac12,1\\right)$.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        50,
+        40,
+        165,
+        180
+      ],
+      "caption": "第9题函数 y=f(x) 与 y=g(x) 的图象",
+      "src": "book/typeset/answers/figures/097-fig1.webp",
+      "kind": "source-detail",
+      "width": 200,
+      "height": 344
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        170,
+        245,
+        245,
+        350
+      ],
+      "caption": "第10题函数 y=f(x) 与直线 y=t 的图象",
+      "src": "book/typeset/answers/figures/097-fig2.webp",
+      "kind": "source-detail",
+      "width": 131,
+      "height": 258
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        785,
+        140,
+        875,
+        235
+      ],
+      "caption": "第4题方法二数形结合的函数图象",
+      "src": "book/typeset/answers/figures/097-fig3.webp",
+      "kind": "source-detail",
+      "width": 156,
+      "height": 233
+    }
+  ],
+  "uncertain": [
+    "第11题解析中 f(x)-x 的二次项系数及“单调递减”文字模糊",
+    "第14题解析中 m 的表达式处模糊",
+    "第5题方法一末尾 f(1)+g(1) 的数值处模糊"
+  ],
+  "source": {
+    "asset": "book/answers/pages/097.webp",
+    "sha256": "f3417d02862ea6ce6a09bb516f68965384589e54db05faf806d5551311de0ac9"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 17510,
+      "completion_tokens_details": {
+        "reasoning_tokens": 13926
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1152
+      },
+      "total_tokens": 18861
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 88,
+  "kind": "transcription",
+  "markdown": "【素养小结】 角的变换问题的解题思路\n(1)当“已知角”有两个或两个以上时，“所求角”一般表示为“已知角”的和或差的形式，即拆角或凑角，如：$2\\alpha=(\\alpha+\\beta)+(\\alpha-\\beta)$，$\\alpha=(\\alpha+\\beta)-\\beta=(\\alpha-\\beta)+\\beta$，$\\frac{\\pi}{2}=\\left(\\frac{\\pi}{4}+\\alpha\\right)+\\left(\\frac{\\pi}{4}-\\alpha\\right)$，$\\frac{\\alpha}{2}=2\\times\\frac{\\alpha}{4}$等。\n(2)当“已知角”只有一个时，应着眼于“所求角”与“已知角”的和、差、倍的关系，应用诱导公式把“所求角”变为“已知角”。\n\n[对点训练] 1.(2026·深圳模拟)若 $\\cos\\left(\\alpha+\\frac{\\pi}{4}\\right)=\\frac{3}{5}$，$\\alpha\\in\\left(0,\\frac{\\pi}{2}\\right)$，则 $\\sin\\alpha=$ （    ）\nA. $\\frac{\\sqrt{2}}{10}$  B. $\\frac{3\\sqrt{2}}{10}$  C. $\\frac{\\sqrt{2}}{5}$  D. $\\frac{3\\sqrt{2}}{5}$\n\n2.已知 $\\alpha,\\beta\\in\\left(0,\\frac{\\pi}{2}\\right)$，$\\sin(2\\alpha+\\beta)=3\\sin\\beta$，则 $\\tan\\beta$ 的最大值为______.\n\n**素养提示** 巩固提升 $\\to$ 请做：第四章 第3讲\n\n# 第4讲 简单的三角恒等变换\n\n**课标要求** 1.会根据相关公式进行化简和求值. 2.会利用三角函数式的化简与求值解决一些简单的问题.\n\n## 题型一 三角函数式的化简\n\n1.化简：$\\frac{\\sin 2\\alpha-2\\cos^2\\alpha}{\\sin\\left(\\alpha-\\frac{\\pi}{4}\\right)}=$ （    ）\nA. $2\\sqrt{2}\\cos\\alpha$  B. $2\\cos\\alpha$\nC. $2\\sin\\alpha$  D. $\\sin\\alpha$\n\n2.若 $\\alpha\\in\\left(\\frac{\\pi}{2},\\pi\\right)$，则 $\\sqrt{1-\\sin\\alpha}+\\sqrt{1+\\sin\\alpha}=$（    ）\nA. $2\\cos\\frac{\\alpha}{2}$  B. $2\\sin\\frac{\\alpha}{2}$\nC. $-2\\sin\\frac{\\alpha}{2}$  D. $-2\\cos\\frac{\\alpha}{2}$\n\n3.化简：$\\frac{\\sin 2x}{2\\cos x}\\left(1+\\tan x\\tan\\frac{x}{2}\\right)=$______.\n\n4.若 $\\frac{\\pi}{2}<\\theta<\\pi$，$\\tan\\theta=-3$，则\n$$\\frac{(1+\\sin 2\\theta+\\cos 2\\theta)(\\sin\\theta-\\cos\\theta)}{\\sqrt{2+2\\cos 2\\theta}}=$$\n______.\n\n【素养小结】 三角函数式的化简要遵循“三看”原则\n1. **一看角**：通过看角之间的差别与联系，把角进行合理的拆分，从而正确使用公式。\n2. **二看函数名称**：看函数名称之间的差异，从而确定使用的公式，常见的有“切化弦”。\n3. **三看结构特征**：分析结构特征，找到变形的方向，常见的有“遇到分式要通分”“整式因式分解”“二次式配方”等。\n\n## 题型二 三角函数式的求值\n\n### 考向1 给角求值\n\n[例1] (1) $\\frac{\\cos10^\\circ(1+\\sqrt{3}\\tan10^\\circ)}{1-2\\cos^2 65^\\circ}=$______；\n(2) $\\sin6^\\circ\\cdot\\sin42^\\circ\\cdot\\sin66^\\circ\\cdot\\sin78^\\circ=$______.\n\n【素养小结】 观察所给角与特殊角之间的关系，利用和、差、倍角公式等将非特殊角的三角函数值转化为如下形式：\n(1)特殊角的三角函数值；\n(2)正、负相消的项和特殊角的三角函数值；\n(3)可约分的项和特殊角的三角函数值.\n\n### 考向2 给式(值)求值\n\n[例2] (1)(2026·衡水模拟)已知 $\\alpha$ 为锐角，且 $\\sin\\left(2\\alpha-\\frac{\\pi}{4}\\right)=-\\frac{1}{9}$，则 $\\sin\\left(\\alpha+\\frac{\\pi}{8}\\right)=$ （    ）\nA. $\\frac{2}{3}$  B. $\\frac{1}{3}$  C. $-\\frac{1}{3}$  D. $-\\frac{2}{3}$\n\n(2)若 $\\alpha$ 和 $\\beta$ 都为锐角，$\\cos(\\alpha+\\beta)=\\frac{\\sqrt{2}}{2}$，$\\cos\\alpha\\sin\\beta=\\frac{\\sqrt{2}}{5}$，则 $\\sin(\\alpha-\\beta)=$______.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/088.webp",
+    "sha256": "d9e26d2d759036b7fcce1a983caffa5a90f1319d9e3fb205ca486b95f058fb1a"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 12446,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 13797
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": {
+      "date": "2026-12-03",
+      "scope": [
+        "按原图完整转录三角函数化简三看原则，以打印体显示，补齐原裁剪遗漏的第三项。"
+      ],
+      "method": "visual-source-comparison"
+    }
+  },
+  "formatCorrections": [
+    "按原图完整转录三角函数化简三看原则，以打印体显示，补齐原裁剪遗漏的第三项。"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 65,
+  "kind": "transcription",
+  "markdown": "# 第3讲 空间点、直线、平面之间的位置关系\n\n**A 基础达标**\n\n1. 已知互不重合的三个平面 $\\alpha,\\beta,\\gamma$,其中 $\\alpha\\cap\\beta=a,\\beta\\cap\\gamma=b,\\gamma\\cap\\alpha=c$,且 $a\\cap b=P$,则下列结论一定成立的是（　　）\nA. $b$与$c$是异面直线\nB. $a$与$c$没有公共点\nC. $b\\parallel c$\nD. $b\\cap c=P$\n\n2.（2026·重庆月考）已知直线 $l\\parallel$平面$\\alpha$,点 $P\\in\\alpha$,那么过点 $P$ 且平行于直线 $l$ 的直线（　　）\nA. 有且只有1条,且在平面$\\alpha$内\nB. 有且只有1条,不在平面$\\alpha$内\nC. 有无数条,不都在平面$\\alpha$内\nD. 有无数条,都在平面$\\alpha$内\n\n3. 已知 $a,b,c$ 是三条不同的直线,$\\alpha,\\beta$ 是两个不同的平面,$\\alpha\\cap\\beta=c,a\\subset\\alpha,b\\subset\\beta$,则“$a,b$相交”是“$a,c$相交”的（　　）\nA. 充要条件\nB. 必要不充分条件\nC. 充分不必要条件\nD. 既不充分也不必要条件\n\n4. 如图,圆柱的高为2,底面周长为16,四边形 $ACDE$ 为该圆柱的轴截面,点 $B$ 为半圆弧 $CD$ 的中点,则在此圆柱的侧面上,从 $A$ 到 $B$ 的路径中,最短路径的长度为（　　）\n![圆柱轴截面与半圆弧示意图](figure:fig1)\nA. $2\\sqrt{17}$ B. $2\\sqrt{5}$\nC. $3$ D. $2$\n\n5. 如图,在直三棱柱 $ABC-A_1B_1C_1$ 中,点 $E,F$ 分别是棱 $A_1C_1,BC$ 的中点,则下列结论中正确的是（　　）\n![直三棱柱示意图](figure:fig2)\nA. $AF$与$C_1C$异面\nB. $AE$与$C_1C$异面\nC. $EF\\subset$平面$AA_1C_1C$\nD. $AF\\subset$平面$A_1B_1C_1$\n\n6.（多选）已知空间中三条不同的直线 $a,b,c$ 和平面 $\\alpha$,且 $a\\parallel b$,则下列结论正确的是（　　）\nA. 若 $a\\parallel c$,则 $b\\parallel c$\nB. 若 $a\\parallel\\alpha$,则 $b\\parallel\\alpha$\nC. 若 $a$ 与 $c$ 相交,则 $b$ 与 $c$ 相交\nD. 若 $a$ 与 $\\alpha$ 相交,则 $b$ 与 $\\alpha$ 相交\n\n7. 在四棱锥 $P-ABCD$ 中,底面 $ABCD$ 为平行四边形,$E,F$ 分别为侧棱 $PC,PB$ 的中点,则 $EF$ 与平面 $PAD$ 的位置关系为______,平面 $AEF$ 与平面 $ABCD$ 的交线是______.\n\n8. 如图,已知直线 $a,b$ 为异面直线,$A,B,C$ 为直线 $a$ 上三点,$D,E,F$ 为直线 $b$ 上三点,$A',B',C',D',E'$ 分别为 $AD,DB,BE,EC,CF$ 的中点.若 $\\angle A'B'C'=120^\\circ$,则 $\\angle C'D'E'=$______.\n![异面直线及中点示意图](figure:fig3)\n\n9.（13分）如图,正三棱柱 $ABC-A_1B_1C_1$ 内接于圆柱.若 $D,E$ 分别为 $A_1B_1,A_1C_1$ 的中点.\n![正三棱柱内接圆柱示意图](figure:fig4)\n(1) 求证:$D,E,C,B$ 四点共面;(6分)\n(2) 若直线 $BD$ 与直线 $CE$ 交于点 $P$,求证:点 $P$ 在直线 $AA_1$ 上.(7分)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        280,
+        315,
+        385,
+        415
+      ],
+      "caption": "圆柱轴截面与半圆弧示意图",
+      "src": "book/typeset/practice-b/figures/065-fig1.webp",
+      "kind": "source-detail",
+      "width": 183,
+      "height": 245
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        345,
+        470,
+        460,
+        580
+      ],
+      "caption": "直三棱柱示意图",
+      "src": "book/typeset/practice-b/figures/065-fig2.webp",
+      "kind": "source-detail",
+      "width": 200,
+      "height": 270
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        745,
+        290,
+        910,
+        410
+      ],
+      "caption": "异面直线及中点示意图",
+      "src": "book/typeset/practice-b/figures/065-fig3.webp",
+      "kind": "source-detail",
+      "width": 287,
+      "height": 295
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        750,
+        440,
+        900,
+        575
+      ],
+      "caption": "正三棱柱内接圆柱示意图",
+      "src": "book/typeset/practice-b/figures/065-fig4.webp",
+      "kind": "source-detail",
+      "width": 260,
+      "height": 331
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/065.webp",
+    "sha256": "013d7d22075efdc884cac6e39c003faed178d7359d1bb90975524cca9a8f9c9a"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 12747,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 14098
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 195,
+  "kind": "transcription",
+  "markdown": "**【感悟进阶】** 圆与圆的位置关系的求解策略\n(1)判断两圆的位置关系时常用几何法，即利用两圆圆心之间的距离与两圆半径和与差的绝对值之间的关系，一般不采用代数法。\n(2)若两圆相交，则两圆公共弦所在直线的方程可由两圆的方程作差消去 $x^2$ 项和 $y^2$ 项得到。\n\n**训练** （多选）已知圆 $C_1:(x-3)^2+y^2=1$，$C_2:x^2+(y-a)^2=16$，则下列结论正确的有（ ）\nA. 若圆 $C_1$ 和圆 $C_2$ 外离，则 $a>4$\nB. 若圆 $C_1$ 和圆 $C_2$ 外切，则 $a=\\pm4$\nC. 当 $a=0$ 时，圆 $C_1$ 和圆 $C_2$ 有且仅有一条公切线\nD. 当 $a=-2$ 时，圆 $C_1$ 和圆 $C_2$ 相交\n\n**温馨提示** 巩固提升 请做：第八章 第3讲\n\n### 微拓展 / 阿氏圆\n\n1. 阿波罗尼斯圆的定义\n若点 $A,B$ 为两定点，动点 $M$ 满足 $\\lvert MA\\rvert=\\lambda\\lvert MB\\rvert$，则 $\\lambda=1$ 时，动点 $M$ 的轨迹为直线；当 $\\lambda>0$ 且 $\\lambda\\neq1$ 时，动点 $M$ 的轨迹为圆，此圆为阿波罗尼斯圆。\n2. 阿波罗尼斯圆的方程\n$$\n\\left(x-\\frac{\\lambda^2+1}{\\lambda^2-1}m\\right)^2+y^2=\\frac{4\\lambda^2m^2}{(\\lambda^2-1)^2}\n$$\n是以点\n$$\n\\left(\\frac{\\lambda^2+1}{\\lambda^2-1}m,0\\right)\n$$\n为圆心，\n$$\n\\left\\lvert\\frac{2\\lambda m}{\\lambda^2-1}\\right\\rvert\n$$\n为半径的圆。\n\n**典例** （多选）在平面直角坐标系 $Oxy$ 中，$A(-2,0)$，$B(4,0)$，点 $P$ 满足 $\\frac{\\lvert PA\\rvert}{\\lvert PB\\rvert}=\\frac{1}{2}$。设点 $P$ 的轨迹为曲线 $C$，则下列说法正确的是（ ）\nA. $C$ 的方程为 $(x+4)^2+y^2=16$\nB. 当 $A,B,P$ 三点不共线时，$\\triangle PAB$ 面积的最大值是 $12$\nC. 在 $C$ 上存在点 $M$，使得 $\\lvert MO\\rvert=2\\lvert MA\\rvert$\nD. 若 $D(2,2)$，则 $\\lvert PB\\rvert+2\\lvert PD\\rvert$ 的最小值为 $4\\sqrt{5}$\n\n**【技法点拨】** 此类问题中没有明确给出圆的相关信息，而是隐含在题目中，要通过分析、转化发现圆（或圆的方程），从而最终利用圆的知识来求解。\n\n**训练**\n1. 已知 $O(0,0)$，$A(3,0)$，动点 $P(x,y)$ 满足 $\\frac{\\lvert PA\\rvert}{\\lvert PO\\rvert}=2$，则动点 $P$ 的轨迹与圆 $(x-2)^2+y^2=2$ 的位置关系是（ ）\nA. 相交\nB. 相离\nC. 内切\nD. 外切\n2. 已知平面内有两点 $A(-1,0)$ 和 $B(2,1)$，且该平面内的点 $P$ 满足 $\\lvert PA\\rvert=\\sqrt{2}\\lvert PB\\rvert$。若点 $P$ 的轨迹关于直线 $mx+ny-2=0(m>0,n>0)$ 对称，则 $m$ 与 $n$ 之间的关系式为________.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/195.webp",
+    "sha256": "e32b5f584ff291d2baf55a150598b7429cb4c0a7cb51e88baa293766fd82c329"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7075,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6045
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 8426
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

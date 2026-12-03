@@ -1,0 +1,225 @@
+{
+  "main": {
+    "pageCount": 264,
+    "damaged": [
+      {
+        "page": 28,
+        "images": 2,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 29,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 30,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 31,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 32,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 33,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 34,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 35,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 36,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 37,
+        "images": 3,
+        "contentBytes": 216,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 56,
+        "images": 3,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 57,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 58,
+        "images": 1,
+        "contentBytes": 216,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 85,
+        "images": 1,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 86,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 87,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 88,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 89,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 90,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 91,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 92,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 93,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 94,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 95,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 96,
+        "images": 2,
+        "contentBytes": 216,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 114,
+        "images": 1,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 115,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 116,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 117,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 118,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 119,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 120,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 121,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 122,
+        "images": 0,
+        "contentBytes": 0,
+        "reason": "missing-source-data"
+      },
+      {
+        "page": 123,
+        "images": 4,
+        "contentBytes": 216,
+        "reason": "missing-source-data"
+      }
+    ]
+  },
+  "answers": {
+    "printedStart": 485,
+    "printedEnd": 642,
+    "missingPrinted": [
+      643,
+      698
+    ]
+  }
+}

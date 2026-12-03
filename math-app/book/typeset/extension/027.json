@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 27,
+  "kind": "transcription",
+  "markdown": "2. (2022·全国甲卷)当 $x=1$ 时，函数 $f(x)=a\\ln x+\\frac{b}{x}$ 取得最大值 $-2$，则 $f'(2)=$（    ）\n\nA. $-1$\n\nB. $-\\frac{1}{2}$\n\nC. $\\frac{1}{2}$\n\nD. $1$\n\n3. (2023·全国乙卷)若函数 $f(x)=x^3+ax+2$ 存在 $3$ 个零点，则 $a$ 的取值范围是（    ）\n\nA. $(-\\infty,-2)$\n\nB. $(-\\infty,-3)$\n\nC. $(-4,-1)$\n\nD. $(-3,0)$\n\n4. (多选)(2024·新课标Ⅰ卷)设函数 $f(x)=(x-1)^2(x-4)$，则（    ）\n\nA. $x=3$ 是 $f(x)$ 的极小值点\n\nB. 当 $0<x<1$ 时，$f(x)<f(x^2)$\n\nC. 当 $1<x<2$ 时，$-4<f(2x-1)<0$\n\nD. 当 $-1<x<0$ 时，$f(2-x)>f(x)$\n\n5. (多选)(2023·新课标Ⅱ卷)若函数 $f(x)=a\\ln x+\\frac{b}{x}+\\frac{c}{x^2}(a\\ne0)$ 既有极大值也有极小值，则（    ）\n\nA. $bc>0$\n\nB. $ab>0$\n\nC. $b^2+8ac>0$\n\nD. $ac<0$\n\n6. (2024·新课标Ⅰ卷)若曲线 $y=e^x+x$ 在点$(0,1)$处的切线也是曲线 $y=\\ln(x+1)+a$ 的切线，则 $a=$______.\n\n7. (2022·新高考Ⅰ卷)若曲线 $y=(x+a)e^x$ 有两条过坐标原点的切线，则 $a$ 的取值范围是______.\n\n8. (2024·全国甲卷)当 $x>0$ 时，曲线 $y=x^3-3x$ 与曲线 $y=-(x-1)^2+a$ 有两个交点，则 $a$ 的取值范围是______.\n\n9. (2024·新课标Ⅱ卷)已知函数 $f(x)=e^x-ax-a^3$.\n\n(1)当 $a=1$ 时，求曲线 $y=f(x)$ 在点$(1,f(1))$处的切线方程；\n\n(2)若 $f(x)$ 有极小值，且极小值小于 $0$，求 $a$ 的取值范围.\n\n10. (2024·全国甲卷)已知函数 $f(x)=(1-ax)\\cdot\\ln(1+x)-x$.\n\n(1)若 $a=-2$，求 $f(x)$ 的极值；\n\n(2)当 $x\\ge0$ 时，$f(x)\\ge0$，求 $a$ 的取值范围.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/027.webp",
+    "sha256": "f2e864900e151720649cad482806f6c6af7f5179f0c6ee9315a218b473fe62a2"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6936,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 8287
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

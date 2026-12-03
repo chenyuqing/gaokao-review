@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 9,
+  "kind": "transcription",
+  "markdown": "[训练]\n\n1. 解析：函数 $f(x-\\frac{1}{x})=x^2+\\frac{1}{x^2}=(x-\\frac{1}{x})^2+2$，又 $y=x-\\frac{1}{x}$ 的值域为 $\\mathbf{R}$，所以 $f(x)=x^2+2(x\\in\\mathbf{R})$.\n\n答案：$x^2+2(x\\in\\mathbf{R})$\n\n2. 解析：设 $f(x)=kx+b(k\\ne0)$，则 $f(f(x)-2x)=f(kx+b-2x)=k(kx+b-2x)+b=(k^2-2k)x+kb+b=3$.\n\n所以\n$$\\begin{cases}\nk^2-2k=0,\\\\\nkb+b=3,\n\\end{cases}$$\n解得\n$$\\begin{cases}\nk=2,\\\\\nb=1,\n\\end{cases}$$\n所以 $f(x)=2x+1$.\n\n答案：$2x+1$\n\n3. 解析：由题意知 $3f(x)-f(2-x)=4x$，①\n\n用 $2-x$ 代替 $x$，得\n\n$3f(2-x)-f(x)=8-4x$，②\n\n由①×3+②化简可得 $f(x)=x+1$.\n\n答案：$x+1$\n\n[考点三]\n\n[例3][解析] $f(-1)=(-1)^2+(-1)=0$，\n\n所以 $f(f(-1))=f(0)=e^0+\\ln1=1$.\n\n[答案] B\n\n[例4][解析] 当 $a<0$ 时，$f(a)=a^2-2a=-1$，解得 $a=1$（舍去），当 $a\\ge0$ 时，$f(a)=-2a+3=-1$，解得 $a=2$，符合题意.\n\n当 $x<0$ 时，由 $f(x)=x^2-2x\\le2$，\n\n解得 $1-\\sqrt{3}\\le x<0$，当 $x\\ge0$ 时，由 $f(x)=-2x+3\\le2$，解得 $x\\ge\\frac{1}{2}$，故不等式 $f(x)\\le2$ 的解集为 $[1-\\sqrt{3},0)\\cup[\\frac{1}{2},+\\infty)$.\n\n[答案] 2 $[1-\\sqrt{3},0)\\cup[\\frac{1}{2},+\\infty)$\n\n[训练]\n\n1. 解析：选 C. $f(9)=f(f(9+7))=f(f(16))=f(16-2)=f(14)=14-2=12$.\n\n2. 解析：选 C. 由题意可知 $f(x)$ 的定义域为 $[0,4]$，又因为函数 $f(x)$ 是“Ω函数”，故其值域为 $[f(0),f(4)]$，而 $f(0)=0$，$f(4)=m$，则 $f(x)$ 的值域为 $[0,m]$；当 $0\\le x\\le2$ 时，$f(x)=5x\\in[0,10]$，当 $2<x\\le4$ 时，$f(x)=x^2-4x+m$ 图象的对称轴为直线 $x=2$ 且开口向上，则 $f(x)$ 在 $(2,4)$ 上单调递增，则 $f(x)\\in(m-4,m]$，故由函数 $f(x)$ 是“Ω函数”可得\n$$\\begin{cases}\n0\\le m-4\\le10,\\\\\nm\\ge10,\n\\end{cases}$$\n解得 $10\\le m\\le14$，即实数 $m$ 的取值范围是 $[10,14]$.\n\n3. 解析：选 BC. 函数\n$$f(x)=\\begin{cases}\nx^2,-2\\le x<1,\\\\\n-x+2,x\\ge1\n\\end{cases}$$\n的定义域是 $[-2,+\\infty)$，故 A 错误；当 $-2\\le x<1$ 时，$f(x)=x^2$，值域为 $[0,4]$，当 $x\\ge1$ 时，$f(x)=-x+2$，值域为 $(-\\infty,1]$，故 $f(x)$ 的值域为 $(-\\infty,4]$，故 B 正确；当 $x\\ge1$ 时，令 $f(x)=-x+2=2$，无解，当 $-2\\le x<1$ 时，令 $f(x)=x^2=2$，解得 $x=-\\sqrt{2}$，故 C 正确；当 $-2\\le x<1$ 时，令 $f(x)=x^2<1$，解得 $x\\in(-1,1)$，当 $x\\ge1$ 时，令 $f(x)=-x+2<1$，解得 $x\\in(1,+\\infty)$，故 $f(x)<1$ 的解集为 $(-1,1)\\cup(1,+\\infty)$，故 D 错误.\n\n必备知识　自主排查\n\n【知识梳理】\n\n① $f(x_1)<f(x_2)$　② $f(x_1)>f(x_2)$\n\n③ 上升　④ 下降　⑤ 递增　⑥ 递减\n\n⑦ 单调区间　⑧ $f(x)\\le M$　⑨ $f(x_0)=M$\n\n⑩ $f(x)\\ge M$　⑪ $f(x_0)=M$\n\n【自我诊断】\n\n1. (1)×　(2)×　(3)×　(4)×\n\n2. 解析：选 BCD. 对于 A，$f(x)=-2x+1$ 是一次函数，所以 $f(x)$ 在 $\\mathbf{R}$ 上是减函数，故 A 错误；对于 B，因为 $f(x)=x^2+1$ 图象的对称轴为 $y$ 轴，且图象开口向上，所以 $f(x)$ 在 $(0,+\\infty)$ 上单调递增，故 B 正确；对于 C，因为 $y=-\\frac{1}{x}$ 在 $(0,+\\infty)$ 上单调递增，所以 $f(x)$ 在 $(0,+\\infty)$ 上单调递增，故 C 正确；对于 D，函数 $f(x)=\\lvert x\\rvert=\\begin{cases}-x,x\\le0,\\\\x,x>0,\\end{cases}$ 函数 $f(x)$ 在 $(0,+\\infty)$ 上单调递增，故 D 正确.\n\n3. 解析：因为函数 $f(x)$ 在 $[0,2]$ 上单调递减，\n\n所以 $f(x)_{\\max}=f(0)=2$，$f(x)_{\\min}=f(2)=\\frac{2}{3}$.\n\n答案：$2\\quad\\frac{2}{3}$\n\n4. 解析：由题意可知 $x^2-2x\\ge0$，解得 $x\\le0$ 或 $x\\ge2$，所以函数 $f(x)$ 的定义域为 $(-\\infty,0]\\cup[2,+\\infty)$，设 $y=\\sqrt{u}$，$u=x^2-2x$，二次函数 $u=x^2-2x$ 的单调递增区间是 $(1,+\\infty)$，单调递减区间是 $(-\\infty,1)$，所以 $f(x)$ 的单调递增区间是 $[2,+\\infty)$.\n\n答案：$[2,+\\infty)$\n\n5. 解析：由题意知，函数 $f(x)$ 为增函数，因为 $f(2x-3)<f(1)$，所以 $2x-3<1$，解得 $x<2$，故实数 $x$ 的取值范围是 $(-\\infty,2)$.\n\n答案：$(-\\infty,2)$\n\n核心考点　师生共研\n\n[考点一]\n\n[例1][解] (1)将点 $(-1,-1)$，$(\\frac{1}{2},\\frac{4}{5})$ 代入解析式得\n$$\\begin{cases}\n\\dfrac{-a+b}{1+1}=-1,\\\\\n\\dfrac{\\frac{1}{2}a+b}{\\frac{1}{4}+1}=\\frac{4}{5},\n\\end{cases}$$\n解得\n$$\\begin{cases}\na=2,\\\\\nb=0,\n\\end{cases}$$\n故 $f(x)=\\frac{2x}{x^2+1}$.\n\n(2)证明：任取 $x_1,x_2\\in(-1,1)$，且 $x_1<x_2$，\n\n则\n$$\\begin{aligned}\nf(x_1)-f(x_2)&=\\frac{2x_1}{x_1^2+1}-\\frac{2x_2}{x_2^2+1}\\\\\n&=\\frac{2x_1x_2^2+2x_1-2x_2x_1^2-2x_2}{(x_1^2+1)(x_2^2+1)}\\\\\n&=\\frac{2x_1x_2(x_2-x_1)-2(x_2-x_1)}{(x_1^2+1)(x_2^2+1)}\\\\\n&=\\frac{2(x_1x_2-1)(x_2-x_1)}{(x_1^2+1)(x_2^2+1)}.\n\\end{aligned}$$\n因为 $x_1,x_2\\in(-1,1)$，$x_1<x_2$，\n\n所以 $x_1x_2-1<0$，$x_2-x_1>0$，\n\n故 $f(x_1)-f(x_2)<0$，\n\n故 $f(x_1)<f(x_2)$，\n\n所以 $f(x)$ 在 $(-1,1)$ 上单调递增.\n\n[例2][解析] $g(x)=x\\lvert x-1\\rvert+1=\\begin{cases}x^2-x+1,x\\ge1,\\\\-x^2+x+1,x<1,\\end{cases}$ 画出函数图象，如图所示，\n\n![图形说明](figure:fig1)\n\n根据图象知，函数的单调递减区间为 $[-\\frac{1}{2},1]$.\n\n[答案] B\n\n[训练]\n\n1. 解析：选 C. 由函数 $f(x)=ax+1$ 在 $\\mathbf{R}$ 上单调递减，可知 $a<0$，所以函数 $g(x)=a(x^2-4x+3)$ 的图象开口向下，对称轴为直线 $x=2$. 因此 $g(x)$ 的单调递增区间为 $(-\\infty,2)$.\n\n2. 证明：(1)令 $x=y=1$ 得 $F(1)=0$，\n\n令 $y=\\frac{1}{x}$，则 $F(\\frac{1}{x})+F(x)=F(1)=0$，\n\n即 $F(\\frac{1}{x})=-F(x)$.\n\n(2)设 $0<x_1<x_2$，则 $\\frac{x_2}{x_1}>1$，故 $F(\\frac{x_2}{x_1})>0$，\n\n因为 $F(x_2)-F(x_1)=F(x_2)+F(\\frac{1}{x_1})=F(\\frac{x_2}{x_1})>0$，\n\n所以 $F(x_2)>F(x_1)$，\n\n即 $F(x)$ 在 $\\mathbf{R}_+$ 上单调递增.\n\n[考点二]\n\n[例3][解析] 因为对任意 $x_1<x_2<2$，总有 $f(x_1)<f(x_2)$，所以 $f(x)$ 在 $(-\\infty,2)$ 上单调递增，故 $f(1.2)<f(1.5)$，A 错误；对于 $f(2-x)=f(2+x)$，分别令 $x=1,2$，可得 $f(1)=f(3)$，$f(0)=f(4)$，又 $f(1.5)>f(1)$，所以 $f(1.5)>f(3)$，B 正确，C 错误；又 $f(1)>f(0)$，所以 $f(3)>f(4)$，D 错误.\n\n[答案] B\n\n[例4][解析] 函数 $f(x)=\\sqrt{x+1}-\\sqrt{1-x}$，所以\n$$\\begin{cases}\nx+1\\ge0,\\\\\n1-x\\ge0,\n\\end{cases}$$\n解得 $-1\\le x\\le1$.\n\n因为 $y=\\sqrt{x+1}$ 在 $[-1,1]$ 上单调递增，\n\n$y=-\\sqrt{1-x}$ 在 $[-1,1]$ 上单调递增，\n\n所以 $f(x)=\\sqrt{x+1}-\\sqrt{1-x}$ 在 $[-1,1]$ 上单调递增，由不等式 $f(x+1)>f(2x)$ 得\n$$\\begin{cases}\n-1\\le x+1\\le1,\\\\\n-1\\le2x\\le1,\\\\\nx+1>2x,\n\\end{cases}$$\n解得 $-\\frac{1}{2}\\le x\\le0$，故选 C.\n\n[答案] C\n\n[例5][解析] 因为函数 $f(x)$ 在 $\\mathbf{R}$ 上单调递增，且当 $x<0$ 时，$f(x)=-x^2-2ax-a$，所以 $f(x)=-x^2-2ax-a$ 在 $(-\\infty,0)$ 上单调递增，所以 $-a\\ge0$，即 $a\\le0$；\n\n当 $x\\ge0$ 时，$f(x)=e^x+\\ln(x+1)$ 为增函数.\n\n若函数 $f(x)$ 在 $\\mathbf{R}$ 上单调递增，\n\n则 $-a\\le f(0)=1$，即 $a\\ge-1$.\n\n综上，实数 $a$ 的取值范围是 $[-1,0]$.\n\n[答案] B",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        730,
+        125,
+        859,
+        201
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/009-fig1.webp",
+      "kind": "source-detail",
+      "width": 234,
+      "height": 209,
+      "sourceDetail": "book/typeset/answers/figures/009-fig1.webp",
+      "cropPixels": [
+        1263,
+        290,
+        1497,
+        499
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/009.webp",
+    "sha256": "0554e957e87c88b1d2367869693c00f3f1954af127aec6385908ab986f16eb49"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19565,
+      "completion_tokens_details": {
+        "reasoning_tokens": 16262
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 24033
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

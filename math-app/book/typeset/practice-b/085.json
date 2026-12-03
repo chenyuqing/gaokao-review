@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 85,
+  "kind": "transcription",
+  "markdown": "周测十六\n\n（满分：100分　时间：80分钟）\n\n一、单项选择题（本题共6小题，每小题5分，共30分. 在每小题给出的四个选项中，只有一项是符合题目要求的.）\n\n1. 若双曲线 $\\frac{x^2}{a}-\\frac{y^2}{2}=1$ 与椭圆 $\\frac{x^2}{4}+\\frac{y^2}{a^2}=1$ 的焦点相同,则 $a=$（　　）\nA. $1$　B. $-2$　C. $1$ 或 $-2$　D. $2$\n\n2. 已知椭圆 $C:\\frac{x^2}{m}+y^2=1(m>0)$,则“$m=2$”是“椭圆 $C$ 的离心率为 $\\frac{\\sqrt{2}}{2}$”的（　　）\nA. 充分不必要条件\nB. 必要不充分条件\nC. 充要条件\nD. 既不充分也不必要条件\n\n3. （2026·新乡模拟）若 $P$ 为双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 上异于 $A(-a,0),B(a,0)$ 的动点,且直线 $PA$ 与 $PB$ 的斜率之积为 $5$,则 $C$ 的渐近线方程为（　　）\nA. $y=\\pm\\frac{\\sqrt{5}}{5}x$\nB. $y=\\pm\\frac{\\sqrt{5}}{2}x$\nC. $y=\\pm\\sqrt{5}x$\nD. $y=\\pm5x$\n\n4. 已知双曲线 $C$ 的焦点为 $F_1(-\\sqrt{5},0),F_2(\\sqrt{5},0)$,点 $P$ 在双曲线 $C$ 上,满足 $PF_1\\perp F_1F_2,\\lvert PF_1\\rvert=4$,则双曲线 $C$ 的标准方程为（　　）\nA. $\\frac{x^2}{4}-y^2=1$\nB. $x^2-\\frac{y^2}{4}=1$\nC. $\\frac{x^2}{3}-\\frac{y^2}{2}=1$\nD. $\\frac{x^2}{2}-\\frac{y^2}{3}=1$\n\n5. （2025·辽宁部分重点中学协作体考试）已知双曲线 $C$ 的离心率为 $\\sqrt{2}$,$F_1,F_2$ 为 $C$ 的两个焦点,过 $F_2$ 作 $C$ 的一条渐近线的垂线,垂足为 $P$,$O$ 为坐标原点,则 $\\frac{\\lvert PF_1\\rvert}{\\lvert OP\\rvert}=$（　　）\nA. $\\frac{\\sqrt{6}}{2}$　B. $\\sqrt{3}$　C. $2$　D. $\\sqrt{5}$\n\n6. （2026·长沙月考）如图,已知椭圆 $\\frac{x^2}{a^2}+\\frac{y^2}{4}=1(a>2)$ 的左、右焦点分别为 $F_1,F_2$,过 $F_1$ 的直线交椭圆于 $M,N$ 两点,交 $y$ 轴于点 $H$.若 $F_1,H$ 是线段 $MN$ 的三等分点,则 $\\triangle F_2MN$ 的周长为（　　）\n\n![椭圆与焦点、直线交点示意图](figure:fig1)\n\nA. $20$　B. $10$　C. $2\\sqrt{5}$　D. $4\\sqrt{5}$\n\n二、多项选择题（本题共2小题,每小题6分,共12分. 在每小题给出的选项中,有多项符合题目要求. 全部选对的得6分,部分选对的得部分分,有选错的得0分.）\n\n7. 已知双曲线 $C$ 的两个焦点分别为 $F_1(-2\\sqrt{2},0),F_2(2\\sqrt{2},0)$,且满足条件 $p$,可以解得双曲线 $C$ 的方程为 $x^2-y^2=4$,则条件 $p$ 可以是（　　）\nA. 实轴长为 $4$\nB. 双曲线 $C$ 为等轴双曲线\nC. 离心率为 $\\frac{\\sqrt{2}}{2}$\nD. 渐近线方程为 $y=\\pm x$\n\n8. 曲线 $C$ 的形状是一个斜椭圆,其方程为 $x^2+y^2-xy=6$,点 $P(m,n)$ 是曲线 $C$ 上的任意一点,点 $O$ 为坐标原点,则下列说法正确的是（　　）\n\n![斜椭圆及其坐标轴、点P示意图](figure:fig2)\n\nA. 曲线 $C$ 关于 $y=x$ 对称\nB. $m+n$ 的最大值为 $2\\sqrt{6}$\nC. 该椭圆的离心率为 $\\frac{\\sqrt{2}}{2}$\nD. $n$ 的最大值为 $2\\sqrt{2}$\n\n三、填空题（本题共3小题,每小题5分,共15分. 请把正确答案填在题中横线上.）\n\n9. 双曲线 $C$ 以椭圆 $\\frac{x^2}{20}+\\frac{y^2}{36}=1$ 的焦点为顶点,长轴的顶点为焦点,则双曲线 $C$ 的标准方程为 $\\underline{\\qquad}$.\n\n10. 如图,一束平行光线与地平面的夹角为 $60^\\circ$,一直径为 $24\\,\\mathrm{cm}$ 的篮球在这束光线的照射下,在地平面上形成的影子轮廓为椭圆,则此椭圆的离心率为 $\\underline{\\qquad}$.\n\n![平行光线照射篮球形成椭圆影子的示意图](figure:fig3)\n\n11. 已知点 $M,N$ 在双曲线 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 上,且线段 $MN$ 的中点在直线 $x=-1$ 上,线段 $MN$ 的中垂线与 $x$ 轴交于点 $(-3,0)$,则双曲线的渐近线方程为 $\\underline{\\qquad}$.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        390,
+        510,
+        490,
+        590
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-b/figures/085-fig1.svg",
+      "kind": "source-trace",
+      "width": 184,
+      "height": 217,
+      "sourceDetail": "book/typeset/practice-b/figures/085-fig1.webp",
+      "cropPixels": [
+        672,
+        1237,
+        856,
+        1454
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "cd50874fce43f01840cb6800cd4c794527ac8777301c996d20d2a93b0e5b4201"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        745,
+        425,
+        930,
+        515
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-b/figures/085-fig2.svg",
+      "kind": "source-trace",
+      "width": 337,
+      "height": 357,
+      "sourceDetail": "book/typeset/practice-b/figures/085-fig2.webp",
+      "cropPixels": [
+        1283,
+        1039,
+        1620,
+        1396
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "18ca11504f05c501c2aff1e53df73f5bd86362b9855df344a9e550db8e787a23"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        755,
+        640,
+        930,
+        735
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-b/figures/085-fig3.svg",
+      "kind": "source-trace",
+      "width": 324,
+      "height": 250,
+      "sourceDetail": "book/typeset/practice-b/figures/085-fig3.webp",
+      "cropPixels": [
+        1296,
+        1567,
+        1620,
+        1817
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "113534bdae98671c79633f418addf320b9f4f76f944fa25f9dc73704ebf8b767"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/085.webp",
+    "sha256": "032f6555eeb75336de17724f82f962c9250e4a044d93ac3269adc55c3ac97276"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9242,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7623
+      },
+      "prompt_tokens": 1926,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 896
+      },
+      "total_tokens": 11168
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

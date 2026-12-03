@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 161,
+  "kind": "transcription",
+  "markdown": "## 第七章 立体几何与空间向量\n\n2. (必修第二册 $P_{143}$ $T_{1(1)}$ 改编)如果直线 $a\\parallel$ 平面 $\\alpha$，那么直线 $a$ 与平面 $\\alpha$ 内的 (    )\nA. 一条直线不相交\nB. 两条直线不相交\nC. 无数条直线不相交\nD. 任意一条直线都不相交\n\n3. (用结论)(多选) 已知 $\\alpha,\\beta$ 是两个平面，$m,n$ 是两条直线，下列四个命题中正确的是 (    )\nA. 若 $m\\parallel n, n\\parallel\\alpha$，则 $m\\parallel\\alpha$\nB. 若 $m\\parallel\\alpha, n\\subset\\alpha$，则 $m\\parallel n$\nC. 若 $\\alpha\\parallel\\beta, m\\subset\\alpha$，则 $m\\parallel\\beta$\nD. 若 $m\\perp\\alpha, m\\perp\\beta$，则 $\\alpha\\parallel\\beta$\n\n# 核心考点 · 师生共研\n\n## 考点一 直线与平面平行\n\n### 角度1 直线与平面平行的判定\n\n例1 如图，在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 为平行四边形，$E,F$ 分别为 $BC,PA$ 的中点。求证：$EF\\parallel$ 平面 $PCD$。\n\n![例1四棱锥示意图](figure:fig1)\n\n4. 如图，在正方体 $ABCD-A_1B_1C_1D_1$ 中，$E$ 为 $DD_1$ 的中点，则 $BD_1$ 与平面 $ACE$ 的位置关系为______.\n\n![第4题正方体示意图](figure:fig2)\n\n5. 如图，平面 $\\alpha\\parallel$ 平面 $\\beta$，$\\triangle PAB$ 所在的平面与 $\\alpha,\\beta$ 分别交于 $CD,AB$，若 $PC=2, CA=3, CD=1$，则 $AB=$______.\n\n![第5题两平面与三角形示意图](figure:fig3)\n\n【感悟进阶】 证明线面平行的两种常用方法\n(1) 判定定理法：关键是在平面内找出(或作出)一条直线与已知直线平行，证明时注意用符号语言叙述证明过程；\n(2) 性质判定法：即两平面平行时，其中一个平面内的任何直线都平行于另一个平面。\n\n### 角度2 直线与平面平行的性质\n\n例2 如图，在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 为直角梯形，$BC\\parallel AD$，$BC=\\frac{1}{2}AD$，$E$ 为 $AD$ 的中点，$F$ 为棱 $PC$ 上的点，平面 $BEF$ 与棱 $PD$ 相交于点 $G$。求证：$BE\\parallel FG$。\n\n![例2四棱锥示意图](figure:fig4)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        320,
+        440,
+        470,
+        560
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/161-fig1.webp",
+      "kind": "source-detail",
+      "width": 297,
+      "height": 323,
+      "sourceDetail": "book/typeset/main/figures/161-fig1.webp",
+      "cropPixels": [
+        531,
+        1057,
+        828,
+        1380
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        500,
+        75,
+        685,
+        215
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/161-fig2.webp",
+      "kind": "source-detail",
+      "width": 332,
+      "height": 382,
+      "sourceDetail": "book/typeset/main/figures/161-fig2.webp",
+      "cropPixels": [
+        863,
+        151,
+        1195,
+        533
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        800,
+        65,
+        980,
+        205
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/161-fig3.webp",
+      "kind": "source-detail",
+      "width": 443,
+      "height": 392,
+      "sourceDetail": "book/typeset/main/figures/161-fig3.webp",
+      "cropPixels": [
+        1264,
+        149,
+        1707,
+        541
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        790,
+        460,
+        955,
+        595
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/161-fig4.webp",
+      "kind": "source-detail",
+      "width": 308,
+      "height": 430,
+      "sourceDetail": "book/typeset/main/figures/161-fig4.webp",
+      "cropPixels": [
+        1356,
+        1123,
+        1664,
+        1553
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/161.webp",
+    "sha256": "da09edf5f97b6dcb26fb2a0f6e51dfd80636cd7b77be928086253088d3d26c6e"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "prompt_tokens": 1367,
+      "completion_tokens": 8089,
+      "total_tokens": 9456,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7250
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

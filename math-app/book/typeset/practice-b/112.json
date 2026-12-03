@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 112,
+  "kind": "transcription",
+  "markdown": "7.(15分)(2026·江苏模拟)若函数 $y=f(x)$ 对定义域内的每一个值 $x_1$，在其定义域内都存在唯一的 $x_2$，使 $f(x_1)f(x_2)=1$ 成立，则称该函数为“依赖函数”.\n(1)判断函数 $g(x)=\\sin x$ 是否为“依赖函数”，并说明理由；(2分)\n(2)若函数 $f(x)=2^{x-1}$ 在定义域 $[m,n](m>0)$ 上为“依赖函数”，求 $mn$ 的取值范围；(3分)\n(3)已知函数 $h(x)=(x-a)^2\\left(a\\geqslant \\frac{4}{3}\\right)$ 在定义域 $\\left[\\frac{4}{3},4\\right]$ 上为“依赖函数”，若存在实数 $x\\in\\left[\\frac{4}{3},4\\right]$，使得对任意的 $t\\in\\mathbf{R}$，不等式 $h(x)\\geqslant -t^2+(s-t)x+4$ 都成立，求实数 $s$ 的最大值.(10分)\n\n8.(17分)(2026·重庆期末)在平面直角坐标系 $Oxy$ 中，定义向量 $\\overrightarrow{OA}=(m,n)$ 为函数 $f(x)=m\\sin x+n\\cos x$ 的有序相伴向量.\n(1)设 $h(x)=2\\sin\\left(x+\\frac{\\pi}{6}\\right)(x\\in\\mathbf{R})$，写出函数 $h(x)$ 的有序相伴向量 $\\overrightarrow{OM}$；(3分)\n(2)若 $f(x)$ 的有序相伴向量为 $\\overrightarrow{OB}=(0,2)$，若函数 $h(x)=f(x)+\\lvert\\sin x\\rvert,x\\in[0,2\\pi]$ 的图象与直线 $y=k$ 有且仅有两个不同的交点，求实数 $k$ 的取值范围；(5分)\n(3)若 $f(x)$ 的有序相伴向量为 $\\overrightarrow{OB}=(m,0)$，当函数 $f(x)$ 在区间 $[a,b]$ 上的值域为 $[a,b]$ 时，则称区间 $[a,b]$ 为函数的“和谐区间”. 当 $m=-2$ 时，$f(x)$ 是否存在“和谐区间”？若存在，求出 $f(x)$ 的所有“和谐区间”，若不存在，请说明理由.(9分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/112.webp",
+    "sha256": "e4506d5576bf01ae055a50a43cc5b2c2aa74d119a64f894b6d83e940a538292d"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 4800,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 6151
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

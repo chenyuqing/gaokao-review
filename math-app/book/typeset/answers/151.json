@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 151,
+  "kind": "transcription",
+  "markdown": "对于 $D$，如图 2，过点 $A$ 作 $AE\\perp BD$，垂足为 $E$，因为平面 $ABD\\perp$ 平面 $BCD$，$AE\\subset$ 平面 $ABD$，平面 $ABD\\cap$ 平面 $BCD=BD$，所以 $AE\\perp$ 平面 $BCD$，显然 $AE$ 与平面 $ABC$ 相交于点 $A$，所以平面 $ABC$ 与平面 $BDC$ 不垂直，所以 $D$ 中结论不正确。\n\n13.证明：(1)因为平面 $PAD\\perp$ 平面 $ABCD$，且 $PA\\subset$ 平面 $PAD$，$PA\\perp AD$，平面 $PAD\\cap$ 平面 $ABCD=AD$，所以 $PA\\perp$ 平面 $ABCD$。\n(2)因为 $E$ 是 $CD$ 的中点，$CD=2AB$，所以 $AB=DE$。又 $AB\\parallel CD$，所以四边形 $ABED$ 是平行四边形。因为 $AB\\perp AD$，所以平行四边形 $ABED$ 是矩形，所以 $BE\\perp CD$。$AD\\perp CD$，由(1)知 $PA\\perp$ 平面 $ABCD$，所以 $PA\\perp CD$，因为 $PA\\cap AD=A$，$PA,AD\\subset$ 平面 $PAD$，所以 $CD\\perp$ 平面 $PAD$，所以 $CD\\perp PD$。因为 $E$ 和 $F$ 分别是 $CD$ 和 $PC$ 的中点，所以 $PD\\parallel EF$，所以 $CD\\perp EF$，又因为 $BE\\cap EF=E$，$BE,EF\\subset$ 平面 $BEF$，所以 $CD\\perp$ 平面 $BEF$。因为 $CD\\subset$ 平面 $PCD$，所以平面 $BEF\\perp$ 平面 $PCD$。\n\n14.解：(1)证明：由 $PC\\parallel$ 平面 $BMN$，$PC\\subset$ 平面 $PCD$，且平面 $PCD\\cap$ 平面 $BMN=MN$，可得 $MN\\parallel PC$。在 $\\triangle PCD$ 中，$N$ 是 $CD$ 的中点，所以 $M$ 是 $PD$ 的中点。\n(2)如图，取 $AB$ 的中点 $F$，连接 $PF,CF,AC$。因为 $\\triangle PAB$ 是正三角形，所以 $PF\\perp AB$，又平面 $PAB\\perp$ 平面 $ABCD$，平面 $PAB\\cap$ 平面 $ABCD=AB$，$PF\\subset$ 平面 $PAB$，所以 $PF\\perp$ 平面 $ABCD$，由 $CF\\subset$ 平面 $ABCD$，可得 $PF\\perp CF$，![四棱锥 P-ABCD 及辅助线图](figure:fig1)\n因为菱形的边长为 $2$，所以 $PF=\\sqrt3$。\n又底面 $ABCD$ 是菱形，且 $\\angle ABC=60^\\circ$，所以 $\\triangle ABC$ 是等边三角形，$CF\\perp AB$ 且 $CF=\\sqrt3$。\n故 $PC=\\sqrt{(\\sqrt3)^2+(\\sqrt3)^2}=\\sqrt6$。\n(3)存在点 $M$ 使得 $PC\\perp BM$，此时 $\\frac{PM}{MD}=1$，理由如下：取 $PC$ 的中点 $E$，连接 $BE,AE$。\n因为四棱锥 $P-ABCD$ 的底面是菱形，侧面 $PAB$ 是正三角形，\n所以 $PB=AB=BC$，$BE\\perp PC$。\n由(2)可得 $PF\\perp AB$，$CF\\perp AB$，且 $PF,CF\\subset$ 平面 $PCF$，$PF\\cap CF=F$，所以 $AB\\perp$ 平面 $PCF$，又 $PC\\subset$ 平面 $PCF$，所以 $AB\\perp PC$。\n因为 $AB\\cap BE=B$，$AB,BE\\subset$ 平面 $ABE$，所以 $PC\\perp$ 平面 $ABE$。\n过点 $E$ 作 $EM\\parallel CD$，交 $PD$ 于点 $M$，连接 $AM$。因为 $EM\\parallel CD\\parallel AB$，所以点 $A,B,E,M$ 共面，所以 $PC\\perp$ 平面 $ABEM$，因为 $BM\\subset$ 平面 $ABEM$，所以 $PC\\perp BM$，\n又 $E$ 为 $PC$ 的中点，$EM\\parallel CD$，所以 $M$ 是 $PD$ 的中点，故 $PM=MD$，即 $\\frac{PM}{MD}=1$。\n\n周测十三\n\n1.解析：选 B。斜四棱柱也可能有两个侧面是矩形，故 A 不正确；由圆锥的概念可知，B 正确；只有当这两点的连线平行于轴时才是母线，故 C 不正确；过圆锥顶点的截面中，截面面积与截面等腰三角形的顶角有关，不一定是轴截面面积最大，故 D 不正确。\n2.解析：选 A。由 $a\\not\\subset\\alpha$，$b\\subset\\alpha$，$a\\parallel b$，根据线面平行的判定定理可知 $a\\parallel\\alpha$，故 A 正确；由 $b\\subset\\alpha$，$a\\parallel b$，可知 $a\\subset\\alpha$ 或 $a\\parallel\\alpha$，故 B 错误；由 $b\\subset\\alpha$，$c\\subset\\alpha$，$a\\parallel b$，$a\\parallel c$，可知 $a\\subset\\alpha$ 或 $a\\parallel\\alpha$，故 C 错误；$b\\subset\\alpha$，$a\\in A$，$b\\in B$，$a,b,c\\in\\beta$，$D\\in b$，且 $AC=BD$，则可能 $a\\subset\\alpha$ 或 $a\\parallel\\alpha$ 或直线 $a$ 与平面 $\\alpha$ 相交，故 D 错误。\n\n3.解析：选 C。由题知 $BE\\perp AC$，$DE\\perp AC$，因为 $BE\\cap DE=E$，$BE,DE\\subset$ 平面 $BDE$，所以 $AC\\perp$ 平面 $BDE$，又 $AC\\subset$ 平面 $ABC$，所以平面 $ABC\\perp$ 平面 $BDE$。\n\n4.解析：选 B。设圆锥母线长为 $l$，底面圆 $O$ 半径为 $r$，则\n$$\\begin{cases}r^2+1^2=l^2,\\\\ S=\\pi rl=2\\sqrt3\\pi\\end{cases}$$\n解得\n$$\\begin{cases}r=\\sqrt3,\\\\ l=2.\\end{cases}$$\n作出圆锥的轴截面，如图所示，![圆锥轴截面图](figure:fig2) 则 $PC=PD=2$，$OC=OD=\\sqrt3$，$\\angle CPD=120^\\circ$，因为底面圆周上有两动点 $M,N$，由 $S_{\\triangle PMN}=\\frac12 PM\\cdot PN\\cdot\\sin\\angle MPN$，可知当 $\\angle MPN=90^\\circ$ 时，$\\triangle PMN$ 的面积最大，最大值为 $\\frac12\\times2\\times2\\times1=2$。\n\n5.解析：选 A。因为 $AE=\\frac23 AB$，$AF=\\frac23 AC$，所以 $EF\\parallel BC$，$EF=\\frac23 BC$，所以 $S_{\\triangle AEF}=\\frac49 S_{\\triangle ABC}$。\n因为 $\\frac{EF}{BC}=\\frac{AF}{AC}=\\frac{AE}{AB}=\\frac23$，所以 $\\triangle AEF\\backsim\\triangle ABC$，设 $C_1F\\cap B_1E=H$【待核对】。易证 $H\\in AA_1$，所以几何体 $AEF-A_1B_1C_1$ 为三棱台。\n设三棱柱 $ABC-A_1B_1C_1$ 的高为 $h$，\n则\n$$V_1=\\frac13\\left(S_{\\triangle AEF}+\\sqrt{S_{\\triangle AEF}\\cdot S_{\\triangle A_1B_1C_1}}+S_{\\triangle A_1B_1C_1}\\right)h\n=\\frac13\\left(\\frac49 S_{\\triangle ABC}+\\frac23 S_{\\triangle ABC}+S_{\\triangle ABC}\\right)h\n=\\frac{19}{27}S_{\\triangle ABC}\\cdot h\n=\\frac{19}{27}V_{\\text{三棱柱}ABC-A_1B_1C_1},$$\n所以 $V_2=V_{\\text{三棱柱}ABC-A_1B_1C_1}-V_1=\\frac8{27}V_{\\text{三棱柱}ABC-A_1B_1C_1}$，所以 $V_1:V_2=19:8$。\n\n6.解析：选 C。如图，![三棱锥 P-ABC 外接球示意图](figure:fig3) 取 $AB$ 的中点 $E$。连接 $PE,CE$，则 $PE\\perp AB$，$CE\\perp AB$，由平面 $PAB\\perp$ 平面 $ABC$，平面 $PAB\\cap$ 平面 $ABC=AB$，$PE\\subset$ 平面 $PAB$，$CE\\subset$ 平面 $ABC$，得 $PE\\perp$ 平面 $ABC$，$CE\\perp$ 平面 $PAB$。取 $\\triangle PAB$ 的外心 $O_1$，$\\triangle ABC$ 的外心 $O_2$，分别过 $O_1,O_2$ 作平面 $PAB$、平面 $ABC$ 的垂线交于点 $O$，$O$ 即为球心，连接 $OC$，于是 $OO_1\\parallel CE$，$OO_2\\parallel PE$，四边形 $OO_1EO_2$ 为矩形，$CO_2=\\frac{2\\sqrt3}{3}$，$OO_2=O_1E=\\frac{\\sqrt3}{3}$。因此三棱锥 $P-ABC$ 的外接球半径 $R$ 满足 $R^2=OC^2=CO_2^2+OO_2^2=\\frac53$，所以三棱锥 $P-ABC$ 的外接球的表面积 $S=4\\pi R^2=\\frac{20\\pi}{3}$。\n\n7.解析：选 ACD。画出圆台的轴截面，如图所示，![圆台轴截面及内切球示意图](figure:fig4) 则四边形 $ABCD$ 是等腰梯形，且 $DN=1$，$AM=3$。内切圆圆心即球心 $O$，所以圆台的母线长为 $AD=AE+ED=AM+DN=3+1=4$，故 A 正确；\n连接 $OA,OD$ 和 $OE$，则 $\\triangle AOD$ 是直角三角形，且 $OE^2=AE\\cdot ED=3$，所以球 $O$ 的半径为 $OE=\\sqrt3$，故圆台的高为 $2OE=2\\sqrt3$，所以圆台的体积 $V=\\frac13\\pi(1^2+3^2+\\sqrt{1^2\\times3^2})\\times2\\sqrt3=\\frac{26\\sqrt3}{3}\\pi$，故 B 错误；\n圆台的表面积 $S=\\pi\\times(1^2+3^2)+\\pi\\times(1+3)\\times4=26\\pi$，故 C 正确；球 $O$ 的表面积为 $S'=4\\pi\\times(\\sqrt3)^2=12\\pi$，故 D 正确。\n\n8.解析：选 BCD。对于 A，设正方形 $ABCD$ 的边长为 $2$，由正四棱锥性质可得 $PO\\perp$ 平面 $ABCD$，故 $PO=AA'=1$，因为 $AA'\\perp$ 平面 $ABCD$，所以 $A'O$ 在平面 $ABCD$ 内的射影为 $AO$，又 $AO$ 不与 $AB$ 垂直，所以 $A'O$ 不与 $AB$ 垂直，故 A 不正确；\n对于 B，由 A 知 $PO\\parallel AA'$ 且 $PO=AA'$，则四边形 $POA'A$ 是平行四边形，所以 $A'O\\parallel AP$，又 $A'O\\not\\subset$ 平面 $APD$，$AP\\subset$ 平面 $APD$，所以 $A'O\\parallel$ 平面 $APD$，故 B 正确；\n对于 C，连接 $A'C'$（图略），因为 $PO\\parallel CC'\\parallel AA'$，$O\\in$ 平面 $CC'A'A$，所以 $PO\\subset$ 平面 $CC'A'A$，平面 $AA'P$ 即为平面 $CC'A'A$，因为 $AA'\\perp$ 平面 $ABCD$，$BD\\subset$ 平面 $ABCD$，所以 $AA'\\perp BD$，又因为 $BD\\perp AC$，$AA'\\cap AC=A$，$AA',AC\\subset$ 平面 $CC'A'A$，所以 $BD\\perp$ 平面 $CC'A'A$，又 $BD\\subset$ 平面 $BDP$。所以平面 $CC'A'A\\perp$ 平面 $BDP$，即平面 $AA'P\\perp$ 平面 $BDP$，故 C 正确；\n对于 D，由 C 可知 $CC'$ 与 $A'P$ 都在平面 $CC'A'A$ 中且不平行，故 $CC'$ 与 $A'P$ 为相交直线，故 D 正确。\n\n9.解析：由题意可知，$OA=\\sqrt2$，由斜二测画法可知，原三棱柱中，$OA$ 对应边长为 $2\\sqrt2$，$OB$ 对应边长为 $2$，且底面为直角三角形，所以该三棱柱的体积为 $\\frac12\\times2\\sqrt2\\times2\\times4=8\\sqrt2$。\n答案：$8\\sqrt2$\n\n10.解析：连接 $AC$，设 $AC$ 与 $BD$ 的交点为 $O$，连接 $EO$（图略）。因为四边形 $ABCD$ 是平行四边形，所以点 $O$ 是 $AC$ 的中点。因为 $SC\\parallel$ 平面 $EBD$，$SC\\subset$ 平面 $SAC$，且平面 $EBD\\cap$ 平面 $SAC=EO$，所以 $SC\\parallel EO$，所以点 $E$ 是 $SA$ 的中点，此时 $SE:SA=1:2$。\n答案：$1:2$\n\n11.解析：如图，![长方体截面示意图](figure:fig5) 过点 $B$ 作 $BM\\parallel C_1E$ 交 $B_1C_1$ 于点 $M$，过点 $M$ 作 $BD$ 的平行线，交 $C_1D_1$ 于点 $N$，连接 $DN$。则平面 $MNDB$ 即为符合条件的平面 $\\alpha$，由图可知 $M,N$ 分别为 $B_1C_1,C_1D_1$ 的中点，故 $BD=2\\sqrt2$，$MN=\\sqrt2$，且 $BM=DN=\\sqrt5$。设等腰梯形 $MNDB$ 的高为 $h$，则 $h=\\sqrt{(\\sqrt5)^2-\\left(\\frac{\\sqrt2}{2}\\right)^2}=\\frac{3\\sqrt2}{2}$，\n所以梯形 $MNDB$ 的面积为 $\\frac12\\times(\\sqrt2+2\\sqrt2)\\times\\frac{3\\sqrt2}{2}=\\frac92$。\n答案：$\\frac92$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        193,
+        410,
+        300,
+        520
+      ],
+      "caption": "四棱锥 P-ABCD 及辅助线图",
+      "src": "book/typeset/answers/figures/151-fig1.webp",
+      "kind": "source-detail",
+      "width": 186,
+      "height": 270
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        485,
+        245,
+        610,
+        355
+      ],
+      "caption": "圆锥轴截面图",
+      "src": "book/typeset/answers/figures/151-fig2.webp",
+      "kind": "source-detail",
+      "width": 218,
+      "height": 270
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        600,
+        560,
+        720,
+        665
+      ],
+      "caption": "三棱锥 P-ABC 外接球示意图",
+      "src": "book/typeset/answers/figures/151-fig3.webp",
+      "kind": "source-detail",
+      "width": 209,
+      "height": 258
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        590,
+        715,
+        725,
+        835
+      ],
+      "caption": "圆台轴截面及内切球示意图",
+      "src": "book/typeset/answers/figures/151-fig4.webp",
+      "kind": "source-detail",
+      "width": 234,
+      "height": 295
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        835,
+        600,
+        985,
+        740
+      ],
+      "caption": "长方体截面示意图",
+      "src": "book/typeset/answers/figures/151-fig5.webp",
+      "kind": "source-detail",
+      "width": 261,
+      "height": 343
+    }
+  ],
+  "uncertain": [
+    "中栏第5题解析中交点 H 的表达式较模糊，正文已标【待核对】"
+  ],
+  "source": {
+    "asset": "book/answers/pages/151.webp",
+    "sha256": "bda83ebdd811e8c44c4eaeb8852344475e96c714ad8077cf4665e31c75f53557"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19784,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 21135
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

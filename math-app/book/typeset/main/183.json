@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 183,
+  "kind": "transcription",
+  "markdown": "训练\n\n（2025·皖南八校联考）如图，在矩形$ABCD$中，$AD=2AB=2$，$E$为边$BC$的中点，现将$\\triangle CDE$沿$DE$翻折至$\\triangle PDE$，得四棱锥$P-ABED$，且平面$PDE\\perp$平面$ABED$，点$Q$为线段$AP$上一动点，且$\\overrightarrow{AQ}=\\lambda\\overrightarrow{AP}$.\n\n![矩形ABCD及中点E的示意图](figure:fig1)\n\n![翻折后的四棱锥P-ABED及动点Q的示意图](figure:fig2)\n\n(1)求证：$PD\\perp EQ$；\n\n(2)当$\\lambda=\\frac{1}{2}$时，若点$A$关于平面$DEQ$的对称点为$F$，求直线$AF$与平面$ABED$所成角的正弦值.\n\n考点二　探索性问题\n\n例2　（2026·岳阳模拟）\n\n如图，在四棱锥$P-ABCD$中，平面$PAD\\perp$底面$ABCD$，$PA=PD$，底面$ABCD$为平行四边形，$A$【待核对】\n$BC=2\\sqrt{3}$，$CD=\\sqrt{6}$，$E$为边$BC$的中点，$\\angle BCD=\\frac{\\pi}{4}$.\n\n![四棱锥P-ABCD及点E的示意图](figure:fig3)\n\n(1)求证：$PA\\perp DE$；\n\n(2)已知二面角$P-BC-D$的平面角等于$\\frac{\\pi}{3}$，则在线段$AB$上是否存在点$M$，使得$M$到平面$PBC$的距离为$\\frac{3}{4}$？若存在，指出点$M$的位置；若不存在，请说明理由.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        107,
+        181,
+        244,
+        257
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/183-fig1.webp",
+      "kind": "source-detail",
+      "width": 270,
+      "height": 196,
+      "sourceDetail": "book/typeset/main/figures/183-fig1.webp",
+      "cropPixels": [
+        168,
+        440,
+        438,
+        636
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        275,
+        178,
+        454,
+        257
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/183-fig2.webp",
+      "kind": "source-detail",
+      "width": 330,
+      "height": 204,
+      "sourceDetail": "book/typeset/main/figures/183-fig2.webp",
+      "cropPixels": [
+        473,
+        432,
+        803,
+        636
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        731,
+        91,
+        902,
+        226
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/183-fig3.webp",
+      "kind": "source-detail",
+      "width": 324,
+      "height": 342,
+      "sourceDetail": "book/typeset/main/figures/183-fig3.webp",
+      "cropPixels": [
+        1250,
+        218,
+        1574,
+        560
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [
+    "右栏例2已知条件中，“ABCD为平行四边形”后行末出现单独的“A”，与下一行“BC=2√3”的衔接无法确认。"
+  ],
+  "source": {
+    "asset": "book/pages/183.webp",
+    "sha256": "239611ac7fae6f0f77462c1ef5df8c7804ab55ef8e4ee8122718f5eb72e089d9"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 12224,
+      "completion_tokens_details": {
+        "reasoning_tokens": 11594
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 16692
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

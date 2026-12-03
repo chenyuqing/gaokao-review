@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 45,
+  "kind": "transcription",
+  "markdown": "【性质归纳】 飘带函数 $y=ax-\\frac{b}{x}(a>0,b>0)$ 的图象与性质\n\n(1)性质：①奇偶性：奇函数；②值域：$\\mathbf{R}$；③单调性：在 $(-\\infty,0),(0,+\\infty)$ 上单调递增；④渐近线：$x=0$.\n\n(2)图象：\n\n![飘带函数图象](figure:fig1)\n\n### 探究三 一次分式函数\n\n若把函数 $y=ax+\\frac{b}{x}(a>0,b>0)$ 变为 $y=\\frac{cx+d}{ax+b}(a\\ne0,ad\\ne bc)$ 的形式，称此函数为“一次分式函数”.\n\n**例3** 已知函数 $f(x)=\\frac{2x+1}{x+a}$ 的定义域为 $\\{x\\mid x\\ne -3\\}$.\n\n(1)求函数 $f(x)$ 的值域；\n\n(2)若 $f(x)$ 在 $(-\\infty,b)$ 上单调递增，求实数 $b$ 的取值范围.\n\n【性质归纳】 一次分式函数 $y=\\frac{cx+d}{ax+b}(a\\ne0,ad\\ne bc)$ 的图象与性质\n\n（1）性质：①定义域：$\\{x\\mid x\\ne -\\frac{b}{a}\\}$；②值域：$\\{y\\mid y\\ne \\frac{c}{a}\\}$；③对称中心 $(-\\frac{b}{a},\\frac{c}{a})$；④渐近线方程：$x=-\\frac{b}{a}$ 和 $y=\\frac{c}{a}$；⑤单调性：当 $ad>bc$ 时，函数在区间 $(-\\infty,-\\frac{b}{a})$ 和 $(-\\frac{b}{a},+\\infty)$ 上分别单调递减；当 $ad<bc$ 时，函数在区间 $(-\\infty,-\\frac{b}{a})$ 和 $(-\\frac{b}{a},+\\infty)$ 上分别单调递增.\n\n(2)图象：\n\n![ad>bc 时一次分式函数图象](figure:fig2) ![ad<bc 时一次分式函数图象](figure:fig3)\n\n### 尝试训练\n\n1. 函数 $f(x)=\\lvert x\\rvert-\\frac{m}{x}(m\\in\\mathbf{R})$ 的图象不可能是（    ）\n\n![第1题四个选项的函数图象](figure:fig4)\n\n2. （多选）(2026·大庆月考)热爱数学的小数同学经研究发现，函数 $y=-\\frac{1}{x}$ 的图象是双曲线. 设其焦点为 $F_1,F_2$，若 $P$ 为其图象上任意一点，则（    ）\n\nA. $y=x$ 不是它的一条对称轴\n\nB. 它的离心率为 $\\sqrt{2}$\n\nC. 若点 $P$ 到 $(-\\sqrt{2},\\sqrt{2})$ 的距离为 $\\frac{1}{2}+2\\sqrt{2}$，则点 $P$ 到点 $(\\sqrt{2},-\\sqrt{2})$ 的距离为 $\\frac{1}{2}$ 或 $\\frac{1}{2}+4\\sqrt{2}$\n\nD. 类比以上结论可猜测 $y=x+\\frac{1}{x}$ 的图象是双曲线\n\n3. （多选）对于函数 $f(x)=\\frac{x}{1+\\lvert x\\rvert}(x\\in\\mathbf{R})$，下列结论中正确的是（    ）\n\nA. $f(-x+1)+f(x-1)=0$\n\nB. 当 $m\\in(0,1)$ 时，方程 $f(x)=m$ 有唯一实数解\n\nC. 函数 $f(x)$ 的值域为 $(-\\infty,+\\infty)$\n\nD. $\\forall x_1\\ne x_2,\\frac{f(x_1)-f(x_2)}{x_1-x_2}>0$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        235,
+        135,
+        375,
+        235
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/045-fig1.svg",
+      "kind": "source-trace",
+      "width": 296,
+      "height": 296,
+      "sourceDetail": "book/typeset/main/figures/045-fig1.webp",
+      "cropPixels": [
+        360,
+        327,
+        656,
+        623
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "87c91232aaf1ed9579fa5a4cf9f421ac1dd33e72d6765aff26ddd21a87f209d9"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        489,
+        136,
+        659,
+        236
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/045-fig2.svg",
+      "kind": "source-trace",
+      "width": 312,
+      "height": 267,
+      "sourceDetail": "book/typeset/main/figures/045-fig2.webp",
+      "cropPixels": [
+        844,
+        329,
+        1156,
+        596
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "626929b2ca4b6b79051b0690b9cd4df08803369c6aab5e17efb45de50e5aed79"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        672,
+        136,
+        878,
+        236
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/045-fig3.svg",
+      "kind": "source-trace",
+      "width": 396,
+      "height": 308,
+      "sourceDetail": "book/typeset/main/figures/045-fig3.webp",
+      "cropPixels": [
+        1144,
+        287,
+        1540,
+        595
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "c164806498f8f5eb7936fc1fa5cd8003c23e874e00d59b31c9f2f3dfe79a306d"
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        494,
+        421,
+        901,
+        518
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/045-fig4.svg",
+      "kind": "source-trace",
+      "width": 718,
+      "height": 511,
+      "sourceDetail": "book/typeset/main/figures/045-fig4.webp",
+      "cropPixels": [
+        853,
+        773,
+        1571,
+        1284
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "f3d129e6e631f1b789c17f0d71a40ce694f2993d04874ec7aba35df4e0e5e9ac"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/045.webp",
+    "sha256": "982212fdc780cfaf20398e75ac8abd59bdbd4d2d3163dd7a9194646e054324a6"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9573,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8482
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 10924
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

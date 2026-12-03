@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 12,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】 (1)探求充分条件、必要条件的两种方法\n①直接根据充分条件、必要条件的定义判断选项.\n②先求出结论成立的充要条件,再将充要条件对应的范围缩小即得该结论成立的一个充分不必要条件;将充要条件对应的范围扩大即得该结论成立的一个必要不充分条件.\n(2)由充分条件、必要条件求参数\n①把充分条件、必要条件或充要条件转化为集合间的关系,再根据集合间的关系列出关于参数的不等式(组)求解.\n②要注意对区间端点值的检验.\n训练 1.若 \\(x\\in\\mathbf{R}\\),下列选项中,使“\\(x^2<1\\)”成立的一个必要不充分条件为 ( )\nA. \\(-2<x<1\\)    B. \\(-1<x<1\\)\nC. \\(0<x<2\\)    D. \\(-1<x<0\\)\n\n2.已知 \\(p:x>1\\) 或 \\(x<-3\\),\\(q:x>a\\)（\\(a\\)为实数）.若 \\(\\neg q\\) 的一个充分不必要条件是 \\(\\neg p\\),则实数 \\(a\\) 的取值范围是_______.\n\n考点三 全称量词命题与存在量词命题\n\n角度1 含量词命题的真假判定与否定\n\n例3 (1)(多选)下列说法正确的是 ( )\nA.若 \\(p:\\exists x\\in\\mathbf{R},x^2+1>2x\\),则 \\(\\neg p:\\forall x\\in\\mathbf{R},x^2+1<2x\\)\nB.若 \\(p:\\forall x,y\\in\\mathbf{R},x^2+y^2\\ge 0\\),则 \\(\\neg p:\\exists x,y\\in\\mathbf{R},x^2+y^2<0\\)\nC. \\(\\exists x\\in\\mathbf{R},\\frac{1}{x}<x+1\\)为真命题\nD. \\(\\forall x\\in\\mathbf{R},x^3>0\\)为真命题\n(2)(2024·新课标Ⅱ卷)已知命题 \\(p:\\forall x\\in\\mathbf{R},\\lvert x+1\\rvert>1\\);命题 \\(q:\\exists x>0,x^3=x\\).则 ( )\nA. \\(p\\) 和 \\(q\\) 都是真命题\nB. \\(\\neg p\\) 和 \\(q\\) 都是真命题\nC. \\(p\\) 和 \\(\\neg q\\) 都是真命题\nD. \\(\\neg p\\) 和 \\(\\neg q\\) 都是真命题\n\n【感悟进阶】 (1)判定全称量词命题是真命题,需证明对任意的元素结论都成立;要判定存在量词命题是真命题,只要找到一个元素使结论成立即可.当一个命题的真假不易判定时,可以先判断其否定的真假.\n(2)含量词命题的否定,一是要改写量词,二是要否定结论.\n\n角度2 含量词命题的应用\n\n例4 已知命题 \\(p:\\exists x\\in\\mathbf{R},x^2+2x+a\\le 0\\),命题 \\(q:\\forall x>0,x+\\frac{1}{x}>a\\).若 \\(p\\) 假 \\(q\\) 真,则实数 \\(a\\) 的取值范围为 ( )\nA. \\((1,+\\infty)\\)    B. \\((-\\infty,2]\\)\nC. \\((1,2)\\)    D. \\((-1,2]\\)\n\n【感悟进阶】由命题真假求参数的范围,一是直接由命题的含义,利用函数的最值求参数的范围;二是利用等价命题,即根据 \\(p\\) 与 \\(\\neg p\\) 的关系,转化成 \\(\\neg p\\) 的真假求参数的范围.\n训练 1.(2025·安阳名校联考)已知命题 \\(p:\\exists a,b\\in\\mathbf{R}\\),使得 \\(a^2<b^2\\) 成立,则下列说法正确的是 ( )\nA. \\(\\neg p:\\forall a,b\\in\\mathbf{R},a^2>b^2\\),为假命题\nB. \\(\\neg p:\\forall a,b\\in\\mathbf{R},a^2\\ge b^2\\),为假命题\nC. \\(\\neg p:\\forall a,b\\in\\mathbf{R},a^2>b^2\\),为真命题\nD. \\(\\neg p:\\forall a,b\\in\\mathbf{R},a^2\\ge b^2\\),为真命题\n2.若命题“\\(\\exists x\\in(-1,3),x^2-2x-a\\le 0\\)”为真命题,则实数 \\(a\\) 的最小整数值是 ( )\nA. \\(-1\\)    B. \\(0\\)\nC. \\(1\\)    D. \\(3\\)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/012.webp",
+    "sha256": "8534f0b74501cec59eb603ebaa6f7b15baa2aaaa8576b4470a981b8e0c7f0625"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "prompt_tokens": 1345,
+      "completion_tokens": 7639,
+      "total_tokens": 8984,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6451,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0,
+        "audio_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

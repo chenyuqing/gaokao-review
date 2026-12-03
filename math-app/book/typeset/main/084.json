@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 84,
+  "kind": "transcription",
+  "markdown": "**微拓展 / 隐零点**\n\n利用导函数讨论函数单调性等问题时，求解导函数的零点是解题过程中的关键一步，但有时我们虽然能确定导函数的零点一定存在，但却很难求出具体的值，这类零点称为“隐零点”。这类问题的解题思路是对函数的零点设而不求，利用整体代换思想，再结合题目条件解决问题。\n\n**典例** （2025·武汉调研）已知函数 $f(x)=e^x-\\frac{\\ln x}{x}+\\frac{a}{x}-1$.\n\n(1)若曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线斜率为 $-1$，求 $a$；\n\n(2)若 $f(x)\\ge 0$ 恒成立，求实数 $a$ 的取值范围.\n\n**【技法点拨】** “找—设—代”三步法速破函数隐零点问题\n\n(1)一找：找零点，根据题意，把问题转化为关于函数零点的问题，由函数的单调性、函数零点存在定理等确定零点所在区间，解题难点是取点，常见取点技巧如下：\n\n①不含参函数：常取 $0,\\pm1,\\pm\\frac{1}{2}$ 等特殊值，若函数解析式中含有“指、对结构”，还可取 $e^k(k\\in\\mathbf{R})$ 或 $\\ln m$\n\n$(m>0)$ 这样的数；②含参函数：可先根据具体函数解析式的结构猜对应方程的根，若猜不出来，则找易于计算函数值且能判断函数值符号的自变量代入，若还是找不到，则考虑利用极限思想求解.\n\n(2)二设：设零点，将零点设为 $x_0$，由导数值等于 $0$ 得出零点 $x_0$ 所满足的关系式，无须求出具体的零点数值.\n\n(3)三代：巧代换，根据零点满足的关系式，整体代入待求式化简即可.\n\n**训练** （2025·全国二卷节选）已知函数 $f(x)=\\ln(1+x)-x+\\frac{1}{2}x^2-kx^3$，其中 $0<k<\\frac{1}{3}$.\n\n证明：$f(x)$ 在区间 $(0,+\\infty)$ 存在唯一的极值点和唯一的零点.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/084.webp",
+    "sha256": "18b0069cd3839b3e9483c3b71037f057234f8072b826c1662757d9f2993edd42"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 4276,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 5627
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-topic-12",
+  "markdown": "## 拓展12 分形几何与数列\n\n说明：PDF第14页顶部“尝试练习”1、2位于“拓展12”标题之前，属于相邻讲次，不纳入本节；第15页之后的“拓展13”亦不纳入。以下为本讲完整题目。\n\n### 教材例题（人教A版选择性必修第二册 P55 $T_{3(3)}$：科赫雪花）\n原正三角形边长为1，图1至图4的周长依次为 $C_1,C_2,C_3,C_4$。\n初始 $C_1=3$。每次把每条线段三等分，以中间段向外作等边三角形并去掉底边，故每条线段变为4条长度为原来的 $\\frac{1}{3}$ 的线段，因此周长递推为\n$$C_{n+1}=\\frac{4}{3}C_n.$$\n于是\n$$C_4=3\\left(\\frac{4}{3}\\right)^3=3\\cdot\\frac{64}{27}=\\frac{64}{9}.$$\n选 B。\n\n### 知识梳理（分形维数定义）\n若图形 $F$ 可分解为 $N$ 个与 $F$ 相似的全等小图形，相似比为 $r$，则分形维数 $D=|\\log_r N|$。例如正方形：$N=9,r=3$，$D=|\\log_3 9|=2$。本段为定义说明，无填空。\n\n### 典例剖析（科赫曲线）\n（1）每次一条线段替换为4条相似小线段，相似比 $r=3$，$N=4$，所以\n$$D=|\\log_3 4|=\\log_3 4=2\\log_3 2\\approx2\\times0.63=1.26.$$\n填：约 $1.26$。\n\n（2）初始 $AD=3$。每次操作长度乘以 $\\frac{4}{3}$，操作5次后\n$$L_5=3\\left(\\frac{4}{3}\\right)^5=3\\cdot\\frac{1024}{243}=\\frac{1024}{81}.$$\n填：$\\frac{1024}{81}$。\n\n### 尝试练习1（连续5个正方形面积和）\n正方形 $ABCD$ 边长为 $a$。每次取各边中点作下一个正方形，新正方形边长是前一个的 $\\frac{1}{\\sqrt{2}}$，面积是前一个的 $\\frac{1}{2}$。连续5个面积之和为\n$$a^2\\left(1+\\frac{1}{2}+\\frac{1}{4}+\\frac{1}{8}+\\frac{1}{16}\\right)=a^2\\cdot\\frac{31}{16}.$$\n由 $\\frac{31}{16}a^2=31$，得 $a^2=16$。因 $a>0$，故 $a=4$。选 D。\n\n### 尝试练习2（谢尔宾斯基三角形）\n初始1个白色三角形。每次对每个白色三角形操作，中间变黑，周围产生3个新的白色小三角形，故白色个数满足 $a_n=3a_{n-1}$，$a_0=1$，所以 $a_n=3^n$，从而 $a_4=3^4=81$。\n\n第 $n$ 次操作新增黑色三角形数等于操作前白色三角形数 $a_{n-1}=3^{n-1}$，故\n$$b_n=1+3+\\cdots+3^{n-1}=\\frac{3^n-1}{2}.$$\n填：$a_4=81$，$b_n=\\frac{3^n-1}{2}$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "PDF14:人教A版选择性必修第二册P55 T3(3)",
+    "PDF14:典例剖析【典例】",
+    "PDF14-15:尝试练习1",
+    "PDF15:尝试练习2"
+  ],
+  "checks": [
+    "科赫雪花：$C_1=3$，$C_4=3\\left(\\frac{4}{3}\\right)^3=\\frac{64}{9}$，选 B。",
+    "典例：$D=|\\log_3 4|\\approx1.26$；$L_5=3\\left(\\frac{4}{3}\\right)^5=\\frac{1024}{81}$。",
+    "尝试练习1：五个面积比为 $1:\\frac{1}{2}:\\frac{1}{4}:\\frac{1}{8}:\\frac{1}{16}$，$\\frac{31}{16}a^2=31$，得 $a=4$，选 D。",
+    "尝试练习2：$a_n=3^n$，$a_4=81$；$b_n=\\sum_{k=0}^{n-1}3^k=\\frac{3^n-1}{2}$。",
+    "PDF14顶部尝试练习1、2位于拓展12标题前，PDF15之后的拓展13不属于本节。"
+  ],
+  "source": {
+    "digest": "302395110615efb16f18b709ba52f72ce60656221d3d8f0665c084ef4b66a31f",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 14,
+        "sha256": "5c435bd6ee9d41af9ae55f342253e2da9e5b4bfae4d5debe17097171417ee518"
+      },
+      {
+        "volume": "extension",
+        "page": 15,
+        "sha256": "a1fba6210414b5091095792879a93e0cb4fde780be66e0f183681e7fbe61644b"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 8257,
+        "completion_tokens_details": {
+          "reasoning_tokens": 6895
+        },
+        "prompt_tokens": 4078,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 128
+        },
+        "total_tokens": 12335
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 11912,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 5371,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 17283
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [],
+    "unresolved": []
+  }
+}

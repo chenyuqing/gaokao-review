@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 38,
+  "kind": "transcription",
+  "markdown": "**B 综合运用**\n\n10. 在 $\\triangle ABC$ 中，$\\sqrt{3}\\sin\\left(\\frac{\\pi}{2}-A\\right)=3\\sin(\\pi-A)$，$\\cos A=-\\sqrt{3}\\cos(\\pi-B)$，则 $\\triangle ABC$ 为（　　）\n\nA. 等腰三角形　　B. 直角三角形  \nC. 等腰直角三角形　　D. 等边三角形\n\n11. 已知 $\\alpha,\\beta\\in\\left(0,\\frac{\\pi}{2}\\right)$，且满足 $\\sin\\alpha\\cos\\beta-2\\cos\\alpha\\cdot\\sin\\beta=0$，则 $\\tan(2\\pi+\\alpha)+\\tan\\left(\\frac{\\pi}{2}-\\beta\\right)$ 的最小值为（　　）\n\nA. $2$　　B. $\\sqrt{2}$  \nC. $1$　　D. $2\\sqrt{2}$\n\n12. (多选)(2026·黑龙江段考)已知 $\\alpha\\in(0,\\pi)$，且 $\\sin\\alpha+\\cos\\alpha=\\frac{7}{13}$，则（　　）\n\nA. $\\cos\\alpha=-\\frac{5}{13}$　　B. $\\cos\\alpha=-\\frac{12}{13}$  \nC. $\\tan\\alpha=-\\frac{12}{5}$　　D. $\\tan\\alpha=-\\frac{5}{12}$\n\n13. (13分)已知 $\\sin\\left(\\frac{5\\pi}{2}-\\theta\\right)\\cos\\left(\\frac{7\\pi}{2}+\\theta\\right)=\\frac{12}{25}$，且 $0<\\theta<\\frac{\\pi}{4}$. \n\n(1)求 $\\tan\\theta$ 的值；(6分)\n\n(2)求 $\\left[\\cos\\left(\\frac{3\\pi}{2}+\\theta\\right)+\\sin\\left(\\theta-\\frac{\\pi}{2}\\right)\\right]\\cdot\\left[\\sin(3\\pi-\\theta)-2\\cos(\\pi+\\theta)\\right]$ 的值.(7分)\n\n**C 素养提升**\n\n14. (模块融合)(多选)已知锐角 $\\alpha,\\beta$ 满足 $\\frac{\\sin \\alpha}{\\cos \\beta}+\\frac{\\sin \\beta}{\\cos \\alpha}<2$，设 $a=\\tan \\alpha \\tan \\beta$，$f(x)=\\log_{a}x$，则下列不等式成立的是（　　）\n\nA. $\\alpha+\\beta<\\frac{\\pi}{2}$\n\nB. $\\sin\\alpha<\\cos\\beta$\n\nC. $f(\\sin\\alpha)>f(\\cos\\beta)$\n\nD. $f(\\cos\\alpha)>f(\\sin\\beta)$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/038.webp",
+    "sha256": "ab44fd928171ffed9f9b98c1d9ac01e7e59e087e587d56dfb5f9fb9c6ee95dca"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6387,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 7738
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

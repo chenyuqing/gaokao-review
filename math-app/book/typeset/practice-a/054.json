@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 54,
+  "kind": "transcription",
+  "markdown": "B 综合运用\n\n10. 已知 $O$ 是 $\\triangle ABC$ 所在平面内一点，且 $\\lvert\\overrightarrow{AB}\\rvert=2$，$\\overrightarrow{OA}\\cdot\\overrightarrow{AC}=-1$，$\\overrightarrow{OC}\\cdot\\overrightarrow{AC}=1$，则 $\\angle ABC$ 的最大值为（    ）\n\nA. $\\frac{\\pi}{6}$ \\quad B. $\\frac{\\pi}{4}$ \\quad C. $\\frac{\\pi}{3}$ \\quad D. $\\frac{\\pi}{2}$\n\n11. 对称美是数学美的重要组成部分，它普遍存在于初等数学和高等数学的各个分支中。如图，在等边三角形 $ABC$ 中，$AB=2$，以三条边为直径向外作三个半圆，$M$ 是三个半圆弧上的一个动点，若 $\\overrightarrow{BM}=\\lambda\\overrightarrow{AB}+\\mu\\overrightarrow{AC}$（$\\lambda,\\mu$ 为实数），则 $\\lambda+\\mu$ 的最大值为（    ）\n\n![等边三角形与三个半圆示意图](figure:fig1)\n\nA. $\\frac{1}{2}$ \\quad B. $\\frac{\\sqrt{3}}{3}$ \\quad C. $1$ \\quad D. $\\frac{3}{2}$\n\n12. (2026·天津质量检测)如图，已知在矩形 $ABCD$ 中，$AB=3,AD=2$，点 $P,Q$ 分别在边 $BC,CD$ 上（不包含端点）。若 $\\overrightarrow{BP}=\\overrightarrow{PC}$，$\\overrightarrow{CQ}=2\\overrightarrow{QD}$，则 $\\overrightarrow{PQ}=$ ________（用 $\\overrightarrow{AB}$ 和 $\\overrightarrow{AD}$ 表示）；若 $\\angle PAQ=\\frac{\\pi}{4}$，则 $\\overrightarrow{AP}\\cdot\\overrightarrow{AQ}$ 的最小值为________。\n\n![矩形内点P、Q示意图](figure:fig2)\n\n13. (15分)如图，$AB$ 为半圆 $O$ 的直径，$\\lvert AB\\rvert=2$，$C$ 为 $\\overset{\\frown}{AB}$ 上一动点（不含端点）。\n\n![半圆O及点C、Q示意图](figure:fig3)\n\n(1)用向量的方法证明 $AC\\perp BC$；(7分)\n\n(2)若 $C$ 是 $\\overset{\\frown}{AB}$ 上更靠近点 $B$ 的三等分点，$Q$ 为 $\\overset{\\frown}{AC}$ 上的任意一点（不含端点），求 $\\overrightarrow{QA}\\cdot\\overrightarrow{CB}$ 的最大值。(8分)\n\nC 素养提升\n\n14. (2025·上海卷)已知函数\n$$f(x)=\\begin{cases}\n1, & x>0,\\\\\n0, & x=0,\\\\\n-1, & x<0,\n\\end{cases}$$\n$\\boldsymbol a,\\boldsymbol b,\\boldsymbol c$ 是平面内三个不同的单位向量。若 $f(\\boldsymbol a\\cdot \\boldsymbol b)+f(\\boldsymbol b\\cdot \\boldsymbol c)+f(\\boldsymbol c\\cdot \\boldsymbol a)=0$，则 $\\lvert \\boldsymbol a+\\boldsymbol b+\\boldsymbol c\\rvert$ 的取值范围是________。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        258,
+        165,
+        375,
+        260
+      ],
+      "caption": "等边三角形与三个半圆示意图",
+      "src": "book/typeset/practice-a/figures/054-fig1.webp",
+      "kind": "source-detail",
+      "width": 203,
+      "height": 234
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        332,
+        280,
+        445,
+        350
+      ],
+      "caption": "矩形内点P、Q示意图",
+      "src": "book/typeset/practice-a/figures/054-fig2.webp",
+      "kind": "source-detail",
+      "width": 196,
+      "height": 172
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        300,
+        380,
+        410,
+        455
+      ],
+      "caption": "半圆O及点C、Q示意图",
+      "src": "book/typeset/practice-a/figures/054-fig3.webp",
+      "kind": "source-detail",
+      "width": 191,
+      "height": 184
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/054.webp",
+    "sha256": "4351d0f47ddecd0a44ca1c1c26bf851a5cf0d538bcedf9cd4e63f90cbc3927fa"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 13578,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 14929
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

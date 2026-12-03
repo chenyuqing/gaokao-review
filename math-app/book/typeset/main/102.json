@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 102,
+  "kind": "transcription",
+  "markdown": "# 第 6 讲 函数 $y = A\\sin(\\omega x + \\varphi)$ 的图象及应用\n\n**课标要求** 了解函数 $y=A\\sin(\\omega x+\\varphi)(A\\neq 0,\\omega\\neq 0)$ 的实际意义,能借助图象理解参数 $\\omega,\\varphi,A$ 的意义,了解参数的变化对函数图象的影响.\n\n## 必备知识 · 自主排查\n\n### 知识梳理\n\n1. 函数 $y=A\\sin(\\omega x+\\varphi)$ 的有关概念\n\n| $y=A\\sin(\\omega x+\\varphi)$<br>$(A>0,\\omega>0,$<br>$x\\in\\mathbf{R})$ | 振幅 | 周期 | 频率 | 相位 | 初相 |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| | $A$ | $T=\\underline{\\quad\\text{①}\\quad}$ | $f=\\dfrac{1}{T}=\\dfrac{\\omega}{2\\pi}$ | $\\omega x+\\varphi$ | $\\varphi$ |\n\n2. 用五点法画 $y=A\\sin(\\omega x+\\varphi)(A>0,\\omega>0,x\\in\\mathbf{R})$ 一个周期内的简图时,要找五个关键点\n\n| $x$ | $\\underline{\\quad\\text{②}\\quad}$ | $\\underline{\\quad\\text{③}\\quad}$ | $\\underline{\\quad\\text{④}\\quad}$ | $\\underline{\\quad\\text{⑤}\\quad}$ | $\\underline{\\quad\\text{⑥}\\quad}$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| $\\omega x+\\varphi$ | $0$ | $\\dfrac{\\pi}{2}$ | $\\pi$ | $\\dfrac{3\\pi}{2}$ | $2\\pi$ |\n| $y=A\\sin(\\omega x+\\varphi)$ | $0$ | $A$ | $0$ | $-A$ | $0$ |\n\n3. 函数 $y=\\sin x$ 的图象经变换得到 $y=A\\sin(\\omega x+\\varphi)(A>0,\\omega>0)$ 的图象的两种方法\n\n| 方法一 | 步骤 | 方法二 |\n| :---: | :---: | :---: |\n| 画出 $y=\\sin x$ 的图象 | 步骤 1 | 画出 $y=\\sin x$ 的图象 |\n| $\\downarrow$ 向左($\\varphi>0$)或向右($\\varphi<0$)平移 $\\lvert\\varphi\\rvert$ 个单位长度 | | $\\downarrow$ 横坐标变为原来的 $\\dfrac{1}{\\omega}$ 倍(纵坐标不变) |\n| 得到 $y=\\sin(x+\\varphi)$ 的图象 | 步骤 2 | 得到 $y=\\sin\\omega x$ 的图象 |\n| $\\downarrow$ 横坐标变为原来的 $\\dfrac{1}{\\omega}$ 倍(纵坐标不变) | | $\\downarrow$ 向左($\\varphi>0$)或向右($\\varphi<0$)平移 $\\dfrac{\\lvert\\varphi\\rvert}{\\omega}$ 个单位长度 |\n| 得到 $y=\\sin(\\omega x+\\varphi)$ 的图象 | 步骤 3 | 得到 $y=\\sin(\\omega x+\\varphi)$ 的图象 |\n| $\\downarrow$ 纵坐标变为原来的 $A$ 倍(横坐标不变) | | $\\downarrow$ 纵坐标变为原来的 $A$ 倍(横坐标不变) |\n| 得到 $y=A\\sin(\\omega x+\\varphi)$ 的图象 | 步骤 4 | 得到 $y=A\\sin(\\omega x+\\varphi)$ 的图象 |\n\n**提醒** 变换的注意点:无论哪种变换,每一个变换总是针对自变量 $x$ 而言的,即图象变换要看“自变量 $x$”发生多大变化,而不是看“$\\omega x+\\varphi$”的变化.\n\n### 常用结论\n\n1. 函数 $y=A\\sin(\\omega x+\\varphi)+k$ 的图象平移的规律为“左加右减,上加下减”.\n\n2. 由 $y=\\sin\\omega x$ 到 $y=\\sin(\\omega x+\\varphi)(\\omega>0,\\varphi>0)$ 的变换:向左平移 $\\dfrac{\\varphi}{\\omega}$ 个单位长度而非 $\\varphi$ 个单位长度.\n\n3. 若函数 $y=A\\sin(\\omega x+\\varphi)+k(A>0,\\omega>0)$ 的最大值为 $M$,最小值为 $m$,则 $A=\\dfrac{M-m}{2},k=\\dfrac{M+m}{2}$.\n\n### 自我诊断\n\n1. 判断正误(正确的打“$\\checkmark$”,错误的打“$\\times$”)\n\n(1) 函数 $f(x)=A\\sin(\\omega x+\\varphi)(A\\neq 0)$ 的最大值为 $A$,最小值为 $-A$. ( $\\quad$ )\n\n(2) 函数 $y=2\\sin\\left(\\dfrac{1}{2}x-\\dfrac{\\pi}{3}\\right)$ 的初相为 $-\\dfrac{\\pi}{3}$. ( $\\quad$ )\n\n(3) 把函数 $y=\\sin x$ 的图象上各点的横坐标缩短为原来的 $\\dfrac{1}{2}$,纵坐标不变,所得图象对应的函数解析式为 $y=\\sin\\dfrac{1}{2}x$. ( $\\quad$ )\n\n2. 函数 $y=2\\sin\\left(2x+\\dfrac{\\pi}{4}\\right)$ 的振幅、频率和初相分别为 ( $\\quad$ )\n\nA. $2,\\dfrac{1}{\\pi},\\dfrac{\\pi}{4}$\n\nB. $2,\\dfrac{1}{2\\pi},\\dfrac{\\pi}{4}$\n\nC. $2,\\dfrac{1}{\\pi},\\dfrac{\\pi}{8}$\n\nD. $2,\\dfrac{1}{2\\pi},-\\dfrac{\\pi}{8}$\n\n3. (必修第一册 $\\mathrm{P}_{239}\\mathrm{T}_{2(2)}$ 改编) 为了得到函数 $y=3\\sin\\left(2x-\\dfrac{\\pi}{5}\\right)$ 的图象,只需把函数 $y=3\\sin\\left(x-\\dfrac{\\pi}{5}\\right)$ 的图象上所有的点 ( $\\quad$ )\n\nA. 横坐标伸长到原来的 2 倍,纵坐标不变\n\nB. 横坐标缩短到原来的 $\\dfrac{1}{2}$,纵坐标不变\n\nC. 纵坐标伸长到原来的 2 倍,横坐标不变\n\nD. 纵坐标缩短到原来的 $\\dfrac{1}{2}$,横坐标不变",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/102.webp",
+    "sha256": "b5de2836fd37df782be8ea0f78d8b99617d77fc9f4c905aa3ed93724e2710582"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 4423,
+      "total_tokens": 5854,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2740
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

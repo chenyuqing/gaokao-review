@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 249,
+  "kind": "transcription",
+  "markdown": "**核心考点·师生共研**\n\n**考点一 分布列及期望与方差的性质**\n\n**例1**（多选）设随机变量 $\\xi$ 的分布列为 $P\\left(\\xi=\\frac{k}{5}\\right)=ak(k=1,2,3,4,5)$，则（ ）\n\nA. $a=\\frac{1}{15}$　　B. $P\\left(\\frac{1}{2}<\\xi<\\frac{4}{5}\\right)=\\frac{1}{5}$\n\nC. $P\\left(\\frac{1}{10}<\\xi<\\frac{1}{2}\\right)=\\frac{2}{15}$　　D. $P(\\xi=1)=\\frac{3}{10}$\n\n【感悟进阶】 离散型随机变量分布列性质的应用\n\n(1)利用“概率之和为 $1$”可以求相关参数的值.\n\n(2)利用“在某个范围内的概率等于它取这个范围内各个值的概率之和”求某些特定事件的概率.\n\n(3)可以根据性质判断所得分布列的结果是否正确.\n\n**训练**\n\n1. 已知随机变量 $\\xi$ 的分布列如表：\n\n| $\\xi$ | $-2$ | $0$ | $2$ |\n|---|---|---|---|\n| $P$ | $a$ | $b$ | $c$ |\n\n其中 $a,b,c$ 成等差数列，则 $P(\\lvert\\xi\\rvert=2)$ 的值是（ ）\n\nA. $\\frac{2}{3}$　　B. $\\frac{1}{2}$　　C. $\\frac{1}{4}$　　D. $\\frac{1}{3}$\n\n2.（多选）（2025·河北“五个一名校联盟”联考）已知随机变量 $X$ 的分布列为\n\n| $X$ | $0$ | $1$ | $2$ |\n|---|---|---|---|\n| $P$ | $\\frac{1}{2}$ | $m$ | $\\frac{1}{4}$ |\n\n则下列结论正确的是（ ）\n\nA. $m=\\frac{1}{4}$　　B. $E(X)=\\frac{3}{2}$\n\nC. $E(2X-1)=\\frac{1}{2}$　　D. $D(X)=\\frac{11}{16}$\n\n**考点二 离散型随机变量的均值与方差**\n\n**例2**（2025·北京卷节选）有一道选择题考查了一个知识点，甲、乙两校各随机抽取 $100$ 人，甲校有 $80$ 人答对，乙校有 $75$ 人答对，用频率估计概率.\n\n(1)从甲校随机抽取 $1$ 人，求这个人做对该题目的概率；\n\n(2)从甲、乙两校各随机抽取 $1$ 人，设 $X$ 为做对的人数，求恰有 $1$ 人做对的概率以及 $X$ 的数学期望.\n\n【感悟进阶】 求离散型随机变量的均值与方差的步骤\n\n(1)理解离散型随机变量 $X$ 的意义，写出 $X$ 的所有可能取值；\n\n(2)求 $X$ 取每个值的概率；\n\n(3)写出 $X$ 的分布列；\n\n(4)运用均值与方差公式进行计算.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/249.webp",
+    "sha256": "03f226376627982992bee012feecc4ac3a16a6b52cb342a55c4b3b4f54ef8827"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7746,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 9097
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

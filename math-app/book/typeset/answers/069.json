@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 69,
+  "kind": "transcription",
+  "markdown": "[微拓展] 圆锥曲线的第二定义\n\n[典例][解] 已知等式可变形为\n\n$$\n\\frac{\\sqrt{x^2+(y+1)^2}}{\\lvert x-2y+3\\rvert}=\\sqrt{5}m\n$$\n\n此式可看成点 $(x,y)$ 到定点 $(0,-1)$ 的距离与到直线 $x-2y+3=0$ 的距离之比为常数 $\\sqrt{5}m$，由圆锥曲线的第二定义知 $0<\\sqrt{5}m<1$，所以 $0<m<\\frac{\\sqrt{5}}{5}$。\n\n[训练]\n\n1. 解析：设点 $P(x_0,y_0)(x_0\\ge 1)$，双曲线的左准线为 $l_1:x=-\\frac{1}{2}$，右准线为 $l_2:x=\\frac{1}{2}$，则点 $P$ 到 $l_1,l_2$ 的距离分别为 $d_1=x_0+\\frac{1}{2}$，$d_2=x_0-\\frac{1}{2}$，所以\n\n$$\n\\frac{\\lvert PF_1\\rvert}{\\lvert PF_2\\rvert}=\\frac{d_1}{d_2}=\\frac{x_0+\\frac{1}{2}}{x_0-\\frac{1}{2}}=\\frac{2}{1},\n$$\n\n解得 $x_0=\\frac{3}{2}$，代入原方程，得 $y_0=\\pm\\frac{\\sqrt{15}}{2}$。\n\n因此，点 $P$ 的坐标为 $\\left(\\frac{3}{2},\\pm\\frac{\\sqrt{15}}{2}\\right)$。\n\n答案：$\\left(\\frac{3}{2},\\pm\\frac{\\sqrt{15}}{2}\\right)$\n\n2. 解析：如图，分别过点 $A,B$ 向椭圆的右准线作垂线，垂足分别为 $C,D$，过点 $B$ 向 $AC$ 作垂线，垂足为点 $E$。\n\n![椭圆、右准线及相关垂线示意图](figure:fig1)\n\n由第二定义可知\n\n$$\n\\frac{\\lvert BF\\rvert}{\\lvert BD\\rvert}=\\frac{\\lvert AF\\rvert}{\\lvert AC\\rvert}=e,\n$$\n\n所以 $\\lvert BF\\rvert=e\\lvert BD\\rvert$，$\\lvert AF\\rvert=e\\lvert AC\\rvert$，\n\n又 $\\overrightarrow{AF}=3\\overrightarrow{FB}$，所以 $\\lvert AB\\rvert=4\\lvert BF\\rvert$。\n\n又 $\\lvert AE\\rvert=\\lvert AC\\rvert-\\lvert CE\\rvert=\\lvert AC\\rvert-\\lvert BD\\rvert=\\frac{2}{e}\\lvert BF\\rvert=2\\sqrt{2}\\lvert BF\\rvert$，\n\n所以在 $\\mathrm{Rt}\\triangle BAE$ 中，\n\n$$\n\\lvert BE\\rvert=\\sqrt{(4\\lvert BF\\rvert)^2-(2\\sqrt{2}\\lvert BF\\rvert)^2}=2\\sqrt{2}\\lvert BF\\rvert,\n$$\n\n所以 $\\tan\\angle BAE=k=\\frac{\\lvert BE\\rvert}{\\lvert AE\\rvert}=1$。\n\n答案：$1$\n\n第7讲 直线与椭圆、双曲线的位置关系\n\n必备知识 自主排查\n\n[知识梳理]\n\n1. $\\sqrt{1+k^2}\\lvert x_1-x_2\\rvert$\n\n2. $\\sqrt{(1+k^2)[(x_1+x_2)^2-4x_1x_2]}$\n\n3. $\\sqrt{1+\\frac{1}{k^2}}\\lvert y_1-y_2\\rvert$\n\n4. $\\sqrt{\\left(1+\\frac{1}{k^2}\\right)[(y_1+y_2)^2-4y_1y_2]}$\n\n[自我诊断]\n\n1. $(1)\\times$ $(2)\\sqrt{}$ $(3)\\sqrt{}$\n\n2. 解析：选 A。因为直线 $y=2x-1$ 过点 $(0,-1)$，且 $\\frac{0^2}{9}+\\frac{(-1)^2}{4}=\\frac{1}{4}<1$，所以点 $(0,-1)$ 在椭圆内，所以直线 $y=2x-1$ 与椭圆 $\\frac{x^2}{9}+\\frac{y^2}{4}=1$ 相交。\n\n3. 解析：由\n\n$$\n\\begin{cases} x^2+4y^2=16,\\\\ y=\\frac{1}{2}x+1,\\end{cases}\n$$\n\n消去 $y$ 并化简得 $x^2+2x-6=0$。\n\n设直线与椭圆的交点分别为 $M(x_1,y_1)$，$N(x_2,y_2)$，则 $x_1+x_2=-2$，$x_1x_2=-6$，所以\n\n$$\n\\lvert MN\\rvert=\\sqrt{1+\\left(\\frac{1}{2}\\right)^2}\\lvert x_1-x_2\\rvert\n$$\n\n$$\n=\\sqrt{\\frac{5}{4}[(x_1+x_2)^2-4x_1x_2]}\n$$\n\n$$\n=\\sqrt{\\frac{5}{4}\\times(4+24)}=\\sqrt{35}.\n$$\n\n答案：$\\sqrt{35}$\n\n4. 解析：方法一：设 $A(x_1,y_1)$，$B(x_2,y_2)$，因为点 $A,B$ 是双曲线 $C$ 上的两点，所以 $\\frac{x_1^2}{2}-\\frac{y_1^2}{3}=1$，$\\frac{x_2^2}{2}-\\frac{y_2^2}{3}=1$，两式相减得\n\n$$\n\\frac{(x_1+x_2)(x_1-x_2)}{2}=\\frac{(y_1+y_2)(y_1-y_2)}{3},\n$$\n\n因为 $M(3,2)$ 是线段 $AB$ 的中点，所以 $x_1+x_2=6$，$y_1+y_2=4$，所以 $\\frac{6(x_1-x_2)}{2}=\\frac{4(y_1-y_2)}{3}$，所以 $k_{AB}=\\frac{y_1-y_2}{x_1-x_2}=\\frac{9}{4}$。\n\n方法二：由 $k_{AB}\\cdot k_{OM}=\\frac{b^2}{a^2}=\\frac{3}{2}$，得 $k_{AB}=\\frac{3}{2}\\cdot\\frac{1}{k_{OM}}=\\frac{3}{2}\\times\\frac{3}{2}=\\frac{9}{4}$。\n\n答案：$\\frac{9}{4}$\n\n核心考点 师生共研\n\n[考点一]\n\n[例1][解] (1) 由\n\n$$\n\\begin{cases} y=ax+1,\\\\ 3x^2-y^2=1,\\end{cases}\n$$\n\n消去 $y$ 得\n\n$$\n(3-a^2)x^2-2ax-2=0.\n$$\n\n依题意 $3-a^2=0$ 或\n\n$$\n\\begin{cases} 3-a^2\\ne 0,\\\\ \\Delta=4a^2-4(3-a^2)(-2)=0,\\end{cases}\n$$\n\n解得 $a=\\pm\\sqrt{3}$ 或 $a=\\pm\\sqrt{6}$，所以，当 $a=\\pm\\sqrt{3}$ 或 $a=\\pm\\sqrt{6}$ 时，直线与双曲线只有一个公共点。\n\n(2) 由(1)知，直线与双曲线的两支都有公共点需满足\n\n$$\n\\begin{cases} 3-a^2\\ne 0,\\\\ \\Delta=4a^2-4(3-a^2)(-2)>0,\\\\ -\\frac{2}{3-a^2}<0,\\end{cases}\n$$\n\n解得 $-\\sqrt{3}<a<\\sqrt{3}$。\n\n所以，当 $a\\in(-\\sqrt{3},\\sqrt{3})$ 时，直线与双曲线的两支都有公共点。\n\n[训练]\n\n1. 解析：选 AB。直线 $y=kx-\\sqrt{2}k+\\frac{\\sqrt{6}}{2}=k(x-\\sqrt{2})+\\frac{\\sqrt{6}}{2}$ 恒过定点 $\\left(\\sqrt{2},\\frac{\\sqrt{6}}{2}\\right)$，又点 $\\left(\\sqrt{2},\\frac{\\sqrt{6}}{2}\\right)$ 在椭圆上，故直线与椭圆可能相交也可能相切。\n\n2. 解析：选 B。由双曲线方程知，右顶点坐标为 $(2,0)$，渐近线方程为 $y=\\pm\\frac{1}{2}x$，显然 $P(2,1)$ 在 $y=\\frac{1}{2}x$ 上，如图所示，\n\n![双曲线与渐近线示意图](figure:fig2)\n\n所以过点 $P$ 的直线 $x=2$ 以及与 $y=-\\frac{1}{2}x$ 平行且过点 $P$ 的直线与双曲线都只有一个交点。故共有 $2$ 条直线满足要求。\n\n[考点二]\n\n[例2][解] (1) 依题意，设椭圆 $C$ 的焦距为 $2c(c>0)$，则\n\n$$\n\\begin{cases} \\frac{c}{a}=\\frac{\\sqrt{2}}{2},\\\\ 2a=4,\\end{cases}\n$$\n\n解得\n\n$$\n\\begin{cases} a=2,\\\\ c=\\sqrt{2}.\\end{cases}\n$$\n\n又 $b=\\sqrt{a^2-c^2}=\\sqrt{4-2}=\\sqrt{2}$，\n\n所以椭圆 $C$ 的方程为 $\\frac{x^2}{4}+\\frac{y^2}{2}=1$。\n\n(2) 依题意可知，直线 $l$ 的斜率一定存在且不为 $0$，设直线 $l$ 的方程为 $y=kx-2$，$A(x_1,y_1)$，$B(x_2,y_2)$，联立\n\n$$\n\\begin{cases} \\frac{x^2}{4}+\\frac{y^2}{2}=1,\\\\ y=kx-2,\\end{cases}\n$$\n\n消去 $y$ 整理得 $(2k^2+1)x^2-8kx+4=0$，\n\n由 $\\Delta=64k^2-16(2k^2+1)=32k^2-16>0$，\n\n解得 $k\\in\\left(-\\infty,-\\frac{\\sqrt{2}}{2}\\right)\\cup\\left(\\frac{\\sqrt{2}}{2},+\\infty\\right)$，\n\n则\n\n$$\n\\begin{cases} x_1+x_2=\\frac{8k}{2k^2+1},\\\\ x_1x_2=\\frac{4}{2k^2+1},\\end{cases}\n$$\n\n$$\n\\lvert AB\\rvert=\\sqrt{1+k^2}\\sqrt{(x_1+x_2)^2-4x_1x_2}\n$$\n\n$$\n=\\sqrt{1+k^2}\\sqrt{\\frac{64k^2-32k^2-16}{2k^2+1}}\n$$\n\n$$\n=4\\sqrt{1+k^2}\\cdot\\frac{\\sqrt{2k^2-1}}{2k^2+1}.\n$$\n\n又坐标原点 $O$ 到直线 $l$ 的距离 $d=\\frac{2}{\\sqrt{1+k^2}}$，\n\n所以 $\\triangle OAB$ 的面积 $S=\\frac{1}{2}\\lvert AB\\rvert\\cdot d=\\frac{1}{2}\\times 4\\sqrt{1+k^2}\\cdot\\frac{\\sqrt{2k^2-1}}{2k^2+1}\\times\\frac{2}{\\sqrt{1+k^2}}=\\frac{4\\sqrt{2k^2-1}}{2k^2+1}$，\n\n则 $\\frac{4\\sqrt{2k^2-1}}{2k^2+1}=\\sqrt{2}$，解得 $k=\\pm\\frac{\\sqrt{6}}{2}\\in\\left(-\\infty,-\\frac{\\sqrt{2}}{2}\\right)\\cup\\left(\\frac{\\sqrt{2}}{2},+\\infty\\right)$，\n\n所以 $\\lvert AB\\rvert=4\\sqrt{1+k^2}\\cdot\\frac{\\sqrt{2k^2-1}}{2k^2+1}=\\sqrt{5}$。\n\n[训练]\n\n1. 解析：选 D。因为双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的一条渐近线方程是 $y=\\sqrt{2}x$，所以 $\\frac{b}{a}=\\sqrt{2}$，即 $b=\\sqrt{2}a$，因为左焦点 $F(-\\sqrt{3},0)$，所以 $c=\\sqrt{3}$，所以 $c^2=a^2+b^2=3a^2=3$，所以 $a^2=1$，$b^2=2$，所以双曲线 $C$ 的方程为 $x^2-\\frac{y^2}{2}=1$。易知直线 $l$ 的方程为 $y=2(x+\\sqrt{3})$，设 $A(x_1,y_1)$，$B(x_2,y_2)$，由\n\n$$\n\\begin{cases} y=2(x+\\sqrt{3}),\\\\ x^2-\\frac{y^2}{2}=1,\\end{cases}\n$$\n\n消去 $y$ 可得 $x^2+4\\sqrt{3}x+7=0$，$\\Delta=(4\\sqrt{3})^2-4\\times 7=20>0$，所以 $x_1+x_2=-4\\sqrt{3}$，$x_1x_2=7$，\n\n所以 $\\lvert AB\\rvert=\\sqrt{1+k^2}\\sqrt{(x_1+x_2)^2-4x_1x_2}=\\sqrt{5}\\times\\sqrt{48-28}=10$。\n\n2. 解析：因为 $a=2b$，则 $c=\\sqrt{3}b$，所以椭圆 $T$：\n\n$$\n\\frac{x^2}{4b^2}+\\frac{y^2}{b^2}=1,\n$$\n\n左焦点 $F(-\\sqrt{3}b,0)$，\n\n直线 $AB:y=x+\\sqrt{3}b$，\n\n设 $A(x_1,y_1)$，$B(x_2,y_2)$，",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        218,
+        391,
+        335,
+        471
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/069-fig1.webp",
+      "kind": "source-detail",
+      "width": 219,
+      "height": 216,
+      "sourceDetail": "book/typeset/answers/figures/069-fig1.webp",
+      "cropPixels": [
+        369,
+        955,
+        588,
+        1171
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        541,
+        835,
+        662,
+        906
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/069-fig2.webp",
+      "kind": "source-detail",
+      "width": 226,
+      "height": 195,
+      "sourceDetail": "book/typeset/answers/figures/069-fig2.webp",
+      "cropPixels": [
+        929,
+        2044,
+        1155,
+        2239
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/069.webp",
+    "sha256": "7ee5782e064fdbbf8baa80131152169a6e57f638741067d78d623a4c1c426006"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 16916,
+      "completion_tokens_details": {
+        "reasoning_tokens": 13297
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 21384
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

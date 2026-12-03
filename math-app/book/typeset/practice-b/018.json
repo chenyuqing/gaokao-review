@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 18,
+  "kind": "transcription",
+  "markdown": "## B 综合运用\n\n10.（2026·重庆月考）已知\n$$\nf(x)=\\begin{cases}\nx^{\\frac{1}{2}},&0<x<m,\\\\\nx^{-\\frac{1}{2}},&x\\ge m,\n\\end{cases}\n$$\n若存在实数 $t$ 使得方程 $f(x)=t$ 有两个不同的正实数根，则正实数 $m$ 的取值范围为（    ）\nA. $(1,+\\infty)$\nB. $[1,+\\infty)$\nC. $(0,1)$\nD. $(0,1]$\n\n11.（2026·成都诊断性检测）在天文学中，天体的明暗程度可以用星等或亮度来描述。以织女星的亮度 $I_0$ 为标准，天体的星等 $m$ 与亮度 $I$ 满足 $m=-\\frac{5}{2}\\lg\\frac{I}{I_0}$，已知北极星的星等为 $2$，牛郎星的星等为 $0.8$，则北极星与牛郎星的亮度之比为（    ）\nA. $10^{\\frac{2}{5}}$\nB. $10^{-\\frac{2}{5}}$\nC. $10^{\\frac{12}{25}}$\nD. $10^{-\\frac{12}{25}}$\n\n12. 已知 $2^a=32,\\log_a2\\cdot\\log_2x=\\frac{2}{5}a$，则 $\\log_5x+\\log_x5=$ ________.\n\n13.（15分）某工厂产生的废气需过滤后排放，过滤过程中废气的污染物含量 $P$（单位：$\\mathrm{mg/L}$）与时间 $t$（单位：$\\mathrm{h}$）之间的关系为 $P=P_0e^{-kt}$，其中 $P_0,k$ 是正常数。如果在前 $5\\ \\mathrm{h}$ 消除了 $10\\%$ 的污染物，请回答下列问题：\n（1）$10\\ \\mathrm{h}$ 后还剩百分之几的污染物？（7分）\n（2）污染物减少 $50\\%$ 大约需要花多长时间（精确到 $1\\ \\mathrm{h}$）？（参考数据：$\\lg2\\approx0.301,\\lg3\\approx0.477$）（8分）\n\n## C 素养提升\n\n14.（多选）已知 $3^a=8^b=24$，则 $a,b$ 满足的关系是（    ）\nA. $\\frac{1}{a}+\\frac{1}{b}=1$\nB. $\\frac{1}{a}+\\frac{1}{b}=2$\nC. $(a-1)^2+(b-1)^2<2$\nD. $(a-1)^2+(b-1)^2>2$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/018.webp",
+    "sha256": "4f46a394568ccfc639b3e32f19192d4f0dd07933c836d64399776e7c446bd02a"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 10248,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11599
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

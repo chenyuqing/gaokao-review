@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 60,
+  "kind": "transcription",
+  "markdown": "[考点二]\n[例2][解] （1）证明：取 $PA$ 的中点 $N$，$PB$ 的中点 $M$，连接 $FN,MN,GM$，\n因为 $\\triangle ACD$ 与 $\\triangle ABC$ 为等腰直角三角形，\n$\\angle ADC=90^\\circ$，$\\angle BAC=90^\\circ$，\n不妨设 $AD=CD=2$，\n所以 $AC=AB=2\\sqrt{2}$，所以 $BC=4$，\n因为 $E,F,G$ 分别为 $BC,PD,PE$ 的中点，\n所以 $FN=\\frac{1}{2}AD=1$，$BE=2$。\n所以 $GM=\\frac{1}{2}BE=1=FN$。\n因为 $\\angle DAC=45^\\circ$，$\\angle ACB=45^\\circ$，\n所以 $AD\\parallel BC$，所以 $FN\\parallel GM$，所以四边形 $FGMN$ 为平行四边形，所以 $FG\\parallel MN$。\n因为 $FG\\not\\subset$ 平面 $PAB$，\n$MN\\subset$ 平面 $PAB$，\n所以 $FG\\parallel$ 平面 $PAB$。\n（2）由 $PA\\perp$ 平面 $ABCD$，\n$\\angle BAC=90^\\circ$，易知 $AC,AB,AP$ 两两垂直。\n以 $A$ 为坐标原点，$AC,AB,AP$ 所在直线分别为 $x$ 轴、$y$ 轴、$z$ 轴建立如图所示的空间直角坐标系，设 $AD=CD=2$，则 $A(0,0,0)$，$B(0,2\\sqrt{2},0)$，$C(2\\sqrt{2},0,0)$，$D(\\sqrt{2},-\\sqrt{2},0)$，$P(0,0,2\\sqrt{2})$，所以 $\\overrightarrow{AB}=(0,2\\sqrt{2},0)$，$\\overrightarrow{DC}=(\\sqrt{2},\\sqrt{2},0)$，$\\overrightarrow{CP}=(-2\\sqrt{2},0,2\\sqrt{2})$。\n设平面 $PCD$ 的法向量为 $\\mathbf{n}=(x,y,z)$，\n所以\n$$\\{\\mathbf{n}\\cdot\\overrightarrow{DC}=0,\\quad\\mathbf{n}\\cdot\\overrightarrow{CP}=0,\\}$$\n即\n$$\\{\\sqrt{2}x+\\sqrt{2}y=0,\\quad-2\\sqrt{2}x+2\\sqrt{2}z=0.\\}$$\n取 $x=1$，则 $y=-1,z=1$，所以 $\\mathbf{n}=(1,-1,1)$。\n设 $AH$ 与平面 $PCD$ 所成的角为 $\\theta$，\n则\n$$\\sin\\theta=|\\cos\\langle\\overrightarrow{AB},\\mathbf{n}\\rangle|=\\frac{|\\overrightarrow{AB}\\cdot\\mathbf{n}|}{|\\overrightarrow{AB}||\\mathbf{n}|}=\\frac{|0\\times1+2\\sqrt{2}\\times(-1)+0\\times1|}{2\\sqrt{2}\\times\\sqrt{1^2+(-1)^2+1^2}}=\\frac{\\sqrt{3}}{3}.$$\n即 $AB$ 与平面 $PCD$ 所成角的正弦值为 $\\frac{\\sqrt{3}}{3}$。\n\n[训练][解] （1）证明：因为 $D$ 为 $AC$ 的中点，且 $\\triangle ABC$ 为正三角形，所以 $BD\\perp AC$。\n设 $AC$ 的中点为 $D_1$，连接 $DD_1$，\n因为三棱柱 $ABC-A_1B_1C_1$ 为直三棱柱，\n所以 $DD_1\\perp$ 平面 $ABC$。\n以 $D$ 为坐标原点，$\\overrightarrow{DB},\\overrightarrow{DC},\\overrightarrow{DD_1}$ 的方向分别为 $x$ 轴、$y$ 轴、$z$ 轴的正方向，建立如图1所示的空间直角坐标系，![图1](figure:fig1)\n则 $A_1(0,-1,3)$，$B(\\sqrt{3},0,0)$，$D(0,0,0)$，$E(0,1,2)$，\n$\\overrightarrow{A_1E}=(0,2,-1)$，$\\overrightarrow{DB}=(\\sqrt{3},0,0)$，$\\overrightarrow{DE}=(0,1,2)$。\n设平面 $BDE$ 的法向量为 $\\mathbf{n}=(x,y,z)$，\n则\n$$\\{\\mathbf{n}\\cdot\\overrightarrow{DB}=\\sqrt{3}x=0,\\quad\\mathbf{n}\\cdot\\overrightarrow{DE}=y+2z=0.\\}$$\n得 $x=0$，取 $z=-1$，得 $y=2$，则 $\\mathbf{n}=(0,2,-1)$，所以 $\\overrightarrow{A_1E}\\cdot\\mathbf{n}=0$，所以 $A_1E\\perp$ 平面 $BDE$。\n（2）当 $\\lambda=\\frac{1}{3}$ 时，$CE=1,C_1E=2,\\tan\\angle A_1EC_1=1,\\tan\\angle DEC=1$，\n所以 $\\angle A_1EC_1+\\angle DEC=90^\\circ$，\n所以 $\\angle A_1ED=90^\\circ$，即 $A_1E\\perp DE$。\n在直三棱柱 $ABC-A_1B_1C_1$ 中，平面 $ACC_1A_1\\perp$ 平面 $ABC$，又平面 $ACC_1A_1\\cap$ 平面 $ABC=AC$，$BD\\subset$ 平面 $ABC$，又 $BD\\perp AC$，\n所以 $BD\\perp$ 平面 $ACC_1A_1$，又 $A_1E\\subset$ 平面 $ACC_1A_1$，所以 $BD\\perp A_1E$。\n因为 $BD\\cap DE=D$，$BD,DE\\subset$ 平面 $BDE$，\n所以 $A_1E\\perp$ 平面 $BDE$。\n取 $A_1C_1$ 的中点 $D_1$，连接 $DD_1$，以 $D$ 为坐标原点，$\\overrightarrow{DB},\\overrightarrow{DC},\\overrightarrow{DD_1}$ 的方向分别为 $x$ 轴、$y$ 轴、$z$ 轴的正方向，建立如图2所示的空间直角坐标系，则 $D(0,0,0),A(0,-1,0),A_1(0,-1,3),B(\\sqrt{3},0,0),E(0,1,1),\\overrightarrow{B_1A_1}=(-\\sqrt{3},-1,0)$，由 $A_1E\\perp$ 平面 $BDE$，得平面 $BDE$ 的一个法向量是 $\\overrightarrow{EA_1}=(0,-2,2)$。\n记直线 $A_1B_1$ 与平面 $BDE$ 所成的角为 $\\alpha$，则\n$$\\sin\\alpha=|\\cos\\langle\\overrightarrow{EA_1},\\overrightarrow{B_1A_1}\\rangle|=\\frac{|\\overrightarrow{EA_1}\\cdot\\overrightarrow{B_1A_1}|}{|\\overrightarrow{EA_1}||\\overrightarrow{B_1A_1}|}=\\frac{\\sqrt{2}}{4},$$\n所以直线 $A_1B_1$ 与平面 $BDE$ 所成角的正弦值是 $\\frac{\\sqrt{2}}{4}$。\n![图2](figure:fig2)\n\n[考点三]\n[例3][解] （1）证明：以 $D$ 为坐标原点，$DA,DC,DD_1$ 所在直线分别为 $x$ 轴、$y$ 轴、$z$ 轴建立如图所示的空间直角坐标系。\n则 $G(0,4,3),F(2,4,4),E(2,0,4),B(4,4,0)$，$\\overrightarrow{GF}=(2,0,1),\\overrightarrow{EF}=(0,4,0),\\overrightarrow{BF}=(-2,0,4)$，\n所以 $\\overrightarrow{GF}\\cdot\\overrightarrow{EF}=0,\\overrightarrow{GF}\\cdot\\overrightarrow{BF}=0$，即 $GF\\perp EF,GF\\perp BF$。\n又 $EF\\cap BF=F,EF\\subset$ 平面 $EBF,BF\\subset$ 平面 $EBF$，所以 $GF\\perp$ 平面 $EBF$。\n（2）由（1）知平面 $EBF$ 的一个法向量为 $\\overrightarrow{GF}=(2,0,1)$。\n设平面 $EBG$ 的法向量为 $\\mathbf{n}=(x,y,z)$，\n则\n$$\\{\\mathbf{n}\\cdot\\overrightarrow{EG}=0,\\quad\\mathbf{n}\\cdot\\overrightarrow{BG}=0.\\}$$\n又 $\\overrightarrow{EG}=(-2,4,-1),\\overrightarrow{BG}=(-4,0,3)$，\n故\n$$\\{-2x+4y-z=0,\\quad-4x+3z=0.\\}$$\n可取 $x=6$，则 $y=5,z=8$，故 $\\mathbf{n}=(6,5,8)$。\n因为\n$$\\cos\\langle\\overrightarrow{GF},\\mathbf{n}\\rangle=\\frac{\\overrightarrow{GF}\\cdot\\mathbf{n}}{|\\overrightarrow{GF}||\\mathbf{n}|}=\\frac{12+0+8}{\\sqrt{5}\\times5\\sqrt{5}}=\\frac{4}{5},$$\n所以平面 $EBF$ 与平面 $EBG$ 夹角的余弦值为 $\\frac{4}{5}$。\n![图3](figure:fig3)\n\n[训练][解] （1）证明：在半圆柱内，$BB_1\\perp$ 平面 $PA_1B_1$，因为 $BB_1\\subset$ 平面 $PBB_1$，\n所以平面 $PA_1B_1\\perp$ 平面 $PBB_1$。\n\n（2）根据题意以 $C$ 为坐标原点，建立如图所示的空间直角坐标系，因为 $AC=BC=1,\\angle PBA=\\frac{\\pi}{4}$，\n所以 $C(0,0,0),A(0,1,\\frac{\\sqrt{2}}{2}),B_1(1,0,\\sqrt{2}),P(1,1,\\sqrt{2})$，\n所以 $\\overrightarrow{CA_1}=(0,1,\\sqrt{2}),\\overrightarrow{CB_1}=(1,0,\\sqrt{2})$。\n易知平面 $PAB$ 的一个法向量为 $\\mathbf{n}_1=(0,0,1)$。\n设平面 $CA_1B_1$ 的法向量为 $\\mathbf{n}_2=(x,y,z)$，\n则\n$$\\{\\overrightarrow{CA_1}\\cdot\\mathbf{n}_2=y+\\sqrt{2}z=0,\\quad\\overrightarrow{CB_1}\\cdot\\mathbf{n}_2=x+\\sqrt{2}z=0.\\}$$\n令 $z=1$，则 $x=-\\sqrt{2},y=-\\sqrt{2}$，所以 $\\mathbf{n}_2=(-\\sqrt{2},-\\sqrt{2},1)$。\n所以\n$$\\cos\\langle\\mathbf{n}_1,\\mathbf{n}_2\\rangle=\\frac{|\\mathbf{n}_1\\cdot\\mathbf{n}_2|}{|\\mathbf{n}_1||\\mathbf{n}_2|}=\\frac{1}{1\\times\\sqrt{5}}=\\frac{\\sqrt{5}}{5}.$$\n由图形可知，二面角 $P-A_1B_1-C$ 为钝二面角，\n所以二面角 $P-A_1B_1-C$ 的余弦值为 $-\\frac{\\sqrt{5}}{5}$。\n![图4](figure:fig4)\n\n第10讲 培优课——翻折、探索、最值（范围）\n[考点一]\n[例1][解] （1）证明：如图，过点 $C$ 作 $CG\\parallel EF$ 交 $EB$ 于点 $G$，连接 $A'G$。因为 $EF\\parallel AD,AB\\parallel CD,\\angle DAB=90^\\circ$，所以四边形 $EFDA$ 为矩形，四边形 $EFCG$ 为矩形，所以 $EF\\perp AD,EF\\perp CG$，所以 $CG\\perp AD$，所以 $CG\\perp A'D$，所以四边形 $A'DCG$ 为平行四边形，\n所以 $CD'\\parallel A'G$。又 $A'G\\subset$ 平面 $A'BE,CD'\\not\\subset$ 平面 $A'BE$，所以 $CD'\\parallel$ 平面 $A'BE$。因为 $CF\\parallel EB,EB\\subset$ 平面 $A'BE,CF\\not\\subset$ 平面 $A'BE$，所以 $CF\\parallel$ 平面 $A'BE$。又 $CD'\\cap CF=C$，所以平面 $CD'F\\parallel$ 平面 $A'BE$。\n因为 $A'B\\subset$ 平面 $A'BE$，所以 $A'B\\parallel$ 平面 $CD'F$。\n![图5](figure:fig5)\n\n（2）由（1）知 $A'E\\perp EF,EB\\perp EF$，所以由二面角的定义可知，$\\angle A'EB$ 即为平面 $EFD'A'$ 与平面 $EFCB$ 所成二面角的平面角，所以 $\\angle A'EB=60^\\circ$，同理 $\\angle D'FC=60^\\circ$。又 $D'F=DF=FC$，所以 $\\triangle D'FC$ 为等边三角形。过点 $A'$ 作 $A'H\\perp EB$ 交 $EB$ 于点 $H$。因为 $EF\\perp EB,EF\\perp A'E,A'E\\cap EB=E,A'E,EB\\subset$ 平面 $A'EB$，所以 $EF\\perp$ 平面 $A'EB$，又 $A'H\\subset$ 平面 $A'EB$，所以 $EF\\perp A'H$。又 $A'H\\perp EB,EB\\cap EF=E,EB,EF\\subset$ 平面 $EFCB$，所以 $A'H\\perp$ 平面 $EFCB$。因此以 $F$ 为坐标原点，直线 $FE,FC$，过点 $F$ 且平行于 $A'H$ 的直线分别为 $x$ 轴、$y$ 轴、$z$ 轴建立如图所示的空间直角坐标系。\n不妨设 $AD=1$，则 $F(0,0,0),E(1,0,0),B(1,2,0),C(0,1,0),D'(0,\\frac{1}{2},\\frac{\\sqrt{3}}{2})$，",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        95,
+        680,
+        285,
+        825
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/060-fig1.webp",
+      "kind": "source-detail",
+      "width": 347,
+      "height": 372,
+      "sourceDetail": "book/typeset/answers/figures/060-fig1.webp",
+      "cropPixels": [
+        155,
+        1659,
+        502,
+        2031
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        410,
+        190,
+        600,
+        330
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/060-fig2.webp",
+      "kind": "source-detail",
+      "width": 405,
+      "height": 466,
+      "sourceDetail": "book/typeset/answers/figures/060-fig2.webp",
+      "cropPixels": [
+        705,
+        351,
+        1110,
+        817
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        370,
+        500,
+        580,
+        640
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/060-fig3.webp",
+      "kind": "source-detail",
+      "width": 374,
+      "height": 370,
+      "sourceDetail": "book/typeset/answers/figures/060-fig3.webp",
+      "cropPixels": [
+        638,
+        1207,
+        1012,
+        1577
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        780,
+        50,
+        950,
+        160
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/060-fig4.webp",
+      "kind": "source-detail",
+      "width": 306,
+      "height": 301,
+      "sourceDetail": "book/typeset/answers/figures/060-fig4.webp",
+      "cropPixels": [
+        1349,
+        110,
+        1655,
+        411
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        760,
+        500,
+        940,
+        660
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/060-fig5.webp",
+      "kind": "source-detail",
+      "width": 332,
+      "height": 448,
+      "sourceDetail": "book/typeset/answers/figures/060-fig5.webp",
+      "cropPixels": [
+        1310,
+        1211,
+        1642,
+        1659
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/060.webp",
+    "sha256": "c47d207cc541638a5231e8600ea61320afb3457ef607ad55f92609918f9f18b2"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 17013,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 18364
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

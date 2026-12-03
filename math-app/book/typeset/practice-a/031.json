@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 31,
+  "kind": "transcription",
+  "markdown": "班级：__________ 姓名：__________ 学号：__________\n\n周测五\n\n（满分：100分 时间：80分钟）\n\n一、单项选择题（本题共6小题，每小题5分，共30分。在每小题给出的四个选项中，只有一项是符合题目要求的。）\n\n1. 函数 $y=e^{x^2-1}$ 的导数是（ ）\nA. $y'=(x^2-1)e^{x^2-1}$\nB. $y'=2xe^{x^2-1}$\nC. $y'=(x^2-1)e^x$\nD. $y'=e^{x^2-1}$\n\n2. 已知定义域为 $[-3,5]$ 的函数 $f(x)$ 的导函数为 $f'(x)$，且 $f'(x)$ 的图象如图所示，则（ ）\n![第2题导函数图像](figure:fig1)\nA. $f(x)$ 在 $(-2,2)$ 上先增后减\nB. $f(x)$ 有极小值 $f(2)$\nC. $f(x)$ 有2个极值点\nD. $f(x)$ 在 $x=-3$ 处取得最大值\n\n3. 函数 $f(x)=\\frac{x}{e^x}$ 在 $[0,2]$ 上的最小值是（ ）\nA. $\\frac{1}{e}$\nB. $\\frac{2}{e^2}$\nC. $0$\nD. $\\frac{1}{2\\sqrt e}$\n\n4. $(2026\\cdot 郑州期中)$ 已知函数 $f(x)=2\\sin x-ax$，$a\\in\\mathbf R$，若曲线 $y=f(x)$ 在点 $\\left(\\frac{\\pi}{2},f\\left(\\frac{\\pi}{2}\\right)\\right)$ 处的切线方程为 $x+y+k=0$，则函数 $f(x)$ 在 $(0,2\\pi)$ 内的单调递减区间是（ ）\nA. $\\left[\\frac{\\pi}{3},\\frac{5\\pi}{3}\\right]$\nB. $(0,\\pi]$\nC. $[\\pi,2\\pi)$\nD. $\\left(0,\\frac{\\pi}{3}\\right],\\left[\\frac{5\\pi}{3},2\\pi\\right)$\n\n5. 已知 $f'(x)$ 为函数 $f(x)$ 的导函数，当 $x>0$ 时，$f(x)-xf'(x)>0$ 恒成立，则下列不等式一定成立的是（ ）\nA. $f\\left(\\frac12\\right)>2f\\left(\\frac14\\right)$\nB. $f\\left(\\frac12\\right)<2f\\left(\\frac14\\right)$\nC. $f\\left(\\frac12\\right)>f(1)$\nD. $f\\left(\\frac12\\right)<f(1)$\n\n6. $(2026\\cdot 南京六校调研)$ 已知 $x_1,x_2$ 是函数 $f(x)=a\\ln x+\\frac{2}{x}-\\frac{1}{2x^2}$ 在定义域上的两个极值点，若 $f(x_1)+f(x_2)=\\frac{2}{e}+2$，则 $a$ 的值为（ ）\nA. $\\frac{1}{e}$\nB. $\\frac{2}{e}$\nC. $\\frac{1}{e^2}$\nD. $\\frac{2}{e^2}$\n\n二、多项选择题（本题共2小题，每小题6分，共12分。在每小题给出的选项中，有多项符合题目要求。全部选对的得6分，部分选对的得部分分，有选错的得0分。）\n\n7. 对于函数 $f(x)=x^3-3x$，下列结论中正确的是（ ）\nA. $f(x)$ 是奇函数\nB. $f(x)$ 在区间 $(-\\infty,-1)$ 和 $(1,+\\infty)$ 上单调递增\nC. $f(x)$ 在 $x=-1$ 处取得极大值 $2$\nD. $f(x)$ 的值域是 $[-2,2]$\n\n8. $(2026\\cdot 泉州模拟)$ 已知函数 $f(x)=\\frac{1}{a}\\ln x$ $(a>0)$，过点 $M(0,a)$ 作平行于 $x$ 轴的直线交曲线 $y=f(x)$ 于点 $N$，曲线 $y=f(x)$ 在点 $N$ 处的切线 $l$ 交 $y$ 轴于点 $P$。则（ ）\nA. 当 $a=1$ 时，切线 $l$ 的方程为 $y=\\frac{1}{e}x$\nB. 当 $a=1$ 时，$\\triangle PMN$ 的面积为 $\\frac{1}{2e}$\nC. 点 $P$ 的坐标为 $\\left(0,\\frac{1}{a}-a\\right)$\nD. $\\triangle PMN$ 面积的最小值为 $\\frac{\\sqrt{2e}}{2}$\n\n三、填空题（本题共3小题，每小题5分，共15分。请把正确答案填在题中横线上。）\n\n9. 已知函数 $f(x)=f'\\left(\\frac{\\pi}{3}\\right)\\sin x-\\cos x$，则 $f\\left(\\frac{\\pi}{3}\\right)=$ ______。\n\n10. 已知函数 $y=(x+a)e^x$ 的最小值为 $-1$，则实数 $a=$ ______。\n\n11. $(2026\\cdot 岳阳质检)$ 已知曲线 $y=x+\\ln x$ 在点 $(1,1)$ 处的切线与曲线 $y=ax^2+(a+4)x+1$ 只有一个公共点，则 $a=$ ______。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        325,
+        215,
+        430,
+        285
+      ],
+      "caption": "第2题导函数图像",
+      "src": "book/typeset/practice-a/figures/031-fig1.webp",
+      "kind": "source-detail",
+      "width": 182,
+      "height": 172
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/031.webp",
+    "sha256": "a26a0fbaa687b9bb1f2ec76c81145797020202bc9f95832ef30dea47483497c7"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 9773,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8320
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 11124
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "book-vectors-02",
+  "markdown": "# 第2讲　平面向量基本定理及坐标表示\n\n## PDF第116页\n\n### 知识梳理填空\n\n① $e_1,e_2$ 不共线；② $a=\\lambda_1e_1+\\lambda_2e_2$；③ $(x_1+x_2,y_1+y_2)$；④ $(x_1-x_2,y_1-y_2)$；⑤ $(\\lambda x_1,\\lambda y_1)$；⑥ $\\sqrt{x_1^2+y_1^2}$；⑦ 终点的；⑧ $(x_2-x_1,y_2-y_1)$；⑨ $\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$；⑩ $x_1y_2-x_2y_1=0$。\n\n其中⑩的行列式条件也适用于零向量；商式 $\\dfrac{x_1}{x_2}=\\dfrac{y_1}{y_2}$ 只有在 $x_2y_2\\ne0$ 时才能使用。\n\n### [练⇒基本技能]\n\n**1.** 由向量减法，\n$$\\overrightarrow{BC}=\\overrightarrow{AC}-\\overrightarrow{AB}=(3,5)-(1,2)=(2,3).$$\n答案为 **C**。\n\n**2.** 平行四边形中 $\\overrightarrow{BC}=\\overrightarrow{AD}=a$，且 $E$ 是 $BC$ 的中点，所以\n$$\\overrightarrow{BE}=\\frac12\\overrightarrow{BC}=\\frac12a.$$\n又\n$$\\overrightarrow{AE}=\\overrightarrow{AB}+\\overrightarrow{BE},$$\n故\n$$\\overrightarrow{AB}=b-\\frac12a=-\\frac12a+b.$$\n答案为 **C**。\n\n**3.** 两向量能作基底当且仅当不共线。\n\nA：$\\begin{vmatrix}-1&3\\\\2&-6\\end{vmatrix}=(-1)(-6)-2\\cdot3=0$，不能；\n\nB：$\\begin{vmatrix}2&3\\\\3&2\\end{vmatrix}=2\\cdot2-3\\cdot3=-5\\ne0$，能；\n\nC：$\\begin{vmatrix}1&-2\\\\7&14\\end{vmatrix}=1\\cdot14-7(-2)=28\\ne0$，能；\n\nD：$\\begin{vmatrix}-3&2\\\\6&-4\\end{vmatrix}=(-3)(-4)-6\\cdot2=0$，不能。\n\n答案为 **B、C**。\n\n**4.** 由 $a\\parallel b$，\n$$2\\cdot2-(-1)m=0,$$\n即 $4+m=0$，故\n$$m=-4.$$\n\n**5.** 设三点的位置向量仍记为 $A,B,C$。由中点条件，\n$$A=\\frac{C+C'}2,\\qquad B=\\frac{A+A'}2,\\qquad C=\\frac{B+B'}2.$$\n三式相加得\n$$A+B+C=A'+B'+C'.$$\n因此 $\\triangle ABC$ 的重心为\n$$\\frac{A+B+C}{3}=\\frac{A'+B'+C'}3=\\left(\\frac{2+6+3}{3},\\frac{1+3+5}{3}\\right)=\\left(\\frac{11}{3},3\\right).$$\n\n## PDF第117页\n\n### 题型一　平面向量基本定理的应用\n\n**例1.** 以 $A$ 为原点，以 $a=\\overrightarrow{AB}$、$b=\\overrightarrow{AD}$ 为基底，则\n$$B=a,\\qquad C=a+b,\\qquad D=b.$$\n因为 $\\overrightarrow{CD}=-a$，所以\n$$E=C+\\frac12\\overrightarrow{CD}=a+b-\\frac12a=\\frac12a+b,$$\n且\n$$F=\\frac13b.$$\n设 $O$ 在直线 $BE$ 上满足 $\\overrightarrow{BO}=t\\overrightarrow{BE}$，则\n$$\\overrightarrow{AO}=a+t(E-B)=\\left(1-\\frac t2\\right)a+tb.$$\n又设 $O$ 在直线 $CF$ 上满足 $\\overrightarrow{CO}=s\\overrightarrow{CF}$，则\n$$\\overrightarrow{AO}=a+b+s(F-C)=(1-s)a+\\left(1-\\frac{2s}{3}\\right)b.$$\n比较系数得\n$$s=\\frac t2,\\qquad t=1-\\frac{2s}{3}.$$\n解得 $t=\\dfrac34$、$s=\\dfrac38$，于是\n$$\\overrightarrow{AO}=\\frac58a+\\frac34b.$$\n答案为 **D**。\n\n**对点训练1.** 以 $A$ 为原点，则 $B=a$、$C=b$。由\n$$\\overrightarrow{BN}=\\frac13\\overrightarrow{BC},$$\n得\n$$N=B+\\frac13(C-B)=\\frac23a+\\frac13b.$$\n又\n$$\\overrightarrow{GA}+\\overrightarrow{GN}+\\overrightarrow{GC}=0$$\n等价于 $G$ 是 $A,N,C$ 三点的重心，故\n$$\\overrightarrow{AG}=\\frac{0+N+C}{3}=\\frac29a+\\frac49b.$$\n答案为 **C**。\n\n**对点训练2.** 取 $A$ 为原点，记 $\\overrightarrow{AB}=a$、$\\overrightarrow{AD}=d$。由 $\\overrightarrow{BC}=2\\overrightarrow{AD}$ 得\n$$B=a,\\qquad D=d,\\qquad C=a+2d.$$\n$M$ 是 $CD$ 上靠近 $C$ 的三等分点，所以\n$$M=C+\\frac13(D-C)=a+2d+\\frac13(-a-d)=\\frac23a+\\frac53d.$$\n于是\n$$\\overrightarrow{BM}=M-B=-\\frac13a+\\frac53d.$$\n对照 $\\overrightarrow{BM}=x\\overrightarrow{AB}+y\\overrightarrow{AD}$，得\n$$x=-\\frac13,\\qquad y=\\frac53,$$\n所以\n$$x+y=\\frac43.$$\n\n### 题型二　平面向量的坐标运算\n\n**1.** 将两式相减：\n$$\\frac32b=(4,-10)-(1,2)=(3,-12),$$\n所以 $b=(2,-8)$。代回第一式：\n$$a=(1,2)+\\frac12(2,-8)=(2,-2).$$\n答案为 **D**。\n\n**2.** \n$$\\overrightarrow{AB}=(2-(-1),-4-3)=(3,-7),$$\n故\n$$\\overrightarrow{OP}=(-1,3)+m(3,-7)=(-1+3m,3-7m).$$\n点 $P$ 在 $y$ 轴上，故横坐标为零：\n$$-1+3m=0,$$\n解得\n$$m=\\frac13.$$\n此时 $P=(0,\\dfrac23)$，确在 $y$ 轴上。\n\n**3.** 按源图箭头方向，以向右、向上为正方向，可读出\n$$a=(2,2),\\qquad b=(6,2),\\qquad c=(1,3).$$\n由 $c=\\lambda a+\\mu b$ 得\n$$\\begin{cases}2\\lambda+6\\mu=1,\\\\2\\lambda+2\\mu=3.\\end{cases}$$\n两式相减得 $4\\mu=-2$，所以 $\\mu=-\\dfrac12$；代入得 $\\lambda=2$。因此\n$$\\frac\\lambda\\mu=-4.$$\n\n### 题型三　向量共线的坐标表示\n\n**例2（1）.** 由 $a\\parallel b$，\n$$1\\cdot m-2(-2)=0,$$\n故 $m=-4$。于是\n$$a+3b=(1,2)+3(-2,-4)=(-5,-10).$$\n答案为 **A**。\n\n**例2（2）.** 点 $P$ 在 $AB$ 的延长线上且位于 $B$ 的外侧。设\n$$P=A+t(B-A),\\qquad t>1.$$\n则\n$$AP=t\\lvert AB\\rvert,\\qquad PB=(t-1)\\lvert AB\\rvert.$$\n由 $AP=3PB$ 得\n$$t=3(t-1),$$\n所以 $t=\\dfrac32$。因此\n$$P=(2,3)+\\frac32\\bigl((4,-3)-(2,3)\\bigr)=(2,3)+\\frac32(2,-6)=(5,-6).$$\n\n## PDF第118页\n\n### 考向2　利用向量共线求参数\n\n**例3（1）.** \n$$a+2b=(4,2m-1),\\qquad a-b=(1,-1-m).$$\n由共线条件，\n$$4(-1-m)-(2m-1)=0,$$\n即\n$$-6m-3=0,$$\n所以\n$$m=-\\frac12.$$\n验证：$a+2b=(4,-2)=4\\left(1,-\\frac12\\right)=4(a-b)$，成立。\n\n**例3（2）.** \n$$\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=(4,m+2).$$\n由 $A,C,D$ 共线，$\\overrightarrow{AC}\\parallel\\overrightarrow{AD}$，故\n$$4(2m)-(m+2)(-1)=0,$$\n即\n$$9m+2=0,$$\n所以\n$$m=-\\frac29.$$\n此时\n$$\\overrightarrow{AC}=\\left(4,\\frac{16}{9}\\right),\\qquad \\overrightarrow{AD}=\\left(-1,-\\frac49\\right),$$\n且 $\\overrightarrow{AC}=-4\\overrightarrow{AD}$，验证成立。\n\n**对点训练.** \n$$\\overrightarrow{AB}=(m-2,1),\\qquad \\overrightarrow{AC}=(1,m-2).$$\n由共线条件，\n$$(m-2)^2-1=0,$$\n故 $m=1$ 或 $m=3$。\n\n当 $m=3$ 时，$B=(2,4)=C$，与三点不重合矛盾，舍去；故 $m=1$。此时\n$$C=(2,2),$$\n所以\n$$\\overrightarrow{AC}=(2-1,2-3)=(1,-1).$$\n\nPDF第118页下半部分从“第3讲　平面向量的数量积及应用”开始，属于下一讲，不纳入本讲答案。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "116:知识梳理①—⑩",
+    "116:基本技能1",
+    "116:基本技能2",
+    "116:基本技能3",
+    "116:基本技能4",
+    "116:基本技能5",
+    "117:例1",
+    "117:对点训练1",
+    "117:对点训练2",
+    "117:题型二1",
+    "117:题型二2",
+    "117:题型二3",
+    "117:例2（1）",
+    "117:例2（2）",
+    "118:例3（1）",
+    "118:例3（2）",
+    "118:对点训练"
+  ],
+  "checks": [
+    "116知识梳理：基本定理要求两向量不共线；坐标公式、终点坐标公式、模长公式和共线行列式条件逐项复算无误。",
+    "116基本技能1：AC减AB等于(2,3)，对应C。",
+    "116基本技能2：BE等于二分之一AD，故AB等于AE减二分之一AD，即负二分之一a加b，对应C。",
+    "116基本技能3：四组行列式依次为0、-5、28、0，所以只有B、C可作基底。",
+    "116基本技能4：共线条件为4+m=0，故m=-4。",
+    "116基本技能5：三个中点条件相加得A+B+C=A'+B'+C'，故重心为(11/3,3)。",
+    "117例1：参数t=3/4、s=3/8，两条交线均给出AO=5/8a+3/4b，对应D。",
+    "117对点训练1：N=2/3a+1/3b，G=(A+N+C)/3=2/9a+4/9b，对应C。",
+    "117对点训练2：M=2/3AB+5/3AD，所以BM=-1/3AB+5/3AD，x+y=4/3。",
+    "117题型二1：b=(2,-8)、a=(2,-2)，代回两个原方程均成立，对应D。",
+    "117题型二2：AB=(3,-7)，横坐标条件-1+3m=0，得m=1/3。",
+    "117题型二3：按源图箭头a=(2,2)、b=(6,2)、c=(1,3)，解得λ=2、μ=-1/2，λ/μ=-4。",
+    "117例2（1）：m+4=0得m=-4，a+3b=(-5,-10)，对应A。",
+    "117例2（2）：t=3/2时P=(5,-6)，AP=3/2|AB|、PB=1/2|AB|，满足AP=3PB。",
+    "118例3（1）：-6m-3=0得m=-1/2，此时a+2b=4(a-b)，验证共线。",
+    "118例3（2）：9m+2=0得m=-2/9，此时AC=-4AD，验证A、C、D共线。",
+    "118对点训练：m=1或3；m=3导致B=C舍去，m=1时AC=(1,-1)。"
+  ],
+  "source": {
+    "digest": "51a89f00c523245b1fe68de7506f42168c7d0cb4e0bd9f280624319887826ee3",
+    "pages": [
+      {
+        "volume": "innovation",
+        "page": 116,
+        "sha256": "e2fcb21921f13246418c4478da92fa4e982b7fd2dbf765e7090562f0321bb34e"
+      },
+      {
+        "volume": "innovation",
+        "page": 117,
+        "sha256": "4d9e79c479fff17ff670e52757f919529be32f3d19ce3a936f4b3115c056128a"
+      },
+      {
+        "volume": "innovation",
+        "page": 118,
+        "sha256": "33494926a57fef95f7e2ab0ee7b6b0a67a1859e1aee11db5a442c3ec6d77f099"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "prompt_tokens": 19286,
+        "completion_tokens": 4602,
+        "total_tokens": 23888,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 19283
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1084
+        }
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 12922,
+        "completion_tokens_details": {
+          "reasoning_tokens": 9698
+        },
+        "prompt_tokens": 18696,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 31618
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "117:题型二3：依据源图箭头方向，c应为(1,3)，不是(-1,-3)；相应λ=2、μ=-1/2。最终比值仍为-4，但中间坐标与系数已修正。",
+      "118:对点训练：候选在m=1时把AC误算为(1,2)；C=(2,m+1)=(2,2)，故AC=(1,-1)。"
+    ],
+    "unresolved": []
+  },
+  "formatCorrections": [
+    "2026-12-03：修复4处公式排版语法（矩阵/分段换行转义或括号），保持题目和算式不变。"
+  ]
+}

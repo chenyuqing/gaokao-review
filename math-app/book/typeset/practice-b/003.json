@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 3,
+  "kind": "transcription",
+  "markdown": "第一章 第2讲 常用逻辑用语\n\nA 基础达标\n\n1.（2026·西安质量检测）下列命题既是存在量词命题，又是真命题的是（ ）\nA. $\\forall x\\in\\mathbf{R},x^2-3x+5>0$\nB. 任意两个无理数之和仍是无理数\nC. $\\exists x\\in\\mathbf{R},x^2-3x+\\sqrt{2}>0$\nD. 至少存在两个质数的平方是偶数\n\n2. 已知命题 $p:\\forall x\\geqslant0,\\mathrm{e}^x\\geqslant1$ 或 $\\sin x\\leqslant1$，则 $\\neg p$ 为（ ）\nA. $\\exists x<0,\\mathrm{e}^x<1$ 且 $\\sin x>1$\nB. $\\exists x<0,\\mathrm{e}^x\\geqslant1$ 或 $\\sin x\\leqslant1$\nC. $\\exists x\\geqslant0,\\mathrm{e}^x<1$ 或 $\\sin x>1$\nD. $\\exists x\\geqslant0,\\mathrm{e}^x<1$ 且 $\\sin x>1$\n\n3.（2025·南京、盐城城市调研）设 $a$ 为实数，则“$a<1$”是“$(a-1)(a-2)>0$”的（ ）\nA. 充分不必要条件\nB. 必要不充分条件\nC. 充要条件\nD. 既不充分也不必要条件\n\n4.（2026·临沂模拟）已知 $f(x)=\\tan x$，若对任意实数 $a\\in(-1,1),b\\in(-1,1)$，则“$a+b>0$”是“$f(a)+f(b)>0$”的（ ）\nA. 充分不必要条件\nB. 必要不充分条件\nC. 充要条件\nD. 既不充分也不必要条件\n\n5. 已知命题 $p:\\forall x\\in\\mathbf{R},x^2-ax+1\\geqslant0$；命题 $q:\\exists x\\in\\mathbf{R},2^x<a$。若 $p$ 和 $\\neg q$ 均为真命题，则实数 $a$ 的取值范围为（ ）\nA. $(-2,0]$\nB. $(-2,0)$\nC. $[-2,0]$\nD. $[-2,0)$\n\n6. 若 $x,y\\in\\mathbf{R}$，则“$x>y$”的一个充分不必要条件可以是（ ）\nA. $\\lvert x\\rvert>\\lvert y\\rvert$\nB. $x^2>y^2$\nC. $\\frac{x}{y}>1$\nD. $x-y>1$\n\n7.（多选）（2026·威海模拟）设向量 $\\mathbf{a}=(x+4,x)$，$\\mathbf{b}=(x,2)$，则（ ）\nA. $x=0$ 是 $\\mathbf{a}\\perp\\mathbf{b}$ 的充分条件\nB. $x=-6$ 是 $\\mathbf{a}\\perp\\mathbf{b}$ 的必要条件\nC. $\\mathbf{a}\\parallel\\mathbf{b}$ 是 $x=4$ 的必要条件\nD. $\\mathbf{a}\\parallel\\mathbf{b}$ 是 $x=-2$ 的充分条件",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/003.webp",
+    "sha256": "cf7648bf2864842a6c7ac80f0bc6fb66d15eb993a654726f74f54a79d62a8c97"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7032,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6226
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 8383
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

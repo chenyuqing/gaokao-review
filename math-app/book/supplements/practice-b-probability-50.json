@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "practice-b-probability-50",
+  "markdown": "## 本讲次可见题目解答\n\n本讲次 PDF 第105—108页可见原题为第1—4题。\n\n### PDF 第105页：第1题（15分，2025·上海卷）\n\n（1）极差为\n$$216.93-206.78=10.15.$$\n中位数为\n$$\\frac{209.35+210.68}{2}=210.015.$$\n\n（2）10个数据中在211以上的有4个，其余6个。故\n$$P=\\frac{\\binom{4}{2}\\binom{6}{1}}{\\binom{10}{3}}=\\frac{3}{10}.$$\n\n（3）$\\bar y=\\frac{2113.99}{10}=211.399$。回归直线过$(\\bar x,\\bar y)$，且$\\bar x=2006$，所以\n$$211.399=-0.311\\cdot2006+\\hat b,\\quad \\hat b=835.265.$$\n2028年预测值为\n$$\\hat y=-0.311\\cdot2028+835.265=204.557\\approx204.56.$$\n结论：（1）极差$10.15$秒，中位数$210.015$秒；（2）$\\frac{3}{10}$；（3）约$204.56$秒。\n\n### PDF 第106页：第2题（15分）\n\n（1）由抽签的对称性，第2次摸到红球的概率为\n$$P=\\frac{4}{10}=\\frac{2}{5}.$$\n\n（2）因为$P(AB)>0$，所以$P(A)>0$，且\n$$P(B\\mid A)=\\frac{P(AB)}{P(A)},\\qquad P(C\\mid AB)=\\frac{P(ABC)}{P(AB)}.$$\n于是\n$$P(A)P(B\\mid A)P(C\\mid AB)=P(A)\\cdot\\frac{P(AB)}{P(A)}\\cdot\\frac{P(ABC)}{P(AB)}=P(ABC).$$\n得证。\n\n（3）设$A,B,C$分别表示第1、2、3次摸到红球，则\n$$P(ABC)=\\frac{4}{10}\\cdot\\frac{3}{9}\\cdot\\frac{2}{8}=\\frac{1}{30}.$$\n结论：（1）$\\frac{2}{5}$；（2）已证明；（3）$\\frac{1}{30}$。\n\n### PDF 第107页：第3题（15分，2026·日照模拟）\n\n（1）$\\bar x=3$，$\\bar y=90$，且\n$$S_{xx}=\\sum (x_i-3)^2=10,\\quad S_{yy}=\\sum (y_i-90)^2=434,\\quad S_{xy}=\\sum (x_i-3)(y_i-90)=64.$$\n样本相关系数\n$$r=\\frac{64}{\\sqrt{10\\cdot434}}=\\frac{64}{\\sqrt{4340}}\\approx\\frac{64}{65.88}\\approx0.97.$$\n因为$|r|=0.97>0.75$，所以可以用线性回归模型拟合。\n$$\\hat b=\\frac{64}{10}=6.4,\\qquad \\hat a=\\bar y-\\hat b\\bar x=90-6.4\\cdot3=70.8.$$\n故回归方程为\n$$\\hat y=6.4x+70.8.$$\n1月10日对应$x=6$，预测人数\n$$\\hat y=6.4\\cdot6+70.8=109.2\\approx109.$$\n\n（2）方案一：实际付款为$1000-10\\cdot5=950$元。\n方案二：设中奖次数为$K$，则$K\\sim B\\left(3,\\frac14\\right)$。若中奖$0,1,2,3$次，实际付款分别为$1000,900,800,600$元，概率为\n$$P(K=0)=\\frac{27}{64},\\quad P(K=1)=\\frac{27}{64},\\quad P(K=2)=\\frac{9}{64},\\quad P(K=3)=\\frac{1}{64}.$$\n期望付款为\n$$E=\\frac{27\\cdot1000+27\\cdot900+9\\cdot800+1\\cdot600}{64}=\\frac{59100}{64}=923.4375.$$\n因为$923.4375<950$，所以从实际付款金额的数学期望看，方案二更优惠。\n结论：（1）可用线性回归模型拟合，1月10日约$109$人；（2）选方案二更优惠。\n\n### PDF 第108页：第4题（15分，2026·合肥开学考）\n\n（1）完成列联表：\n\n| 性别 | 经常 | 不经常 | 合计 |\n|---|---:|---:|---:|\n| 男 | 70 | 30 | 100 |\n| 女 | 50 | 50 | 100 |\n| 合计 | 120 | 80 | 200 |\n\n设$H_0$：是否经常借助AI技术与性别无关联。由列联表数据得\n$$\\chi^2=\\frac{200(70\\cdot50-30\\cdot50)^2}{100\\cdot100\\cdot120\\cdot80}=\\frac{25}{3}\\approx8.333.$$\n因为$8.333>7.879=x_{0.005}$，所以拒绝$H_0$，认为在$\\alpha=0.005$下是否经常借助AI技术与性别有关联。\n\n（2）不经常借助AI技术的共有$30+50=80$人，其中男30人、女50人。按比例抽取8人，抽取比为$\\frac{8}{80}=\\frac{1}{10}$，故抽到男性$30\\cdot\\frac{1}{10}=3$人，女性$50\\cdot\\frac{1}{10}=5$人。\n从3男5女中任取3人，设$X$为男性人数，则\n$$P(X=k)=\\frac{\\binom{3}{k}\\binom{5}{3-k}}{\\binom{8}{3}},\\qquad k=0,1,2,3.$$\n分布列为\n\n| $X$ | 0 | 1 | 2 | 3 |\n|---|---:|---:|---:|---:|\n| $P$ | $\\frac{5}{28}$ | $\\frac{15}{28}$ | $\\frac{15}{56}$ | $\\frac{1}{56}$ |\n\n数学期望为\n$$E(X)=0\\cdot\\frac{5}{28}+1\\cdot\\frac{15}{28}+2\\cdot\\frac{15}{56}+3\\cdot\\frac{1}{56}=\\frac{9}{8}.$$\n结论：（1）列联表如上，在$\\alpha=0.005$下认为有关联；（2）分布列如上，$E(X)=\\frac98$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "105:1",
+    "106:2",
+    "107:3",
+    "108:4"
+  ],
+  "checks": [
+    "第1题(1)：极差=216.93-206.78=10.15；中位数=(209.35+210.68)/2=210.015。",
+    "第1题(2)：211以上有4个，其余6个，P=C(4,2)C(6,1)/C(10,3)=36/120=3/10。",
+    "第1题(3)：ybar=211.399，bhat=211.399+0.311×2006=835.265，2028年预测为204.557≈204.56。",
+    "第2题(1)(3)：第2次摸到红球概率为4/10=2/5；前三次全红为(4/10)(3/9)(2/8)=1/30。",
+    "第2题(2)：P(AB)>0保证条件概率有意义，按条件概率公式连乘得P(ABC)。",
+    "第3题(1)：Sxx=10，Syy=434，Sxy=64，r=64/√4340≈0.97>0.75；bhat=6.4，ahat=70.8，x=6时109.2≈109。",
+    "第3题(2)：方案一付款950元；方案二K~B(3,1/4)，期望付款59100/64=923.4375<950，选方案二。",
+    "第4题(1)：补表为男70、30、100，女50、50、100，总120、80、200；χ²=25/3≈8.333>7.879，拒绝H0。",
+    "第4题(2)：不经常的80人中男30女50，按比例抽8人得3男5女；X为超几何分布，分布列5/28、15/28、15/56、1/56，E(X)=9/8。"
+  ],
+  "source": {
+    "digest": "c75d2840cd1b7b83607749c528ccb62b34a18c36bc75172bf4be6bbe9cd7afe4",
+    "pages": [
+      {
+        "volume": "practice-b",
+        "page": 105,
+        "sha256": "52baae239ab36eb7edbc32ce2b1a13027701fde21284355cb259ae9775c18765"
+      },
+      {
+        "volume": "practice-b",
+        "page": 106,
+        "sha256": "926304120b471478dd09df4d2c157c20c4043d766c3f3d57905021bba9053d05"
+      },
+      {
+        "volume": "practice-b",
+        "page": 107,
+        "sha256": "a2d14bad3e868e329f226e93f50fcdcacb76347a222b830edc2b09012f128cec"
+      },
+      {
+        "volume": "practice-b",
+        "page": 108,
+        "sha256": "0c5dc0b3818e91fe8b54933dcdcd90d58278ab548bffad58cd6e6a51fbdcca6e"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 9716,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 1526,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 11242
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 9782,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 3761,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 13543
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [],
+    "unresolved": []
+  }
+}

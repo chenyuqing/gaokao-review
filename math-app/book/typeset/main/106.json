@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 106,
+  "kind": "transcription",
+  "markdown": "【技法点拨】 $y=A\\sin(\\omega x+\\varphi)$ 的最小正周期为 $T=\\frac{2\\pi}{\\lvert \\omega\\rvert}$，解决此类问题的关键在于结合条件弄清最小正周期 $T=\\frac{2\\pi}{\\lvert \\omega\\rvert}$ 与所给区间的关系，从而建立不等关系。\n\n探究二 根据三角函数的单调性求 $\\omega$\n\n例2 已知函数 $f(x)=\\sin(\\omega x+\\frac{\\pi}{3})(\\omega>0)$ 在 $(\\frac{\\pi}{2},\\pi)$ 上单调递减，则 $\\omega$ 的取值范围为______.\n\n【技法点拨】 根据函数 $f(x)$ 在已知区间上的单调性，结合三角函数的单调区间，确定函数 $f(x)$ 的单调区间，建立不等式，即可求 $\\omega$ 的取值范围。\n\n探究三 根据三角函数的对称性求 $\\omega$\n\n例3 若函数 $f(x)=\\sin(\\omega x+\\frac{\\pi}{3})(\\omega>0)$ 在 $(0,\\frac{\\pi}{3})$ 上的图象有且只有一条对称轴和一个对称中心，则 $\\omega$ 的取值范围为______.\n\n【技法点拨】 三角函数的图象中，两条相邻对称轴或两个相邻对称中心之间的“水平间隔”为 $\\frac{T}{2}$，相邻的对称轴和对称中心之间的“水平间隔”为 $\\frac{T}{4}$，所以我们可以根据三角函数的对称性来研究其周期性，解决问题的关键在于运用整体代换的思想，建立关于 $\\omega$ 的不等式组，进而可以研究 $\\omega$ 的取值范围。\n\n探究四 根据三角函数的最值(极值)求 $\\omega$\n\n例4 设函数 $f(x)=\\sin(\\omega x+\\frac{\\pi}{3})(\\omega>0)$ 在区间 $(0,\\pi)$ 上恰有三个极值点、两个零点，则 $\\omega$ 的取值范围是（　　）\nA. $[\\frac{5}{3},\\frac{13}{6})$\nB. $[\\frac{5}{3},\\frac{19}{6})$\nC. $(\\frac{13}{6},\\frac{8}{3}]$\nD. $(\\frac{13}{6},\\frac{19}{6}]$\n\n【技法点拨】 利用三角函数的最值与对称轴或周期的关系，可以列出关于 $\\omega$ 的不等式(组)，进而求出 $\\omega$ 的值或取值范围。\n\n探究五 根据三角函数的零点求 $\\omega$\n\n例5 （2025·北京卷）设函数 $f(x)=\\sin \\omega x+\\cos \\omega x(\\omega>0)$，若 $f(x+\\pi)=f(x)$ 恒成立，且 $f(x)$ 在 $[0,\\frac{\\pi}{4}]$ 上存在零点，则 $\\omega$ 的最小值为（　　）\nA. 8\nB. 6\nC. 4\nD. 3\n\n【技法点拨】 正、余弦函数相邻两个零点之间的“水平间隔”为 $\\frac{T}{2}$，根据正、余弦函数的零点个数，可以研究 $\\omega$ 的值。",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/106.webp",
+    "sha256": "cbe5c7bf3a8b90ae49e2e5bcad6684456f3bb78d89e81df8d35c026ecce90a92"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 6871,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 8222
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

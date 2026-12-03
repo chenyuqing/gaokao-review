@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 2,
+  "kind": "transcription",
+  "markdown": "# 目录 CONTENTS\n\n**第二部分 真题再练** 22\n\n第一章 集合、常用逻辑用语与不等式 22\n\n第二章 函 数 23\n\n第三章 一元函数的导数及其应用 24\n\n第四章 三角函数与解三角形 26\n\n第五章 平面向量、复数 29\n\n第六章 数 列 30\n\n第七章 立体几何与空间向量 33\n\n第八章 平面解析几何 37\n\n第九章 计数原理、概率、随机变量及其分布 41\n\n第十章 统 计 44",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/002.webp",
+    "sha256": "e1639bfd753a254ca33468b270b5d1d09db09dee31f1f146ffb82ee140192f09"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 1638,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1492
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 2989
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

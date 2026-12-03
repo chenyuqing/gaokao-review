@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 30,
+  "kind": "transcription",
+  "markdown": "### B 综合运用\n\n10. （2026 · 台州模拟）已知 $a\\in\\mathbb{R}$，若函数 $f(x)=x+\\frac{a}{x}-\\ln x$ 既有极大值又有极小值，则 $a$ 的取值范围是（　　）\n\nA. $(\\frac{1}{4},+\\infty)$　　B. $(0,\\frac{1}{4})$\n\nC. $(-\\frac{1}{4},0)$　　D. $(-\\frac{1}{4},+\\infty)$\n\n11. 已知 $0$ 是函数 $f(x)=x^2(x-a)$ 的极小值点，则实数 $a$ 的取值范围为（　　）\n\nA. $(-\\infty,0)$　　B. $(-\\infty,\\frac{3}{2})$\n\nC. $(0,+\\infty)$　　D. $(\\frac{3}{2},+\\infty)$\n\n12. 若函数 $f(x)=e^{ax}+2x$ 有大于零的极值点，则实数 $a$ 的取值范围为（　　）\n\nA. $a>-2$　　B. $a>-\\frac{1}{2}$\n\nC. $a<-2$　　D. $a<-\\frac{1}{2}$\n\n13. （15 分）（2025 · 上海卷）已知 $f(x)=x^2-(m+2)x+m\\ln x,m\\in\\mathbb{R}$.\n\n(1) 若 $f(1)=0$，求不等式 $f(x)\\leqslant x^2-1$ 的解集；（5 分）\n\n(2) 若函数 $y=f(x)$ 满足在 $(0,+\\infty)$ 上存在极大值，求 $m$ 的取值范围.（10 分）\n\n### C 素养提升\n\n14. （多选）（2026 · 广州模拟）已知函数 $f(x)=\\ln\\frac{4-x}{x}+ax$ 在 $x=3$ 处取得极大值，$f(x)$ 的导函数为 $f'(x)$，则（　　）\n\nA. $a=\\frac{4}{3}$\n\nB. 当 $0<x<1$ 时，$f(x)>f(x^2)$\n\nC. $f'(2+x)=f'(2-x)$\n\nD. 当 $1\\leqslant x_1\\leqslant x_2\\leqslant 3$ 且 $x_1+x_2<4$ 时，$f(x_1)+f(x_2)<\\frac{16}{3}$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/030.webp",
+    "sha256": "4849b137e7688504edc847a641aa5f8d0b2abfcca9004671a2ca69649960b281"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 5538,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4920
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10006
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

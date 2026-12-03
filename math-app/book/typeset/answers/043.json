@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 43,
+  "kind": "transcription",
+  "markdown": "以 $|c|=\\sqrt{4^2+3^2}=5$，所以地速大小为 $5\\text{ m/s}$，故 A 正确；由 $\\boldsymbol a=(3,4),\\boldsymbol c=(4,3)$ 可知地速向量的方向与空速向量方向不相同，故 B 错误；由于纵向偏移量为 $4\\text{ m/s}$，与标准值无偏差，故 C 正确；由于无人机计划沿 $x$ 轴正方向为线路巡检，而地速向量为 $\\boldsymbol c=(4,3)$，其横向偏移量超过 $2\\text{ m/s}$，所以需要调整飞行姿态，故 D 正确。\n\n【考点二】\n\n【例3】【解析】设扇形 $AOB$ 的半径为 $1$，$\\angle COB=\\theta$，以 $O$ 为坐标原点，$OB$ 所在直线为 $x$ 轴，过点 $O$ 作 $OB$ 的垂线为 $y$ 轴建立如图所示的平面直角坐标系，则 $O(0,0)$，$A\\left(\\frac12,\\frac{\\sqrt3}{2}\\right)$，$B(1,0)$，$C(\\cos\\theta,\\sin\\theta)$，其中 $\\theta\\in\\left[0,\\frac{\\pi}{3}\\right]$。\n\n![扇形 $AOB$ 及坐标轴示意图](figure:fig1)\n\n因为 $\\overrightarrow{OC}=\\lambda\\overrightarrow{OA}+\\mu\\overrightarrow{OB}\\ (\\lambda,\\mu\\in\\mathbb R)$，所以 $(\\cos\\theta,\\sin\\theta)=\\lambda\\left(\\frac12,\\frac{\\sqrt3}{2}\\right)+\\mu(1,0)$，整理得 $\\frac12\\lambda+\\mu=\\cos\\theta，\\frac{\\sqrt3}{2}\\lambda=\\sin\\theta$，解得 $\\lambda=\\frac{2\\sin\\theta}{\\sqrt3},\\mu=\\cos\\theta-\\frac{\\sin\\theta}{\\sqrt3}$。\n\n则 $\\lambda+\\mu=\\frac{2\\sin\\theta}{\\sqrt3}+\\cos\\theta-\\frac{\\sin\\theta}{\\sqrt3}=\\frac{\\sqrt3}{3}\\sin\\theta+\\cos\\theta=\\frac{2\\sqrt3}{3}\\sin\\left(\\theta+\\frac{\\pi}{3}\\right)$，$\\theta\\in\\left[0,\\frac{\\pi}{3}\\right]$，所以 $\\theta+\\frac{\\pi}{3}\\in\\left[\\frac{\\pi}{3},\\frac{2\\pi}{3}\\right]$，所以 $\\sin\\left(\\theta+\\frac{\\pi}{3}\\right)\\in\\left[\\frac{\\sqrt3}{2},1\\right]$，所以 $\\lambda+\\mu=\\frac{2\\sqrt3}{3}\\sin\\left(\\theta+\\frac{\\pi}{3}\\right)\\in\\left[1,\\frac{2\\sqrt3}{3}\\right]$。\n\n【答案】C\n\n【例4】【解析】由题意知 $AB\\perp AD$，以点 $A$ 为坐标原点，$AB，AD$ 所在直线分别为 $x$ 轴、$y$ 轴建立如图所示的平面直角坐标系，则 $A(0,0)，B(2,0)，C(1,2)，D(0,2)，E(0,1)$。又 $F$ 是线段 $BE$ 上的动点，连接 $AF$，设 $\\overrightarrow{AF}=\\lambda\\overrightarrow{AB}+(1-\\lambda)\\overrightarrow{AE}=(2\\lambda,0)+(0,1-\\lambda)=(2\\lambda,1-\\lambda)，\\lambda\\in[0,1]$，所以点 $F$ 的坐标是 $(2\\lambda,1-\\lambda)$，所以 $\\overrightarrow{FB}=(2-2\\lambda,-1+\\lambda)，\\overrightarrow{FC}=(1-2\\lambda,1+\\lambda)$，$\\overrightarrow{FB}\\cdot\\overrightarrow{FC}=(2-2\\lambda)(1-2\\lambda)+(-1+\\lambda)(1+\\lambda)=4\\lambda^2-6\\lambda+2+\\lambda^2-1=5\\lambda^2-6\\lambda+1=5\\left(\\lambda-\\frac35\\right)^2-\\frac45，\\lambda\\in[0,1]$，所以当 $\\lambda=\\frac35$ 时，$\\overrightarrow{FB}\\cdot\\overrightarrow{FC}$ 有最小值，最小值是 $-\\frac45$。\n\n![直角坐标系中的点 $A,B,C,D,E,F$ 示意图](figure:fig2)\n\n【答案】C\n\n【例5】【解析】由题意设 $\\boldsymbol a=(1,0),\\boldsymbol b=(0,2),\\boldsymbol c=(x,y)$，则 $\\boldsymbol a+\\boldsymbol b-\\boldsymbol c=(1-x,2-y)$，因为 $\\boldsymbol c\\cdot(\\boldsymbol a+\\boldsymbol b-\\boldsymbol c)=x(1-x)+y(2-y)=0$，整理可得 $\\left(x-\\frac12\\right)^2+(y-1)^2=\\frac54$。\n\n又 $|\\boldsymbol c|=\\sqrt{x^2+y^2}$ 的几何意义是圆 $\\left(x-\\frac12\\right)^2+(y-1)^2=\\frac54$ 上的点到原点 $O$ 的距离，而原点 $O$ 也在圆 $\\left(x-\\frac12\\right)^2+(y-1)^2=\\frac54$ 上，所以 $|\\boldsymbol c|$ 的最大值为圆 $\\left(x-\\frac12\\right)^2+(y-1)^2=\\frac54$ 的直径长，故 $|\\boldsymbol c|_{\\max}=2\\times\\frac{\\sqrt5}{2}=\\sqrt5$。\n\n【答案】A\n\n【例6】【解析】当 $\\boldsymbol a$ 与 $\\boldsymbol b$ 共线时，易知 $(\\boldsymbol a,\\boldsymbol a-\\boldsymbol b)=0$，所以 $\\sin(\\boldsymbol a,\\boldsymbol a-\\boldsymbol b)=0$；当 $\\boldsymbol a$ 与 $\\boldsymbol b$ 不共线时，如图所示，设 $\\boldsymbol a=\\overrightarrow{OA},\\boldsymbol b=\\overrightarrow{OB}$，则 $\\boldsymbol a-\\boldsymbol b=\\overrightarrow{BA}$，设 $|\\boldsymbol b|=m，|\\boldsymbol a|=3m，1<m<2$。由余弦定理的推论得，$\\cos\\angle OAB=\\frac{|\\overrightarrow{OA}|^2+|\\overrightarrow{BA}|^2-|\\overrightarrow{OB}|^2}{2|\\overrightarrow{OA}||\\overrightarrow{BA}|}=\\frac{9m^2+16-m^2}{24m}=\\frac m3+\\frac{2}{3m}\\geq2\\sqrt{\\frac m3\\cdot\\frac{2}{3m}}=\\frac{2\\sqrt2}{3}>0$，当且仅当 $\\frac m3=\\frac{2}{3m}$，即 $m=\\sqrt2$ 时等号成立，故 $\\angle OAB\\in(0,\\frac\\pi2)$，当 $\\cos\\angle OAB$ 最小时，$\\sin\\angle OAB$ 最大，故 $\\boldsymbol a$ 与 $\\boldsymbol a-\\boldsymbol b$ 夹角的正弦值的最大值为 $\\sqrt{1-\\frac89}=\\frac13$。\n\n![向量 $\\overrightarrow{OA},\\overrightarrow{OB},\\overrightarrow{BA}$ 示意图](figure:fig3)\n\n【答案】B\n\n【训练】\n\n1. 解析：选 A。由题意知 $|\\overrightarrow{AB}|=2$，如图所示设 $\\overrightarrow{AP}$ 与 $\\overrightarrow{AB}$ 的夹角为 $\\theta$，则根据正六边形的特征，可以得 $|\\overrightarrow{AP}|\\cos\\theta\\in(-1,3)$，又 $\\overrightarrow{AP}\\cdot\\overrightarrow{AB}=|\\overrightarrow{AB}||\\overrightarrow{AP}|\\cos\\theta$，所以 $\\overrightarrow{AP}\\cdot\\overrightarrow{AB}\\in(-2,6)$。\n\n![正六边形及向量示意图](figure:fig4)\n\n2. 解析：选 D。方法一：设 $\\boldsymbol e=(1,0),\\boldsymbol a=(x_1,y_1),\\boldsymbol b=(x_2,y_2)$，则 $\\boldsymbol a\\cdot\\boldsymbol e=x_1=1，\\boldsymbol b\\cdot\\boldsymbol e=x_2=2$，所以 $\\boldsymbol a=(1,y_1),\\boldsymbol b=(2,y_2)$，所以 $\\boldsymbol a+\\boldsymbol b=(3,y_1+y_2)$，所以 $|\\boldsymbol a+\\boldsymbol b|=\\sqrt{3^2+(y_1+y_2)^2}\\geq3$。\n\n方法二：因为 $|\\boldsymbol e|=1$，所以 $|\\boldsymbol a+\\boldsymbol b|=|\\boldsymbol a+\\boldsymbol b||\\boldsymbol e|\\geq(\\boldsymbol a+\\boldsymbol b)\\cdot\\boldsymbol e=\\boldsymbol a\\cdot\\boldsymbol e+\\boldsymbol b\\cdot\\boldsymbol e=1+2=3$。\n\n【微拓展】极化恒等式\n\n【典例】【解析】（1）由题意知，$AB=CD=\\sqrt2$，如图所示，取 $CD$ 的中点 $E$，连接 $PE$，由极化恒等式可得 $\\overrightarrow{PD}\\cdot\\overrightarrow{PC}=\\overrightarrow{PE}^{\\,2}-\\overrightarrow{EC}^{\\,2}=|\\overrightarrow{PE}|^2-\\frac12$，所以当点 $P$ 与点 $A$ 或点 $B$ 重合时，$|\\overrightarrow{PE}|$ 取最大值，最大值为 $\\sqrt{\\frac52}$，从而 $(\\overrightarrow{PD}\\cdot\\overrightarrow{PC})_{\\max}=2$。\n\n![矩形 $ABCD$ 及点 $P,E$ 的示意图](figure:fig5)\n\n（2）因为 $|\\overrightarrow{AC}|=4，E$ 为 $AC$ 的中点，所以 $|\\overrightarrow{EA}|=|\\overrightarrow{CE}|=2$。根据极化恒等式可得 $\\overrightarrow{BA}\\cdot\\overrightarrow{BC}=\\overrightarrow{BE}^{\\,2}-\\overrightarrow{EA}^{\\,2}=|\\overrightarrow{BE}|^2-4=12$，所以 $|\\overrightarrow{BE}|=4$，所以 $|\\overrightarrow{DE}|=\\frac12|\\overrightarrow{BE}|=2$，所以 $\\overrightarrow{DA}\\cdot\\overrightarrow{DC}=\\overrightarrow{DE}^{\\,2}-\\overrightarrow{EA}^{\\,2}=4-4=0$。\n\n【答案】（1）B（2）A\n\n1. 解析：选 A。方法一：因为 $|\\boldsymbol a+\\boldsymbol b|=\\sqrt{10}$，所以 $(\\boldsymbol a+\\boldsymbol b)^2=\\boldsymbol a^2+2\\boldsymbol a\\cdot\\boldsymbol b+\\boldsymbol b^2=10$。①又 $|\\boldsymbol a-\\boldsymbol b|=\\sqrt6$，所以 $(\\boldsymbol a-\\boldsymbol b)^2=\\boldsymbol a^2-2\\boldsymbol a\\cdot\\boldsymbol b+\\boldsymbol b^2=6$。②①−②得 $4\\boldsymbol a\\cdot\\boldsymbol b=4$，所以 $\\boldsymbol a\\cdot\\boldsymbol b=1$。\n\n方法二（极化恒等式法）：由极化恒等式可得，$\\boldsymbol a\\cdot\\boldsymbol b=\\frac{(\\boldsymbol a+\\boldsymbol b)^2-(\\boldsymbol a-\\boldsymbol b)^2}{4}=\\frac{|\\boldsymbol a+\\boldsymbol b|^2-|\\boldsymbol a-\\boldsymbol b|^2}{4}=1$。\n\n2. 解析：选 B。因为 $\\overrightarrow{BF}=2\\overrightarrow{FO}$，所以 $\\overrightarrow{FO}=\\frac13\\overrightarrow{BO}，|\\overrightarrow{FO}|=\\frac13$。由极化恒等式得 $\\overrightarrow{FD}\\cdot\\overrightarrow{FE}=\\overrightarrow{FO}^{\\,2}-\\frac14\\overrightarrow{DE}^{\\,2}=\\frac19-1=-\\frac89$。\n\n3. 解析：如图所示，设正方形 $ABCD$ 的内切圆为圆 $O$，当弦 $MN$ 的长度最大时，$MN$ 为圆 $O$ 的一条直径，$\\overrightarrow{PM}\\cdot\\overrightarrow{PN}=\\overrightarrow{PO}^{\\,2}-\\overrightarrow{OM}^{\\,2}=|\\overrightarrow{PO}|^2-\\frac14$。\n\n![正方形 $ABCD$、内切圆及弦 $MN$ 示意图](figure:fig6)\n\n当 $P$ 为正方形 $ABCD$ 的某边的中点时，$|\\overrightarrow{PO}|_{\\min}=\\frac12$；当 $P$ 与正方形 $ABCD$ 的顶点重合时，$|\\overrightarrow{PO}|_{\\max}=\\frac{\\sqrt2}{2}$，即 $\\frac12\\leq|\\overrightarrow{PO}|\\leq\\frac{\\sqrt2}{2}$，因此，$\\overrightarrow{PM}\\cdot\\overrightarrow{PN}=|\\overrightarrow{PO}|^2-\\frac14\\in\\left[0,\\frac14\\right]$。\n\n答案：$\\left[0,\\frac14\\right]$\n\n一题一课 平面向量与三角形的“四心”\n\n【探究一】\n\n【例1】【解析】取线段 $BC$ 的中点 $E$，则 $\\overrightarrow{AB}+\\overrightarrow{AC}=2\\overrightarrow{AE}$。\n\n![三角形 $ABC$、中点 $E$ 及点 $P$ 示意图](figure:fig7)\n\n动点 $P$ 满足 $\\overrightarrow{OP}=\\overrightarrow{OA}+\\lambda(\\overrightarrow{AB}+\\overrightarrow{AC}),\\lambda>0$，则 $\\overrightarrow{OP}-\\overrightarrow{OA}=2\\lambda\\overrightarrow{AE}$，即 $\\overrightarrow{AP}=2\\lambda\\overrightarrow{AE},\\lambda>0$。故直线 $AP$ 一定经过过 $\\triangle ABC$ 的重心。\n\n【答案】C\n\n【探究二】\n\n【例2】【解析】取 $BC$ 中点 $D$，连接 $AD$，过点 $O$ 作 $OE\\perp AB$ 于点 $E$，因为 $AB=AC$，所以 $AD$ 为 $\\angle BAC$ 的平分线，所以 $O\\in AD$，又 $AB=5，BD=\\frac12BC=4$，所以 $\\sin\\angle BAD=\\frac45$，则 $\\tan\\angle BAD=\\frac43$，因为 $\\triangle ABC$ 的周长 $L=5+5+8=18$，面积 $S=\\frac12BC\\cdot AD=\\frac12\\times8\\times\\sqrt{5^2-4^2}=12$，所以 $\\triangle ABC$ 内切圆半径 $r=OE=\\frac{2S}{L}=\\frac{24}{18}=\\frac43$，所以 $AE=\\frac{r}{\\tan\\angle BAD}=1$。\n\n![等腰三角形 $ABC$、内切圆圆心 $O$ 及垂线示意图](figure:fig8)\n\n又 $AO=\\sqrt{1^2+r^2}=\\frac53$，所以 $AO=\\frac59AD$，因为 $\\overrightarrow{AD}=\\overrightarrow{AB}+\\overrightarrow{BD}=\\overrightarrow{AB}+\\frac12\\overrightarrow{BC}$，",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        220,
+        175,
+        319,
+        260
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/043-fig1.webp",
+      "kind": "source-detail",
+      "width": 216,
+      "height": 245,
+      "sourceDetail": "book/typeset/answers/figures/043-fig1.webp",
+      "cropPixels": [
+        374,
+        424,
+        590,
+        669
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        233,
+        614,
+        327,
+        697
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/043-fig2.webp",
+      "kind": "source-detail",
+      "width": 216,
+      "height": 227,
+      "sourceDetail": "book/typeset/answers/figures/043-fig2.webp",
+      "cropPixels": [
+        379,
+        1490,
+        595,
+        1717
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        563,
+        180,
+        644,
+        264
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/043-fig3.webp",
+      "kind": "source-detail",
+      "width": 158,
+      "height": 216,
+      "sourceDetail": "book/typeset/answers/figures/043-fig3.webp",
+      "cropPixels": [
+        967,
+        437,
+        1125,
+        653
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        458,
+        482,
+        636,
+        566
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/043-fig4.webp",
+      "kind": "source-detail",
+      "width": 327,
+      "height": 216,
+      "sourceDetail": "book/typeset/answers/figures/043-fig4.webp",
+      "cropPixels": [
+        785,
+        1179,
+        1112,
+        1395
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        546,
+        740,
+        632,
+        825
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/043-fig5.webp",
+      "kind": "source-detail",
+      "width": 177,
+      "height": 275,
+      "sourceDetail": "book/typeset/answers/figures/043-fig5.webp",
+      "cropPixels": [
+        938,
+        1756,
+        1115,
+        2031
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        816,
+        257,
+        933,
+        363
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/043-fig6.webp",
+      "kind": "source-detail",
+      "width": 220,
+      "height": 294,
+      "sourceDetail": "book/typeset/answers/figures/043-fig6.webp",
+      "cropPixels": [
+        1407,
+        612,
+        1627,
+        906
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        811,
+        544,
+        941,
+        653
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/043-fig7.webp",
+      "kind": "source-detail",
+      "width": 238,
+      "height": 286,
+      "sourceDetail": "book/typeset/answers/figures/043-fig7.webp",
+      "cropPixels": [
+        1402,
+        1323,
+        1640,
+        1609
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig8",
+      "bbox": [
+        815,
+        697,
+        941,
+        773
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/043-fig8.webp",
+      "kind": "source-detail",
+      "width": 234,
+      "height": 200,
+      "sourceDetail": "book/typeset/answers/figures/043-fig8.webp",
+      "cropPixels": [
+        1406,
+        1703,
+        1640,
+        1903
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/043.webp",
+    "sha256": "87a5b4a19e0399d3ca60a7c03e430f683a806e122019ae8da74c8bdc6715b3b9"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "prompt_tokens": 5455,
+      "completion_tokens": 4543,
+      "total_tokens": 9998,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 5452
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 184
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

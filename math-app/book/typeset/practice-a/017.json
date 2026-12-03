@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 17,
+  "kind": "transcription",
+  "markdown": "班级：________________ 姓名：________________ 学号：________________\n\n# 周测三\n\n（满分：100分　时间：80分钟）\n\n一、单项选择题（本题共6小题，每小题5分，共30分。在每小题给出的四个选项中，只有一项是符合题目要求的。）\n\n1. 下列函数在定义域中既是奇函数又是减函数的是（　　）\n\nA. \\(y=\\frac{1}{x}\\)\n\nB. \\(y=-x\\lvert x\\rvert\\)\n\nC. \\(y=e^x-e^{-x}\\)\n\nD. \\(y=-\\ln x\\)\n\n2. 已知 \\(f(1+\\sin x)=\\cos^2 x\\)，则 \\(f(x)\\) 的大致图象是（　　）\n\n![选项A的函数图象](figure:fig1)\n\n![选项B的函数图象](figure:fig2)\n\n![选项C的函数图象](figure:fig3)\n\n![选项D的函数图象](figure:fig4)\n\n3. （2026·湖北部分名校联考）已知函数 \\(f(x)=x^2-mx+1\\) 与函数 \\(g(x)\\) 的图象关于直线 \\(x=1\\) 对称。若 \\(g(x)\\) 在区间 \\((-2,-1)\\) 上单调递增，则实数 \\(m\\) 的取值范围为（　　）\n\nA. \\((-\\infty,2]\\)\n\nB. \\([4,+\\infty)\\)\n\nC. \\((-\\infty,6]\\)\n\nD. \\([8,+\\infty)\\)\n\n4. 已知函数 \\(f(x)=\\begin{cases} -\\frac{1}{x}+2,x<c,\\\\ x^2-2x+3,c\\le x\\le3,\\end{cases}\\) 若 \\(f(x)\\) 的值域为 \\([2,6]\\)，则实数 \\(c\\) 的取值范围是（　　）\n\nA. \\(\\left[-1,-\\frac{1}{4}\\right]\\)\n\nB. \\(\\left[-\\frac{1}{4},0\\right)\\)\n\nC. \\([-1,0)\\)\n\nD. \\(\\left[-1,-\\frac{1}{2}\\right]\\)\n\n5. 设函数 \\(f(x)=(a-1)x\\lvert x-b+1\\rvert\\) 为奇函数且在 \\(\\mathbf{R}\\) 上为减函数，则关于 \\(a,b\\) 的值表述正确的是（　　）\n\nA. \\(a>1,b=1\\)\n\nB. \\(a>1,b<1\\)\n\nC. \\(a<1,b=1\\)\n\nD. \\(a<1,b>1\\)\n\n6. （2026·吴忠模拟）定义在 \\(\\mathbf{R}\\) 上的函数 \\(f(x)\\) 满足 \\(f(-1+x)+f(-1-x)=0\\)，且 \\(f(1+x)+f(1-x)=0\\)，当 \\(x\\in[-1,0)\\) 时，\\(f(x)=e^x-a\\)，当 \\(x\\in[0,1]\\) 时，\\(f(x)=2x-b\\)，则 \\(f(x)\\) 的最小值为（　　）\n\nA. \\(-6\\)\n\nB. \\(-4\\)\n\nC. \\(-3\\)\n\nD. \\(-2\\)\n\n二、多项选择题（本题共2小题，每小题6分，共12分。在每小题给出的选项中，有多项符合题目要求。全部选对的得6分，部分选对的得部分分，有选错的得0分。）\n\n7. 若某函数的定义域与其值域的交集是 \\([a,b]\\)，则称该函数为“\\([a,b]\\) 交汇函数”。下列函数是“\\([0,1]\\) 交汇函数”的是（　　）\n\nA. \\(y=\\sqrt{1-x}\\)\n\nB. \\(y=2\\sqrt{x}-x\\)\n\nC. \\(y=\\frac{1}{x^2-2x+2}\\)\n\nD. \\(y=\\sqrt{1-x^2}-\\lvert x\\rvert\\)\n\n8. 已知函数 \\(f(x)\\) 的定义域为 \\(\\mathbf{R}\\)，其图象关于点 \\((1,2)\\) 中心对称。若 \\(\\frac{f(x)-f(4-x)}{4}=2-x\\)，则（　　）\n\nA. \\(\\frac{f(4-x)+f(x-2)}{4}=1\\)\n\nB. \\(f(2)+f(4)=4\\)\n\nC. \\(y=f(x+1)-2\\) 为奇函数\n\nD. \\(y=f(x+2)+2x\\) 为偶函数\n\n三、填空题（本题共3小题，每小题5分，共15分。请把正确答案填在题中横线上。）\n\n9. 若函数 \\(f(x)=\\begin{cases} a^2x-1,x<0,\\\\ x+a,x>0 \\end{cases}\\) 是奇函数，则实数 \\(a=\\underline{\\qquad}\\)。\n\n10. 已知 \\(f(x)\\) 是定义在 \\(\\mathbf{R}\\) 上的奇函数，\\(f(x-1)\\) 为偶函数，且当 \\(0<x\\le1\\) 时，\\(f(x)=\\log_2(2x)\\)，则 \\(f(21)=\\underline{\\qquad}\\)。\n\n11. （2026·齐鲁名校联考）已知函数 \\(f(x),g(x)\\) 的定义域均为 \\(\\mathbf{R}\\)，其中 \\(f(x)\\) 是奇函数，\\(g(x)\\) 是偶函数，且 \\(f(x)+g(x)=ax^2-x-2\\)，若对任意 \\(1<x_1<x_2<6\\)，都有 \\(\\frac{g(x_1)-g(x_2)}{x_1-x_2}>-2\\)，则实数 \\(a\\) 的取值范围是 \\(\\underline{\\qquad}\\)。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        120,
+        325,
+        260,
+        405
+      ],
+      "caption": "第2题选项A的函数图象",
+      "src": "book/typeset/practice-a/figures/017-fig1.webp",
+      "kind": "source-detail",
+      "width": 244,
+      "height": 197
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        275,
+        325,
+        410,
+        405
+      ],
+      "caption": "第2题选项B的函数图象",
+      "src": "book/typeset/practice-a/figures/017-fig2.webp",
+      "kind": "source-detail",
+      "width": 234,
+      "height": 197
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        110,
+        390,
+        260,
+        470
+      ],
+      "caption": "第2题选项C的函数图象",
+      "src": "book/typeset/practice-a/figures/017-fig3.webp",
+      "kind": "source-detail",
+      "width": 261,
+      "height": 196
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        270,
+        390,
+        420,
+        470
+      ],
+      "caption": "第2题选项D的函数图象",
+      "src": "book/typeset/practice-a/figures/017-fig4.webp",
+      "kind": "source-detail",
+      "width": 261,
+      "height": 196
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/017.webp",
+    "sha256": "78994ea25975dc2d194475d4e365e681200f26d6e0e90059ad599b257f38a124"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 13114,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 14465
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

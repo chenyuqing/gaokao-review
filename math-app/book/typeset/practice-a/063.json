@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 63,
+  "kind": "transcription",
+  "markdown": "班级：$\\underline{\\qquad\\qquad}$ 姓名：$\\underline{\\qquad\\qquad}$ 学号：$\\underline{\\qquad\\qquad}$\n\n# 周测十二\n（满分：100分 时间：80分钟）\n\n**一、单项选择题**（本题共6小题，每小题5分，共30分。在每小题给出的四个选项中，只有一项是符合题目要求的。）\n\n1. 已知等差数列 $\\{a_n\\}$ 的公差 $d\\neq 0$，若 $a_1,a_2,a_5$ 成等比数列，则 $\\frac{a_1+a_3+a_9}{a_2+a_4+a_{10}}$ 的值是（ ）\nA. $\\frac{3}{16}$　B. $\\frac{7}{16}$　C. $\\frac{9}{16}$　D. $\\frac{13}{16}$\n\n2. （2026·长沙模拟）已知等比数列 $\\{a_n\\}$ 的各项均为正数且公比大于1，前 $n$ 项积为 $T_n$，且 $a_3a_7=a_5$，则使得 $T_n>1$ 的 $n$ 的最小值为（ ）\nA. $6$　B. $8$　C. $9$　D. $10$\n\n3. （2026·深圳模拟）在等比数列 $\\{a_n\\}$ 中，$a_2,a_{10}$ 是函数 $f(x)=x^2+20x+25$ 的两个零点，则 $a_6=$（ ）\nA. $\\pm5$　B. $-5$　C. $5$　D. $\\pm2\\sqrt{5}$\n\n4. 已知数列 $\\{a_n\\}$ 中，$a_1=2,a_2=0$，且 $a_{n+2}=a_n+2(-1)^n$，则数列 $\\{a_n\\}$ 的前30项和为（ ）\nA. $15$　B. $30$　C. $60$　D. $120$\n\n5. 分形的数学之美，是以简单的基本图形，凝聚扩散，重复累加，以迭代的方式而形成的美丽的图案。自然界中存在着许多令人震撼的天然分形图案，如鹦鹉螺的壳、蕨类植物的叶子、孔雀的羽毛、菠萝等。如图所示，为正方形经过多次自相似迭代形成的分形图形，且相邻的两个正方形的对应边所成的角为 $15^\\circ$。若最大的正方形边长为 $9$，则从外往里第5个正方形的边长为（ ）\n![第5题分形迭代示意图](figure:fig1)\nA. $\\frac{81}{4}$　B. $\\frac{81\\sqrt{6}}{8}$　C. $4$　D. $\\frac{4\\sqrt{6}}{3}$\n\n6. （2026·莆田段考）已知数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n=n^2+n$，将数列 $\\{a_n\\}$ 与数列 $\\{2^{n-1}\\}$ 的公共项从小到大排列得到数列 $\\{b_n\\}$，$T_n$ 为数列 $\\{a_n\\cdot b_n\\}$ 的前 $n$ 项和，则满足 $T_n<2027$ 的正整数 $n$ 的最大值为（ ）\nA. $5$　B. $6$　C. $7$　D. $8$\n\n**二、多项选择题**（本题共2小题，每小题6分，共12分。在每小题给出的选项中，有多项符合题目要求。全部选对的得6分，部分选对的得部分分，有选错的得0分。）\n\n7. （2026·富阳联考）已知等比数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n=2^{n+r}-2^{-6}(n\\in \\mathbf{N}^{*},r\\in \\mathbf{R})$，前 $n$ 项积记为 $T_n$，则（ ）\nA. $\\{a_n\\}$ 的公比为 $2$\nB. $r=6$\nC. $a_3+a_4+a_5=\\frac{5}{16}$\nD. $T_n$ 有最小值\n\n8. （2025·武汉四调）已知数列 $\\{a_n\\}$ 满足 $a_1+2a_2+\\cdots+2^{n-1}a_n=n\\cdot 2^n$，$\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，则（ ）\nA. $a_1=2$\nB. 数列 $\\{a_n\\}$ 是等比数列\nC. $S_n,S_{2n},S_{3n}$ 构成等差数列\nD. 数列 $\\left\\{\\frac{1}{a_n a_{n+1}}\\right\\}$ 的前100项和为 $\\frac{25}{51}$\n\n**三、填空题**（本题共3小题，每小题5分，共15分。请把正确答案填在题中横线上。）\n\n9. 设数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，$\\{a_n\\}$ 是递减数列，$\\{S_n\\}$ 是递增数列。写出一个 $\\{a_n\\}$ 的通项公式 $a_n=$ ________。\n\n10. （2026·白银模拟）已知函数 $f(x)=x^2+x$ 的导数为 $f'(x)$，函数 $f(x)$ 的“牛顿数列” $\\{x_n\\}$ 满足 $x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}(n\\in \\mathbf{N}^{*})$，若 $x_1=1$，则 $x_3=$ ________。\n\n11. 如图，$P_1$ 是一块半径为 $2a$ 的半圆形纸板，在 $P_1$ 的左下端剪去一个半径为 $a$ 的半圆后得到图形 $P_2$，然后依次剪去一个更小的半圆（其直径为前一个被剪去半圆的半径）后得到图形 $P_3,P_4,\\cdots,P_n,\\cdots$，记第 $n$ 块纸板 $P_n$ 的面积为 $S_n$，则 $S_4=$ ________，如果 $\\exists n\\in \\mathbf{N}^{*}$，使 $S_n<\\frac{16\\pi}{3}$ 成立，那么 $a$ 的取值范围是 ________。\n![第11题半圆形纸板剪去半圆示意图](figure:fig2)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        375,
+        319,
+        500,
+        391
+      ],
+      "caption": "第5题分形迭代示意图",
+      "src": "book/typeset/practice-a/figures/063-fig1.webp",
+      "kind": "source-detail",
+      "width": 217,
+      "height": 177
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        565,
+        787,
+        838,
+        864
+      ],
+      "caption": "第11题半圆形纸板剪去半圆示意图",
+      "src": "book/typeset/practice-a/figures/063-fig2.webp",
+      "kind": "source-detail",
+      "width": 475,
+      "height": 189
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/063.webp",
+    "sha256": "89a6ef0752c9bae80f3b8f00d6fa1d6277d1f4881f4cbae7040a9e2546cde8df"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 11647,
+      "completion_tokens_details": {
+        "reasoning_tokens": 10021
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 12998
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

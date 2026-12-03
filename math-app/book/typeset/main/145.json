@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 145,
+  "kind": "transcription",
+  "markdown": "核心考点 · 师生共研\n\n**考点一 分组求和与并项求和**\n\n**例 1** 已知数列 $\\{a_n\\}$ 是正项等比数列，其前 $n$ 项和为 $S_n$，且 $a_2a_4=16$，$S_5=S_3+24$.\n\n(1)求数列 $\\{a_n\\}$ 的通项公式；\n\n(2)记数列 $\\{a_n+\\log_2 a_n\\}$ 的前 $n$ 项和为 $T_n$，求 $T_n$.\n\n【感悟进阶】 分组转化法求和的常见类型\n\n求 $\\{a_n\\}$ 的前 $n$ 项和时，以下两种常见类型采用分组求和：\n\n1. $a_n=b_n\\pm c_n$，其中 $\\{b_n\\},\\{c_n\\}$ 为等差或等比数列。\n2. $a_n=\\begin{cases}b_n,&n\\text{ 为奇数},\\\\c_n,&n\\text{ 为偶数},\\end{cases}$ 其中 $\\{b_n\\},\\{c_n\\}$ 为等差或等比数列。\n\n☑训练 已知等差数列 $\\{a_n\\}$ 满足 $a_n+a_{n+1}=4n$.\n\n(1)求 $\\{a_n\\}$ 的通项公式；\n\n(2)若 $b_n=a_n\\cos n\\pi$，记 $\\{b_n\\}$ 的前 $n$ 项和为 $S_n$，求 $S_{2n}$.\n\n**考点二 裂项相消法求和**\n\n**例 2** 已知等差数列 $\\{a_n\\}$ 的首项 $a_1=1$，且满足\n\n$$\\frac{1}{a_1a_2}+\\frac{1}{a_2a_3}=\\frac{2}{5}.$$\n\n(1)求数列 $\\{a_n\\}$ 的通项公式；\n\n(2)若 $b_n=\\frac{1}{\\sqrt{a_n}+\\sqrt{a_{n+1}}}$，记数列 $\\{b_n\\}$ 的前 $n$ 项和为 $T_n$，求满足 $T_n\\geqslant 4$ 的最小整数 $n$.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/145.webp",
+    "sha256": "e48db062b7eaf466e1933be017d6b70fbb73eaefba8182cb3f6571adb735915c"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 4237,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 5588
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      "按原页转录分组求和的两类通项形式。"
+    ]
+  },
+  "formatCorrections": [
+    "按原页转录分组求和的两类通项形式。"
+  ]
+}

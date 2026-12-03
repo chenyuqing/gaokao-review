@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 34,
+  "kind": "transcription",
+  "markdown": "[训练]\n1.解析:选C.由题可得,设 $2x + \\frac{\\pi}{6} = k\\pi, k \\in \\mathbf{Z}$.解得 $x = \\frac{k\\pi}{2} - \\frac{\\pi}{12}, k \\in \\mathbf{Z}$.所以函数 $f(x)$ 图象的对称中心为 $(\\frac{k\\pi}{2} - \\frac{\\pi}{12}, 0) (k \\in \\mathbf{Z})$.设 $2x + \\frac{\\pi}{6} = k\\pi + \\frac{\\pi}{2}, k \\in \\mathbf{Z}$,解得 $x = \\frac{k\\pi}{2} + \\frac{\\pi}{6}, k \\in \\mathbf{Z}$.所以函数 $f(x)$ 图象的对称轴为直线 $x = \\frac{k\\pi}{2} + \\frac{\\pi}{6} (k \\in \\mathbf{Z})$.结合选项可知C正确.\n2.解析:由题得 $\\varphi = \\frac{\\pi}{2} + k\\pi, k \\in \\mathbf{Z}$.因为 $\\lvert \\varphi \\rvert < \\pi$,所以 $\\varphi = \\frac{\\pi}{2}$ 或 $\\varphi = -\\frac{\\pi}{2}$.又 $f(x)$ 在 $x=\\pi$ 处取得极大值,则 $\\omega\\pi + \\varphi = 2k\\pi, k \\in \\mathbf{Z}$.当 $\\varphi = \\frac{\\pi}{2}$ 时,$\\omega = 2k - \\frac{1}{2}, k \\in \\mathbf{Z}$;当 $\\varphi = -\\frac{\\pi}{2}$ 时,$\\omega = 2k + \\frac{1}{2}, k \\in \\mathbf{Z}$.当 $\\varphi = \\frac{\\pi}{2}$ 时,取 $k=0$,则 $\\omega = -\\frac{1}{2}$.\n答案: $\\frac{\\pi}{2}$  $-\\frac{1}{2}$ (答案不唯一)\n[考点三]\n[例4][解析] (1)因为函数 $y = 2\\sin(3x - \\frac{\\pi}{6})$ 的最小正周期 $T = \\frac{2\\pi}{3}$,所以函数 $y = 2\\sin(3x - \\frac{\\pi}{6})$ 在 $[0, 2\\pi]$ 上的图象恰好是 3 个周期的图象,所以作出函数 $y = 2\\sin(3x - \\frac{\\pi}{6})$ 与 $y = \\sin x$ 在 $[0, 2\\pi]$ 上的图象如图所示,\n![图形说明](figure:fig1)\n由图可知,这两个图象共有 6 个交点.\n(2)因为 $f(x) = \\cos 4x - 2\\sqrt{3}\\sin 2x \\cos 2x = \\cos 4x - \\sqrt{3}\\sin 4x = 2\\cos(4x + \\frac{\\pi}{3})$,所以 $f(x)$ 的最大值为 2,因为 $T = \\frac{2\\pi}{4} = \\frac{\\pi}{2}$,相邻两个零点间距离为 $\\frac{T}{2} = \\frac{\\pi}{4}$,即 $\\lvert a-b \\rvert$ 的最小值为 $\\frac{\\pi}{4}$.\n【答案】 (1)C (2) $\\frac{\\pi}{4}$\n[训练]\n1.解析:选D.由题意可得,函数 $g(x) = f(x + \\frac{\\pi}{2}) + a = \\sin(\\omega x + \\frac{\\omega \\pi}{2}) + a (\\omega \\in \\mathbf{N}^*$ 且 $\\omega \\neq 4n, n \\in \\mathbf{N}^*)$,所以由三角函数周期性可知,方程 $f(x) = g(x)$ 有无数个解 $\\Leftrightarrow$ 方程 $f(x) = g(x)$ 有解 $\\Leftrightarrow$ 方程 $a = \\sin \\omega x - \\sin(\\omega x + \\frac{\\omega \\pi}{2})$ 有解,设 $h(x) = \\sin \\omega x - \\sin(\\omega x + \\frac{\\omega \\pi}{2})$,因为 $\\omega \\in \\mathbf{N}^*$ 且 $\\omega \\neq 4n, n \\in \\mathbf{N}^*$,所以当 $\\omega$ 为奇数时,$h(x) = \\sin \\omega x - \\sin(\\omega x + \\frac{\\omega \\pi}{2}) = \\sin \\omega x \\pm \\cos \\omega x = \\sqrt{2}\\sin(\\omega x \\pm \\frac{\\pi}{4}) \\in [-\\sqrt{2}, \\sqrt{2}]$,当 $\\omega = 4k + 2 (k \\in \\mathbf{N})$ 时,$h(x) = \\sin \\omega x - \\sin(\\omega x + \\frac{\\omega \\pi}{2}) = \\sin \\omega x - \\sin(\\omega x + \\pi) = 2\\sin \\omega x \\in [-2, 2]$,综上,$h(x)$ 的值域为 $[-2, 2]$,所以 $a$ 的取值范围为 $[-2, 2]$.\n2.解析:选B.由题易知函数 $f(x)$ 为奇函数,故 $f(x)$ 的图象关于原点对称,则函数 $f(x)$ 在 $[-3\\pi, 3\\pi]$ 上的图象关于原点对称,故函数 $f(x)$ 在 $[-3\\pi, 3\\pi]$ 上的零点也关于原点对称,其和为0,所以 $f(x)$ 在 $(3\\pi, 4\\pi]$ 上的零点和即为 $f(x)$ 在 $[-3\\pi, 4\\pi]$ 上的零点和,令 $f(x) = 0$,得 $\\sin x + \\tan x = 0, \\sin x = -\\tan x, x \\in (3\\pi, 4\\pi]$,在同一平面直角坐标系中作出 $y = \\sin x$ 和 $y = -\\tan x$ 的图象,如图可知 $y = f(x)$ 在 $(3\\pi, 4\\pi]$ 内的零点只有 $4\\pi$,故零点之和为 $4\\pi$.\n![图形说明](figure:fig2)\n\n第6讲 函数 $y=A\\sin(\\omega x+\\varphi)$ 的图象及应用\n必备知识 自主排查\n【知识梳理】\n[1] $\\frac{2\\pi}{\\lvert \\omega \\rvert}$  [2] $\\frac{2\\pi}{\\omega} - \\frac{\\varphi}{\\omega}$  [3] $\\frac{\\pi-\\varphi}{\\omega}$  [4] $\\frac{4\\pi-\\varphi}{\\omega}$\n[5] $\\frac{3\\pi}{2\\omega} - \\frac{\\varphi}{\\omega}$  [6] $\\frac{2\\pi-\\varphi}{\\omega}$\n【自我诊断】\n1. (1)× (2)√ (3)×\n2.解析:选A.由振幅、频率和初相的定义可知,函数 $y = 2\\sin(2x + \\frac{\\pi}{4})$ 的振幅为2,频率为 $\\frac{1}{\\pi}$,初相为 $\\frac{\\pi}{4}$.\n3.B\n4.解析:令 $4x - \\frac{\\pi}{6} = \\frac{3\\pi}{2}$,得 $x = \\frac{5\\pi}{12}$,所以该点坐标为 $(\\frac{5\\pi}{12}, 0)$.\n答案: $(\\frac{5\\pi}{12}, 0)$\n5.解析:$y = 2\\sin(5x - \\frac{\\pi}{3}) = 2\\sin 5(x - \\frac{\\pi}{15})$,故将函数 $y = 2\\sin 5x$ 的图象向右平移 $\\frac{\\pi}{15}$ 个单位长度即可得到 $y = 2\\sin(5x - \\frac{\\pi}{3})$ 的图象.\n答案: 右  $\\frac{\\pi}{15}$ (答案不唯一)\n核心考点 师生共研\n[考点一]\n[例1][解] $y = \\sqrt{3}\\sin \\frac{x}{2} + \\cos \\frac{x}{2} = 2\\sin(\\frac{x}{2} + \\frac{\\pi}{6})$,令 $M = \\frac{x}{2} + \\frac{\\pi}{6}$,故列表如下,\n\n| $M$ | $0$ | $\\frac{\\pi}{2}$ | $\\pi$ | $\\frac{3\\pi}{2}$ | $2\\pi$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| $x$ | $-\\frac{\\pi}{3}$ | $\\frac{2\\pi}{3}$ | $\\frac{5\\pi}{3}$ | $\\frac{8\\pi}{3}$ | $\\frac{11\\pi}{3}$ |\n| $y=2\\sin M$ | $0$ | $2$ | $0$ | $-2$ | $0$ |\n\n在坐标系中描出相应的五点,用平滑的曲线连接起来,再向两端伸展一下,如图所示.\n![图形说明](figure:fig3)\n观察图象知该函数的最小正周期为 $T = \\frac{11\\pi}{3} - (-\\frac{\\pi}{3}) = 4\\pi$,且函数的单调递增区间为 $[-\\frac{4\\pi}{3} + 4k\\pi, \\frac{2\\pi}{3} + 4k\\pi] (k \\in \\mathbf{Z})$,函数的单调递减区间为 $[\\frac{2\\pi}{3} + 4k\\pi, \\frac{8\\pi}{3} + 4k\\pi] (k \\in \\mathbf{Z})$.\n[训练] 解:$f(x) = \\cos(2x - \\frac{\\pi}{3})$,列表如下:\n\n| $2x-\\frac{\\pi}{3}$ | $-\\frac{\\pi}{3}$ | $0$ | $\\frac{\\pi}{2}$ | $\\pi$ | $\\frac{3\\pi}{2}$ | $\\frac{5\\pi}{3}$ |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| $x$ | $0$ | $\\frac{\\pi}{6}$ | $\\frac{5\\pi}{12}$ | $\\frac{2\\pi}{3}$ | $\\frac{11\\pi}{12}$ | $\\pi$ |\n| $f(x)$ | $\\frac{1}{2}$ | $1$ | $0$ | $-1$ | $0$ | $\\frac{1}{2}$ |\n\n图象如图所示.\n![图形说明](figure:fig4)\n[考点二]\n[例2][解析] 对于A,曲线 $C_1: y = \\cos x$ 向左平移 $\\frac{\\pi}{6}$ 个单位长度,得到曲线 $y = \\cos(x + \\frac{\\pi}{6})$,再把得到的曲线上各点的横坐标缩短到原来的 $\\frac{1}{2}$,纵坐标不变,得到曲线 $y = \\cos(2x + \\frac{\\pi}{6}) = \\cos(2x + \\frac{2\\pi}{3} - \\frac{\\pi}{2}) = \\sin(2x + \\frac{2\\pi}{3})$,故A正确;\n对于B,把曲线 $C_1: y = \\cos x$ 向左平移 $\\frac{\\pi}{12}$ 个单位长度,得到曲线 $y = \\cos(x + \\frac{\\pi}{12})$,再把得到的曲线上各点的横坐标缩短到原来的 $\\frac{1}{2}$,纵坐标不变,得到曲线 $y = \\cos(2x + \\frac{\\pi}{12}) = \\cos(2x + \\frac{2\\pi}{3} - \\frac{7\\pi}{12})$,故B错误;\n对于C,把曲线 $C_1: y = \\cos x$ 上各点的横坐标缩短到原来的 $\\frac{1}{2}$,纵坐标不变,得到曲线 $y = \\cos 2x$,再把得到的曲线向左平移 $\\frac{\\pi}{6}$ 个单位长度,得到曲线 $y = \\cos[2(x + \\frac{\\pi}{6})] = \\cos(2x + \\frac{\\pi}{3}) = \\cos(2x + \\frac{2\\pi}{3} - \\frac{\\pi}{3})$,故C错误;",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        40,
+        520,
+        310,
+        650
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/034-fig1.webp",
+      "kind": "source-detail",
+      "width": 481,
+      "height": 353,
+      "sourceDetail": "book/typeset/answers/figures/034-fig1.webp",
+      "cropPixels": [
+        64,
+        1272,
+        545,
+        1625
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        420,
+        400,
+        650,
+        520
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/034-fig2.webp",
+      "kind": "source-detail",
+      "width": 420,
+      "height": 307,
+      "sourceDetail": "book/typeset/answers/figures/034-fig2.webp",
+      "cropPixels": [
+        714,
+        977,
+        1134,
+        1284
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        800,
+        200,
+        980,
+        330
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/034-fig3.webp",
+      "kind": "source-detail",
+      "width": 331,
+      "height": 336,
+      "sourceDetail": "book/typeset/answers/figures/034-fig3.webp",
+      "cropPixels": [
+        1376,
+        479,
+        1707,
+        815
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        800,
+        560,
+        980,
+        690
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/034-fig4.webp",
+      "kind": "source-detail",
+      "width": 322,
+      "height": 335,
+      "sourceDetail": "book/typeset/answers/figures/034-fig4.webp",
+      "cropPixels": [
+        1385,
+        1370,
+        1707,
+        1705
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/034.webp",
+    "sha256": "fe6bfeb81f292d0aa42627339def7e52b976a56aa77cd8a5a97da108e0e68ae6"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 15355,
+      "completion_tokens_details": {
+        "reasoning_tokens": 12138
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 16706
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

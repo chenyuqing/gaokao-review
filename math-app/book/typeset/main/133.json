@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 133,
+  "kind": "transcription",
+  "markdown": "# 第六章 数列\n\n## 第 1 讲 数列的概念及简单表示法\n\n**课标要求** 1. 了解数列的概念和几种简单的表示方法(列表法、图象法、公式法). 2. 了解数列是自变量为正整数的一类特殊函数.\n\n### 必备知识·自主排查\n\n#### 知识梳理\n\n**1. 数列的概念**\n\n| 概念 | 含义 |\n| :---: | :---: |\n| 数列 | 按照 $\\boxed{1}\\underline{\\qquad\\qquad}$ 排列的一列数 |\n| 数列的项 | 数列中的 $\\boxed{2}\\underline{\\qquad\\qquad}$ |\n| 数列的通项 | 数列 $\\{a_n\\}$ 的第 $n$ 项 $a_n$ |\n| 通项公式 | 数列 $\\{a_n\\}$ 的第 $n$ 项 $a_n$ 与 $\\boxed{3}\\underline{\\qquad\\qquad}$ 之间的关系式 |\n| 前 $n$ 项和 | 数列 $\\{a_n\\}$ 中, $S_n=\\boxed{4}\\underline{\\qquad\\qquad}$ |\n\n**提醒** 数列的项是指数列中某一确定的数,而项数是指数列的项对应的位置序号.\n\n**2. 数列的分类及性质**\n\n- 数列\n  - 按项数分类\n    - 有穷数列: 项数有限;\n    - 无穷数列: 项数无限\n  - 按项与项间的大小关系分类\n    - 递增数列: $a_{n+1}>a_n$;\n    - 递减数列: $a_{n+1}<a_n$;\n    - 常数列: $a_{n+1}=a_n$, 其中 $n\\in\\mathbf{N}^*$;\n    - 摆动数列: $a_n$ 与 $a_{n+1}$ 大小关系不确定\n\n**3. 数列的表示方法**\n\n| 列表法 | 列表表示 $n$ 与 $a_n$ 的对应关系 |\n| :---: | :---: |\n| 图象法 | 把点 $\\boxed{5}\\underline{\\qquad\\qquad}$ 画在平面直角坐标系中 |\n\n| 公式法 | 通项公式 | 把数列的通项用公式表示 |\n| :---: | :---: | :---: |\n| | 递推公式 | 如果一个数列的相邻两项或多项之间的关系可以用一个式子来表示,那么这个式子叫做这个数列的递推公式 |\n\n**常用结论**\n\n1. 若数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$, 通项公式为 $a_n$,\n则 $a_n = \\begin{cases} S_1, n=1, \\\\ S_n-S_{n-1}, n\\geqslant 2, n\\in\\mathbf{N}^*. \\end{cases}$\n2. 若 $a_{n+k}=a_n(k\\in\\mathbf{N}^*)$, 则数列 $\\{a_n\\}$ 为周期数列, $k$ 为 $\\{a_n\\}$ 的一个周期.\n\n#### 自我诊断\n\n1. 判断正误(正确的打“√”,错误的打“×”)\n(1) 数列 $1,2,3$ 与 $3,2,1$ 是两个不同的数列. ( )\n(2) 若数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$, 则对任意 $n\\in\\mathbf{N}^*$, 都有 $a_n=S_n-S_{n-1}$. ( )\n(3) 若数列用图象表示,则从图象上看是一群孤立的点. ( )\n(4) 一个确定的数列, 它的通项公式只有一个. ( )\n2. (选择性必修第二册 $\\mathrm{P}_5$ 例 3 改编) 已知数列 $\\{a_n\\}$ 的通项公式为 $a_n=n^2+2n$, 那么 120 是这个数列的 ( )\nA. 第 9 项\nB. 第 10 项\nC. 第 11 项\nD. 第 12 项",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/133.webp",
+    "sha256": "6cbf93153a47c62f8999844adf0b5fa02096f2714c29156ccb9b430d7d80e408"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 4226,
+      "total_tokens": 5657,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3192
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

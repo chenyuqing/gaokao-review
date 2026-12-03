@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 105,
+  "kind": "transcription",
+  "markdown": "# 第 8 讲　培优课——统计与概率中的综合问题\n\n1.（15 分）（2025·上海卷）2024 年巴黎奥运会，中国获得了男子 $4\\times 100$ 米混合泳接力金牌，以下是历届奥运会男子 $4\\times 100$ 米混合泳接力项目冠军成绩记录（单位：秒），数据按照升序排列．\n\n| | | | | |\n|---|---|---|---|---|\n| 206.78 | 207.46 | 207.95 | 209.34 | 209.35 |\n| 210.68 | 213.73 | 214.84 | 216.93 | 216.93 |\n\n（1）求这组数据的极差与中位数；（4 分）\n\n（2）从这 10 个数据中任选 3 个，求恰有 2 个数据在 211 以上的概率；（5 分）\n\n（3）若比赛成绩 $y$ 关于年份 $x$ 的回归方程为 $\\hat{y}=-0.311x+\\hat{b}$，年份 $x$ 的平均数为 2 006，预测 2028 年冠军队的成绩（精确到 0.01 秒）．（6 分）",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/105.webp",
+    "sha256": "52baae239ab36eb7edbc32ce2b1a13027701fde21284355cb259ae9775c18765"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "reasoning_tokens": 429
+      },
+      "prompt_tokens": 1926,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2663
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

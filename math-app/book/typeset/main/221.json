@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 221,
+  "kind": "transcription",
+  "markdown": "# 第九章\n\n## 统计与成对数据的统计分析\n\n# 第 1 讲 随机抽样、统计图表\n\n**课标要求** 1. 了解简单随机抽样的含义及其解决问题的过程，掌握两种简单随机抽样方法：抽签法和随机数法。\n2. 了解分层随机抽样的特点和适用范围，了解分层随机抽样的必要性，掌握各层样本量比例分配的方法。\n3. 能根据实际问题的特点，选择恰当的统计图表对数据进行可视化描述，体会合理使用统计图表的重要性。\n\n## 必备知识 · 自主排查\n\n### 知识梳理\n\n1. 随机抽样\n\n（1）简单随机抽样\n\n①简单随机抽样：分为放回简单随机抽样和不放回简单随机抽样。\n\n②简单随机样本：通过简单随机抽样获得的样本称为简单随机样本。\n\n③简单随机抽样的两种常用方法：[1] $\\underline{\\qquad\\qquad\\qquad\\qquad}$ 和随机数法是比较常用的两种方法。\n\n（2）分层随机抽样\n\n一般地，按一个或多个变量把总体划分成若干个子总体，每个个体属于且仅属于一个子总体，在每个子总体中独立地进行简单随机抽样，再把所有子总体中抽取的样本合在一起作为总样本，这样的抽样方法称为分层随机抽样，每一个子总体称为[2] $\\underline{\\qquad\\qquad\\qquad\\qquad}$。\n\n2. 总体平均数与样本平均数\n\n| 名称 | 定义 |\n|---|---|\n| 总体均值<br>（总体平均数） | 一般地，总体中有 $N$ 个个体，它们的变量值分别为 $Y_1,Y_2,\\cdots,Y_N$，则称 $\\overline{Y}=\\frac{Y_1+Y_2+\\cdots+Y_N}{N}=\\frac{1}{N}\\sum_{i=1}^{N}Y_i$ 为总体均值，又称总体平均数 |\n| 总体均值<br>（总体平均数） | 如果总体的 $N$ 个变量值中，不同的值共有 $k(k\\leqslant N)$ 个，不妨记为 $Y_1,Y_2,\\cdots,Y_k$，其中 $Y_i$ 出现的频数为 $f_i(i=1,2,\\cdots,k)$，则总体均值还可以写成加权平均数的形式 $\\overline{Y}=\\frac{1}{N}\\sum_{i=1}^{k}f_iY_i$ |\n| 样本均值<br>（样本平均数） | 如果从总体中抽取一个容量为 $n$ 的样本，它们的变量值分别为 $y_1,y_2,\\cdots,y_n$，则称 $\\overline{y}=\\frac{y_1+y_2+\\cdots+y_n}{n}=\\frac{1}{n}\\sum_{i=1}^{n}y_i$ 为样本均值，又称样本平均数 |\n\n3. 统计图表\n\n（1）常见的统计图表有[3] $\\underline{\\qquad\\qquad\\qquad\\qquad}$、[4] $\\underline{\\qquad\\qquad\\qquad\\qquad}$、[5] $\\underline{\\qquad\\qquad\\qquad\\qquad}$、[6] $\\underline{\\qquad\\qquad\\qquad\\qquad}$ 等。\n\n（2）各类统计图的特点\n\n| 类型 | 作用 |\n|---|---|\n| 频率分布直方图 | 主要以面积的形式描述数据落在各个小组的频率的大小，可以估计总体数据的分布趋势 |\n| 扇形图 | 主要用于直观描述各类数据占总数的比例 |\n| 条形图 | 主要用于直观描述不同类别或分组数据的频数和频率，尤其是离散型的数据 |\n| 折线图 | 主要用于描述数据随时间的变化趋势 |\n\n215",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/221.webp",
+    "sha256": "d6f228eb4e9ffaf34429c72b00f71345bdfe469b61fa50ddec263705e170dd1d"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 857,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1953,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2810
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

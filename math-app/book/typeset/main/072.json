@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 72,
+  "kind": "transcription",
+  "markdown": "### 类型三 商型同构\n\n**例 3** 若关于 $x$ 的不等式 $\\frac{x+\\ln a}{\\mathrm{e}^x}-\\frac{a\\ln x}{x}>0$ 对 $\\forall x\\in(0,1)$ 恒成立，则实数 $a$ 的取值范围为 ( )\n\nA. $\\left(-\\infty,\\frac{1}{\\mathrm{e}}\\right]$\nB. $\\left[\\frac{1}{\\mathrm{e}},+\\infty\\right)$\nC. $\\left[\\frac{1}{\\mathrm{e}},1\\right)$\nD. $\\left(0,\\frac{1}{\\mathrm{e}}\\right]$\n\n【技法点拨】 商型 $\\frac{\\mathrm{e}^a}{a}\\leqslant\\frac{b}{\\ln b}$ 的三种同构方式\n\n(1) 同左构造: $\\frac{\\mathrm{e}^a}{a}\\leqslant\\frac{\\mathrm{e}^{\\ln b}}{\\ln b}$，构造函数 $f(x)=\\frac{\\mathrm{e}^x}{x}$.\n(2) 同右构造: $\\frac{\\mathrm{e}^a}{\\ln \\mathrm{e}^a}\\leqslant\\frac{b}{\\ln b}$，构造函数 $f(x)=\\frac{x}{\\ln x}$.\n(3) 取对构造: $a-\\ln a\\leqslant\\ln b-\\ln(\\ln b)$ ($a>0$, $b>1$)，构造函数 $f(x)=x-\\ln x$.\n\n**训练** 已知 $x\\in\\mathbf{N}^*$，$y\\in\\mathbf{N}^*$，$x<y$，则方程 $x^y=y^x$ 的解的组数为 ( )\n\nA. 0\nB. 1\nC. 2\nD. 无穷多个\n\n---\n\n# 第 5 讲 导数与函数的极值\n\n**课标要求** 1. 借助函数图象，了解函数在某点取得极值的必要条件和充分条件. 2. 能利用导数求某些函数的极大值、极小值；会利用极值点(极值)求参数.\n\n## 必备知识 · 自主排查\n\n### 知识梳理\n\n#### 函数的极值\n\n| | $f'(x_0)=0$ | $f'(x_0)=0$ |\n| :--- | :--- | :--- |\n| 条件 | $x_0$ 附近的左侧 $f'(x)\\ \\boxed{1}\\ 0$，右侧 $f'(x)\\ \\boxed{2}\\ 0$ | $x_0$ 附近的左侧 $f'(x)\\ \\boxed{3}\\ 0$，右侧 $f'(x)\\ \\boxed{4}\\ 0$ |\n| 图象 | ![形如山峰](figure:fig1)<br>形如山峰 | ![形如山谷](figure:fig2)<br>形如山谷 |\n| 极值 | $f(x_0)$ 为极 $\\boxed{5}$ 值 | $f(x_0)$ 为极 $\\boxed{6}$ 值 |\n| 极值点 | $x_0$ 为极 $\\boxed{7}$ 值点 | $x_0$ 为极 $\\boxed{8}$ 值点 |\n\n#### 常用结论\n\n1. 在函数的整个定义域内，极值不一定是唯一的，有可能有多个极大值或极小值.\n2. 对于可导函数 $f(x)$，$f'(x_0)=0$ 是函数 $f(x)$ 在 $x=x_0$ 处有极值的必要不充分条件.\n3. 极值点不是点，而是一个实数，极大值与极小值没有必然联系，极小值可能比极大值大.\n\n### 自我诊断\n\n1. 判断正误(正确的打“$\\checkmark$”，错误的打“$\\times$”)\n(1) 函数的极值可能不止一个，也可能没有. ( )\n(2) 导数为 0 的点一定是极值点. ( )\n(3) 同一个函数的极大值不一定比极小值大. ( )\n(4) 极值点出现在区间的内部，端点不能是极值点. ( )\n\n2. (选择性必修第二册 $\\mathrm{P}_{92}\\mathrm{T}_1$ 改编) 如图是 $f(x)$ 的导函数 $y=f'(x)$ 的图象，则 $f(x)$ 的极小值点的个数为 ( )\n\n![导函数图象](figure:fig3)\n\nA. 1\nB. 2\nC. 3\nD. 4\n\n3. (选择性必修第二册 $\\mathrm{P}_{92}\\mathrm{T}_{2(2)}$ 改编) 函数 $f(x)=x^3-12x$ 的极小值为\\underline{\\hspace{2em}}，极大值为\\underline{\\hspace{2em}}.\n\n4. (用结论) 已知函数 $f(x)=\\cos x+a\\ln x$ 在 $x=\\frac{\\pi}{6}$ 处取得极值，则 $a=\\underline{\\hspace{2em}}$.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        162,
+        662,
+        288,
+        721
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/072-fig1.svg",
+      "kind": "source-trace",
+      "width": 240,
+      "height": 159,
+      "sourceDetail": "book/typeset/main/figures/072-fig1.webp",
+      "cropPixels": [
+        268,
+        1619,
+        508,
+        1778
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "fb6c2e6ffbcf1a88cade5aac466cf3be7264ed91d94c16f54145dfa15b191e24"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        326,
+        662,
+        457,
+        721
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/072-fig2.svg",
+      "kind": "source-trace",
+      "width": 247,
+      "height": 159,
+      "sourceDetail": "book/typeset/main/figures/072-fig2.webp",
+      "cropPixels": [
+        561,
+        1620,
+        808,
+        1779
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "ea9dc9fa3a5f14b12e960d1ca08f46d0c012366e60d4e0733601657aa88a57ca"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        647,
+        742,
+        811,
+        812
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/072-fig3.svg",
+      "kind": "source-trace",
+      "width": 306,
+      "height": 182,
+      "sourceDetail": "book/typeset/main/figures/072-fig3.webp",
+      "cropPixels": [
+        1108,
+        1817,
+        1414,
+        1999
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "cdcd9c62d27cfcdffb40b25a3609437416d2cdd78c6bfacddb51a0ef89b4d1dd"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/072.webp",
+    "sha256": "e28fd91f8b3be5d61997b85d6abc350ec116a7ef81211caac25ab3fbe2fd00d3"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 5076,
+      "total_tokens": 6507,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3703
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

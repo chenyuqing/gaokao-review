@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 7,
+  "kind": "transcription",
+  "markdown": "# 第一章 集合、常用逻辑用语与不等式\n\n## 第 1 讲 集 合\n\n**课标要求** 1. 了解集合的含义,元素与集合的属于关系,能用列举法或描述法表示集合. 2. 理解集合之间包含与相等的含义,能识别给定集合的子集,了解全集与空集的含义. 3. 理解并会求并集、交集、补集,能用 Venn 图表示集合的关系与运算.\n\n### 必备知识·自主排查\n\n#### 知识梳理\n\n**1. 集合与元素**\n\n(1)集合元素的特征:确定性、$\\boxed{1}$________、无序性.\n\n(2)元素与集合的关系是属于或不属于,表示符号分别为 $\\in$ 和 $\\notin$.\n\n(3)集合的表示方法: $\\boxed{2}$________、$\\boxed{3}$________、图示法.\n\n(4)常见数集的记法\n\n| 数集 | 非负整数集<br>(或自然数集) | 正整数集 | 整数集 | 有理<br>数集 | 实数集 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 符号 | $\\mathbf{N}$ | $\\mathbf{N}^*$ 或 $\\mathbf{N}_+$ | $\\mathbf{Z}$ | $\\mathbf{Q}$ | $\\mathbf{R}$ |\n\n**2. 集合间的基本关系**\n\n| 表示<br>关系 | 自然语言 | 符号语言 | 图形语言 |\n| :---: | :--- | :---: | :---: |\n| 子集 | 集合 $A$ 中任意一个元素都是集合 $B$ 中的元素 | $\\begin{matrix} \\boxed{4} \\\\ \\text{或} \\\\ B \\supseteq A \\end{matrix}$ | ![子集Venn图1](figure:fig1)<br>或<br>![子集Venn图2](figure:fig2) |\n| 真子集 | 集合 $A \\subseteq B$,但存在元素 $x \\in B$,且 $\\boxed{5}$ | $\\begin{matrix} \\boxed{6} \\\\ \\text{或 } B \\supsetneqq A \\end{matrix}$ | ![真子集Venn图](figure:fig3) |\n| 集合<br>相等 | 集合 $A,B$ 中元素相同 | $A = B$ | ![集合相等Venn图](figure:fig4) |\n\n**提醒** (1)空集是任何集合的子集,是任何非空集合的真子集,应时刻关注对空集的讨论;\n\n(2)任何集合都是自身的子集,即 $A \\subseteq A$.\n\n**3. 集合的基本运算**\n\n| 类别<br>表示 | 并集 | 交集 | 补集 |\n| :---: | :---: | :---: | :---: |\n| 图形<br>语言 | ![并集Venn图](figure:fig5)<br>$A \\cup B$ | ![交集Venn图](figure:fig6)<br>$A \\cap B$ | ![补集Venn图](figure:fig7) |\n| 符号<br>语言 | $A \\cup B =$ <br>$\\boxed{7}$________ | $A \\cap B =$ <br>$\\boxed{8}$________ | $\\complement_U A =$ <br>$\\boxed{9}$________ |\n\n#### 常用结论\n\n1. 子集的传递性\n\n$A \\subseteq B, B \\subseteq C \\Rightarrow A \\subseteq C$.\n\n2. 集合的子集个数\n\n若有限集合 $A$ 中有 $n(n \\in \\mathbf{N}^*)$ 个元素,则 $A$ 的子集有 $2^n$ 个,真子集有 $2^n - 1$ 个,非空真子集有 $2^n - 2$ 个.\n\n3. 等价关系\n\n$A \\subseteq B \\Leftrightarrow A \\cap B = A \\Leftrightarrow A \\cup B = B \\Leftrightarrow \\complement_U A \\supseteq \\complement_U B$.\n\n4. 灵活应用两个性质\n\n$\\complement_U (A \\cap B) = (\\complement_U A) \\cup (\\complement_U B)$; $\\complement_U (A \\cup B) = (\\complement_U A) \\cap (\\complement_U B)$.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        405,
+        748,
+        474,
+        775
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/007-fig1.svg",
+      "kind": "source-trace",
+      "width": 146,
+      "height": 119,
+      "sourceDetail": "book/typeset/main/figures/007-fig1.webp",
+      "cropPixels": [
+        690,
+        1816,
+        836,
+        1935
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "4fa11f4c6569ce85bf2b34176099f579271743b6aa86bca227ff5378010525f0"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        406,
+        792,
+        473,
+        820
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/007-fig2.svg",
+      "kind": "source-trace",
+      "width": 146,
+      "height": 123,
+      "sourceDetail": "book/typeset/main/figures/007-fig2.webp",
+      "cropPixels": [
+        691,
+        1902,
+        837,
+        2025
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "87a82d75ba2487111c420e523543a848083374de2879af6fc2cba9e0f8cfba85"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        405,
+        843,
+        475,
+        870
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/007-fig3.svg",
+      "kind": "source-trace",
+      "width": 152,
+      "height": 107,
+      "sourceDetail": "book/typeset/main/figures/007-fig3.webp",
+      "cropPixels": [
+        688,
+        2050,
+        840,
+        2157
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "501e5b47dd26a837657c5a281fc5ed4da537608346d3ff288a99a06fe5198e6e"
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        406,
+        915,
+        473,
+        943
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/007-fig4.svg",
+      "kind": "source-trace",
+      "width": 154,
+      "height": 112,
+      "sourceDetail": "book/typeset/main/figures/007-fig4.webp",
+      "cropPixels": [
+        688,
+        2209,
+        842,
+        2321
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "0940fc1b4c96713e95755225628c2ec9ba8bc6671396ed16712a8510c03257ff"
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        633,
+        548,
+        692,
+        592
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/007-fig5.svg",
+      "kind": "source-trace",
+      "width": 124,
+      "height": 136,
+      "sourceDetail": "book/typeset/main/figures/007-fig5.webp",
+      "cropPixels": [
+        1092,
+        1323,
+        1216,
+        1459
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "efb908ff1378a7c32e9f79d9848d9b6c4d82d30116042a9eb8fce1cb6603baa3"
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        733,
+        548,
+        792,
+        592
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/007-fig6.svg",
+      "kind": "source-trace",
+      "width": 149,
+      "height": 134,
+      "sourceDetail": "book/typeset/main/figures/007-fig6.webp",
+      "cropPixels": [
+        1263,
+        1325,
+        1412,
+        1459
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "ac5245bfd82c279865fe186a1d5fefd6b33357cb29688977f88d8839928af6a5"
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        833,
+        551,
+        911,
+        589
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/007-fig7.svg",
+      "kind": "source-trace",
+      "width": 162,
+      "height": 119,
+      "sourceDetail": "book/typeset/main/figures/007-fig7.webp",
+      "cropPixels": [
+        1435,
+        1333,
+        1597,
+        1452
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "8763b4f3c140ee107bbd0f816f59a879900ba08c98cfd141247120b25be7ca1a"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/007.webp",
+    "sha256": "f804107c5f600f239d3599ce7df5a7b31d8820c7c519d06781a2ff7e56f11993"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 3100,
+      "total_tokens": 4531,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1804
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

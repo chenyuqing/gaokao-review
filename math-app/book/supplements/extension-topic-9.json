@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-topic-9",
+  "markdown": "## PDF 第10页\n\n### 原题标签：人教A版必修第二册 $P_{53}T_{15}$（拓展9：三角形中线长公式）\n\n**题干** 在 $\\triangle ABC$ 中，$BC=a,CA=b,AB=c$，$m_a,m_b,m_c$ 分别为边 $BC,CA,AB$ 上的中线。求证：\n\n$$\nm_a=\\frac{1}{2}\\sqrt{2(b^2+c^2)-a^2},\\qquad\nm_b=\\frac{1}{2}\\sqrt{2(a^2+c^2)-b^2},\\qquad\nm_c=\\frac{1}{2}\\sqrt{2(a^2+b^2)-c^2}.\n$$\n\n**证明一：余弦定理，利用公共角 $B$** 设 $D$ 为 $BC$ 中点，则 $BD=\\frac{a}{2}$，$AD=m_a$，且 $\\angle ABD=B$。在 $\\triangle ABD$ 中，由余弦定理，\n\n$$\nm_a^2=\\left(\\frac{a}{2}\\right)^2+c^2-2\\cdot\\frac{a}{2}\\cdot c\\cos B\n=\\frac{a^2}{4}+c^2-ac\\cos B.\n$$\n\n又在 $\\triangle ABC$ 中，\n\n$$\n\\cos B=\\frac{a^2+c^2-b^2}{2ac}.\n$$\n\n代入得\n\n$$\nm_a^2=\\frac{a^2}{4}+c^2-\\frac{a^2+c^2-b^2}{2}\n=\\frac{2(b^2+c^2)-a^2}{4}.\n$$\n\n长度取正根，故\n\n$$\nm_a=\\frac{1}{2}\\sqrt{2(b^2+c^2)-a^2}.\n$$\n\n**证明二：余弦定理，利用互补角** 在 $\\triangle ABD$ 与 $\\triangle ACD$ 中，\n\n$$\nc^2=m_a^2+\\left(\\frac{a}{2}\\right)^2-2m_a\\cdot\\frac{a}{2}\\cos\\angle ADB,\n$$\n\n$$\nb^2=m_a^2+\\left(\\frac{a}{2}\\right)^2-2m_a\\cdot\\frac{a}{2}\\cos\\angle ADC.\n$$\n\n因为 $D$ 在 $BC$ 上，所以 $\\angle ADB+\\angle ADC=\\pi$，从而\n\n$$\n\\cos\\angle ADC=-\\cos\\angle ADB.\n$$\n\n两式相加，余弦项抵消，得\n\n$$\nb^2+c^2=2m_a^2+\\frac{a^2}{2},\n$$\n\n所以\n\n$$\nm_a^2=\\frac{2(b^2+c^2)-a^2}{4},\n$$\n\n即\n\n$$\nm_a=\\frac{1}{2}\\sqrt{2(b^2+c^2)-a^2}.\n$$\n\n**证明三：向量法** 因为 $D$ 为 $BC$ 中点，\n\n$$\n\\overrightarrow{AD}=\\frac{1}{2}\\left(\\overrightarrow{AB}+\\overrightarrow{AC}\\right).\n$$\n\n于是\n\n$$\nm_a^2=\\left|\\overrightarrow{AD}\\right|^2\n=\\frac{1}{4}\\left(\\left|\\overrightarrow{AB}\\right|^2+\\left|\\overrightarrow{AC}\\right|^2+2\\overrightarrow{AB}\\cdot\\overrightarrow{AC}\\right).\n$$\n\n又\n\n$$\n\\overrightarrow{AC}-\\overrightarrow{AB}=\\overrightarrow{BC},\n$$\n\n所以\n\n$$\na^2=b^2+c^2-2\\overrightarrow{AB}\\cdot\\overrightarrow{AC},\n$$\n\n即\n\n$$\n2\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=b^2+c^2-a^2.\n$$\n\n代入得\n\n$$\nm_a^2=\\frac{1}{4}\\left(c^2+b^2+b^2+c^2-a^2\\right)\n=\\frac{2(b^2+c^2)-a^2}{4}.\n$$\n\n故\n\n$$\nm_a=\\frac{1}{2}\\sqrt{2(b^2+c^2)-a^2}.\n$$\n\n轮换边与中线，同理得\n\n$$\nm_b=\\frac{1}{2}\\sqrt{2(a^2+c^2)-b^2},\\qquad\nm_c=\\frac{1}{2}\\sqrt{2(a^2+b^2)-c^2}.\n$$\n\n---\n\n### 原题标签：典例（2023·新课标Ⅱ卷节选）\n\n**题干** 记 $\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$。已知 $\\triangle ABC$ 面积为 $\\sqrt3$，$D$ 为 $BC$ 的中点，且 $AD=1$。若 $b^2+c^2=8$，求 $b,c$。\n\n**解** 由面积公式，\n\n$$\n\\frac{1}{2}bc\\sin A=\\sqrt3,\n$$\n\n所以\n\n$$\nbc\\sin A=2\\sqrt3. \\tag{1}\n$$\n\n由中线长公式，\n\n$$\n1^2=AD^2=\\frac{2(b^2+c^2)-a^2}{4}=\\frac{16-a^2}{4},\n$$\n\n故\n\n$$\na^2=12.\n$$\n\n由余弦定理，\n\n$$\na^2=b^2+c^2-2bc\\cos A,\n$$\n\n即\n\n$$\n12=8-2bc\\cos A,\n$$\n\n所以\n\n$$\nbc\\cos A=-2. \\tag{2}\n$$\n\n由 $(1)(2)$ 平方相加，得\n\n$$\n(bc)^2=(bc\\sin A)^2+(bc\\cos A)^2=(2\\sqrt3)^2+(-2)^2=16.\n$$\n\n因为 $bc>0$，所以\n\n$$\nbc=4.\n$$\n\n于是\n\n$$\n\\sin A=\\frac{2\\sqrt3}{4}=\\frac{\\sqrt3}{2},\\qquad\n\\cos A=\\frac{-2}{4}=-\\frac{1}{2}.\n$$\n\n又 $0<A<\\pi$，故 $A=120^\\circ$。再由\n\n$$\n(b-c)^2=b^2+c^2-2bc=8-8=0,\n$$\n\n得 $b=c$。结合 $bc=4$ 且 $b,c>0$，可得\n\n$$\nb=c=2.\n$$\n\n---\n\n## PDF 第11页\n\n### 原题标签：尝试练习1（选择题）\n\n**题干** 记 $\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$，$A=120^\\circ$，$b^2+c^2=8$，$D$ 为 $BC$ 的中点，则 $AD$ 的最小值为（    ）\n\nA. $\\frac{1}{2}$ \\quad B. $\\frac{\\sqrt2}{2}$\n\nC. $1$ \\quad D. $\\sqrt2$\n\n**解** 由余弦定理，\n\n$$\na^2=b^2+c^2-2bc\\cos120^\\circ=8+bc.\n$$\n\n由中线长公式，\n\n$$\nAD^2=\\frac{2(b^2+c^2)-a^2}{4}\n=\\frac{16-(8+bc)}{4}\n=2-\\frac{bc}{4}.\n$$\n\n由 $(b-c)^2\\ge0$ 得\n\n$$\nbc\\le\\frac{b^2+c^2}{2}=4.\n$$\n\n因此\n\n$$\nAD^2\\ge2-\\frac{4}{4}=1,\n$$\n\n即 $AD\\ge1$。当且仅当 $b=c=2$ 时取等号，此时三角形可构成。\n\n故 $AD$ 的最小值为 $1$，选择 **C**。\n\n---\n\n### 原题标签：尝试练习2（解答题）\n\n**题干** 记 $\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$。已知\n\n$$\n\\sin C\\sin(A-B)=\\sin B\\sin(C-A).\n$$\n\n#### (1) 求 $A$ 的范围\n\n将原式展开：\n\n$$\n\\sin C(\\sin A\\cos B-\\cos A\\sin B)\n=\\sin B(\\sin C\\cos A-\\cos C\\sin A).\n$$\n\n整理得\n\n$$\n\\sin A(\\sin C\\cos B+\\sin B\\cos C)=2\\sin B\\sin C\\cos A.\n$$\n\n因为\n\n$$\n\\sin C\\cos B+\\sin B\\cos C=\\sin(B+C)=\\sin A,\n$$\n\n所以\n\n$$\n\\sin^2 A=2\\sin B\\sin C\\cos A. \\tag{3}\n$$\n\n由于 $\\sin^2A>0$，$\\sin B\\sin C>0$，故 $\\cos A>0$，即\n\n$$\n0<A<\\frac{\\pi}{2}.\n$$\n\n固定 $A$ 时，$B+C=\\pi-A$，且\n\n$$\n\\sin B\\sin C=\\frac{\\cos(B-C)-\\cos(B+C)}{2}\n=\\frac{\\cos(B-C)+\\cos A}{2}.\n$$\n\n当 $B,C>0$ 变化时，$\\sin B\\sin C$ 的取值为\n\n$$\n\\left(0,\\cos^2\\frac{A}{2}\\right],\n$$\n\n其中最大值在 $B=C$ 时取得。由 $(3)$，必须且只需\n\n$$\n\\frac{\\sin^2A}{2\\cos A}\\le\\cos^2\\frac{A}{2}=\\frac{1+\\cos A}{2}.\n$$\n\n令 $x=\\cos A$，其中 $0<x<1$，则\n\n$$\n1-x^2\\le x(1+x),\n$$\n\n即\n\n$$\n2x^2+x-1=(2x-1)(x+1)\\ge0.\n$$\n\n因为 $x+1>0$，所以\n\n$$\nx\\ge\\frac12.\n$$\n\n于是\n\n$$\n0<A\\le\\frac{\\pi}{3}.\n$$\n\n当 $A=\\frac{\\pi}{3}$ 时，等边三角形可取；当 $0<A<\\frac{\\pi}{3}$ 时，可连续调节 $B-C$ 使 $(3)$ 成立，故范围准确。\n\n#### (2) 若 $BC$ 边上的中线 $AD=\\sqrt3$，求 $a$\n\n由正弦定理，\n\n$$\n\\sin B=\\frac{b\\sin A}{a},\\qquad\n\\sin C=\\frac{c\\sin A}{a}.\n$$\n\n代入 $(3)$，得\n\n$$\n\\sin^2A=2\\cdot\\frac{b\\sin A}{a}\\cdot\\frac{c\\sin A}{a}\\cos A.\n$$\n\n因为 $\\sin A>0$，约去 $\\sin^2A$，得\n\n$$\na^2=2bc\\cos A. \\tag{4}\n$$\n\n由余弦定理及 $(4)$，\n\n$$\na^2=b^2+c^2-2bc\\cos A=b^2+c^2-a^2,\n$$\n\n所以\n\n$$\nb^2+c^2=2a^2.\n$$\n\n代入中线长公式，\n\n$$\nAD^2=\\frac{2(b^2+c^2)-a^2}{4}\n=\\frac{4a^2-a^2}{4}\n=\\frac{3a^2}{4}.\n$$\n\n又 $AD=\\sqrt3$，故\n\n$$\n3=\\frac{3a^2}{4},\n$$\n\n所以\n\n$$\na^2=4.\n$$\n\n边长为正，因此\n\n$$\na=2.\n$$\n\n等边三角形 $a=b=c=2$ 满足原等式且中线长为 $\\sqrt3$，故该值可取。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "10:人教A版必修第二册P53T15（中线长公式定理）",
+    "10:典例",
+    "11:练习1",
+    "11:练习2(1)",
+    "11:练习2(2)"
+  ],
+  "checks": [
+    "中线公式独立核验：设 $B=(0,0),C=(a,0),A=(x,y)$，则 $D=(a/2,0)$，且 $c^2=x^2+y^2,b^2=(x-a)^2+y^2$，所以 $4AD^2=(2x-a)^2+4y^2=2(b^2+c^2)-a^2$，与给出的中线公式一致；轮换可得 $m_b,m_c$。",
+    "典例独立核验：$bc\\sin A=2\\sqrt3$，中线公式给出 $a^2=12$，余弦定理给出 $bc\\cos A=-2$，平方相加得 $bc=4$，再由 $b^2+c^2=8$ 得 $b=c=2$；代回面积与 $AD=1$ 均成立。",
+    "练习1独立核验：$a^2=8+bc$，故 $AD^2=2-bc/4$；由 $bc\\le4$ 得 $AD\\ge1$，等号 $b=c=2$ 可实现，选项C正确。",
+    "练习2(1)独立核验：原式等价于 $\\sin^2A=2\\sin B\\sin C\\cos A$；固定 $A$ 时 $\\sin B\\sin C\\in(0,\\cos^2(A/2)]$，故需且只需 $\\cos A\\ge1/2$，所以 $A\\in(0,\\pi/3]$，端点可取而 $A=0$ 不可取。",
+    "练习2(2)独立核验：由正弦定理得 $a^2=2bc\\cos A$，与余弦定理联立得 $b^2+c^2=2a^2$，于是 $AD^2=3a^2/4$；$AD=\\sqrt3$ 得 $a=2$，等边三角形可作存在性验证。"
+  ],
+  "source": {
+    "digest": "091d457a287940751bacddd4066ce7fb89348ea34322fb0a5737d57c6844d035",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 10,
+        "sha256": "9096f738a2959f44d9e4246448b830b1945b591919e2e64beb1c62a4e06d7be3"
+      },
+      {
+        "volume": "extension",
+        "page": 11,
+        "sha256": "5e02a899e50a3122f39d0b4d19d836fdff2d00fead3f8ec54cbc208c2d5e8dc9"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 16355,
+        "completion_tokens_details": {
+          "reasoning_tokens": 13665
+        },
+        "prompt_tokens": 10046,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 26401
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 11915,
+        "completion_tokens_details": {
+          "reasoning_tokens": 8457
+        },
+        "prompt_tokens": 12631,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 24546
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "教材出处按PDF第10页图片由候选的 $P_{33}T_{15}$ 改为 $P_{53}T_{15}$，并同步修正对应 questionId。",
+      "未发现其他数学结论、选项字母或边界错误：练习1仍为C，练习2(1)仍为 $0<A\\le\\frac{\\pi}{3}$，练习2(2)仍为 $a=2$；下一讲次拓展10未纳入本节题目。"
+    ],
+    "unresolved": [],
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "原页确认P53，审校已完整保留定理三种证明。P33与P53为同一题来源标签修正，非漏题；解除误报警。"
+      }
+    ]
+  }
+}

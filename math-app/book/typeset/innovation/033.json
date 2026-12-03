@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 33,
+  "kind": "transcription",
+  "markdown": "第5讲 微专题——函数性质的综合应用\n\n题型一 奇偶性与单调性\n[例 1] (1)(2026·日照模拟)已知定义在$\\mathbf R$上的函数$y=f(x)$满足以下条件：\n①$f(-x)-f(x)=0$；②对任意$x_1,x_2\\in[0,+\\infty)$，当$x_1\\neq x_2$时都有$\\frac{f(x_1)-f(x_2)}{x_1-x_2}>0$，则$f(-\\sqrt{5})$，$f(\\pi)$，$f(-3)$的大小关系是（    ）\nA. $f(\\pi)>f(-3)>f(-\\sqrt{5})$\nB. $f(\\pi)>f(-\\sqrt{5})>f(-3)$\nC. $f(\\pi)<f(-3)<f(-\\sqrt{5})$\nD. $f(\\pi)<f(-\\sqrt{5})<f(-3)$\n(2)(2026·泉州月考)已知定义在$[a-1,2a]$上的偶函数$f(x)$，当$x\\in[0,2a]$时，$f(x)$单调递减，则关于$x$的不等式$f(x-1)>f(2x-3a)$的解集是（    ）\nA. $\\left(0,\\frac{2}{3}\\right)$\nB. $\\left[\\frac{1}{6},\\frac{5}{6}\\right]$\nC. $\\left(\\frac{1}{3},\\frac{2}{3}\\right)$\nD. $\\left(\\frac{2}{3},\\frac{5}{6}\\right]$\n\n【素养小结】 综合应用奇偶性与单调性解题的技巧\n(1)比较函数值的大小问题，可以利用奇偶性，把不在同一单调区间上的两个或多个自变量的函数值转化到同一单调区间上，再利用函数的单调性比较大小。\n(2)对于抽象函数不等式的求解，应变形为$f(x_1)>f(x_2)$的形式，再结合单调性，脱去“$f$”变成常规不等式，转化为$x_1<x_2$（或$x_1>x_2$）求解。\n\n[对点训练] 1.已知函数$f(x-1)$为偶函数，且$f(x)$在$[-1,+\\infty)$上单调递增，若$f(a-1)\\le f(1)$，则实数$a$的取值范围是（    ）\nA. $[-1,1]$\nB. $[-2,2]$\nC. $[-3,3]$\nD. $[-4,4]$\n\n2. 已知$f(x)=x\\lvert x\\rvert+3x$，若正实数$a,b$满足$f(a)+f(b-4)=0$，则$\\frac{1}{4a}+\\frac{1}{b}$的最小值是________。\n\n题型二 奇偶性与周期性\n[例 2] （多选）已知定义在$\\mathbf R$上的函数$f(x)$满足\n$f(x-1)=-f\\left(x+\\frac{1}{2}\\right)$，$f(0)=-2$，且$f\\left(x-\\frac{3}{4}\\right)$为奇函数，则（    ）\nA. $f(x)$为奇函数\nB. $f(x)$为偶函数\nC. $f(x)$是一个周期为3的周期函数\nD. $f(2\\,025)=-2$\n\n【素养小结】 综合应用奇偶性与周期性的解题技巧\n周期性与奇偶性结合的问题多考查求函数值、比较大小等，常利用奇偶性和周期性将所求函数值的自变量转化到已知解析式的函数定义域内，或已知单调性的区间内求解。\n\n[对点训练] 1.已知函数$f(x)$的图象关于原点对称，且周期为4，$f(3)=-2$，则$f(2\\,025)=$（    ）\nA. $2$\nB. $0$\nC. $-2$\nD. $-4$\n2.（多选）已知函数$f(x)$的定义域为$\\mathbf R$，若$f(x+1)$与$f(x-1)$都是偶函数，则（    ）\nA. $f(x)$是偶函数\nB. $f(x)$是奇函数\nC. $f(x+3)$是偶函数\nD. $f(x)=f(x+4)$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/033.webp",
+    "sha256": "660118c61b342c6ab447ed74c506fd0a708bd7ef80721801033dcd75b097e1b2"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9966,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11317
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 10,
+  "kind": "transcription",
+  "markdown": "[训练]\n1. 解析：选 A. 二次函数 $f(x)=x^2-2kx$ 图象的对称轴为直线 $x=k$，考虑到其定义域为 $\\mathbb{N}$，故 $k<\\frac12$.\n2. 解析：若 $x\\ge 0,x^2\\ge 0$，因为当 $x\\ge 0$ 时，$f(x)=\\sqrt{x}-2$ 单调递增，所以 $f(x)>f(x^2)\\Leftrightarrow x>x^2$，解得 $0<x<1$；\n若 $x<0,x^2>0$，则 $f(x^2)=\\sqrt{x^2}-2=\\lvert x\\rvert-2=-x-2$，由 $f(x)>f(x^2)$ 可得 $-x^2>-x-2$，即 $x^2-x-2<0$，解得 $-1<x<2$，又因为 $x<0$，所以 $-1<x<0$.\n故使不等式 $f(x)>f(x^2)$ 成立的 $x$ 的取值范围是 $(-1,0)\\cup(0,1)$.\n答案：$(-1,0)\\cup(0,1)$\n\n［考点三］\n［例6］［解析］ 对于 A，$y=x^2-2x+3=(x-1)^2+2$，由 $x\\in[0,3)$，再结合函数的图象（如图1所示），可得函数的值域为 $[2,6)$，A正确；\n![图1：函数 $y=x^2-2x+3$ 的图象](figure:fig1) ![图2：函数 $y=2(t^2+1)-t$ 的图象](figure:fig2)\n对于 B，$y=\\frac{2x+1}{x-3}=\\frac{2(x-3)+7}{x-3}=2+\\frac7{x-3}$. 显然 $\\frac7{x-3}\\ne0$，所以 $y\\ne2$，故函数的值域为 $(-\\infty,2)\\cup(2,+\\infty)$，B错误；\n对于 C，设 $t=\\sqrt{x-1}$，则 $x=t^2+1$，且 $t\\ge0$. 所以 $y=2(t^2+1)-t=2\\left(t-\\frac14\\right)^2+\\frac{15}{8}$，由 $t\\ge0$，再结合函数的图象（如图2所示），可得函数的值域为 $\\left[\\frac{15}{8},+\\infty\\right)$，C正确；\n对于 D，函数的定义域为 $[1,+\\infty)$，因为 $y=\\sqrt{x+1}$ 与 $y=\\sqrt{x-1}$ 在 $[1,+\\infty)$ 上均单调递增，所以 $y=\\sqrt{x+1}+\\sqrt{x-1}$ 在 $[1,+\\infty)$ 上为增函数，所以当 $x=1$ 时，$y_{\\min}=\\sqrt2$，即函数的值域为 $[\\sqrt2,+\\infty)$，D正确.\n【答案】 ACD\n\n［训练］\n1. 解析：选 C. 由 $y=x$ 在 $[1,4]$ 上单调递增，且 $y=\\frac2x$ 在 $[1,4]$ 上单调递减，可得 $f(x)=x-\\frac2x+1$ 在 $[1,4]$ 上单调递增，又 $f(1)=0$，$f(4)=\\frac92$，故值域为 $\\left[0,\\frac92\\right]$.\n2. 解析：选 C. 当 $x\\ge1$ 时，易知 $y=e^{x-1}+\\ln x$ 单调递增，所以当 $x\\ge1$ 时，$y=e^{x-1}+\\ln x\\ge e^0+\\ln1=1$，即 $y=e^{x-1}+\\ln x$ 在 $[1,+\\infty)$ 上的值域为 $[1,+\\infty)$，所以当 $x<1$ 时，$y=(2a-1)x^2+5a$ 的值域包含 $(-\\infty,1)$，则 $y=(2a-1)x^2+5a$ 的图象开口向下，又对称轴为直线 $x=0$，所以 $2a-1<0$，$5a\\ge1$，解得 $\\frac15\\le a<\\frac12$，所以实数 $a$ 的取值范围为 $\\left[\\frac15,\\frac12\\right)$.\n\n第3讲  函数的奇偶性与周期性\n必备知识  自主排查\n【知识梳理】\n① $-x$  ② $f(x)$  ③ $-f(x)$  ④ $y$轴\n⑤原点  ⑥ $f(x+T)=f(x)$  ⑦最小\n【自我诊断】\n1. (1)×  (2)×  (3)√\n2. 解析：选 BC. 对于 $f(x)=x^4$，$f(x)$ 的定义域为 $\\mathbb{R}$，由 $f(-x)=(-x)^4=x^4=f(x)$，可知 $f(x)=x^4$ 是偶函数，同理可知 $f(x)=x^5$，$f(x)=x+\\frac1x$ 是奇函数，$f(x)=\\frac1{x^2}$ 是偶函数.\n3. 解析：选 B. 若函数 $f(x)=ax^2+bx+1$ 是定义在 $[-1-a,2a]$ 上的偶函数，则 $-1-a+2a=0$，且 $a(-x)^2+b(-x)+1=ax^2+bx+1$，解得 $a=1,b=0$，所以 $a+b=1$.\n4. 解析：$f(1)=1\\times2=2$，又 $f(x)$ 为奇函数，所以 $f(-1)=-f(1)=-2$.\n答案：$-2$\n5. 解析：由 $f(x+2)=-f(x)$，可得 $f(x+4)=-f(x+2)=f(x)$，所以 $f(x)$ 是周期为 $4$ 的周期函数，$f(23)=f(23-4\\times6)=f(-1)$. 因为 $f(-1+2)=-f(-1)$，且当 $x\\in[0,1]$ 时，$f(x)=\\frac{x}{4-2x}$，所以 $f(-1)=-f(1)=-\\frac1{4-2\\times1}=-\\frac12$，即 $f(23)=-\\frac12$.\n答案：$-\\frac12$\n\n核心考点  师生共研\n【考点一】\n［例1］［解析］ (1) 函数 $f(x)$ 的定义域为 $(-1,1)$，关于原点对称，且 $f(x)=0$，又 $f(-x)=-f(x)$，$f(-x)=f(x)$，所以 $f(x)$ 既是奇函数又是偶函数.\n(2) 由 $4-x^2\\ge0$，$\\lvert x+3\\rvert-3\\ne0$，得 $-2\\le x\\le2$ 且 $x\\ne0$，所以 $f(x)$ 的定义域为 $[-2,0)\\cup(0,2]$，关于原点对称，所以 $f(x)=\\frac{\\sqrt{4-x^2}}{\\bigl\\lvert\\lvert x+3\\rvert-3\\bigr\\rvert}=\\frac{\\sqrt{4-x^2}}{\\lvert x+3-3\\rvert}=\\frac{\\sqrt{4-x^2}}{\\lvert x\\rvert}$. 又 $f(-x)=\\frac{\\sqrt{4-(-x)^2}}{\\lvert-x\\rvert}=\\frac{\\sqrt{4-x^2}}{\\lvert x\\rvert}=f(x)$，所以 $f(x)$ 是偶函数.\n(3) 由 $\\frac{1+x}{1-x}>0$，解得 $x\\in(-1,1)$，则函数 $f(x)$ 的定义域为 $(-1,1)$，关于原点对称，又 $f(-x)=\\lg\\frac{1-x}{1+x}$，所以 $f(-x)+f(x)=\\lg\\frac{1-x}{1+x}+\\lg\\frac{1+x}{1-x}=\\lg1=0$，即 $f(-x)=-f(x)$，所以函数 $f(x)$ 为奇函数.\n(4) 方法一（定义法）：$f(x)$ 的定义域关于原点对称，当 $x>0$ 时，$-x<0$，$f(x)=-x^2+2x+1$，则 $f(-x)=(-x)^2+2(-x)-1=x^2-2x-1=-f(x)$；当 $x<0$ 时，$-x>0$，$f(x)=x^2+2x-1$，则 $f(-x)=-(-x)^2+2(-x)+1=-x^2-2x+1=-f(x)$. 所以 $f(x)$ 为奇函数.\n方法二（图象法）：作出函数 $f(x)$ 的图象，由奇函数的图象关于原点对称的特性知函数 $f(x)$ 为奇函数.\n\n![右栏顶部函数图象，含坐标轴及虚线标注](figure:fig3)\n［训练］\n1. 解析：选 B. 通解：对于 A，$f(-x)=\\frac{e^{-x}-(-x)^2}{(-x)^2+1}=\\frac{e^{-x}-x^2}{x^2+1}\\ne f(x)$，故 $f(x)$ 不是偶函数；对于 B，$f(-x)=\\frac{\\cos(-x)+(-x)^2}{(-x)^2+1}=\\frac{\\cos x+x^2}{x^2+1}=f(x)$，故 $f(x)$ 是偶函数；对于 C，$f(x)$ 的定义域为 $\\lvert x\\mid x\\ne-1\\rvert$【待核对】，不关于原点对称，故 $f(x)$ 不是偶函数；对于 D，$f(-x)=\\frac{\\sin(-x)+4(-x)}{e^{-x}}=\\frac{-\\sin x-4x}{e^{-x}}=-\\frac{\\sin x+4x}{e^{-x}}=-f(x)$，故 $f(x)$ 是奇函数.\n优解一（特殊值法）：对于 A，$f(1)=\\frac{e^1-1}{1+1}=\\frac{e-1}{2}$，$f(-1)=\\frac{e^{-1}-1}{1+1}=\\frac{e^{-1}-1}{2}$，$f(1)\\ne f(-1)$，故 $f(x)$ 不是偶函数；对于 B，$f(-x)=\\frac{\\cos(-x)+(-x)^2}{(-x)^2+1}=\\frac{\\cos x+x^2}{x^2+1}=f(x)$，故 $f(x)$ 是偶函数；对于 C，$f(x)$ 的定义域为 $\\lvert x\\mid x\\ne-1\\rvert$【待核对】，不关于原点对称，故 $f(x)$ 不是偶函数；对于 D，$f(\\pi)=\\frac{4\\pi}{e^\\pi}$，$f(-\\pi)=\\frac{\\sin(-\\pi)-4\\pi}{e^{-\\pi}}=\\frac{-4\\pi}{e^{-\\pi}}$，$f(\\pi)\\ne f(-\\pi)$，故 $f(x)$ 不是偶函数.\n优解二（性质法）：易知 $y=x^2+1$ 与 $y=e^{x^2}$ 均为偶函数，且恒为正。对于 A，由于 $y=e^x-x^2$ 是非奇非偶函数，所以 $f(x)$ 也是非奇非偶函数；对于 B，$y=\\cos x+x^2$ 是偶函数，所以 $f(x)$ 是偶函数；对于 C，易知 $f(x)$ 的定义域不关于原点对称，所以 $f(x)$ 是非奇非偶函数；对于 D，$y=\\sin x+4x$ 是奇函数，所以 $f(x)$ 是奇函数.\n2. 解析：选 D. 因为 $f(x)$ 为 $\\mathbb{R}$ 上的奇函数，$g(x)$ 为 $\\mathbb{R}$ 上的偶函数，所以 $f(-x)=-f(x)$，$g(-x)=g(x)$. 对于 A，$x\\in\\mathbb{R}$，设 $F(x)=f(x)+g(x)$，则 $F(-x)=f(-x)+g(-x)=-f(x)+g(x)\\ne-f(x)-g(x)=-F(x)$，故 A 错误；对于 B，$x\\in\\mathbb{R}$，设 $N(x)=f(x)-g(x)$，则 $N(-x)=f(-x)-g(-x)=-f(x)-g(x)\\ne f(x)-g(x)=N(x)$，故 B 错误；对于 C，$x\\in\\mathbb{R}$，$g(x)\\ne0$，设 $M(x)=\\frac{f(x)}{g(x)}$，$M(-x)=\\frac{f(-x)}{g(-x)}=-\\frac{f(x)}{g(x)}=-M(x)\\ne M(x)$，故 C 错误；对于 D，$x\\in\\mathbb{R}$，设 $H(x)=\\lvert f(x)g(x)\\rvert$，$H(-x)=\\lvert f(-x)g(-x)\\rvert=\\lvert-f(x)g(x)\\rvert=\\lvert f(x)g(x)\\rvert=H(x)$，所以 $H(x)$ 为偶函数，故 D 正确.\n\n【考点二】\n［例2］［解析］ 当 $x>0$ 时，$-x<0$，$f(x)=g(x)+1=-f(-x)=-\\left[(-x)^2-3^{-x}\\right]=-x^2+3^{-x}$，则 $g(x)=-x^2+3^{-x}-1$.\n【答案】 $-x^2+3^{-x}-1$\n\n［例3］［解析］ 因为 $2^x+1>0$，可知函数 $f(x)$ 的定义域为 $\\mathbb{R}$，且函数 $f(x)$ 是奇函数，则 $f(0)=a-1=0$，",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        78,
+        313,
+        207,
+        443
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/010-fig1.webp",
+      "kind": "source-detail",
+      "width": 235,
+      "height": 340,
+      "sourceDetail": "book/typeset/answers/figures/010-fig1.webp",
+      "cropPixels": [
+        130,
+        763,
+        365,
+        1103
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        223,
+        337,
+        344,
+        443
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/010-fig2.webp",
+      "kind": "source-detail",
+      "width": 226,
+      "height": 281,
+      "sourceDetail": "book/typeset/answers/figures/010-fig2.webp",
+      "cropPixels": [
+        382,
+        823,
+        608,
+        1104
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        751,
+        28,
+        928,
+        118
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/010-fig3.webp",
+      "kind": "source-detail",
+      "width": 318,
+      "height": 231,
+      "sourceDetail": "book/typeset/answers/figures/010-fig3.webp",
+      "cropPixels": [
+        1299,
+        64,
+        1617,
+        295
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [
+    "右栏训练第1题中集合符号处的原文字迹模糊，正文已标注【待核对】。"
+  ],
+  "source": {
+    "asset": "book/answers/pages/010.webp",
+    "sha256": "4dfdd4636bfe1406510311218e589ff828fd0ee685338aab993245a6eaab30a1"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 18124,
+      "completion_tokens_details": {
+        "reasoning_tokens": 14699
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4352
+      },
+      "total_tokens": 22592
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

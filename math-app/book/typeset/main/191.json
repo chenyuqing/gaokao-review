@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 191,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】 利用距离公式应注意的点\n(1)点 $P(x_0,y_0)$ 到直线 $x=a$ 的距离 $d=\\lvert x_0-a\\rvert$，到直线 $y=b$ 的距离 $d=\\lvert y_0-b\\rvert$.\n(2)使用两条平行线间的距离公式前要把两条直线方程化为一般式且 $x,y$ 的系数对应相等.\n\n训练 1.已知直线 $l_1:3x+y-3=0$ 和直线 $l_2:6x+my+1=0$ 互相平行，则它们之间的距离是（    ）\nA.$4$ \\quad B.$\\dfrac{\\sqrt{10}}{20}$\nC.$\\dfrac{\\sqrt{10}}{4}$ \\quad D.$\\dfrac{7\\sqrt{10}}{20}$\n\n2.若 $A(7,8),B(10,4),C(2,-4)$，则 $\\triangle ABC$ 的面积为（    ）\nA.$28$ \\quad B.$14$ \\quad C.$56$ \\quad D.$20$\n\n温馨提示 巩固提升 $\\to$ 请做：第八章 第2讲\n\n## 一题一课　对称问题\n\n直线的对称问题是我们学习平面解析几何过程中不可忽视的问题，我们可以把它主要归纳为：点关于点对称，点关于线对称，线关于点对称，线关于线对称问题.\n\n【母题】 人教A版选择性必修第一册 $P_{102}T_{13}$\n与直线 $3x-4y+5=0$ 关于 $x$ 轴对称的直线的方程为（    ）\nA.$3x+4y-5=0$ \\quad B.$3x+4y+5=0$\nC.$3x-4y+5=0$ \\quad D.$3x-4y-5=0$\n\n感悟 轴对称问题，一般是转化为求对称点的问题，在求对称点时，关键要抓住两点：一是两对称点的连线与对称轴垂直；二是两对称点的中心在对称轴上，即抓住“垂直平分”，由“垂直”列出一个方程，由“平分”列出一个方程，联立求解.解决点关于直线对称问题的基本方法如下：\n若点 $P(a,b)$ 与点 $Q(m,n)$ 关于直线 $Ax+By+C=0$ $(A\\ne0,B\\ne0)$ 对称，则直线 $Ax+By+C=0$ 垂直平分线段 $PQ$，即有\n$$\n\\begin{cases}\n\\dfrac{n-b}{m-a}\\cdot\\left(-\\dfrac{A}{B}\\right)=-1,\\\\[6pt]\nA\\cdot\\dfrac{a+m}{2}+B\\cdot\\dfrac{b+n}{2}+C=0.\n\\end{cases}\n$$\n那么直线的对称问题还有哪些以及有哪些应用呢？我们一起来探究一下吧！\n\n### 探究一 直线关于点对称\n例1 直线 $l:x+y+2=0$ 关于点 $P(2,3)$ 对称的直线 $l'$ 的方程为______.\n\n【技法点拨】 直线关于点对称的解题方法\n(1)在已知直线上任取两点，利用点关于点对称，求出两对称点的坐标，求出直线方程.\n(2)在所求直线上任取一点，求其对称点的坐标，利用其对称点在已知直线上求出直线方程.\n(3)利用关于一点对称的两条直线平行，且点到两条平行直线的距离相等，求出直线方程.\n\n### 探究二 直线关于直线对称\n例2 直线 $l:x+y+2=0$ 关于直线 $l_0:3x-y-6=0$ 对称的直线 $l'$ 的方程为______.\n\n【技法点拨】 直线关于直线对称的解题方法\n(1)若直线与对称轴平行，则可在直线上任取一点，求出该点关于对称轴对称的点的坐标，求出直线方程.\n(2)若已知直线与对称轴相交，则先求出交点的坐标，然后取已知直线上除交点外一点，求该点关于对称轴对称的点的坐标，已知两点求出直线方程.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/191.webp",
+    "sha256": "b807a4617f299869c9a8982cc6593b922f6ffe619ab6acad4b339f7e1b3ca281"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 12782,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 14133
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

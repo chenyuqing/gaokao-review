@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 90,
+  "kind": "transcription",
+  "markdown": "**对点训练** 在平面直角坐标系 $xOy$ 中，以 $x$ 轴的非负半轴为始边，角 $\\alpha$ 的终边经过点 $P(3,-4)$，且 $\\alpha\\in\\left(-\\frac{\\pi}{2},0\\right)$。将角 $\\alpha$ 的终边沿逆时针方向旋转 $\\frac{\\pi}{3}$，得到角 $\\theta$ 的终边。\n\n(1)求 $\\cos\\alpha$ 及 $\\cos\\theta$ 的值；\n\n(2)若 $\\sin(\\alpha+\\beta)=-\\frac{\\sqrt{2}}{10}$，$\\beta\\in\\left(0,\\frac{\\pi}{2}\\right)$，求 $\\beta$ 的值。\n\n### 拓视野 积化和差与和差化积\n\n对于公式 $S_{(\\alpha+\\beta)}$ 和 $C_{(\\alpha+\\beta)}$ 相加或相减进行恒等变换推导出积化和差公式，再通过角的换元法得到和差化积公式。\n\n1. 积化和差公式\n\n$$\\cos\\alpha\\cos\\beta=\\frac{1}{2}[\\cos(\\alpha+\\beta)+\\cos(\\alpha-\\beta)];$$\n\n$$\\sin\\alpha\\sin\\beta=-\\frac{1}{2}[\\cos(\\alpha+\\beta)-\\cos(\\alpha-\\beta)];$$\n\n$$\\sin\\alpha\\cos\\beta=\\frac{1}{2}[\\sin(\\alpha+\\beta)+\\sin(\\alpha-\\beta)];$$\n\n$$\\cos\\alpha\\sin\\beta=\\frac{1}{2}[\\sin(\\alpha+\\beta)-\\sin(\\alpha-\\beta)].$$\n\n2. 和差化积公式\n\n设 $\\alpha+\\beta=x$，$\\alpha-\\beta=y$，则 $\\alpha=\\frac{x+y}{2}$，$\\beta=\\frac{x-y}{2}$。这样，上面的四个式子可以写成，\n\n$$\\sin x+\\sin y=2\\sin\\frac{x+y}{2}\\cos\\frac{x-y}{2};$$\n\n$$\\sin x-\\sin y=2\\cos\\frac{x+y}{2}\\sin\\frac{x-y}{2};$$\n\n$$\\cos x+\\cos y=2\\cos\\frac{x+y}{2}\\cos\\frac{x-y}{2};$$\n\n$$\\cos x-\\cos y=-2\\sin\\frac{x+y}{2}\\sin\\frac{x-y}{2}.$$\n\n**典例** (1)$\\frac{\\sin 40^\\circ-\\sin 20^\\circ}{\\cos 40^\\circ-\\cos 20^\\circ}=$ （    ）\n\nA. $-\\sqrt{3}$ \\qquad B. $-\\frac{\\sqrt{3}}{2}$\n\nC. $\\frac{\\sqrt{3}}{2}$ \\qquad D. $\\sqrt{3}$\n\n(2)若 $\\cos\\left(\\alpha+\\frac{\\pi}{4}\\right)\\cos\\left(\\alpha-\\frac{3\\pi}{4}\\right)=-\\frac{1}{3}$，则 $\\sin 2\\alpha=$ ________。\n\n【素养小结】 (1)积化和差公式的目的是把三角函数式“积”的形式转化为“和差”的形式，常常把非特殊角的三角函数相约或相消，从而转化为特殊角的三角函数式。\n\n(2)只有系数绝对值相同的同名函数的和与差，才能直接运用和差化积公式转化成积的形式，如果是一个正弦与一个余弦的和或差，则要先用诱导公式化成同名函数后再运用公式。\n\n**尝试训练** 1. $\\cos 146^\\circ+\\cos 94^\\circ+2\\cos 47^\\circ\\cos 73^\\circ=$ （    ）\n\nA. $-\\frac{1}{2}$ \\qquad B. $\\frac{\\sqrt{3}}{2}$\n\nC. $\\frac{1}{2}$ \\qquad D. $\\frac{\\sqrt{3}}{4}$\n\n2. 已知 $\\sin\\alpha+\\sin\\beta=\\frac{1}{4}$，$\\cos\\alpha+\\cos\\beta=\\frac{1}{3}$，那么 $\\tan(\\alpha+\\beta)$ 的值为 ________。\n\n**温馨提示** 巩固提升 → 请做：第四章 第4讲、周测七",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/090.webp",
+    "sha256": "cd83ca2d0e2bbaf1cc8035703c8f59d976b88fd0011b48a4597a820082d9c219"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 11457,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 12808
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

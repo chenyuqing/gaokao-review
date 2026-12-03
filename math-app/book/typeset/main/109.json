@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 109,
+  "kind": "transcription",
+  "markdown": "**训练** 1. 在 $\\triangle ABC$ 中，内角 $A,B,C$ 的对边分别是 $a,b,c$，且 $a=6,B=\\frac{\\pi}{3}$。若这个三角形有两组解，则 $b$ 的取值范围为（ ）\nA. $(6,9)$\nB. $(3,6)$\nC. $(3,3\\sqrt{3})$\nD. $(3\\sqrt{3},6)$\n\n2.（2025·湖北部分校联考）在 $\\triangle ABC$ 中，内角 $A,B,C$ 所对的边分别为 $a,b,c$。已知 $b\\sin A=a\\cos\\left(B+\\frac{\\pi}{6}\\right)$。\n（1）求角 $B$ 的大小；\n（2）设 $a=2,c=3\\sqrt{3}$，求 $b$ 的值。\n\n**考点二 判断三角形的形状**\n\n**例2** （多选）在 $\\triangle ABC$ 中，内角 $A,B,C$ 的对边分别为 $a,b,c$，由以下各条件分别能得出 $\\triangle ABC$ 为等边三角形的有（ ）\nA. 已知 $a+b=2c$ 且 $A+B=2C$\nB. 已知 $\\frac{\\cos A}{a}=\\frac{\\cos B}{b}=\\frac{\\cos C}{c}$\nC. 已知 $a+b=2c$ 且 $a^2+b^2=2c^2$\nD. 已知 $\\frac{a}{b}=\\frac{\\cos B}{\\cos A}$ 且 $A=\\frac{\\pi}{3}$\n\n**【感悟进阶】** 判断三角形形状的两种常用途径\n\n判断途径：\n- 角化边：通过正弦定理和余弦定理，化角为边，通过代数恒等变换，求出边与边之间的关系进行判断\n- 边化角：通过正弦定理和余弦定理，化边为角，利用三角恒等变换得出三角形内角之间的关系进行判断\n\n注意 “角化边”后要注意用因式分解、配方等方法得出边的相应关系；“边化角”后要注意用三角恒等变换公式、三角形内角和定理及诱导公式推出角的关系。\n\n**训练** 在 $\\triangle ABC$ 中，$\\frac{c-a}{2c}=\\sin^2\\frac{B}{2}$（$a,b,c$ 分别为内角 $A,B,C$ 的对边），则 $\\triangle ABC$ 的形状为（ ）\nA. 直角三角形\nB. 等边三角形\nC. 钝角三角形\nD. 等腰直角三角形\n\n**考点三 与三角形面积、周长有关的问题**\n\n**例3** 记 $\\triangle ABC$ 的内角 $A,B,C$ 所对的边分别是 $a,b,c$，已知 $\\frac{c^2}{b^2+c^2-a^2}=\\frac{\\sin C}{\\sin B}$。\n（1）求 $A$；\n（2）若 $b=2c$，$\\triangle ABC$ 的面积为 $2\\sqrt{3}$，求 $\\triangle ABC$ 的周长。",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/109.webp",
+    "sha256": "d76d946359432ff46af18048258b7695630a0ecd5912e7d0d3aa03ba93c85c43"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 8218,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7412
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 9569
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      "对照原页流程图，保留并核对打印体文字，移除重复的扫描流程图：fig1"
+    ]
+  },
+  "formatCorrections": [
+    "对照原页流程图，保留并核对打印体文字，移除重复的扫描流程图：fig1"
+  ]
+}

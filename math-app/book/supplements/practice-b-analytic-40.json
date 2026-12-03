@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "practice-b-analytic-40",
+  "markdown": "# 双曲线（第83—84页）完整修订解答\n\n## PDF 第83页\n\n### 83:1\n曲线 $C:\\frac{x^2}{k+1}+\\frac{y^2}{5-k}=1$ 表示焦点在 $y$ 轴上的双曲线，需要 $y^2$ 项系数为正、$x^2$ 项系数为负，即\n$$5-k>0,\\qquad k+1<0.$$\n故 $k<5$ 且 $k<-1$，所以 $k<-1$。\n\n结论：选 C。\n\n### 83:2\n焦距为 $2c$，实轴长为 $2a$。由题意 $2c=2(2a)$，所以 $c=2a$。于是\n$$b^2=c^2-a^2=3a^2,\\qquad \\frac ba=\\sqrt3.$$\n双曲线 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$ 的渐近线为 $y=\\pm\\frac ba x$，故渐近线方程为\n$$y=\\pm\\sqrt3 x.$$\n结论：选 B。\n\n### 83:3\n圆 $A$ 的圆心为 $A(-3,0)$，半径 $2$。设 $P=A+v$，$|v|=2$，且 $Q=A+tv$。由 $Q$ 在 $PB$ 的垂直平分线上，得 $|QP|=|QB|$，即\n$$4(t-1)^2=36+4t^2-24t\\cos\\theta,$$\n化简得 $t(3\\cos\\theta-1)=4$。令 $Q=(x,y)$，$X=x+3$，$Y=y$，则\n$$X=2t\\cos\\theta,\\quad Y=2t\\sin\\theta,$$\n且 $t=\\frac32X-4$。代入 $X^2+Y^2=4t^2$，得\n$$(X-3)^2-\\frac{Y^2}{8}=1,$$\n即\n$$x^2-\\frac{y^2}{8}=1.$$\n左右两支均可取到，例如 $P=(-5,0)$ 得 $Q=(-1,0)$，$P=(-1,0)$ 得 $Q=(1,0)$。\n\n结论：选 B。\n\n### 83:4\n双曲线 $\\frac{x^2}{4}-\\frac{y^2}{2}=1$ 中，$a^2=4$，$b^2=2$，$c^2=6$，右焦点 $F(\\sqrt6,0)$。渐近线为 $y=\\pm\\frac{\\sqrt2}{2}x$。由 $|PO|=|PF|$ 知 $P$ 在 $OF$ 的垂直平分线 $x=\\frac{\\sqrt6}{2}$ 上，代入渐近线得\n$$|y|=\\frac{\\sqrt2}{2}\\cdot\\frac{\\sqrt6}{2}=\\frac{\\sqrt3}{2}.$$\n于是\n$$S_{\\triangle PFO}=\\frac12\\cdot |OF|\\cdot |y|=\\frac12\\cdot\\sqrt6\\cdot\\frac{\\sqrt3}{2}=\\frac{3\\sqrt2}{4}.$$\n结论：选 A。\n\n### 83:5\n设双曲线为 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$，令 $r=\\frac ba$。两渐近线夹角为 $60^\\circ$，故 $r=\\tan30^\\circ=\\frac1{\\sqrt3}$ 或 $r=\\tan60^\\circ=\\sqrt3$。又点 $(1,1)$ 在双曲线上，所以\n$$\\frac1{a^2}-\\frac1{b^2}=1>0,$$\n从而 $b>a$，即 $r>1$，只能取 $r=\\sqrt3$。因此\n$$e=\\sqrt{1+r^2}=2.$$\n结论：选 C。\n\n### 83:6\n双曲线 $C:\\frac{x^2}{4}-\\frac{y^2}{b^2}=1$ 的渐近线为 $y=\\pm\\frac b2x$。直线 $l:x+by=0$ 即 $y=-\\frac1b x$ 是一条渐近线，所以\n$$\\frac b2=\\frac1b\\Rightarrow b^2=2,\\quad b=\\sqrt2.$$\n于是 $a=2$，$c=\\sqrt{4+2}=\\sqrt6$。\n\nA：虚轴长为 $2b=2\\sqrt2$，正确。\n\nB：离心率 $e=\\frac ca=\\frac{\\sqrt6}{2}$，不是 $\\sqrt6$，错误。\n\nC：$P$ 在渐近线 $x+\\sqrt2y=0$ 上，$|PF|$ 的最小值为焦点 $F(\\sqrt6,0)$ 到该直线的距离：\n$$d=\\frac{\\sqrt6}{\\sqrt{1+2}}=\\sqrt2\\ne2,$$\n错误。\n\nD：设 $P=(-\\sqrt2y,y)$，则\n$$k_{PF}=\\frac{-y}{\\sqrt6+\\sqrt2y}.$$\n若 $k_{PF}=-\\frac{\\sqrt2}{2}$，则\n$$\\frac{y}{\\sqrt6+\\sqrt2y}=\\frac{\\sqrt2}{2}\\Rightarrow 2y=2\\sqrt3+2y,$$\n矛盾；分母为 $0$ 时斜率不存在，也不等于 $-\\frac{\\sqrt2}{2}$。故 D 正确。\n\n结论：选 AD。\n\n### 83:7\n直线 $l:\\sqrt3x-y-2\\sqrt3=0$ 过焦点，令 $y=0$，得 $x=2$，故 $c=2$。直线斜率为 $\\sqrt3$，与一条渐近线 $y=\\frac ba x$ 平行，所以\n$$\\frac ba=\\sqrt3.$$\n又 $c^2=a^2+b^2=a^2+3a^2=4a^2=4$，得 $a=1$，实轴长为 $2a=2$。\n\n结论：填 $2$。\n\n### 83:8\n设 $F_1(-c,0)$，$F_2(c,0)$。过 $F_2$ 且倾斜角为 $60^\\circ$ 的直线与双曲线在第一象限交于 $P$，则 $\\angle F_1F_2P=120^\\circ$。等腰三角形中含 $120^\\circ$ 角时，只能有\n$$PF_2=F_1F_2=2c.$$\n由余弦定理，\n$$PF_1^2=(2c)^2+(2c)^2-2(2c)(2c)\\cos120^\\circ=12c^2,$$\n故 $PF_1=2\\sqrt3c$。$P$ 在右支上，所以\n$$PF_1-PF_2=2a,$$\n即\n$$2\\sqrt3c-2c=2a\\Rightarrow a=(\\sqrt3-1)c.$$\n因此\n$$e=\\frac ca=\\frac1{\\sqrt3-1}=\\frac{\\sqrt3+1}{2}.$$\n结论：填 $\\frac{\\sqrt3+1}{2}$。\n\n### 83:9\n设双曲线为 $mx^2+ny^2=1$，其中 $mn<0$。代入 $A(-2,\\sqrt6)$，$B(\\sqrt2,-\\sqrt2)$，得\n$$4m+6n=1,\\qquad 2m+2n=1.$$\n解得 $m=1$，$n=-\\frac12$，故双曲线为\n$$x^2-\\frac{y^2}{2}=1.$$\n\n(1) $\\boxed{x^2-\\frac{y^2}{2}=1}$。\n\n(2) $a=1$，$b=\\sqrt2$，$c=\\sqrt3$。实轴长为 $2a=2$；离心率为 $e=\\frac ca=\\sqrt3$；渐近线为 $y=\\pm\\sqrt2x$，焦点 $(\\sqrt3,0)$ 到渐近线 $\\sqrt2x-y=0$ 的距离为\n$$d=\\frac{|\\sqrt2\\cdot\\sqrt3|}{\\sqrt{2+1}}=\\sqrt2.$$\n结论：实轴长为 $2$，离心率为 $\\sqrt3$，焦点到渐近线的距离为 $\\sqrt2$。\n\n## PDF 第84页\n\n### 84:10\n渐近线为 $y=\\pm\\frac ba x$。直线 $y=b$ 与两渐近线交于 $(-a,b)$，$(a,b)$，与原点围成三角形，其面积为\n$$S=\\frac12\\cdot2a\\cdot b=ab=4.$$\n焦距为 $2c=2\\sqrt{a^2+b^2}$。由\n$$a^2+b^2\\ge2ab=8,$$\n得\n$$2c\\ge2\\sqrt8=4\\sqrt2,$$\n当且仅当 $a=b=2$ 时取等号。\n\n结论：选 D。\n\n### 84:11\n设 $\\theta=\\angle F_1F_2P$。因 $P$ 在左支，$Q$ 在右支且在线段 $PF_2$ 上，故 $\\angle F_1F_2Q=\\theta$。\n\n在 $\\triangle PF_1F_2$ 中，$\\angle P=\\frac\\pi3$，由正弦定理得\n$$PF_2=\\frac{2c}{\\sin\\frac\\pi3}\\sin\\left(\\frac{2\\pi}{3}-\\theta\\right),\\quad\nPF_1=\\frac{2c}{\\sin\\frac\\pi3}\\sin\\theta.$$\n由 $PF_2-PF_1=2a$，得\n$$2a=\\frac{2c}{\\sin\\frac\\pi3}\\left[\\sin\\left(\\frac{2\\pi}{3}-\\theta\\right)-\\sin\\theta\\right].$$\n化简为\n$$a=\\frac{2c}{\\sqrt3}\\sin\\left(\\frac\\pi3-\\theta\\right).$$\n\n在 $\\triangle QF_1F_2$ 中，$\\angle Q=\\frac{2\\pi}{3}$，$\\angle F_2=\\theta$，故\n$$QF_1=\\frac{2c}{\\sin\\frac{2\\pi}{3}}\\sin\\theta,\\quad\nQF_2=\\frac{2c}{\\sin\\frac{2\\pi}{3}}\\sin\\left(\\frac\\pi3-\\theta\\right).$$\n由 $QF_1-QF_2=2a$，得\n$$a=2c\\sin\\left(\\theta-\\frac\\pi6\\right).$$\n联立两式：\n$$\\frac{2c}{\\sqrt3}\\sin\\left(\\frac\\pi3-\\theta\\right)=2c\\sin\\left(\\theta-\\frac\\pi6\\right).$$\n令 $t=\\theta-\\frac\\pi6$，可得 $\\tan t=\\frac1{3\\sqrt3}$，从而 $\\sin t=\\frac1{2\\sqrt7}$。于是\n$$a=2c\\sin t=\\frac c{\\sqrt7},$$\n所以\n$$e=\\frac ca=\\sqrt7.$$\n结论：选 D。\n\n### 84:12\n取渐近线 $y=\\frac ba x$，它与圆 $x^2+y^2=c^2$ 交于\n$$M(a,b),\\qquad N(-a,-b),$$\n其中 $c^2=a^2+b^2$，且 $A_1(-a,0)$。由 $\\angle NA_1M=\\frac{5\\pi}{6}$，有\n$$\\overrightarrow{A_1N}=(0,-b),\\quad \\overrightarrow{A_1M}=(2a,b).$$\n于是\n$$\\cos\\frac{5\\pi}{6}=\\frac{-b^2}{b\\sqrt{4a^2+b^2}}=-\\frac{b}{\\sqrt{4a^2+b^2}}.$$\n因此\n$$\\frac{b}{\\sqrt{4a^2+b^2}}=\\frac{\\sqrt3}{2}\\Rightarrow b^2=12a^2.$$\n所以\n$$c^2=a^2+b^2=13a^2,\\quad e=\\sqrt{13}.$$\n故 C 正确。\n\nA：在 $M$ 处，\n$$\\cos\\angle A_1MA_2=\\frac{b}{\\sqrt{4a^2+b^2}}=\\frac{\\sqrt3}{2},$$\n故 $\\angle A_1MA_2=\\frac\\pi6$，A 正确。\n\nB：$|MA_1|=\\sqrt{4a^2+b^2}=4a$，$|MA_2|=b=2\\sqrt3a$，故 $|MA_1|=2|MA_2|$ 不成立，B 错误。\n\nD：当 $a=\\sqrt2$ 时，$b=2\\sqrt6$。四边形 $NA_1MA_2$ 的面积为\n$$S=2ab=2\\cdot\\sqrt2\\cdot2\\sqrt6=8\\sqrt3,$$\nD 正确。\n\n结论：选 ACD。\n\n### 84:13\n双曲线为 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$，$c^2=a^2+b^2$。\n\n(1) 一条渐近线为 $y=x$，故 $\\frac ba=1$，即 $b=a$。又 $c=2$，所以\n$$c^2=a^2+b^2=2a^2=4\\Rightarrow a^2=b^2=2.$$\n故双曲线方程为\n$$\\boxed{\\frac{x^2}{2}-\\frac{y^2}{2}=1}.$$\n\n(2) 设 $A=(x_0,y_0)$ 在第一象限，且在圆 $x^2+y^2=c^2$ 上。圆在 $A$ 处的切线斜率为\n$$k=-\\frac{x_0}{y_0}.$$\n由题意\n$$-\\frac{x_0}{y_0}=-\\sqrt3\\Rightarrow x_0=\\sqrt3y_0.$$\n又 $x_0^2+y_0^2=c^2$，得\n$$4y_0^2=c^2\\Rightarrow y_0=\\frac c2,\\quad x_0=\\frac{\\sqrt3c}{2}.$$\n将 $A$ 代入双曲线：\n$$\\frac{3c^2}{4a^2}-\\frac{c^2}{4b^2}=1.$$\n令 $u=e^2=\\frac{c^2}{a^2}$，则 $\\frac{c^2}{b^2}=\\frac{u}{u-1}$，得\n$$\\frac{3u}{4}-\\frac{u}{4(u-1)}=1.$$\n化简得\n$$3u^2-8u+4=0\\Rightarrow u=2\\ \\text{或}\\ u=\\frac23.$$\n因 $u=e^2>1$，取 $u=2$，故\n$$e=\\sqrt2.$$\n结论：离心率为 $\\boxed{\\sqrt2}$。\n\n### 84:14\n设双曲线 $C_1$ 的离心率为 $e=\\frac ca$。左顶点 $A=(-a,0)$，右焦点 $F=(c,0)$。$\\triangle MAF$ 为等边三角形，故可取\n$$M\\left(\\frac{c-a}{2},\\frac{\\sqrt3(c+a)}{2}\\right).$$\n代入 $C_1:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$，并用 $b^2=a^2(e^2-1)$，得\n$$\\frac{(e-1)^2}{4}-\\frac{3(e+1)^2}{4(e^2-1)}=1.$$\n化简得\n$$e(e-4)(e+1)^2=0.$$\n因 $e>1$，得 $e=4$。于是\n$$\\frac ba=\\sqrt{e^2-1}=\\sqrt{15}.$$\n双曲线 $C_2:\\frac{y^2}{m^2}-\\frac{x^2}{n^2}=1$ 的渐近线为 $y=\\pm\\frac mnx$，与 $C_1$ 共渐，故\n$$\\frac mn=\\sqrt{15}.$$\n又 $C_2$ 的焦距为 $16$，即\n$$2\\sqrt{m^2+n^2}=16\\Rightarrow m^2+n^2=64.$$\n令 $m=\\sqrt{15}n$，则\n$$15n^2+n^2=64\\Rightarrow n^2=4,\\quad m^2=60.$$\n故\n$$C_2:\\frac{y^2}{60}-\\frac{x^2}{4}=1.$$\n结论：选 C。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "83:1",
+    "83:2",
+    "83:3",
+    "83:4",
+    "83:5",
+    "83:6",
+    "83:7",
+    "83:8",
+    "83:9",
+    "84:10",
+    "84:11",
+    "84:12",
+    "84:13",
+    "84:14"
+  ],
+  "checks": [
+    "83:1：焦点在 y 轴上的双曲线需 5-k>0 且 k+1<0，得 k<-1，选 C。",
+    "83:2：由 2c=2(2a) 得 c=2a，b^2=3a^2，渐近线斜率为 ±√3，选 B。",
+    "83:3：由 |QP|=|QB| 消参得 x^2-y^2/8=1，且左右两支均可取，选 B。",
+    "83:4：P 在 x=√6/2 上，|y|=√3/2，面积为 3√2/4，选 A。",
+    "83:5：点 (1,1) 在双曲线上迫使 b>a，故渐近线斜率只能为 √3，e=2，选 C。",
+    "83:6：b=√2；A 正确，B 错误，C 中最小距离为 √2，D 正确，选 AD。",
+    "83:7：c=2，b/a=√3，得 a=1，实轴长为 2。",
+    "83:8：等腰三角形中只能 PF2=F1F2=2c，推得 e=(√3+1)/2。",
+    "83:9：方程为 x^2-y^2/2=1；实轴长 2，离心率 √3，焦点到渐近线距离 √2。",
+    "84:10：ab=4，a^2+b^2≥8，焦距最小值 4√2，选 D。",
+    "84:11：由两个三角形正弦定理联立得 a=c/√7，故 e=√7，选 D。",
+    "84:12：由夹角条件得 b^2=12a^2，e=√13；A、C、D 正确，B 错误，选 ACD。",
+    "84:13：(1) x^2/2-y^2/2=1；(2) 由切线斜率得 A(√3c/2,c/2)，代入得 e=√2。",
+    "84:14：等边三角形条件给 e=4，共渐且焦距 16 给 m^2=60,n^2=4，选 C。"
+  ],
+  "source": {
+    "digest": "9528b0242eb33c788831f445d65d536e0176fe6d3d9469226a12ffc876e950a3",
+    "pages": [
+      {
+        "volume": "practice-b",
+        "page": 83,
+        "sha256": "b7fa09c4c3a5cf0285f0f2d299540534c4f9b910b1c04727c3eace898ea4c8a5"
+      },
+      {
+        "volume": "practice-b",
+        "page": 84,
+        "sha256": "a329fc161c169b69e57878e87589a4e52a6469ed00b3d064dd74edf87707208a"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 27981,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 2302,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 30283
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 18104,
+        "completion_tokens_details": {
+          "reasoning_tokens": 13230
+        },
+        "prompt_tokens": 8151,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 26255
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "84:14 候选在化简等边三角形条件时写成 e(e^2-3e-4)=0，严格应为 e(e-4)(e+1)^2=0；正根仍为 e=4，最终答案不变。",
+      "84:11 候选中间关于 tan u 的局部化简表述不够清晰，但由独立计算得 a=c/√7，e=√7，最终选项 D 正确。"
+    ],
+    "unresolved": []
+  }
+}

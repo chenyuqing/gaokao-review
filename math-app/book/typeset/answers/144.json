@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 144,
+  "kind": "transcription",
+  "markdown": "对于 C，因为 $a_4=15,b_{15}=29,a_5=31$，所以\n$a_4<b_{15}<a_5$，故 C 正确；\n对于 D，因为 $b_1=1,b_{n+1}-b_n=2$，所以数列 $\\{b_n\\}$ 是以 $1$ 为首项，$2$ 为公差的等差数列，$b_1=a_1=1,b_{14}=27,b_{15}=29,b_{16}=31$，又 $a_4=15,a_5=31,a_{16}=63$，因为 $b_{16}=a_5=31$，$\\{b_n\\}$ 由正奇数组成，$\\{a_n\\}$ 的项也是奇数，由上面推理可得，$c_1+c_2+\\cdots+c_{10}$ 是由 $\\{b_n\\}$ 的前 $14$ 项去掉 $\\{a_n\\}$ 的前 $4$ 项余下的项组成，所以\n$$c_1+c_2+\\cdots+c_{10}=(b_1+b_2+\\cdots+b_{14})-(a_1+a_2+a_3+a_4)=\\frac{14\\times(1+27)}{2}-(1+3+7+15)=170.$$\n故 D 正确。\n\n**13. 解：**(1) 当 $n\\ge 2$ 时，$a_n=S_n-S_{n-1}=\\frac{2}{3}(a_n-1)-\\frac{2}{3}(a_{n-1}-1)$，整理得 $a_n=-2a_{n-1}$，又 $a_1=S_1=\\frac{2}{3}(a_1-1)$，得 $a_1=-2$，所以数列 $\\{a_n\\}$ 是以 $-2$ 为首项，$-2$ 为公比的等比数列，则 $a_n=(-2)^n,n\\in\\mathbf{N}^*$。\n(2) 当 $n=4k,k\\in\\mathbf{N}^*$ 时，$b_{4k}=(-2)^{4k}\\cdot\\sin\\frac{4k\\pi}{2}=0$，\n当 $n=4k-1,k\\in\\mathbf{N}^*$ 时，$b_{4k-1}=(-2)^{4k-1}\\cdot\\sin\\frac{(4k-1)\\pi}{2}=2^{4k-1}$，\n当 $n=4k-2,k\\in\\mathbf{N}^*$ 时，$b_{4k-2}=(-2)^{4k-2}\\cdot\\sin\\frac{(4k-2)\\pi}{2}=0$，\n当 $n=4k-3,k\\in\\mathbf{N}^*$ 时，$b_{4k-3}=(-2)^{4k-3}\\cdot\\sin\\frac{(4k-3)\\pi}{2}=-2^{4k-3}$，\n则\n$$T_{100}=b_1+b_2+b_3+\\cdots+b_{100}=-(2+2^5+\\cdots+2^{97})+(2^3+2^7+\\cdots+2^{99})$$\n$$=-\\frac{2-2\\times(2^4)^{25}}{1-2^4}+\\frac{2^3-2^3\\times(2^4)^{25}}{1-2^4}=\\frac{2^{101}-2}{5}.$$\n\n**14. 解：**(1) 证明：因为 $a_{n+1}=\\frac{2a_n}{a_n+1},a_1=\\frac{2}{3}$，所以 $a_n>0$，所以\n$$\\frac{1}{a_{n+1}}-1=\\frac{a_n+1}{2a_n}-1=\\frac{1}{2}\\left(\\frac{1}{a_n}-1\\right),$$\n即 $b_{n+1}=\\frac{1}{2}b_n$，又 $b_1=\\frac{1}{a_1}-1=\\frac{1}{2}$，所以数列 $\\{b_n\\}$ 是首项为 $\\frac{1}{2}$，公比为 $\\frac{1}{2}$ 的等比数列。\n(2) 由 (1) 知 $b_n=\\frac{1}{2}\\times\\left(\\frac{1}{2}\\right)^{n-1}=\\left(\\frac{1}{2}\\right)^n$，由题意知 $b_{n+1}=b_n+(n+2-1)d_n$，即\n$$d_n=\\frac{\\left(\\frac{1}{2}\\right)^{n+1}-\\left(\\frac{1}{2}\\right)^n}{n+1}=\\frac{-1}{(n+1)2^{n+1}},$$\n假设存在 $3$ 项 $d_m,d_k,d_p$ 成等比数列，则 $d_k^2=d_md_p$，所以\n$$\\left[\\frac{-1}{(k+1)2^{k+1}}\\right]^2=\\frac{1}{(m+1)2^{m+1}}\\cdot\\frac{1}{(p+1)2^{p+1}},$$\n因为 $m+p=2k$，所以化简可得 $k^2=mp$，所以 $k=m=p$，这与已知条件 $m,k,p$ 互不相等矛盾，所以不存在 $3$ 项 $d_m,d_k,d_p$（其中 $m,k,p$ 成等差数列）成等比数列。\n\n第 6 讲　培优课——数列中的\n综合问题\n\n**1. 解析：**选 B。由题意知，各层楼的灯笼数从上至下依次成等比数列，记为数列 $\\{a_n\\}$，第 $5$ 层楼所挂灯笼数为 $a_1$，公比 $q=2$，由 $S_5=\\frac{a_1(1-q^5)}{1-q}=186$，解得 $a_1=6$，则 $a_3=6\\times2^2=24$。\n\n**2. 解析：**选 B。由 $f(x)=\\frac{1}{3}x^3+4x^2+9x-1$ 可得 $f'(x)=x^2+8x+9$，因为 $a_3,a_7$ 是函数 $f(x)$ 的极值点，由根与系数的关系可得 $a_3+a_7=-8<0$，$a_3a_7=9>0$，所以 $a_3<0,a_7<0$，因为等比数列奇数项同号，则 $a_5<0$，由等比数列的性质可知 $a_5^2=a_3a_7=9$，则 $a_5=-3$。\n\n**3. 解析：**选 ACD。设 $\\{a_n\\}$ 的公比为 $q(q>0)$。对于 A，因为 $a_{10}=1$，所以 $a_n=a_{10}\\cdot q^{n-10}=q^{n-10}$，所以 $\\log_2a_n=\\log_2q^{n-10}$，所以\n$$\\log_2a_{n+1}-\\log_2a_n=\\log_qq\\cdot\\log_2q$$\n为常数，故 A 正确。对于 B，因为 $S_{10}-S_7=7$，所以 $a_{10}+a_9+a_8=1+\\frac{1}{q}+\\frac{1}{q^2}=7$，解得 $q=\\frac{1}{2}$ 或 $q=-\\frac{1}{3}$（舍去），所以 $a_1=\\frac{a_{10}}{q^9}=2^9=512$，故 B 错误。对于 C，\n$$S_n=\\frac{2^9\\left[1-\\left(\\frac{1}{2}\\right)^n\\right]}{1-\\frac{1}{2}}=2^{10}\\left[1-\\left(\\frac{1}{2}\\right)^n\\right]=1\\,024-1\\,024\\left(\\frac{1}{2}\\right)^n<1\\,024,$$\n故 C 正确。对于 D，$T_n=a_1\\cdot a_2\\cdot\\cdots\\cdot a_n=a_1^n\\cdot q^{\\frac{n(n-1)}{2}}=2^{\\frac{n(19-n)}{2}}$，因为 $n\\in\\mathbf{N}^*$，所以 $n=9$ 或 $n=10$ 时，$T_n$ 取得最大值，为 $2^{45}$，故 D 正确。\n\n**4. 解析：**由题意有 $a_n=a_1+n-1,b_n=b_1+n-1$，所以 $c_n=a_{b_n}=a_1+b_n-1=a_1+b_1+n-2$，又 $a_1+b_1=5$，所以 $c_n=n+3$。易知 $\\{c_n\\}$ 为等差数列。设数列 $\\{c_n\\}$ 的前 $n$ 项和为 $S_n$，所以 $S_n=\\frac{n(c_1+c_n)}{2}=\\frac{n(4+n+3)}{2}=\\frac{n(n+7)}{2}$。\n\n答案：$\\frac{n(n+7)}{2}$\n\n**5. 解：**(1) 设数列 $\\{a_n\\}$ 的公差为 $d$，由题可得\n$$\\begin{cases}2a_2+a_3=3a_1+4d=0,\\\\a_4=a_1+3d=10,\\end{cases}$$\n解得 $\\begin{cases}a_1=-8,\\\\d=6,\\end{cases}$ 所以 $a_n=a_1+(n-1)d=-8+6(n-1)=6n-14$，即数列 $\\{a_n\\}$ 的通项公式为 $a_n=6n-14$。\n(2) 因为 $b_1=9,a_1=-8$，所以 $a_1+b_1=1$，又 $a_n=6n-14$，由题意 $a_n+b_n=6n-14+b_n=1\\cdot2^{n-1}=2^{n-1}$，得 $b_n=2^{n-1}-6n+14$，所以 $b_{n+1}-b_n=2^{n-1}-6$，当 $n=1,2,3$ 时，$b_{n+1}-b_n<0$，当 $n\\ge4$ 时，$b_{n+1}-b_n>0$，所以 $b_1>b_2>b_3>b_4<b_5<b_6<\\cdots$，故数列 $\\{b_n\\}$ 先单调递减后单调递增，且数列 $\\{b_n\\}$ 有最小值，最小值为 $b_4=-2$，无最大值。\n\n**6. 解：**(1) 证明：因为 $a_nS_{n+1}+2a_{n+1}=a_n(S_n+1)$，所以 $a_n(S_{n+1}-S_n)=a_n-2a_{n+1}$，所以 $a_na_{n+1}=a_n-2a_{n+1}$，即 $a_{n+1}(a_n+2)=a_n$。由 $a_1=1$，易得 $a_n>0$，故 $a_{n+1}=\\frac{a_n}{a_n+2}$，故 $\\frac{1}{a_{n+1}}=\\frac{2}{a_n}+1$，所以 $\\frac{1}{a_{n+1}}+1=2\\left(\\frac{1}{a_n}+1\\right)$，而 $a_1=1$，故 $\\frac{1}{a_1}+1=2\\ne0$。故数列 $\\left\\{\\frac{1}{a_n}+1\\right\\}$ 是首项为 $2$，公比为 $2$ 的等比数列。\n(2) 由 (1) 可得 $\\frac{1}{a_n}+1=2\\times2^{n-1}=2^n$，因为 $f(x)=\\frac{x}{a_1}+\\frac{x^2}{a_2}+\\cdots+\\frac{x^n}{a_n}$，所以\n$$f'(x)=\\frac{1}{a_1}+\\frac{2x}{a_2}+\\cdots+\\frac{nx^{n-1}}{a_n},$$\n故\n$$f'(1)=\\frac{1}{a_1}+\\frac{2}{a_2}+\\cdots+\\frac{n}{a_n}=2+2\\times2^2+3\\times2^3+\\cdots+n\\times2^n-(1+2+\\cdots+n)$$\n$$=2+2\\times2^2+3\\times2^3+\\cdots+n\\times2^n-\\frac{n(n+1)}{2},\\quad\\text{①}$$\n则\n$$2f'(1)=2^2+2\\times2^3+3\\times2^4+\\cdots+n\\times2^{n+1}-2\\times\\frac{n(n+1)}{2},\\quad\\text{②}$$\n①$-$② 得\n$$-f'(1)=2+2^2+2^3+\\cdots+2^n-n\\times2^{n+1}+\\frac{n(n+1)}{2}=(1-n)2^{n+1}-2+\\frac{n(n+1)}{2},$$\n故 $f'(1)=(n-1)2^{n+1}+2-\\frac{n(n+1)}{2}$。\n\n**7. 解：**(1) 证明：因为点 $(a_n,a_{n+1})$ 在直线 $y=3x+1$ 上，所以 $a_{n+1}=3a_n+1$，则 $a_{n+1}+\\frac{1}{2}=3a_n+\\frac{3}{2}=3\\left(a_n+\\frac{1}{2}\\right)$，即 $b_{n+1}=3b_n$，又 $b_1=a_1+\\frac{1}{2}=\\frac{3}{2}$，所以 $\\{b_n\\}$ 是以 $\\frac{3}{2}$ 为首项，$3$ 为公比的等比数列。\n(2) 由 (1) 可知，$b_n=\\frac{3}{2}\\cdot3^{n-1}=\\frac{3^n}{2}=a_n+\\frac{1}{2}$，所以 $a_n=\\frac{3^n-1}{2}$。故\n$$S_n=a_1+a_2+\\cdots+a_n=\\frac{1}{2}(3+3^2+\\cdots+3^n)-\\frac{n}{2}=\\frac{1}{2}\\cdot\\frac{3(1-3^n)}{1-3}-\\frac{n}{2}=\\frac{3^{n+1}-2n-3}{4}.$$\n(3) 证明：由 (2) 可知，$\\frac{1}{a_n}=\\frac{2}{3^n-1}$。当 $n=1$ 时，$\\frac{2}{3-1}=1<\\frac{3}{2}$，满足题意；当 $n\\ge2$ 时，注意到 $3^n-1-2\\cdot3^{n-1}=3^{n-1}-1>0$，则 $3^n-1>2\\cdot3^{n-1}$，所以 $\\frac{2}{3^n-1}<\\frac{1}{3^{n-1}}$，则\n$$T_n=\\frac{2}{3-1}+\\frac{2}{3^2-1}+\\frac{2}{3^3-1}+\\cdots+\\frac{2}{3^n-1}$$\n$$<1+\\frac{1}{3}+\\frac{1}{3^2}+\\cdots+\\frac{1}{3^{n-1}}=\\frac{1-\\left(\\frac{1}{3}\\right)^n}{1-\\frac{1}{3}}=\\frac{3}{2}\\left[1-\\left(\\frac{1}{3}\\right)^n\\right]<\\frac{3}{2}.$$\n综上，$T_n<\\frac{3}{2}$。\n\n周测十一\n\n**1. 解析：**选 D。在公差为 $d\\ne0$ 的等差数列 $\\{a_n\\}$ 中，$a_1,a_4,a_8$ 成等比数列，所以 $a_4^2=a_1\\cdot a_8$，",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/144.webp",
+    "sha256": "5f64cf25b47a1a1f32d6a3c705c3bcc5ba006e2477c423762279b1acf39a08c9"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 17960,
+      "completion_tokens_details": {
+        "reasoning_tokens": 14413
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4352
+      },
+      "total_tokens": 22428
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  },
+  "formatCorrections": [
+    {
+      "date": "2026-12-03",
+      "note": "修复2处方程组换行反斜线转义，保留原有公式内容。"
+    }
+  ]
+}

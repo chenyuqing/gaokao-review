@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 61,
+  "kind": "transcription",
+  "markdown": "所以 $\\overrightarrow{BC}=(-1,-1,0)$，$\\overrightarrow{CD'}=\\left(0,-\\frac{1}{2},\\frac{\\sqrt{3}}{2}\\right)$，$\\overrightarrow{FE}=(1,0,0)$，$\\overrightarrow{FD'}=\\left(0,\\frac{1}{2},\\frac{\\sqrt{3}}{2}\\right)$，\n设平面 $BCD'$ 的法向量为 $m=(x_1,y_1,z_1)$，则\n$$\n\\begin{cases}\nm\\cdot\\overrightarrow{BC}=-x_1-y_1=0,\\\\\nm\\cdot\\overrightarrow{CD'}=-\\frac{1}{2}y_1+\\frac{\\sqrt{3}}{2}z_1=0,\n\\end{cases}\n$$\n令 $x_1=1$，则 $m=\\left(1,-1,-\\frac{\\sqrt{3}}{3}\\right)$。\n\n设平面 $EFD'A'$ 的法向量为 $n=(x_2,y_2,z_2)$，则\n$$\n\\begin{cases}\nn\\cdot\\overrightarrow{FE}=x_2=0,\\\\\nn\\cdot\\overrightarrow{FD'}=\\frac{1}{2}y_2+\\frac{\\sqrt{3}}{2}z_2=0,\n\\end{cases}\n$$\n令 $y_2=1$，则 $n=\\left(0,1,-\\frac{\\sqrt{3}}{3}\\right)$。\n\n所以\n$$\n\\cos\\langle m,n\\rangle=\\frac{m\\cdot n}{\\lvert m\\rvert\\lvert n\\rvert}=\\frac{-1+\\frac{1}{3}}{\\sqrt{\\frac{7}{3}}\\times\\sqrt{\\frac{4}{3}}}=-\\frac{\\sqrt{7}}{7},\n$$\n所以 $\\sin\\langle m,n\\rangle=\\frac{\\sqrt{42}}{7}$，即面 $BCD'$ 与面 $EFD'A'$ 所成二面角的正弦值为 $\\frac{\\sqrt{42}}{7}$。\n\n［训练］解：（1）证明：连接 $AE$，由 $BE=AB=1$，$\\angle ABE=90^\\circ$，得 $AE=\\sqrt{2}$，\n由 $\\angle DPE=90^\\circ$，$PD=PE=1$，得 $ED=\\sqrt{2}$，\n所以 $AE^2+ED^2=AD^2$，\n所以 $\\angle DEA=90^\\circ$，即 $AE\\perp ED$。\n又平面 $PDE\\perp$ 平面 $ABED$，$AE\\subset$ 平面 $ABED$，平面 $PDE\\cap$ 平面 $ABED=ED$，所以 $AE\\perp$ 平面 $PDE$，\n又 $PD\\subset$ 平面 $PDE$，所以 $AE\\perp PD$，\n又 $PD\\perp PE$，$PE\\cap AE=E$，$PE$，$AE\\subset$ 平面 $PEA$，\n所以 $PD\\perp$ 平面 $PEA$，又 $EQ\\subset$ 平面 $PEA$，所以 $PD\\perp EQ$。\n\n![空间直角坐标系中的四棱锥与辅助点示意图](figure:fig1)\n\n（2）以 $E$ 为坐标原点，建立如图所示的空间直角坐标系，\n则 $E(0,0,0)$，$D(1,-1,0)$，$A(1,1,0)$，\n$P\\left(\\frac{1}{2},-\\frac{1}{2},\\frac{\\sqrt{2}}{2}\\right)$，$Q\\left(\\frac{3}{4},\\frac{1}{4},\\frac{\\sqrt{2}}{4}\\right)$，\n$\\overrightarrow{ED}=(1,-1,0)$，$\\overrightarrow{EQ}=\\left(\\frac{3}{4},\\frac{1}{4},\\frac{\\sqrt{2}}{4}\\right)$，\n设平面 $DEQ$ 的法向量为 $m=(x,y,z)$，则\n$$\n\\begin{cases}\n\\overrightarrow{ED}\\cdot m=x-y=0,\\\\\n\\overrightarrow{EQ}\\cdot m=\\frac{3}{4}x+\\frac{1}{4}y+\\frac{\\sqrt{2}}{4}z=0,\n\\end{cases}\n$$\n令 $x=1$，则 $m=(1,1,-2\\sqrt{2})$。\n易得平面 $ABED$ 的一个法向量为 $n=(0,0,1)$。\n由题可知 $\\overrightarrow{AF}\\parallel m$，设直线 $AF$ 与平面 $ABED$ 所成的角为 $\\alpha$，则\n$$\n\\sin\\alpha=\\left\\lvert\\cos\\langle m,n\\rangle\\right\\rvert=\\frac{\\left\\lvert m\\cdot n\\right\\rvert}{\\lvert m\\rvert\\lvert n\\rvert}=\\frac{2\\sqrt{2}}{\\sqrt{10}}=\\frac{2\\sqrt{5}}{5},\n$$\n故直线 $AF$ 与平面 $ABED$ 所成角的正弦值为 $\\frac{2\\sqrt{5}}{5}$。\n\n［考点二］\n\n［例2］［解］（1）证明：因为 $BC=2\\sqrt{3}$，$E$ 为边 $BC$ 的中点，所以 $EC=\\sqrt{3}$，\n又在 $\\triangle DCE$ 中，$CD=\\sqrt{6}$，$\\angle BCD=\\frac{\\pi}{4}$，\n由余弦定理可得\n$$\nDE=\\sqrt{6+3-2\\sqrt{6}\\times\\sqrt{3}\\times\\frac{\\sqrt{2}}{2}}=\\sqrt{3},\n$$\n即 $DE^2+EC^2=CD^2$，则 $DE\\perp BC$，\n又 $ABCD$ 为平行四边形，所以 $AD\\parallel BC$，则 $DE\\perp AD$，又平面 $PAD\\perp$ 底面 $ABCD$，平面 $PAD\\cap$ 底面 $ABCD=AD$，$DE\\subset$ 底面 $ABCD$，所以 $DE\\perp$ 平面 $PAD$，又 $PA\\subset$ 平面 $PAD$，所以 $DE\\perp PA$。\n\n（2）取 $AD$ 的中点 $O$，连接 $PO$，$OB$，又 $PA=PD$，所以 $PO\\perp AD$，\n\n![四棱锥 P-ABCD 及中点 O 的空间直角坐标系示意图](figure:fig2)\n\n又平面 $PAD\\perp$ 底面 $ABCD$，平面 $PAD\\cap$ 底面 $ABCD=AD$，$PO\\subset$ 平面 $PAD$，所以 $PO\\perp$ 底面 $ABCD$，又易知 $DE\\parallel BO$，所以 $BO\\perp OA$，所以 $OP$，$OA$，$OB$ 两两垂直。\n如图，以 $O$ 为坐标原点，$OA$，$OB$，$OP$ 所在直线分别为 $x$ 轴、$y$ 轴、$z$ 轴，建立空间直角坐标系，则 $O(0,0,0)$，$A(\\sqrt{3},0,0)$，$B(0,\\sqrt{3},0)$，$C(-2\\sqrt{3},\\sqrt{3},0)$，\n设 $OP=m(m>0)$，则 $P(0,0,m)$，$\\overrightarrow{BP}=(0,-\\sqrt{3},m)$，$\\overrightarrow{BC}=(-2\\sqrt{3},0,0)$，\n设平面 $PBC$ 的法向量为 $n=(x,y,z)$，\n则\n$$\n\\begin{cases}\nn\\cdot\\overrightarrow{BP}=-\\sqrt{3}y+mz=0,\\\\\nn\\cdot\\overrightarrow{BC}=-2\\sqrt{3}x=0,\n\\end{cases}\n$$\n则 $x=0$，取 $y=m$，则 $z=\\sqrt{3}$，\n所以 $n=(0,m,\\sqrt{3})$，\n又平面 $ABCD$ 的一个法向量为 $p=(0,0,1)$，\n则\n$$\n\\cos\\frac{\\pi}{3}=\\left\\lvert\\cos\\langle n,p\\rangle\\right\\rvert=\\frac{\\sqrt{3}}{\\sqrt{m^2+3}}=\\frac{1}{2},\n$$\n解得 $m=3$，即 $OP=3$，\n则平面 $PBC$ 的一个法向量为 $n=(0,3,\\sqrt{3})$。\n设 $\\overrightarrow{MB}=\\lambda\\overrightarrow{AB}$，$0\\le\\lambda\\le1$，因为 $\\overrightarrow{AB}=(-\\sqrt{3},\\sqrt{3},0)$，则 $\\overrightarrow{MB}=(-\\sqrt{3}\\lambda,\\sqrt{3}\\lambda,0)$，\n故\n$$\n\\frac{3}{4}=\\frac{\\left\\lvert\\overrightarrow{MB}\\cdot n\\right\\rvert}{\\lvert n\\rvert}=\\frac{3\\sqrt{3}\\lambda}{2\\sqrt{3}},\n$$\n解得 $\\lambda=\\frac{1}{2}$，\n所以存在点 $M$ 满足题意，$M$ 为 $AB$ 的中点。\n\n［训练］解：（1）由题易得直线 $DA$，$DC$，$DE$ 两两垂直，故以 $D$ 为坐标原点，$DA$，$DC$，$DE$ 所在直线分别为 $x$ 轴、$y$ 轴、$z$ 轴，建立如图所示的空间直角坐标系，\n\n![以 D 为原点的空间直角坐标系及几何体示意图](figure:fig3)\n\n因为 $\\lambda=2$，所以 $F(1,0,1)$，$B(1,2,0)$，$C(0,2,0)$，$E(0,0,2)$，$\\overrightarrow{CB}=(1,0,0)$，$\\overrightarrow{CF}=(1,-2,1)$，$\\overrightarrow{CE}=(0,-2,2)$。\n设平面 $BCE$ 的法向量为 $m=(x,y,z)$，所以\n$$\n\\begin{cases}\nm\\cdot\\overrightarrow{CB}=0,\\\\\nm\\cdot\\overrightarrow{CE}=0,\n\\end{cases}\n$$\n即\n$$\n\\begin{cases}\nx=0,\\\\\n-2y+2z=0,\n\\end{cases}\n$$\n得 $x=0$，取 $y=1$，则 $z=1$，所以平面 $BCE$ 的一个法向量为 $m=(0,1,1)$。设直线 $CF$ 与平面 $BCE$ 所成的角为 $\\theta$，则\n$$\n\\sin\\theta=\\left\\lvert\\cos\\langle\\overrightarrow{CF},m\\rangle\\right\\rvert=\\frac{\\left\\lvert\\overrightarrow{CF}\\cdot m\\right\\rvert}{\\left\\lvert\\overrightarrow{CF}\\right\\rvert\\lvert m\\rvert}=\\frac{1}{\\sqrt{6}\\times\\sqrt{2}}=\\frac{\\sqrt{3}}{6},\n$$\n所以直线 $CF$ 与平面 $BCE$ 所成角的正弦值为 $\\frac{\\sqrt{3}}{6}$。\n\n（2）设 $\\triangle EFC$ 的重心为 $G$，因为 $D(0,0,0)$，$F(1,0,1)$，$C(0,2,0)$，$E(0,0,\\lambda)$，所以 $\\overrightarrow{CF}=(1,-2,1)$，$\\overrightarrow{CE}=(0,-2,\\lambda)$，$G\\left(\\frac{1}{3},\\frac{2}{3},\\frac{\\lambda+1}{3}\\right)$，$\\overrightarrow{DG}=\\left(\\frac{1}{3},\\frac{2}{3},\\frac{\\lambda+1}{3}\\right)$。设平面 $EFC$ 的法向量为 $n=(a,b,c)$，所以\n$$\n\\begin{cases}\nn\\cdot\\overrightarrow{CF}=0,\\\\\nn\\cdot\\overrightarrow{CE}=0,\n\\end{cases}\n$$\n即\n$$\n\\begin{cases}\na-2b+c=0,\\\\\n-2b+\\lambda c=0,\n\\end{cases}\n$$\n取 $b=\\lambda$，则 $c=2$，$a=2\\lambda-2$，即 $n=(2\\lambda-2,\\lambda,2)$，假设 $D$ 在平面 $EFC$ 内的射影恰好为 $\\triangle EFC$ 的重心，\n则 $\\overrightarrow{DG}\\parallel n$，所以\n$$\n\\frac{\\frac{1}{3}}{2\\lambda-2}=\\frac{\\frac{2}{3}}{\\lambda}=\\frac{\\frac{\\lambda+1}{3}}{2},\n$$\n$\\lambda$ 无解，\n故不存在实数 $\\lambda$，使得 $D$ 在平面 $EFC$ 内的射影恰好为 $\\triangle EFC$ 的重心。\n\n［考点三］\n\n［例3］［解析］（1）易知 $AA_1\\perp$ 平面 $ABC$，因为 $AC\\subset$ 平面 $ABC$，所以 $AA_1\\perp AC$，又 $AA_1=1$，$A_1C=2$，所以 $AC=\\sqrt{2^2-1^2}=\\sqrt{3}$，\n$\\angle A_1CA=\\frac{\\pi}{6}$。过点 $D$ 作 $DM\\perp AC$ 交 $AC$ 于点 $M$，则 $DM\\parallel AA_1$，故 $DM\\perp$ 平面 $ABC$。过点 $M$ 作 $MN\\perp AB$ 交 $AB$ 于点 $N$，连接 $DN$，易得 $DN\\perp AB$，所以 $\\angle DNM$ 即为二面角 $D-AB-C$ 的平面角。\n\n设 $DC=2a\\left(\\frac{1}{3}\\le a\\le\\frac{2}{3}\\right)$，\n在 $\\mathrm{Rt}\\triangle DMC$ 中，$\\angle DCM=\\frac{\\pi}{6}$，\n所以 $DM=a$，$CM=\\sqrt{3}a$，\n所以 $AM=\\sqrt{3}-\\sqrt{3}a$，\n\n![三棱柱中二面角 D-AB-C 的辅助线示意图](figure:fig4)\n\n又在 $\\mathrm{Rt}\\triangle ANM$ 中，$\\angle BAC=\\frac{\\pi}{6}$，所以\n$$\nMN=\\frac{1}{2}AM=\\frac{1}{2}(\\sqrt{3}-\\sqrt{3}a).\n$$\n在 $\\mathrm{Rt}\\triangle DMN$ 中，\n$$\nDN=\\sqrt{DM^2+MN^2}=\\frac{1}{2}\\sqrt{7a^2-6a+3},\n$$\n则\n$$\n\\sin\\angle DNM=\\frac{DM}{DN}=\\frac{a}{\\frac{1}{2}\\sqrt{7a^2-6a+3}}=\\frac{2}{\\sqrt{7-\\frac{6}{a}+\\frac{3}{a^2}}}=\\frac{2}{\\sqrt{3\\left(\\frac{1}{a}-1\\right)^2+4}}.\n$$\n易知 $f(a)=3\\left(\\frac{1}{a}-1\\right)^2+4$ 在 $\\left[\\frac{1}{3},\\frac{2}{3}\\right]$ 上的值域为 $\\left[\\frac{19}{4},16\\right]$，\n所以\n$$\n\\sin\\angle DNM\\in\\left[\\frac{1}{2},\\frac{4\\sqrt{19}}{19}\\right].\n$$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        111,
+        585,
+        287,
+        680
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/061-fig1.webp",
+      "kind": "source-detail",
+      "width": 319,
+      "height": 243,
+      "sourceDetail": "book/typeset/answers/figures/061-fig1.webp",
+      "cropPixels": [
+        188,
+        1432,
+        507,
+        1675
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        414,
+        260,
+        612,
+        355
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/061-fig2.webp",
+      "kind": "source-detail",
+      "width": 356,
+      "height": 256,
+      "sourceDetail": "book/typeset/answers/figures/061-fig2.webp",
+      "cropPixels": [
+        712,
+        625,
+        1068,
+        881
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        414,
+        810,
+        596,
+        948
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/061-fig3.webp",
+      "kind": "source-detail",
+      "width": 330,
+      "height": 361,
+      "sourceDetail": "book/typeset/answers/figures/061-fig3.webp",
+      "cropPixels": [
+        712,
+        1981,
+        1042,
+        2342
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        868,
+        577,
+        970,
+        683
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/061-fig4.webp",
+      "kind": "source-detail",
+      "width": 187,
+      "height": 270,
+      "sourceDetail": "book/typeset/answers/figures/061-fig4.webp",
+      "cropPixels": [
+        1503,
+        1412,
+        1690,
+        1682
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/061.webp",
+    "sha256": "93779c2456959a93380a8b46afc114361a5553f8b6a64ccc48281f2d3045d60f"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19990,
+      "completion_tokens_details": {
+        "reasoning_tokens": 16207
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4352
+      },
+      "total_tokens": 24458
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

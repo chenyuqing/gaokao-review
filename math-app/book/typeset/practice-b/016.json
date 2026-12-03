@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 16,
+  "kind": "transcription",
+  "markdown": "11. (2026·河北部分学校联考)已知函数 $f(x)$ 的定义域为 $\\mathbf{R}$，$f(x+2)$ 为偶函数，$f(x)-1$ 为奇函数，且 $f(x)$ 在区间 $[6,8]$ 上单调递增. 记 $a=f(-33),b=f(19),c=f(88)$，则（ ）\nA. $a<b<c$　　B. $c<b<a$\nC. $b<c<a$　　D. $a<c<b$\n\n12. 已知函数 $f(x)$ 对 $\\forall x\\in\\mathbf{R}$ 满足 $f(x+2)\\cdot f(x)=2f(1)$，且 $f(x)>0$. 若 $y=f(x-1)$ 的图象关于直线 $x=1$ 对称，$f(0)=1$，则 $f(2025)=$ ______.\n\n13. (15分)设 $f(x)$ 是定义在 $\\mathbf{R}$ 上的奇函数，且对任意 $a,b\\in\\mathbf{R}$，当 $a+b\\ne0$ 时，都有 $\\frac{f(a)+f(b)}{a+b}>0$.\n(1)若 $a>b$，试比较 $f(a)$ 与 $f(b)$ 的大小关系；（7分）\n(2)若 $f(1+m)+f(3-2m)\\ge0$，求实数 $m$ 的取值范围.（8分）\n\nC 素养提升\n\n14. (新定义)(15分)设函数 $f(x)$ 的定义域为 $\\mathbf{R}$. 若存在常数 $T,A(T>0,A>0)$，使得对任意 $x\\in\\mathbf{R},f(x+T)=Af(x)$ 都成立，则称函数 $f(x)$ 具有性质 $P$.\n(1)判断函数 $y=x$ 和 $y=\\cos x$ 是否具有性质 $P$.\n(结论不要求证明)(6分)\n(2)若函数 $f(x)$ 具有性质 $P$，且其对应的 $T=\\pi,A=2$. 当 $x\\in(0,\\pi]$ 时，$f(x)=\\sin x$，求函数 $f(x)$ 在区间 $[-\\pi,0]$ 上的最大值.(9分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/016.webp",
+    "sha256": "a39eb1735498acb6890249990e8ed6b573226794dfaeef31fcc5c5b81490449f"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 3495,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 4846
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

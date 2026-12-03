@@ -1,0 +1,432 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 149,
+  "kind": "transcription",
+  "markdown": "因为 $B_1E\\parallel C_1F$，所以四边形 $B_1EFC_1$ 是平行四边形，所以 $EF\\parallel B_1C_1$，所以 $EF\\parallel GH$，且 $GH=\\frac{1}{2}EF$，所以四边形 $EFHG$ 为梯形，所以 $E,F,G,H$ 四点共面，所以 $A,B$ 正确；\n对于 $C$，如图所示，延长\n![三棱柱共面与三线共点示意图](figure:col1-fig1)\n$EG,FH$ 相交于点 $P$，因为 $P\\in EG$，$EG\\subset$ 平面 $ABB_1A_1$，所以 $P\\in$ 平面 $ABB_1A_1$。因为 $P\\in FH$，$FH\\subset$ 平面 $ACC_1A_1$，所以 $P\\in$ 平面 $ACC_1A_1$。又因为平面 $ABB_1A_1\\cap$ 平面 $ACC_1A_1=AA_1$，所以 $P\\in AA_1$，所以 $EG,FH,AA_1$ 三线共点，所以 $C$ 不正确；\n对于 $D$，因为 $EB_1=FC_1$，当 $GB_1\\ne HC_1$ 时，$\\tan\\angle EGB_1\\ne\\tan\\angle FHC_1$，又 $0<\\angle EGB_1<\\frac{\\pi}{2}$，$0<\\angle FHC_1<\\frac{\\pi}{2}$，则 $\\angle EGB_1\\ne\\angle FHC_1$，所以 $D$ 不正确。\n\n**13.** 证明：(1) 因为在梯形 $ABCD$ 中，$AB\\parallel CD$，$E,F$ 分别为 $BC,AD$ 的中点，所以 $EF\\parallel AB\\parallel CD$ 且 $EF=\\frac{1}{2}(AB+CD)$，又 $C'D'\\parallel EF$，$EF\\parallel AB$，所以 $C'D'\\parallel AB$。因为 $G,H$ 分别为 $AD',BC'$ 的中点，所以 $GH\\parallel AB$ 且 $GH=\\frac{1}{2}(AB+C'D')=\\frac{1}{2}(AB+CD)$，所以 $GH\\parallel EF$ 且 $GH=EF$，所以四边形 $EFHG$ 为平行四边形。\n(2) 折叠前 $DN\\parallel BC$，则 $DM\\parallel CE$，$MN\\parallel EB$，折叠后 $D'M\\parallel C'E$，$MN\\parallel EB$，所以 $\\angle C'EB$ 与 $\\angle D'MN$ 的对应边平行且方向相同，所以 $\\angle C'EB=\\angle D'MN$。\n\n**14.** 解析：沿母线 $SA$ 将圆锥的侧面展开，如图，\n![圆锥侧面展开扇形示意图](figure:col1-fig2)\n记 $P$ 为 $A'B$ 上的任意一点，作 $SH\\perp A'B$，垂足为 $H$，连接 $SP$，由 $\\overset{\\frown}{A'A}$ 的长为 $20\\pi$，得 $\\angle A'SA=\\frac{20\\pi}{40}=\\frac{\\pi}{2}$，由两点间线段最短，知观光铁路为图中线段 $A'B$，而 $SB=40-10=30$，则 $A'B=\\sqrt{A'S^2+SB^2}=\\sqrt{40^2+30^2}=50$，上坡即 $P$ 到山顶 $S$ 的距离 $PS$ 越来越小，下坡即 $P$ 到山顶 $S$ 的距离 $PS$ 越来越大，因此上坡段的铁路，即图中的线段 $A'H$，由 $\\operatorname{Rt}\\triangle SA'B\\sim\\operatorname{Rt}\\triangle HA'S$，得 $A'H=\\frac{SA'^2}{A'B}=\\frac{40^2}{50}=32$。\n答案：$32$\n\n**第 4 讲　空间直线、平面的平行**\n\n**1.** 解析：选 $D$。对于 $A$，$a\\parallel b$，$a\\subset\\alpha$，$b\\subset\\beta$，则 $\\alpha$ 与 $\\beta$ 可能相交或平行，故 $A$ 错误；对于 $B$，$a\\subset\\alpha$，$b\\subset\\beta$，$a\\parallel\\beta$，则 $a$ 与 $b$ 平行或异面，故 $B$ 错误；对于 $C$，$a\\subset\\alpha$，$b\\subset\\alpha$，$a\\parallel\\beta$，$b\\parallel\\beta$，则 $\\alpha$ 与 $\\beta$ 相交或平行，故 $C$ 错误；对于 $D$，由面面平行的性质定理知 $D$ 正确。\n\n**2.** 解析：选 $A$。因为 $CD\\parallel EF$，$CD\\not\\subset$ 平面 $BEF$，$EF\\subset$ 平面 $BEF$，所以 $CD\\parallel$ 平面 $BEF$。由 $CD\\parallel$ 平面 $BEF$，$CD\\subset$ 平面 $PCD$，平面 $PCD\\cap$ 平面 $BEF=EF$，得 $CD\\parallel EF$。故“$CD\\parallel EF$”是“$CD\\parallel$ 平面 $BEF$”的充要条件。\n\n3. 解析：选 A. 如图，在正方体 $EFGH-E_1F_1G_1H_1$ 中，因为 $EE_1\\parallel GG_1$，$EE_1=GG_1$，所以四边形 $EE_1G_1G$ 是平行四边形，所以 $E_1G_1\\parallel EG$。又 $E_1G_1\\not\\subset$ 平面 $EGH_1$，$EG\\subset$ 平面 $EGH_1$，所以 $E_1G_1\\parallel$ 平面 $EGH_1$，同理 $G_1F\\parallel$ 平面 $EGH_1$。因为 $E_1G_1\\cap G_1F=G_1$，$E_1G_1,G_1F\\subset$ 平面 $E_1FG_1$，所以平面 $E_1FG_1\\parallel$ 平面 $EGH_1$，其他三对平面均不平行。\n\n![正方体中的平面关系示意图](figure:col2-fig1)\n\n4. 解析：选 B. 当点 $P$ 位于平面 $\\alpha,\\beta$ 同侧时，如图1，则 $\\frac{AC}{PC}=\\frac{BD}{PD}$，所以 $\\frac{9}{15}=\\frac{BD}{10}$，所以 $BD=6$；\n\n![图1：点 P 位于平面 α、β 同侧](figure:col2-fig2)\n\n![图2：点 P 位于平面 α、β 之间](figure:col2-fig3)\n\n当点 $P$ 位于平面 $\\alpha,\\beta$ 之间时，如图2，$\\frac{PD}{BD}=\\frac{AC}{PC}$，所以 $\\frac{10}{BD}=\\frac{3}{9}$，所以 $BD=30$。\n\n5. 解析：选 B. 由题意得，$EF\\subset$ 平面 $BCC_1B_1$，$MN\\cap$ 平面 $BCC_1B_1=N$，$N\\notin EF$，所以由异面直线的定义得直线 $MN$ 与直线 $EF$ 是异面直线。\n\n取 $A_1C_1$ 的中点 $P$，连接 $A_1M,PN$，如图，\n\n![三棱柱中的线段与平面关系示意图](figure:col2-fig4)\n\n则 $PN\\parallel B_1A_1$，$PM\\parallel A_1A$。又 $PN\\not\\subset$ 平面 $ABB_1A_1$，$B_1A_1\\subset$ 平面 $ABB_1A_1$，$PM\\not\\subset$ 平面 $ABB_1A_1$，$A_1A\\subset$ 平面 $ABB_1A_1$，所以 $PN\\parallel$ 平面 $ABB_1A_1$，$PM\\parallel$ 平面 $ABB_1A_1$。因为 $PM\\cap PN=P$，$PM,PN\\subset$ 平面 $PMN$，所以平面 $PMN\\parallel$ 平面 $ABB_1A_1$，因为 $MN\\subset$ 平面 $PMN$，所以 $MN\\parallel$ 平面 $ABB_1A_1$。\n\n6. 解析：选 ABC. 在直三棱柱 $ABC-A_1B_1C_1$ 中，因为 $CC_1\\parallel AA_1$，$CC_1\\not\\subset$ 平面 $A_1ABB_1$，$AA_1\\subset$ 平面 $A_1ABB_1$，所以 $CC_1\\parallel$ 平面 $A_1ABB_1$，A 正确；因为平面 $ABC\\parallel$ 平面 $A_1B_1C_1$，$AF\\subset$ 平面 $ABC$，所以 $AF\\parallel$ 平面 $A_1B_1C_1$，B 正确；取 $AB$ 中点 $G$，连接 $A_1G,GF$（图略），因为 $G,F$ 分别是棱 $AB,BC$ 的中点，所以 $GF\\parallel\\frac{1}{2}AC$。又 $A_1E\\parallel\\frac{1}{2}AC$，所以 $GF\\parallel A_1E$，且 $GF=A_1E$，所以四边形 $GFEA_1$ 为平行四边形，所以 $EF\\parallel A_1G$。又 $EF\\not\\subset$ 平面 $A_1ABB_1$，$A_1G\\subset$ 平面 $A_1ABB_1$，所以 $EF\\parallel$ 平面 $A_1ABB_1$，C 正确；取 $AC$ 中点 $H$，连接 $C_1H$（图略），易证得四边形 $AHC_1E$ 为平行四边形，所以 $EA\\parallel C_1H$。$C_1H$ 与平面 $B_1BCC_1$ 相交，所以 $AE$ 与平面 $B_1BCC_1$ 相交，D 不正确。\n\n7. 解析：因为 $CD\\parallel$ 平面 $EFGH$，$CD\\subset$ 平面 $BCD$，平面 $EFGH\\cap$ 平面 $BCD=EF$，所以 $CD\\parallel EF$。同理 $HG\\parallel CD$，所以 $EF\\parallel HG$。同理 $HE\\parallel GF$，所以四边形 $EFGH$ 为平行四边形。\n\n又因为 $CD\\perp AB$，所以 $EF\\perp HE$，所以四边形 $EFGH$ 为矩形。\n答案：矩形\n\n8. 解析：由空间图形 $A_1B_1C_1-ABC$ 是三棱台，可得平面 $ABC\\parallel$ 平面 $A_1B_1C_1$，当平面 $ABC_1$ 为平面 $\\alpha$，平面 $\\alpha\\cap$ 平面 $A_1B_1C_1=m$ 时，又平面 $\\alpha\\cap$ 平面 $ABC=AB$，所以由面面平行的性质定理可知 $m\\parallel AB$，所取的这3个点可以是 $A,B,C_1$。\n答案：$A,B,C_1$（答案不唯一）\n\n9. 证明：(1)由四边形 $ABED$ 为正方形可知，连接 $AE$ 必与 $BD$ 相交于中点 $F$，故 $GF\\parallel AC$，因为 $GF\\not\\subset$ 平面 $ABC$，$AC\\subset$ 平面 $ABC$，所以 $GF\\parallel$ 平面 $ABC$。\n(2)由点 $G,H$ 分别为 $CE,CB$ 中点可得，$GH\\parallel EB\\parallel AD$，因为 $GH\\subset$ 平面 $ACD$，$AD\\subset$ 平面 $ACD$，所以 $GH\\parallel$ 平面 $ACD$。又由(1)可知，$GF\\parallel AC$，又 $GF\\not\\subset$ 平面 $ACD$，$AC\\subset$ 平面 $ACD$，所以 $GF\\parallel$ 平面 $ACD$，且 $GH\\cap GF=G$，$GH,GF\\subset$ 平面 $GFH$，故平面 $GFH\\parallel$ 平面 $ACD$。\n\n![空间几何体及辅助线示意图](figure:col3-fig1)\n\n10. 解析：选 $C$. 如图，过点 $D$ 作 $DE\\parallel A_1C_1$ 交 $B_1C_1$ 于点 $E$，连接 $BE$，又 $BD\\parallel AA_1$，$BD\\subset$ 平面 $AA_1C_1C$，$AA_1\\subset$ 平面 $AA_1C_1C$，所以 $BD\\parallel$ 平面 $AA_1C_1C$，同理 $DE\\parallel$ 平面 $AA_1C_1C$，又 $BD\\cap DE=D$，$BD,DE\\subset$ 平面 $BDE$，所以平面 $BDE\\parallel$ 平面 $AA_1C_1C$，所以 $M\\in DE$（$M$ 不与 $D$ 重合，否则没有平面 $BDM$）。\n\n![三棱台及辅助线示意图](figure:col3-fig2)\n\n11. 解析：选 $B$. 依题意作出图形，如图所示，设 $P$ 为 $AA_1$ 的中点，连接 $MP$。因为 $M$ 为 $A_1C_1$ 的中点，所以 $MP\\parallel AC_1$，又 $MP\\not\\subset$ 平面 $ADC_1$，$AC_1\\subset$ 平面 $ADC_1$，所以 $MP\\parallel$ 平面 $ADC_1$。连接 $PN$，因为 $MN\\parallel$ 平面 $ADC_1$，$MN\\cap MP=M$，$MN,MP\\subset$ 平面 $MNP$，所以平面 $MNP\\parallel$ 平面 $ADC_1$。因为平面 $MNP\\cap$ 平面 $ABB_1A_1=PN$，平面 $ADC_1\\cap$ 平面 $ABB_1A_1=AD$，所以 $PN\\parallel AD$，又 $AP\\parallel DN$，所以四边形 $ADNP$ 是平行四边形，则 $DN=AP=\\frac{1}{2}BB_1$，则 $B_1N+BD=\\frac{1}{2}BB_1$。又 $BB_1=4BD$，所以 $B_1N=BD$，$BN=3B_1N$，所以 $\\frac{BN}{B_1N}=3$。\n\n![棱柱及辅助点示意图](figure:col3-fig3)\n\n12. 解析：选 $BD$. 如图1，过 $E$ 点作 $EG\\parallel PD$ 交 $AD$ 于点 $G$，连接 $GF$，即有 $EG\\parallel$ 平面 $PCD$，由于 $\\triangle AEG\\sim\\triangle APD$，所以 $\\frac{AG}{GD}=\\frac{AE}{EP}=\\frac{BF}{FC}$，若 $AB\\parallel CD$，则 $GF\\parallel CD$，又 $GF\\not\\subset$ 平面 $PCD$，$CD\\subset$ 平面 $PCD$，所以 $GF\\parallel$ 平面 $PCD$；由 $EG\\cap GF=G$，$EG,GF\\subset$ 平面 $EGF$，得平面 $EGF\\parallel$ 平面 $PCD$，又 $EF\\subset$ 平面 $EGF$，所以 $EF\\parallel$ 平面 $PCD$，故 $B$ 正确；\n\n![四棱锥及辅助点示意图](figure:col3-fig4)\n\n![三角形及辅助点示意图](figure:col3-fig5)",
+  "figures": [
+    {
+      "id": "col1-fig1",
+      "src": "book/typeset/answers/figures/149-col1-fig1.svg",
+      "bbox": [
+        229.706390328152,
+        93.24104234527687,
+        343.1203223949338,
+        199.5114006514658
+      ],
+      "caption": "三棱柱共面与三线共点示意图",
+      "kind": "source-trace",
+      "width": 197,
+      "height": 261,
+      "sourceRegionReviewed": true,
+      "cropVersion": 3,
+      "cropPixels": [
+        399,
+        229,
+        596,
+        490
+      ],
+      "sourceDetail": "book/typeset/answers/figures/149-col1-fig1.webp",
+      "traceSourceSha256": "f997917c81b8f47c1eba97ce8dc02bdb7ad0ab9ea98cc5b547e1714ea8e95b2d",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/answers149-traces-final.png"
+    },
+    {
+      "id": "col1-fig2",
+      "src": "book/typeset/answers/figures/149-col1-fig2.svg",
+      "bbox": [
+        243,
+        529,
+        344,
+        612
+      ],
+      "caption": "圆锥侧面展开扇形及垂线示意图",
+      "kind": "source-trace",
+      "width": 175,
+      "height": 204,
+      "sourceRegionReviewed": true,
+      "cropVersion": 4,
+      "cropPixels": [
+        422,
+        1300,
+        597,
+        1504
+      ],
+      "sourceDetail": "book/typeset/answers/figures/149-col1-fig2.webp",
+      "traceSourceSha256": "2fd631d66512beb35e6188dd8b16a2af80a05706fe8481482046dfbe27ef4d36",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/answers149-traces-final.png"
+    },
+    {
+      "id": "col2-fig1",
+      "src": "book/typeset/answers/figures/149-col2-fig1.svg",
+      "bbox": [
+        535.405872193437,
+        20.35830618892508,
+        642.4870466321244,
+        100.57003257328991
+      ],
+      "caption": "正方体 EFGH-E₁F₁G₁H₁ 中的平面关系示意图",
+      "kind": "source-trace",
+      "width": 186,
+      "height": 197,
+      "sourceRegionReviewed": true,
+      "cropVersion": 3,
+      "cropPixels": [
+        930,
+        50,
+        1116,
+        247
+      ],
+      "sourceDetail": "book/typeset/answers/figures/149-col2-fig1.webp",
+      "traceSourceSha256": "4b02f1949ff98f5eaf4c5df0a4484ff621a3252eeb9b3104a7678485d68198e0",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/answers149-traces-final.png"
+    },
+    {
+      "id": "col2-fig2",
+      "src": "book/typeset/answers/figures/149-col2-fig2.svg",
+      "bbox": [
+        368,
+        228,
+        491,
+        367
+      ],
+      "caption": "图1：点 P 位于平面 α、β 同侧",
+      "kind": "source-trace",
+      "width": 213,
+      "height": 343,
+      "sourceRegionReviewed": true,
+      "cropVersion": 4,
+      "cropPixels": [
+        640,
+        559,
+        853,
+        902
+      ],
+      "sourceDetail": "book/typeset/answers/figures/149-col2-fig2.webp",
+      "traceSourceSha256": "54e130d9c89456788346a8caa33c86e6b066cb598a135aa86d803515ed9a108f",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/answers149-traces-final.png"
+    },
+    {
+      "id": "col2-fig3",
+      "src": "book/typeset/answers/figures/149-col2-fig3.svg",
+      "bbox": [
+        513,
+        270,
+        636,
+        366
+      ],
+      "caption": "图2：点 P 位于平面 α、β 之间",
+      "kind": "source-trace",
+      "width": 214,
+      "height": 238,
+      "sourceRegionReviewed": true,
+      "cropVersion": 4,
+      "cropPixels": [
+        891,
+        662,
+        1105,
+        900
+      ],
+      "sourceDetail": "book/typeset/answers/figures/149-col2-fig3.webp",
+      "traceSourceSha256": "950c346600f4ece3b86b112f817aa66c888fd29de1150296b7c87afba44feb8e",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/answers149-traces-final.png"
+    },
+    {
+      "id": "col2-fig4",
+      "src": "book/typeset/answers/figures/149-col2-fig4.svg",
+      "bbox": [
+        529,
+        481,
+        646,
+        560
+      ],
+      "caption": "三棱柱中的线段与平面关系示意图",
+      "kind": "source-trace",
+      "width": 203,
+      "height": 194,
+      "sourceRegionReviewed": true,
+      "cropVersion": 4,
+      "cropPixels": [
+        919,
+        1181,
+        1122,
+        1375
+      ],
+      "sourceDetail": "book/typeset/answers/figures/149-col2-fig4.webp",
+      "traceSourceSha256": "d637a024918ea3ac971c1cbaefc37f7968a8eff42901b89a5cf93c87f66cabdf",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/answers149-traces-final.png"
+    },
+    {
+      "id": "col3-fig1",
+      "src": "book/typeset/answers/figures/149-col3-fig1.svg",
+      "bbox": [
+        823,
+        208,
+        940,
+        299
+      ],
+      "caption": "空间几何体及辅助线示意图",
+      "kind": "source-trace",
+      "width": 203,
+      "height": 223,
+      "sourceRegionReviewed": true,
+      "cropVersion": 4,
+      "cropPixels": [
+        1429,
+        511,
+        1632,
+        734
+      ],
+      "sourceDetail": "book/typeset/answers/figures/149-col3-fig1.webp",
+      "traceSourceSha256": "d83d94696266029abacfef0a1c175f9ebec6aa75b66b56f629fd5c7411c16c95",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/answers149-traces-final.png"
+    },
+    {
+      "id": "col3-fig2",
+      "src": "book/typeset/answers/figures/149-col3-fig2.svg",
+      "bbox": [
+        825,
+        351,
+        944,
+        429
+      ],
+      "caption": "三棱台及辅助线示意图",
+      "kind": "source-trace",
+      "width": 207,
+      "height": 191,
+      "sourceRegionReviewed": true,
+      "cropVersion": 4,
+      "cropPixels": [
+        1433,
+        862,
+        1640,
+        1053
+      ],
+      "sourceDetail": "book/typeset/answers/figures/149-col3-fig2.webp",
+      "traceSourceSha256": "87eefb8b3fe4a24047989055f062c408494a10d92e2357e16dc9920cedd0c471",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/answers149-traces-final.png"
+    },
+    {
+      "id": "col3-fig3",
+      "src": "book/typeset/answers/figures/149-col3-fig3.svg",
+      "bbox": [
+        852,
+        480,
+        943,
+        568
+      ],
+      "caption": "棱柱及辅助点示意图",
+      "kind": "source-trace",
+      "width": 158,
+      "height": 214,
+      "sourceRegionReviewed": true,
+      "cropVersion": 4,
+      "cropPixels": [
+        1480,
+        1180,
+        1638,
+        1394
+      ],
+      "sourceDetail": "book/typeset/answers/figures/149-col3-fig3.webp",
+      "traceSourceSha256": "75af2ba870d7c02575b20b75fa90a1012401ccc2b9f12dc387028312f6f26ecb",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/answers149-traces-final.png"
+    },
+    {
+      "id": "col3-fig4",
+      "src": "book/typeset/answers/figures/149-col3-fig4.svg",
+      "bbox": [
+        697,
+        854,
+        807,
+        951
+      ],
+      "caption": "图1：四棱锥及辅助点示意图",
+      "kind": "source-trace",
+      "width": 191,
+      "height": 238,
+      "sourceRegionReviewed": true,
+      "cropVersion": 4,
+      "cropPixels": [
+        1211,
+        2097,
+        1402,
+        2335
+      ],
+      "sourceDetail": "book/typeset/answers/figures/149-col3-fig4.webp",
+      "traceSourceSha256": "f988f721aed21fd1a6a549781fc85f50e142bd3acce25aa7ad239c0c915172f3",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/answers149-traces-final.png"
+    },
+    {
+      "id": "col3-fig5",
+      "src": "book/typeset/answers/figures/149-col3-fig5.svg",
+      "bbox": [
+        815.7743235463442,
+        876.2214983713355,
+        911.9170984455959,
+        932.4104234527688
+      ],
+      "caption": "图2：三角形及辅助点示意图",
+      "kind": "source-trace",
+      "width": 167,
+      "height": 138,
+      "sourceRegionReviewed": true,
+      "cropVersion": 3,
+      "cropPixels": [
+        1417,
+        2152,
+        1584,
+        2290
+      ],
+      "sourceDetail": "book/typeset/answers/figures/149-col3-fig5.webp",
+      "traceSourceSha256": "8fd3f7ed3a8749d65027505e21e63b4d246cbbcc8ffc15b5780b2502cf19174c",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/answers149-traces-final.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/149.webp",
+    "sha256": "07ffca1eceed2fa8a9c7a25b4c22bbb62043e6410cd025f78a9727b585c830b2"
+  },
+  "provenance": {
+    "method": "vision-transcription-regions",
+    "requestedModel": "group/steady-1",
+    "regions": [
+      {
+        "pixels": [
+          52,
+          49,
+          608,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 14829,
+          "completion_tokens_details": {
+            "reasoning_tokens": 13532
+          },
+          "prompt_tokens": 1705,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 16534
+        }
+      },
+      {
+        "pixels": [
+          608,
+          49,
+          1127,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 17201,
+          "completion_tokens_details": {
+            "reasoning_tokens": 15822
+          },
+          "prompt_tokens": 1633,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 18834
+        }
+      },
+      {
+        "pixels": [
+          1127,
+          49,
+          1711,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 14020,
+          "completion_tokens_details": {
+            "reasoning_tokens": 12683
+          },
+          "prompt_tokens": 1777,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 15797
+        }
+      }
+    ]
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "11幅配图逐一与原页题号匹配，修正所有裁剪，保留原笔画矢量化。"
+      },
+      {
+        "date": "2026-12-03",
+        "note": "对照原图重新裁剪指定配图，保留完整标签、实虚线与原笔画；矢量输出另作视觉核验。",
+        "figures": [
+          "col1-fig2",
+          "col2-fig2",
+          "col2-fig3",
+          "col2-fig4",
+          "col3-fig1",
+          "col3-fig2",
+          "col3-fig3",
+          "col3-fig4"
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "note": "浏览器实际渲染SVG并对照原图检查点名、连线和实虚线，完整标签已保留。"
+      }
+    ]
+  }
+}

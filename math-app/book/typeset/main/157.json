@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 157,
+  "kind": "transcription",
+  "markdown": "【技法点拨】 对于球与空间几何体的棱相切的问题,一般过球心及多面体的特殊点(一般为切点)或线作截面图构建等量关系,把空间问题转化为平面问题求解.\n\n### 探究二 多球相切\n\n**例 2** (1)(2025·全国二卷)一个底面半径为 $4\\text{ cm}$,高为 $9\\text{ cm}$ 的封闭圆柱形容器(容器壁厚度忽略不计)内有两个半径相等的铁球,则铁球半径的最大值为 $\\underline{\\hspace{2cm}}\\text{cm}$.\n\n(2)(2026·合肥模拟)某零件的结构模型如图,中间大球为正四面体的内切球,小球与大球、正四面体的三个面均相切. 若 $AB=12$,则该模型中一个小球的体积为 $\\underline{\\hspace{2cm}}$.\n\n![零件结构模型](figure:fig1)\n\n【技法点拨】 处理多球相切问题的核心是抓住“球心距与球半径的关系”,并结合空间几何体(正多面体、坐标系等)的性质来分析和计算.\n\n### 尝试训练\n\n1. 已知某棱长为 $2\\sqrt{2}$ 的正四面体的各条棱都与同一球面相切,则该球与此正四面体的体积之比为 (　　)\n   A. $\\frac{\\pi}{2}$\n   B. $\\frac{\\pi}{3}$\n   C. $\\frac{\\sqrt{3}\\pi}{3}$\n   D. $\\frac{\\sqrt{2}\\pi}{2}$\n\n2. (2026·连云港期中)已知一个红球和三个半径为 $3$ 的白球,这四个球两两外切,且它们都内切于一个半径为 $7$ 的黑球,则红球的表面积可以为 (　　)\n   A. $\\frac{49}{3}\\pi$\n   B. $\\frac{49}{2}\\pi$\n   C. $49\\pi$\n   D. $98\\pi$\n\n3. (2025·河北“五个一”名校联盟联考)如图,一个半球容器(有盖)的半径为 $10$ 分米,忽略容器的厚度,若在该容器内放入两个半径均为 $r$ 分米的球,则 $r$ 的最大值为 $\\underline{\\hspace{2cm}}$.\n\n![半球容器示意图](figure:fig2)\n\n# 第 3 讲 空间点、直线、平面之间的位置关系\n\n**课标要求** 1. 借助长方体,在直观认识空间点、直线、平面的位置关系的基础上,抽象出空间点、直线、平面的位置关系的定义. 2. 了解四个基本事实和一个定理、三个推论,并能运用其判断有关命题的真假,解决一些简单的证明问题.\n\n## 必备知识·自主排查\n\n### 知识梳理\n\n1. 与平面有关的基本事实及推论\n\n(1)四个基本事实\n\n基本事实 1:过$\\boxed{1}$一条直线上的三个点,有且只有一个平面.\n\n基本事实 2:如果一条直线上的$\\boxed{2}$在一个平面内,那么这条直线在这个平面内.\n\n基本事实 3:如果两个不重合的平面有一个公共点,那么它们有且只有$\\boxed{3}$过该点的公共直线.\n\n基本事实 4:平行于同一条直线的两条直线$\\boxed{4}$.\n\n(2)三个推论\n\n推论 1:经过一条直线和这条直线外一点,有且只有$\\boxed{5}$平面.\n\n推论 2:经过两条$\\boxed{6}$直线,有且只有一个平面.\n\n推论 3:经过两条$\\boxed{7}$直线,有且只有一个平面.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        344,
+        269,
+        486,
+        383
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/157-fig1.svg",
+      "kind": "source-trace",
+      "width": 256,
+      "height": 290,
+      "sourceDetail": "book/typeset/main/figures/157-fig1.webp",
+      "cropPixels": [
+        593,
+        656,
+        849,
+        946
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "6784c96512ca512e183f41b1a21916da1dfe4d344d09830fbca79499f453a392"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        797,
+        417,
+        922,
+        467
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/157-fig2.svg",
+      "kind": "source-trace",
+      "width": 239,
+      "height": 169,
+      "sourceDetail": "book/typeset/main/figures/157-fig2.webp",
+      "cropPixels": [
+        1379,
+        1014,
+        1618,
+        1183
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "785a4776c21e170694babb3855fc2f764e5df7e383d1327f823a19cbf253f9c1"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/157.webp",
+    "sha256": "d3072b626ca8bf3d32586e52144c828a228c1d79522a4954ac736f9165321298"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 2230,
+      "total_tokens": 3661,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1197
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

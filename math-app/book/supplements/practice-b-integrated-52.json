@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "practice-b-integrated-52",
+  "markdown": "# 新定义问题（PDF 第111—112页）独立解答\n\n## 111:1\n**解答：** 设 $E$ 的离心率为 $e$。$C_1,C_2$ 关于 $y=x$ 对称时，离心率不变，故 $e_1e_2=e^2$。由 $3$ 型定义得 $e^2=3$，即\n$$e^2=1+\\frac{b^2}{a^2}=3,$$\n所以 $\\frac ba=\\sqrt2$。\n\n注意：$E$ 的 $3$ 型双曲线是与 $E$ 关于 $y=x$ 对称的曲线。原曲线 $E$ 的渐近线为 $y=\\pm\\sqrt2x$，对称后渐近线斜率互为倒数，故为\n$$y=\\pm\\frac{a}{b}x=\\pm\\frac{\\sqrt2}{2}x.$$\n**结论：D。**\n\n## 111:2\n**解答：**\nA：坐标平面 $xOz$ 上点的特征是 $y=0$，方程为 $y=0$，正确。\n\nB：平面 $xOz$ 即 $y=0$，代入曲面得\n$$x^2-\\frac{z^2}{4}=1,$$\n在 $xOz$ 平面内是双曲线，正确。\n\nC：平面 $xOy$ 即 $z=0$，代入得\n$$x^2+y^2=1,$$\n是圆。按本题通常意义，椭圆要求长短半轴不相等，圆不作为椭圆，故C错误。\n\nD：直线参数方程为\n$$x=-1+t,\\quad y=-1,\\quad z=-2+2t.$$\n代入曲面左边：\n$$(-1+t)^2+(-1)^2-\\frac{(-2+2t)^2}{4}=1,$$\n恒成立，故整条直线在曲面 $C$ 上，D正确。\n\n**结论：ABD。**\n\n## 111:3\n**解答：** 由矩阵乘法得\n$$y_1=-f(a)+(a-1)f(b),\\qquad y_2=(b+1)f(a)+f(b),$$\n所以\n$$y_1+y_2=bf(a)+af(b).$$\n题设给出\n$$f(ab)=bf(a)+af(b). \\tag{1}$$\n\n令 $a=b=0$，得 $f(0)=0$，A正确。\n\n令 $b=1$，得 $f(a)=af(1)+f(a)$，故 $af(1)=0$ 对任意 $a$ 成立，所以 $f(1)=0$。再令 $a=b=-1$，得\n$$f(1)=-2f(-1),$$\n故 $f(-1)=0$，B错误。\n\n令 $b=-1$，由 (1) 得\n$$f(-a)=-f(a)+af(-1)=-f(a),$$\n故 $f(x)$ 为奇函数，D正确。若 $f(x)$ 又为偶函数，则 $f\\equiv0$，与不恒为 $0$ 矛盾，C错误。\n\n**结论：AD。**\n\n## 111:4\n**解答：**\nA：$g(x)=\\cosh x$ 在 $(-\\infty,0)$ 上递减，在 $(0,+\\infty)$ 上递增，不是定义域上的增函数，A错误。\n\nB：\n$$2f(x)g(x)=2\\cdot\\frac{e^x-e^{-x}}2\\cdot\\frac{e^x+e^{-x}}2=\\frac{e^{2x}-e^{-2x}}2=f(2x),$$\n正确。\n\nC：由恒等式 $2\\sinh u\\cosh v=\\sinh(u+v)+\\sinh(u-v)$，取 $u=\\frac{x-y}{2},v=\\frac{x+y}{2}$，得\n$$2f\\left(\\frac{x-y}{2}\\right)g\\left(\\frac{x+y}{2}\\right)=f(x)+f(-y)=f(x)-f(y),$$\n正确。\n\nD：$f(g(-x))=f(g(x))$，故 $f(g(x))$ 为偶函数；$g(f(-x))=g(-f(x))=g(f(x))$，故 $g(f(x))$ 也是偶函数，D正确。\n\n**结论：BCD。**\n\n## 111:5\n**解答：**\n$$\\cos(A,B)=\\frac{\\overrightarrow{OP}\\cdot\\overrightarrow{OQ}}{|\\overrightarrow{OP}||\\overrightarrow{OQ}|}=\\frac{\\sin\\alpha}{1}=\\sin\\alpha.$$\n余弦距离为\n$$1-\\sin\\alpha=\\frac{5+\\sqrt5}{5}=1+\\frac{\\sqrt5}{5},$$\n所以 $\\sin\\alpha=-\\frac{\\sqrt5}{5}$。于是\n$$\\cos2\\alpha=1-2\\sin^2\\alpha=1-2\\cdot\\frac{5}{25}=\\frac35.$$\n**结论：$\\frac35$。**\n\n## 111:6\n**解答：**\n### (1)\n数列为 $\\{a^n\\}$，条件为\n$$a^{n+2}+a^n>2a^{n+1}.$$\n因 $a>0$，除以 $a^n$ 得\n$$a^2+1>2a\\iff(a-1)^2>0\\iff a\\neq1.$$\n又 $a>0$，所以\n$$a\\in(0,1)\\cup(1,+\\infty).$$\n\n### (2)\n令 $d_n=a_{n+1}-a_n$。条件化为\n$$d_{n+1}>d_n.$$\n又 $a_n\\in\\mathbf Z$，故 $d_n\\in\\mathbf Z$。由 $a_1=1,a_2=2$，得 $d_1=1$，于是\n$$d_n\\ge n.$$\n因此\n$$a_m=a_1+\\sum_{k=1}^{m-1}d_k\\ge1+\\sum_{k=1}^{m-1}k=1+\\frac{m(m-1)}2.$$\n若 $m=65$，则\n$$a_{65}\\ge1+\\frac{65\\cdot64}{2}=2081>2027,$$\n故 $m\\le64$。\n\n构造 $m=64$：取\n$$d_1=1,d_2=2,\\ldots,d_{62}=62,d_{63}=73,$$\n且 $k\\ge64$ 时取 $d_k=k+10$，则 $d_n$ 严格递增且为整数。此时\n$$a_{64}=1+(1+2+\\cdots+62)+73=1+1953+73=2027.$$\n故 $m=64$ 可以达到。\n\n**结论：** (1) $(0,1)\\cup(1,+\\infty)$；(2) $m$ 的最大值为 $64$。\n\n## 112:7\n**解答：**\n### (1)\n$g(x)=\\sin x$ 不是“依赖函数”。取 $x_1=0$，则 $g(x_1)=0$，对任意 $x_2$ 都有 $g(x_1)g(x_2)=0\\neq1$，不存在满足条件的 $x_2$。\n\n### (2)\n$f(x)=2^{x-1}$ 在 $[m,n]$ 上严格递增，且 $f(x)>0$。条件\n$$f(x_1)f(x_2)=1$$\n等价于\n$$2^{x_1-1}\\cdot2^{x_2-1}=1\\iff x_1+x_2=2.$$\n因此对每个 $x_1\\in[m,n]$，必须且只需 $2-x_1\\in[m,n]$，即区间关于 $x=1$ 对称，所以\n$$m+n=2.$$\n按通常区间记法 $m<n$，故 $0<m<1$，$n=2-m$。于是\n$$mn=m(2-m)=1-(m-1)^2\\in(0,1).$$\n（若把退化区间 $[1,1]$ 也视为区间，则另有 $mn=1$；通常不取。）\n\n### (3)\n先由“依赖函数”条件确定 $a$。若 $\\frac43\\le a\\le4$，则 $h(a)=0$，对 $x_1=a$ 不可能使 $h(x_1)h(x_2)=1$，故必须 $a>4$。此时 $h(x)$ 在 $[\\frac43,4]$ 上严格递减，值域为\n$$[(a-4)^2,(a-\\frac43)^2].$$\n依赖条件要求该值域在倒数变换下不变，即\n$$(a-4)^2\\left(a-\\frac43\\right)^2=1.$$\n因 $a>4$，开方得\n$$(a-4)\\left(a-\\frac43\\right)=1.$$\n化简得\n$$3a^2-16a+13=0\\iff(3a-13)(a-1)=0,$$\n结合 $a>4$，得 $a=\\frac{13}{3}$。\n\n此时\n$$h(x)=\\left(x-\\frac{13}{3}\\right)^2.$$\n题设要求存在 $x\\in[\\frac43,4]$，使对任意 $t\\in\\mathbf R$，\n$$h(x)\\ge -t^2+(s-t)x+4.$$\n固定 $x>0$，右边作为 $t$ 的二次函数：\n$$-t^2+(s-t)x+4=-t^2-xt+sx+4,$$\n其最大值为\n$$\\frac{x^2}{4}+sx+4.$$\n故需存在 $x\\in[\\frac43,4]$，使\n$$h(x)\\ge\\frac{x^2}{4}+sx+4,$$\n即\n$$s\\le\\varphi(x):=\\frac{h(x)-\\frac{x^2}{4}-4}{x}.$$\n计算得\n$$\\varphi(x)=\\frac34x-\\frac{26}{3}+\\frac{133}{9x}.$$\n且\n$$\\varphi''(x)=\\frac{266}{9x^3}>0,$$\n所以 $\\varphi(x)$ 在 $[\\frac43,4]$ 上是凸函数，最大值在端点取得。\n$$\\varphi\\left(\\frac43\\right)=\\frac{41}{12},\\qquad \\varphi(4)=-\\frac{71}{36}.$$\n因此 $s$ 的最大值为 $\\frac{41}{12}$。\n\n**结论：** (1) 不是依赖函数；(2) $mn\\in(0,1)$（按通常区间记法）；(3) $s$ 的最大值为 $\\frac{41}{12}$。\n\n## 112:8\n**解答：**\n### (1)\n$$h(x)=2\\sin\\left(x+\\frac\\pi6\\right)=2\\left(\\sin x\\cos\\frac\\pi6+\\cos x\\sin\\frac\\pi6\\right)=\\sqrt3\\sin x+1\\cdot\\cos x.$$\n所以有序相伴向量为\n$$\\overrightarrow{OM}=(\\sqrt3,1).$$\n\n### (2)\n相伴向量为 $(0,2)$，故 $f(x)=2\\cos x$。于是\n$$h(x)=2\\cos x+|\\sin x|,\\quad x\\in[0,2\\pi].$$\n分段：\n$$h(x)=\\begin{cases}2\\cos x+\\sin x,&0\\le x\\le\\pi,\\\\2\\cos x-\\sin x,&\\pi<x\\le2\\pi.\\end{cases}$$\n两段均为振幅 $\\sqrt5$ 的三角函数型。第一段在 $x=\\arctan\\frac12$ 处取最大值 $\\sqrt5$；第二段在 $x=2\\pi-\\arctan\\frac12$ 处取最大值 $\\sqrt5$。端点值：\n$$h(0)=2,\\quad h(\\pi)=-2,\\quad h(2\\pi)=2.$$\n水平线 $y=k$ 与图象交点个数：\n- $k<-2$：$0$ 个；\n- $k=-2$：$1$ 个；\n- $-2<k<2$：$2$ 个；\n- $k=2$：$4$ 个；\n- $2<k<\\sqrt5$：$4$ 个；\n- $k=\\sqrt5$：$2$ 个；\n- $k>\\sqrt5$：$0$ 个。\n因此恰有两个不同交点时\n$$k\\in(-2,2)\\cup\\{\\sqrt5\\}.$$\n\n### (3)\n当 $m=-2$ 时，$f(x)=-2\\sin x$。设 $[a,b]$ 为“和谐区间”，则\n$$f([a,b])=[a,b].$$\n因 $f$ 的值域为 $[-2,2]$，故 $[a,b]\\subseteq[-2,2]$。\n\n若 $[a,b]$ 不含极值点 $-\\frac\\pi2,\\frac\\pi2$，则位于某个单调区间内：\n- 在 $[-2,-\\frac\\pi2]$ 上 $f(x)>0$，而 $x<0$，不可能；\n- 在 $[\\frac\\pi2,2]$ 上 $f(x)<0$，而 $x>0$，不可能；\n- 在 $[-\\frac\\pi2,\\frac\\pi2]$ 上 $f$ 严格递减，需 $f(a)=b,f(b)=a$。由 $a=-2\\sin b,b=-2\\sin a$ 可推出 $a+b<0$ 与 $a+b>0$ 矛盾，故无此类和谐区间。\n\n若 $[a,b]$ 含极值点。若含 $-\\frac\\pi2$，则最大值 $2$，故 $b=2$；此时区间右端为 $2>\\frac\\pi2$，也含 $\\frac\\pi2$，最小值 $-2$，故 $a=-2$。若含 $\\frac\\pi2$，同理也推出 $a=-2,b=2$。因此只能是\n$$[a,b]=[-2,2].$$\n验证：$f([-2,2])=[-2,2]$，成立。\n\n**结论：** (1) $\\overrightarrow{OM}=(\\sqrt3,1)$；(2) $k\\in(-2,2)\\cup\\{\\sqrt5\\}$；(3) 存在唯一“和谐区间” $[-2,2]$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "111:1",
+    "111:2",
+    "111:3",
+    "111:4",
+    "111:5",
+    "111:6",
+    "112:7",
+    "112:8"
+  ],
+  "checks": [
+    "111:1 独立计算：e^2=1+(b/a)^2=3，得 b/a=√2；E 的 3 型双曲线是 E 关于 y=x 的对称曲线，其渐近线为 y=±(a/b)x=±√2/2x，故选 D。",
+    "111:2 代入验证：x=-1+t,y=-1,z=-2+2t 时曲面左边恒为 1；xOy 截得圆 x^2+y^2=1，故 C 错。答案 ABD。",
+    "111:3 由 f(ab)=bf(a)+af(b)，得 f(0)=0,f(1)=0,f(-1)=0,f(-x)=-f(x)，故 AD。",
+    "111:4 双曲函数恒等式验证：2f(x)g(x)=f(2x)，2f((x-y)/2)g((x+y)/2)=f(x)-f(y)，且两个复合函数均为偶函数。答案 BCD。",
+    "111:5 由余弦距离得 1-sinα=1+√5/5，故 sinα=-√5/5，cos2α=1-2(1/5)=3/5。",
+    "111:6 (1) 条件化为 (a-1)^2>0，得 (0,1)∪(1,+∞)；(2) d_n 严格递增且 d_1=1，故 m=65 时 a_65≥2081>2027；构造 d_1=1,…,d_62=62,d_63=73 得 a_64=2027，故最大 m=64。",
+    "112:7 (1) 取 x1=0 即不存在 x2；(2) x1+x2=2，按通常 m<n 得 mn∈(0,1)；(3) 由依赖条件得 a=13/3，再求 φ(x) 最大值，端点比较得 s_max=41/12。",
+    "112:8 (1) 化为 √3 sinx+cosx，向量为 (√3,1)；(2) 分段讨论水平线交点个数，恰有两个时 k∈(-2,2)∪{√5}；(3) 在 [-2,2] 上分析单调性与极值，唯一和谐区间为 [-2,2]。"
+  ],
+  "source": {
+    "digest": "1339ddae2a8a0fd72637e18c9b7e140582a403178bfc4816f3aa0457c07a774d",
+    "pages": [
+      {
+        "volume": "practice-b",
+        "page": 111,
+        "sha256": "532aade2152ed2ba5b4847f4fb4a55cea9948ba8d9dccb09d426a0d44a1ba189"
+      },
+      {
+        "volume": "practice-b",
+        "page": 112,
+        "sha256": "e4506d5576bf01ae055a50a43cc5b2c2aa74d119a64f894b6d83e940a538292d"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 23854,
+        "completion_tokens_details": {
+          "reasoning_tokens": 18876
+        },
+        "prompt_tokens": 3124,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 128
+        },
+        "total_tokens": 26978
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 16877,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 8041,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 24918
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "111:1 原候选把“E 的 3 型双曲线”误认为 E 本身，得到 B。实际应求 E 关于 y=x 对称的曲线，其渐近线斜率为 E 的倒数，即 y=±√2/2x，正确答案为 D。"
+    ],
+    "unresolved": []
+  }
+}

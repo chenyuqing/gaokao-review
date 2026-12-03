@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 51,
+  "kind": "transcription",
+  "markdown": "# 第11讲 函数与方程\n\n**课标要求** 1. 结合学过的函数图象，了解函数零点与方程解的关系. 2. 了解函数零点存在定理，探索用二分法求方程近似解的思路. 3. 了解用二分法求方程近似解具有一般性.\n\n## 落实 $\\Rightarrow$ 必备知识\n\n### [理 $\\Rightarrow$ 主干知识]\n\n**1. 函数的零点**\n\n(1) 概念：对于一般函数 $y=f(x)$，我们把使 $f(x)=0$ 的实数 $x$ 叫做函数 $y=f(x)$ 的零点.\n\n(2) 方程的实数解，函数的图象与 $x$ 轴的公共点的横坐标，函数的零点三者之间的联系：\n\n下列三个命题互相等价（原图三组双向箭头）：\n\n- 函数 $y=f(x)$ 有零点。\n- 函数 $y=f(x)$ 的图象与 $x$ 轴有公共点。\n- 方程 $f(x)=0$ 有实数解。\n\n**提醒** 函数的零点不是函数 $y=f(x)$ 的图象与 $x$ 轴的交点，而是 $y=f(x)$ 的图象与 $x$ 轴交点的横坐标，也就是说函数的零点不是一个点，而是一个实数.\n\n**2. 函数零点的判断**\n\n| 条件 | (1)函数 $y=f(x)$ 在区间 $[a,b]$ 上的图象是一条①__________的曲线；<br>(2)②__________ |\n| --- | --- |\n| 结论 | 函数 $y=f(x)$ 在区间 $(a,b)$ 内至少有一个零点，即存在 $c\\in(a,b)$，使得③__________，这个 $c$ 也就是方程 $f(x)=0$ 的解 |\n\n**3. 二分法**\n\n| 条件 | (1)函数 $y=f(x)$ 的图象在区间 $[a,b]$ 上④__________；<br>(2)在区间端点的函数值满足⑤__________ |\n| --- | --- |\n| 方法 | 不断地把函数 $y=f(x)$ 的零点所在区间⑥__________，使所得区间的两个端点逐步⑦__________，进而得到零点近似值 |\n\n**常用结论**\n\n1. $f(a)f(b)<0$ 是连续函数 $y=f(x)$ 在闭区间 $[a,b]$ 上有零点的充分不必要条件.\n2. 连续不断的函数 $y=f(x)$，其相邻两个零点之间的所有函数值保持同号.\n3. 若函数 $f(x)$ 在 $[a,b]$ 上是单调函数，且 $f(x)$ 的图象连续不断，$f(a)f(b)<0\\Rightarrow$ 函数 $f(x)$ 在区间 $[a,b]$ 上有且只有一个零点.\n\n### [练 $\\Rightarrow$ 基本技能]\n\n1. 函数 $f(x)=3^x+2x-4$ 的零点所在的区间为（    ）\nA. $(0,1)$  B. $(1,2)$\nC. $(2,3)$  D. $(3,4)$\n\n2. （必修第一册 $P_{155} T_2$ 改编）已知函数 $y=f(x)$ 的图象是一条连续不断的曲线，部分对应关系如表所示，则该函数的零点个数至少为（    ）\n\n| $x$ | 1 | 2 | 3 | 4 | 5 | 6 |\n| --- | --- | --- | --- | --- | --- | --- |\n| $y$ | 126.1 | 15.15 | -3.92 | 16.78 | -45.6 | -232.64 |\n\nA. 2  B. 3\nC. 4  D. 5\n\n3. （多选）下列函数图象与 $x$ 轴均有交点，其中不能用二分法求其零点的是（    ）\n\n![四种函数图象](figure:fig2)\n\n（图内标签：A，B，C，D；坐标轴标注 $x,y$ 与原点 $O$）\n\n4. 函数 $f(x)=\\lg x+\\lg(x-3)-1$ 的零点为 __________.\n\n5. 设函数 $f(x)=\\ln(\\lvert x\\rvert+1)$，$g(x)=-x^2+a$，若曲线 $y=f(x)$ 与曲线 $y=g(x)$ 有两个交点，则实数 $a$ 的取值范围是 __________.",
+  "figures": [
+    {
+      "id": "fig2",
+      "bbox": [
+        514,
+        642,
+        908,
+        718
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/051-fig2.svg",
+      "kind": "source-trace",
+      "width": 685,
+      "height": 188,
+      "sourceDetail": "book/typeset/innovation/figures/051-fig2.webp",
+      "cropPixels": [
+        893,
+        1576,
+        1578,
+        1764
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "752fa2b95d746f3577faae53fdbb29a1d4136a500241048a45a4a639988e9a00",
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-0.png",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-0.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/051.webp",
+    "sha256": "3328d0f37dcd8dc8c74415d8146a68d81c4fef4c1bd167f6b749131a7ca9ff1f"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9467,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10818
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "按放大原页将文字框图转为完整正文；题目条件未变。",
+        "evidence": "tmp/typeset/review-detail/remaining-round8/innovation-051-text.png"
+      }
+    ]
+  }
+}

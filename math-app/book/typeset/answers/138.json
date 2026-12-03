@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 138,
+  "kind": "transcription",
+  "markdown": "所以 \\(a\\) 在 \\(b\\) 上的投影向量为 \\(\\frac{a\\cdot b}{\\lvert b\\rvert^2}\\cdot b=\\frac{45}{(9\\sqrt5)^2}(9,18)=(1,2)\\).\n答案:(1,2)\n\n11.解析:由 \\(a=(-1,1),b=(0,2)\\),得 \\(\\lvert a\\rvert=\\sqrt2,\\lvert b\\rvert=2,a\\cdot b=-1\\times0+1\\times2=2\\),则 \\(\\cos\\theta=\\frac{a\\cdot b}{\\lvert a\\rvert\\lvert b\\rvert}=\\frac{2}{\\sqrt2\\times2}=\\frac{\\sqrt2}{2}\\).又 \\(\\theta\\in[0,\\pi]\\),所以 \\(\\theta=\\frac{\\pi}{4}\\),则 \\(\\sin\\theta=\\frac{\\sqrt2}{2}\\).又 \\(\\lvert a\\times b\\rvert=\\lvert a\\rvert\\cdot\\lvert b\\rvert\\cdot\\sin\\theta\\),所以 \\(\\lvert a\\times b\\rvert=\\sqrt2\\times2\\times\\frac{\\sqrt2}{2}=2\\).\n答案:2\n\n12.解:(1)因为 \\(z_1=1+i,z_2=2+mi\\),\n所以 \\(\\frac{z_2}{z_1}=\\frac{2+mi}{1+i}=\\frac{(2+mi)(1-i)}{(1+i)(1-i)}=\\frac{(2+m)+(m-2)i}{2}=\\frac{2+m}{2}+\\frac{m-2}{2}i\\).\n由 \\(\\frac{z_2}{z_1}\\) 为纯虚数得 \\(\\begin{cases}2+m=0,\\\\m-2\\ne0,\\end{cases}\\)\n解得 \\(m=-2\\).\n\n(2)由(1)可知 \\(\\frac{z_2}{z_1}=\\frac{2+m}{2}+\\frac{m-2}{2}i\\),由 \\(\\frac{z_2}{z_1}\\in\\mathbf R\\),得 \\(m-2=0\\),解得 \\(m=2\\),则 \\(z_2=2+2i\\),所以 \\(3z_1+iz_2=3+3i+2i-2=1+5i\\),\n所以 \\(3z_1+iz_2\\) 的实部为1,虚部为5,故实部与虚部之和为 \\(1+5=6\\).\n\n13.解:(1)因为 \\(E\\) 是 \\(BC\\) 边的中点,\\(F\\) 是边 \\(CD\\) 上靠近点 \\(C\\) 的三等分点,\n所以 \\(\\overrightarrow{EF}=\\overrightarrow{EC}+\\overrightarrow{CF}=\\frac12\\overrightarrow{BC}+\\frac13\\overrightarrow{CD}\\).\n在矩形 \\(ABCD\\) 中,\\(\\overrightarrow{BC}=\\overrightarrow{AD},\\overrightarrow{CD}=-\\overrightarrow{AB}\\),\n所以 \\(\\overrightarrow{EF}=-\\frac13\\overrightarrow{AB}+\\frac12\\overrightarrow{AD}\\),即 \\(\\lambda=-\\frac13,\\mu=\\frac12\\),则 \\(\\lambda+\\mu=-\\frac13+\\frac12=\\frac16\\).\n\n(2)以点 \\(A\\) 为坐标原点,\\(AB,AD\\) 所在直线分别为 \\(x\\) 轴、\\(y\\) 轴建立平面直角坐标系,如图所示,则 \\(A(0,0)\\), \\(E(\\sqrt3,1)\\).设 \\(F(x,2),0\\le x\\le\\sqrt3\\),所以 \\(\\overrightarrow{AF}=(x,2),\\overrightarrow{EF}=(x-\\sqrt3,1)\\),所以 \\(\\overrightarrow{AF}\\cdot\\overrightarrow{EF}=x^2-\\sqrt3x+2=\\left(x-\\frac{\\sqrt3}{2}\\right)^2+\\frac54,0\\le x\\le\\sqrt3\\),所以 \\(\\overrightarrow{AF}\\cdot\\overrightarrow{EF}\\) 的取值范围为 \\(\\left[\\frac54,2\\right]\\).\n\n![矩形ABCD中E、F位置示意图](figure:fig1)\n\n14.解:(1)由题意可知 \\(\\angle POA=\\theta=\\frac{\\pi}{3}\\),\n则 \\(\\angle QOA=\\frac{\\pi}{3}+\\frac{\\pi}{2}=\\frac{5\\pi}{6}\\),\n所以 \\(\\overrightarrow{OA}\\cdot\\overrightarrow{QA}=\\overrightarrow{OA}\\cdot(\\overrightarrow{OA}-\\overrightarrow{OQ})=\\overrightarrow{OA}^2-\\overrightarrow{OA}\\cdot\\overrightarrow{OQ}=2^2-2\\times1\\times\\cos\\frac{5\\pi}{6}=4+\\sqrt3\\).\n\n(2)由题意可知 \\(P(\\cos\\theta,\\sin\\theta),Q(\\cos\\varphi,\\sin\\varphi)\\).\n因为 \\(\\cos\\varphi=\\cos\\left(\\theta+\\frac{\\pi}{2}\\right)=-\\sin\\theta\\),\n\\(\\sin\\varphi=\\sin\\left(\\theta+\\frac{\\pi}{2}\\right)=\\cos\\theta\\),\n所以 \\(Q(-\\sin\\theta,\\cos\\theta)\\),所以 \\(\\overrightarrow{AP}=(\\cos\\theta-2,\\sin\\theta),\\overrightarrow{BQ}=(-\\sin\\theta+2,\\cos\\theta)\\),\n所以 \\(f(\\theta)=\\overrightarrow{AP}\\cdot\\overrightarrow{BQ}=(\\cos\\theta-2)(2-\\sin\\theta)+\\sin\\theta\\cos\\theta=2\\cos\\theta-\\sin\\theta\\cos\\theta+2\\sin\\theta-4+\\sin\\theta\\cos\\theta=2\\sqrt2\\sin\\left(\\theta+\\frac{\\pi}{4}\\right)-4\\).\n当 \\(\\theta+\\frac{\\pi}{4}=2k\\pi+\\frac{\\pi}{2}(k\\in\\mathbf Z)\\),即 \\(\\theta=2k\\pi+\\frac{\\pi}{4}(k\\in\\mathbf Z)\\) 时,\\(f(\\theta)\\) 取得最大值,最大值为 \\(2\\sqrt2-4\\).\n\n第六章 数列\n第1讲 数列的概念及简单表示法\n1.解析:选C.由数列 \\(\\sqrt2,\\sqrt5,2\\sqrt2,\\cdots\\) 的前3项 \\(\\sqrt2,\\sqrt5,\\sqrt8\\) 可知,数列的通项公式为 \\(a_n=\\sqrt{2+3(n-1)}=\\sqrt{3n-1}\\),由 \\(\\sqrt{3n-1}=2\\sqrt5\\),解得 \\(n=7\\).\n\n2.解析:选A.因为数列 \\(\\{a_n\\}\\) 的前 \\(n\\) 项和为 \\(S_n\\),点 \\((n,S_n)\\) 在函数 \\(f(x)=2^x-1\\) 的图象上,所以 \\(S_n=2^n-1\\),故 \\(a_3=S_3-S_2=(2^3-1)-(2^2-1)=4\\).\n\n3.解析:选D.因为 \\(a_1=6,a_{n+1}=\\frac{1+a_n}{1-a_n}\\),\n所以 \\(a_2=\\frac{1+6}{1-6}=-\\frac75,a_3=\\frac{1-\\frac75}{1+\\frac75}=-\\frac16\\),\n\\(a_4=\\frac{1-\\frac16}{1+\\frac16}=\\frac57,a_5=\\frac{1+\\frac57}{1-\\frac57}=6,\\cdots\\),\n所以 \\(\\{a_n\\}\\) 是周期为4的周期数列,故 \\(a_{2026}=a_{2026\\bmod4}=a_2\\)【待核对】.\n\n4.解析:选D.令 \\(a_n=2^n-11<0\\),因为 \\(n\\in\\mathbf N^*\\),\n所以解得 \\(n=1,2,3\\),所以数列 \\(\\{a_n\\}\\) 的前3项为负数,从第4项起为正数,所以 \\(S_n\\) 的最小值为 \\(S_4=-2^1-11+2^2-11+2^3-11+2^4-11=14-33=-19\\)【待核对】.\n\n5.解析:选A.由于数列 \\(\\{a_n\\}\\) 中,\\(a_1=\\frac13\\),前 \\(n\\) 项和 \\(S_n=n(2n-1)a_n\\),那么当 \\(n\\ge2\\) 时,\\(S_{n-1}=(n-1)(2n-3)a_{n-1}\\),两式相减可得,\\(a_n=n(2n-1)a_n-(n-1)(2n-3)a_{n-1}\\),所以 \\((2n+1)a_n=(2n-3)a_{n-1}\\),\\(\\frac{a_n}{a_{n-1}}=\\frac{2n-3}{2n+1}\\),由累乘法可得 \\(a_n=\\frac{a_n}{a_{n-1}}\\cdot\\frac{a_{n-1}}{a_{n-2}}\\cdot\\cdots\\cdot\\frac{a_2}{a_1}\\cdot a_1=\\frac{2n-3}{2n+1}\\times\\frac{2n-5}{2n-1}\\times\\frac{2n-7}{2n-3}\\times\\cdots\\times\\frac{3}{5}\\times\\frac{1}{3}\\times\\frac{1}{3}=\\frac{1}{(2n-1)(2n+1)}(n\\ge2)\\),又因为 \\(a_1=\\frac13\\) 满足上式,所以数列 \\(\\{a_n\\}\\) 的通项公式为 \\(a_n=\\frac{1}{(2n-1)(2n+1)}\\).\n\n6.解析:选ACD.由题意可得 \\(a_{n+1}=1-\\frac1{a_n}\\),依次写出数列 \\(\\{a_n\\}\\) 的前6项:\\(2,\\frac12,-1,2,\\frac12,-1\\),所以数列 \\(\\{a_n\\}\\) 的最小正周期 \\(T=3\\).\n\\(2a_2=2\\times\\frac12=1\\),故A正确;\n\\(a_4=2\\),故B错误;\n由 \\(2026=3\\times675+1\\),得 \\(a_{2026}=a_1=2\\),故C正确;\n\\(2S_{2026}=2\\times n\\times(a_1+a_2+a_3)=3n\\)【待核对】,故D正确.\n\n7.解析:由题图可知,\\(a_1=1=5\\times1-4,a_2=6=5\\times2-4,a_3=11=5\\times3-4,a_4=16=5\\times4-4=16,\\cdots\\),归纳得 \\(a_n=5n-4\\).\n答案:\\(5n-4\\)\n\n8.解析:因为 \\(a_{n+1}a_n+1=a_{n+1}\\),\n所以 \\(a_{n+1}a_n+1=a_{n+1}\\),又 \\(a_2=2\\),故 \\(2a_1+1=2\\),\n可得 \\(a_1=\\frac12\\),由 \\(a_{n+1}a_n+1=a_{n+1}\\),得 \\(a_{n+1}=\\frac{1}{1-a_n}\\),所以 \\(a_3=-1,a_4=\\frac12\\),\n所以数列 \\(\\{a_n\\}\\) 是周期为3的周期数列,\n又 \\(a_1+a_2+a_3=\\frac32,a_{2026}=a_1=\\frac12\\).\n所以 \\(S_{10}=3\\times\\frac32+\\frac12=5\\).\n答案:5\n\n9.解:(1)当 \\(n=1\\) 时,\\(2S_1=3+1=4\\),解得 \\(a_1=S_1=2\\);\n当 \\(n\\ge2\\) 时,\\(2a_n=2S_n-2S_{n-1}=3n^2+n-[3(n-1)^2+(n-1)]=6n-2\\),即 \\(a_n=3n-1\\).\n因为 \\(a_1=2\\) 也满足 \\(a_n=3n-1\\),所以 \\(a_n=3n-1\\).\n\n(2)由(1)得 \\(b_n=(27-3n)\\cdot2^n\\),所以 \\(b_{n+1}-b_n=[27-3(n+1)]\\cdot2^{n+1}-(27-3n)\\cdot2^n=(21-3n)\\cdot2^n\\),\n所以当 \\(n<7\\) 时,\\(b_{n+1}-b_n>0\\),即 \\(b_{n+1}>b_n\\);\n当 \\(n=7\\) 时,\\(b_{n+1}-b_n=0\\),即 \\(b_8=b_7\\);\n当 \\(n>7\\) 时,\\(b_{n+1}-b_n<0\\),即 \\(b_{n+1}<b_n\\),\n所以 \\(b_1<b_2<\\cdots<b_7=b_8>b_9>b_{10}>\\cdots\\),\n故当 \\(n=7\\) 或 \\(n=8\\) 时,\\(b_n\\) 取得最大值.\n\n10.解析:选D.因为 \\(S_n+na_n=1\\),所以当 \\(n=1\\) 时,得 \\(2a_1=1\\),即 \\(a_1=\\frac12\\),\n当 \\(n\\ge2\\) 时,\\(S_n+na_n=S_{n-1}+(n-1)a_{n-1}=1\\),\n所以 \\((n+1)a_n=(n-1)a_{n-1}\\).\n因为 \\(a_1=\\frac12\\),所以 \\(a_n\\ne0\\),所以 \\(\\frac{a_n}{a_{n-1}}=\\frac{n-1}{n+1}\\),\n此时 \\(a_n=\\frac{a_n}{a_{n-1}}\\times\\frac{a_{n-1}}{a_{n-2}}\\times\\cdots\\times\\frac{a_3}{a_2}\\times\\frac{a_2}{a_1}\\times a_1=\\frac{n-1}{n+1}\\times\\frac{n-2}{n}\\times\\frac{n-3}{n-1}\\times\\cdots\\times\\frac{3}{5}\\times\\frac{2}{4}\\times\\frac{1}{3}\\times\\frac12=\\frac{1}{n(n+1)}(n\\ge2)\\),\n当 \\(n=1\\) 时,\\(a_1=\\frac12\\) 也满足该式,\n所以 \\(a_n=\\frac{1}{n(n+1)}\\),则 \\(S_n=1-na_n=1-\\frac{1}{n+1}\\),\n若 \\(S_n=1-\\frac{1}{n+1}>0.99\\),则 \\(n>99\\) 且 \\(n\\in\\mathbf N^*\\),\n故所求 \\(n\\) 的最小值为100.\n\n11.解析:选C.将“拐角数”排列(第一行),并作出相邻两项的差(第二行),得\n$$\\begin{array}{cccccc}3&7&13&21&31&43&\\cdots\\\\4&6&8&10&12&\\cdots\\end{array}$$\n设第 \\(n\\) 个“拐角数”为 \\(a_n\\),则易得 \\(a_1=3,a_n-a_{n-1}=2n(n\\ge2)\\),则 \\(a_n=(a_n-a_{n-1})+(a_{n-1}-a_{n-2})+\\cdots+(a_2-a_1)+a_1=2n+(n-1)+(n-2)+\\cdots+2+3=2\\cdot\\frac{(2+n)(n-1)}{2}+3=n^2+n+1(n\\ge2)\\).\n当 \\(n=1\\) 时,\\(a_1=3\\) 也符合上式,所以 \\(a_n=n^2+n+1(n\\in\\mathbf N^*)\\).当 \\(n=9\\) 时,\\(a_9=9^2+9+1=91\\).选项A,B,D中的数均不满足 \\(a_n=n^2+n+1\\).\n\n12.解析:因为各项均为正数的数列 \\(\\{a_n\\}\\) 的“匀称值”为 \\(G_n=\\frac{a_1+2a_2+3a_3+\\cdots+na_n}{n}=n+2\\),",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        171,
+        543,
+        293,
+        695
+      ],
+      "caption": "矩形ABCD中E、F位置示意图",
+      "src": "book/typeset/answers/figures/138-fig1.webp",
+      "kind": "source-detail",
+      "width": 212,
+      "height": 373
+    }
+  ],
+  "uncertain": [
+    "中栏第3题末尾 a_{2026}=...=a_2 的中间等式模糊",
+    "中栏第4题 S_4 展开式中的数值模糊",
+    "中栏第6题末尾 2S_{2026}=... 的等式模糊"
+  ],
+  "source": {
+    "asset": "book/answers/pages/138.webp",
+    "sha256": "b90b34934a6246f1d3682932a74929d03710dad43b5827e2f436941256f21fd5"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19306,
+      "completion_tokens_details": {
+        "reasoning_tokens": 15057
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1152
+      },
+      "total_tokens": 20657
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

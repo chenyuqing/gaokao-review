@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 251,
+  "kind": "transcription",
+  "markdown": "# 第 7 讲 超几何分布、二项分布与正态分布\n\n**课标要求** 1. 理解伯努利试验，掌握二项分布及其数字特征，并能解决简单的实际问题。 2. 了解超几何分布，并能解决简单的实际问题。 3. 了解服从正态分布的随机变量，通过具体实例，了解正态分布的特征、均值、方差及其含义。\n\n**必备知识 · 自主排查**\n\n**知识梳理**\n\n1. 伯努利试验与二项分布\n\n(1)伯努利试验：只包含①________可能结果的试验叫做伯努利试验；将一个伯努利试验独立地重复进行 $n$ 次所组成的随机试验称为②________。\n\n(2)二项分布：一般地，在 $n$ 重伯努利试验中，设每次试验中事件 $A$ 发生的概率为 $p(0<p<1)$，用 $X$ 表示事件 $A$ 发生的次数，则 $X$ 的分布列为 $P(X=k)=$③________，$k=0,1,2,\\cdots,n$。如果随机变量 $X$ 的分布列具有上式的形式，则称随机变量 $X$ 服从二项分布，记作④________。\n\n(3)二项分布的均值、方差\n\n若 $X\\sim B(n,p)$，则 $E(X)=$⑤________，$D(X)=$⑥________。\n\n2. 超几何分布\n\n一般地，假设一批产品共有 $N$ 件，其中有 $M$ 件次品。从 $N$ 件产品中随机抽取 $n$ 件（不放回），用 $X$ 表示抽取的 $n$ 件产品中的次品数，则 $X$ 的分布列为 $P(X=k)=$⑦________，$k=m,m+1,m+2,\\cdots,r$。其中 $n,N,M\\in\\mathbf{N}^{*}$，$M\\leqslant N$，$n\\leqslant N$，$m=\\max\\{0,n-N+M\\}$，$r=\\min\\{n,M\\}$。如果随机变量 $X$ 的分布列具有上式的形式，那么称随机变量 $X$ 服从超几何分布。\n\n3. 正态分布\n\n(1)定义：若随机变量 $X$ 的概率分布密度函数为 $f(x)=\\frac{1}{\\sigma\\sqrt{2\\pi}}e^{-\\frac{(x-\\mu)^2}{2\\sigma^2}}$，$x\\in\\mathbf{R}$，其中 $\\mu\\in\\mathbf{R},\\sigma>0$ 为参数，则称随机变量 $X$ 服从正态分布，记为⑧________。\n\n(2)正态曲线的特点\n\n①曲线是单峰的，它关于直线⑨________对称；\n\n②曲线在⑩________处达到峰值 $\\frac{1}{\\sigma\\sqrt{2\\pi}}$；\n\n③当 $\\lvert x\\rvert$ 无限增大时，曲线无限接近 $x$ 轴。\n\n(3)$3\\sigma$ 原则\n\n①$P(\\mu-\\sigma\\leqslant X\\leqslant\\mu+\\sigma)\\approx 0.682\\,7$；\n\n②$P(\\mu-2\\sigma\\leqslant X\\leqslant\\mu+2\\sigma)\\approx 0.954\\,5$；\n\n③$P(\\mu-3\\sigma\\leqslant X\\leqslant\\mu+3\\sigma)\\approx 0.997\\,3$。\n\n**常用结论**\n\n1. 对于正态分布 $X\\sim N(\\mu,\\sigma^2),E(X)=\\mu,D(X)=\\sigma^2.$ \n\n2. 当 $X\\sim B(n,p)$ 时，$P(X=k)$ 的最大值：\n\n若 $(n+1)p$ 是正整数，则 $k=(n+1)p$ 或 $k=(n+1)p-1$ 时，$P(X=k)$ 取得最大值；\n\n若 $(n+1)p$ 不是正整数，则 $k=[(n+1)p]$(不大于 $(n+1)p$ 的最大整数)时，$P(X=k)$ 取得最大值。\n\n3. 超几何分布有时也记为 $X\\sim H(n,M,N)$，其均值 $E(X)=\\frac{nM}{N}$。\n\n**自我诊断**\n\n1. 判断正误(正确的打“√”，错误的打“×”)\n\n(1)$X$ 表示 $n$ 次重复抛掷 1 枚骰子出现点数是 2 的倍数的次数，则 $X$ 服从二项分布。 （  ）\n\n(2)从 4 名男演员和 3 名女演员中选出 4 人，其中女演员的人数 $X$ 服从超几何分布。 （  ）",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/251.webp",
+    "sha256": "7429b94dc9b71d91cfed842963118976b0722e83c164f6df5b8ae99eb55f6427"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "prompt_tokens": 1367,
+      "completion_tokens": 9540,
+      "total_tokens": 10907,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8387
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

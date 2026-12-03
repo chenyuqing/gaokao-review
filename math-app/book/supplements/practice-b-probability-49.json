@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "practice-b-probability-49",
+  "markdown": "按可见PDF第103—104页题号解答。\n\n### 103页 第1题\n**答案：C。** 有放回取两球，和的最小值为 $1+1=2$，最大值为 $5+5=10$，且 $2$ 到 $10$ 的整数均可取到，故选 C。\n\n### 103页 第2题\n**答案：C。** $P(\\xi<5)=P(\\xi=1,2,3,4)=\\frac4n=\\frac14$，故 $n=16$。\n\n### 103页 第3题\n**答案：A。** $X=1,2,3$。$P(X=1)=\\frac23$，$P(X=2)=\\frac13\\cdot\\frac23=\\frac29$，$P(X=3)=\\left(\\frac13\\right)^2=\\frac19$。所以\n$$E(X)=1\\cdot\\frac23+2\\cdot\\frac29+3\\cdot\\frac19=\\frac{13}{9}.$$\n故选 A。\n\n### 103页 第4题\n**答案：D。** 对股票 A：$E(X)=-2\\times0.1+0\\times0.3+2\\times0.6=1$，$D(X)=(-2)^2\\times0.1+2^2\\times0.6-1^2=1.8$。对股票 B：$E(Y)=0\\times0.3+1\\times0.4+2\\times0.3=1$，$D(Y)=1^2\\times0.4+2^2\\times0.3-1^2=0.6$。期望相同，B 的方差更小、风险更小，故选 D。\n\n### 103页 第5题（多选）\n**答案：AD。** $X$ 可取 $1,2,3$。\n$$P(X=1)=\\frac12\\cdot\\frac34=\\frac38,\\quad P(X=2)=\\frac12\\cdot\\frac14+\\frac12\\cdot\\frac34=\\frac12,\\quad P(X=3)=\\frac12\\cdot\\frac14=\\frac18.$$\n所以 A 对，B 错。$E(X)=1\\cdot\\frac38+2\\cdot\\frac12+3\\cdot\\frac18=\\frac74$，$E(Y)=3-E(X)=\\frac54$，C 错。又 $Y=3-X$，故 $D(X)=D(Y)$，D 对。\n\n### 103页 第6题\n**答案：$\\frac{208}{9}$。** 两球数字之积 $X$ 的分布列为\n\n| $X$ | $1$ | $2$ | $3$ | $4$ | $6$ | $9$ |\n|---|---|---|---|---|---|---|\n| $P$ | $\\frac19$ | $\\frac29$ | $\\frac29$ | $\\frac19$ | $\\frac29$ | $\\frac19$ |\n\n$E(X)=4$，$E(X^2)=\\frac{196}{9}$，$D(X)=\\frac{196}{9}-16=\\frac{52}{9}$。故 $D(2X-1)=2^2D(X)=4\\cdot\\frac{52}{9}=\\frac{208}{9}$。\n\n### 103页 第7题\n**答案：**(1) $\\frac35$；(2) 分布列 $P(X=1)=\\frac15,\\ P(X=3)=\\frac35,\\ P(X=5)=\\frac15$，$E(X)=3$。\n\n(1) $P(\\text{男生})=\\frac23\\cdot\\frac36+\\frac13\\cdot\\frac45=\\frac35$。\n\n(2) 设调入乙队的 $2$ 人中男生数为 $k$，则 $k=0,1,2$，且\n$$P(k=0)=\\frac{\\binom30\\binom32}{\\binom62}=\\frac15,\\quad P(k=1)=\\frac{\\binom31\\binom31}{\\binom62}=\\frac35,\\quad P(k=2)=\\frac{\\binom32\\binom30}{\\binom62}=\\frac15.$$\n乙队原为 $4$ 男 $1$ 女，调入后男生 $4+k$ 人，女生 $1+(2-k)=3-k$ 人，故 $X=(4+k)-(3-k)=1+2k$。所以 $X=1,3,5$，分布列同上，均值 $E(X)=1\\cdot\\frac15+3\\cdot\\frac35+5\\cdot\\frac15=3$。\n\n### 103页 第8题\n**答案：A。** 设 $a=P(X=1,Y=1)$。由 $P(X=1)=\\frac13$ 得 $P(X=1,Y=0)=\\frac13-a$；由 $P(Y=0)=\\frac13$ 得 $P(X=0,Y=0)=a$。又 $P(X=Y)=P(X=0,Y=0)+P(X=1,Y=1)=2a=\\frac23$，所以 $a=\\frac13$。于是 $P(XY=0)=1-P(X=1,Y=1)=1-\\frac13=\\frac23$。\n\n### 104页 第9题（多选）\n**答案：ABC。** 由概率和为 $1$，得 $\\frac12+b+\\frac16=1$，故 $b=\\frac13$，A 对。每件利润为 $0$ 的概率为 $\\frac12$，销售 $5$ 件中恰有 $3$ 件利润为 $0$ 的概率为 $\\binom53(\\frac12)^3(\\frac12)^2=\\frac{10}{32}=\\frac{5}{16}$，B 对。\n$$E(X)=\\frac{a+1}{3},\\quad E(X^2)=\\frac{a^2+2}{3},\\quad D(X)=\\frac{2a^2-2a+5}{9}.$$\n该二次函数在 $a=\\frac12\\in(0,2)$ 处取最小值，$D(X)_{\\min}=\\frac12$，C 对。此时 $E(X)=\\frac12\\ne\\frac13$，D 错。\n\n### 104页 第10题\n**答案：**(1) $p=\\frac14$ 或 $\\frac34$；(2) $P(X=0)=\\frac14,\\ P(X=1)=\\frac12,\\ P(X=2)=\\frac14$，$E(X)=1$。\n\n(1) 通过 1 号门后恰有 1 上 1 下。经 2 号门后仍为 1 上 1 下，当且仅当两个粒子“都改变”或“都不改变”状态，故\n$$p^2+(1-p)^2=\\frac58.$$\n即 $16p^2-16p+3=0$，得 $p=\\frac14$ 或 $p=\\frac34$，均在 $(0,1)$ 内。\n\n(2) 按原题文字，(2) 没有额外沿用 (1) 的“1 上 1 下”条件。每个粒子最终为上旋的概率为\n$$\\frac12(1-p)+\\frac12p=\\frac12,$$\n且两粒子状态相互独立，所以 $X\\sim B\\left(2,\\frac12\\right)$，分布列为 $P(X=0)=\\frac14,\\ P(X=1)=\\frac12,\\ P(X=2)=\\frac14$，$E(X)=0\\cdot\\frac14+1\\cdot\\frac12+2\\cdot\\frac14=1$。\n\n注：若额外把 (1) 的“1 上 1 下”条件也用于 (2)，则 $p(1-p)=\\frac3{16}$，此时 $P(X=0)=P(X=2)=\\frac3{16},\\ P(X=1)=\\frac58$，均值仍为 $1$；但按原题文字主解取一般情形。\n\n### 104页 第11题\n**答案：**(1) $\\frac38$；(2) 分布列 $P(X=0)=\\frac9{50},\\ P(X=2)=\\frac8{25},\\ P(X=4)=\\frac8{25},\\ P(X=6)=\\frac9{50}$，$E(X)=3$；(3) 甲、乙平均分均为 $3$，甲更稳定；平局概率 $\\frac{57}{200}$，甲胜、乙胜概率均为 $\\frac{143}{400}$。\n\n(1) 甲恰有 $1$ 次投进时得 $2$ 分：$P=\\binom31(\\frac12)^3=\\frac38$。\n\n(2) 设乙命中次数为 $K$，得分 $X=2K$。逐次计算得\n$$P(K=0)=\\frac12\\cdot\\frac35\\cdot\\frac35=\\frac9{50},\\quad P(K=3)=\\frac12\\cdot\\frac35\\cdot\\frac35=\\frac9{50},$$\n$$P(K=1)=\\frac12\\cdot\\frac25\\cdot\\frac35+\\frac12\\cdot\\frac25\\cdot\\frac25+\\frac12\\cdot\\frac35\\cdot\\frac25=\\frac{16}{50}=\\frac8{25},$$\n$$P(K=2)=1-\\frac9{50}-\\frac9{50}-\\frac{16}{50}=\\frac{16}{50}=\\frac8{25}.$$\n所以 $X=0,2,4,6$ 的概率分别为 $\\frac9{50},\\frac8{25},\\frac8{25},\\frac9{50}$，$E(X)=0\\cdot\\frac9{50}+2\\cdot\\frac8{25}+4\\cdot\\frac8{25}+6\\cdot\\frac9{50}=3$。\n\n(3) 甲得分分布为 $P(X_{\\text{甲}}=0)=\\frac18,\\ P(X_{\\text{甲}}=2)=\\frac38,\\ P(X_{\\text{甲}}=4)=\\frac38,\\ P(X_{\\text{甲}}=6)=\\frac18$，$E(X_{\\text{甲}})=3$，$D(X_{\\text{甲}})=3$。乙的 $E(X_{\\text{乙}})=3$，$D(X_{\\text{乙}})=0^2\\cdot\\frac9{50}+2^2\\cdot\\frac8{25}+4^2\\cdot\\frac8{25}+6^2\\cdot\\frac9{50}-3^2=\\frac{97}{25}$。故甲、乙平均分相同，甲更稳定。比较胜负：\n$$P(\\text{平局})=\\frac18\\cdot\\frac9{50}+\\frac38\\cdot\\frac8{25}+\\frac38\\cdot\\frac8{25}+\\frac18\\cdot\\frac9{50}=\\frac{57}{200},$$\n$$P(\\text{甲胜})=P(\\text{乙胜})=\\frac12\\left(1-\\frac{57}{200}\\right)=\\frac{143}{400}.$$\n预测：双方平均得分相同，甲稳定性更好，胜、负概率相同。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "103:1",
+    "103:2",
+    "103:3",
+    "103:4",
+    "103:5",
+    "103:6",
+    "103:7",
+    "103:8",
+    "104:9",
+    "104:10",
+    "104:11"
+  ],
+  "checks": [
+    "103:1 和最小2、最大10，2至10全可取，选C。",
+    "103:2 4/n=1/4，n=16，选C。",
+    "103:3 P(X=1,2,3)=2/3,2/9,1/9，E=13/9，选A。",
+    "103:4 E(X)=E(Y)=1，D(X)=1.8，D(Y)=0.6，B股票风险小，选D。",
+    "103:5 P(X=1,2,3)=3/8,1/2,1/8，E(X)=7/4，Y=3-X，D(X)=D(Y)，选AD。",
+    "103:6 D(X)=52/9，D(2X-1)=208/9。",
+    "103:7(1)=3/5；(2) X=1,3,5概率1/5,3/5,1/5，E=3。",
+    "103:8 联合概率得a=1/3，P(XY=0)=2/3，选A。",
+    "104:9 b=1/3；B为5/16；D(X)min=1/2；最小时E=1/2，选ABC。",
+    "104:10(1) p=1/4或3/4；(2) X~B(2,1/2)，分布1/4,1/2,1/4，E=1。",
+    "104:11(1)=3/8；(2) X=0,2,4,6概率9/50,8/25,8/25,9/50，E=3；(3) D甲=3，D乙=97/25，平局57/200，甲胜=乙胜=143/400。"
+  ],
+  "source": {
+    "digest": "ab94b20eecaea9db6032270594a4c23201e224622e74d1e01a17ceade7fe1d57",
+    "pages": [
+      {
+        "volume": "practice-b",
+        "page": 103,
+        "sha256": "d5c890ae5b64e1d5edd609cabd6e79e18cba45e65a6087b4ac896b6b6e2f87f4"
+      },
+      {
+        "volume": "practice-b",
+        "page": 104,
+        "sha256": "a9d7e8386255c41c12ab61067bfab5b7d9f557113ca14871fba9cb5de9c73d7c"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 19377,
+        "completion_tokens_details": {
+          "reasoning_tokens": 15630
+        },
+        "prompt_tokens": 3070,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 128
+        },
+        "total_tokens": 22447
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 22029,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 6764,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 28793
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "104:10(2) 原候选标为 unresolved 不妥：按原题(2)未声明沿用(1)条件，应取 X~B(2,1/2)；已在解答中保留“若额外沿用(1)条件”的说明。",
+      "删除原候选关于“未见知识梳理、例题、训练”的 unresolved 说明；这些不属于本题可见题号，不影响所列题目。",
+      "其余各题独立复核与候选结果一致，无数学结果修正。"
+    ],
+    "unresolved": []
+  }
+}

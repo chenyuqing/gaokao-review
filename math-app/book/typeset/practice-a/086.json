@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 86,
+  "kind": "transcription",
+  "markdown": "**B 综合运用**\n\n10. (2025·汉中二模) 如图1，这是一只古代的青龙牡丹纹碗。已知该碗高 $10\\ \\mathrm{cm}$，口径 $26\\ \\mathrm{cm}$，底径 $10\\ \\mathrm{cm}$，该碗的轴截面（不含碗底部分）是抛物线的一部分，如图2，则该抛物线的焦点到准线的距离为 （ ）\n图1\n![轴截面示意图](figure:fig1)\n图2\nA. $\\frac{5}{144}\\ \\mathrm{cm}$  B. $\\frac{36}{5}\\ \\mathrm{cm}$\nC. $\\frac{5}{36}\\ \\mathrm{cm}$  D. $\\frac{38}{5}\\ \\mathrm{cm}$\n\n11. (2026·菏泽模拟) 已知 $\\triangle ABC$ 的三个顶点都在抛物线 $y^2=4x$ 上，三边 $AB,BC,CA$ 所在直线的斜率分别为 $k_1,k_2,k_3$，若 $\\frac{1}{k_1}-\\frac{1}{k_2}+\\frac{1}{k_3}=1$，则点 $A$ 的坐标为 （ ）\nA. $(1,-2)$  B. $(1,2)$\nC. $(2,-1)$  D. $(2,1)$\n\n12. (多选) 已知抛物线 $C:y^2=-2px(p>0)$ 的焦点为 $F$，点 $A(-1,m)$ 为 $C$ 上一点，$|AF|=2$，延长 $AF$ 与 $C$ 相交于另一点 $B$，$O$ 为坐标原点，则下列结论正确的是 （ ）\nA. $m=2$\nB. 抛物线 $C$ 的准线方程为 $x=1$\nC. $\\triangle AOB$ 的面积为 $2$\nD. 直线 $AB$ 的方程为 $y=x-1$ 或 $y=-x-1$\n\n13. (15分) 已知在抛物线 $C:x^2=2py(p>0)$ 上的第一象限的点 $P(x,1)$ 到其焦点的距离为 $2$。\n(1) 求抛物线 $C$ 的方程和点 $P$ 的坐标；(5分)\n(2) 过点 $(-1,\\frac{1}{2})$ 的直线 $l$ 交抛物线 $C$ 于 $A,B$ 两点，若 $\\angle APB$ 的平分线与 $y$ 轴垂直，求弦 $AB$ 的长。(10分)\n\n**C 素养提升**\n\n14. (生活情境)(多选)(2026·广州段考) 在2024年巴黎奥运会艺术体操项目集体全能决赛中，中国队以69.800分的成绩夺得金牌，这是中国艺术体操队在该项目上夺得的首枚奥运金牌。艺术体操的绳操和带操可以舞出类似四角花瓣的图案，它可看作抛物线 $C:y^2=2px(p>0)$ 以及绕其顶点分别逆时针旋转 $90^\\circ,180^\\circ,270^\\circ$ 后所得的三条曲线围成（如图中阴影区域所示），$A,B$ 为 $C$ 与其中两条曲线的交点，若 $p=1$，则 （ ）\n![四角花瓣示意图](figure:fig2)\nA. 开口向上的抛物线的方程为 $y=\\frac{1}{2}x^2$\nB. $|AB|=2$\nC. 直线 $x+y=t$ 截第一象限花瓣的弦长最大值为 $\\frac{\\sqrt{2}}{2}$\nD. 阴影区域的面积大于 $4$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        253,
+        180,
+        416,
+        240
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-a/figures/086-fig1.svg",
+      "kind": "source-trace",
+      "width": 388,
+      "height": 188,
+      "sourceDetail": "book/typeset/practice-a/figures/086-fig1.webp",
+      "cropPixels": [
+        434,
+        436,
+        822,
+        624
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "707890022101b1d35b94a3720db1860dc1155c333aae11394a26161a0cc99dfc"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        730,
+        395,
+        940,
+        520
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-a/figures/086-fig2.svg",
+      "kind": "source-trace",
+      "width": 375,
+      "height": 317,
+      "sourceDetail": "book/typeset/practice-a/figures/086-fig2.webp",
+      "cropPixels": [
+        1263,
+        965,
+        1638,
+        1282
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "714f188f8c156bc801a4b5a9bf25cef4a8f1b0f796f75451080c6acb19d8a654"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/086.webp",
+    "sha256": "63f8f4aaed76951913d99138e0538d80b5bb3fab2bb900fab8db9cb27a3061f0"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 13113,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 14464
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

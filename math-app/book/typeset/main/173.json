@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 173,
+  "kind": "transcription",
+  "markdown": "# 第 7 讲 空间向量的概念与运算\n\n**课标要求** 1. 掌握空间向量的线性运算. 2. 理解共线向量定理与共面向量定理,并能解决相关问题. 3. 掌握空间向量的数量积运算,能利用向量的数量积解决向量的夹角、模以及两向量的垂直问题.\n\n## 必备知识 自主排查\n\n### 知识梳理\n\n**1. 空间向量的有关定理**\n\n- **共线向量定理**：对任意两个空间向量 $\\boldsymbol{a},\\boldsymbol{b}(\\boldsymbol{b}\\neq \\boldsymbol{0})$, $\\boldsymbol{a}//\\boldsymbol{b}$ 的充要条件是存在实数 $\\lambda$, 使 $\\boxed{1}$.\n- **共面向量定理**：如果两个向量 $\\boldsymbol{a},\\boldsymbol{b}$ 不共线, 那么向量 $\\boldsymbol{p}$ 与向量 $\\boldsymbol{a},\\boldsymbol{b}$ 共面的充要条件是存在 $\\boxed{2}$ 的有序实数对 $(x,y)$, 使 $\\boldsymbol{p}=\\boxed{3}$.\n- **空间向量基本定理**：如果三个向量 $\\boldsymbol{a},\\boldsymbol{b},\\boldsymbol{c}$ 不共面, 那么对任意一个空间向量 $\\boldsymbol{p}$, 存在唯一的有序实数组 $(x,y,z)$, 使得 $\\boldsymbol{p}=\\boxed{4}$, $\\{\\boldsymbol{a},\\boldsymbol{b},\\boldsymbol{c}\\}$ 叫做空间的一个基底.\n\n**2. 空间向量的数量积及坐标运算**\n\n(1)两个非零空间向量的数量积\n\n① $\\boldsymbol{a}\\cdot \\boldsymbol{b}=\\boxed{5}$;\n\n② $\\boldsymbol{a}\\perp \\boldsymbol{b}\\Leftrightarrow \\boldsymbol{a}\\cdot \\boldsymbol{b}=0$;\n\n③ 设 $\\boldsymbol{a}=(x,y,z)$, 则 $\\lvert\\boldsymbol{a}\\rvert^2=\\boldsymbol{a}^2$, $\\lvert\\boldsymbol{a}\\rvert=\\sqrt{x^2+y^2+z^2}$.\n\n(2)空间向量运算的坐标表示\n\n| 类别 | $\\boldsymbol{a}=(a_1,a_2,a_3),\\boldsymbol{b}=(b_1,b_2,b_3)$ |\n| :---: | :---: |\n| 向量和 | $\\boldsymbol{a}+\\boldsymbol{b}=(a_1+b_1,a_2+b_2,a_3+b_3)$ |\n| 向量差 | $\\boldsymbol{a}-\\boldsymbol{b}=(a_1-b_1,a_2-b_2,a_3-b_3)$ |\n| 数乘向量 | $\\lambda\\boldsymbol{a}=(\\lambda a_1,\\lambda a_2,\\lambda a_3),\\lambda\\in\\mathbf{R}$ |\n| 数量积 | $\\boldsymbol{a}\\cdot \\boldsymbol{b}=\\boxed{6}$ |\n| 共线 | $\\boldsymbol{a}//\\boldsymbol{b}\\Leftrightarrow \\boldsymbol{a}=\\lambda\\boldsymbol{b}\\Leftrightarrow a_1=\\lambda b_1,a_2=\\lambda b_2,$<br>$a_3=\\lambda b_3\\;(\\lambda\\in\\mathbf{R},\\boldsymbol{b}\\neq \\boldsymbol{0})$ |\n| 垂直 | $\\boldsymbol{a}\\perp \\boldsymbol{b}\\Leftrightarrow \\boldsymbol{a}\\cdot \\boldsymbol{b}=0\\Leftrightarrow a_1b_1+a_2b_2+a_3b_3=0$<br>$(\\boldsymbol{a}\\neq \\boldsymbol{0},\\boldsymbol{b}\\neq \\boldsymbol{0})$ |\n| 夹角公式 | $\\cos\\langle\\boldsymbol{a},\\boldsymbol{b}\\rangle=\\dfrac{\\boldsymbol{a}\\cdot \\boldsymbol{b}}{\\lvert\\boldsymbol{a}\\rvert\\lvert\\boldsymbol{b}\\rvert}=\\dfrac{a_1b_1+a_2b_2+a_3b_3}{\\sqrt{a_1^2+a_2^2+a_3^2}\\sqrt{b_1^2+b_2^2+b_3^2}}$<br>$(\\boldsymbol{a}\\neq \\boldsymbol{0},\\boldsymbol{b}\\neq \\boldsymbol{0})$ |\n\n**常用结论**\n\n空间中三点共线、四点共面的充要条件\n\n(1)在平面中,$A,B,C$ 三点共线的充要条件是: $\\overrightarrow{OA}=x\\overrightarrow{OB}+y\\overrightarrow{OC}$(其中 $x+y=1$), $O$ 为平面内任意一点(不与 $A,B,C$ 重合).\n\n(2)在空间中,$P$ 与不共线三点 $A,B,C$ 共面的充要条件是: $\\overrightarrow{OP}=x\\overrightarrow{OA}+y\\overrightarrow{OB}+z\\overrightarrow{OC}$(其中 $x+y+z=1$), $O$ 为空间任意一点.\n\n### 自我诊断\n\n1. 判断正误(正确的打“√”,错误的打“×”)\n\n(1)空间中任意两个非零向量 $\\boldsymbol{a},\\boldsymbol{b}$ 共面. (　　)\n\n(2)对于非零向量 $\\boldsymbol{b}$,若 $\\boldsymbol{a}\\cdot \\boldsymbol{b}=\\boldsymbol{b}\\cdot \\boldsymbol{c}$,则 $\\boldsymbol{a}=\\boldsymbol{c}$. (　　)\n\n(3)若 $\\{\\boldsymbol{a},\\boldsymbol{b},\\boldsymbol{c}\\}$ 是空间的一个基底,则 $\\boldsymbol{a},\\boldsymbol{b},\\boldsymbol{c}$ 中至多有一个零向量. (　　)\n\n(4)若 $A,B,C,D$ 是空间任意四点,则有 $\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CD}+\\overrightarrow{DA}=\\boldsymbol{0}$. (　　)\n\n2. 已知空间中有三点 $A(1,-1,2),B(3,0,-1),C(2,3,-3)$,则向量 $\\overrightarrow{AB}$ 与 $\\overrightarrow{CB}$ 的夹角为 (　　)\n\nA. $\\dfrac{\\pi}{6}$\n\nB. $\\dfrac{\\pi}{3}$\n\nC. $\\dfrac{2\\pi}{3}$\n\nD. $\\dfrac{5\\pi}{6}$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/173.webp",
+    "sha256": "bbc2e45322e8c13b4cdd7dd6fb99127b27fcc08a525a98b9aad30513dce0a9a7"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 4306,
+      "total_tokens": 5737,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2732
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

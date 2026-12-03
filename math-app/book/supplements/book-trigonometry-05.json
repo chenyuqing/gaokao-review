@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "book-trigonometry-05",
+  "markdown": "范围说明：PDF第88页页首“角的变换问题的解题思路”及其对点训练属于上一讲残题，按题意不纳入；本解从“第4讲 简单的三角恒等变换”开始。\n\n### PDF第88页\n\n#### 题型一 第1题（选择）\n题干：化简 $\\frac{\\sin 2\\alpha-2\\cos^2\\alpha}{\\sin(\\alpha-\\frac{\\pi}{4})}$。\n结论：选A，结果为 $2\\sqrt{2}\\cos\\alpha$。\n推导：原式要求 $\\sin(\\alpha-\\frac{\\pi}{4})\\ne0$。\n$$\\sin 2\\alpha-2\\cos^2\\alpha=2\\sin\\alpha\\cos\\alpha-2\\cos^2\\alpha=2\\cos\\alpha(\\sin\\alpha-\\cos\\alpha),$$\n$$\\sin\\left(\\alpha-\\frac{\\pi}{4}\\right)=\\frac{\\sin\\alpha-\\cos\\alpha}{\\sqrt{2}}.$$\n所以原式为 $2\\sqrt{2}\\cos\\alpha$。B少因子 $\\sqrt{2}$，C、D函数名称与结果不符。\n\n#### 题型一 第2题（选择）\n题干：$\\alpha\\in(\\frac{\\pi}{2},\\pi)$，求 $\\sqrt{1-\\sin\\alpha}+\\sqrt{1+\\sin\\alpha}$。\n结论：选B，结果为 $2\\sin\\frac{\\alpha}{2}$。\n推导：$\\alpha\\in(\\frac{\\pi}{2},\\pi)$，故 $\\frac{\\alpha}{2}\\in(\\frac{\\pi}{4},\\frac{\\pi}{2})$，从而 $\\sin\\frac{\\alpha}{2}>\\cos\\frac{\\alpha}{2}>0$。\n$$1-\\sin\\alpha=\\left(\\cos\\frac{\\alpha}{2}-\\sin\\frac{\\alpha}{2}\\right)^2,$$\n$$1+\\sin\\alpha=\\left(\\sin\\frac{\\alpha}{2}+\\cos\\frac{\\alpha}{2}\\right)^2.$$\n所以根式分别为 $\\sin\\frac{\\alpha}{2}-\\cos\\frac{\\alpha}{2}$ 与 $\\sin\\frac{\\alpha}{2}+\\cos\\frac{\\alpha}{2}$，和为 $2\\sin\\frac{\\alpha}{2}$。A、D符号对应的半角函数不符，C符号错误。\n\n#### 题型一 第3题（填空）\n题干：化简 $\\frac{\\sin 2x}{2\\cos x}\\left(1+\\tan x\\tan\\frac{x}{2}\\right)$。\n结论：结果为 $\\tan x$。原式有意义要求 $\\cos x\\ne0$ 且 $\\cos\\frac{x}{2}\\ne0$。\n推导：\n$$\\frac{\\sin 2x}{2\\cos x}=\\sin x,$$\n$$1+\\tan x\\tan\\frac{x}{2}=\\frac{\\cos x\\cos\\frac{x}{2}+\\sin x\\sin\\frac{x}{2}}{\\cos x\\cos\\frac{x}{2}}=\\frac{\\cos\\frac{x}{2}}{\\cos x\\cos\\frac{x}{2}}=\\frac{1}{\\cos x}.$$\n所以原式为 $\\sin x\\cdot\\frac{1}{\\cos x}=\\tan x$。\n\n#### 题型一 第4题（填空）\n题干：$\\frac{\\pi}{2}<\\theta<\\pi$，$\\tan\\theta=-3$，求 $\\frac{(1+\\sin 2\\theta+\\cos 2\\theta)(\\sin\\theta-\\cos\\theta)}{\\sqrt{2+2\\cos 2\\theta}}$。\n结论：结果为 $-\\frac{4}{5}$。\n推导：由 $\\tan\\theta=-3$ 且 $\\theta$ 在第二象限，\n$$\\sin\\theta=\\frac{3\\sqrt{10}}{10},\\quad \\cos\\theta=-\\frac{\\sqrt{10}}{10}.$$\n又\n$$1+\\sin 2\\theta+\\cos 2\\theta=2\\cos\\theta(\\sin\\theta+\\cos\\theta),$$\n$$\\sqrt{2+2\\cos 2\\theta}=\\sqrt{4\\cos^2\\theta}=2\\lvert\\cos\\theta\\rvert=-2\\cos\\theta.$$\n因此原式\n$$=\\frac{2\\cos\\theta(\\sin\\theta+\\cos\\theta)(\\sin\\theta-\\cos\\theta)}{-2\\cos\\theta}$$\n$$=-(\\sin^2\\theta-\\cos^2\\theta)=\\cos 2\\theta=\\frac{1}{10}-\\frac{9}{10}=-\\frac{4}{5}.$$\n\n#### 题型二 考向1 例1（1）\n题干：求 $\\frac{\\cos10^\\circ(1+\\sqrt{3}\\tan10^\\circ)}{1-2\\cos^2 65^\\circ}$。\n结论：结果为 $2$。\n推导：\n$$\\cos10^\\circ(1+\\sqrt{3}\\tan10^\\circ)=\\cos10^\\circ+\\sqrt{3}\\sin10^\\circ=2\\cos50^\\circ,$$\n$$1-2\\cos^2 65^\\circ=-\\cos130^\\circ=\\cos50^\\circ.$$\n所以原式为 $\\frac{2\\cos50^\\circ}{\\cos50^\\circ}=2$。\n\n#### 题型二 考向1 例1（2）\n题干：求 $\\sin6^\\circ\\sin42^\\circ\\sin66^\\circ\\sin78^\\circ$。\n结论：结果为 $\\frac{1}{16}$。\n推导：用恒等式 $\\sin 3u=4\\sin u\\sin(60^\\circ+u)\\sin(60^\\circ-u)$。\n取 $u=6^\\circ$：\n$$\\sin18^\\circ=4\\sin6^\\circ\\sin66^\\circ\\sin54^\\circ.$$\n取 $u=18^\\circ$：\n$$\\sin54^\\circ=4\\sin18^\\circ\\sin78^\\circ\\sin42^\\circ.$$\n两式相乘并约去非零因子，得\n$$\\sin6^\\circ\\sin42^\\circ\\sin66^\\circ\\sin78^\\circ=\\frac{1}{16}.$$\n\n#### 题型二 考向2 例2（1）（选择）\n题干：$\\alpha$ 为锐角，$\\sin(2\\alpha-\\frac{\\pi}{4})=-\\frac{1}{9}$，求 $\\sin(\\alpha+\\frac{\\pi}{8})$。\n结论：选A，结果为 $\\frac{2}{3}$。\n推导：令 $t=\\alpha+\\frac{\\pi}{8}$，则 $2\\alpha-\\frac{\\pi}{4}=2t-\\frac{\\pi}{2}$。\n$$\\sin\\left(2t-\\frac{\\pi}{2}\\right)=-\\cos2t=-\\frac{1}{9},$$\n所以 $\\cos2t=\\frac{1}{9}$。又 $\\alpha$ 为锐角，$t\\in(\\frac{\\pi}{8},\\frac{5\\pi}{8})$；结合 $\\cos2t>0$，得 $t\\in(\\frac{\\pi}{8},\\frac{\\pi}{4})$，故 $\\sin t>0$。\n$$\\sin t=\\sqrt{\\frac{1-\\cos2t}{2}}=\\sqrt{\\frac{1-\\frac19}{2}}=\\frac{2}{3}.$$\nB、C、D与 $\\frac{2}{3}$ 不符。\n\n#### 题型二 考向2 例2（2）（填空）\n题干：$\\alpha,\\beta$ 都为锐角，$\\cos(\\alpha+\\beta)=\\frac{\\sqrt{2}}{2}$，$\\cos\\alpha\\sin\\beta=\\frac{\\sqrt{2}}{5}$，求 $\\sin(\\alpha-\\beta)$。\n结论：结果为 $\\frac{\\sqrt{2}}{10}$。\n推导：$\\alpha+\\beta\\in(0,\\pi)$，且 $\\cos(\\alpha+\\beta)=\\frac{\\sqrt{2}}{2}$，所以 $\\alpha+\\beta=\\frac{\\pi}{4}$。\n$$\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta=\\frac{\\sqrt{2}}{2}.$$\n故\n$$\\sin\\alpha\\cos\\beta=\\frac{\\sqrt{2}}{2}-\\frac{\\sqrt{2}}{5}=\\frac{3\\sqrt{2}}{10}.$$\n于是\n$$\\sin(\\alpha-\\beta)=\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta=\\frac{3\\sqrt{2}}{10}-\\frac{\\sqrt{2}}{5}=\\frac{\\sqrt{2}}{10}.$$\n\n### PDF第89页\n\n#### 题型二 考向3 例3（填空）\n题干：$\\sin2\\alpha=\\frac{\\sqrt5}{5}$，$\\sin(\\beta-\\alpha)=\\frac{\\sqrt{10}}{10}$，$\\alpha\\in[\\frac{\\pi}{4},\\pi]$，$\\beta\\in[\\pi,\\frac{3\\pi}{2}]$，求 $\\alpha+\\beta$。\n结论：结果为 $\\frac{7\\pi}{4}$。\n推导：由 $\\alpha\\in[\\frac{\\pi}{4},\\pi]$ 且 $\\sin2\\alpha>0$，得 $2\\alpha\\in(\\frac{\\pi}{2},\\pi)$，所以\n$$\\cos2\\alpha=-\\sqrt{1-\\frac15}=-\\frac{2\\sqrt5}{5}.$$\n令 $\\delta=\\beta-\\alpha$，则 $\\delta\\in(\\frac{\\pi}{2},\\frac{5\\pi}{4})$；又 $\\sin\\delta>0$，故 $\\delta\\in(\\frac{\\pi}{2},\\pi)$，于是\n$$\\cos\\delta=-\\sqrt{1-\\frac{1}{10}}=-\\frac{3\\sqrt{10}}{10}.$$\n因为 $\\alpha+\\beta=2\\alpha+\\delta$，\n$$\\cos(\\alpha+\\beta)=\\cos2\\alpha\\cos\\delta-\\sin2\\alpha\\sin\\delta=\\frac{3\\sqrt2}{5}-\\frac{\\sqrt2}{10}=\\frac{\\sqrt2}{2},$$\n$$\\sin(\\alpha+\\beta)=\\sin2\\alpha\\cos\\delta+\\cos2\\alpha\\sin\\delta=-\\frac{3\\sqrt2}{10}-\\frac{\\sqrt2}{5}=-\\frac{\\sqrt2}{2}.$$\n又 $\\alpha+\\beta\\in(\\frac{5\\pi}{4},2\\pi)$，故 $\\alpha+\\beta=\\frac{7\\pi}{4}$。\n\n#### 对点训练 第1题（选择）\n题干：求 $\\frac{2\\sin18^\\circ(3\\cos^2 9^\\circ-\\sin^2 9^\\circ-1)}{\\cos6^\\circ+\\sqrt3\\sin6^\\circ}$。\n结论：选B，结果为 $1$。\n推导：\n$$3\\cos^2 9^\\circ-\\sin^2 9^\\circ-1=2\\cos18^\\circ,$$\n所以分子为\n$$2\\sin18^\\circ\\cdot2\\cos18^\\circ=2\\sin36^\\circ.$$\n分母\n$$\\cos6^\\circ+\\sqrt3\\sin6^\\circ=2\\cos(6^\\circ-60^\\circ)=2\\cos54^\\circ=2\\sin36^\\circ.$$\n故原式为 $1$。A、C、D均不等于 $1$。\n\n#### 对点训练 第2题（填空）\n题干：$\\alpha,\\beta$ 都是锐角，$\\cos\\alpha=\\frac{\\sqrt5}{5}$，$\\sin(\\alpha-\\beta)=\\frac{\\sqrt{10}}{10}$，求 $\\beta$。\n结论：结果为 $\\frac{\\pi}{4}$。\n推导：$\\sin\\alpha=\\frac{2\\sqrt5}{5}$。设 $\\delta=\\alpha-\\beta$，因 $\\alpha,\\beta$ 锐角且 $\\sin\\delta>0$，得 $\\delta\\in(0,\\frac{\\pi}{2})$，故\n$$\\cos\\delta=\\frac{3\\sqrt{10}}{10}.$$\n于是\n$$\\cos\\beta=\\cos(\\alpha-\\delta)=\\cos\\alpha\\cos\\delta+\\sin\\alpha\\sin\\delta=\\frac{3}{5\\sqrt2}+\\frac{2}{5\\sqrt2}=\\frac{\\sqrt2}{2},$$\n$$\\sin\\beta=\\sin\\alpha\\cos\\delta-\\cos\\alpha\\sin\\delta=\\frac{6}{5\\sqrt2}-\\frac{1}{5\\sqrt2}=\\frac{\\sqrt2}{2}.$$\n$\\beta$ 为锐角，故 $\\beta=\\frac{\\pi}{4}$。\n\n#### 对点训练 第3题（填空）\n题干：$\\cos(\\frac{\\pi}{3}+\\theta)\\cos(\\frac{\\pi}{6}-\\theta)=\\frac14$，$0<\\theta<\\frac{\\pi}{6}$，求 $\\sin^4\\theta-\\cos^4\\theta$。\n结论：结果为 $-\\frac{\\sqrt3}{2}$。\n推导：令 $A=\\frac{\\pi}{3}+\\theta$，则 $\\frac{\\pi}{6}-\\theta=\\frac{\\pi}{2}-A$。\n$$\\cos A\\cos\\left(\\frac{\\pi}{2}-A\\right)=\\cos A\\sin A=\\frac12\\sin2A=\\frac14,$$\n所以 $\\sin(\\frac{2\\pi}{3}+2\\theta)=\\frac12$。由 $0<\\theta<\\frac{\\pi}{6}$，得 $\\frac{2\\pi}{3}+2\\theta\\in(\\frac{2\\pi}{3},\\pi)$，故\n$$\\frac{2\\pi}{3}+2\\theta=\\frac{5\\pi}{6},\\quad \\theta=\\frac{\\pi}{12}.$$\n因此\n$$\\sin^4\\theta-\\cos^4\\theta=(\\sin^2\\theta-\\cos^2\\theta)(\\sin^2\\theta+\\cos^2\\theta)=-\\cos2\\theta=-\\cos\\frac{\\pi}{6}=-\\frac{\\sqrt3}{2}.$$\n\n#### 题型三 例1（1）\n题干：$f(x)=2\\cos x\\cos(x-\\frac{\\pi}{6})-\\sqrt3\\sin^2x+\\sin x\\cos x$，求 $f(\\frac{\\pi}{4})$。\n结论：结果为 $1$。\n推导：先化简 $f(x)$：\n$$2\\cos x\\cos\\left(x-\\frac{\\pi}{6}\\right)=\\cos\\left(2x-\\frac{\\pi}{6}\\right)+\\frac{\\sqrt3}{2},$$\n$$-\\sqrt3\\sin^2x=-\\frac{\\sqrt3}{2}+\\frac{\\sqrt3}{2}\\cos2x,\\quad \\sin x\\cos x=\\frac12\\sin2x.$$\n所以\n$$f(x)=\\sqrt3\\cos2x+\\sin2x=2\\sin\\left(2x+\\frac{\\pi}{3}\\right).$$\n故\n$$f\\left(\\frac{\\pi}{4}\\right)=2\\sin\\left(\\frac{\\pi}{2}+\\frac{\\pi}{3}\\right)=2\\sin\\frac{5\\pi}{6}=1.$$\n\n#### 题型三 例1（2）\n题干：锐角 $\\alpha,\\beta$ 满足 $f(\\frac{\\alpha}{2}-\\frac{\\pi}{6})=\\frac85$，$\\cos(\\alpha+\\beta)=-\\frac5{13}$，求 $f(\\frac{\\beta}{2}+\\frac{\\pi}{12})$。\n结论：结果为 $\\frac{66}{65}$。\n推导：由 $f(x)=2\\sin(2x+\\frac{\\pi}{3})$，\n$$f\\left(\\frac{\\alpha}{2}-\\frac{\\pi}{6}\\right)=2\\sin\\alpha=\\frac85,$$\n所以 $\\sin\\alpha=\\frac45$。$\\alpha$ 为锐角，故 $\\cos\\alpha=\\frac35$。\n又 $\\alpha+\\beta\\in(0,\\pi)$ 且 $\\cos(\\alpha+\\beta)<0$，所以 $\\alpha+\\beta\\in(\\frac{\\pi}{2},\\pi)$，\n$$\\sin(\\alpha+\\beta)=\\frac{12}{13}.$$\n于是\n$$\\cos\\beta=\\cos\\big((\\alpha+\\beta)-\\alpha\\big)=\\cos(\\alpha+\\beta)\\cos\\alpha+\\sin(\\alpha+\\beta)\\sin\\alpha$$\n$$=-\\frac5{13}\\cdot\\frac35+\\frac{12}{13}\\cdot\\frac45=\\frac{33}{65}.$$\n并且 $\\sin\\beta=\\frac{56}{65}>0$，符合 $\\beta$ 为锐角。\n$$f\\left(\\frac{\\beta}{2}+\\frac{\\pi}{12}\\right)=2\\sin\\left(\\beta+\\frac{\\pi}{2}\\right)=2\\cos\\beta=\\frac{66}{65}.$$\n\n### PDF第90页\n\n#### 题型三 对点训练（1）\n题干：角 $\\alpha$ 的终边经过 $P(3,-4)$，$\\alpha\\in(-\\frac{\\pi}{2},0)$；逆时针旋转 $\\frac{\\pi}{3}$ 得角 $\\theta$ 的终边。求 $\\cos\\alpha$ 及 $\\cos\\theta$。\n结论：$\\cos\\alpha=\\frac35$，$\\cos\\theta=\\frac{3+4\\sqrt3}{10}$。\n推导：$P(3,-4)$ 到原点距离 $r=5$，所以\n$$\\cos\\alpha=\\frac35,\\quad \\sin\\alpha=-\\frac45.$$\n又 $\\theta=\\alpha+\\frac{\\pi}{3}$，故\n$$\\cos\\theta=\\cos\\left(\\alpha+\\frac{\\pi}{3}\\right)=\\cos\\alpha\\cos\\frac{\\pi}{3}-\\sin\\alpha\\sin\\frac{\\pi}{3}$$\n$$=\\frac35\\cdot\\frac12-\\left(-\\frac45\\right)\\cdot\\frac{\\sqrt3}{2}=\\frac{3+4\\sqrt3}{10}.$$\n\n#### 题型三 对点训练（2）\n题干：若 $\\sin(\\alpha+\\beta)=-\\frac{\\sqrt2}{10}$，$\\beta\\in(0,\\frac{\\pi}{2})$，求 $\\beta$。\n结论：结果为 $\\frac{\\pi}{4}$。\n推导：仍用 $\\sin\\alpha=-\\frac45$，$\\cos\\alpha=\\frac35$。令 $\\gamma=\\alpha+\\beta$，因 $\\alpha\\in(-\\frac{\\pi}{2},0)$，$\\beta\\in(0,\\frac{\\pi}{2})$，故 $\\gamma\\in(-\\frac{\\pi}{2},\\frac{\\pi}{2})$，于是 $\\cos\\gamma>0$。\n$$\\cos\\gamma=\\sqrt{1-\\left(-\\frac{\\sqrt2}{10}\\right)^2}=\\frac{7\\sqrt2}{10}.$$\n由 $\\beta=\\gamma-\\alpha$，\n$$\\cos\\beta=\\cos\\gamma\\cos\\alpha+\\sin\\gamma\\sin\\alpha=\\frac{7\\sqrt2}{10}\\cdot\\frac35+\\left(-\\frac{\\sqrt2}{10}\\right)\\left(-\\frac45\\right)=\\frac{\\sqrt2}{2},$$\n$$\\sin\\beta=\\sin\\gamma\\cos\\alpha-\\cos\\gamma\\sin\\alpha=-\\frac{\\sqrt2}{10}\\cdot\\frac35-\\frac{7\\sqrt2}{10}\\left(-\\frac45\\right)=\\frac{\\sqrt2}{2}.$$\n因 $\\beta\\in(0,\\frac{\\pi}{2})$，故 $\\beta=\\frac{\\pi}{4}$。\n\n#### 拓视野 典例（1）（选择）\n题干：求 $\\frac{\\sin40^\\circ-\\sin20^\\circ}{\\cos40^\\circ-\\cos20^\\circ}$。\n结论：选A，结果为 $-\\sqrt3$。\n推导：\n$$\\sin40^\\circ-\\sin20^\\circ=2\\cos30^\\circ\\sin10^\\circ,$$\n$$\\cos40^\\circ-\\cos20^\\circ=-2\\sin30^\\circ\\sin10^\\circ.$$\n所以原式 $=\\frac{2\\cos30^\\circ\\sin10^\\circ}{-2\\sin30^\\circ\\sin10^\\circ}=-\\sqrt3$。B、C、D符号或数值不符。\n\n#### 拓视野 典例（2）（填空）\n题干：若 $\\cos(\\alpha+\\frac{\\pi}{4})\\cos(\\alpha-\\frac{3\\pi}{4})=-\\frac13$，求 $\\sin2\\alpha$。\n结论：结果为 $\\frac13$。\n推导：令 $A=\\alpha+\\frac{\\pi}{4}$，$B=\\alpha-\\frac{3\\pi}{4}$，则 $A+B=2\\alpha-\\frac{\\pi}{2}$，$A-B=\\pi$。\n$$\\cos A\\cos B=\\frac12\\left[\\cos\\left(2\\alpha-\\frac{\\pi}{2}\\right)+\\cos\\pi\\right]=\\frac12(\\sin2\\alpha-1)=-\\frac13.$$\n故 $\\sin2\\alpha-1=-\\frac23$，即 $\\sin2\\alpha=\\frac13$。\n\n#### 拓视野 尝试训练 第1题（选择）\n题干：求 $\\cos146^\\circ+\\cos94^\\circ+2\\cos47^\\circ\\cos73^\\circ$。\n结论：选A，结果为 $-\\frac12$。\n推导：\n$$\\cos146^\\circ+\\cos94^\\circ=2\\cos120^\\circ\\cos26^\\circ=-\\cos26^\\circ,$$\n$$2\\cos47^\\circ\\cos73^\\circ=\\cos120^\\circ+\\cos26^\\circ=-\\frac12+\\cos26^\\circ.$$\n所以总和为 $-\\cos26^\\circ-\\frac12+\\cos26^\\circ=-\\frac12$。B、C、D均不等于 $-\\frac12$。\n\n#### 拓视野 尝试训练 第2题（填空）\n题干：$\\sin\\alpha+\\sin\\beta=\\frac14$，$\\cos\\alpha+\\cos\\beta=\\frac13$，求 $\\tan(\\alpha+\\beta)$。\n结论：结果为 $\\frac{24}{7}$。\n推导：令 $u=\\frac{\\alpha+\\beta}{2}$，$v=\\frac{\\alpha-\\beta}{2}$。由和差化积，\n$$2\\sin u\\cos v=\\frac14,\\quad 2\\cos u\\cos v=\\frac13.$$\n两式相除得\n$$\\tan u=\\frac{3}{4}.$$\n因为 $1-\\tan^2u=1-\\frac{9}{16}=\\frac{7}{16}\\ne0$，\n$$\\tan(\\alpha+\\beta)=\\tan2u=\\frac{2\\tan u}{1-\\tan^2u}=\\frac{2\\cdot\\frac34}{\\frac{7}{16}}=\\frac{24}{7}.$$",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "PDF第88页:题型一-1",
+    "PDF第88页:题型一-2",
+    "PDF第88页:题型一-3",
+    "PDF第88页:题型一-4",
+    "PDF第88页:题型二-考向1-例1(1)",
+    "PDF第88页:题型二-考向1-例1(2)",
+    "PDF第88页:题型二-考向2-例2(1)",
+    "PDF第88页:题型二-考向2-例2(2)",
+    "PDF第89页:题型二-考向3-例3",
+    "PDF第89页:对点训练-1",
+    "PDF第89页:对点训练-2",
+    "PDF第89页:对点训练-3",
+    "PDF第89页:题型三-例1(1)",
+    "PDF第89页:题型三-例1(2)",
+    "PDF第90页:题型三-对点训练(1)",
+    "PDF第90页:题型三-对点训练(2)",
+    "PDF第90页:拓视野-典例(1)",
+    "PDF第90页:拓视野-典例(2)",
+    "PDF第90页:拓视野-尝试训练-1",
+    "PDF第90页:拓视野-尝试训练-2"
+  ],
+  "checks": [
+    "范围：PDF第88页页首“角的变换”为上一讲残题，未纳入；本节从第4讲开始。",
+    "题型一第1题：约去 sinα-cosα，得 2√2 cosα，选A。",
+    "题型一第2题：根式和为 2sin(α/2)，选B。",
+    "题型一第3题：化简得 tan x，定义域需 cos x 与 cos(x/2) 非零。",
+    "题型一第4题：由 tanθ=-3 且 θ在第二象限，算得 cos2θ=-4/5。",
+    "考向1例1(1)：分子 2cos50°，分母 cos50°，结果为 2。",
+    "考向1例1(2)：用 sin3u 恒等式相乘约分，积为 1/16。",
+    "考向2例2(1)：令 t=α+π/8，得 cos2t=1/9，sin t=2/3，选A。",
+    "考向2例2(2)：α+β=π/4，sin(α-β)=√2/10。",
+    "考向3例3：算得 cos(α+β)=√2/2，sin(α+β)=-√2/2，结合范围得 7π/4。",
+    "第89页对点训练1：括号内为 2cos18°，分子为 2sin36°，分母也为 2sin36°，结果为 1，选B。",
+    "第89页对点训练2：由 sin(α-β)=√10/10 得 β=π/4。",
+    "第89页对点训练3：由积化和差得 θ=π/12，故 sin^4θ-cos^4θ=-√3/2。",
+    "题型三例1(1)：化简 f(x)=2sin(2x+π/3)，f(π/4)=1。",
+    "题型三例1(2)：sinα=4/5，cosα=3/5，sin(α+β)=12/13，cosβ=33/65，故 f(β/2+π/12)=66/65。",
+    "第90页对点训练(1)：cosα=3/5，sinα=-4/5，cosθ=(3+4√3)/10。",
+    "第90页对点训练(2)：γ=α+β，cosγ=7√2/10，算得 β=π/4。",
+    "拓视野典例(1)：和差化积后原式=-√3，选A。",
+    "拓视野典例(2)：积化和差得 (sin2α-1)/2=-1/3，故 sin2α=1/3。",
+    "拓视野尝试训练1：cos146°+cos94°=-cos26°，2cos47°cos73°=-1/2+cos26°，总和=-1/2，选A。",
+    "拓视野尝试训练2：tan((α+β)/2)=3/4，故 tan(α+β)=24/7。"
+  ],
+  "source": {
+    "digest": "9b562b358d071ec79449d3b83c240ad131da7e1fee1c2934b1d8681d3586cb62",
+    "pages": [
+      {
+        "volume": "innovation",
+        "page": 88,
+        "sha256": "d9e26d2d759036b7fcce1a983caffa5a90f1319d9e3fb205ca486b95f058fb1a"
+      },
+      {
+        "volume": "innovation",
+        "page": 89,
+        "sha256": "652f5dd06d59dd2ff742138a1f2b3cdaae8be7fa54213ee26551129db1824c99"
+      },
+      {
+        "volume": "innovation",
+        "page": 90,
+        "sha256": "cd83ca2d0e2bbaf1cc8035703c8f59d976b88fd0011b48a4597a820082d9c219"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 24720,
+        "completion_tokens_details": {
+          "reasoning_tokens": 17758
+        },
+        "prompt_tokens": 2911,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 27631
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 20774,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 9988,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 30762
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [],
+    "unresolved": []
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 70,
+  "kind": "transcription",
+  "markdown": "四、解答题(本题共3小题，共43分.解答应写出必要的文字说明，证明过程或演算步骤.)\n\n12.(本小题满分13分)如图，\n在四棱锥 $P-ABCD$ 中，菱形 $ABCD$ 的对角线交于点 $O$，$E,F$ 分别是 $PC,DC$ 的中点，且平面 $PAD$ $\\perp$ 平面 $ABCD$，$PD\\perp AD$.\n求证：(1)平面 $EFO\\parallel$ 平面 $PAD$；(4分)\n(2)$PD\\perp$ 平面 $ABCD$；(4分)\n(3)平面 $PAC\\perp$ 平面 $PBD$.(5分)\n\n![第12题四棱锥示意图](figure:fig1)\n\n13.(本小题满分15分)在\n如图所示的多面体中，\n四边形 $ABCD$ 为正方形，四边形 $ADPQ$ 是直角梯形，$AD\\perp DP$，$CD\\perp$ 平面 $ADPQ$，$AB=AQ=\\frac{1}{2}DP$.\n\n![第13题多面体示意图](figure:fig2)\n\n(1)求证：$PQ\\perp$ 平面 $DCQ$；(7分)\n\n(2)若 $AQ=2$，求四面体 $C-BDQ$ 的体积.(8分)\n\n14.(本小题满分15分)如图，\n点 $B,C$ 为半圆 $O$ 圆弧上的两个三等分点，$PA\\perp AD$，$PC\\perp CD$，$E$ 为 $PD$ 的中点.\n\n![第14题半圆与四棱锥示意图](figure:fig3)\n\n(1)证明：$CE\\parallel$ 平面 $PAB$；(6分)\n(2)证明：平面 $BOE\\perp$ 平面 $EAC$.(9分)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        246,
+        52,
+        415,
+        195
+      ],
+      "caption": "第12题四棱锥示意图",
+      "src": "book/typeset/practice-a/figures/070-fig1.webp",
+      "kind": "source-detail",
+      "width": 294,
+      "height": 351
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        250,
+        585,
+        402,
+        670
+      ],
+      "caption": "第13题多面体示意图",
+      "src": "book/typeset/practice-a/figures/070-fig2.webp",
+      "kind": "source-detail",
+      "width": 264,
+      "height": 209
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        790,
+        371,
+        960,
+        463
+      ],
+      "caption": "第14题半圆与四棱锥示意图",
+      "src": "book/typeset/practice-a/figures/070-fig3.webp",
+      "kind": "source-detail",
+      "width": 296,
+      "height": 226
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/070.webp",
+    "sha256": "760dbd7e543cea5f4f5f0a46fc2a2d1499102f5a91b0ca0752c16f55edf4e394"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 8620,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 9971
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

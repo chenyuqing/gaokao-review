@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 39,
+  "kind": "transcription",
+  "markdown": "周测七\n（满分：$100$ 分　时间：$80$ 分钟）\n\n一、单项选择题（本题共 $6$ 小题，每小题 $5$ 分，共 $30$ 分. 在每小题给出的四个选项中，只有一项是符合题目要求的.）\n\n1. 若角 $\\alpha$ 的终边位于第二象限，且 $\\sin\\alpha=\\frac{1}{2}$，则\n$\\sin\\left(\\frac{\\pi}{2}+\\alpha\\right)=$ （ ）\nA. $\\frac{1}{2}$　　B. $-\\frac{1}{2}$\nC. $\\frac{\\sqrt{3}}{2}$　　D. $-\\frac{\\sqrt{3}}{2}$\n\n2.（2026·安徽期中）已知扇形的面积为 $2\\ \\mathrm{cm}^2$，圆心角为 $1$ 弧度，则扇形的周长为 （ ）\nA. $3\\ \\mathrm{cm}$　　B. $4\\ \\mathrm{cm}$\nC. $5\\ \\mathrm{cm}$　　D. $6\\ \\mathrm{cm}$\n\n3. $\\frac{\\cos(-585^\\circ)}{\\tan 585^\\circ+\\sin 570^\\circ}=$ （ ）\nA. $\\frac{\\sqrt{2}}{3}$　　B. $-\\frac{\\sqrt{2}}{3}$\nC. $\\sqrt{2}$　　D. $-\\sqrt{2}$\n\n4.（2026·湖南月考）若 $\\sin\\left(\\theta+\\frac{\\pi}{4}\\right)=\\frac{1}{4}$，则\n$\\frac{\\sin 4\\theta}{\\cos\\theta-\\sin\\theta}=$ （ ）\nA. $\\frac{7\\sqrt{2}}{16}$　　B. $\\frac{7\\sqrt{2}}{32}$\nC. $-\\frac{7\\sqrt{2}}{16}$　　D. $-\\frac{7\\sqrt{2}}{32}$\n\n5.（2026·合肥质检）已知 $\\frac{\\tan\\theta\\tan 2\\theta}{\\tan\\theta-\\tan 2\\theta}=\\frac{4}{5}$，则\n$\\sin^4\\theta+\\cos^4\\theta=$ （ ）\nA. $\\frac{9}{25}$　　B. $\\frac{3}{5}$\nC. $\\frac{17}{25}$　　D. $\\frac{24}{25}$\n\n6.（2026·长沙月考）在平面直角坐标系中 $Oxy$，绕原点将 $x$ 轴的正半轴逆时针旋转角 $\\alpha\\left(0<\\alpha<\\frac{\\pi}{2}\\right)$ 交单位圆于点 $A$，顺时针旋转角 $\\beta\\left(\\frac{\\pi}{4}<\\beta<\\frac{\\pi}{2}\\right)$\n交单位圆于点 $B$，若点 $A$ 的纵坐标为 $\\frac{12}{13}$，且\n$\\triangle OAB$ 的面积为 $\\frac{\\sqrt{2}}{4}$，则点 $B$ 的纵坐标为 （ ）\nA. $-\\frac{17\\sqrt{2}}{26}$　　B. $-\\frac{\\sqrt{2}}{2}$\nC. $-\\frac{7\\sqrt{2}}{26}$　　D. $-\\frac{2\\sqrt{2}}{13}$\n\n二、多项选择题（本题共 $2$ 小题，每小题 $6$ 分，共 $12$ 分. 在每小题给出的选项中，有多项符合题目要求. 全部选对的得 $6$ 分，部分选对的得部分分，有选错的得 $0$ 分.）\n\n7. 已知角 $\\alpha$ 的顶点在坐标原点，始边与 $x$ 轴的非负半轴重合，终边过点 $P(-2m,4\\sin 210^\\circ)$，且\n$\\cos\\alpha=\\frac{2\\sqrt{5}}{5}$，则下列说法正确的有 （ ）\nA. $\\alpha$ 是第四象限角　　B. $\\alpha\\in\\left(-\\frac{\\pi}{4},0\\right)$\nC. $m=-1$　　D. $\\sin\\alpha>\\sin(-30^\\circ)$\n\n8. 已知 $\\alpha$ 为锐角，若 $\\tan 2\\alpha=\\frac{3\\sin\\alpha}{\\cos\\alpha+\\sin\\alpha}$，则下列说法正确的有 （ ）\nA. $\\alpha$ 的终边经过点 $(3,1)$\nB. $\\sin(\\pi+\\alpha)=\\frac{\\sqrt{10}}{10}$\nC. $\\sqrt{1+\\cos 2\\alpha}=\\frac{3\\sqrt{5}}{5}$\nD. 若 $\\alpha+\\beta=\\frac{\\pi}{4}$，则 $\\tan\\beta=\\frac{1}{2}$\n\n三、填空题（本题共 $3$ 小题，每小题 $5$ 分，共 $15$ 分.\n请把正确答案填在题中横线上.）\n\n9. 已知 $\\sin\\alpha+\\cos\\alpha=\\frac{\\sqrt{2}}{3}$，则 $\\sin\\left(\\alpha-\\frac{3\\pi}{4}\\right)=$______.\n\n10. 已知 $\\sin\\left(\\alpha+\\frac{\\pi}{3}\\right)=\\frac{3}{4}$，则 $\\sin\\left(2\\alpha+\\frac{\\pi}{6}\\right)=$\n______.\n\n11.（2025·北京卷）已知 $\\alpha,\\beta\\in[0,2\\pi]$，且 $\\sin(\\alpha+\\beta)=\\sin(\\alpha-\\beta)$，$\\cos(\\alpha+\\beta)\\neq\\cos(\\alpha-\\beta)$，写出满足条件的一组 $\\alpha=$______，$\\beta=$______.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/039.webp",
+    "sha256": "35915157589865d8cbe836ce0d5ea1cfd0a6275c408a10c5181a711b3fb001fa"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 8288,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6874
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 12756
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 2,
+  "kind": "transcription",
+  "markdown": "# 目录 CONTENTS\n\n第六章　数　列　315\n\n　　第2讲　等差数列　315\n\n　　周测十一　317\n\n　　第5讲　子数列问题　319\n\n　　周测十二　321\n\n第七章　立体几何与空间向量　323\n\n　　第2讲　培优课——球的切、接　323\n\n　　第4讲　空间直线、平面的平行　325\n\n　　周测十三　327\n\n　　第7讲　空间向量的概念与运算　329\n\n　　第9讲　空间向量的应用(二)　331\n\n　　周测十四　333\n\n第八章　平面解析几何　335\n\n　　第2讲　两直线的位置关系　335\n\n　　第4讲　直线、圆的几何性质　337\n\n　　第5讲　椭　圆　339\n\n　　第7讲　直线与椭圆、双曲线的位置关系　341\n\n　　第8讲　抛物线　343\n\n　　第10讲　培优课——定点、定值、定线问题　345\n\n　　周测十七　347\n\n第九章　统计与成对数据的统计分析　349\n\n　　第2讲　用样本估计总体　349\n\n　　周测十八　351\n\n第十章　计数原理、概率、随机变量及其分布　355\n\n　　第2讲　排列与组合的应用　355\n\n　　第4讲　随机事件与概率　357\n\n　　周测十九　359\n\n　　第7讲　超几何分布、二项分布与正态分布　361\n\n　　周测二十　363\n\n融合创新问题　367\n\n　　融合问题(二)　367",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/002.webp",
+    "sha256": "55db802d38c235a6389c982ec3e84d7480eb762e1c7cb357627961adb4af10fe"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 1676,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1290
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 3027
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

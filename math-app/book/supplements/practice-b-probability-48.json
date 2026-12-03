@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "practice-b-probability-48",
+  "markdown": "# 第101页（A 基础达标）\n1. 选C。设甲、乙破译成功分别为$A,B$，独立。恰有一人成功概率\n$$P(A\\bar B\\cup \\bar A B)=\\frac45\\cdot\\frac14+\\frac15\\cdot\\frac34=\\frac7{20}.$$\n2. 选B。独立且$P(A)>0$时$P(B\\mid A)=P(B)$，故$P(B)=0.68$。\n3. 选C。有放回。$P(\\text{蓝蓝})=\\frac1{16}$，$P(\\text{红红})=\\frac9{16}$，故\n$$P(\\text{蓝蓝}\\mid \\text{同色})=\\frac{1/16}{1/16+9/16}=\\frac1{10}.$$\n4. 选D。甲最终胜概率$P(W)=(2/3)^2+2(2/3)(1/3)(2/3)=20/27$；第一局胜且最终胜$P(W_1\\cap W)=(2/3)[2/3+(1/3)(2/3)]=16/27$；故$P(W_1\\mid W)=16/20=4/5$。\n5. 选BCD。$P(AB)=P(A)P(B\\mid A)=\\frac25\\cdot\\frac14=\\frac1{10}$，A错。$P(A\\mid B)=\\frac{1/10}{3/5}=\\frac16$，B对；$P(A+B)=\\frac25+\\frac35-\\frac1{10}=\\frac9{10}$，C对；$P(\\bar A B)=\\frac35-\\frac1{10}=\\frac12$，D对。\n6. 选ACD。$A_1,A_2$互斥，A对。$P(B)=\\frac{\\binom32+\\binom22}{\\binom52}=\\frac25$，C对。$P(C)=1-\\frac{\\binom22}{\\binom52}=\\frac9{10}$，$P(B\\cap C)=P(\\text{两红})=\\frac3{10}$，而$P(B)P(C)=\\frac9{25}\\ne\\frac3{10}$，故B错。$P(C\\mid A_2)=\\frac34$，D对。\n7. $\\frac56$。$P(A+\\bar B)=P(A)+P(\\bar B)-P(A)P(\\bar B)=\\frac23+\\frac12-\\frac13=\\frac56$。\n8. $4$。需$1-(2/3)^n>4/5$，即$(2/3)^n<1/5$。$n=3$时$8/27>1/5$，$n=4$时$16/81<1/5$，故最小$n=4$。\n9. (1) $\\binom32(3/4)^2(1/4)=27/64$。(2) 全不中概率$(1/3)(1/4)(1/5)=1/60$，至少一人投中概率$1-1/60=59/60$。\n# 第102页（B 综合运用、C 素养提升）\n10. 选C。每人有4种选法，总$4^3=64$。对数字1，三人都选概率$(1/2)^3=1/8$；数字2同理；两数同时在交集中概率$(1/4)^3=1/64$。故$P(m\\ge1)=2\\cdot\\frac18-\\frac1{64}=\\frac{15}{64}$。\n11. $\\frac25$。总取法$\\binom82=28$。事件A有10种：$\\{2,4\\}$四种、$\\{3,3\\}$一种、$\\{3,4\\}$四种、$\\{4,4\\}$一种。$A\\cap B$只能$\\{2,4\\}$，4种。故$P(B\\mid A)=4/10=2/5$。\n12. 设甲、乙、丙进决赛概率$a=9/16,b=1/2,c=p(3/2-p)$。\n(1) 恰两人进决赛概率$ab(1-c)+a(1-b)c+(1-a)bc=(9+7c)/32$。令其$=29/72$，得$c=5/9$。解$p(3/2-p)=5/9$，得$p=2/3$或$5/6$；由$1/2<p<3/4$，取$p=2/3$。\n(2) 当$1/2<p<3/4$时，$c=p(3/2-p)$递增，故$1/2<c<9/16$。又$a=9/16,b=1/2$，所以$a>c>b$，甲进入决赛可能性最大。\n13. (1) $P(A)=(2/3)^3=8/27$。普通七人对称，每人夺冠概率$\\frac{1-8/27}{7}=\\frac{19}{189}$。即$A:8/27$，$B,C,D,E,F,G,H$各$19/189$。\n(2) 固定$B$，$A$在其余7个位置等可能。分三类：\nA与B首轮相遇：概率$1/7$，贡献$\\frac17\\cdot\\frac13\\cdot(\\frac12)^2=\\frac1{84}$；\n同半区不同首轮对：概率$2/7$，贡献$\\frac27\\cdot\\frac12\\cdot\\frac23\\cdot\\frac13\\cdot\\frac12=\\frac1{63}$；\nA在另一半区：概率$4/7$，贡献$\\frac47\\cdot(\\frac12)^2\\cdot(\\frac23)^2\\cdot\\frac13=\\frac4{189}$。\n故$P(B与A对决过且B夺冠)=\\frac1{84}+\\frac1{63}+\\frac4{189}=\\frac{37}{756}$。\n(3) 记$P_B=P(B夺冠)=19/189$，$P_{BA}=37/756$。在$B$夺冠条件下，$B$共与3名不同对手交手，$A$成为其对手的条件概率为$P_{BA}/P_B=37/76$。除$A$外6名普通运动员对称，设指定普通运动员$C$成为$B$对手的条件概率为$q$，则\n$$\\frac{37}{76}+6q=3\\implies q=\\frac{191}{456}.$$\n因此\n$$P(B与C对决过且B夺冠)=P_Bq=\\frac{19}{189}\\cdot\\frac{191}{456}=\\frac{191}{4536}.$$\n原题(3)的主语为$B$，故最终答案取$\\frac{191}{4536}$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "101:1",
+    "101:2",
+    "101:3",
+    "101:4",
+    "101:5",
+    "101:6",
+    "101:7",
+    "101:8",
+    "101:9",
+    "102:10",
+    "102:11",
+    "102:12",
+    "102:13"
+  ],
+  "checks": [
+    "101:1 恰一人成功=(4/5)(1/4)+(1/5)(3/4)=7/20，选C。",
+    "101:2 独立时P(B|A)=P(B)=0.68，选B。",
+    "101:3 条件概率=(1/16)/(1/16+9/16)=1/10，选C。",
+    "101:4 甲最终胜=20/27，第一局胜且最终胜=16/27，条件概率=4/5，选D。",
+    "101:5 P(AB)=1/10，P(A|B)=1/6，P(A+B)=9/10，P(非A且B)=1/2，选BCD。",
+    "101:6 A1,A2互斥；B,C不独立；P(B)=2/5；P(C|A2)=3/4，选ACD。",
+    "101:7 P(A∪非B)=2/3+1/2-1/3=5/6。",
+    "101:8 n=3成功=19/27<0.8，n=4成功=65/81>0.8，最小n=4。",
+    "101:9 恰有两次投中=27/64；至少一人投中=59/60。",
+    "102:10 总64种，容斥得15/64，选C。",
+    "102:11 总取法28，A有10种，A∩B有4种，P(B|A)=2/5。",
+    "102:12 由恰两人进决赛得c=5/9，解p=2/3；甲进决赛概率9/16最大。",
+    "102:13 A夺冠=8/27，普通每人19/189；B与A交手且B夺冠=37/756；B与C交手且B夺冠=191/4536。"
+  ],
+  "source": {
+    "digest": "eb391029c01d7861590bdf15771fd1fb3c16610eae4318da104fb1dc52023ce9",
+    "pages": [
+      {
+        "volume": "practice-b",
+        "page": 101,
+        "sha256": "b9ae98e0c9d6c81eb23839e159ec0c415ebebfbfc8ab25a2068058ee9cd9b4bd"
+      },
+      {
+        "volume": "practice-b",
+        "page": 102,
+        "sha256": "1be143c266b07d2b236fdc5ceebb48e4779507bcc6fa0939fc35b79495809899"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 20403,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 2908,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 23311
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 14003,
+        "completion_tokens_details": {
+          "reasoning_tokens": 11815
+        },
+        "prompt_tokens": 5725,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 19728
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "102:13(3) 原候选附加了“若题意要求B,C对决后胜者夺冠则加倍”的歧义说明；原题主语为B，所求为B与C对决过且B最后夺冠，故最终答案只取191/4536。"
+    ],
+    "unresolved": []
+  }
+}

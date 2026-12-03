@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 169,
+  "kind": "transcription",
+  "markdown": "微拓展　三垂线定理\n\n1. 三垂线定理：在平面内的一条直线，如果和这个平面的一条斜线在这个平面内的射影垂直，那么它也和这条斜线垂直。\n2. 三垂线定理的逆定理：平面内的一条直线如果和该平面内一条斜线垂直，那么它也和这条斜线在该平面内的射影垂直。\n\n如图，若点 $P$ 是平面 $\\alpha$ 外一点，$PA$ 是平面 $\\alpha$ 的斜线，交 $\\alpha$ 于点 $A$；过点 $P$ 作平面 $\\alpha$ 的垂线 $PO$，垂足是 $O$，直线 $OA$ 是 $PA$ 在平面 $\\alpha$ 上的射影，则 $a\\perp OA\\Leftrightarrow a\\perp PA$。\n\n![三垂线定理斜线与射影示意图](figure:fig1)\n\n**典例**\n\n（1）在正方体 $ABCD-A_1B_1C_1D_1$ 中，求证：$A_1C\\perp BC_1$。\n\n![第（1）题图](figure:fig2)\n\n第（1）题图\n\n![第（2）题图](figure:fig3)\n\n第（2）题图\n\n（2）如图，$ABCD$ 为直角梯形，$\\angle DAB=\\angle ABC=90^\\circ$，$AD=2AB=2BC$，$PA\\perp$ 平面 $ABCD$。求证：$PC\\perp CD$。\n\n**【技法点拨】** 三垂线定理解题的关键：一找直线和平面垂直，二找平面的斜线在平面内的射影和平面内的一条直线垂直。\n\n**注意** 由一垂、二垂直接得出第三垂并不是三垂都作为已知条件。\n\n**训练**\n\n1. 已知 $PA$ 垂直于平行四边形 $ABCD$ 所在的平面，若 $PC\\perp BD$，则平行四边形 $ABCD$ 的形状为______。\n2. 如图，在直三棱柱 $ABC-A_1B_1C_1$ 中，$AB\\perp AC$，$AC=AA_1$。求证：$A_1C\\perp$ 平面 $ABC_1$。\n\n![直三棱柱中的线面垂直示意图](figure:fig4)\n\n**温馨提示** 巩固提升　请做：周测十三",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        778,
+        190,
+        914,
+        266
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/169-fig1.webp",
+      "kind": "source-detail",
+      "width": 257,
+      "height": 220,
+      "sourceDetail": "book/typeset/main/figures/169-fig1.webp",
+      "cropPixels": [
+        1336,
+        460,
+        1593,
+        680
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        160,
+        344,
+        265,
+        417
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/169-fig2.webp",
+      "kind": "source-detail",
+      "width": 204,
+      "height": 222,
+      "sourceDetail": "book/typeset/main/figures/169-fig2.webp",
+      "cropPixels": [
+        261,
+        840,
+        465,
+        1062
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        325,
+        343,
+        439,
+        417
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/169-fig3.webp",
+      "kind": "source-detail",
+      "width": 212,
+      "height": 224,
+      "sourceDetail": "book/typeset/main/figures/169-fig3.webp",
+      "cropPixels": [
+        556,
+        837,
+        768,
+        1061
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        813,
+        452,
+        924,
+        560
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/169-fig4.webp",
+      "kind": "source-detail",
+      "width": 216,
+      "height": 277,
+      "sourceDetail": "book/typeset/main/figures/169-fig4.webp",
+      "cropPixels": [
+        1394,
+        1105,
+        1610,
+        1382
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/169.webp",
+    "sha256": "833877b3552cffd852bc8a040dcb7ecf742ff78f8f10b65e10e480442de024d2"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 8562,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7873
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 13030
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

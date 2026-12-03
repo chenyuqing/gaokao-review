@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 38,
+  "kind": "transcription",
+  "markdown": "20.（2024·新课标Ⅰ卷）如图，四棱锥 $P\\!-\\!ABCD$ 中，$PA\\perp$ 底面 $ABCD$，$PA=AC=2$，$BC=1$，$AB=\\sqrt{3}$。\n\n![四棱锥几何示意图](figure:fig1)\n\n(1)若 $AD\\perp PB$，证明：$AD\\parallel$ 平面 $PBC$；\n\n(2)若 $AD\\perp DC$，且二面角 $A\\!-\\!CP\\!-\\!D$ 的正弦值为 $\\frac{\\sqrt{42}}{7}$，求 $AD$。\n\n21.（2024·新课标Ⅱ卷）如图，平面四边形 $ABCD$ 中，$AB=8$，$CD=3$，$AD=5\\sqrt{3}$，$\\angle ADC=90^\\circ$，$\\angle BAD=30^\\circ$，点 $E,F$ 满足 $\\overrightarrow{AE}=\\frac{2}{5}\\overrightarrow{AD}$，$\\overrightarrow{AF}=\\frac{1}{2}\\overrightarrow{AB}$。将 $\\triangle AEF$ 沿 $EF$ 翻折至 $\\triangle PEF$，使得 $PC=4\\sqrt{3}$。\n\n![平面四边形翻折后的空间几何示意图](figure:fig2)\n\n(1)证明：$EF\\perp PD$；\n\n(2)求面 $PCD$ 与面 $PBF$ 所成的二面角的正弦值。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        230,
+        130,
+        368,
+        238
+      ],
+      "caption": "四棱锥几何示意图",
+      "src": "book/typeset/extension/figures/038-fig1.svg",
+      "kind": "source-trace",
+      "width": 240,
+      "height": 265,
+      "sourceDetail": "book/typeset/extension/figures/038-fig1.webp",
+      "cropPixels": [
+        400,
+        320,
+        640,
+        585
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-4.jpg",
+      "traceSourceSha256": "4bb4ec839cda3e0eaa4f5754a1e9f4fed246891201667e07bb0e3848726969c6",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-4.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        610,
+        208,
+        864,
+        318
+      ],
+      "caption": "平面四边形翻折后的空间几何示意图",
+      "src": "book/typeset/extension/figures/038-fig2.svg",
+      "kind": "source-trace",
+      "width": 440,
+      "height": 270,
+      "sourceDetail": "book/typeset/extension/figures/038-fig2.webp",
+      "cropPixels": [
+        1060,
+        510,
+        1500,
+        780
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-4.jpg",
+      "traceSourceSha256": "c0967f53a6b5833ecfd258f979915b67701a77856a11c6d1d2aa195fdc85f9e7",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-4.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/038.webp",
+    "sha256": "c0f5fc60aa6e0ec0df344e4b5979ea8060c96386e11774a9c83b5f61ed03a366"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 4743,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4338
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9211
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "逐幅按源页重新定位配图，核对标签、完整边界、连线和实虚线；裁剪证据在各图sourceReviewEvidence。照片保留源图，线稿按源笔画矢量化，输出另行核对。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 19,
+  "kind": "transcription",
+  "markdown": "# 微拓展 · 柯西不等式\n\n1. 二维形式的柯西不等式\n\n $(a^2+b^2)(c^2+d^2)\\geqslant(ac+bd)^2(a,b,c,d\\in\\mathbf{R}$，当且仅当 $ad=bc$ 时，等号成立$)$.\n\n2. 二维形式的柯西不等式的变式\n\n $(1)\\sqrt{a^2+b^2}\\cdot\\sqrt{c^2+d^2}\\geqslant\\lvert ac+bd\\rvert(a,b,c,d\\in\\mathbf{R}$，当且仅当 $ad=bc$ 时，等号成立$)$.\n\n $(2)\\sqrt{a^2+b^2}\\cdot\\sqrt{c^2+d^2}\\geqslant\\lvert ac\\rvert+\\lvert bd\\rvert(a,b,c,d\\in\\mathbf{R}$，当且仅当 $ad=bc$ 时，等号成立$)$.\n\n $(3)(a+b)(c+d)\\geqslant(\\sqrt{ac}+\\sqrt{bd})^2(a,b,c,d\\geqslant0$，当且仅当 $ad=bc$ 时，等号成立$)$.\n\n3. 二维形式的柯西不等式的向量形式\n\n $\\lvert\\boldsymbol{\\alpha}\\cdot\\boldsymbol{\\beta}\\rvert\\leqslant\\lvert\\boldsymbol{\\alpha}\\rvert\\lvert\\boldsymbol{\\beta}\\rvert$（当且仅当 $\\boldsymbol{\\beta}$ 是零向量，或存在实数 $k$，使 $\\boldsymbol{\\alpha}=k\\boldsymbol{\\beta}$ 时，等号成立）.\n\n4. 扩展：$(a_1^2+a_2^2+a_3^2+\\cdots+a_n^2)(b_1^2+b_2^2+b_3^2+\\cdots+b_n^2)\\geqslant(a_1b_1+a_2b_2+a_3b_3+\\cdots+a_nb_n)^2$，当且仅当 $b_i=0(i=1,2,\\cdots,n)$ 或 $a_1:b_1=a_2:b_2=\\cdots=a_n:b_n$ 时，等号成立.\n\n**典例** (1)设 $x,y\\in\\mathbf{R}$，且 $2x+3y=13$，则 $x^2+y^2$ 的最小值为 $\\underline{\\qquad}$.\n\n(2)已知 $x,y,z\\in(0,+\\infty)$，且 $\\frac{1}{x}+\\frac{2}{y}+\\frac{3}{z}=1$，则 $x+\\frac{y}{2}+\\frac{z}{3}$ 的最小值为 $\\underline{\\qquad}$.\n\n**训练** 1. 函数 $y=5\\sqrt{x-1}+\\sqrt{10-2x}$ 的最大值为 $\\underline{\\qquad}$.\n\n2. 已知正实数 $x,y,z$ 满足 $x^2+y^2+z^2=1$，正实数 $a,b,c$ 满足 $a^2+b^2+c^2=9$，则 $ax+by+cz$ 的最大值为 $\\underline{\\qquad}$.\n\n**温馨提示** 巩固提升 $\\Rightarrow$ 请做：周测一\n\n# 第 6 讲 二次函数\n\n**课标要求** 1. 理解并掌握二次函数的图象与性质. 2. 能用二次函数的图象与性质解决简单问题.\n\n## 必备知识 · 自主排查\n\n### 知识梳理\n\n1. 二次函数解析式的三种形式\n\n(1)一般式：$f(x)=\\boxed{1}\\underline{\\qquad\\qquad\\qquad\\qquad}$.\n\n(2)顶点式：$f(x)=a(x-m)^2+n(a\\neq0)$，顶点坐标为 $\\boxed{2}\\underline{\\qquad\\qquad}$.\n\n(3)零点式：$f(x)=a(x-x_1)(x-x_2)(a\\neq0)$，$x_1,x_2$ 为 $f(x)$ 的零点.\n\n2. 二次函数的图象和性质\n\n| 解析式 | $f(x)=ax^2+bx+c$<br>$(a>0)$ | $f(x)=ax^2+bx+c$<br>$(a<0)$ |\n| :---: | :---: | :---: |\n| 图象 | ![二次函数a>0图象](figure:fig1) | ![二次函数a<0图象](figure:fig2) |\n| 定义域 | $\\mathbf{R}$ | $\\mathbf{R}$ |\n| 值域 | $\\boxed{3}\\underline{\\qquad\\qquad\\qquad}$ | $\\boxed{4}\\underline{\\qquad\\qquad\\qquad}$ |",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        635,
+        825,
+        726,
+        888
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/019-fig1.svg",
+      "kind": "source-trace",
+      "width": 180,
+      "height": 173,
+      "sourceDetail": "book/typeset/main/figures/019-fig1.webp",
+      "cropPixels": [
+        1092,
+        2016,
+        1272,
+        2189
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "672e5e4508c39d30155844e22d5a38fa03e56b5679da17d4163c46aa7e8dcbeb"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        798,
+        825,
+        890,
+        888
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/019-fig2.svg",
+      "kind": "source-trace",
+      "width": 182,
+      "height": 173,
+      "sourceDetail": "book/typeset/main/figures/019-fig2.webp",
+      "cropPixels": [
+        1376,
+        2016,
+        1558,
+        2189
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "ae299c2ea89c409b409cedd4d9bcd95c52c906bf03b321252ae7f85c9b79be9f"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/019.webp",
+    "sha256": "c1db6eb4094af7cc2325fdffc39da990f97106c5a24e4cee6b291dfd274c5d0a"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 4325,
+      "total_tokens": 5756,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3033
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 95,
+  "kind": "transcription",
+  "markdown": "13.（本小题满分 15 分）为纪念中国航天事业所取得的成就，发掘并传承中国航天精神，某市随机抽取 2 000 名学生进行航天知识竞赛，将成绩（满分为 150 分）整理后分成五组，从左到右依次记为 $[50,70)$，$[70,90)$，$[90,110)$，$[110,130)$，$[130,150]$，并绘制成如图所示的频率分布直方图。\n\n![频率分布直方图](figure:fig1)\n\n(1) 补全频率分布直方图，估计这 2 000 名学生成绩的平均数，并求 85%分位数；（求平均值时同一组数据用该组区间的中点值作代表）（6 分）\n\n(2) 现从以上各组中采用按比例分配的分层随机抽样的方法抽取 200 人，若第三组中被抽取的学生成绩的平均数为 94，方差为 1，第四组中被抽取的学生成绩的平均数为 124，方差为 2，求这 200 人中分数在区间 $[90,130)$ 的学生成绩的方差.（9 分）",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        700,
+        220,
+        920,
+        360
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-a/figures/095-fig1.svg",
+      "kind": "source-trace",
+      "width": 392,
+      "height": 354,
+      "sourceDetail": "book/typeset/practice-a/figures/095-fig1.webp",
+      "cropPixels": [
+        1211,
+        535,
+        1603,
+        889
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "05cdccba2fe817414dfd1e73e039e7b4ee07ef4b8b031757cd9105a6d9a3c97b"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/095.webp",
+    "sha256": "abaf06a7602649cab6a6039157499e5792e76c48000db86f309c8d1de53b9105"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 5741,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 7092
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

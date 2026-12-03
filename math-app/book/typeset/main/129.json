@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 129,
+  "kind": "transcription",
+  "markdown": "【结论提炼】 设 $G$ 是 $\\triangle ABC$ 的重心，$P$ 为 $\\triangle ABC$ 所在平面内任意一点，则：\n(1) 奔驰定理推论: $\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}=\\mathbf{0}$.\n(2) $\\overrightarrow{PG}=\\frac{1}{3}(\\overrightarrow{PA}+\\overrightarrow{PB}+\\overrightarrow{PC})$.\n(3) 若 $\\overrightarrow{AG}=\\lambda(\\overrightarrow{AB}+\\overrightarrow{AC})$ 或 $\\overrightarrow{PG}=\\overrightarrow{PA}+\\lambda(\\overrightarrow{AB}+\\overrightarrow{AC}),\\lambda\\in(0,+\\infty)$，则动点 $G$ 的轨迹一定经过 $\\triangle ABC$ 的重心.\n(4) 若 $\\overrightarrow{AG}=\\lambda\\left(\\frac{\\overrightarrow{AB}}{\\lvert\\overrightarrow{AB}\\rvert\\sin B}+\\frac{\\overrightarrow{AC}}{\\lvert\\overrightarrow{AC}\\rvert\\sin C}\\right)$ 或 $\\overrightarrow{PG}=\\overrightarrow{PA}+\\lambda\\left(\\frac{\\overrightarrow{AB}}{\\lvert\\overrightarrow{AB}\\rvert\\sin B}+\\frac{\\overrightarrow{AC}}{\\lvert\\overrightarrow{AC}\\rvert\\sin C}\\right),\\lambda\\in(0,+\\infty)$，则动点 $G$ 的轨迹一定经过 $\\triangle ABC$ 的重心.\n\n### 探究二 内心向量表达式\n\n例2 设 $O$ 为 $\\triangle ABC$ 的内心，$AB=AC=5,BC=8$，$\\overrightarrow{AO}=m\\overrightarrow{AB}+n\\overrightarrow{BC}(m,n\\in\\mathbf{R})$，则 $m+n=\\underline{\\qquad}$.\n\n【结论提炼】 若 $P$ 是 $\\triangle ABC$ 的内心，则：\n(1) 奔驰定理表达式: $a\\overrightarrow{PA}+b\\overrightarrow{PB}+c\\overrightarrow{PC}=\\mathbf{0}$，其中 $a,b,c$ 分别是 $\\triangle ABC$ 的三边 $BC,AC,AB$ 的长.\n(2) $\\overrightarrow{AP}=\\lambda\\left(\\frac{\\overrightarrow{AB}}{\\lvert\\overrightarrow{AB}\\rvert}+\\frac{\\overrightarrow{AC}}{\\lvert\\overrightarrow{AC}\\rvert}\\right),\\lambda\\in(0,+\\infty)$，则动点 $P$ 的轨迹一定经过 $\\triangle ABC$ 的内心.\n\n### 探究三 外心向量表达式\n\n例3 在 $\\triangle ABC$ 中，$AB=4,AC=3,A=\\frac{\\pi}{3}$，点 $O$ 为 $\\triangle ABC$ 的外心，若 $\\overrightarrow{AO}=\\lambda\\overrightarrow{AB}+\\mu\\overrightarrow{AC},\\lambda,\\mu\\in\\mathbf{R}$，则 $\\lambda=\\underline{\\qquad}$.\n\n【结论提炼】 若 $O$ 是 $\\triangle ABC$ 的外心，$P$ 为 $\\triangle ABC$ 所在平面内任意一点，则：\n(1) $\\lvert\\overrightarrow{OA}\\rvert=\\lvert\\overrightarrow{OB}\\rvert=\\lvert\\overrightarrow{OC}\\rvert\\Leftrightarrow\\overrightarrow{OA}^{2}=\\overrightarrow{OB}^{2}=\\overrightarrow{OC}^{2}$.\n(2) $(\\overrightarrow{OA}+\\overrightarrow{OB})\\cdot\\overrightarrow{AB}=(\\overrightarrow{OB}+\\overrightarrow{OC})\\cdot\\overrightarrow{BC}=(\\overrightarrow{OA}+\\overrightarrow{OC})\\cdot\\overrightarrow{AC}=0$.\n(3) 动点 $O$ 满足 $\\overrightarrow{PO}=\\frac{\\overrightarrow{PB}+\\overrightarrow{PC}}{2}+\\lambda\\left(\\frac{\\overrightarrow{AB}}{\\lvert\\overrightarrow{AB}\\rvert\\cos B}+\\frac{\\overrightarrow{AC}}{\\lvert\\overrightarrow{AC}\\rvert\\cos C}\\right),\\lambda\\in(0,+\\infty)$，则动点 $O$ 的轨迹一定经过 $\\triangle ABC$ 的外心.\n\n### 探究四 垂心向量表达式\n\n例4 已知 $\\triangle ABC$ 的外接圆的圆心是 $M$，若 $\\overrightarrow{PA}+\\overrightarrow{PB}+\\overrightarrow{PC}=2\\overrightarrow{PM}$，则 $P$ 是 $\\triangle ABC$ 的（    ）\nA. 内心　　B. 外心  \nC. 重心　　D. 垂心\n\n【结论提炼】 设 $O$ 是 $\\triangle ABC$ 的垂心，$P$ 为 $\\triangle ABC$ 所在平面内任意一点，则：\n(1) $\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=\\overrightarrow{OB}\\cdot\\overrightarrow{OC}=\\overrightarrow{OC}\\cdot\\overrightarrow{OA}$.\n(2) $\\lvert\\overrightarrow{OA}\\rvert^{2}+\\lvert\\overrightarrow{BC}\\rvert^{2}=\\lvert\\overrightarrow{OB}\\rvert^{2}+\\lvert\\overrightarrow{CA}\\rvert^{2}=\\lvert\\overrightarrow{OC}\\rvert^{2}+\\lvert\\overrightarrow{AB}\\rvert^{2}$.\n(3) 动点 $O$ 满足 $\\overrightarrow{PO}=\\overrightarrow{PA}+\\lambda\\left(\\frac{\\overrightarrow{AB}}{\\lvert\\overrightarrow{AB}\\rvert\\cos B}+\\frac{\\overrightarrow{AC}}{\\lvert\\overrightarrow{AC}\\rvert\\cos C}\\right),\\lambda\\in(0,+\\infty)$，则动点 $O$ 的轨迹一定经过 $\\triangle ABC$ 的垂心.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/129.webp",
+    "sha256": "0131ca96ca69ed6c65b2e1cd7d0a78354927f30017757b76790c4ff0482afc2c"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9867,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 11218
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 225,
+  "kind": "transcription",
+  "markdown": "# 第2讲 用样本估计总体\n\n**课标要求** 1. 结合实例,能用样本估计总体的集中趋势参数(平均数、中位数、众数)、离散程度参数(标准差、方差、极差),理解集中趋势参数和离散程度参数的统计含义. 2. 结合实例,能用样本估计百分位数,理解百分位数的统计含义. 3. 结合实例,会用随机抽样的基本方法和样本估计总体的思想解决一些简单的实际问题.\n\n### 必备知识 自主排查\n\n#### 知识梳理\n\n**1. 百分位数**\n(1)定义:一般地,一组数据的第 $p$ 百分位数是这样一个值,它使得这组数据中至少有 $p\\%$ 的数据 $\\underline{\\quad\\boxed{1}\\quad}$ 这个值,且至少有 $(100-p)\\%$ 的数据 $\\underline{\\quad\\boxed{2}\\quad}$ 这个值.\n(2)四分位数:第 25 百分位数,第 50 百分位数,第 75 百分位数.\n(3)意义:反映该组数中小于或等于该百分位数的分布特点.\n\n**2. 总体集中趋势的估计**\n\n| 名称 | 概念 |\n| :---: | :--- |\n| 平均数 | 如果有 $n$ 个数 $x_1, x_2, \\cdots, x_n$, 那么 $\\frac{1}{n}(x_1+x_2+\\cdots+x_n)$ 就是这组数据的 $\\underline{\\quad\\boxed{3}\\quad}$, 用 $\\bar{x}$ 表示, 即 $\\bar{x}=\\underline{\\quad\\boxed{4}\\quad}$ |\n| 中位数 | 将一组数据按从小到大或从大到小的顺序排列, 处在 $\\underline{\\quad\\boxed{5}\\quad}$ 的一个数据(当数据个数是奇数时)或最中间两个数据的 $\\underline{\\quad\\boxed{6}\\quad}$ (当数据个数是偶数时)叫做这组数据的中位数 |\n| 众数 | 一组数据中出现次数最多的数据(即频数最大值所对应的样本数据)叫做这组数据的众数 |\n\n**提醒** 平均数反映了数据取值的平均水平.\n\n**3. 总体离散程度的估计**\n假设一组数据是 $x_1, x_2, \\cdots, x_n$, 用 $\\bar{x}$ 表示这组数据的平均数, 那么这 $n$ 个数的\n(1)标准差\n$$s=\\sqrt{\\frac{1}{n}\\left[(x_1-\\bar{x})^2+(x_2-\\bar{x})^2+\\cdots+(x_n-\\bar{x})^2\\right]};$$\n(2)方差\n$$s^2=\\frac{1}{n}\\left[(x_1-\\bar{x})^2+(x_2-\\bar{x})^2+\\cdots+(x_n-\\bar{x})^2\\right].$$\n\n#### 常用结论\n\n1. 频率分布直方图中的常见结论\n(1)众数的估计值为最高矩形底边中点对应的横坐标;(2)平均数的估计值等于频率分布直方图中每个小矩形的面积乘以小矩形底边中点的横坐标之和;(3)中位数的估计值的左边和右边的小矩形的面积之和是相等的.\n2. 平均数、方差的公式推广\n若数据 $x_1, x_2, x_3, \\cdots, x_n$ 的平均数为 $\\bar{x}$, 方差为 $s^2$, 那么 $mx_1+a, mx_2+a, mx_3+a, \\cdots, mx_n+a$ 的平均数是 $m\\bar{x}+a$, 方差为 $m^2s^2$.\n\n### 自我诊断\n\n1. 判断正误(正确的打“$\\surd$”,错误的打“$\\times$”)\n(1)平均数、众数与中位数从不同的角度描述了一组数据的集中趋势. $(\\quad)$\n(2)一组数据的第 $p$ 百分位数可以不唯一. $(\\quad)$\n(3)方差与标准差具有相同的单位. $(\\quad)$\n(4)如果数据的平均数越小,那么数据分布越集中. $(\\quad)$\n2. (2025·全国二卷)样本数据 $2, 8, 14, 16, 20$ 的平均数为 $(\\quad)$\nA. 8\nB. 9\nC. 12\nD. 18\n3. (多选)给出一组数据: $1, 3, 3, 5, 5, 5$, 下列说法正确的是 $(\\quad)$\nA. 这组数据的极差为 4\nB. 这组数据的平均数为 3\nC. 这组数据的中位数为 4\nD. 这组数据的众数为 3 和 5",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/225.webp",
+    "sha256": "2371bb4796283b9dfa9bbadf8ae840dade71941c47168603d51510f768aeb0f6"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 3014,
+      "total_tokens": 4445,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1816
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

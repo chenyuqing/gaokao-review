@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 108,
+  "kind": "transcription",
+  "markdown": "2. 三角形常用面积公式\n\n(1) $S=\\frac{1}{2}ah_a$（$h_a$ 表示边 $a$ 上的高）.\n\n(2) $S=\\frac{1}{2}ab\\sin C=\\underline{\\quad ⑭ \\quad}=\\underline{\\quad ⑮ \\quad}$.\n\n(3) $S=\\frac{1}{2}r(a+b+c)$（$r$ 为三角形内切圆的半径）.\n\n**常用结论**\n\n1. 三角形中的边角关系\n\n在 $\\triangle ABC$ 中，两边之和大于第三边，两边之差小于第三边，$A>B\\Leftrightarrow a>b\\Leftrightarrow \\sin A>\\sin B\\Leftrightarrow \\cos A<\\cos B$.\n\n2. $\\triangle ABC$ 中的三角函数关系\n\n(1) $\\sin(A+B)=\\sin C$.\n\n(2) $\\cos(A+B)=-\\cos C$.\n\n(3) $\\sin\\frac{A+B}{2}=\\cos\\frac{C}{2}$.\n\n(4) $\\cos\\frac{A+B}{2}=\\sin\\frac{C}{2}$.\n\n3. $\\triangle ABC$ 的面积 $S=\\sqrt{p(p-a)(p-b)(p-c)}=\\frac{abc}{4R}$（其中 $p=\\frac{a+b+c}{2}$，$R$ 为 $\\triangle ABC$ 外接圆的半径）.\n\n**自我诊断**\n\n1. 判断正误（正确的打“√”，错误的打“×”）\n\n(1) 三角形中三边之比等于相应的三个内角之比. （ ）\n\n(2) 当 $b^2+c^2-a^2>0$ 时，$\\triangle ABC$ 为锐角三角形. （ ）\n\n(3) 在 $\\triangle ABC$ 中，若 $\\sin A>\\sin B$，则 $A>B$. （ ）\n\n(4) 在 $\\triangle ABC$ 的六个元素中，已知任意三个元素，可求其他元素. （ ）\n\n2. （必修第二册 $P_{47}$ 例 7 改编）已知在 $\\triangle ABC$ 中，角 $A,B,C$ 所对的边分别为 $a,b,c$，若 $A=\\frac{\\pi}{6}$，$B=\\frac{\\pi}{4}$，$a=1$，则 $b=$ （ ）\n\nA. $2$　B. $1$　C. $\\sqrt{3}$　D. $\\sqrt{2}$\n\n3. （2025·全国二卷）在 $\\triangle ABC$ 中，$BC=2$，$AC=1+\\sqrt{3}$，$AB=\\sqrt{6}$，则 $A=$ （ ）\n\nA. $45^\\circ$　B. $60^\\circ$　C. $120^\\circ$　D. $135^\\circ$\n\n4. 已知 $\\triangle ABC$ 的内角 $A,B,C$ 所对的边分别为 $a,b,c$，面积为 $\\frac{3}{2}$，且 $b=2,c=\\sqrt{3}$，则 $A=$ ________.\n\n5. （用结论）已知 $\\triangle ABC$ 的三边分别为 $a=5,b=6,c=7$，则 $\\triangle ABC$ 的外接圆半径 $R=$ ________.\n\n**核心考点·师生共研**\n\n**考点一　利用正、余弦定理解三角形**\n\n例1　（2025·天津卷节选）在 $\\triangle ABC$ 中，角 $A,B,C$ 的对边分别为 $a,b,c$. 已知 $a\\sin B=\\sqrt{3}b\\cos A$，$c-2b=1$，$a=\\sqrt{7}$.\n\n(1) 求 $A$ 的值；\n\n(2) 求 $c$ 的值.\n\n**【感悟进阶】** （1）求边：利用正弦定理变形公式 $a=\\frac{b\\sin A}{\\sin B}$ 等或余弦定理 $a^2=b^2+c^2-2bc\\cos A$ 等求解.\n\n（2）求角：利用正弦定理变形公式 $\\sin A=\\frac{a\\sin B}{b}$ 等或余弦定理的推论 $\\cos A=\\frac{b^2+c^2-a^2}{2bc}$ 等求解.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/108.webp",
+    "sha256": "52878ac5f315e7f0a05768609a92330fd12346b88f55dffed3fe084da5a2ba0c"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 11999,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 13350
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

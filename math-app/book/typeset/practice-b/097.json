@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 97,
+  "kind": "transcription",
+  "markdown": "# 第十章　第1讲　两个计数原理、排列与组合\n\n**A 基础达标**\n\n1. $A_5^2+C_6^3$ 的值为　　　　（　　）\nA. 60　　　　B. 40\nC. 35　　　　D. 20\n\n2. 甲、乙、丙、丁四人打算从北京、上海、西安、长沙四个城市中任选一个前去游玩，其中甲去过北京，所以甲不去北京，则不同的选法有　　　　（　　）\nA. 18 种　　　　B. 48 种\nC. 108 种　　　　D. 192 种\n\n3. （2025·南京六校调研）甲、乙、丙、丁去听同时举行的 3 个讲座，每人可自由选择听其中一个讲座，则恰好只有甲、乙两人听同一个讲座的选法种数为　　　　（　　）\nA. 6　　　　B. 12\nC. 18　　　　D. 24\n\n4. （2025·浙南名校联盟联考）将 6 棵高度不同的景观树种植在道路两侧，要求每一侧种植 3 棵，且每一侧中间的景观树要比两边的高，则不同的种植方法共有　　　　（　　）\nA. 20 种　　　　B. 40 种\nC. 80 种　　　　D. 160 种\n\n5. （2026·广东模拟）某学校为了了解学生美育的培养情况，用分层随机抽样调查，拟从美术、音乐、舞蹈兴趣小组中共抽取 30 名学生，已知美术、音乐、舞蹈兴趣小组分别有 20,30,50 名学生，则不同的抽样结果共有　　　　（　　）\nA. $C_{20}^{4}C_{30}^{6}C_{50}^{20}$ 种　　　　B. $C_{20}^{5}C_{30}^{10}C_{50}^{15}$ 种\nC. $C_{20}^{6}C_{30}^{9}C_{50}^{15}$ 种　　　　D. $C_{20}^{10}C_{30}^{10}C_{50}^{10}$ 种\n\n6. （2026·厦门部分学校联考）北斗七星是夜空中的七颗亮星，我国汉代的《春秋运斗枢》就有记载，它们组成的图形像我国古代舀酒的斗，故被命名为北斗七星。北斗七星不仅是天上的星象，也是古人判断季节的依据之一。如图，用点 $A,B,C,D,E,F,G$ 表示某季节的北斗七星，其中 $B,D,E,F$ 看作共线，其他任何三点均不共线。若过这七个点中任意三个点作三角形，则所作的不同三角形的个数为　　　　（　　）\n\n![北斗七星点阵示意图](figure:fig1)\n\nA. 30　　　　B. 31\nC. 34　　　　D. 35\n\n7. （2026·日照模拟）高考入场安检时，某学校在校门口并排设立三个检测点，进入考场的学生只需要在任意一个检测点安检即可进入。现有三男三女六位学生需要安检，则每个检测点通过的男生和女生人数相等的可能情况有　　　　（　　）\nA. 66 种　　　　B. 93 种\nC. 195 种　　　　D. 273 种",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        545,
+        355,
+        705,
+        445
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-b/figures/097-fig1.svg",
+      "kind": "source-trace",
+      "width": 317,
+      "height": 254,
+      "sourceDetail": "book/typeset/practice-b/figures/097-fig1.webp",
+      "cropPixels": [
+        928,
+        866,
+        1245,
+        1120
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "cec3a97213687adc93a20f34173616852ff99d9581f25714e46a2bb2c4fb4179"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/097.webp",
+    "sha256": "2a17f215facb458ababded5a0b755360f9c190cd0d91c56855f63f10f4a57325"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 13174,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 14525
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "逐项核对原页第1、4、5题：C_6^3下标、第4题来源浙南、第5题B/C选项指数。第1题为40选B，第5题比例分层6/9/15对应C。"
+      }
+    ]
+  }
+}

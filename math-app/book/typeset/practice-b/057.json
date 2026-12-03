@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 57,
+  "kind": "transcription",
+  "markdown": "**第3讲 等比数列**\n\n**A 基础达标**\n\n1. (2026·南昌模拟)已知$\\{a_n\\}$为等比数列，若$a_2+4a_4=4a_3$，则$\\{a_n\\}$的公比$q=$（　　）\nA. $-2$　　B. $2$\nC. $-\\frac{1}{2}$　　D. $\\frac{1}{2}$\n\n2. (2025·南京六校调研)已知等比数列$\\{a_n\\}$满足$a_1a_5a_6=64$，则$a_2a_4+a_6a_8$的最小值为（　　）\nA. $48$　　B. $32$\nC. $24$　　D. $8$\n\n3. (2026·烟台模拟)已知等比数列$\\{a_n\\}$的前$n$项和为$S_n$，$a_2+a_3=6$，$a_1a_4=8$，则$S_4=$（　　）\nA. $-15$　　B. $-5$\nC. $5$　　D. $15$\n\n4. (2026·南京、盐城模拟)已知数列$\\{a_n\\}$为等比数列，公比为$2$，且$a_1+a_2=3$。若$a_k+a_{k+1}+a_{k+2}+\\cdots+a_{k+9}=2^{14}-2^4$，则正整数$k$的值是（　　）\nA. $4$　　B. $5$\nC. $6$　　D. $7$\n\n5. (2026·淮南、淮北模拟)权，是中国传统度量衡器具，历史悠久，文化底蕴深厚，承载着中华民族在政治、经济、文化方面的大量信息。“环权”类似于砝码(如图)，用于测量物体质量。已知九枚环权的质量(单位：铢)从小到大构成项数为$9$的数列$\\{a_n\\}$，该数列的前$3$项成等差数列，后$7$项成等比数列，且$a_2=2$，$a_4=6$，$a_9=192$，则$\\{a_n\\}$的前$8$项和为（　　）\n![环权示意图](figure:fig1)\nA. $194$　　B. $193$\nC. $192$　　D. $191$\n\n6. (多选)(2026·长春质量监测)已知等比数列$\\{a_n\\}$的公比为$q$，且$a_5=1$，设该等比数列的前$n$项和为$S_n$，前$n$项积为$T_n$，则下列说法正确的是（　　）\nA. $a_3+a_7\\geqslant 2$\nB. 当$q>1$时，数列$\\{a_n\\}$为递增数列\nC. 数列$\\{S_n\\}$递增的充要条件为$q>0$\nD. 当$q>1$时，满足$T_n>1$的$n$的最小值为$9$\n\n7. 在等比数列$\\{a_n\\}$中，$a_1=\\frac{1}{2}$，$a_4=4$，则公比$q=\\underline{\\qquad}$；$\\frac{1}{a_1}+\\frac{1}{a_2}+\\cdots+\\frac{1}{a_n}=\\underline{\\qquad}$。\n\n8. 若正项等比数列$\\{a_n\\}$的前$n$项和为$S_n$，且$S_6-2S_3=5$，则$a_7+a_8+a_9$的最小值为$\\underline{\\qquad}$。\n\n9. (13分)在等比数列$\\{a_n\\}$中，$a_1=1$，$a_9=4a_7$。\n(1)求$\\{a_n\\}$的通项公式；(5分)\n(2)记$S_n$为$\\{a_n\\}$的前$n$项和，若$S_m=127$，求$m$。(8分)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        375,
+        235,
+        510,
+        295
+      ],
+      "caption": "环权示意图",
+      "src": "book/typeset/practice-b/figures/057-fig1.webp",
+      "kind": "source-detail",
+      "width": 235,
+      "height": 148
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/057.webp",
+    "sha256": "4e7be28d791a0f082f74e13d2e240899b9a5223cc78bc477a587640393ea4a1f"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 8437,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9788
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

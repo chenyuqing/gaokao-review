@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 86,
+  "kind": "transcription",
+  "markdown": "[训练]解:(1)当 $\\omega=\\varphi=\\frac{\\pi}{2}$ 时，\n$$f(x)=\\sin\\left[\\frac{\\pi}{2}(x+1)\\right].$$\n易知正弦曲线 $y=\\sin t$ 的对称中心为 $(k\\pi,0)$，$k\\in\\mathbf Z$，令 $\\frac{\\pi}{2}(x+1)=k\\pi,k\\in\\mathbf Z$，解得 $x=2k-1,k\\in\\mathbf Z$。因此曲线 $y=f(x)$ 的对称中心为 $(2k-1,0),k\\in\\mathbf Z$。\n\n(2)由 $f(0)=\\frac{\\sqrt3}{2}$，得 $\\sin\\varphi=\\frac{\\sqrt3}{2}$，所以 $\\varphi=\\frac{\\pi}{3}+2k_1\\pi$ 或 $\\varphi=\\frac{2\\pi}{3}+2k_1\\pi,k_1\\in\\mathbf Z$。\n由 $f(1)=0$，得 $\\sin(\\omega+\\varphi)=0$，故 $\\omega+\\varphi=k_2\\pi,k_2\\in\\mathbf Z$，故 $\\omega=k_2\\pi-\\varphi,k_2\\in\\mathbf Z$。\n当 $\\varphi=\\frac{\\pi}{3}+2k_1\\pi$ 时，$\\omega=k_2\\pi-\\left(\\frac{\\pi}{3}+2k_1\\pi\\right)=(k_2-2k_1)\\pi-\\frac{\\pi}{3}(k_1,k_2\\in\\mathbf Z)$，即 $\\omega=k\\pi-\\frac{\\pi}{3}(k\\in\\mathbf Z)$，又 $\\omega>0$，故 $\\omega=\\frac{2\\pi}{3},\\frac{5\\pi}{3},\\frac{8\\pi}{3},\\cdots$。\n当 $\\varphi=\\frac{2\\pi}{3}+2k_1\\pi$ 时，$\\omega=k_2\\pi-\\left(\\frac{2\\pi}{3}+2k_1\\pi\\right)=(k_2-2k_1)\\pi-\\frac{2\\pi}{3}(k_1,k_2\\in\\mathbf Z)$，即 $\\omega=k\\pi-\\frac{2\\pi}{3}(k\\in\\mathbf Z)$，又 $\\omega>0$，故 $\\omega=\\frac{\\pi}{3},\\frac{4\\pi}{3},\\frac{7\\pi}{3},\\cdots$。\n所以数列 $\\{a_n\\}$ 为 $\\frac{\\pi}{3},\\frac{2\\pi}{3},\\frac{4\\pi}{3},\\frac{5\\pi}{3},\\frac{7\\pi}{3},\\frac{8\\pi}{3},\\cdots$。\n\n方法一: 故 $S_{20}=a_1+a_2+a_3+\\cdots+a_{20}=(a_1+a_3+\\cdots+a_{19})+(a_2+a_4+\\cdots+a_{20})$\n$$=\\left(\\frac{\\pi}{3}+\\frac{4\\pi}{3}+\\cdots+\\frac{28\\pi}{3}\\right)+\\left(\\frac{2\\pi}{3}+\\frac{5\\pi}{3}+\\cdots+\\frac{29\\pi}{3}\\right)$$\n$$=\\frac{10\\left(\\frac{\\pi}{3}+\\frac{28\\pi}{3}\\right)}{2}+\\frac{10\\left(\\frac{2\\pi}{3}+\\frac{29\\pi}{3}\\right)}{2}$$\n$$=\\frac{290\\pi}{6}+\\frac{310\\pi}{6}=100\\pi.$$\n\n方法二: 易知 $a_2-a_1=a_4-a_3=\\cdots=a_{2n}-a_{2n-1}=\\frac{\\pi}{3}$，所以 $S_{20}=a_1+a_2+a_3+a_4+\\cdots+a_{19}+a_{20}=(a_1+a_3+\\cdots+a_{19})+(a_2+a_4+\\cdots+a_{20})$\n$$=2(a_1+a_3+\\cdots+a_{19})+\\frac{\\pi}{3}\\times10$$\n$$=2\\left(\\frac{\\pi}{3}+\\frac{4\\pi}{3}+\\cdots+\\frac{28\\pi}{3}\\right)+\\frac{10\\pi}{3}$$\n$$=10\\left(\\frac{\\pi}{3}+\\frac{28\\pi}{3}\\right)+\\frac{10\\pi}{3}=100\\pi.$$\n\n方法三: 故 $S_{20}=a_1+a_2+a_3+a_4+\\cdots+a_{19}+a_{20}=(a_1+a_2)+(a_3+a_4)+\\cdots+(a_{19}+a_{20})$\n$$=\\pi+3\\pi+5\\pi+\\cdots+19\\pi=\\frac{10(\\pi+19\\pi)}{2}=100\\pi.$$\n\n[例2][解] [类型二] (1)因为 $f(x)=x^2$，所以 $f'(x)=2x$，依题意得 $\\frac{a_n^2-b_n^2}{a_n-b_n}=2a_{n+1}$，\n即 $a_n+b_n=2a_{n+1}$，即 $a_{n+1}-b_n=\\frac12(a_n-b_n)$，当 $n\\ge2$ 时，\n\n则当 $n\\ge2$ 时，$a_n-b_n=\\frac12(a_{n-1}-b_{n-1})=\\cdots=\\left(\\frac12\\right)^{n-1}(a_1-b_1)$。\n所以 $a_n-b=(1-b)\\times\\left(\\frac12\\right)^{n-1}$。\n即 $a_n=(1-b)\\times\\left(\\frac12\\right)^{n-1}+b(n\\ge2)$，\n当 $n=1$ 时，$a_1=1$ 符合上式，\n故 $a_n=(1-b)\\times\\left(\\frac12\\right)^{n-1}+b$。\n\n(2)证明:① $f'(x)=e^x-x-m$，令 $g(x)=e^x-x-m,x>0$，则 $g'(x)=e^x-1>0$，所以函数 $g(x)$ 在 $(0,+\\infty)$ 上单调递增，又 $m\\le1$，所以 $g(x)>e^0-0-m=1-m\\ge0$，即 $f'(x)>0$，所以 $f(x)$ 在 $(0,+\\infty)$ 上单调递增，故 $f(x)$ 为单调函数。\n\n②由①知，$f'(x)=e^x-x-m$ 在 $(0,+\\infty)$ 上单调递增。\n要证 $a_n>a_{n-1}$，只需证 $f(a_n)>f(a_{n-1})$【待核对】。\n$$\\frac{f(a_n)-f(b)}{a_n-b},$$ 即证 $e^{a_n}-a_n-m>$\n$$e^{a_n}-\\frac12a_n^2-ma_n-\\left(e^b-\\frac12b^2-mb\\right)$$\n即证 $e^{a_n}(a_n-b-1)-\\frac{(a_n-b)^2}{2}+e^b>0$。\n令 $t=a_n-b>0,h(t)=e^t(t-b-1)-\\frac{(t-b)^2}{2}+e^b$。\n则 $h'(t)=(e^t-1)(t-b)>0$，所以 $h(t)$ 在 $(b,+\\infty)$ 上单调递增，\n所以 $h(t)>e^b(b-b-1)-\\frac{(b-b)^2}{2}+e^b=0$，\n即证得 $e^{a_n}(a_n-b-1)-\\frac{(a_n-b)^2}{2}+e^b>0$，\n所以 $a_n>a_{n-1}$ 得证。\n\n[训练]\n1.解析:选B.因为 $A,B,C$ 三点共线，且 $\\overrightarrow{OA}=a_n\\overrightarrow{OB}+a_{n+1}\\overrightarrow{OC}$，所以 $a_n+a_{n+1}=1$。因为 $\\{a_n\\}$ 为正向等比数列，所以数列 $\\{a_n\\}$ 的公比 $q>0$，又 $\\frac{a_1}{q}+a_1=1$，所以 $a_1=\\frac{q}{1+q}>\\sqrt3-1$【待核对】，又 $q>0$，所以 $q>1+\\sqrt3$。\n\n2.解析:因为正三角形 $ABC$ 的边长为1，所以 $S_1=\\frac12\\times1\\times1\\times\\frac{\\sqrt3}{2}=\\frac{\\sqrt3}{4}$，由题意可得 $S_n=\\frac14S_{n-1}(n\\ge2,n\\in\\mathbf N^*)$，所以数列 $\\{S_n\\}$ 是以 $\\frac{\\sqrt3}{4}$ 为首项，$\\frac14$ 为公比的等比数列。\n即 $S_n=\\frac{\\sqrt3}{4}\\cdot\\left(\\frac14\\right)^{n-1}=\\sqrt3\\cdot\\left(\\frac14\\right)^n$。\n所以 $S_1+S_2+\\cdots+S_n=\\frac{\\frac{\\sqrt3}{4}\\left[1-\\left(\\frac14\\right)^n\\right]}{1-\\frac14}=\\sqrt3\\left[1-\\left(\\frac14\\right)^n\\right]$。\n即 $\\frac{\\sqrt3}{3}\\left[1-\\left(\\frac14\\right)^n\\right]\\ge\\frac{675\\sqrt3}{2026}$，化简可得 $4^n\\ge2026,n\\in\\mathbf N^*$，又函数 $f(n)=4^n$ 单调递增，且 $4^5=1024<2026,4^6=4096>2026$，所以满足 $4^n\\ge2026$ 的 $n$ 的最小值为6。\n答案:6.\n\n[类型三]\n[例3][解] (1)由题知，$f'(x)=e^x(\\cos x-\\sin x)=\\sqrt2e^x\\cos\\left(x+\\frac{\\pi}{4}\\right)$。\n令 $f'(x)\\ge0$，则 $\\cos\\left(x+\\frac{\\pi}{4}\\right)\\ge0$，所以 $2k\\pi-\\frac{\\pi}{2}\\le x+\\frac{\\pi}{4}\\le2k\\pi+\\frac{\\pi}{2},k\\in\\mathbf Z$，解得 $2k\\pi-\\frac{3\\pi}{4}\\le x\\le2k\\pi+\\frac{\\pi}{4},k\\in\\mathbf Z$，所以 $f(x)$ 的单调递增区间为 $\\left[2k\\pi-\\frac{3\\pi}{4},2k\\pi+\\frac{\\pi}{4}\\right],k\\in\\mathbf Z$。\n(2)因为 $e^x>0$，所以 $f(x)$ 的极值点即 $y=\\cos\\left(x+\\frac{\\pi}{4}\\right)$ 的零点，令 $x+\\frac{\\pi}{4}=\\frac{\\pi}{2}+k\\pi,k\\in\\mathbf Z$，得 $x=\\frac{\\pi}{4}+k\\pi,k\\in\\mathbf Z$，所以函数 $f(x)$ 的极值点为 $x=k\\pi+\\frac{\\pi}{4},k\\in\\mathbf Z$。\n令 $k=0$，则 $x_1=\\frac{\\pi}{4}$，所以数列 $\\{x_n\\}$ 是以 $\\frac{\\pi}{4}$ 为首项，$\\pi$ 为公差的等差数列，\n则 $x_n=\\frac{\\pi}{4}+(n-1)\\pi=\\left(n-\\frac34\\right)\\pi$，$|f(x_n)|=\\left|e^{(n-\\frac34)\\pi}\\cos\\left(n-\\frac34\\right)\\pi\\right|=\\frac{\\sqrt2}{2}e^{(n-\\frac34)\\pi}$，\n令 $a_n=\\frac{\\sqrt2 e^{\\frac{\\pi}{4}}}{\\pi}x_n\\cdot|f(x_n)|$，则 $a_n=\\frac{\\sqrt2 e^{\\frac{\\pi}{4}}}{\\pi}\\left(n-\\frac34\\right)\\pi\\cdot\\frac{\\sqrt2}{2}e^{(n-\\frac34)\\pi}=\\left(n-\\frac34\\right)e^{n\\pi}$【待核对】，\n记数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，则 $S_{20}=\\frac14e^{\\pi}+\\frac54e^{2\\pi}+\\frac94e^{3\\pi}+\\cdots+\\frac{77}{4}e^{20\\pi}$，所以 $eS_{20}=\\frac14e^{2\\pi}+\\frac54e^{3\\pi}+\\frac94e^{4\\pi}+\\cdots+\\frac{77}{4}e^{21\\pi}$。\n两式相减得 $(1-e)S_{20}=$\n$$\\frac14e^{\\pi}+e^{2\\pi}+e^{3\\pi}+\\cdots+e^{20\\pi}-\\frac{77}{4}e^{21\\pi}$$\n$$=\\frac14e^{\\pi}+\\frac{e^{2\\pi}-e^{21\\pi}}{1-e}-\\frac{77}{4}e^{21\\pi},$$\n整理得 $S_{20}=\\frac{77e^{22\\pi}-81e^{21\\pi}+3e^{2\\pi}+e^{\\pi}}{4(1-e^\\pi)^2}$【待核对】。\n\n[训练]\n1.解析:选D.设 $g(x)=(x-a_1)(x-a_2)\\cdots(x-a_{2027})$，则 $f(x)=xg(x),f'(x)=g(x)+xg'(x)$，所以 $f'(0)=g(0)$。\n因为数列 $\\{a_n\\}$ 是等比数列，且 $a_1a_{2027}=1$，所以 $a_1a_{2027}=a_2a_{2026}=\\cdots=a_{1013}a_{1015}=a_{1014}^2=1$，\n于是 $a_1a_2\\cdots a_{2027}=(a_1a_{2027})(a_2a_{2026})\\cdots(a_{1013}a_{1015})a_{1014}=1^{1013}\\times1=1$，\n故 $g(0)=(0-a_1)(0-a_2)\\cdots(0-a_{2027})=(-1)^{2027}\\cdot a_1a_2\\cdots a_{2027}=-1$，\n所以 $f'(0)=g(0)=-1$。\n2.解析:令 $y=f(x)=x^3-\\frac{2}{x}$，则 $f(x)$ 的定义域为 $(-\\infty,0)\\cup(0,+\\infty)$，$f'(x)=3x^2+\\frac{2}{x^2}>0$，$f(x)$ 在 $(-\\infty,0)$ 和 $(0,+\\infty)$ 上单调递增。又因为 $f(-x)=-x^3+\\frac{2}{x}=-f(x)$，定义域关于原点对称，所以 $f(x)$ 为奇函数。\n\n![第2题解析中的函数图象示意图](figure:fig1)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        695,
+        835,
+        835,
+        940
+      ],
+      "caption": "第2题解析中的函数图象示意图（含坐标轴、曲线、点M,N,Q及直线l1,l2）",
+      "src": "book/typeset/answers/figures/086-fig1.webp",
+      "kind": "source-detail",
+      "width": 243,
+      "height": 258
+    }
+  ],
+  "uncertain": [
+    "中栏[训练]1解析中 $a_1=\\frac{q}{1+q}>\\sqrt3-1$ 处及右栏例3(2)中 $a_n$ 化简、$S_{20}$ 的指数与分母处字迹较模糊",
+    "右栏第2题解析图中部分标签位置较模糊"
+  ],
+  "source": {
+    "asset": "book/answers/pages/086.webp",
+    "sha256": "d580b2e0dc03581c3c18b1347638f0ad91e26412b131ce728610f2e27fa7d60c"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19548,
+      "completion_tokens_details": {
+        "reasoning_tokens": 15627
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1152
+      },
+      "total_tokens": 20899
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

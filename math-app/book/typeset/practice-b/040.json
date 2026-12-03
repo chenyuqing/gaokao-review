@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 40,
+  "kind": "transcription",
+  "markdown": "四、解答题（本题共3小题，共43分.解答应写出必要的文字说明，证明过程或演算步骤.）\n\n12.（本小题满分13分）（2026·扬州开学考）已知 $f(x)$\n$$=\\frac{\\cos(2027\\pi-x)\\cos(\\frac{3\\pi}{2}-x)\\sin(x+\\frac{\\pi}{2})}{\\sin(-\\pi+x)\\sin(x+3\\pi)\\cos(\\pi+x)}.$$ \n（1）化简函数 $f(x)$；（6分）\n（2）若 $f(\\alpha)=\\frac{1}{2}$，求 $\\sin\\alpha\\cos\\alpha+2\\sin^2\\alpha$ 的值.\n（7分）\n\n13.（本小题满分15分）如图，在平面直角坐标系中，角 $\\alpha$，$\\beta$ 的始边均为 $x$ 轴非负半轴，终边分别与圆 $O$ 交于 $A$，$B$ 两点.已知\n\n![图形说明](figure:fig1)\n\n$$\\alpha\\in\\left(\\frac{7\\pi}{12},\\pi\\right),\\quad\\beta=\\frac{\\pi}{12},$$\n且点 $A$ 的坐标为 $(-2,m)$.\n\n（1）若 $\\tan 2\\alpha=-\\frac{4}{3}$，求实数 $m$ 的值；（6分）\n\n（2）若 $\\tan\\angle AOB=-\\frac{3}{4}$，求 $\\sin\\left(2\\alpha-\\frac{\\pi}{6}\\right)$ 的值.\n（9分）\n\n14.（本小题满分15分）已知 $\\sin\\alpha=4\\sin^2\\frac{\\alpha}{2}-2$.\n\n（1）求\n$$\\frac{\\sin\\alpha(1-\\sin 2\\alpha)}{\\sin\\alpha-\\cos\\alpha}$$\n的值；（6分）\n\n（2）已知 $\\alpha\\in(0,\\pi)$，$\\beta\\in\\left(0,\\frac{\\pi}{2}\\right)$，$\\tan^2\\beta+6\\tan\\beta-1=0$，求 $\\alpha+2\\beta$ 的值.（9分）",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        356,
+        612,
+        483,
+        701
+      ],
+      "caption": "平面直角坐标系中圆 O 及角 α、β 的终边示意图",
+      "src": "book/typeset/practice-b/figures/040-fig1.webp",
+      "kind": "source-detail",
+      "width": 221,
+      "height": 219
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/040.webp",
+    "sha256": "4c95f77dad8894d97ff2e482d5088f40ff536b3edf46587fdd4a4befb8bf09c6"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 8879,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8297
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 13347
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 106,
+  "kind": "transcription",
+  "markdown": "# 第8讲 正弦、余弦定理的应用\n\n**课标要求** 能够运用正弦定理、余弦定理等知识和方法解决一些图形中的计算问题及实际问题.\n\n## 落实 ⇔ 必备知识\n\n### [理 ⇔ 主干知识]\n\n**测量中的有关术语**\n\n| 术语名称 | 术语定义 | 图形表示 |\n| --- | --- | --- |\n| 仰角与俯角 | 在目标视线与水平视线(两者在同一铅垂平面内)所成的角中,目标视线在水平视线上方的叫做仰角,目标视线在水平视线下方的叫做俯角 | ![仰角与俯角示意图](figure:fig1) |\n| 方位角 | 从某点的指北方向线起按顺时针方向到目标方向线之间的夹角叫做方位角. 方位角$\\theta$的范围是$0^\\circ\\leqslant\\theta<360^\\circ$ | ![方位角示意图](figure:fig2) |\n| 方向角 | 正北或正南方向线与目标方向线所成的角(一般为锐角),通常表达为北(南)偏东(西)$\\alpha$ | (1)北偏东$\\alpha$:<br>![北偏东方向角示意图](figure:fig3)<br>(2)南偏西$\\alpha$:<br>![南偏西方向角示意图](figure:fig4) |\n| 坡角与坡比 | 坡面与水平面所成的锐二面角叫坡角($\\theta$为坡角);坡面的垂直高度与水平长度之比叫坡比(坡度),即$i=\\frac{h}{l}=\\tan\\theta$ | ![坡角与坡比示意图](figure:fig5) |\n\n**提醒** 不要搞错各种角的含义,不要把这些角和三角形内角之间的关系弄混.\n\n### [练 ⇔ 基本技能]\n\n1. 若点$P$在点$Q$的北偏东$44^\\circ55'$方向上,则点$Q$在点$P$的 (    )\nA. 东偏北$45^\\circ10'$方向上\nB. 北偏东$45^\\circ50'$方向上\nC. 南偏西$44^\\circ55'$方向上\nD. 西偏南$44^\\circ50'$方向上\n\n2. (必修第二册 $P_{49}$ 例10 改编) 如图所示,为测量某树的高度,在地面上选取$A,B$两点,从$A,B$两点分别测得树尖$P$的仰角为$30^\\circ$,$45^\\circ$,且$A,B$两点之间的距离为$60\\ \\mathrm{m}$,则树的高度为 (    )\n![树高测量示意图](figure:fig6)\nA. $(30\\sqrt{3}+30)\\mathrm{m}$\nB. $(15\\sqrt{3}+30)\\mathrm{m}$\nC. $(30\\sqrt{3}+15)\\mathrm{m}$\nD. $(15\\sqrt{3}+15)\\mathrm{m}$\n\n3. (多选)如图,为了测量障碍物两侧$A,B$之间的距离,根据以下数据一定能确定$AB$长度的是 (    )\n![障碍物两侧距离测量示意图](figure:fig7)\nA. $a,b,\\gamma$\nB. $a,\\beta,\\gamma$\nC. $a,\\beta,\\gamma$【待核对】\nD. $a,\\beta,b$\n\n4. 某货船在航行中遇险,发出呼叫信号,如图,海军护航舰在$A$处获悉后,立即测出该货船在方位角为$45^\\circ$,距离为$10$海里的$C$处,并测得货船正沿方位角为$105^\\circ$的方向,以$10$海里/时的速度向前行驶,海军护航舰立即以$10\\sqrt{3}$海里/时的速度前去营救,则护航舰航行的方位角为________,追上货船所需的时间为________小时.\n![货船营救航行示意图](figure:fig8)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        370,
+        373,
+        495,
+        472
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/106-fig1.svg",
+      "kind": "source-trace",
+      "width": 218,
+      "height": 244,
+      "sourceDetail": "book/typeset/innovation/figures/106-fig1.webp",
+      "cropPixels": [
+        642,
+        916,
+        860,
+        1160
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-edge-fixes.png",
+      "traceSourceSha256": "9dd8121263bc9a8f326217234e7f20713522ec0fe1b3c7038e597feff469c516",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-1.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        397,
+        516,
+        481,
+        581
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/106-fig2.svg",
+      "kind": "source-trace",
+      "width": 146,
+      "height": 159,
+      "sourceDetail": "book/typeset/innovation/figures/106-fig2.webp",
+      "cropPixels": [
+        690,
+        1268,
+        836,
+        1427
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-1.png",
+      "traceSourceSha256": "77f80eebe1b93f02ac4b8ca93157111b82d65c2b90c7d6d3764655e9115e86a6",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-1.png"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        390,
+        636,
+        474,
+        686
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/106-fig3.svg",
+      "kind": "source-trace",
+      "width": 147,
+      "height": 122,
+      "sourceDetail": "book/typeset/innovation/figures/106-fig3.webp",
+      "cropPixels": [
+        677,
+        1563,
+        824,
+        1685
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-1.png",
+      "traceSourceSha256": "9d32c7a90c059b2ee3766c1bca258fac29d70329182f72c2886762af2dec0632",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-1.png"
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        389,
+        712,
+        472,
+        765
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/106-fig4.svg",
+      "kind": "source-trace",
+      "width": 145,
+      "height": 130,
+      "sourceDetail": "book/typeset/innovation/figures/106-fig4.webp",
+      "cropPixels": [
+        675,
+        1748,
+        820,
+        1878
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-edge-fixes.png",
+      "traceSourceSha256": "d8fafec972c6e1463c8bbbb5429a75d6f302936e55a1f5a044362de5774a4054",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-2.png"
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        373,
+        803,
+        490,
+        871
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/106-fig5.svg",
+      "kind": "source-trace",
+      "width": 203,
+      "height": 166,
+      "sourceDetail": "book/typeset/innovation/figures/106-fig5.webp",
+      "cropPixels": [
+        648,
+        1973,
+        851,
+        2139
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-2.png",
+      "traceSourceSha256": "519fbc1fccec69a4ff13e45bf2511b6a3bc239f6f482c3f2449df437fe8b928d",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-2.png"
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        799,
+        402,
+        944,
+        460
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/106-fig6.svg",
+      "kind": "source-trace",
+      "width": 253,
+      "height": 141,
+      "sourceDetail": "book/typeset/innovation/figures/106-fig6.webp",
+      "cropPixels": [
+        1387,
+        988,
+        1640,
+        1129
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-2.png",
+      "traceSourceSha256": "cf7f703c55a338680fdec272b8e4cc87075b880ca561ec5efc43b075718ef88c",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": true,
+      "traceGrayVersion": 1,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-2.png"
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        794,
+        587,
+        941,
+        673
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/106-fig7.svg",
+      "kind": "source-trace",
+      "width": 255,
+      "height": 211,
+      "sourceDetail": "book/typeset/innovation/figures/106-fig7.webp",
+      "cropPixels": [
+        1380,
+        1442,
+        1635,
+        1653
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-2.png",
+      "traceSourceSha256": "337e76334c0cb6d4cb5279cc7cda2a7bc5c98b952a147a896c824d117a3d9810",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-2.png"
+    },
+    {
+      "id": "fig8",
+      "bbox": [
+        760,
+        731,
+        944,
+        827
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/106-fig8.svg",
+      "kind": "source-trace",
+      "width": 320,
+      "height": 234,
+      "sourceDetail": "book/typeset/innovation/figures/106-fig8.webp",
+      "cropPixels": [
+        1320,
+        1796,
+        1640,
+        2030
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-edge-fixes.png",
+      "traceSourceSha256": "481eb02fcf6f0d620fe25f5edae4175ed8ac9705a5286af829432e301cfbe91e",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-2.png"
+    }
+  ],
+  "uncertain": [
+    "右栏题3选项C第三个符号模糊（γ/c），位置：题3选项C"
+  ],
+  "source": {
+    "asset": "book/innovation/pages/106.webp",
+    "sha256": "cb2d0bfb7ed434654eccb51a7bf92151978697b10e97f45d6fb07ffb11925230"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 13035,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 14386
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

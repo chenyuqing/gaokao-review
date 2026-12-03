@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 226,
+  "kind": "transcription",
+  "markdown": "4.将 $10$ 个数据按照从小到大的顺序排列如下：\n$11,15,17,a,23,26,27,34,37,38$，若该组数据的 $40\\%$ 分位数为 $22$，则 $a=$________。\n\n5.(用结论)若数据 $3x_1-2,3x_2-2,\\cdots,3x_{10}-2$ 的方差为 $18$，则数据 $x_1,x_2,\\cdots,x_{10}$ 的方差为________。\n\n## 核心考点·师生共研\n\n### 考点一 总体百分位数的估计\n\n**例1** （1）某校为了提高学生的安全意识，组织高一年级全体学生进行安全知识竞赛答题活动，随机抽取 $8$ 人的得分作为样本。分数从低到高依次为 $84,85,87,87,90,a,b,99$，若这组数据的第 $75$ 百分位数为 $94$，则利用样本估计此次竞赛的平均分为（    ）\nA. $85$　B. $86$\nC. $90$　D. $95$\n\n（2）将高三某班 $60$ 名学生参加某次数学模拟考试所得的成绩（成绩均为整数）整理后画出频率分布直方图如图，则此班的模拟考试成绩的 $80\\%$ 分位数是________。（结果保留两位小数）\n\n![频率分布直方图](figure:fig1)\n\n【感悟进阶】 计算一组 $n$ 个数据第 $p$ 百分位数的步骤：\n- 第一步：按从小到大排列原始数据\n- 第二步：计算 $i=n\\times p\\%$\n- 第三步：\n  - 若 $i$ 不是整数，而大于 $i$ 的比邻整数为 $j$，则第 $p$ 百分位数为第 $j$ 项数据；\n  - 若 $i$ 是整数，则第 $p$ 百分位数为第 $i$ 项与第 $(i+1)$ 项数据的平均数。\n\n训练 小明记录了近 $8$ 次数学考试成绩，并绘制成如图所示的折线统计图，这 $8$ 次成绩的第 $80\\%$ 百分位数是（    ）\n\n![折线统计图](figure:fig3)\nA. $100$　B. $105$\nC. $110$　D. $120$\n\n### 考点二 总体集中趋势的估计\n\n**例2** （多选）(2025·辽宁名校联盟模拟)某寄宿制学校为调查该校学生一天内在食堂的消费情况，随机抽取了 $100$ 名学生的消费金额作为样本，得到如图所示的频率分布直方图（同一组中的数据用该组区间的中点值为代表），则下列说法正确的是（    ）\n\n![频率分布直方图](figure:fig4)\n\nA. $a=0.004$\nB. 这 $100$ 名学生消费金额的众数约为 $25$\nC. 这 $100$ 名学生消费金额的平均数约为 $26.5$\nD. 为了解学生消费金额较低的原因，从消费金额低于 $20$ 元的学生中用按比例分配的分层随机抽样的方法随机抽取 $8$ 人座谈，则应抽取消费金额在区间 $[0,10)$ 内的学生 $2$ 人\n\n【感悟进阶】 中位数、众数、平均数分别反映了一组数据的“中等水平”“多数水平”“平均水平”，我们需要根据实际需要选择使用。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        180,
+        450,
+        405,
+        600
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/226-fig1.webp",
+      "kind": "source-detail",
+      "width": 449,
+      "height": 410,
+      "sourceDetail": "book/typeset/main/figures/226-fig1.webp",
+      "cropPixels": [
+        292,
+        1090,
+        741,
+        1500
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        560,
+        205,
+        850,
+        350
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/226-fig3.webp",
+      "kind": "source-detail",
+      "width": 525,
+      "height": 400,
+      "sourceDetail": "book/typeset/main/figures/226-fig3.webp",
+      "cropPixels": [
+        966,
+        479,
+        1491,
+        879
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        570,
+        545,
+        850,
+        675
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/226-fig4.webp",
+      "kind": "source-detail",
+      "width": 503,
+      "height": 380,
+      "sourceDetail": "book/typeset/main/figures/226-fig4.webp",
+      "cropPixels": [
+        981,
+        1291,
+        1484,
+        1671
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/226.webp",
+    "sha256": "e56452256cc5804073ce7677f8242b7688add3439538ef8d3cacd85a15d2011c"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 17721,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 19072
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      "对照原页流程图，保留并核对打印体文字，移除重复的扫描流程图：fig2"
+    ]
+  },
+  "formatCorrections": [
+    "对照原页流程图，保留并核对打印体文字，移除重复的扫描流程图：fig2"
+  ]
+}

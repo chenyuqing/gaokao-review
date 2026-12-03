@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 63,
+  "kind": "transcription",
+  "markdown": "5. 解析：由题意知直线的斜率 $k=\\frac{2+\\sqrt{3}-2}{1-4}=-\\frac{\\sqrt{3}}{3}$，所以直线的倾斜角为 $150^\\circ$。\n\n答案：$150^\\circ$\n\n**核心考点 师生共研**\n\n[考点一]\n\n[例1][解析] (1)由 $\\sqrt{3}x+y-2=0$，可得 $y=-\\sqrt{3}x+2$，故其斜率 $k=-\\sqrt{3}$，倾斜角为 $\\frac{2\\pi}{3}$，故 A 正确，B 错误；\n\n由直线 $y=-\\sqrt{3}x+2$ 知其斜率 $k<0$，纵截距 $b=2>0$，所以直线 $l$ 经过第一、二、四象限，不经过第三象限，故 C 错误；\n\n取直线 $l$ 上两点 $A(0,2)$，$B(\\sqrt{3},-1)$，可得 $\\overrightarrow{BA}=(-\\sqrt{3},3)$，即直线 $l$ 的一个方向向量为 $v=(-\\sqrt{3},3)$，故 D 正确。\n\n(2)如图，因为 $k_{PA}=\\frac{1-0}{2-1}=1$，$k_{PB}=\\frac{\\sqrt{3}-0}{0-1}=-\\sqrt{3}$，所以直线 $l$ 的斜率 $k_l\\in(-\\infty,-\\sqrt{3}]\\cup[1,+\\infty)$。\n\n![直线斜率范围示意图](figure:fig1)\n\n【答案】(1)AD (2)$(-\\infty,-\\sqrt{3}]\\cup[1,+\\infty)$\n\n[训练]解析：选 D. 直线 $l$ 的斜率 $k=-a^2+1\\leq 1$，设该直线的倾斜角为 $\\theta$，则 $\\tan\\theta\\leq 1$，又因为 $0\\leq\\theta<\\pi$，故 $\\theta\\in\\left[0,\\frac{\\pi}{4}\\right]\\cup\\left(\\frac{\\pi}{2},\\pi\\right)$。\n\n[考点二]\n\n[例2][解] (1)由题意可知，所求直线的斜率为 $\\pm 1$。又过点 $B(3,4)$，由点斜式，得 $y-4=\\pm(x-3)$。故所求直线的方程为 $x-y+1=0$ 或 $x+y-7=0$。\n\n(2)设直线 $y=3x$ 的倾斜角为 $\\alpha$，则所求直线的倾斜角为 $2\\alpha$。\n\n因为 $\\tan\\alpha=3$，\n\n所以 $\\tan2\\alpha=\\frac{2\\tan\\alpha}{1-\\tan^2\\alpha}=-\\frac{3}{4}$。\n\n又直线经过点 $A(-1,-3)$，\n\n故所求直线方程为 $y+3=-\\frac{3}{4}(x+1)$，\n\n即 $3x+4y+15=0$。\n\n[训练]\n\n1. 解析：选 A. 易知 $ab\\neq 0$，由 $y=-2x+b$，得 $2x+y-b=0$。由已知一般式方程为 $bx+ay-8=0(a>0)$，所以有 $\\frac{b}{2}=\\frac{a}{1}=\\frac{-8}{-b}$，则 $b^2=16$，解得 $b=\\pm 4$。又 $a>0$，$a=\\frac{1}{2}b$，所以 $a=2$，$b=4$，则 $a-b=-2$。\n\n2. 解析：选 A. 设 $C(x,y)$，$M(0,m)$，$N(n,0)$，\n\n则有 $\\begin{cases}\\frac{x+5}{2}=0,\\\\\\frac{y-2}{2}=m,\\end{cases}$ 且 $\\begin{cases}\\frac{x+7}{2}=n,\\\\\\frac{y+3}{2}=0,\\end{cases}$ 解得 $x=-5$，$y=-3$，$m=-\\frac{5}{2}$，$n=1$，\n\n即 $C(-5,-3)$，$M\\left(0,-\\frac{5}{2}\\right)$，$N(1,0)$，\n\n所以 $MN$ 所在直线的方程为 $\\frac{y+\\frac{5}{2}}{\\frac{5}{2}}=\\frac{x}{1}$，\n\n即 $5x-2y-5=0$。\n\n[考点三]\n\n[例3][解] (1)证明：直线 $l$ 的方程可化为 $k(x+2)+(1-y)=0$，\n\n令 $\\begin{cases}x+2=0,\\\\1-y=0,\\end{cases}$ 解得 $\\begin{cases}x=-2,\\\\y=1,\\end{cases}$ 所以无论 $k$ 取何值，直线 $l$ 总经过定点 $(-2,1)$。\n\n(2)由方程知，当 $k\\neq 0$ 时，直线在 $x$ 轴上的截距为 $-\\frac{1+2k}{k}$，在 $y$ 轴上的截距为 $1+2k$，\n\n要使直线 $l$ 不经过第四象限，则必须有\n\n$\\begin{cases}-\\frac{1+2k}{k}\\leq -2,\\\\1+2k\\geq 1,\\end{cases}$ 解得 $k>0$；\n\n当 $k=0$ 时，直线为 $y=1$ 符合题意，\n\n故 $k$ 的取值范围是 $[0,+\\infty)$。\n\n(3)由题意可知 $k\\neq 0$，再由 $l$ 的方程，\n\n得 $A\\left(-\\frac{1+2k}{k},0\\right)$，$B(0,1+2k)$。\n\n依题意得 $\\begin{cases}-\\frac{1+2k}{k}<0,\\\\1+2k>0,\\end{cases}$ 解得 $k>0$。\n\n因为 $S=\\frac{1}{2}\\lvert OA\\rvert\\cdot\\lvert OB\\rvert$\n\n$=\\frac{1}{2}\\cdot\\left\\lvert-\\frac{1+2k}{k}\\right\\rvert\\cdot\\lvert 1+2k\\rvert$\n\n$=\\frac{1}{2}\\cdot\\frac{(1+2k)^2}{k}=\\frac{1}{2}\\left(4k+\\frac{1}{k}+4\\right)$\n\n$\\geq\\frac{1}{2}\\times\\left(2\\sqrt{4k\\cdot\\frac{1}{k}}+4\\right)=4$，\n\n当且仅当 $k>0$，且 $4k=\\frac{1}{k}$，\n\n即 $k=\\frac{1}{2}$ 时，等号成立，所以 $S_{\\min}=4$，此时直线 $l$ 的方程为 $x-2y+4=0$。\n\n[训练]解：设所求直线 $l$ 的方程为 $\\frac{x}{a}+\\frac{y}{b}=1(a>0,b>0)$，则 $\\frac{2}{a}+\\frac{1}{b}=1$，所以 $\\lvert OA\\rvert+\\lvert OB\\rvert=a+b=(a+b)\\left(\\frac{2}{a}+\\frac{1}{b}\\right)=3+\\frac{a}{b}+\\frac{2b}{a}\\geq 3+2\\sqrt{2}$，当且仅当 $\\frac{a}{b}=\\frac{2b}{a}$，即 $a=2+\\sqrt{2}$，$b=1+\\sqrt{2}$ 时，等号成立，所以当 $\\lvert OA\\rvert+\\lvert OB\\rvert$ 取最小值时，直线 $l$ 的方程为 $x+\\sqrt{2}y-2-\\sqrt{2}=0$。\n\n**第2讲　两直线的位置关系**\n\n**必备知识 自主排查**\n\n【知识梳理】\n\n| 序号 | 内容 |\n|---|---|\n| ① | $-1$ |\n| ② | $A_1A_2+B_1B_2=0$ |\n| ③ | $b_1\\neq b_2$ |\n| ④ | $b_1=b_2$ |\n| ⑤ | $\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$ |\n| ⑥ | $\\frac{\\lvert Ax_0+By_0+C\\rvert}{\\sqrt{A^2+B^2}}$ |\n| ⑦ | $\\frac{\\lvert C_1-C_2\\rvert}{\\sqrt{A^2+B^2}}$ |\n\n【自我诊断】\n\n1. (1)$\\times$ (2)$\\checkmark$ (3)$\\times$ (4)$\\checkmark$\n\n2. 解析：选 B. 直线 $y=-\\frac{1}{2}x+\\frac{5}{2}$，即 $x+2y-5=0$，故原点到直线 $y=-\\frac{1}{2}x+\\frac{5}{2}$ 的距离为 $\\frac{5}{\\sqrt{1+4}}=\\sqrt{5}$。\n\n3. 解析：选 D. 因为直线 $l_1$ 与直线 $l_2$ 垂直，所以 $2a+a(a+1)=0$，整理得 $a^2+3a=0$，解得 $a=0$ 或 $a=-3$。\n\n4. 解析：由 $\\begin{cases}y=2x,\\\\x+y=3,\\end{cases}$ 得 $\\begin{cases}x=1,\\\\y=2,\\end{cases}$ 所以点 $(1,2)$ 满足方程 $mx+2y+5=0$，即 $m\\cdot1+2\\times2+5=0$，所以 $m=-9$。\n\n答案：$-9$\n\n5. 解析：设点 $Q$ 的坐标为 $(x,y)$，则 $PQ$ 的中点坐标为 $\\left(\\frac{x+2}{2},\\frac{y-1}{2}\\right)$，又直线 $l$ 的斜率为 $-1$，\n\n所以 $\\begin{cases}\\frac{y+1}{x-2}\\times(-1)=-1,\\\\\\frac{x+2}{2}+\\frac{y-1}{2}+2=0,\\end{cases}$\n\n解得 $\\begin{cases}x=-1,\\\\y=-4,\\end{cases}$ 即点 $Q$ 的坐标为 $(-1,-4)$。\n\n答案：$(-1,-4)$\n\n**核心考点 师生共研**\n\n[考点一]\n\n[例1][解析] (1)由 $l_1\\perp l_2$，可得 $a(a-1)+2(1-a)=0$，解得 $a=2$ 或 $a=1$，故甲不能推出乙，乙能推出甲，故甲是乙的必要不充分条件。\n\n(2)因为 $k_{AB}=-\\frac{2}{3}$，$k_{BC}=\\frac{3}{2}$，\n\n$k_{CD}=-\\frac{2}{3}$，$k_{AD}=\\frac{3}{2}$，\n\n所以 $k_{AB}=k_{CD}$，$k_{BC}=k_{AD}$，\n\n所以 $AB\\parallel CD$，$BC\\parallel AD$。\n\n所以四边形 $ABCD$ 是平行四边形，\n\n又 $k_{AB}\\cdot k_{AD}=-1$，则 $AB\\perp AD$，\n\n所以四边形 $ABCD$ 是矩形，\n\n又 $\\lvert AB\\rvert=\\sqrt{3^2+(-2)^2}=\\sqrt{13}$，\n\n$\\lvert BC\\rvert=\\sqrt{(3-5)^2+(-2-1)^2}=\\sqrt{13}$，\n\n即 $\\lvert AB\\rvert=\\lvert BC\\rvert$，\n\n所以四边形 $ABCD$ 是正方形。\n\n【答案】(1)B (2)B\n\n[训练]解析：选 D. 由题意知，$(m-2)(m-1)=3\\times2=6$，整理可得 $m^2-3m-4=0$，解得 $m=4$ 或 $m=-1$。\n\n当 $m=4$ 时，直线 $l_1:2x+3y+3=0$ 与直线 $l_2:2x+3y+2=0$ 平行，符合题意；\n\n当 $m=-1$ 时，直线 $l_1:x-y-1=0$ 与直线 $l_2:x-y+1=0$ 平行，符合题意。\n\n综上所述，$m=4$ 或 $m=-1$。\n\n[考点二]\n\n[例2][解析] 方法一：由 $\\begin{cases}2x-y+3=0,\\\\x+2y-1=0,\\end{cases}$\n\n解得 $\\begin{cases}x=-1,\\\\y=1,\\end{cases}$ 所以直线 $l_1$ 与 $l_2$ 的交点为 $(-1,1)$，设与直线 $3x+2y+7=0$ 平行的直线为 $3x+2y+m=0(m\\neq7)$，\n\n所以 $3\\times(-1)+2\\times1+m=0$，解得 $m=1$，\n\n所以所求直线方程为 $3x+2y+1=0$。\n\n方法二：设所求直线方程为 $2x-y+3+\\lambda(x+2y-1)=0$，即 $(\\lambda+2)x+(2\\lambda-1)y+3-\\lambda=0$，又该直线与 $3x+2y+7=0$ 平行，\n\n故 $(\\lambda+2)\\times2-3\\times(2\\lambda-1)=0$，解得 $\\lambda=\\frac{7}{4}$，\n\n故所求直线方程为 $\\left(\\frac{7}{4}+2\\right)x+\\left(\\frac{7}{2}-1\\right)y+3-\\frac{7}{4}=0$，即 $3x+2y+1=0$。经检验，符合题意。\n\n【答案】D",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        256,
+        287,
+        319,
+        367
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/063-fig1.webp",
+      "kind": "source-detail",
+      "width": 141,
+      "height": 206,
+      "sourceDetail": "book/typeset/answers/figures/063-fig1.webp",
+      "cropPixels": [
+        440,
+        700,
+        581,
+        906
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/063.webp",
+    "sha256": "1f9deb31ee8248ddf7f28756920c29aa507ef0cdd2a0e354f71d6b9ddab37b63"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 14274,
+      "completion_tokens_details": {
+        "reasoning_tokens": 11112
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 18742
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      "修正3处方程组换行后分式命令缺失的反斜线。"
+    ]
+  },
+  "formatCorrections": [
+    "2026-12-03：修复9处公式排版语法（矩阵/分段换行转义或括号），保持题目和算式不变。",
+    "修正3处方程组换行后分式命令缺失的反斜线。"
+  ]
+}

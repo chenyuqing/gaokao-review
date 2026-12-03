@@ -1,0 +1,17 @@
+{
+  "name": "高考数学 · 广东复习",
+  "short_name": "高考数学",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f9fd",
+  "theme_color": "#f7f9fd",
+  "icons": [
+    {
+      "src": "assets/icons/gaokao-math-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

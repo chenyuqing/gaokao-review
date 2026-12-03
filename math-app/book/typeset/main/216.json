@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 216,
+  "kind": "transcription",
+  "markdown": "考点二 定点问题\n\n例2 （2026·石家庄期中）在平面直角坐标系中，$O$ 为坐标原点，$F(2,0)$，曲线 $E:x^{2}-\\frac{y^{2}}{b^{2}}=1(b>0)$ 上有两点 $A,B$，当 $AF\\perp OF$ 时，$\\lvert AO\\rvert=\\sqrt{13}$.\n(1)求曲线 $E$ 方程；\n(2)若点 $A$ 在曲线 $E$ 的右支上，点 $B$ 在曲线 $E$ 的左支上，点 $A,B,F$ 不共线，且 $\\angle AFO=\\angle BFO$，试判断直线 $AB$ 是否恒过一个定点，若是，求出这个定点的坐标；若不是，请说明理由.\n\n【感悟进阶】 圆锥曲线中定点问题的解法\n(1)引进参数法：引进动点的坐标或动线中的系数为参数表示变化量，再研究变化量与参数何时没有关系，找到定点.\n(2)特殊到一般法：根据动点或动线的特殊情况探索出定点，再证明该定点与变量无关.\n\n训练 （2026·岳阳模拟）已知抛物线 $C:y^{2}=2px(p>0)$ 的焦点为 $F$，点 $F$ 在直线 $2x+3y-2=0$ 上，$A,B$ 是抛物线 $C$ 上两个不同的点.\n(1)求抛物线 $C$ 的方程；\n(2)设 $O$ 为坐标原点，直线 $OA,OB$ 的斜率为 $k_{OA},k_{OB}$，若 $k_{OA}\\cdot k_{OB}=-2$，证明直线 $AB$ 过定点，并求定点坐标.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/216.webp",
+    "sha256": "d35ea99764e21179816433f12940b5b7796fecfe84e8f4fdcd38437152b8a69b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 3043,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 4394
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

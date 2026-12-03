@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 204,
+  "kind": "transcription",
+  "markdown": "**训练** 1. 已知双曲线 $E_1:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 与双曲线 $E_2:\\frac{x^2}{16}-\\frac{y^2}{9}=1$ 的离心率相同，且双曲线 $E_1$ 的顶点是双曲线 $E_2$ 的焦点，则双曲线 $E_1$ 的虚轴长为（　　）\nA. $\\frac{15}{4}$　　B. $\\frac{15}{2}$　　C. $\\frac{24}{5}$　　D. $10$\n\n2. (2026·威海模拟)已知双曲线 $E:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(b>a>0)$ 的半焦距为 $c$，直线 $l$ 过点 $(a,0)$ 且与 $E$ 的一条渐近线平行，若原点到 $l$ 的距离为 $\\frac{\\sqrt{2}}{2}c$，则 $E$ 的离心率为________.\n\n**温馨提示**　巩固提升　请做：第八章　第6讲\n\n**微拓展 / 圆锥曲线的第二定义**\n\n平面内到定点 $F$ 的距离与到定直线 $l(F\\notin l)$ 的距离之比为常数 $e(e>0)$ 的动点的轨迹是圆锥曲线.\n其中，定点 $F$ 为圆锥曲线的焦点，常数 $e$ 是圆锥曲线的离心率，定直线 $l$ 为圆锥曲线的准线，其中椭圆与双曲线的准线方程为 $x=\\pm\\frac{a^2}{c}$（焦点在 $x$ 轴上）或 $y=\\pm\\frac{a^2}{c}$（焦点在 $y$ 轴上）.\n当 $0<e<1$ 时，曲线是椭圆；当 $e>1$ 时，曲线是双曲线；当 $e=1$ 时，曲线是抛物线.\n\n**典例**　在平面直角坐标系中，若方程 $\\sqrt{x^2+(y+1)^2}=m\\lvert x-2y+3\\rvert$ 表示的曲线为椭圆，求 $m$ 的取值范围.\n\n**训练**　1. 已知双曲线 $x^2-\\frac{y^2}{3}=1$ 的右支上一点 $P$，到左焦点 $F_1$ 与到右焦点 $F_2$ 的距离之比为 $2:1$，则点 $P$ 的坐标是________.\n2. 已知椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的离心率为 $\\frac{\\sqrt{2}}{2}$，过右焦点 $F$ 且斜率为 $k(k>0)$ 的直线与 $C$ 相交于 $A,B$ 两点，若 $\\overrightarrow{AF}=3\\overrightarrow{FB}$，则 $k=$________.\n\n# 第 7 讲　直线与椭圆、双曲线的位置关系\n\n**课标要求**　1. 理解直线与椭圆、双曲线位置关系的判断方法. 2. 掌握直线被椭圆、双曲线所截的弦长公式. 3. 能利用方程及数形结合思想解决焦点弦、中点弦问题.\n\n**必备知识 · 自主排查**\n\n**知识梳理**\n\n1. 直线与圆锥曲线的三种位置关系：相离、相切和相交.\n\n2. 圆锥曲线的弦长公式\n设直线与圆锥曲线的交点坐标为 $A(x_1,y_1)$，$B(x_2,y_2)$，则 $\\lvert AB\\rvert=\\boxed{1}=\\boxed{2}$ 或 $\\lvert AB\\rvert=\\boxed{3}=\\boxed{4}$，$k$ 为直线 $AB$ 的斜率且 $k\\neq0$.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/204.webp",
+    "sha256": "fa358d58df782dce6372c762ea52c90933951de210c7a1c8359bf700c3536a03"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9628,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10979
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

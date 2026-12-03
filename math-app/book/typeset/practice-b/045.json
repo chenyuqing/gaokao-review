@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 45,
+  "kind": "transcription",
+  "markdown": "第8讲　正弦、余弦定理的应用（一）\n\nA 基础达标\n\n1. 如图，设 $A,B$ 两点在河的两岸，在点 $A$ 所在河岸边选一定点 $C$，测量 $AC$ 的距离为 $50\\ \\mathrm{m}$，$\\angle ACB=30^\\circ$，$\\angle CAB=105^\\circ$，则 $A,B$ 两点间的距离是（　）\n\n![河两岸及测量点示意图](figure:fig1)\n\nA. $25\\sqrt{2}\\ \\mathrm{m}$\nB. $50\\sqrt{2}\\ \\mathrm{m}$\nC. $25\\sqrt{3}\\ \\mathrm{m}$\nD. $50\\sqrt{3}\\ \\mathrm{m}$\n\n2. 一艘船向正北航行，看见正西方向有相距 $10$ 海里的两个灯塔恰好与它在一条直线上，继续航行半小时后，看见一灯塔在船的南偏西 $60^\\circ$，另一灯塔在船的南偏西 $75^\\circ$，则这艘船的速度是（　）\n\nA. $5$ 海里/时\nB. $5\\sqrt{3}$ 海里/时\nC. $10$ 海里/时\nD. $10\\sqrt{3}$ 海里/时\n\n3. 位于灯塔 $A$ 处正西方向相距 $(5\\sqrt{3}-5)\\ \\mathrm{n\\ mile}$ 的 $B$ 处有一艘甲船需要海上救援，位于灯塔 $A$ 北偏东 $45^\\circ$ 相距 $5\\sqrt{2}\\ \\mathrm{n\\ mile}$ 的 $C$ 处的一艘乙船前往营救，则乙船的目标方向线（由观测点看目标的视线）的方向是南偏西（　）\n\nA. $30^\\circ$\nB. $60^\\circ$\nC. $75^\\circ$\nD. $45^\\circ$\n\n4. （多选）一艘轮船航行到 $A$ 处时看灯塔 $B$ 在 $A$ 的北偏东 $75^\\circ$ 方向，距离为 $12\\sqrt{6}$ 海里，灯塔 $C$ 在 $A$ 的北偏西 $30^\\circ$ 方向，距离为 $12\\sqrt{3}$ 海里，该轮船由 $A$ 沿正北方向继续航行到 $D$ 处时再看灯塔 $B$，在其南偏东 $60^\\circ$ 方向，则下面结论正确的是（　）\n\nA. $AD=24$ 海里\nB. $CD=12$ 海里\nC. $\\angle CDA=60^\\circ$ 或 $\\angle CDA=120^\\circ$\nD. $\\angle CDA=60^\\circ$\n\n5. 已知江岸边有一炮台高 $30\\ \\mathrm{m}$，江中有两条船，船与炮台底部在同一水平面上，在炮台顶部测得两条船的俯角分别为 $45^\\circ$ 和 $60^\\circ$，而且两条船与炮台底部所连的线成 $30^\\circ$ 角，则两条船相距 $\\underline{\\hspace{2cm}}\\ \\mathrm{m}$。\n\n6. 如图，$A,B,C$ 为山脚 $D,E$ 两侧共线的三点，在山顶 $P$ 处测得 $A,B,C$ 处的俯角分别为 $60^\\circ,75^\\circ,45^\\circ$，并测得 $AD=500\\ \\mathrm{m}$，$EB=300\\ \\mathrm{m}$，$BC=800\\sqrt{3}\\ \\mathrm{m}$，则隧道 $DE$ 的长度为 $\\underline{\\hspace{2cm}}\\ \\mathrm{m}$。\n\n![山顶测量示意图](figure:fig2)\n\n7. （13分）“不以规矩，不能成方圆”，出自《孟子·离娄章句上》。“规”指圆规，“矩”指由相互垂直的长短两条直尺构成的角尺，是用来测量、画圆和方形图案的工具。有一块圆形木板，以“矩”量之，较长边为 $10\\ \\mathrm{cm}$，较短边为 $5\\ \\mathrm{cm}$，如图所示。\n\n![圆形木板与角尺示意图](figure:fig3)\n\n将这块圆形木板截出一块三角形木块，三角形顶点 $A,B,C$ 都在圆周上，角 $A,B,C$ 的对边分别为 $a,b,c$，且满足 $c=4\\sqrt{5}\\ \\mathrm{cm}$。\n\n(1) 求 $\\sin C$；（5分）\n\n(2) 若 $\\triangle ABC$ 的面积为 $8\\ \\mathrm{cm}^2$，且 $a>c$，求 $\\triangle ABC$ 的周长。（8分）",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        346,
+        166,
+        487,
+        230
+      ],
+      "caption": "河两岸及测量点示意图",
+      "src": "book/typeset/practice-b/figures/045-fig1.webp",
+      "kind": "source-detail",
+      "width": 245,
+      "height": 157
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        762,
+        126,
+        921,
+        199
+      ],
+      "caption": "山顶测量山脚各点示意图",
+      "src": "book/typeset/practice-b/figures/045-fig2.webp",
+      "kind": "source-detail",
+      "width": 276,
+      "height": 180
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        806,
+        263,
+        919,
+        339
+      ],
+      "caption": "圆形木板与角尺示意图",
+      "src": "book/typeset/practice-b/figures/045-fig3.webp",
+      "kind": "source-detail",
+      "width": 196,
+      "height": 187
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/045.webp",
+    "sha256": "9d0b72e8d5c13e212e77d4fb7f07eb2f863b31e2ec40abc18a2cfd21fb66cbe8"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 8858,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7658
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 13326
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

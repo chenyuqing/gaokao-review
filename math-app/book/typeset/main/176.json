@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 176,
+  "kind": "transcription",
+  "markdown": "### 考点三 空间向量数量积的应用\n\n**例3** 如图,在平行六面体 $ABCD-A_1B_1C_1D_1$ 中,以顶点 $A$ 为端点的三条棱长度都为 1,且两两夹角为 $60^\\circ$.求:\n(1)$AC_1$ 的长;\n(2)$\\overrightarrow{BD_1}$ 与 $\\overrightarrow{AC}$ 夹角的余弦值.\n\n![平行六面体示意图](figure:fig1)\n\n**【感悟进阶】** 求空间向量的数量积的步骤\n(1)首先将各向量分解成已知模和夹角的向量的组合形式;\n(2)利用向量的运算律将数量积展开,转化为已知模和夹角的向量的数量积;\n(3)根据向量的方向,正确求出向量的夹角及向量的模;\n(4)代入公式 $\\boldsymbol{a} \\cdot \\boldsymbol{b}=\\lvert\\boldsymbol{a}\\rvert \\lvert\\boldsymbol{b}\\rvert \\cos\\langle\\boldsymbol{a},\\boldsymbol{b}\\rangle$ 求解.\n\n**训练** (2026·重庆期中)已知棱长为 1 的正方体 $ABCD-A_1B_1C_1D_1$,点 $P$ 是棱 $BB_1$ 上的动点(含端点),$M$ 是棱 $D_1C_1$ 上的动点,满足 $BP=D_1M$,则 $\\overrightarrow{PA} \\cdot \\overrightarrow{PM}$ 的最小值为 (    )\nA. 0\nB. $-\\dfrac{1}{4}$\nC. $\\dfrac{1}{4}$\nD. 1\n\n**温馨提示** 巩固提升 $\\rightarrow$ **请做:第七章 第7讲**\n\n---\n\n# 第 8 讲 空间向量的应用(一)\n\n**课标要求** 1. 理解直线的方向向量及平面的法向量. 2. 能用向量语言表述线线、线面、面面的平行和垂直关系. 3. 了解利用空间向量求空间距离的方法,会求点到直线的距离、点到平面的距离,体会空间向量在研究立体几何中的作用.\n\n## 必备知识 · 自主排查\n\n### 知识梳理\n\n#### 1. 直线的方向向量与平面的法向量\n(1)直线的方向向量:如果表示非零向量 $\\boldsymbol{a}$ 的有向线段所在直线与直线 $l$ 平行或重合,则称向量 $\\boldsymbol{a}$ 为直线 $l$ 的方向向量.\n(2)平面的法向量:直线 $l \\perp \\alpha$,取直线 $l$ 的方向向量 $\\boldsymbol{a}$,则向量 $\\boldsymbol{a}$ 为平面 $\\alpha$ 的法向量.\n(3)方向向量和法向量均是非零向量且不唯一.\n\n#### 2. 空间位置关系的向量表示\n| 位置关系 | 向量表示 |\n| :--- | :--- |\n| 直线 $l_1,l_2$ 的方向向量分别为 $\\boldsymbol{n}_1,\\boldsymbol{n}_2$ | $l_1 /\\!/ l_2 \\quad \\boldsymbol{n}_1 /\\!/ \\boldsymbol{n}_2 \\Leftrightarrow \\boldsymbol{n}_1=k\\boldsymbol{n}_2\\,(k\\in\\mathbf{R})$ <br> $l_1 \\perp l_2 \\quad \\boldsymbol{n}_1 \\perp \\boldsymbol{n}_2 \\Leftrightarrow \\boxed{1}$ |\n| 直线 $l$ 的方向向量为 $\\boldsymbol{n}$, 平面 $\\alpha$ 的法向量为 $\\boldsymbol{m}$ | $l /\\!/ \\alpha \\quad \\boldsymbol{n} \\perp \\boldsymbol{m} \\Leftrightarrow \\boxed{2}$ <br> $l \\perp \\alpha \\quad \\boldsymbol{n} /\\!/ \\boldsymbol{m} \\Leftrightarrow \\boldsymbol{n}=k\\boldsymbol{m}\\,(k\\in\\mathbf{R})$ |\n| 平面 $\\alpha,\\beta$ 的法向量分别为 $\\boldsymbol{n},\\boldsymbol{m}$ | $\\alpha /\\!/ \\beta \\quad \\boldsymbol{n} /\\!/ \\boldsymbol{m} \\Leftrightarrow \\boldsymbol{n}=k\\boldsymbol{m}\\,(k\\in\\mathbf{R})$ <br> $\\alpha \\perp \\beta \\quad \\boldsymbol{n} \\perp \\boldsymbol{m} \\Leftrightarrow \\boxed{3}$ |\n\n#### 3. 空间距离\n(1)点到直线的距离:如图,直线 $l$ 的单位方向向量为 $\\boldsymbol{u}$,设 $\\overrightarrow{AP}=\\boldsymbol{a}$,则向量 $\\overrightarrow{AP}$ 在直线 $l$ 上的投影向量 $\\overrightarrow{AQ}=(\\boldsymbol{a}\\cdot\\boldsymbol{u})\\boldsymbol{u}$,则点 $P$ 到直线 $l$ 的距离 $PQ=\\sqrt{\\lvert\\overrightarrow{AP}\\rvert^2-\\lvert\\overrightarrow{AQ}\\rvert^2}=\\sqrt{\\boldsymbol{a}^2-(\\boldsymbol{a}\\cdot\\boldsymbol{u})^2}$.\n\n![点到直线的距离示意图](figure:fig2)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        317,
+        88,
+        492,
+        174
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/176-fig1.svg",
+      "kind": "source-trace",
+      "width": 314,
+      "height": 221,
+      "sourceDetail": "book/typeset/main/figures/176-fig1.webp",
+      "cropPixels": [
+        546,
+        211,
+        860,
+        432
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "c20b57e897dead2bd81a274ffc5274d6ec56230e86de73ee85a9dd461c8d534b"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        792,
+        805,
+        934,
+        878
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/176-fig2.svg",
+      "kind": "source-trace",
+      "width": 282,
+      "height": 189,
+      "sourceDetail": "book/typeset/main/figures/176-fig2.webp",
+      "cropPixels": [
+        1351,
+        1972,
+        1633,
+        2161
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "73db9067839b3e66bc119d1fc2ab16e75f32a7a7dc444e6ed2a32b535f7d6f42"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/176.webp",
+    "sha256": "e9667048248beb5eeb5f93b2fe7ae673b7559eabae829a18f7778d15608c1dfb"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 5072,
+      "total_tokens": 6503,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3756
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

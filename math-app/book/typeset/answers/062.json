@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 62,
+  "kind": "transcription",
+  "markdown": "(2)因为 $SA\\perp$ 平面 $ABC$，$AB,AC\\subset$ 平面 $ABC$，所以 $SA\\perp AB,SA\\perp AC$，所以 $SB=\\sqrt{SA^2+AB^2},SC=\\sqrt{SA^2+AC^2}$. 又 $AB\\perp BC$，所以 $AC=\\sqrt{AB^2+BC^2}$，所以 $SC=\\sqrt{SA^2+AB^2+BC^2}$，所以最长棱为 $SC$，$SC=9$，而 $SA,AB,BC$ 中有一条为最短棱.\n方法一：①当 $SA$ 为最短棱，即 $SA=3$ 时，$AC=\\sqrt{SC^2-SA^2}=6\\sqrt2$，设 $AB=a,BC=b$，则有 $a^2+b^2=AC^2=72$，此时三棱锥的体积 $V_{\\text{棱锥}S-ABC}=\\frac13\\times\\frac12ab\\times3=\\frac12ab\\le\\frac12\\cdot\\frac{a^2+b^2}{2}=18$，当且仅当 $a=b=6$ 时，等号成立；②当 $AB$ 或 $BC$ 为最短棱时，不妨设 $AB$ 最短，即 $AB=3$，设 $SA=h$，则 $AC=\\sqrt{SC^2-SA^2}=\\sqrt{81-h^2}$，$BC=\\sqrt{AC^2-AB^2}=\\sqrt{72-h^2}$，此时三棱锥的体积 $V_{\\text{棱锥}S-ABC}=\\frac13\\times\\frac12\\times3\\sqrt{72-h^2}\\times h=\\frac12\\sqrt{(72-h^2)h^2}\\le\\frac12\\cdot\\frac{72-h^2+h^2}{2}=18$，当且仅当 $h^2=72-h^2$，即 $h=6$ 时，等号成立. 综上所述，三棱锥的最大体积为18.\n方法二：设 $SA=x,AB=y,BC=z$，则 $81=x^2+y^2+z^2$. 因为 $V_{\\text{棱锥}S-ABC}=\\frac13\\times\\frac12xyz=\\frac16xyz$，所以不妨设 $z=3$，则 $x^2+y^2=72$，$V_{\\text{棱锥}S-ABC}=\\frac12xy\\le\\frac{x^2+y^2}{2}=18$，当且仅当 $x=y=6$ 时，等号成立，所以三棱锥的最大体积为18.\n【答案】(1)C (2)C\n[训练] 解析：由题意可知 $\\triangle AEF$ 是等腰直角三角形，因为平面 $AEF\\perp$ 平面 $EFBC,AE\\perp EF$，平面 $AEF\\cap$ 平面 $EFBC=EF,AE\\subset$ 平面 $AEF$，所以 $AE\\perp$ 平面 $EFBC$. 设 $EF=x(0<x<2)$，则 $AE=x,EC=2-x$，四棱锥 $A-CBFE$ 的体积 $V=\\frac13\\times\\frac{(x+2)(2-x)}2x=\\frac{4x-x^3}{6},V'=\\frac23-\\frac12x^2$，令 $V'=0$，解得 $x=\\frac{2\\sqrt3}{3}$（负值已舍去），当 $x\\in(0,\\frac{2\\sqrt3}{3})$ 时，$V'>0,V$ 单调递增；当 $x\\in(\\frac{2\\sqrt3}{3},2)$ 时，$V'<0,V$ 单调递减. 所以当 $x=\\frac{2\\sqrt3}{3}$ 时，四棱锥 $A-CBFE$ 的体积最大，此时 $EF$ 的长为 $\\frac{2\\sqrt3}{3}$.\n答案：$\\frac{2\\sqrt3}{3}$\n[微拓展] 立体几何中的动态问题\n[典例] [解析] (1)以 $D$ 为坐标原点，$DA,DC$ 所在直线分别为 $x$ 轴、$y$ 轴，平面 $PAD$ 内过点 $D$ 且垂直于 $AD$ 的直线为 $z$ 轴，建立如图所示的空间直角坐标系，\n![左栏底部立体几何示意图（含P,D,C,A,B及坐标轴）](figure:fig1)\n设 $M(x,y,0)$，正方形 $ABCD$ 的边长为 $a$，则 $P(\\frac a2,0,\\frac{\\sqrt3}{2}a),C(0,a,0)$，则 $MC=\\sqrt{x^2+(y-a)^2}$，$MP=\\sqrt{(x-\\frac a2)^2+y^2+(-\\frac{\\sqrt3}{2}a)^2}$. 由 $MP=MC$ 得 $x=2y$，所以 $M$ 在正方形 $ABCD$ 内的轨迹为一条线段 $y=\\frac12x(0\\le x\\le a)$.\n(2)对于 A，连接 $BD$ 交 $AC$ 于点 $O$，连接 $OE$，如图1所示，\n![图1 正方体及辅助线（含A,B,C,D,A1,B1,C1,D1,E,O）](figure:fig2)\n因为四边形 $ABCD$ 为正方形，所以 $O$ 是 $BD$ 中点，又 $E$ 为棱 $DD_1$ 的中点，所以 $OE\\parallel BD_1$. 又 $OE\\subset$ 平面 $AEC,BD_1\\not\\subset$ 平面 $AEC$，所以 $BD_1\\parallel$ 平面 $AEC$，故 A 正确；\n对于 B，以 $D$ 为坐标原点，以 $DA,DC,DD_1$ 所在直线分别为 $x$ 轴、$y$ 轴、$z$ 轴，建立空间直角坐标系，如图2所示，\n![图2 正方体空间直角坐标系（含A,B,C,D,A1,B1,C1,D1,E,P及x,y,z轴）](figure:fig3)\n设 $BP=\\lambda BC(0<\\lambda<1)$，则 $A_1(1,0,1),B(1,1,1),D(0,0,0),P(1-\\lambda,1,\\lambda)$. 所以 $\\overrightarrow{B_1D}=(-1,-1,-1),\\overrightarrow{A_1P}=(-\\lambda,1,\\lambda-1)$，$\\overrightarrow{A_1P}\\cdot\\overrightarrow{B_1D}=(-1)\\times(-\\lambda)+(-1)\\times1+(-1)\\times(\\lambda-1)=0$，所以 $A_1P\\perp B_1D$，故 B 正确；\n对于 C，由上可知，$A(1,0,0),E(0,0,\\frac12)$，所以 $\\overrightarrow{B_1E}=(-1,-1,-\\frac12)$，因为 $DA\\perp$ 平面 $CDD_1C_1$，所以平面 $CDD_1C_1$ 的一个法向量为 $\\overrightarrow{DA}=(1,0,0)$，设直线 $B_1E$ 与平面 $CDD_1C_1$ 所成的角为 $\\theta,\\theta\\in(0,\\frac\\pi2)$，则 $\\sin\\theta=\\lvert\\cos\\langle\\overrightarrow{DA},\\overrightarrow{B_1E}\\rangle\\rvert=\\frac{\\lvert\\overrightarrow{DA}\\cdot\\overrightarrow{B_1E}\\rvert}{\\lvert\\overrightarrow{DA}\\rvert\\cdot\\lvert\\overrightarrow{B_1E}\\rvert}=\\frac{2}{3}$，所以 $\\cos\\theta=\\sqrt{1-\\sin^2\\theta}=\\frac{\\sqrt5}{3}$，故 C 错误；\n对于 D，因为 $P(1-\\lambda,1,\\lambda),A(1,0,0),C(0,1,0),D(0,0,1)$，所以 $\\overrightarrow{AP}=(-\\lambda,1,\\lambda),\\overrightarrow{AC}=(-1,1,0),\\overrightarrow{CD_1}=(0,-1,1)$，设平面 $ACD_1$ 的法向量为 $\\boldsymbol{m}=(x,y,z)$，则 $\\begin{cases}\\boldsymbol{m}\\cdot\\overrightarrow{AC}=0,\\\\ \\boldsymbol{m}\\cdot\\overrightarrow{CD_1}=0,\\end{cases}$ 即 $\\begin{cases}-x+y=0,\\\\ -y+z=0,\\end{cases}$ 取 $x=1$，则 $y=1,z=1$，所以 $\\boldsymbol{m}=(1,1,1)$. 因为 $AC=AD_1=CD_1=\\sqrt2$，所以 $S_{\\triangle ACD_1}=\\frac12\\times\\sqrt2\\times\\sqrt2\\times\\frac{\\sqrt3}{2}=\\frac{\\sqrt3}{2}$. 点 $P$ 到平面 $ACD_1$ 的距离为 $d=\\frac{\\lvert\\overrightarrow{AP}\\cdot\\boldsymbol{m}\\rvert}{\\lvert\\boldsymbol{m}\\rvert}=\\frac{\\lvert-\\lambda+1+\\lambda\\rvert}{\\sqrt3}=\\frac{\\sqrt3}{3}$.\n所以三棱锥 $P-ACD_1$ 的体积为 $\\frac13\\times\\frac{\\sqrt3}{2}\\times\\frac{\\sqrt3}{3}=\\frac16$，故 D 正确.\n【答案】(1)A (2)C\n[训练]\n1. 解析：选 B. 由题易知 $AD\\perp DP,BC\\perp CP$，所以 $S_{\\triangle PCD}=2S_{\\triangle PBC}$，所以 $\\frac12AD\\cdot DP=2\\times\\frac12BC\\cdot CP$，所以 $DP=2CP$.\n如图建系，$D(0,0),C(3,0)$，设 $P(x,y)$，\n![右栏训练1建系轨迹图（含D,O,P1,P2,C,M,C1及坐标轴）](figure:fig4)\n所以 $\\sqrt{x^2+y^2}=2\\sqrt{(x-3)^2+y^2}$，即 $(x-4)^2+y^2=4$，则点 $P$ 的轨迹为以 $M(4,0)$ 为圆心，半径为 $2$ 的圆的一部分. 因为当 $x=3$ 时，$y=\\sqrt3$，所以 $\\sin\\angle P_1MP_2=\\frac{\\sqrt3}{2}$，所以 $\\angle P_1MP_2=\\frac{\\pi}{3}$. 则 $P$ 点的轨迹长度为 $\\frac{\\pi}{3}\\times2=\\frac{2\\pi}{3}$.\n2. 解析：选 C. 因为异面直线所成的角最大为 $90^\\circ$，所以当 $C'B\\perp AD$ 时，$C'B$ 与 $AD$ 所成的角最大. 因为四边形 $ABCD$ 是矩形，所以 $AD\\perp AB$，又 $C'B\\perp AD,AB\\cap C'B=B,AB,C'B\\subset$ 平面 $ABC'$，所以 $AD\\perp$ 平面 $ABC'$，又因为 $AC'\\subset$ 平面 $ABC'$，所以 $AD\\perp AC'$. 在 $Rt\\triangle AC'D$ 中，$AD=2,C'D=3$，所以 $AC'=\\sqrt{C'D^2-AD^2}=\\sqrt{9-4}=\\sqrt5$. 又 $C'B=2,AB=3$，所以 $AB^2=C'B^2+AC'^2$，所以 $C'B\\perp AC'$，所以 $V_{\\text{三棱锥}C'-ABD}=V_{\\text{三棱锥}D-ABC'}=\\frac13S_{\\triangle ABC'}\\cdot AD=\\frac13\\times\\frac12\\times2\\times\\sqrt5\\times2=\\frac{2\\sqrt5}{3}$.\n第八章 平面解析几何\n第1讲 直线的方程\n必备知识 自主排查\n【知识梳理】\n①正向 ②$0^\\circ$ ③$0^\\circ\\le\\alpha<180^\\circ$\n④$y-y_0=k(x-x_0)$ ⑤$y=kx+b$\n⑥$\\frac{y-y_1}{y_2-y_1}=\\frac{x-x_1}{x_2-x_1}$ ⑦$\\frac xa+\\frac yb=1(a\\ne0,b\\ne0)$\n⑧$Ax+By+C=0$\n【自我诊断】\n1. (1)$\\times$ (2)$\\times$ (3)$\\times$ (4)$\\times$ (5)$\\times$\n2. 解析：选 D. 因为直线 $l$ 的倾斜角为 $90^\\circ$，所以该直线的斜率不存在，即直线 $l$ 与 $x$ 轴垂直，又因为直线 $l$ 过点 $(1,1)$，所以直线 $l$ 的方程为 $x=1$.\n3. 解析：选 D. 由题图可知，$l_2,l_3$ 的倾斜角为锐角，且 $l_2$ 比 $l_3$ 的倾斜程度大，$l_1$ 的倾斜角为钝角，故 $k_1<k_3<k_2$.\n4. 解析：由题意得，直线的斜率 $k=\\tan135^\\circ=-1$，所以直线方程为 $y=-x-1$，即 $x+y+1=0$.\n答案：$x+y+1=0$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        55,
+        530,
+        165,
+        630
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/062-fig1.webp",
+      "kind": "source-detail",
+      "width": 204,
+      "height": 285,
+      "sourceDetail": "book/typeset/answers/figures/062-fig1.webp",
+      "cropPixels": [
+        91,
+        1280,
+        295,
+        1565
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        480,
+        165,
+        690,
+        285
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/062-fig2.webp",
+      "kind": "source-detail",
+      "width": 379,
+      "height": 310,
+      "sourceDetail": "book/typeset/answers/figures/062-fig2.webp",
+      "cropPixels": [
+        826,
+        398,
+        1205,
+        708
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        480,
+        320,
+        690,
+        460
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/062-fig3.webp",
+      "kind": "source-detail",
+      "width": 387,
+      "height": 379,
+      "sourceDetail": "book/typeset/answers/figures/062-fig3.webp",
+      "cropPixels": [
+        824,
+        767,
+        1211,
+        1146
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        750,
+        205,
+        925,
+        310
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/062-fig4.webp",
+      "kind": "source-detail",
+      "width": 318,
+      "height": 268,
+      "sourceDetail": "book/typeset/answers/figures/062-fig4.webp",
+      "cropPixels": [
+        1294,
+        498,
+        1612,
+        766
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [
+    "左栏底部立体几何示意图内部分坐标轴与字母位置略模糊",
+    "右栏训练1轨迹图内部分小标签（如 C_1、O）字形略模糊"
+  ],
+  "source": {
+    "asset": "book/answers/pages/062.webp",
+    "sha256": "702f9df2d4f5a3aa0af932aa89a6b40b6fce05e7c0b5e3c2da5dad9fb807e7df"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 13425,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9932
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 14776
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

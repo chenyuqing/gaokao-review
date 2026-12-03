@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 258,
+  "kind": "transcription",
+  "markdown": "②甲以 $3:2$ 获胜的概率为 $f(p)$，求 $f(p)$ 的最大值。\n参考数据及公式:样本相关系数\n$$r=\\frac{\\sum_{i=1}^{n}(x_i-\\bar{x})(y_i-\\bar{y})}{\\sqrt{\\sum_{i=1}^{n}(x_i-\\bar{x})^2\\sum_{i=1}^{n}(y_i-\\bar{y})^2}},\\quad \\sqrt{322}\\approx17.9.$$\n\n【感悟进阶】 （1）从已知数表中获取关键信息，厘清数据及事件之间的关系。\n（2）建立适当的数学模型，转化成各种概型或随机变量的分布、回归分析、独立性检验等问题。\n（3）求解数学模型再回到实际问题。\n\n训练 某研究小组为了探究成年男士的身高与体重之间是否存在关联，随机选取成年男士100人，其中身高 $X$（单位：cm）服从正态分布 $N(175,2^2)$，体重 $Y$（单位：kg）服从正态分布 $N(70,3^2)$，得到数据如下表。\n\n单位：人\n\n| 身高 | 体重：大于 $73\\ \\mathrm{kg}$ | 体重：小于或等于 $73\\ \\mathrm{kg}$ | 合计 |\n|---|---|---|---|\n| 大于 $177\\ \\mathrm{cm}$ | $a$ | $b$ | $a+b$ |\n| 小于或等于 $177\\ \\mathrm{cm}$ | $c$ | $d$ | $c+d$ |\n| 合计 | $a+c$ | $b+d$ | $a+b+c+d$ |\n\n（1）根据正态分布估计 $a+b$ 和 $b+d$ 的值；\n（2）若 $a=12$，根据小概率值 $\\alpha=0.05$ 的独立性检验，分析成年男士身高大于 $177\\ \\mathrm{cm}$ 与体重大于 $73\\ \\mathrm{kg}$ 是否有关联？\n参考数据：若 $X\\sim N(\\mu,\\sigma^2)$，则 $P(\\mu-\\sigma\\leqslant X\\leqslant \\mu+\\sigma)\\approx0.682\\,7$。\n$$\\chi^2=\\frac{n(ad-bc)^2}{(a+b)(c+d)(a+c)(b+d)},$$\n其中 $n=a+b+c+d$。\n\n| $\\alpha$ | 0.1 | 0.05 | 0.01 | 0.005 | 0.001 |\n|---|---|---|---|---|---|\n| $x_{\\alpha}$ | 2.706 | 3.841 | 6.635 | 7.879 | 10.828 |\n\n温馨提示 巩固提升$\\to$请做：第十章 第8讲、周测二十",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/258.webp",
+    "sha256": "7724cd1ae70bd94cc254352a8129f4b7e2b3fffbec1e2168b77352ab864a7331"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 9884,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9214
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 11235
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

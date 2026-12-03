@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 22,
+  "kind": "transcription",
+  "markdown": "### B 综合运用\n\n10. (2025·湖北七市联合调研) 已知 $f(x)$ 是定义域为 $\\mathbf{R}$ 的减函数，且存在函数 $g(x)$ 使得 $f(g(x))=x$。若 $x_1,x_2$ 分别是方程 $f(x)-x=3$ 和 $g(x)-x=-3$ 的根，则 $x_2-x_1=$ (    )\nA. $3$\nB. $-3$\nC. $6$\nD. $-6$\n\n11. (2026·杭州模拟) 设 $f(x)=e^x+\\ln x$，满足 $f(a)f(b)f(c)<0(0<a<b<c)$。若函数 $f(x)$ 存在零点 $x_0$，则 (    )\nA. $x_0<a$\nB. $x_0>a$\nC. $x_0<c$\nD. $x_0>c$\n\n12. 已知定义在 $\\mathbf{R}$ 上的奇函数 $f(x)$，当 $x\\ge 0$ 时，\n$$f(x)=\\begin{cases}\n-x,&x\\in[0,1),\\\\\n1-\\lvert x-3\\rvert,&x\\in[1,+\\infty),\n\\end{cases}$$\n则函数 $F(x)=f(x)-\\frac12$ 的所有零点之和为 ______。\n\n13. (15分)已知函数 $f(x)=3-2\\log_2 x$，$g(x)=\\log_2 x$。\n(1) 求函数 $y=f(x^2)f(\\sqrt{x})+2g(x)$ 在 $[1,4]$ 上的零点；(7分)\n(2) 若函数 $h(x)=[f(x)+1]g(x)-k$ 在 $[1,4]$ 上有零点，求实数 $k$ 的取值范围。(8分)\n\n### C 素养提升\n\n14. (新定义)在数学中，对于满足一定条件的连续函数 $g(x)$，若存在实数 $x_0$，使得 $g(x_0)=x_0$，我们就称该函数为“不动点”函数，实数 $x_0$ 为该函数的不动点。已知函数 $g(x)=a x^2+(a-2)x+1$ 在区间 $\\left(-\\infty,\\frac12\\right)$ 上恰有两个不同的“不动点”，则实数 $a$ 的取值范围为 (    )\nA. $\\left(\\frac32,+\\infty\\right)$\nB. $(9,+\\infty)$\nC. $(-\\infty,0)\\cup(9,+\\infty)$\nD. $\\left(-\\infty,\\frac23\\right)$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/022.webp",
+    "sha256": "755cdb900e6e2c0d65bbc888df9f3a6008bddc84a015cc694503a61ac3a701dd"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6166,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5506
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 7517
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

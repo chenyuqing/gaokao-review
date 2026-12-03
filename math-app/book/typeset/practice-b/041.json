@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 41,
+  "kind": "transcription",
+  "markdown": "第 5 讲 三角函数的图象与性质\n\n第 2 课时 三角函数的图象与性质（二）\n\n**A 基础达标**\n\n1. 函数 \\(f(x)=2\\tan(2x-\\frac{\\pi}{3})\\) 图象的对称中心是 (    )\n\nA. \\((\\frac{\\pi}{6},0)\\)    B. \\((k\\pi+\\frac{\\pi}{6},0),k\\in\\mathbf{Z}\\)\n\nC. \\((\\frac{k\\pi}{2}+\\frac{\\pi}{6},0),k\\in\\mathbf{Z}\\)    D. \\((\\frac{k\\pi}{4}+\\frac{\\pi}{6},0),k\\in\\mathbf{Z}\\)\n\n2. 函数 \\(f(x)=\\sqrt{2}\\cos(\\frac{\\pi}{2}-2x)\\) 是 (    )\n\nA. 最小正周期为 \\(\\pi\\) 的奇函数\n\nB. 最小正周期为 \\(\\pi\\) 的偶函数\n\nC. 最小正周期为 \\(2\\pi\\) 的奇函数\n\nD. 最小正周期为 \\(2\\pi\\) 的偶函数\n\n3. 若函数 \\(f(x)=3\\cos(\\omega x+\\theta)\\) 对任意的 \\(x\\) 都有 \\(f(\\frac{2\\pi}{5}+x)=f(-x)\\)，则 \\(f(\\frac{\\pi}{5})=\\) (    )\n\nA. \\(\\pm3\\)    B. 0    C. 3    D. -3\n\n4. 已知函数 \\(f(x)=\\cos x\\)，若关于 \\(x\\) 的方程 \\(f(x)=a\\) 在 \\([-\\frac{\\pi}{3},\\frac{\\pi}{2}]\\) 上有两个不同的根，则实数 \\(a\\) 的取值范围是 (    )\n\nA. \\([\\frac{\\sqrt{3}}{2},1)\\)    B. \\([\\frac{\\sqrt{3}}{2},1]\\)\n\nC. \\([\\frac{1}{2},1)\\)    D. \\([\\frac{1}{2},1]\\)\n\n5. (2026·烟台模拟) 已知函数 \\(f(x)=\\sin(\\omega x-\\frac{\\pi}{6})(\\omega>0)\\) 在 \\((-\\frac{\\pi}{3},\\frac{\\pi}{6})\\) 上单调递增，且其图象关于点 \\((\\frac{\\pi}{3},0)\\) 对称，则 \\(f(\\frac{2\\pi}{3})=\\) (    )\n\nA. \\(-\\frac{\\sqrt{3}}{2}\\)    B. \\(-\\frac{1}{2}\\)    C. \\(\\frac{1}{2}\\)    D. \\(\\frac{\\sqrt{3}}{2}\\)\n\n6. (多选)(2024·新课标Ⅱ卷) 对于函数 \\(f(x)=\\sin 2x\\) 和 \\(g(x)=\\sin(2x-\\frac{\\pi}{4})\\)，下列说法中正确的有 (    )\n\nA. \\(f(x)\\) 与 \\(g(x)\\) 有相同的零点\n\nB. \\(f(x)\\) 与 \\(g(x)\\) 有相同的最大值\n\nC. \\(f(x)\\) 与 \\(g(x)\\) 有相同的最小正周期\n\nD. \\(f(x)\\) 与 \\(g(x)\\) 的图象有相同的对称轴\n\n7. 若函数 \\(f(x)\\) 为奇函数，当 \\(x\\leqslant0\\) 时，\\(f(x)=2\\sin(x-\\frac{\\pi}{2})+m\\)，则 \\(f(\\frac{4\\pi}{3})=\\underline{\\qquad\\qquad}\\).\n\n8. 已知函数 \\(f(x)=\\cos(\\omega x+\\varphi)(\\omega>0,\\lvert\\varphi\\rvert<\\frac{\\pi}{2})\\) 的最小正周期为 \\(4\\pi\\)，且 \\(\\forall x\\in\\mathbf{R}\\) 有 \\(f(x)\\leqslant f(\\frac{\\pi}{3})\\) 成立，则 \\(f(x)\\) 图象的对称中心是 \\(\\underline{\\qquad\\qquad}\\).\n\n9. (13分) 已知直线 \\(x=\\frac{\\pi}{6}\\) 是函数 \\(f(x)=2\\sin(2x+\\varphi)-1\\) 图象的一条对称轴，其中 \\(\\varphi\\in(-\\frac{\\pi}{2},\\frac{\\pi}{2})\\).\n\n(1) 求 \\(\\varphi\\) 的值；(5分)\n\n(2) 当 \\(x\\in[-\\frac{\\pi}{6},\\frac{\\pi}{3}]\\) 时，求函数 \\(f(x)\\) 的值域. (8分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/041.webp",
+    "sha256": "b9c9ef6b002c488823a5e7f87f5d2df869144b0ec55e9a900be87beb14d0fc59"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7998,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6768
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 9349
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

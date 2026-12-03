@@ -1,0 +1,458 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "practice-a-integrated-52",
+  "markdown": "### PDF第109页 · 第1题\n\n从 $1\\sim10$ 中无放回抽取两个不同整数分别作为 $m,n$，基本事件总数为 $A_{10}^2=10\\times9=90$（等价于先取无序组合，再等可能指定 $m,n$）。\n\n双曲线 $E:\\frac{x^2}{m^2}-\\frac{y^2}{n^2}=1$ 中，$a=m,\\ b=n$，故\n$$e=\\frac{c}{a}=\\frac{\\sqrt{m^2+n^2}}{m}=\\sqrt{1+\\frac{n^2}{m^2}}.$$\n由 $e=\\frac{\\sqrt{10}}{3}$，得\n$$1+\\frac{n^2}{m^2}=\\frac{10}{9}\\Rightarrow \\frac{n^2}{m^2}=\\frac19\\Rightarrow m=3n.$$\n因 $1\\le m,n\\le10$ 且 $m\\ne n$，故 $n=1,2,3$，对应 $(m,n)=(3,1),(6,2),(9,3)$，共 $3$ 个；$n\\ge4$ 时 $m=3n\\ge12>10$，不合。\n\n所求概率为\n$$P=\\frac{3}{90}=\\frac1{30}.$$\n故选 D。\n\n### PDF第109页 · 第2题\n\n投篮一次得分为 $X$，则 $X$ 服从两点分布：\n$$P(X=1)=p,\\qquad P(X=0)=1-p,$$\n其中 $0<p<1$。于是\n$$E(X)=p,\\qquad D(X)=p(1-p).$$\n从而\n$$\\frac{4D(X)-1}{[E(X)]^2}\n=\\frac{4p(1-p)-1}{p^2}\n=\\frac{4p-4p^2-1}{p^2}\n=4\\cdot\\frac1p-4-\\frac1{p^2}.$$\n令 $t=\\frac1p$，因 $0<p<1$，所以 $t>1$，表达式化为\n$$-t^2+4t-4=-(t-2)^2.$$\n当 $t=2$，即 $p=\\frac12\\in(0,1)$ 时取最大值 $0$。\n\n故最大值为 $0$，选 B。\n\n### PDF第109页 · 第3题\n\n随机变量 $\\xi\\sim N\\left(\\frac12,\\frac14\\right)$，故均值 $\\mu=\\frac12$，方差 $\\sigma^2=\\frac14$，标准差 $\\sigma=\\frac12$。\n\n设标准正态分布函数为 $\\Phi(x)$，则\n$$f(x)=P(\\xi\\le x)\n=\\Phi\\left(\\frac{x-\\frac12}{\\frac12}\\right)\n=\\Phi(2x-1).$$\n对任意实数 $t$，由标准正态分布关于 $0$ 对称，有\n$$\\Phi(-t)=1-\\Phi(t).$$\n取 $x=\\frac12+t$ 与 $x=\\frac12-t$，则\n$$f\\left(\\frac12+t\\right)+f\\left(\\frac12-t\\right)\n=\\Phi(2t)+\\Phi(-2t)=1.$$\n这说明 $f(x)$ 的图象关于点\n$$\\left(\\frac12,\\frac12\\right)$$\n成中心对称。\n\n故选 C。\n\n### PDF第109页 · 第4题\n\n**题目** 圆柱的斜截面是一个椭圆，该椭圆的长轴 $AC$ 为圆柱的轴截面对角线，短轴长等于圆柱的底面直径。将圆柱侧面沿母线 $AB$ 展开，则椭圆对应的曲线在展开图中恰好为一个周期的正弦曲线。若该段正弦曲线是函数 $y=\\sqrt{3}\\sin \\omega x(\\omega>0)$ 图象的一部分，且其对应的椭圆的离心率为 $\\frac{\\sqrt{3}}{2}$，则 $\\omega$ 的值为（　）\n\nA. $\\frac{\\sqrt{3}}{2}$　　B. $1$　　C. $3$　　D. $2$\n\n**答案：B**\n\n**解析：**\n\n设圆柱底面半径为 $R$，高为 $h$。椭圆短轴长等于底面直径，故椭圆的半短轴为\n\\[\nb=R.\n\\]\n椭圆离心率\n\\[\\ne=\\frac{\\sqrt{3}}{2},\n\\]\n于是\n\\[\n\\frac{b}{a}=\\sqrt{1-e^2}=\\sqrt{1-\\frac34}=\\frac12,\n\\]\n所以\n\\[\na=2b=2R.\n\\]\n椭圆长轴 $AC$ 是圆柱轴截面对角线。轴截面是宽为 $2R$、高为 $h$ 的矩形，因此\n\\[\n2a=\\sqrt{(2R)^2+h^2}.\n\\]\n代入 $a=2R$，得\n\\[\n4R=\\sqrt{4R^2+h^2},\n\\]\n平方得\n\\[\n16R^2=4R^2+h^2,\n\\]\n所以\n\\[\nh=2\\sqrt3 R.\n\\]\n\n将圆柱侧面沿母线展开后，斜截面所得曲线为正弦曲线，其振幅为圆柱高的一半，即\n\\[\n\\frac h2=\\sqrt3 R.\n\\]\n题给正弦曲线为\n\\[\ny=\\sqrt3\\sin\\omega x,\n\\]\n其振幅为 $\\sqrt3$，故\n\\[\n\\sqrt3 R=\\sqrt3,\n\\]\n从而\n\\[\nR=1.\n\\]\n\n展开图中一个周期的横向长度为底面周长\n\\[\n2\\pi R=2\\pi.\n\\]\n而 $y=\\sqrt3\\sin\\omega x$ 的周期为\n\\[\n\\frac{2\\pi}{\\omega}.\n\\]\n因此\n\\[\n\\frac{2\\pi}{\\omega}=2\\pi,\n\\]\n解得\n\\[\n\\omega=1.\n\\]\n\n因此选 **B**。\n\n### PDF第109页 · 第5题\n\n设曲线 $y=\\sin x$ 上的切点为 $T(t,\\sin t)$，其中 $-\\pi\\le t\\le\\pi$。因为 $y'=\\cos x$，所以切线为\n$$l_t:\\quad y=\\cos t\\,x+\\sin t-t\\cos t.$$\n圆上点设为 $P(\\pi\\cos\\theta,\\pi\\sin\\theta)$。点 $P$ 在 $l_t$ 上等价于\n$$\\pi\\sin\\theta=\\pi\\cos t\\cos\\theta+\\sin t-t\\cos t,$$\n即\n$$\\sin\\theta-\\cos t\\cos\\theta=\\frac{\\sin t-t\\cos t}{\\pi}.$$\n令\n$$A=\\cos t,\\qquad B=\\frac{\\sin t-t\\cos t}{\\pi},\\qquad \\delta=\\arctan A.$$\n则左边可化为 $\\sqrt{1+A^2}\\sin(\\theta-\\delta)$，故\n$$\\sin(\\theta-\\delta)=\\frac{B}{\\sqrt{1+A^2}}.$$\n于是两条分支为\n$$\\theta=\\varphi(t)=\\arctan(\\cos t)+\\arcsin\\frac{\\sin t-t\\cos t}{\\pi\\sqrt{1+\\cos^2t}}$$\n和\n$$\\theta=\\pi+\\varphi(-t)\\pmod{2\\pi}.$$\n对 $\\varphi(t)$ 求导化简可得：$\\varphi(t)$ 在 $[-\\pi,0]$ 上单调递增，在 $[0,\\pi]$ 上单调递减，且\n$$\\varphi(-\\pi)=-\\frac{\\pi}{2},\\qquad \\varphi(0)=\\frac{\\pi}{4},\\qquad \\varphi(\\pi)=0.$$\n因此第一支给出的 $\\theta$ 范围为\n$$-\\frac{\\pi}{2}\\le \\theta\\le \\frac{\\pi}{4}.$$\n第二支 $\\theta=\\pi+\\varphi(-t)$ 给出的范围为\n$$\\frac{\\pi}{2}\\le \\theta\\le \\frac{5\\pi}{4}.$$\n所以符合条件的点 $P$ 是圆上的两段圆弧，每段圆心角为\n$$\\frac{\\pi}{4}-\\left(-\\frac{\\pi}{2}\\right)=\\frac{3\\pi}{4},\\qquad\n\\frac{5\\pi}{4}-\\frac{\\pi}{2}=\\frac{3\\pi}{4}.$$\n圆半径为 $\\pi$，故轨迹总长度为\n$$2\\cdot \\pi\\cdot\\frac{3\\pi}{4}=\\frac{3\\pi^2}{2}.$$\n端点是否计入不影响弧长。故选 D。\n\n### PDF第109页 · 第6题\n\n由抛物线 $y^2=4x=4px$ 得 $p=1$，焦点为 $(1,0)$，故椭圆右焦点 $F_2=(1,0)$，从而 $c=1$，左焦点 $F_1=(-1,0)$，且 $a^2=b^2+c^2=b^2+1$。\n\n幂函数 $f(x)=x^\\alpha$ 的图象过 $P(4,2)$，所以 $2=4^\\alpha$，得 $\\alpha=\\frac12$，即 $f(x)=\\sqrt{x}\\ (x\\ge0)$。设 $Q=(t,\\sqrt t)$，其中 $t>0$。\n\n$f(x)$ 在 $Q$ 处切线斜率为 $f'(t)=\\frac1{2\\sqrt t}$，切线方程：\n$$y-\\sqrt t=\\frac1{2\\sqrt t}(x-t).$$\n切线过 $F_1=(-1,0)$，代入得\n$$0-\\sqrt t=\\frac1{2\\sqrt t}(-1-t)$$\n即 $-2t=-(t+1)$，所以 $t=1$，故 $Q=(1,1)$。\n\n$Q$ 在椭圆上，故\n$$\\frac1{a^2}+\\frac1{b^2}=1.$$\n又 $a^2=b^2+1$，令 $b^2=u>0$，则\n$$\\frac1{u+1}+\\frac1u=1\n\\Rightarrow u+(u+1)=u(u+1)\n\\Rightarrow u^2-u-1=0.$$\n因 $u>0$，取 $u=\\frac{1+\\sqrt5}{2}$，于是\n$$a^2=u+1=\\frac{3+\\sqrt5}{2}.$$\n椭圆离心率\n$$e=\\frac ca=\\frac1a=\\sqrt{\\frac1{a^2}}\n=\\sqrt{\\frac{2}{3+\\sqrt5}}\n=\\sqrt{\\frac{3-\\sqrt5}{2}}\n=\\frac{\\sqrt5-1}{2}.$$\n因此选 C。\n\n### PDF第109页 · 第7题\n\n设双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$ 的两条渐近线为\n$$y=\\pm\\frac ba x.$$\n两条渐近线的倾斜角一个为锐角 $\\beta$，另一个为钝角 $\\pi-\\beta$。由 $\\alpha=3\\beta$ 知 $\\alpha>\\beta$，故 $\\alpha$ 为钝角、$\\beta$ 为锐角，于是\n$$\\alpha=\\pi-\\beta.$$\n代入 $\\alpha=3\\beta$，得\n$$\\pi-\\beta=3\\beta\\quad\\Rightarrow\\quad \\beta=\\frac{\\pi}{4}.$$\n因此\n$$\\frac ba=\\tan\\frac{\\pi}{4}=1.$$\n双曲线的离心率为\n$$e=\\frac ca=\\sqrt{1+\\frac{b^2}{a^2}}=\\sqrt{1+1}=\\sqrt2.$$\n故答案为 $\\boxed{\\sqrt2}$。\n\n### PDF第110页 · 第8题\n\n将圆配方：\n$$x^2+y^2+2x-4y-11=0\n\\iff (x+1)^2+(y-2)^2=16,$$\n故圆心为 $O(-1,2)$，半径为 $4$。\n\n若一条曲线把圆分成周长、面积均相等的两部分，则它与圆周的两个交点必须是圆的一对对径点，否则两段圆弧长不等，而公共曲线段长度相同，周长不可能相等。于是公共弦为直径，过圆心；又两部分面积相等，曲线与这条直径之间的有向面积必须为 $0$。\n\n对 $y=x^2$、$y=e^x$（严格凸）及 $y=\\ln x$（严格凹），在任意两个交点之间，函数图象严格位于其弦的一侧，与过圆心的弦围成的有向面积不为 $0$，故不能平分面积。因此这三个表达式都不是“美好函数”。\n\n对 $y=\\sin x$，取 $a=-1,\\ b=2$，即 $g(x)=\\sin(x+1)+2$。令 $u=x+1,\\ v=y-2$，则曲线为 $v=\\sin u$，圆为 $u^2+v^2=16$。交点满足\n$$h(u)=u^2+\\sin^2u=16.$$\n因 $h(u)$ 为偶函数，且在 $[0,+\\infty)$ 上严格递增（$h'(u)=2u+\\sin2u\\ge0$），故方程恰有两个解 $u=\\pm u_0$，对应交点为对径点。又 $v=\\sin u$ 关于原点中心对称，故该曲线把圆分成两个全等的部分，周长、面积均相等。所以 $y=\\sin x$ 是“美好函数”。\n\n对 $y=\\cos x$，有\n$$\\cos x=\\sin\\left(x+\\frac{\\pi}{2}\\right),$$\n它只是正弦函数图象的水平平移，而 $a,b$ 可任意选取，故同样可平移到关于圆心 $O(-1,2)$ 中心对称，也是“美好函数”。\n\n因此 5 个表达式中恰有 $y=\\sin x,\\ y=\\cos x$ 两个是“美好函数”，所求概率为\n$$P=\\frac{2}{5}.$$\n故答案为 $\\boxed{\\frac25}$。\n\n### PDF第110页 · 第9题\n\n由 $P_1\\left(\\frac12,1\\right)$ 在抛物线 $C:y^2=2px$ 上，得 $1=2p\\cdot\\frac12$，所以 $p=1$，即 $C:y^2=2x$。\n\n(1) 当 $k=2$ 时，过 $P_1\\left(\\frac12,1\\right)$ 作 $x$ 轴垂线，交抛物线于另一点 $Q_1\\left(\\frac12,-1\\right)$。过 $Q_1$ 且斜率为 $2$ 的直线为\n$$\ny+1=2\\left(x-\\frac12\\right),\\quad 即\\ y=2x-2.\n$$\n与 $y^2=2x$ 联立，得\n$$\ny^2=y+2\\Longrightarrow y^2-y-2=0,\n$$\n所以 $y=-1$ 或 $y=2$。其中 $y=-1$ 对应 $Q_1$，故另一个交点 $P_2$ 的纵坐标为 $y_2=2$，横坐标\n$$\nx_2=\\frac{y_2^2}{2}=2.\n$$\n因此 $x_2=2,\\ y_2=2$。\n\n(2) 设 $P_n(x_n,y_n)$，则 $Q_{n-1}(x_{n-1},-y_{n-1})$。对于抛物线 $y^2=2x$，两点 $A(u^2/2,u)$、$B(v^2/2,v)$ 的斜率满足\n$$\nk_{AB}=\\frac{v-u}{\\frac{v^2}{2}-\\frac{u^2}{2}}=\\frac{2}{u+v}\\quad(u\\ne v).\n$$\n取 $u=-y_{n-1},\\ v=y_n$，由直线 $Q_{n-1}P_n$ 的斜率为 $k$，得\n$$\nk=\\frac{2}{y_n-y_{n-1}},\n$$\n即\n$$\ny_n-y_{n-1}=\\frac{2}{k}.\n$$\n所以 $\\{y_n\\}$ 是公差为 $\\frac{2}{k}$ 的等差数列，且\n$$\ny_n=1+\\frac{2(n-1)}{k},\\qquad x_n=\\frac{y_n^2}{2}.\n$$\n于是\n$$\na_n=x_{n+1}-x_n=\\frac12\\left(y_{n+1}^2-y_n^2\\right)\n=\\frac12\\left[\\left(y_n+\\frac{2}{k}\\right)^2-y_n^2\\right]\n=\\frac{2}{k}y_n+\\frac{2}{k^2}.\n$$\n从而\n$$\na_{n+1}-a_n=\\frac{2}{k}(y_{n+1}-y_n)=\\frac{2}{k}\\cdot\\frac{2}{k}=\\frac{4}{k^2},\n$$\n为常数，所以数列 $\\{a_n\\}$ 是等差数列。\n\n### PDF第110页 · 第10题\n\n设参赛人数为 $k=2^n$，淘汰赛共 $n$ 轮。随机编号后，甲、乙两人的初始位置对称。\n\n两人最早可能在第 $r$ 轮相遇，等价于他们在第 $r$ 轮对应的同一小组内，但不在更小的第 $r-1$ 轮小组内。其位置对数为\n$$\n\\frac{k}{2^r}\\cdot 2^{r-1}\\cdot 2^{r-1}=k\\cdot 2^{r-2}\\quad(r\\ge1),\n$$\n总位置对数为 $\\binom{k}{2}=\\frac{k(k-1)}2$，故最早在第 $r$ 轮相遇的概率为\n$$\n\\frac{2^{r-1}}{k-1}.\n$$\n若要在第 $r$ 轮真正相遇，甲、乙还需在前 $r-1$ 轮各自全部获胜，共进行 $2(r-1)$ 场比赛，每场胜率均为 $\\frac12$，该概率为\n$$\n\\left(\\frac12\\right)^{2(r-1)}=\\frac1{2^{2r-2}}.\n$$\n因此第 $r$ 轮相遇的概率为\n$$\nP_r=\\frac{2^{r-1}}{k-1}\\cdot\\frac1{2^{2r-2}}\n=\\frac1{2^{r-1}(k-1)}.\n$$\n\n逐项判断：\n\nA. $k=8$，第 $1$ 轮相遇概率为\n$$\nP_1=\\frac1{8-1}=\\frac17,\n$$\n正确。\n\nB. $k=16$，第 $2$ 轮相遇概率为\n$$\nP_2=\\frac1{2(16-1)}=\\frac1{30}\\ne\\frac2{15},\n$$\n错误。\n\nC. $k=2^n$ 且 $n\\ge4$，第 $4$ 轮相遇概率为\n$$\nP_4=\\frac1{2^3(2^n-1)}=\\frac1{8(2^n-1)},\n$$\n正确。\n\nD. 两人在比赛中相遇的总概率为\n$$\n\\sum_{r=1}^n P_r\n=\\sum_{r=1}^n\\frac1{2^{r-1}(2^n-1)}\n=\\frac1{2^n-1}\\sum_{j=0}^{n-1}\\frac1{2^j}\n=\\frac{2(1-2^{-n})}{2^n-1},\n$$\n一般不恒等于 $\\frac1{2^n-1}$。例如 $n=2,k=4$ 时，总概率为 $\\frac12$，而选项给出 $\\frac13$，故错误。\n\n综上，正确选项为 A、C。\n\n### PDF第111页 · 第11题\n\n设椭圆的短半轴长为 $b$。由灯笼主体体积\n$$V=\\frac{4\\pi}{3}a^2b=\\frac{32\\pi}{3},$$\n得\n$$a^2b=8,\\qquad b=\\frac{8}{a^2}.$$\n因为椭圆满足 $a>b>0$，所以\n$$a>\\frac{8}{a^2}\\iff a^3>8\\iff a>2.$$\n结合题设 $a\\leq 4$，得\n$$2<a\\leq 4.$$\n表面积\n$$S=\\frac{4\\pi}{3}(a^2+2ab)\n=\\frac{4\\pi}{3}\\left(a^2+2a\\cdot\\frac{8}{a^2}\\right)\n=\\frac{4\\pi}{3}\\left(a^2+\\frac{16}{a}\\right).$$\n令\n$$f(a)=a^2+\\frac{16}{a},\\qquad a\\in(2,4].$$\n则\n$$f'(a)=2a-\\frac{16}{a^2}=\\frac{2(a^3-8)}{a^2}>0\\quad(2<a\\leq 4),$$\n所以 $f(a)$ 在 $(2,4]$ 上单调递增。因此\n$$f(a)\\in\\left(\\lim_{a\\to2^+}f(a),f(4)\\right]\n=\\left(12,20\\right].$$\n故\n$$S\\in\\left(\\frac{4\\pi}{3}\\cdot12,\\frac{4\\pi}{3}\\cdot20\\right]\n=\\left(16\\pi,\\frac{80\\pi}{3}\\right].$$\n所以该灯笼主体表面积的取值范围为\n$$\\boxed{\\left(16\\pi,\\frac{80\\pi}{3}\\right]}.$$\n\n### PDF第111页 · 第12题\n\n设圆 $C_n$ 的圆心为 $(x_n,0)$，半径为 $r_n$。因为圆心在 $x$ 轴正半轴上，且圆与直线\n$$y=\\frac{\\sqrt3}{3}x\\quad\\Longleftrightarrow\\quad x-\\sqrt3y=0$$\n相切，所以圆心到直线的距离等于半径：\n$$r_n=\\frac{\\lvert x_n\\rvert}{\\sqrt{1^2+(-\\sqrt3)^2}}\n=\\frac{x_n}{2}.$$\n因此\n$$x_n=2r_n.$$\n又 $C_n$ 与 $C_{n+1}$ 外切，且 $\\{r_n\\}$ 递增，故圆心依次向右排列，\n$$x_{n+1}-x_n=r_n+r_{n+1}.$$\n代入 $x_n=2r_n$，得\n$$2r_{n+1}-2r_n=r_n+r_{n+1},$$\n整理得\n$$r_{n+1}=3r_n.$$\n所以 $\\{r_n\\}$ 是以 $r_1=1$ 为首项、公比为 $3$ 的等比数列，故\n$$r_n=3^{n-1}.$$\n因此\n$$\\boxed{r_n=3^{n-1}\\quad(n\\in\\mathbb N^*)}.$$\n\n### PDF第111页 · 第13题\n\n**第13题**：在半径为 \\(2\\) 的扇形 \\(OPQ\\) 中，\\(\\angle POQ=\\frac{\\pi}{3}\\)，\\(C\\) 是弧 \\(PQ\\) 上的动点（不含 \\(P,Q\\)），过 \\(C\\) 作 \\(CD\\parallel OQ\\) 交 \\(OP\\) 于 \\(D\\)。当 \\(\\triangle OCD\\) 面积最大时，将扇形 \\(OCQ\\) 沿 \\(OC\\) 折起到 \\(OCE\\)，使平面 \\(OCE\\perp\\) 平面 \\(OPC\\)。\n\n设 \\(\\angle POC=\\theta\\)，\\(0<\\theta<\\frac{\\pi}{3}\\)。以 \\(O\\) 为原点，\\(OP\\) 为 \\(x\\) 轴，原扇形所在平面为 \\(z=0\\)，则\n\\[P=(2,0,0),\\qquad C=(2\\cos\\theta,2\\sin\\theta,0).\\]\n因为 \\(CD\\parallel OQ\\)，而 \\(OQ\\) 与 \\(OP\\) 夹角为 \\(\\frac{\\pi}{3}\\)，所以 \\(CD\\) 的斜率为 \\(\\sqrt3\\)。设 \\(D=(d,0,0)\\)，由\n\\[\\frac{2\\sin\\theta}{2\\cos\\theta-d}=\\sqrt3\\]\n得\n\\[d=2\\cos\\theta-\\frac{2}{\\sqrt3}\\sin\\theta.\\]\n于是\n\\[S_{\\triangle OCD}=\\frac12\\cdot OD\\cdot 2\\sin\\theta\n=\\left(2\\cos\\theta-\\frac{2}{\\sqrt3}\\sin\\theta\\right)\\sin\\theta.\\]\n也可用正弦定理：\\(\\angle CDO=\\frac{2\\pi}{3}\\)，\\(\\angle OCD=\\frac{\\pi}{3}-\\theta\\)，故\n\\[OD=\\frac{4}{\\sqrt3}\\sin\\left(\\frac{\\pi}{3}-\\theta\\right).\\]\n从而\n\\[S_{\\triangle OCD}=\\frac{4}{\\sqrt3}\\sin\\theta\\sin\\left(\\frac{\\pi}{3}-\\theta\\right)\n=\\frac{2}{\\sqrt3}\\left[\\cos\\left(2\\theta-\\frac{\\pi}{3}\\right)-\\frac12\\right].\\]\n因为 \\(0<\\theta<\\frac{\\pi}{3}\\)，当 \\(\\cos\\left(2\\theta-\\frac{\\pi}{3}\\right)=1\\)，即 \\(\\theta=\\frac{\\pi}{6}\\) 时，面积取得最大值。此时\n\\[OD=\\frac{4}{\\sqrt3}\\sin\\left(\\frac{\\pi}{3}-\\frac{\\pi}{6}\\right)\n=\\frac{4}{\\sqrt3}\\cdot\\frac12\n=\\frac{2}{\\sqrt3}\n=\\frac{2\\sqrt3}{3}.\\]\n\n(1) \\(OD=\\dfrac{2\\sqrt3}{3}\\)。\n\n取 \\(\\theta=\\frac{\\pi}{6}\\)，则\n\\[C=(\\sqrt3,1,0),\\qquad D=\\left(\\frac{2}{\\sqrt3},0,0\\right),\\qquad P=(2,0,0).\\]\n折叠是绕 \\(OC\\) 旋转，设 \\(\\mathbf u=\\dfrac{\\overrightarrow{OC}}{|\\overrightarrow{OC}|}=\\left(\\frac{\\sqrt3}{2},\\frac12,0\\right)\\)，\\(\\mathbf k=(0,0,1)\\)，则折叠后\n\\[E=s\\mathbf u+h\\mathbf k.\\]\n由 \\(OE=OQ=2\\) 得 \\(s^2+h^2=4\\)；又折叠保持 \\(CE=CQ\\)。原 \\(Q=(1,\\sqrt3,0)\\)，于是\n\\[CQ^2=(1-\\sqrt3)^2+(\\sqrt3-1)^2=8-4\\sqrt3,\\]\n而\n\\[CE^2=(s-2)^2+h^2=s^2-4s+4+h^2=8-4s.\\]\n所以 \\(8-4s=8-4\\sqrt3\\)，得 \\(s=\\sqrt3\\)，进而 \\(h^2=1\\)。取 \\(h=1\\)（\\(h=-1\\) 不影响所成角），得\n\\[E=\\left(\\frac32,\\frac{\\sqrt3}{2},1\\right).\\]\n此时平面 \\(OCE\\) 由 \\(\\mathbf u,\\mathbf k\\) 张成，确实与平面 \\(OPC\\)（\\(z=0\\)）垂直。\n\n(2) 取\n\\[\\overrightarrow{DC}=C-D=\\left(\\frac1{\\sqrt3},1,0\\right),\\]\n则\n\\[|\\overrightarrow{DC}|=\\sqrt{\\frac13+1}=\\frac{2}{\\sqrt3}.\\]\n又\n\\[\\overrightarrow{PE}=E-P=\\left(-\\frac12,\\frac{\\sqrt3}{2},1\\right),\\]\n故\n\\[|\\overrightarrow{PE}|=\\sqrt{\\frac14+\\frac34+1}=\\sqrt2.\\]\n两向量点积为\n\\[\\overrightarrow{DC}\\cdot\\overrightarrow{PE}\n=\\frac1{\\sqrt3}\\cdot\\left(-\\frac12\\right)+1\\cdot\\frac{\\sqrt3}{2}\n=\\frac1{\\sqrt3}.\\]\n所以直线 \\(CD\\) 与 \\(PE\\) 所成角的余弦值为\n\\[\\cos\\langle \\overrightarrow{DC},\\overrightarrow{PE}\\rangle\n=\\frac{\\frac1{\\sqrt3}}{\\frac{2}{\\sqrt3}\\cdot\\sqrt2}\n=\\frac1{2\\sqrt2}\n=\\frac{\\sqrt2}{4}.\\]\n\n答案：(1) \\(\\dfrac{2\\sqrt3}{3}\\)；(2) \\(\\dfrac{\\sqrt2}{4}\\)。\n\n### PDF第112页 · 第14题\n\n### 14.（2025·山东齐鲁名校大联考）\n\n设事件 $E$ 表示“乙在一轮中选择 $B$ 袋”。由全概率公式，\n$$P(E)=\\frac12\\cdot\\frac45+\\frac12\\cdot\\frac35=\\frac{7}{10},$$\n故乙选择 $A$ 袋的概率为 $\\frac{3}{10}$。由题意袋中红球概率限制为 $0<p<1$（若允许退化情形，可延拓到 $[0,1]$）。\n\n**(1)** 当 $p=\\frac23$ 时，“乙从 $B$ 袋中摸出红球”需先选 $B$ 袋且摸到红球，所以\n$$P=P(E)\\cdot p=\\frac{7}{10}\\cdot\\frac23=\\frac{7}{15}.$$\n\n**(2)** 乙摸出红球分两种情况：选 $B$ 袋摸红，或选 $A$ 袋摸红，故\n$$P(\\text{乙摸出红球})=P(E)p+\\left[1-P(E)\\right]\\cdot\\frac13\n=\\frac{7p}{10}+\\frac{3}{10}\\cdot\\frac13\n=\\frac{7p+1}{10}.$$\n其范围为 $\\frac{1}{10}<\\frac{7p+1}{10}<\\frac45$（若 $p\\in[0,1]$，则范围为 $[\\frac{1}{10},\\frac45]$）。\n\n**(3)** 记一轮中乙摸出红球的概率为 $q=\\frac{7p+1}{10}$。由于每轮摸球后放回，各轮独立，3轮中乙摸出红球的个数 $Y\\sim B(3,q)$。于是\n$$P(Y=2)=\\binom32 q^2(1-q)=3q^2(1-q)\n=\\frac{3(7p+1)^2(9-7p)}{1000}.$$\n设 $F(p)=P(Y=2)$，则\n$$F'(p)=\\frac{21}{1000}(7p+1)(17-21p).$$\n在 $0<p<1$ 时，$7p+1>0$，故 $F'(p)>0$ 当 $p<\\frac{17}{21}$，$F'(p)<0$ 当 $p>\\frac{17}{21}$。因此 $F(p)$ 在 $(0,\\frac{17}{21})$ 上递增，在 $(\\frac{17}{21},1)$ 上递减，在 $p=\\frac{17}{21}$ 处取得最大值，最大值为 $F(\\frac{17}{21})=\\frac49$。\n\n所以并非 $p$ 越大，3轮后摸出2个红球的概率越大，乙的观点不正确。例如 $p=\\frac9{10}$ 与 $p=\\frac{19}{20}$ 时，\n$$F\\left(\\frac9{10}\\right)=\\frac{431649}{1000000}\\approx0.431649,\\quad\nF\\left(\\frac{19}{20}\\right)=\\frac{3300669}{8000000}\\approx0.412584,$$\n而 $\\frac{19}{20}>\\frac9{10}$，概率反而减小。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "109:1",
+    "109:2",
+    "109:3",
+    "109:4",
+    "109:5",
+    "109:6",
+    "109:7",
+    "110:8",
+    "110:9",
+    "110:10",
+    "111:11",
+    "111:12",
+    "111:13",
+    "112:14"
+  ],
+  "checks": [
+    "109:1：代回 $(m,n)=(3,1)$：$e=\\sqrt{1+(1/3)^2}=\\sqrt{10}/3$，满足条件。",
+    "109:1：逐一检查 $n=1,2,3$ 得 $(3,1),(6,2),(9,3)$；$n=4$ 时 $m=12>10$，故有利事件恰有 $3$ 个。",
+    "109:1：总样本按有序赋值计为 $A_{10}^2=90$，概率为 $3/90=1/30$。",
+    "109:2：当 $p=\\frac12$ 时，$D(X)=\\frac14$，$E(X)=\\frac12$，原式为 $\\frac{4\\cdot\\frac14-1}{(1/2)^2}=0$。",
+    "109:2：配方得 $-(t-2)^2\\le0$，且 $t=2$ 可取，故最大值确为 $0$。",
+    "109:3：令 $t=0$，中心点纵坐标为 $f\\left(\\frac12\\right)=\\Phi(0)=\\frac12$。",
+    "109:3：取 $t=\\frac12$，有 $f(1)+f(0)=\\Phi(1)+\\Phi(-1)=1$，验证中心对称关系。",
+    "109:4：由离心率 $e=\\frac{\\sqrt3}{2}$ 得 $\\frac{b}{a}=\\frac12$；又 $b=R$，故 $a=2R$。",
+    "109:4：轴截面对角线条件给出 $4R=\\sqrt{4R^2+h^2}$，解得 $h=2\\sqrt3 R$。",
+    "109:4：展开曲线振幅为 $\\frac h2=\\sqrt3 R$，与题给振幅 $\\sqrt3$ 比较得 $R=1$。",
+    "109:4：一个周期长度为 $2\\pi R=2\\pi$，由 $\\frac{2\\pi}{\\omega}=2\\pi$ 得 $\\omega=1$，代回 $y=\\sqrt3\\sin x$ 周期确为 $2\\pi$。",
+    "109:7：两条渐近线为 $y=\\pm x$ 时，倾斜角分别为 $45^\\circ$ 与 $135^\\circ$，且 $135^\\circ=3\\times45^\\circ$，满足 $\\alpha=3\\beta$。",
+    "109:7：由 $b/a=1$ 代回得 $e=\\sqrt{1+(b/a)^2}=\\sqrt2$。",
+    "110:8：圆配方得圆心 $O(-1,2)$、半径 $4$。",
+    "110:8：取 $y=\\sin(x+1)+2$，令 $u=x+1,v=y-2$，曲线为 $v=\\sin u$；与圆的交点由 $u^2+\\sin^2u=16$ 给出，在 $[0,4)$ 内有唯一正解，故恰有一对对径交点，且曲线关于圆心中心对称。",
+    "110:8：$\\cos x=\\sin(x+\\pi/2)$，与正弦函数仅相差水平平移，故同样满足条件；合格表达式有 $2$ 个，概率为 $2/5$。",
+    "110:9：(1) 将 $P_2(2,2)$ 代回 $y^2=2x$，得 $4=4$；又直线 $Q_1P_2$ 的斜率为 $\\frac{2-(-1)}{2-1/2}=2$，符合题意。",
+    "110:9：(2) 由递推得 $y_n=1+\\frac{2(n-1)}{k}$，直接计算 $a_{n+1}-a_n=\\frac{4}{k^2}$ 为常数，验证等差结论。",
+    "110:10：A：$k=8$ 时第1轮共有4场，甲乙配到同一场的概率为 $\\frac{4}{\\binom82}=\\frac17$，与公式一致。",
+    "110:10：B：$k=16$ 时先要求甲乙处于同一4人小组但不在同一首轮配对，其概率为 $\\frac2{15}$，再乘以两人首轮均胜的概率 $\\frac14$，得 $\\frac1{30}$，故B错误。",
+    "110:10：D：取 $k=4$ 验证，总相遇概率为 $\\frac13+\\frac23\\cdot\\frac14=\\frac12\\ne\\frac13$，故D错误。",
+    "111:11：当 $a=4$ 时，$b=\\frac{8}{16}=\\frac12$，满足 $a>b$，且 $S=\\frac{4\\pi}{3}(16+4)=\\frac{80\\pi}{3}$。",
+    "111:11：当 $a\\to2^+$ 时，$b\\to2$，此时趋近于 $a=b$ 的边界但不取等号，故左端 $16\\pi$ 不取。",
+    "111:11：由 $a^2b=8$ 代回体积：$\\frac{4\\pi}{3}a^2b=\\frac{4\\pi}{3}\\cdot8=\\frac{32\\pi}{3}$。",
+    "111:12：验证 $r_1=1$，$r_2=3$；对应圆心为 $(2,0),(6,0)$，圆心距为 $4=1+3$，外切成立。",
+    "111:12：圆心到直线距离：$(2,0)$ 到 $x-\\sqrt3y=0$ 的距离为 $\\frac{2}{2}=1$，$(6,0)$ 到该直线距离为 $\\frac{6}{2}=3$，分别等于半径。",
+    "111:12：由递推 $r_{n+1}=3r_n$ 得 $r_n=3^{n-1}$，且 $\\{r_n\\}$ 递增，符合题意。",
+    "111:13：面积表达式 \\(S=\\frac{2}{\\sqrt3}[\\cos(2\\theta-\\pi/3)-1/2]\\) 在 \\(\\theta=\\pi/6\\) 取最大值，代回得 \\(OD=2\\sqrt3/3\\)。",
+    "111:13：用正弦定理独立计算：\\(OD=\\frac4{\\sqrt3}\\sin(\\pi/3-\\theta)\\)，当 \\(\\theta=\\pi/6\\) 时同样得 \\(OD=2\\sqrt3/3\\)。",
+    "111:13：折叠后由 \\(OE=2\\)、\\(CE=CQ\\) 解得 \\(E=(3/2,\\sqrt3/2,1)\\)，验证 \\(|OE|=\\sqrt{9/4+3/4+1}=2\\)。",
+    "111:13：取 \\(h=-1\\) 时 \\(E=(3/2,\\sqrt3/2,-1)\\)，点积与模长不变，余弦仍为 \\(\\sqrt2/4\\)，折叠方向不影响结果。",
+    "111:13：向量模长：\\(|\\overrightarrow{DC}|=2/\\sqrt3\\)，\\(|\\overrightarrow{PE}|=\\sqrt2\\)，点积为 \\(1/\\sqrt3\\)，故余弦为 \\(\\sqrt2/4\\)。",
+    "112:14：(1) $P(E)=\\frac{7}{10}$，故 $P=\\frac{7}{10}\\cdot\\frac23=\\frac{7}{15}$；并且 (2) 在 $p=\\frac23$ 时给出 $\\frac{17}{30}$，等于从 $B$ 摸红 $\\frac{7}{15}$ 与从 $A$ 摸红 $\\frac{1}{10}$ 之和。",
+    "112:14：(2) 已用全概率公式；也可按 $B,A$ 两个来源分别验证：$B$ 来源为 $\\frac{7p}{10}$，$A$ 来源为 $\\frac{1}{10}$。",
+    "112:14：(3) $F'(p)=\\frac{21}{1000}(7p+1)(17-21p)$ 的符号在 $p=\\frac{17}{21}$ 两侧改变，故不是单调递增；且 $F(\\frac{17}{21})=\\frac49$，数值例 $p=0.9<0.95$ 但 $F(0.9)>F(0.95)$。",
+    "109:5：取 $t=0$，切线为 $y=x$，与圆交于极角 $\\theta=\\frac{\\pi}{4},\\frac{5\\pi}{4}$；取 $t=\\pi$，切线为 $y=-x+\\pi$，与圆交于 $\\theta=0,\\frac{\\pi}{2}$；取 $t=-\\pi$，切线为 $y=-x-\\pi$，与圆交于 $\\theta=-\\frac{\\pi}{2},\\pi$，与所得两支区间端点一致。",
+    "109:5：两段圆弧的圆心角均为 $\\frac{3\\pi}{4}$，半径均为 $\\pi$，每段弧长为 $\\pi\\cdot\\frac{3\\pi}{4}=\\frac{3\\pi^2}{4}$，总长为 $\\frac{3\\pi^2}{2}$，与选项 D 相符。",
+    "109:6：验证切线：$Q=(1,1)$ 处切线为 $y-1=\\frac12(x-1)$，即 $y=\\frac{x+1}{2}$，代入 $F_1(-1,0)$ 得 $0=\\frac{-1+1}{2}$，成立。",
+    "109:6：验证椭圆：$b^2=\\frac{1+\\sqrt5}{2}$，$a^2=\\frac{3+\\sqrt5}{2}$，$\\frac{1^2}{a^2}+\\frac{1^2}{b^2}=\\frac{2}{3+\\sqrt5}+\\frac{2}{1+\\sqrt5}=1$，成立。",
+    "109:6：数值核对：$e=\\frac{\\sqrt5-1}{2}\\approx0.618$，且 $0<e<1$，与选项 C 一致。"
+  ],
+  "source": {
+    "digest": "50b08e4f8438ac85154bf32a8ac4f528499563aa269693a7a8ff2d5bd14ef13c",
+    "pages": [
+      {
+        "volume": "practice-a",
+        "page": 109,
+        "sha256": "1f3e0af06d14bbb8a0b5e5f138fbb6bca43732985dd689420f9c4f444762508b"
+      },
+      {
+        "volume": "practice-a",
+        "page": 110,
+        "sha256": "09d89b7e82a1c4549be1d886854bc7e6637de0d4f5bd6bd5acacff958cff0c4f"
+      },
+      {
+        "volume": "practice-a",
+        "page": 111,
+        "sha256": "e096ef7ddf9674bcd432630fc8ba71e8ec18b4368e259d892593fe2c840cd5ea"
+      },
+      {
+        "volume": "practice-a",
+        "page": 112,
+        "sha256": "9a6075863f71570f0efc5938952eefaeb75d1f6692d9ebe3e0d3bd6c13352ad2"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement-parts",
+    "originalAnswer": false,
+    "parts": [
+      {
+        "questionIds": [
+          "109:1",
+          "109:2",
+          "109:3"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 3116,
+            "completion_tokens_details": {
+              "reasoning_tokens": 2063
+            },
+            "prompt_tokens": 2181,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 5297
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 4846,
+            "completion_tokens_details": {
+              "reasoning_tokens": 3668
+            },
+            "prompt_tokens": 3357,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 1024
+            },
+            "total_tokens": 8203
+          }
+        }
+      },
+      {
+        "questionIds": [
+          "109:4"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 3819,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 2171,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 5990
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 4167,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 3074,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 7241
+          }
+        }
+      },
+      {
+        "questionIds": [
+          "109:7",
+          "110:8"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 8380,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 3804,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 12184
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 11675,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 4973,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 16648
+          }
+        }
+      },
+      {
+        "questionIds": [
+          "110:9",
+          "110:10"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 6165,
+            "completion_tokens_details": {
+              "reasoning_tokens": 4479
+            },
+            "prompt_tokens": 1866,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 8031
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 6354,
+            "completion_tokens_details": {
+              "reasoning_tokens": 4665
+            },
+            "prompt_tokens": 3668,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 640
+            },
+            "total_tokens": 10022
+          }
+        }
+      },
+      {
+        "questionIds": [
+          "111:11",
+          "111:12"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 3023,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 1777,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 4800
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 3766,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 2997,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 6763
+          }
+        }
+      },
+      {
+        "questionIds": [
+          "111:13"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 6355,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 1772,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 8127
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 6742,
+            "completion_tokens_details": {
+              "reasoning_tokens": 4906
+            },
+            "prompt_tokens": 3336,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 10078
+          }
+        }
+      },
+      {
+        "questionIds": [
+          "112:14"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 6761,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 1530,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 8291
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 4885,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 2648,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 7533
+          }
+        }
+      },
+      {
+        "questionIds": [
+          "109:5"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 13448,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 2171,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 15619
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 5982,
+            "completion_tokens_details": {
+              "reasoning_tokens": 5121
+            },
+            "prompt_tokens": 3028,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 9010
+          }
+        }
+      },
+      {
+        "questionIds": [
+          "109:6"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 3359,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 2171,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 5530
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 2709,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 3009,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 5718
+          }
+        }
+      }
+    ]
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "unresolved": [],
+    "corrections": [
+      "109:1：将候选解答中误写的 $$\\ne=... 修正为 $$e=...；并明确总样本为有序赋值 $A_{10}^2=90$。"
+    ],
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "method": "source-preserving-layout-change",
+        "pages": [
+          "practice-a/111"
+        ],
+        "previousDigest": "ea573c4c8756f87160650570c062c1fde34852a29336c34a346c024daf9999bb",
+        "currentDigest": "50b08e4f8438ac85154bf32a8ac4f528499563aa269693a7a8ff2d5bd14ef13c",
+        "note": "源图灯笼照片补回或公式表拆为段落，题目条件、计算和答案未变；沿用已有模型复核，不表示重新调用模型。"
+      },
+      {
+        "date": "2026-12-03",
+        "note": "单题重试合并后按PDF页码和原题号排序；仅调整完整题解段落顺序，保留逐题复核内容。"
+      }
+    ]
+  }
+}

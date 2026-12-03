@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 95,
+  "kind": "transcription",
+  "markdown": "**B 综合运用**\n\n9.（多选）暑假结束后，为了解假期中学生锻炼身体的情况，故对所有在校学生做问卷调查，并随机抽取了180人的调查问卷，其中男生比女生少20人，并将调查结果绘制成等高堆积条形图，已知\n$$\\chi^2=\\frac{n(ad-bc)^2}{(a+b)(c+d)(a+c)(b+d)}$$\n其中$n=a+b+c+d$，$P(\\chi^2\\ge 6.635)=0.01$，在被调查者中，下列说法正确的是 （ ）\n\n![等高堆积条形图](figure:fig1)\n\nA. 男生中不经常锻炼的人数比女生中经常锻炼的人数多\nB. 男生中经常锻炼的人数比女生中经常锻炼的人数多8\nC. 经常锻炼者中男生的频率是不经常锻炼者中男生的频率的1.6倍左右\nD. 在犯错误的概率不大于0.01的条件下，可以认为假期是否经常锻炼与性别有关\n\n10.（多选）(2026·济南质量检测)已知变量$x,y$的样本数据如表，根据最小二乘法，得经验回归方程为$\\hat y=\\hat b x+3.4$，则（ ）\n\n| $x$ | 1 | 2 | 3 | 4 | 5 |\n| --- | --- | --- | --- | --- | --- |\n| $y$ | 5 | 9 | 10 | 11 | 15 |\n\n附：样本相关系数\n$$r=\\frac{\\sum_{i=1}^{n}(x_i-\\bar x)(y_i-\\bar y)}{\\sqrt{\\sum_{i=1}^{n}(x_i-\\bar x)^2}\\sqrt{\\sum_{i=1}^{n}(y_i-\\bar y)^2}}$$\n经验回归直线的斜率\n$$\\hat b=\\frac{\\sum_{i=1}^{n}(x_i-\\bar x)(y_i-\\bar y)}{\\sum_{i=1}^{n}(x_i-\\bar x)^2}$$\n$$\\hat a=\\bar y-\\hat b\\bar x.$$\nA. $\\hat b=2.3$\nB. 当$x=5$时，对应样本点的残差为0.6\nC. 表中$y$的所有样本数据的第70百分位数是11\nD. 去掉样本点$(3,10)$后，$y$与$x$的样本相关系数不变\n\n11.（15分）(2026·湛江模拟)为了研究观众对某档节目的喜爱情况与性别的关联性，分别调查了该档节目男、女观众各100人，发现共有70名观众喜爱该档节目，且不喜欢该档节目的女性观众数是喜爱该档节目的男性观众数的2倍。\n(1)根据题中信息，完成下面列联表：(5分)\n\n单位：人\n\n| 性别 | 喜爱情况<br>喜爱 | 喜爱情况<br>不喜爱 | 合计 |\n| --- | --- | --- | --- |\n| 男 |  |  |  |\n| 女 |  |  |  |\n| 合计 |  |  |  |",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        350,
+        161,
+        613,
+        241
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-b/figures/095-fig1.svg",
+      "kind": "source-trace",
+      "width": 467,
+      "height": 227,
+      "sourceDetail": "book/typeset/practice-b/figures/095-fig1.webp",
+      "cropPixels": [
+        603,
+        390,
+        1070,
+        617
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "131f4d22e99ce878d7632152c32fc02076e9a1274b175ec5b37bebb32b620b66"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/095.webp",
+    "sha256": "87af3151e9f6a128e5d6f520977dbf081755296ec371b2a6a9a742aa8ae7e76f"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 8237,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 9588
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

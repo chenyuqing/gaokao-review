@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 48,
+  "kind": "transcription",
+  "markdown": "3. (15分)(2026·济南质量检测)记 $\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$，已知 $\\frac{c}{a}=\\frac{2\\cos B+\\cos C}{2-\\cos A}$。\n(1)求 $A$ 的值；(5分)\n(2)若 $BC,AC$ 边上的两条中线 $AM,BN$ 相交于点 $P$，且 $2AM=\\sqrt{21}c$，求 $\\angle MPN$ 的正切值。(10分)\n\n4. (15分)(2026·武汉调研)如图，$\\angle AOD$ 与 $\\angle BOC$ 是对顶角，且 $\\angle AOD=\\angle BOC=\\frac{\\pi}{4}$，$AC=2$，$BD=2\\sqrt{2}$，$BC=AD$。\n![题4四边形与对角线示意图](figure:fig1)\n(1)证明：$O$ 为 $BD$ 的中点；(6分)\n(2)若 $\\sqrt{5}\\sin 2A+\\cos B=\\sqrt{5}$，求 $OC$ 的长。(9分)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        745,
+        27,
+        942,
+        101
+      ],
+      "caption": "题4四边形与对角线示意图",
+      "src": "book/typeset/practice-a/figures/048-fig1.webp",
+      "kind": "source-detail",
+      "width": 342,
+      "height": 182
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/048.webp",
+    "sha256": "c7f2a327b63ca768bcdd1a24dfdefb83d7454d4126ef45d9776effca415a4ae5"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6514,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 7865
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

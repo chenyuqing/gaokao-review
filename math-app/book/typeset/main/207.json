@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 207,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】 处理中点弦问题常用的求解方法\n(1)点差法:即设出弦的两端点坐标后,代入圆锥曲线方程,并将两式相减,式中含有 $x_1+x_2,y_1+y_2,\\frac{y_1-y_2}{x_1-x_2}$ 三个未知量,这样就直接联系了中点和直线的斜率,借用中点公式可求得斜率.\n(2)根与系数的关系:即联立直线与圆锥曲线的方程得到方程组,化为一元二次方程后由根与系数的关系求解.\n\n训练 （2026·山西部分学校期末）已知椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{2}=1(a>\\sqrt{2})$ 的离心率为 $\\frac{\\sqrt{6}}{3}$，过点 $P\\left(\\frac{3}{2},\\frac{1}{2}\\right)$ 的直线与椭圆 $C$ 交于 $A,B$ 两点，且满足 $\\lvert PA\\rvert=\\lvert PB\\rvert$，则直线 $AB$ 的方程为（ ）\nA. $3x+y-5=0$\nB. $3x-y-4=0$\nC. $x+y-2=0$\nD. $x-y-1=0$\n\n温馨提示 巩固提升 $\\rightarrow$ 请做：第八章 第7讲\n\n### 微拓展 / 微元重构——特殊曲线\n\n近几年,高考圆锥曲线命题呈现出明显的“微创新”导向,在保持主干知识稳定的基础上,通过融入微创新元素、巧变设问方式与知识结合点,使试题难度更趋合理,思维层次和区分度显著提升.\n\n圆锥曲线以代数与几何融合为本质,其新定义命题的生成主要围绕“代数新方程”与“几何新曲线”两大方向.此类搭载创新方程的命题,不仅能深度考查数形结合思想,还能综合检测逻辑推理、数学建模、数学运算等核心素养,凸显选拔功能,是高考圆锥曲线模块选择题、填空题、压轴题的重要命题趋势.\n\n### 探究一 重构曲线定义——从几何通往代数\n\n例1 （多选）（2024·新课标Ⅰ卷）设计一条美丽的丝带,其造型可以看作图中的曲线 $C$ 的一部分. 已知 $C$ 过坐标原点 $O$,且 $C$ 上的点满足:横坐标大于 $-2$;到点 $F(2,0)$ 的距离与到定直线 $x=a(a<0)$ 的距离之积为 $4$.则（ ）\n\n![例1中曲线C与点F、直线x=a的示意图](figure:fig1)\n\nA. $a=-2$\nB. 点 $(2\\sqrt{2},0)$ 在 $C$ 上\nC. $C$ 在第一象限的点的纵坐标的最大值为 $1$\nD. 当点 $(x_0,y_0)$ 在 $C$ 上时,$y_0\\le \\frac{4}{x_0+2}$\n\n【技法点拨】 将本题与圆锥曲线的第二定义类比,本题中的图形对“卡西尼卵形线”进行了改变,今后高考可能会考查的曲线有:双纽线、星形线、心形线、四叶玫瑰线等.\n\n### 探究二 重构曲线方程——从代数通往几何\n\n例2 （多选）（2026·杭州开学考）已知点 $P(x_0,y_0)$ 为曲线 $C:x^2+y\\lvert y\\rvert=1$ 上的动点,则下列结论正确的是（ ）\n\nA. 曲线 $C$ 关于 $y$ 轴对称\nB. 点 $P$ 到点 $A(0,-1)$ 的最小距离为 $\\frac{\\sqrt{6}}{2}$\nC. 存在直线 $l:y=x+m(m\\in\\mathbb{R})$ 与曲线 $C$ 有 $3$ 个交点\nD. 满足横、纵坐标均为整数的点 $P$ 有且仅有 $3$ 个\n\n【技法点拨】 解决解析几何问题的基本方法包括两个方面:一是由图形到方程,二是从方程到图形,后者主要是选择坐标系,通过对方程的研究得到图形的性质,了解图形的形状.于本题而言,着重于方程内部解题,用的是代数的观点.事实上,对于曲线 $C:x^2+y\\lvert y\\rvert=1$,当 $y\\ge0$ 时,曲线 $C:x^2+y^2=1$;当 $y<0$ 时,曲线 $C:x^2-y^2=1$.这是考生非常熟悉的圆和双曲线方程,可以得到曲线 $C$,如图.结合此图很容易判断正误.\n\n![例2中曲线C的圆与双曲线示意图](figure:fig2)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        382,
+        295,
+        482,
+        368
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/207-fig1.webp",
+      "kind": "source-detail",
+      "width": 219,
+      "height": 230,
+      "sourceDetail": "book/typeset/main/figures/207-fig1.webp",
+      "cropPixels": [
+        655,
+        693,
+        874,
+        923
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        728,
+        545,
+        924,
+        658
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/207-fig2.webp",
+      "kind": "source-detail",
+      "width": 360,
+      "height": 307,
+      "sourceDetail": "book/typeset/main/figures/207-fig2.webp",
+      "cropPixels": [
+        1254,
+        1334,
+        1614,
+        1641
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/207.webp",
+    "sha256": "77c4d1666d8dd3b13fc464954a810f77157aafedc0d586595944e041dcf11d1c"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 9783,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8603
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 11134
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

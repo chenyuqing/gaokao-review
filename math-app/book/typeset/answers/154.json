@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 154,
+  "kind": "transcription",
+  "markdown": "$=\\frac13\\overrightarrow{EB}+\\frac14\\overrightarrow{EC}+\\lambda\\overrightarrow{ED}$，由空间向量共面定理的推论可知，$\\frac13+\\frac14+\\lambda=1$，解得$\\lambda=\\frac5{12}$.\n\n5.解析：选D.连接EF（图略），因为$\\overrightarrow{AG}=2\\overrightarrow{GE}$，所以$\\overrightarrow{GE}=\\frac13\\overrightarrow{AE}$.又E是BC的中点，所以$\\overrightarrow{AE}=\\frac12(\\overrightarrow{AB}+\\overrightarrow{AC})$，所以$\\overrightarrow{GE}=\\frac16(\\overrightarrow{AB}+\\overrightarrow{AC})$.因为$\\overrightarrow{EF}=\\overrightarrow{EC}+\\overrightarrow{CF}$，E,F分别是$BC,CC_1$的中点，所以$\\overrightarrow{EF}=\\frac12(\\overrightarrow{BC}+\\overrightarrow{CC_1})=\\frac12(\\overrightarrow{BA}+\\overrightarrow{AC}+\\overrightarrow{AA_1})$.因此$\\overrightarrow{GF}=\\overrightarrow{GE}+\\overrightarrow{EF}=\\frac16(\\overrightarrow{AB}+\\overrightarrow{AC})+\\frac12(\\overrightarrow{BA}+\\overrightarrow{AC}+\\overrightarrow{AA_1})=-\\frac13\\overrightarrow{AB}+\\frac23\\overrightarrow{AC}+\\frac12\\overrightarrow{AA_1}$.\n\n6.解析：选D.对于A，$\\overrightarrow{AB}=(2,1,0)$，$\\overrightarrow{AC}=(-1,2,1)$，因为$\\overrightarrow{AB}\\ne\\lambda\\overrightarrow{AC}$，所以$\\overrightarrow{AB}$与$\\overrightarrow{AC}$不是共线向量，所以A不正确；对于B，因为$\\overrightarrow{AB}=(2,1,0)$，所以$\\overrightarrow{AB}$的单位向量为$\\pm(\\frac{2\\sqrt5}{5},\\frac{\\sqrt5}{5},0)$，所以B不正确；对于C，因为向量$\\overrightarrow{AB}=(2,1,0)$，$\\overrightarrow{BC}=(-3,1,1)$，所以$\\cos\\langle\\overrightarrow{AB},\\overrightarrow{BC}\\rangle=\\frac{\\overrightarrow{AB}\\cdot\\overrightarrow{BC}}{\\lvert\\overrightarrow{AB}\\rvert\\lvert\\overrightarrow{BC}\\rvert}=-\\frac{\\sqrt{55}}{11}$，所以C正确；对于D，设平面ABC的法向量为$\\boldsymbol n=(x,y,z)$，因为$\\overrightarrow{AB}=(2,1,0)$，$\\overrightarrow{AC}=(-1,2,1)$，所以$\\begin{cases}\\boldsymbol n\\cdot\\overrightarrow{AB}=0,\\\\ \\boldsymbol n\\cdot\\overrightarrow{AC}=0,\\end{cases}$即$\\begin{cases}2x+y=0,\\\\ -x+2y+z=0,\\end{cases}$令$x=1$，得$\\boldsymbol n=(1,-2,5)$是平面ABC的一个法向量，所以D正确.\n\n7.解析：若$a\\perp b$，则$a\\cdot b=-2+x=0$，解得$x=2$.若$2a+b=(-3,2,2+x)=(-3,2,5)$，则$2+x=5$，解得$x=3$，则$b=(1,2,3)$，所以$a+b=(-1,2,4)$，于是$\\lvert a+b\\rvert=\\sqrt{(-1)^2+2^2+4^2}=\\sqrt{21}$.\n答案：$\\sqrt{21}$\n\n8.解析：连接AN，如图，因为$\\overrightarrow{MN}=\\overrightarrow{MA}+\\overrightarrow{AN}=-\\frac12\\overrightarrow{AB}+\\frac12\\overrightarrow{AC}+\\frac12\\overrightarrow{AD}$，又$AC,AB,AD$两两的夹角均为$\\frac{\\pi}{3}$，且$\\lvert\\overrightarrow{AB}\\rvert=\\lvert\\overrightarrow{AC}\\rvert=\\lvert\\overrightarrow{AD}\\rvert=2$，所以$\\overrightarrow{MN}^2=(-\\frac12\\overrightarrow{AB}+\\frac12\\overrightarrow{AC}+\\frac12\\overrightarrow{AD})^2=\\frac14(\\overrightarrow{AB}^2+\\overrightarrow{AC}^2+\\overrightarrow{AD}^2-2\\overrightarrow{AB}\\cdot\\overrightarrow{AC}-2\\overrightarrow{AB}\\cdot\\overrightarrow{AD}+2\\overrightarrow{AD}\\cdot\\overrightarrow{AC})=\\frac14(\\lvert\\overrightarrow{AB}\\rvert^2+\\lvert\\overrightarrow{AC}\\rvert^2+\\lvert\\overrightarrow{AD}\\rvert^2-2\\lvert\\overrightarrow{AB}\\rvert\\cdot\\lvert\\overrightarrow{AC}\\rvert\\cos\\frac\\pi3-2\\lvert\\overrightarrow{AB}\\rvert\\cdot\\lvert\\overrightarrow{AD}\\rvert\\cos\\frac\\pi3+2\\lvert\\overrightarrow{AD}\\rvert\\cdot\\lvert\\overrightarrow{AC}\\rvert\\cos\\frac\\pi3)=2$，所以$MN=\\sqrt2$.\n答案：$\\sqrt2$\n\n9.解析：(1)由题可得，\n$\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}=pa+b+qc-(a-2b+c)=(p-1)a+3b+(q-1)c$，\n$\\overrightarrow{AC}=\\overrightarrow{OC}-\\overrightarrow{OA}=2a+b-2c-(a-2b+c)=a+3b-3c$.\n因为$\\overrightarrow{AB}=m\\overrightarrow{AC}$，所以$(p-1)a+3b+(q-1)c=m(a+3b-3c)$，\n得$\\begin{cases}p-1=m,\\\\3=3m,\\\\q-1=-3m,\\end{cases}$解得$\\begin{cases}m=1,\\\\p=2,\\\\q=-2.\\end{cases}$\n所以$p,q$的值分别为$2,-2$.\n(2)因为$O,A,B,C$四点共面，所以存在$\\lambda,\\mu\\in R$，使得$\\overrightarrow{OB}=\\lambda\\overrightarrow{OA}+\\mu\\overrightarrow{OC}$，\n即$pa+b+qc=\\lambda(a-2b+c)+\\mu(2a+b-2c)=(\\lambda+2\\mu)a+(\\mu-2\\lambda)b+(\\lambda-2\\mu)c$，\n则$\\begin{cases}p=\\lambda+2\\mu,\\\\1=\\mu-2\\lambda,\\\\q=\\lambda-2\\mu,\\end{cases}$\n所以$3p+5q=3(\\lambda+2\\mu)+5(\\lambda-2\\mu)=8\\lambda-4\\mu=8\\lambda-4(1+2\\lambda)=-4$，\n即$3p+5q$的值为$-4$.\n\n10.解析：选D.建立如图所示的空间直角坐标系，\n![题10空间直角坐标系示意图](figure:fig1)\n则$D(0,0,0)$，$E(1,0,\\frac12)$，$F(\\frac12,0,1)$，$M(\\frac34,\\frac34,0)$，所以$\\overrightarrow{EF}=(-\\frac12,0,\\frac12)$，$\\overrightarrow{MF}=(-\\frac14,-\\frac34,1)$，\n则$\\overrightarrow{EF}+\\overrightarrow{MF}=(-\\frac34,-\\frac34,\\frac32)$，\n设$P(x,y,z)$，$0\\le x\\le1,0\\le y\\le1,0\\le z\\le1$，\n则$\\overrightarrow{DP}=(x,y,z)$，因为$\\overrightarrow{DP}\\cdot(\\overrightarrow{EF}+\\overrightarrow{MF})=0$，\n所以$-\\frac34x-\\frac34y+\\frac32z=0$，即$z=\\frac{x+y}{2}$，\n所以$\\lvert\\overrightarrow{DP}\\rvert^2=x^2+y^2+z^2=x^2+y^2+(\\frac{x+y}{2})^2$，又$0\\le x\\le1,0\\le y\\le1$，所以$x^2+y^2+(\\frac{x+y}{2})^2\\le1+1+(\\frac{1+1}{2})^2=3$，当且仅当$x=y=z=1$时，等号成立，所以$\\lvert\\overrightarrow{DP}\\rvert$的最大值是$\\sqrt3$.\n\n11.解析：选BD.设$D(x,y,z)$，则$\\overrightarrow{AD}=(x,y,z-1)$，由$\\overrightarrow{BC}=(-2,2,-2)$，且$\\overrightarrow{AD}=\\overrightarrow{BC}$，可得$x=-2,y=2,z=-1$，所以点D的坐标是$(-2,2,-1)$，故A错误；\n因为$\\overrightarrow{BD}=(-4,2,-1)$，则$\\lvert\\overrightarrow{BD}\\rvert=\\sqrt{(-4)^2+2^2+(-1)^2}=\\sqrt{21}$，故B正确；\n因为$\\overrightarrow{AB}=(2,0,-1)$，$\\overrightarrow{AD}=(-2,2,-2)$，所以$\\overrightarrow{AB}\\cdot\\overrightarrow{AD}=-4+0+2=-2$，且$\\lvert\\overrightarrow{AB}\\rvert=\\sqrt{4+0+1}=\\sqrt5$，$\\lvert\\overrightarrow{AD}\\rvert=\\sqrt{4+4+4}=2\\sqrt3$，\n则$\\cos\\angle DAB=\\frac{\\overrightarrow{AB}\\cdot\\overrightarrow{AD}}{\\lvert\\overrightarrow{AB}\\rvert\\lvert\\overrightarrow{AD}\\rvert}=\\frac{-2}{\\sqrt5\\times2\\sqrt3}=-\\frac{\\sqrt{15}}{15}$，故C错误；\n由C可知$\\sin\\angle DAB=\\sqrt{1-\\cos^2\\angle DAB}=\\sqrt{1-(-\\frac{\\sqrt{15}}{15})^2}=\\frac{\\sqrt{210}}{15}$，则四边形ABCD的面积为$\\lvert\\overrightarrow{AB}\\rvert\\cdot\\lvert\\overrightarrow{AD}\\rvert\\sin\\angle DAB=\\sqrt5\\times2\\sqrt3\\times\\frac{\\sqrt{210}}{15}=2\\sqrt{14}$，故D正确.\n\n12.解析：由题设$\\overrightarrow{AM}=\\lambda\\overrightarrow{AC}(0<\\lambda<1)$，由已知，得$\\overrightarrow{AC_1}=\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA_1}=2\\overrightarrow{AE}+3\\overrightarrow{AF}+\\frac32\\overrightarrow{AG}$，所以$\\overrightarrow{AM}=2\\lambda\\overrightarrow{AE}+3\\lambda\\overrightarrow{AF}+\\frac{3\\lambda}{2}\\overrightarrow{AG}$.因为$M,E,F,G$四点共面，所以$2\\lambda+3\\lambda+\\frac{3\\lambda}{2}=1$，解得$\\lambda=\\frac2{13}$.\n答案：$\\frac2{13}$\n\n13.解析：(1)$\\overrightarrow{A_1N}=\\overrightarrow{AN}-\\overrightarrow{AA_1}=\\overrightarrow{AB}+\\frac12\\overrightarrow{AD}-\\overrightarrow{AA_1}=-a+b+\\frac12 c$.\n(2)因为P为棱$C_1D_1$的中点，\n则$\\overrightarrow{MP}=\\frac12 a+\\frac12 b+c$，$\\overrightarrow{NC_1}=a+\\frac12 c$，\n所以$\\lvert\\overrightarrow{MP}+\\overrightarrow{NC_1}\\rvert=\\lvert\\frac32 a+\\frac12 b+\\frac32 c\\rvert=\\sqrt{(\\frac32 a+\\frac12 b+\\frac32 c)^2}=\\frac12\\sqrt{9a^2+b^2+9c^2+6a\\cdot b+18a\\cdot c+6b\\cdot c}=\\sqrt{31}$.\n(3)假设存在点P，使$AP\\perp A_1N$，\n设$\\overrightarrow{D_1P}=\\lambda\\overrightarrow{D_1C_1}=\\lambda b$，$0\\le\\lambda\\le1$，\n则$\\overrightarrow{AP}=a+\\lambda b+c$，由(1)知，$\\overrightarrow{A_1N}=-a+b+\\frac12 c$，所以$(a+\\lambda b+c)\\cdot(-a+b+\\frac12 c)=0$，\n即$-a^2+\\lambda b^2+\\frac12 c^2+(-1+\\lambda)a\\cdot b+(-\\frac12+\\lambda)a\\cdot c+\\frac12 b\\cdot c=0$，\n化简得$-1+2\\lambda=0$，解得$\\lambda=\\frac12\\in[0,1]$，\n所以使$AP\\perp A_1N$的点P存在，且点P为$C_1D_1$的中点.\n\n14.解析：选AC.取AC的中点O，$A_1C_1$的中点G，连接OB,OG，则OB,OC,OG两两垂直.如图，以点O为原点，OB所在直线为x轴，OC所在直线为y轴，OG所在直线为z轴建立空间直角坐标系，\n![题14空间直角坐标系示意图](figure:fig2)\n则$O(0,0,0)$，$A(0,-1,0)$，$D(0,1,1)$，$C(0,1,0)$，$C_1(0,1,2)$，$A_1(0,-1,2)$，$B(\\sqrt3,0,0)$，$E(\\sqrt3,0,1)$，所以$\\overrightarrow{A_1C}=(0,2,0)$.连接OF,OA，则由$\\overrightarrow{A_1F}=\\lambda\\overrightarrow{A_1C}$，可得$\\overrightarrow{OF}=\\overrightarrow{OA_1}+\\lambda\\overrightarrow{A_1C}=(0,2\\lambda-1,2)$，所以$F(0,2\\lambda-1,2)$，$\\overrightarrow{CF}=(0,2\\lambda-2,2)$.\n对于A，当$\\lambda=\\frac12$时，$\\overrightarrow{CF}=(0,-1,2)$.又$\\overrightarrow{AD}=(0,2,1)$，所以$\\overrightarrow{CF}\\cdot\\overrightarrow{AD}=0-1\\times2+2\\times1=0$，所以$\\overrightarrow{CF}\\perp\\overrightarrow{AD}$，即$CF\\perp AD$，A正确；\n对于B，$\\overrightarrow{AD}=(0,2,1)$，$\\overrightarrow{AB}=(\\sqrt3,1,0)$，设$n=(x,y,z)$是平面ABD的法向量，则有$\\begin{cases}n\\cdot\\overrightarrow{AD}=0,\\\\ n\\cdot\\overrightarrow{AB}=0,\\end{cases}$即$\\begin{cases}2y+z=0,\\\\ \\sqrt3x+y=0,\\end{cases}$取$x=1$，则$n=(1,-\\sqrt3,2\\sqrt3)$是平面ABD的一个法向量.若$CF\\perp$平面ABD，则$\\overrightarrow{CF}\\parallel n$，而$\\overrightarrow{CF}=(0,2\\lambda-2,2)$，显然$\\overrightarrow{CF},n$不共线，B错误；",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        438,
+        90,
+        535,
+        196
+      ],
+      "caption": "题10空间直角坐标系示意图",
+      "src": "book/typeset/answers/figures/154-fig1.webp",
+      "kind": "source-detail",
+      "width": 168,
+      "height": 260
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        820,
+        95,
+        918,
+        205
+      ],
+      "caption": "题14空间直角坐标系示意图",
+      "src": "book/typeset/answers/figures/154-fig2.webp",
+      "kind": "source-detail",
+      "width": 171,
+      "height": 270
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/154.webp",
+    "sha256": "1970e18105d45fab6323bea8726accf933d05fb1caaf05b0a855d71fef5fbeab"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 18653,
+      "completion_tokens_details": {
+        "reasoning_tokens": 14954
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1152
+      },
+      "total_tokens": 20004
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

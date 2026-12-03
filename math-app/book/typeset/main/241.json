@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 241,
+  "kind": "transcription",
+  "markdown": "**【典例】** （多选）“杨辉三角”揭示了二项式系数在三角形中的一种几何排列规律，最早在我国南宋数学家杨辉 1261 年所著的《详解九章算法》一书中出现.“杨辉三角”是中国数学史上的一个伟大成就，激发了一批又一批数学爱好者的探究欲望.如图，由“杨辉三角”，下列叙述错误的是（　　）\n\n![杨辉三角](figure:fig1)\n\nA. $\\text{C}_2^2 + \\text{C}_3^2 + \\text{C}_4^2 + \\cdots + \\text{C}_9^2 = 120$\nB. 第 2 026 行中从左往右第 1 013 个数与第 1 014 个数相等\nC. 记第 $n$ 行的第 $i$ 个数为 $a_i$，则 $\\sum_{i=1}^{n+1} 2^{i-1} a_i = 4^n$\nD. 第 20 行中第 8 个数与第 9 个数之比为 $8:13$\n\n【技法点拨】 “杨辉三角”可以横看、斜看、竖看、连续看甚至隔行看，都可得到相关二项式系数构成的相应数列.通过研究项的特点以及和的求法，从而体验杨辉三角的“结构美”，发现杨辉三角的“含蓄美”，展现杨辉三角的“形式美”，体会数学美及数学奥妙.\n\n**【训练】** 1. 在如图所示的杨辉三角中，记实线上的数 $1, 3, 6, 10, \\cdots$ 构成数列 $\\{a_n\\}$，即第 2 行第 3 个数是 $a_1 = 1$，第 3 行第 3 个数是 $a_2 = 2 + a_1 = 3$，第 4 行第 3 个数是 $a_3 = 3 + a_2 = 6$，第 5 行第 3 个数是 $a_4 = 4 + a_3 = 10, \\cdots$，第 $(n+1)$ 行第 3 个数是 $a_n$，则 $\\frac{1}{a_1} + \\frac{1}{a_2} + \\cdots + \\frac{1}{a_{2024}} + \\frac{1}{a_{2025}} = (\\qquad)$\n\n![杨辉三角示意图](figure:fig2)\n\nA. $\\frac{2024}{2025}$\nB. $\\frac{4048}{2025}$\nC. $\\frac{2025}{2026}$\nD. $\\frac{2025}{1013}$\n\n2. 在杨辉三角中，从第 2 行起，不在两端的每一个数都是它肩上的两个数的和，它开头几行如图所示.那么，在杨辉三角中，第 $\\underline{\\qquad\\qquad}$ 行会出现三个相邻的数，其比为 $2:3:4$.\n\n![杨辉三角开头几行](figure:fig3)\n\n# 第 4 讲 随机事件与概率\n\n**课标要求** 1. 结合具体实例，理解样本点和有限样本空间的含义，理解随机事件与样本点的关系. 2. 了解随机事件的并、交、互斥与对立的含义，能结合实例进行随机事件的并、交运算. 3. 理解古典概型，能计算古典概型中简单随机事件的概率. 4. 理解概率的性质，掌握随机事件概率的运算法则.\n\n### 必备知识·自主排查\n\n#### 知识梳理\n\n1. 有限样本空间与随机事件\n(1) 样本点: 随机试验的每个可能的基本结果.\n(2) 样本空间: 全体样本点的集合，一般用 $\\Omega$ 表示.\n(3) 有限样本空间: 样本空间 $\\Omega = \\{\\omega_1, \\omega_2, \\cdots, \\omega_n\\}$.\n(4) 随机事件(事件): 样本空间 $\\Omega$ 的子集.\n(5) 基本事件: 只包含一个样本点的事件.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        126,
+        192,
+        458,
+        332
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/241-fig1.svg",
+      "kind": "source-trace",
+      "width": 587,
+      "height": 355,
+      "sourceDetail": "book/typeset/main/figures/241-fig1.webp",
+      "cropPixels": [
+        214,
+        465,
+        801,
+        820
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "dafa152512d4ea7b4ed0f9e6aeb88dffc858b496bcc0cf60ebc5826fdf92dd60"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        605,
+        206,
+        856,
+        341
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/241-fig2.svg",
+      "kind": "source-trace",
+      "width": 446,
+      "height": 341,
+      "sourceDetail": "book/typeset/main/figures/241-fig2.webp",
+      "cropPixels": [
+        1046,
+        501,
+        1492,
+        842
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "f70a10aa5b81eb57c57abffa130ced81a0d86d8b4b319db605632833fd437768"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        605,
+        530,
+        856,
+        646
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/241-fig3.svg",
+      "kind": "source-trace",
+      "width": 446,
+      "height": 295,
+      "sourceDetail": "book/typeset/main/figures/241-fig3.webp",
+      "cropPixels": [
+        1046,
+        1297,
+        1492,
+        1592
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "316ce1f1b0053cad60d25331bb2e25ad75ef614d6b867afda92559f1f0b7f00f"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/241.webp",
+    "sha256": "39f69c8b1a4d29af2fbabcf03e93b7bfce950e064e09ef7a68e9e07bb701dc4f"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 10631,
+      "total_tokens": 12062,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9498
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

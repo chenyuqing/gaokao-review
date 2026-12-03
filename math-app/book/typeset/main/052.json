@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 52,
+  "kind": "transcription",
+  "markdown": "【技法点拨】 如果要比较大小的数或式子，或题目中所给的条件具有相同的结构特征，则可根据这种结构特征构造函数，然后利用该函数的单调性或其它性质比较大小.\n\n训练 (多选)若 $4^m-4^n<5^{-m}-5^{-n}$，则下列关系正确的是 ( )\nA. $m<n$\nB. $n^{-3}>m^{-3}$\nC. $\\sqrt[3]{m}<\\sqrt[3]{n}$\nD. $3^{-n}<3^{-m}$\n\n# 第 9 讲 函数的图象\n\n**课标要求** 1. 在实际情境中，会根据不同的需要选择恰当的方法(如图象法、列表法、解析法)表示函数. 2. 会运用函数图象理解和研究函数的性质，解决方程解的个数与不等式解集的问题.\n\n## 必备知识·自主排查\n\n### 知识梳理\n\n1. 利用描点法作函数图象的步骤：$\\boxed{1}$________、$\\boxed{2}$________、$\\boxed{3}$________.\n2. 函数图象的变换\n(1) 平移变换\n\n以 $y=f(x)$ 的图象为基准：\n\n| 变换 | 变换后的函数 |\n| --- | --- |\n| 左移 $h$ 个单位长度（$h>0$） | $y=f(x+h)$ |\n| 右移 $h$ 个单位长度（$h>0$） | $y=f(x-h)$ |\n| 上移 $k$ 个单位长度（$k>0$） | $y=f(x)+k$ |\n| 下移 $k$ 个单位长度（$k>0$） | $y=f(x)-k$ |\n\n**点拨** 对于平移变换，在实际判断中可熟记口诀：左加右减，上加下减. 左加右减只针对 $x$ 本身，与 $x$ 的系数无关；上加下减指的是在 $f(x)$ 整体上进行加减.\n\n(2) 对称变换\n① $y=f(x) \\xrightarrow{\\text{关于 } x \\text{ 轴对称}} y=\\boxed{4}$________.\n② $y=f(x) \\xrightarrow{\\text{关于 } y \\text{ 轴对称}} y=\\boxed{5}$________.\n③ $y=f(x) \\xrightarrow{\\text{关于原点对称}} y=\\boxed{6}$________.\n④ $y=a^x(a>0\\text{，且 } a \\neq 1) \\xrightarrow{\\text{关于直线 } y=x \\text{ 对称}} y=\\boxed{7}$________.\n\n**提醒** 同底的指数函数与对数函数互为反函数.\n\n(3) 翻折变换\n① $y=f(x) \\xrightarrow[\\text{将 } x \\text{ 轴下方图象翻折上去}]{\\text{保留 } x \\text{ 轴及上方图象}} y=\\boxed{8}$________.\n② $y=f(x) \\xrightarrow[\\text{关于 } y \\text{ 轴对称的图象}]{\\text{保留 } y \\text{ 轴及右边图象，并作其}} y=\\boxed{9}$________.\n\n(4) 伸缩变换\n① $y=f(x) \\xrightarrow[0<a<1\\text{，横坐标伸长为原来的}\\frac{1}{a}\\text{倍，纵坐标不变}]{a>1\\text{，横坐标缩短为原来的}\\frac{1}{a}\\text{，纵坐标不变}} y=\\boxed{10}$________.\n② $y=f(x) \\xrightarrow[0<a<1\\text{，纵坐标缩短为原来的 }a\\text{，横坐标不变}]{a>1\\text{，纵坐标伸长为原来的 }a\\text{ 倍，横坐标不变}} y=\\boxed{11}$________.\n\n### 常用结论\n\n1. 图象的左右平移仅仅是相对于 $x$ 而言，如果 $x$ 的系数不是 1，常需把系数提出来，再进行变换.\n2. 图象的上下平移仅仅是相对于 $y$ 而言，利用“上加下减”进行.\n\n### 自我诊断\n\n1. 判断正误(正确的打“$\\surd$”，错误的打“$\\times$”)\n(1) 函数 $y=|f(x)|$ 为偶函数. ( )\n(2) 将函数 $y=f(x)$ 的图象先向左平移 1 个单位长度，再向下平移 1 个单位长度得到函数 $y=f(x+1)+1$ 的图象. ( )\n(3) 函数 $y=f(x)$ 的图象关于 $y$ 轴对称，即函数 $y=f(x)$ 与 $y=f(-x)$ 的图象关于 $y$ 轴对称. ( )",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/052.webp",
+    "sha256": "39f21b0b0b157b7933f9147ca451ea3b33d663e4d5b383316c8b50769bdf6537"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 4635,
+      "total_tokens": 6066,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3524
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      "对照原页将函数图象平移流程转为四行打印体表格。"
+    ]
+  },
+  "formatCorrections": [
+    "对照原页将函数图象平移流程转为四行打印体表格。"
+  ]
+}

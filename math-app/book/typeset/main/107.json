@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 107,
+  "kind": "transcription",
+  "markdown": "### 尝试训练\n\n1. 若函数 $f(x)=\\sin \\omega x+\\cos \\omega x\\,(\\omega>0)$ 在区间 $(m,n)$ 上是单调的，且 $\\lvert m-n\\rvert$ 的最大值为 $\\pi$，则 $\\omega$ 的值为 (　　)\n\nA. $\\frac{1}{2}$\nB. $1$\nC. $\\frac{\\pi}{2}$\nD. $\\pi$\n\n2. 已知函数 $f(x)=\\cos\\left(\\omega x-\\frac{\\pi}{4}\\right)(\\omega>0)$ 的图象在区间 $[0,\\pi]$ 上有且仅有 3 条对称轴，则 $\\omega$ 的取值范围是 (　　)\n\nA. $\\left[\\frac{13}{4},\\frac{17}{4}\\right]$\nB. $\\left(\\frac{9}{4},\\frac{13}{4}\\right]$\nC. $\\left[\\frac{9}{4},\\frac{13}{4}\\right)$\nD. $\\left[\\frac{13}{4},\\frac{17}{4}\\right)$\n\n3. (2025·齐鲁名校联考) 已知函数 $f(x)=\\sin\\left(\\omega x+\\frac{\\pi}{3}\\right)(\\omega>0)$ 在区间 $(0,\\pi)$ 内无零点，其图象关于直线 $x=\\frac{2\\pi}{3}$ 对称，则 $f\\left(\\frac{4\\pi}{3}\\right)=$ (　　)\n\nA. $\\frac{1}{2}$\nB. $-\\frac{1}{2}$\nC. $\\frac{\\sqrt{3}}{2}$\nD. $-\\frac{\\sqrt{3}}{2}$\n\n4. (2026·临汾模拟) 已知函数 $f(x)=2\\sin(\\omega x+\\varphi)$，如图，A,B 是直线 $y=\\sqrt{2}$ 与曲线 $y=f(x)$ 的两个交点，若 $\\lvert AB\\rvert=\\frac{\\pi}{4}, f(0)=2$，则 $f\\left(\\frac{\\pi}{2}\\right)=$ (　　)\n\n![函数图象](figure:fig1)\n\nA. 0\nB. $-2$\nC. 1\nD. 2\n\n5. 若函数 $f(x)=\\sin \\omega x+\\sqrt{3}\\cos \\omega x\\,(\\omega>0)$ 在区间 $[a,b]$ 上单调递减，且 $f(a)=1, f(b)=-1$，$b-a=\\frac{\\pi}{2}$，则 $\\omega=$ (　　)\n\nA. $\\frac{1}{3}$\nB. 1\nC. $\\frac{2}{3}$\nD. 2\n\n6. 已知函数 $f(x)=\\sin\\left(\\omega x+\\frac{\\pi}{3}\\right)(\\omega>0)$ 满足 $f(x)\\leqslant f\\left(\\frac{2\\pi}{3}\\right)$ 恒成立，且在区间 $\\left(\\frac{\\pi}{3},\\pi\\right)$ 上无最小值，则 $\\omega=$ ______.\n\n**温馨提示** 巩固提升 $\\rightarrow$ 请做：周测八\n\n# 第 7 讲 正弦定理和余弦定理\n\n**课标要求** 1. 通过对任意三角形边长和角度关系的探索，掌握正弦定理、余弦定理. 2. 能解决一些简单的三角形度量问题.\n\n### 必备知识 自主排查\n\n#### 知识梳理\n\n1. 正弦定理、余弦定理\n\n在 $\\triangle ABC$ 中，若角 $A,B,C$ 所对的边分别为 $a,b,c$，则\n\n| 定理 | 正弦定理 | 余弦定理 |\n| :---: | :---: | :---: |\n| 内容 | $\\frac{a}{\\sin A}=\\boxed{1}=\\boxed{2}=2R$ | $a^2=\\boxed{3}$；<br>$b^2=\\boxed{4}$；<br>$c^2=\\boxed{5}$ |\n\n| 变形 | (1) $a=2R\\sin A$,<br>$b=\\boxed{6}$,<br>$c=\\boxed{7}$；<br>(2) $a:b:c=\\boxed{8}$；<br>(3) $a\\sin B=b\\sin A$,<br>$b\\sin C=\\boxed{9}$,<br>$a\\sin C=\\boxed{10}$；<br>(4) $\\frac{a+b+c}{\\sin A+\\sin B+\\sin C}=\\frac{a}{\\sin A}$ | $\\cos A=\\boxed{11}$；<br><br>$\\cos B=\\boxed{12}$；<br><br>$\\cos C=\\boxed{13}$ |\n\n说明：$R$ 为 $\\triangle ABC$ 外接圆的半径.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        780,
+        63,
+        925,
+        136
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/107-fig1.svg",
+      "kind": "source-trace",
+      "width": 270,
+      "height": 208,
+      "sourceDetail": "book/typeset/main/figures/107-fig1.webp",
+      "cropPixels": [
+        1342,
+        146,
+        1612,
+        354
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "2e8993ac6a93ac628cdcec1c6b0b7d7326451a6b9ddf0676748d9975853a6892"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/107.webp",
+    "sha256": "f83b13bc214733730ac9f6ba1b0b369d5bfaf34b92bbd5b9d3c55cd82b8d10bc"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 4360,
+      "total_tokens": 5791,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3073
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

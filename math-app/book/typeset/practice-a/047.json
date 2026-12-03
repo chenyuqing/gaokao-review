@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 47,
+  "kind": "transcription",
+  "markdown": "第9讲 正弦、余弦定理的应用（二）\n\n1.（13分）(2026·广东联考)设$\\triangle ABC$的内角$A$，$B$，$C$的对边分别为$a$，$b$，$c$，且$b\\cos C+c\\sin B=a$。\n(1)求角$B$的大小；（4分）\n(2)若$AB$边上的高为$\\frac{c}{4}$，求$\\cos\\angle ACB$。（9分）\n\n2.（13分）(2026·武汉调研)已知$\\triangle ABC$的内角$A$，$B$，$C$所对的边分别为$a$，$b$，$c$，且$2c-b=2a\\sin\\left(C-\\frac{\\pi}{6}\\right)$。\n(1)求角$A$；（6分）\n(2)若$a=\\sqrt{6}$，$D$为边$BC$上一点，$AD$为$\\angle BAC$的平分线，且$AD=1$，求$\\triangle ABC$的面积。（7分）",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/047.webp",
+    "sha256": "15a722e1bf161f6e0b0a3ec17a2e2a2e64f70d5b80f9efa970f8dd9162159e09"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 2317,
+      "completion_tokens_details": {
+        "reasoning_tokens": 2034
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 3668
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

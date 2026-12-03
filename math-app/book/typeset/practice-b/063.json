@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 63,
+  "kind": "transcription",
+  "markdown": "班级：________　姓名：________　学号：________\n\n第七章　第1讲　基本立体图形及其表面积与体积\n\n**A 基础达标**\n\n1. （2026·临汾模拟）已知圆锥的底面半径为$\\sqrt{2}$，其侧面展开图为$\\frac{1}{4}$个圆，则该圆锥的母线长为（ ）\nA. $4$\nB. $2\\sqrt{2}$\nC. $4\\sqrt{2}$\nD. $8\\sqrt{2}$\n\n2. 下面关于空间几何体的叙述正确的是（ ）\nA. 用任何平面去截一个球，所得截面不一定都是圆\nB. 用平面截圆柱得到的截面只能是圆和矩形\nC. 直平行六面体是长方体\nD. 存在每个面都是直角三角形的四面体\n\n3. （2026·石家庄质检）已知正四棱锥底面边长为$2$，且其侧面积是底面积的$2$倍，则此正四棱锥的体积为（ ）\nA. $\\frac{\\sqrt{3}}{3}$\nB. $\\frac{2\\sqrt{3}}{3}$\nC. $\\frac{4\\sqrt{3}}{3}$\nD. $2\\sqrt{3}$\n\n4. （2025·昆明“三诊一模”）已知圆锥的底面半径为$\\sqrt{2}$，高为$2$，正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为$a$，若点 $A,B,C,D$ 在该圆锥的侧面上，点 $A_1,B_1,C_1,D_1$ 在该圆锥的底面上，则 $a=$（ ）\nA. $2$\nB. $\\sqrt{2}$\nC. $1$\nD. $\\frac{\\sqrt{2}}{2}$\n\n5. （2026·南充开学考）已知梯形 $ABCO$ 按斜二测画法得到的直观图为如图所示的梯形 $A'B'C'O'$，且 $A'B'=1,O'A'=2,O'C'=4$，现将梯形 $ABCO$ 绕 $OA$ 旋转一周得到一个几何体，则该几何体的侧面积为（ ）\n![斜二测画法所得梯形 A'B'C'O'](figure:fig1)\nA. $15\\pi$\nB. $18\\pi$\nC. $25\\pi$\nD. $28\\pi$\n\n6. （2026·松江模拟）在正三棱柱 $ABC-A_1B_1C_1$ 中，$AB=AA_1=1$，动点 $P$ 满足 $\\overrightarrow{BP}=\\lambda\\overrightarrow{BC}+\\overrightarrow{BB_1},\\lambda\\in(0,1)$，则下列几何体体积为定值的是（ ）\n![正三棱柱及内部连线示意图](figure:fig2)\nA. 四棱锥 $P-A_1ABB_1$\nB. 四棱锥 $P-A_1ACC_1$\nC. 三棱锥 $P-A_1BC_1$\nD. 三棱锥 $P-A_1BC$\n\n7. （多选）（2026·中山月考）斗笠是遮阳挡雨的帽子，有很宽的边沿，用竹篾、箭竹叶为原料编织而成，以竹青细篾加藤片扎顶滚边，竹叶夹一层油纸或者荷叶，笠面再涂上桐油。某旅游景点的老手艺人手工编制竹篾尖顶斗笠（斗笠近似看作圆锥），并在笠面涂上桐油（只涂外表面）。\n![斗笠图片](figure:fig3)\n已知 $1\\,\\mathrm{m}^2$ 的笠面需涂桐油约为 $\\frac{\\pi}{40}\\,\\mathrm{kg}$，且斗笠所在圆锥的底面周长为 $160\\,\\mathrm{cm}$，斗笠所在圆锥的高为 $\\frac{60}{\\pi}\\,\\mathrm{cm}$，则（ ）\nA. 斗笠所在圆锥的底面面积为 $\\frac{6\\,400}{\\pi^2}\\,\\mathrm{cm}^2$\nB. 斗笠所在圆锥的体积为 $\\frac{128\\,000}{\\pi^2}\\,\\mathrm{cm}^3$\nC. 斗笠所在圆锥的母线长为 $\\frac{100}{\\pi}\\,\\mathrm{cm}$\nD. $1\\,\\mathrm{kg}$ 的桐油，大约可涂刷 $50$ 个斗笠\n\n8. （2025·上海卷）在正四棱柱 $ABCD-A_1B_1C_1D_1$ 中，$BD=4\\sqrt{2}$，$DB_1=9$，则该正四棱柱的体积为________.\n![第8题图：正四棱柱及对角线示意图](figure:fig4)\n\n9. （2026·南京调研）用与圆柱底面成 $45^\\circ$ 角的平面截圆柱得到如图所示的几何体。截面上的点到圆柱底面距离的最大值为 $4$，最小值为 $2$，则该几何体的体积为________.\n![第9题图：平面截圆柱所得几何体示意图](figure:fig5)\n\n**B 综合运用**\n\n10. 如图1，某球形灯笼的轮廓由三部分组成，上、下两部分是两个相同的圆柱，中间是球面除去上下两个相同球冠剩下的部分。如图2，球冠是球面被平面截得的一部分，垂直于截面的直径被",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        327,
+        625,
+        470,
+        707
+      ],
+      "caption": "斜二测画法所得梯形 A'B'C'O'",
+      "src": "book/typeset/practice-b/figures/063-fig1.webp",
+      "kind": "source-detail",
+      "width": 248,
+      "height": 201
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        327,
+        795,
+        468,
+        928
+      ],
+      "caption": "正三棱柱及内部连线示意图",
+      "src": "book/typeset/practice-b/figures/063-fig2.webp",
+      "kind": "source-detail",
+      "width": 245,
+      "height": 326
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        763,
+        123,
+        904,
+        217
+      ],
+      "caption": "斗笠图片",
+      "src": "book/typeset/practice-b/figures/063-fig3.webp",
+      "kind": "source-detail",
+      "width": 245,
+      "height": 231
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        577,
+        608,
+        718,
+        730
+      ],
+      "caption": "第8题图：正四棱柱及对角线示意图",
+      "src": "book/typeset/practice-b/figures/063-fig4.webp",
+      "kind": "source-detail",
+      "width": 245,
+      "height": 300
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        756,
+        624,
+        822,
+        716
+      ],
+      "caption": "第9题图：平面截圆柱所得几何体示意图",
+      "src": "book/typeset/practice-b/figures/063-fig5.webp",
+      "kind": "source-detail",
+      "width": 115,
+      "height": 225
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/063.webp",
+    "sha256": "7d2340e14fd111e8750baad8dca85119d0f2e6dc609627169ad3f320eb18ac04"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 10352,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8938
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 14820
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

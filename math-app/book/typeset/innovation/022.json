@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 22,
+  "kind": "transcription",
+  "markdown": "# 第二章 函 数\nDI ER ZHANG\n\n## 第 1 讲 函数的概念及其表示\n\n**课标要求** 1. 了解构成要素，能求简单函数的定义域. 2. 会根据不同的需要选择恰当的方法（如图象法、列表法、解析法等）表示函数，理解函数图象的作用. 3. 了解简单的分段函数，并能简单应用.\n\n### 落实 $\\Rightarrow$ 必备知识\n\n#### [理 $\\Rightarrow$ 主干知识]\n\n1. 函数的有关概念\n\n(1) 函数的概念\n\n定义：\n\n- **前提条件**：给定两个集合 $A,B$ 是非空的实数集。\n- **对应关系**：如果对于集合 $A$ 中的任意一个数 $x$，按照某种确定的对应关系，在集合 $B$ 中都有唯一确定的数 $y$ 和它对应。\n- **结论**：称 $f:A\\to B$ 为从集合 $A$ 到集合 $B$ 的一个函数，记作 $y=f(x),\\ x\\in A$。\n\n相关概念：\n\n- **定义域**：$x$ 的取值范围 $A$。\n- **值域**：函数值的集合 $\\{f(x)\\mid x\\in A\\}$。\n\n(2) 函数的表示法：表示函数的常用方法有解析法、图象法和列表法.\n\n**提醒** 在函数的定义中，集合 $B$ 不一定是函数的值域，它包含函数的值域，即值域是集合 $B$ 的子集.\n\n2. 分段函数\n\n若函数在其定义域的不同子集上，因对应关系不同而分别用几个______的式子来表示，这种函数称为分段函数.\n\n**提醒** 分段函数是一个函数，而不是几个函数，分段函数的定义域是各段定义域的并集，值域是各段值域的并集.\n\n#### [练 $\\Rightarrow$ 基本技能]\n\n1. （必修第一册 $\\mathrm{P}_{66}$ 例 3 改编）下列函数中，与函数 $y=x+1$ 是同一个函数的是 ( )\nA. $y=(\\sqrt{x+1})^2$\nB. $y=\\sqrt[3]{x^3}+1$\nC. $y=\\frac{x^2}{x}+1$\nD. $y=\\sqrt{x^2}+1$\n\n2. 设 $f(x)=\\begin{cases} x+2, x>0, \\\\ \\pi, x=0, \\\\ 0, x<0, \\end{cases}$ 则 $f(f(-1))=($ )\nA. $\\pi+2$\nB. $0$\nC. $\\pi$\nD. $-1$\n\n3. （多选）下列所给曲线是函数图象的是 ( )\n\n![函数图象选项图](figure:fig2)\n\n4. 函数 $f(x)=\\frac{x+1}{\\sqrt{3x-2}}+(x-1)^0$ 的定义域为______.\n\n5. 若函数 $f(\\sqrt{x}+1)=x-1$，则 $f(x)=$______.",
+  "figures": [
+    {
+      "id": "fig2",
+      "bbox": [
+        543,
+        762,
+        937,
+        827
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/022-fig2.svg",
+      "kind": "source-trace",
+      "width": 685,
+      "height": 161,
+      "sourceDetail": "book/typeset/innovation/figures/022-fig2.webp",
+      "cropPixels": [
+        943,
+        1871,
+        1628,
+        2032
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "59c3fad6c55f7f77414b90778d3d156c66ec995d60ab5d8be07eb60f62421ea1",
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-0.png",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-0.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/022.webp",
+    "sha256": "f0db7e6d27c36c78437be7e7a1bcfb05cce8678a8a1e86210b42a3ac37b1528e"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 687,
+      "total_tokens": 2118,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "按放大原页将文字框图转为完整正文；题目条件未变。",
+        "evidence": "tmp/typeset/review-detail/remaining-round8/innovation-022-text.png"
+      }
+    ]
+  }
+}

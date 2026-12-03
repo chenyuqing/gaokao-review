@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 24,
+  "kind": "transcription",
+  "markdown": "B 综合运用\n\n7. 某地西红柿从 $2$ 月 $1$ 日起开始上市. 通过市场调查，得到西红柿种植成本 $Q$（单位：元/$10^{2}\\,\\mathrm{kg}$）与上市时间 $t$（单位：天）的数据如表：\n\n| 时间 $t$ | $50$ | $110$ | $250$ |\n| --- | --- | --- | --- |\n| 种植成本 $Q$ | $150$ | $108$ | $150$ |\n\n根据上表数据，函数① $Q=at+b,a\\ne 0$，② $Q=at^{2}+bt+c,a\\ne 0$，③ $Q=a\\cdot b^{t},a\\ne 0,b>0,b\\ne 1$，④ $Q=a\\log_{b}t,a\\ne 0,b>0,b\\ne 1$，能够描述西红柿种植成本 $Q$ 与上市时间 $t$ 的变化关系的是（  ）\nA. ①    B. ②\nC. ③    D. ④\n\n8.（多选）（2026·南昌调研）某化工厂每天中的污水污染指数 $f(x)$ 与时间 $x(\\mathrm{h})$ 的函数关系式为 $f(x)=\\lvert \\log_{25}(x+1)-a\\rvert+2a+1,x\\in[0,24]$，其中 $a$ 为污水治理调节参数，且 $a\\in(0,1)$. 规定以每天中 $f(x)$ 的最大值作为当天的污水污染指数，则使该厂每天的污水污染指数不超过 $3$ 的 $a$ 的取值可以为（  ）\nA. $\\dfrac{1}{2}$    B. $\\dfrac{2}{3}$    C. $\\dfrac{3}{4}$    D. $\\dfrac{4}{5}$\n\n9.（2025·武汉四调）为了响应节能减排号召，某地区政府决定大规模铺设光伏太阳能板，该地区未来第 $x$ 年年底光伏太阳能板的保有量 $y$（单位：万块）满足模型\n\n$$y=\\frac{N}{1+\\left(\\frac{N}{y_0}-1\\right)e^{-px}}$$\n\n其中，$N$ 为饱和度（单位：万块），$y_0$ 为初始值，$p$ 为年增长率. 若该地区 $2024$ 年年底的光伏太阳能板保有量约为 $20$ 万块，以此为初始值，以后每年的增长率均为 $10\\%$，饱和度为 $1\\,020$ 万块，那么 $2030$ 年年底该地区光伏太阳能板的保有量约为 ________ 万块.（参考数据：$e^{-0.6}\\approx 0.55$）\n\n10.（应用创新）（$15$ 分）我们知道，声音通过空气传播时会引起区域性的压强值改变，物理学中称为“声压”，用 $P$ 表示（单位：$\\mathrm{Pa}$），声压级 $\\mathrm{SPL}$（单位：$\\mathrm{dB}$）表示声压的相对大小，已知\n\n$$\\mathrm{SPL}=k\\lg\\frac{P}{2\\times 10^{-5}}$$\n\n（$k$ 是常数）. 当声压级 $\\mathrm{SPL}$ 提高 $60\\,\\mathrm{dB}$ 时，声压 $P$ 会变为原来的 $1\\,000$ 倍.\n\n(1) 求声压级 $\\mathrm{SPL}$ 关于声压 $P$ 的函数解析式；（$7$ 分）\n\n(2) 已知两个不同的声源产生的声压 $P_1,P_2$ 叠加后得到的总声压 $P=\\sqrt{P_1^{2}+P_2^{2}}$，一般当声压级 $\\mathrm{SPL}<45\\,\\mathrm{dB}$ 时人类是可以正常的学习和休息的. 现窗外同时有两个声压级为 $40\\,\\mathrm{dB}$ 的声源，在不考虑其他因素的情况下，请问这两个声源叠加后是否会干扰我们正常的学习？请说明理由.（参考数据：$\\lg 2\\approx 0.3$）（$8$ 分）",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/024.webp",
+    "sha256": "0c56c93e790ef2385ffa029a07de4e02e0f94b6d94640cc907c5d9220f6247c3"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7336,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6370
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11804
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

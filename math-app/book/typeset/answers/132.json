@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 132,
+  "kind": "transcription",
+  "markdown": "9.解析:由题可得 $\\sin C=\\frac{2\\sqrt{2}}{3}$，所以由正弦定理\n$$\\frac{c}{\\sin C}=\\frac{a}{\\sin A},$$\n得 $c=\\frac{a\\sin C}{\\sin A}=\\frac{\\sqrt{2}\\times\\frac{2\\sqrt{2}}{3}}{\\frac{1}{2}}=\\frac{8}{3}$\n\n**答案:$\\frac{8}{3}$**\n\n10.解析:如图所示，过点 $A$ 作 $AE\\perp CD$ 于点 $E$，则 $AE=BD$，设 $BD=x\\ \\mathrm{m}$，\n\n![第10题测量示意图](figure:fig1)\n\n则在 $\\operatorname{Rt}\\triangle AEC$ 中，\n$$\\tan\\angle CAE=\\frac{CE}{AE}=\\frac{20}{x}-\\frac{12}{x}=\\frac{8}{x};$$\n在 $\\operatorname{Rt}\\triangle AED$ 中，$\\tan\\angle DAE=\\frac{DE}{AE}=\\frac{12}{x}$.\n因为 $\\tan\\angle DAE=\\tan(45^{\\circ}-\\angle CAE)$，\n所以 $\\frac{12}{x}=\\frac{1-\\tan\\angle CAE}{1+\\tan\\angle CAE}=\\frac{1-\\frac{8}{x}}{1+\\frac{8}{x}}$，\n整理得 $x^2-20x-96=0$，解得 $x=24$ 或 $x=-4$（舍去），故 $BD=24\\ \\mathrm{m}$.\n\n**答案:$24$**\n\n11.解析:连接 $AC$，如图，则\n\n![第11题四边形几何图](figure:fig2)\n\n$AC^2=5-4\\cos B=25-24\\cos D$，所以 $-\\cos B+6\\cos D=5$ ①.\n平面四边形 $ABCD$ 的面积\n$$S=S_{\\triangle ABC}+S_{\\triangle ACD}=\\frac{1}{2}\\times1\\times2\\times\\sin B+\\frac{1}{2}\\times3\\times4\\times\\sin D=\\sin B+6\\sin D\\quad ②,$$\n①$^{2}+$②$^{2}$，得\n$$S^2+25=\\cos^2B-12\\cos B\\cdot\\cos D+36\\cos^2D+\\sin^2B+12\\sin B\\cdot\\sin D+36\\sin^2D=37-12\\cos(B+D),$$\n所以 $S^2=12-12\\cos(B+D)$，则当 $B+D=\\pi$ 时，有 $S_{\\max}^2=24$，所以 $S_{\\max}=2\\sqrt{6}$.\n\n**答案:$2\\sqrt{6}$**\n\n12.解:(1)证明:由 $a^2-c^2=b(2a\\cos 2A-b)$，\n得 $a^2+b^2-c^2=2ab\\cos 2A$.\n由余弦定理得，$a^2+b^2-c^2=2ab\\cos C$，\n所以 $\\cos 2A=\\cos C$.\n由于 $A,C\\in(0,\\pi)$，$2A\\in(0,2\\pi)$，\n所以 $C=2A$ 或 $2A+C=2\\pi$.\n因为 $C<A+C<\\pi$，$0<A<\\pi$，\n所以 $2A+C<2\\pi$，所以 $C=2A$.\n\n(2)由正弦定理 $\\frac{c}{\\sin C}=\\frac{a}{\\sin A}$，\n得 $\\frac{c}{\\sin 2A}=\\frac{a}{\\sin A}$，所以 $\\frac{c}{2\\sin A\\cos A}=\\frac{a}{\\sin A}$.\n又 $\\sin A>0$，$a=4$，所以 $\\cos A=\\frac{c}{8}$.\n由余弦定理可得 $\\cos A=\\frac{b^2+c^2-a^2}{2bc}$，\n又 $a=4$，$b=5$，所以 $\\frac{c}{8}=\\frac{c^2+9}{10c}$，解得 $c=6$（负值已舍去），所以 $\\cos A=\\frac{3}{4}$，故 $\\sin A=\\frac{\\sqrt{7}}{4}$，\n$S_{\\triangle ABC}=\\frac{1}{2}bc\\sin A=\\frac{15\\sqrt{7}}{4}$.\n\n13.解:(1)在 $\\triangle ABC$ 中，由正弦定理得\n$$\\sin B\\cdot(\\cos A+\\sqrt{3}\\sin A)=\\sin A+\\sin C,$$\n因为 $A+B+C=\\pi$，所以 $\\sin C=\\sin(A+B)$，\n所以 $$\\sin B\\cos A+\\sqrt{3}\\sin B\\sin A=\\sin A+\\sin(A+B),$$\n所以 $\\sqrt{3}\\sin B\\sin A=\\sin A+\\sin A\\cos B$.\n因为 $\\sin A\\ne0$，所以 $\\sqrt{3}\\sin B=1+\\cos B$，\n所以 $\\sin\\left(B-\\frac{\\pi}{6}\\right)=\\frac{1}{2}$.\n因为 $0<B<\\pi$，所以 $-\\frac{\\pi}{6}<B-\\frac{\\pi}{6}<\\frac{5\\pi}{6}$，\n所以 $B-\\frac{\\pi}{6}=\\frac{\\pi}{6}$，所以 $B=\\frac{\\pi}{3}$.\n\n(2)①因为 $BE$ 是 $AC$ 边上的中线，\n所以 $\\overrightarrow{BE}=\\frac{1}{2}(\\overrightarrow{BA}+\\overrightarrow{BC})$，\n所以 $$BE=\\left|\\overrightarrow{BE}\\right|=\\frac{1}{2}\\sqrt{\\left(\\overrightarrow{BA}+\\overrightarrow{BC}\\right)^2}$$\n$$=\\frac{1}{2}\\sqrt{5^2+2\\times5\\times2\\times\\cos\\frac{\\pi}{3}+2^2}=\\frac{\\sqrt{39}}{2}.$$\n②在 $\\triangle BCF$ 中，由余弦定理得 $CF^2=BC^2+BF^2-2BC\\cdot BF\\cdot\\cos\\frac{\\pi}{3}=\\frac{21}{4}$，则 $CF=\\frac{\\sqrt{21}}{2}$.\n\n方法一:由题意知 $M$ 是 $\\triangle ABC$ 的重心，\n则 $CM=\\frac{2}{3}CF=\\frac{\\sqrt{21}}{3}$，$BM=\\frac{2}{3}BE=\\frac{\\sqrt{39}}{3}$，\n在 $\\triangle BMC$ 中，由余弦定理的推论得\n$$\\cos\\angle BMC=\\frac{BM^2+CM^2-BC^2}{2BM\\cdot CM}=\\frac{4\\sqrt{91}}{91},$$\n所以 $\\cos\\angle EMF=\\cos\\angle BMC=\\frac{4\\sqrt{91}}{91}$.\n\n方法二:又 $\\overrightarrow{CF}=\\frac{1}{2}\\overrightarrow{BA}-\\overrightarrow{BC}$，所以\n$$\\overrightarrow{BE}\\cdot\\overrightarrow{CF}$$\n$$=\\left(\\frac{1}{2}\\overrightarrow{BA}+\\frac{1}{2}\\overrightarrow{BC}\\right)\\cdot\\left(\\frac{1}{2}\\overrightarrow{BA}-\\overrightarrow{BC}\\right)$$\n$$=\\frac{1}{4}\\left|\\overrightarrow{BA}\\right|^2-\\frac{1}{4}\\overrightarrow{BA}\\cdot\\overrightarrow{BC}-\\frac{1}{2}\\left|\\overrightarrow{BC}\\right|^2=3.$$\n所以 $\\cos\\angle EMF=\\cos\\langle\\overrightarrow{BE},\\overrightarrow{CF}\\rangle=\\frac{\\overrightarrow{BE}\\cdot\\overrightarrow{CF}}{\\left|\\overrightarrow{BE}\\right|\\left|\\overrightarrow{CF}\\right|}=\\frac{4\\sqrt{91}}{91}$.\n\n14.解:(1)在 $\\triangle ACD$ 中，$\\angle ADC=\\frac{\\pi}{3}$，$AD=1$，$CD=2$，所以由余弦定理得\n$$AC^2=AD^2+CD^2-2AD\\cdot CD\\cdot\\cos\\angle ADC=1+4-2\\times1\\times2\\times\\cos\\frac{\\pi}{3}=3,$$\n所以 $AC=\\sqrt{3}$，\n所以 $CD^2=AD^2+AC^2$，所以 $\\angle DAC=\\frac{\\pi}{2}$.\n又因为 $\\triangle ABC$ 为等边三角形，\n所以 $AB=AC=\\sqrt{3}$，且 $\\angle BAD=\\angle BAC+\\angle DAC=\\frac{5\\pi}{6}$，\n所以 $S_{\\triangle ABD}=\\frac{1}{2}AB\\cdot AD\\cdot\\sin\\angle BAD=\\frac{1}{2}\\times\\sqrt{3}\\times1\\times\\sin\\frac{5\\pi}{6}=\\frac{\\sqrt{3}}{4}$.\n\n(2)证明:在 $\\triangle ACD$ 中，由正弦定理可得\n$$\\frac{AC}{\\sin\\angle ADC}=\\frac{CD}{\\sin\\angle DAC}=\\frac{AD}{\\sin\\angle DCA},$$\n即 $\\frac{AC}{\\sin\\alpha}=\\frac{2}{\\sin\\beta}=\\frac{1}{\\sin(\\alpha+\\beta)}$，\n即 $2\\sin(\\alpha+\\beta)=\\sin\\beta$ 且 $AC\\sin\\beta=2\\sin\\alpha$.\n因为 $2\\sin(\\alpha+\\beta)=2\\sin\\alpha\\cos\\beta+2\\cos\\alpha\\sin\\beta=\\sin\\beta$，\n故 $(1-2\\cos\\alpha)\\sin\\beta=2\\sin\\alpha\\cos\\beta$，\n故 $(1-2\\cos\\alpha)\\sin\\beta=AC\\sin\\beta\\cos\\beta$.\n因为 $0<\\beta<\\pi$，所以 $\\sin\\beta>0$，所以 $AC\\cos\\beta=1-2\\cos\\alpha$，得证.\n\n(3)由(2)知 $AC\\cos\\beta=1-2\\cos\\alpha$，$\\sin\\beta=\\frac{2\\sin\\alpha}{AC}$，\n所以\n$$S_{\\triangle ABD}=\\frac{1}{2}AB\\cdot AD\\cdot\\sin\\angle BAD$$\n$$=\\frac{1}{2}AB\\cdot\\sin\\left(\\beta+\\frac{\\pi}{3}\\right)$$\n$$=\\frac{1}{2}AC\\cdot\\left(\\frac{1}{2}\\sin\\beta+\\frac{\\sqrt{3}}{2}\\cos\\beta\\right)$$\n$$=\\frac{1}{2}AC\\cdot\\left(\\frac{1}{2}\\cdot\\frac{2\\sin\\alpha}{AC}+\\frac{\\sqrt{3}}{2}\\cos\\beta\\right)$$\n$$=\\frac{1}{2}\\sin\\alpha+\\frac{\\sqrt{3}}{4}(1-2\\cos\\alpha)$$\n$$=\\sin\\left(\\alpha-\\frac{\\pi}{3}\\right)+\\frac{\\sqrt{3}}{4}.$$\n又因为 $\\alpha\\in\\left(\\frac{\\pi}{2},\\pi\\right)$，所以 $\\alpha-\\frac{\\pi}{3}\\in\\left(\\frac{\\pi}{6},\\frac{2\\pi}{3}\\right)$，\n所以 $\\sin\\left(\\alpha-\\frac{\\pi}{3}\\right)+\\frac{\\sqrt{3}}{4}\\in\\left(\\frac{2+\\sqrt{3}}{4},\\frac{4+\\sqrt{3}}{4}\\right]$，\n即 $\\triangle ABD$ 的面积的取值范围为 $\\left(\\frac{2+\\sqrt{3}}{4},\\frac{4+\\sqrt{3}}{4}\\right]$.\n\n**第五章 平面向量、复数**\n\n**第1讲 平面向量的概念及线性运算**\n\n1.解析:选B.\n$$\\overrightarrow{BA}+\\overrightarrow{CD}+\\overrightarrow{FE}=\\overrightarrow{BA}+\\overrightarrow{AF}+\\overrightarrow{FE}=\\overrightarrow{BE}.$$\n\n2.解析:选D.由 $\\overrightarrow{OP}=\\overrightarrow{OA}+\\frac{\\overrightarrow{AB}}{\\left|\\overrightarrow{AB}\\right|}$，得\n$$\\overrightarrow{OP}-\\overrightarrow{OA}=\\overrightarrow{AP}=\\frac{\\overrightarrow{AB}}{\\left|\\overrightarrow{AB}\\right|},$$\n所以点 $P$ 在射线 $AB$ 上.\n\n3.解析:选A.如图，在平行四边形 $ABCD$ 中，$\\overrightarrow{EC}=2\\overrightarrow{BE}$，$\\overrightarrow{DF}=2\\overrightarrow{FC}$，$\\overrightarrow{AB}=\\boldsymbol{a}$，$\\overrightarrow{AD}=\\boldsymbol{b}$，所以\n\n![第3题平行四边形示意图](figure:fig3)\n\n$$\\overrightarrow{EF}=\\overrightarrow{CF}-\\overrightarrow{CE}=\\frac{1}{3}\\overrightarrow{CD}-\\frac{2}{3}\\overrightarrow{CB}=-\\frac{1}{3}\\boldsymbol{a}+\\frac{2}{3}\\boldsymbol{b}.$$\n\n4.解析:选B.对于A，当 $\\left|\\boldsymbol{a}+\\boldsymbol{b}\\right|=\\left|\\boldsymbol{a}\\right|-\\left|\\boldsymbol{b}\\right|$ 时，由向量加法的意义知 $\\boldsymbol{a},\\boldsymbol{b}$ 方向相反，且 $\\left|\\boldsymbol{a}\\right|\\ge\\left|\\boldsymbol{b}\\right|$，则存在实数 $\\lambda\\le-1$，使得 $\\boldsymbol{a}=\\lambda\\boldsymbol{b}$，故A错误；对于B，当 $\\left|\\boldsymbol{a}-\\boldsymbol{b}\\right|=\\left|\\boldsymbol{a}\\right|+\\left|\\boldsymbol{b}\\right|$ 时，由向量减法的意义知 $\\boldsymbol{a},\\boldsymbol{b}$ 方向相反，故B正确；对于C，当 $\\left|\\boldsymbol{a}+\\boldsymbol{b}\\right|=\\left|\\boldsymbol{a}\\right|+\\left|\\boldsymbol{b}\\right|$ 时，由向量加法的意义知 $\\boldsymbol{a},\\boldsymbol{b}$ 方向相同，故C错误；对于D，当 $\\boldsymbol{a}\\parallel\\boldsymbol{b}$ 时，$\\boldsymbol{a}$ 与 $\\boldsymbol{b}$ 同向或反向，当 $\\boldsymbol{a}$ 与 $\\boldsymbol{b}$ 同向时，$\\left|\\boldsymbol{a}+\\boldsymbol{b}\\right|>\\left|\\boldsymbol{a}-\\boldsymbol{b}\\right|$，当 $\\boldsymbol{a}$ 与 $\\boldsymbol{b}$ 反向时，$\\left|\\boldsymbol{a}-\\boldsymbol{b}\\right|>\\left|\\boldsymbol{a}+\\boldsymbol{b}\\right|$，故D错误.\n\n5.解析:选B.由平面向量的三角形法则及向量共线的性质可得\n$$\\overrightarrow{CE}=\\overrightarrow{AE}-\\overrightarrow{AC}=\\frac{1}{3}\\overrightarrow{AD}-\\overrightarrow{AC}$$\n$$=\\frac{1}{3}\\left(\\overrightarrow{AB}+\\frac{1}{3}\\overrightarrow{BC}\\right)-\\overrightarrow{AC}$$\n$$=\\frac{1}{3}\\left[\\overrightarrow{AB}+\\frac{1}{3}(\\overrightarrow{AC}-\\overrightarrow{AB})\\right]-\\overrightarrow{AC}$$\n$$=\\frac{2}{9}\\overrightarrow{AB}-\\frac{8}{9}\\overrightarrow{AC}.$$\n\n6.解析:选BD.因为 $4\\overrightarrow{AB}-3\\overrightarrow{AD}=\\overrightarrow{AC}$，所以 $3\\overrightarrow{AB}-3\\overrightarrow{AD}=\\overrightarrow{AC}-\\overrightarrow{AB}$，所以 $3\\overrightarrow{DB}=\\overrightarrow{BC}$，因为 $\\overrightarrow{DB},\\overrightarrow{BC}$ 有公共点 $B$，所以 $C,B,D$ 三点共线，且 $\\left|\\overrightarrow{BC}\\right|=3\\left|\\overrightarrow{DB}\\right|$，所以B，D正确，A错误；由 $4\\overrightarrow{AB}-3\\overrightarrow{AD}=\\overrightarrow{AC}$，得 $\\overrightarrow{AC}=3\\overrightarrow{AB}-3\\overrightarrow{AD}+\\overrightarrow{AB}=3\\overrightarrow{DB}+\\overrightarrow{AB}$，所以 $\\left|\\overrightarrow{AC}\\right|\\ne\\left|\\overrightarrow{DB}\\right|$，所以C错误.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        261,
+        135,
+        347,
+        191
+      ],
+      "caption": "第10题测量示意图",
+      "src": "book/typeset/answers/figures/132-fig1.webp",
+      "kind": "source-detail",
+      "width": 150,
+      "height": 137
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        247,
+        359,
+        340,
+        447
+      ],
+      "caption": "第11题四边形 ABCD 几何图",
+      "src": "book/typeset/answers/figures/132-fig2.webp",
+      "kind": "source-detail",
+      "width": 162,
+      "height": 216
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        842,
+        495,
+        951,
+        541
+      ],
+      "caption": "第3题平行四边形 ABCD 示意图",
+      "src": "book/typeset/answers/figures/132-fig3.webp",
+      "kind": "source-detail",
+      "width": 189,
+      "height": 113
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/132.webp",
+    "sha256": "d00f948b1b7fc677cee94115bc68837b155b1fc763f8688eed64bec8bc1ed402"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 18407,
+      "completion_tokens_details": {
+        "reasoning_tokens": 14394
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4352
+      },
+      "total_tokens": 22875
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

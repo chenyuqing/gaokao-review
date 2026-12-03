@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 80,
+  "kind": "transcription",
+  "markdown": "# 第四章\n\nDI SI ZHANG\n\n# 三角函数与解三角形\n\n## 第1讲 任意角和弧度制、三角函数的概念\n\n**课标要求** 1. 了解任意角、弧度制的概念. 2. 能进行弧度与角度的互化. 3. 借助单位圆理解三角函数（正弦函数、余弦函数、正切函数）的定义.\n\n## 落实 → 必备知识\n\n### [理◇主干知识]\n\n1. 角的概念的推广\n\n(1) 定义：角可以看成一条射线绕着它的端点旋转所成的图形.\n\n(2) 分类：按旋转方向不同分为 [1] ______、[2] ______ 和 [3] ______.\n\n(3) 终边相同的角：所有与角 $\\alpha$ 终边相同的角，连同角 $\\alpha$ 在内，可构成一个集合 $S=\\{\\beta\\mid\\beta=\\alpha+k\\cdot 360^\\circ,k\\in\\mathbb{Z}\\}$，即任一与角 $\\alpha$ 终边相同的角，都可以表示成角 $\\alpha$ 与整数个周角的和.\n\n**提醒** 终边相同的角不一定相等，但相等的角终边一定相同.\n\n2. 弧度制的定义和公式\n\n(1) 定义：长度等于 [4] ______ 的圆弧所对的圆心角叫做 $1$ 弧度的角，弧度单位用符号 $\\mathrm{rad}$ 表示，读作弧度.\n\n(2) 公式\n\n① 角 $\\alpha$ 的弧度数公式：$\\lvert\\alpha\\rvert=\\frac{l}{r}$（$l$ 表示弧长）.\n\n② 角度与弧度的换算：$1^\\circ=\\frac{\\pi}{180}\\ \\mathrm{rad}$；$1\\ \\mathrm{rad}=\\left(\\frac{180}{\\pi}\\right)^\\circ$.\n\n③ 弧长公式：$l=[5]$ ______.\n\n④ 扇形面积公式：$S=\\frac{1}{2}lr=[6]$ ______.\n\n3. 任意角的三角函数\n\n(1) 定义：设 $\\alpha$ 是一个任意角，$\\alpha\\in\\mathbb{R}$，它的终边 $OP$ 与单位圆相交于点 $P(x,y)$，那么 $\\sin\\alpha=[7]$ ______，$\\cos\\alpha=[8]$ ______，$\\tan\\alpha=[9]$ ______.\n\n(2) 三角函数值在各象限内的符号：一全正、二正弦、三正切、四余弦，如图：\n\n![三角函数值在各象限内的符号示意图](figure:fig1)\n\n(3) 定义的推广：设 $P(x,y)$ 是角 $\\alpha$ 的终边上异于顶点的任意一点，其到原点 $O$ 的距离为 $r$，则 $\\sin\\alpha=\\frac{y}{r}$，$\\cos\\alpha=\\frac{x}{r}$，$\\tan\\alpha=\\frac{y}{x}$（$x\\ne 0$）.\n\n### [练◇基本技能]\n\n1. （必修第一册 $P_{175}$ 练习 $T_1$ 改编）$-660^\\circ=$（ ）\n\nA. $-\\frac{13}{3}\\pi\\ \\mathrm{rad}$  \nB. $-\\frac{25}{6}\\pi\\ \\mathrm{rad}$  \nC. $-\\frac{11}{3}\\pi\\ \\mathrm{rad}$  \nD. $-\\frac{23}{6}\\pi\\ \\mathrm{rad}$\n\n2. 已知 $\\sin\\alpha<0$，$\\cos\\alpha<0$，则 $\\frac{\\alpha}{2}$ 的终边一定在（ ）\n\nA. 第一、二象限  \nB. 第二、三象限  \nC. 第一、三象限  \nD. 第二、四象限\n\n3. （多选）下列结论正确的是（ ）\n\nA. $-210^\\circ$ 角是第二象限角  \nB. 第三象限角的集合为 $\\{\\alpha\\mid 180^\\circ+k\\cdot 360^\\circ\\leqslant\\alpha\\leqslant 270^\\circ+k\\cdot 360^\\circ,k\\in\\mathbb{Z}\\}$  \nC. 终边在 $y$ 轴上的角的集合为 $\\{\\alpha\\mid\\alpha=90^\\circ+k\\cdot 180^\\circ,k\\in\\mathbb{Z}\\}$  \nD. 若角 $\\alpha$ 为锐角，则角 $2\\alpha$ 为钝角\n\n4. （必修第一册 $P_{180}$ $T_3$ 改编）已知角 $\\alpha$ 的终边经过点 $P(2,-3)$，则 $\\sin\\alpha=$ ______，$\\tan\\alpha=$ ______.\n\n5. 已知扇形的圆心角为 $30^\\circ$，其弧长为 $2\\pi$，则扇形的面积为 ______.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        556,
+        394,
+        941,
+        461
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/080-fig1.svg",
+      "kind": "source-trace",
+      "width": 670,
+      "height": 164,
+      "sourceDetail": "book/typeset/innovation/figures/080-fig1.webp",
+      "cropPixels": [
+        965,
+        968,
+        1635,
+        1132
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "7878d0ed4130896ca934f547ce89a6feab28329255cc647ab596579b3213d19d",
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-0.png",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": true,
+      "traceGrayVersion": 2,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-gray-final.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/080.webp",
+    "sha256": "c210546bb3da5d41a23bb53cac88817ed234a3dc8996f424349fc0187d3a8da3"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 10588,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9373
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 11939
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 106,
+  "kind": "transcription",
+  "markdown": "2.（15分）一个袋子中有10个大小、质地相同的球，其中黄球6个、红球4个，每次从袋中随机摸出1个球，摸出的球不再放回。\n\n（1）求第2次摸到红球的概率；（4分）\n\n（2）对于事件 $A,B,C$，当 $P(AB)>0$ 时，证明：$P(ABC)=P(A)P(B\\mid A)P(C\\mid AB)$；（5分）\n\n（3）利用（2）中的结论，求第1，2，3次都摸到红球的概率。（6分）",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/106.webp",
+    "sha256": "926304120b471478dd09df4d2c157c20c4043d766c3f3d57905021bba9053d05"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 397,
+      "completion_tokens_details": {
+        "reasoning_tokens": 237
+      },
+      "prompt_tokens": 1951,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 768
+      },
+      "total_tokens": 2348
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

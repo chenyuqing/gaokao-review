@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 36,
+  "kind": "transcription",
+  "markdown": "6.（2022·新高考Ⅰ卷）已知正四棱锥的侧棱长为 $l$，其各顶点都在同一球面上。若该球的体积为 $36\\pi$，且 $3\\leqslant l\\leqslant 3\\sqrt{3}$，则该正四棱锥体积的取值范围是（    ）\nA. $\\left[18,\\frac{81}{4}\\right]$　B. $\\left[\\frac{27}{4},\\frac{81}{4}\\right]$\nC. $\\left[\\frac{27}{4},\\frac{64}{3}\\right]$　D. $[18,27]$\n\n7.（2024·新课标Ⅱ卷）已知正三棱台 $ABC-A_1B_1C_1$ 的体积为 $\\frac{52}{3}$，$AB=6$，$A_1B_1=2$，则 $A_1A$ 与平面 $ABC$ 所成角的正切值为（    ）\nA. $\\frac12$　B. $1$\nC. $2$　D. $3$\n\n8.（2023·全国乙卷）已知 $\\triangle ABC$ 为等腰直角三角形，$AB$ 为斜边，$\\triangle ABD$ 为等边三角形，若二面角 $C-AB-D$ 为 $150^\\circ$，则直线 $CD$ 与平面 $ABC$ 所成角的正切值为（    ）\nA. $\\frac15$　B. $\\frac{\\sqrt2}{5}$\nC. $\\frac{\\sqrt3}{5}$　D. $\\frac25$\n\n9.（多选）（2022·新高考Ⅰ卷）已知正方体 $ABCD-A_1B_1C_1D_1$，则（    ）\nA. 直线 $BC_1$ 与 $DA_1$ 所成的角为 $90^\\circ$\nB. 直线 $BC_1$ 与 $CA_1$ 所成的角为 $90^\\circ$\nC. 直线 $BC_1$ 与平面 $BB_1D_1D$ 所成的角为 $45^\\circ$\nD. 直线 $BC_1$ 与平面 $ABCD$ 所成的角为 $45^\\circ$\n\n10.（多选）（2021·新高考Ⅱ卷）如图，下列各正方体中，$O$ 为下底面的中心，$M,N$ 为顶点，$P$ 为所在棱的中点，则满足 $MN\\perp OP$ 的是（    ）\n![第10题四个正方体示意图](figure:fig1)\n\n11.（多选）（2023·新课标Ⅰ卷）下列物体中，能够被整体放入棱长为1（单位：m）的正方体容器（容器壁厚度忽略不计）内的有（    ）\nA. 直径为 $0.99$ m 的球体\nB. 所有棱长均为 $1.4$ m 的四面体\nC. 底面直径为 $0.01$ m，高为 $1.8$ m 的圆柱体\nD. 底面直径为 $1.2$ m，高为 $0.01$ m 的圆柱体\n\n12.（多选）（2022·新高考Ⅱ卷）如图，四边形 $ABCD$ 为正方形，$ED\\perp$ 平面 $ABCD$，$FB\\parallel ED$，$AB=ED=2FB$。记三棱锥 $E-ACD$，$F-ABC$，$F-ACE$ 的体积分别为 $V_1,V_2,V_3$，则（    ）\n![第12题多面体示意图](figure:fig2)\nA. $V_3=2V_2$　B. $V_3=V_1$\nC. $V_3=V_1+V_2$　D. $2V_3=3V_1$\n\n13.（2023·新课标Ⅱ卷）底面边长为4的正四棱锥被平行于其底面的平面所截，截去一个底面边长为2，高为3的正四棱锥，所得棱台的体积为______。\n\n14.（2024·全国甲卷）已知圆台甲、乙的上底面半径均为 $r_1$，下底面半径均为 $r_2$，圆台的母线长分别为 $2(r_2-r_1)$，$3(r_2-r_1)$，则圆台甲与乙的体积之比为______。\n\n15.（2023·全国乙卷）已知点 $S,A,B,C$ 均在半径为2的球面上，$\\triangle ABC$ 是边长为3的等边三角形，$SA\\perp$ 平面 $ABC$，则 $SA=$______。\n\n16.（2023·全国甲卷）在正方体 $ABCD-A_1B_1C_1D_1$ 中，$AB=4$，$O$ 为 $AC_1$ 的中点，若该正方体的棱与球 $O$ 的球面有公共点，则球 $O$ 的半径的取值范围是______。\n\n17.（2023·全国甲卷）在正方体 $ABCD-A_1B_1C_1D_1$ 中，$E,F$ 分别为 $AB,C_1D_1$ 的中点，以 $EF$ 为直径的球的球面与该正方体的棱共有______个公共点。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        98,
+        871,
+        489,
+        955
+      ],
+      "caption": "第10题四个正方体示意图",
+      "src": "book/typeset/extension/figures/036-fig1.svg",
+      "kind": "source-trace",
+      "width": 680,
+      "height": 205,
+      "sourceDetail": "book/typeset/extension/figures/036-fig1.webp",
+      "cropPixels": [
+        170,
+        2140,
+        850,
+        2345
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-3.jpg",
+      "traceSourceSha256": "831fcbb7e3c388f6f72c1bc4d2d10590cb1b49febc82d539214fc15035398756",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-3.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        645,
+        326,
+        828,
+        448
+      ],
+      "caption": "第12题多面体示意图",
+      "src": "book/typeset/extension/figures/036-fig2.svg",
+      "kind": "source-trace",
+      "width": 318,
+      "height": 300,
+      "sourceDetail": "book/typeset/extension/figures/036-fig2.webp",
+      "cropPixels": [
+        1120,
+        800,
+        1438,
+        1100
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-4.jpg",
+      "traceSourceSha256": "183f0dd298e12445088d90f13601b40aeb755f5886cf9a8e8e5c1440b38d7f38",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-4.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/036.webp",
+    "sha256": "25fe6ca0ca89769100a7a26401b87634e23cfc248acb237fa4ccbe2e404b44e8"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 9945,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8633
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 11296
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "逐幅按源页重新定位配图，核对标签、完整边界、连线和实虚线；裁剪证据在各图sourceReviewEvidence。照片保留源图，线稿按源笔画矢量化，输出另行核对。"
+      }
+    ]
+  }
+}

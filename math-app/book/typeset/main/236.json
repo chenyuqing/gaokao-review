@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 236,
+  "kind": "transcription",
+  "markdown": "## 考点三 组合问题\n\n**例 3** 在 10 件产品中，有 3 件次品，从中任取 5 件，求：\n(1) 恰有 2 件次品的取法有多少种？\n(2) 至多有 2 件次品的取法有多少种？\n(3) 至少有 1 件次品的取法有多少种？\n(4) 至少有 2 件次品、2 件正品的取法有多少种？\n\n【感悟进阶】 两类组合问题的解题方法\n\n![两类组合问题的解题方法](figure:fig1)\n\n**训练** 1. (2026 · 济南模拟)将两个 1，两个 3，一个 5 排成一行，则不同的排法种数为______。(用数字作答)\n\n2. 马路上有编号为 $1,2,3,\\cdots,9$ 的 9 盏路灯，现要关掉其中的 3 盏，但不能同时关掉相邻的 2 盏或 3 盏，也不能关两端的路灯，则满足要求的关灯方法有______种。\n\n**温馨提示** 巩固提升 $\\Rightarrow$ 请做：第十章 第1讲\n\n# 第 2 讲 排列与组合的应用\n\n### 类型一 在与不在问题\n\n**例 1** (1)已知某六名同学在竞赛中获得前六名(无并列情况)，其中甲或乙是第一名，丙不是前三名，则这六名同学获得的名次情况可能有 ( )\nA. 72 种\nB. 96 种\nC. 144 种\nD. 288 种\n\n(2)(2025 · 重庆开学考)甲、乙、丙、丁、戊共 5 名同学进行数学建模比赛，决出了第 1 名到第 5 名的名次(无并列情况)。甲、乙、丙去询问成绩，老师对甲说：“你不是最差的。”对乙说：“很遗憾，你和甲都不是第 1 名。”对丙说：“你不是第 2 名。”从这三个回答分析，5 名同学可能的名次排列情况种数为 ( )\nA. 44\nB. 46\nC. 48\nD. 54\n\n【感悟进阶】\n\n![特殊元素、特殊位置分析示意图](figure:fig2)\n\n**训练** 1. (2026 · 随州期末)在某次太空旅行中，航天员们负责的科学实验要经过 5 道程序，其中程序 $A,B$ 既不能放在最前，也不能放在最后，则该实验不同程序的顺序安排共有 ( )\nA. 18 种\nB. 36 种\nC. 72 种\nD. 108 种",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        527,
+        188,
+        913,
+        303
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/236-fig1.svg",
+      "kind": "source-trace",
+      "width": 691,
+      "height": 292,
+      "sourceDetail": "book/typeset/main/figures/236-fig1.webp",
+      "cropPixels": [
+        910,
+        457,
+        1601,
+        749
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "3b67bb669f2128fdc94c02f837bf6400c7abf2470dca468203e93b760a5c41e1"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        528,
+        712,
+        913,
+        811
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/236-fig2.svg",
+      "kind": "source-trace",
+      "width": 698,
+      "height": 265,
+      "sourceDetail": "book/typeset/main/figures/236-fig2.webp",
+      "cropPixels": [
+        903,
+        1736,
+        1601,
+        2001
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "7705db2b26fe3767ebd4b6c397cd409d40435691921367642794671ae1c52a76"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/236.webp",
+    "sha256": "08662275a029a3dde3d9c342bbdaf513b0bd59d0d28be4f176eb5656a61d8b9b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 3259,
+      "total_tokens": 4690,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2487
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

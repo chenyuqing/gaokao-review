@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 5,
+  "kind": "transcription",
+  "markdown": "所以 \\(a-c>b-d>0,b-a<0,c-d<0\\)，又 \\(e<0\\)，所以\n$$\\frac{e}{a-c}-\\frac{e}{b-d}=\\frac{e(b-d)-e(a-c)}{(a-c)(b-d)}=\\frac{e(b-d-a+c)}{(a-c)(b-d)}=\\frac{e(b-a+c-d)}{(a-c)(b-d)}>0,$$\n所以 \\(\\frac{e}{a-c}>\\frac{e}{b-d}\\).\n\n【例3】【解析】（1）由题知 \\(-1<a<5\\)，因为 \\(-3<b<1\\)，所以 \\(-1<-b<3\\)，对于 A，若 \\(\\begin{cases}-1<a<5,\\\\-3<b<0,\\end{cases}\\)，则 \\(-15<ab<3\\)，若 \\(\\begin{cases}-1<a<5,\\\\b=0,\\end{cases}\\)，则 \\(ab=0\\)，若 \\(\\begin{cases}-1<a<5,\\\\0<b<1,\\end{cases}\\) 则 \\(-1<ab<5\\)，综上可得 \\(-15<ab<5\\)，故 A 正确；\n对于 B，\\(-4=-3-1<a+b<1+5=6\\)，故 B 正确；\n对于 C，\\(-2=-1-1<a-b<3+5=8\\)，故 C 正确；\n对于 D，当 \\(a=4,b=\\frac12\\) 时，\\(\\frac ab=8\\)，故 D 错误。\n（2）设改造前的窗户面积为 \\(x\\) 平方米，窗户增加的面积为 \\(y\\) 平方米，\\(x>0,y>0\\)，依题意 \\(\\frac{x}{180}\\leqslant \\frac{x+y}{180+2y}\\)，即 \\(180x+2xy\\leqslant 180x+180y\\)，解得 \\(x\\leqslant 90\\)，所以改造前的窗户面积最大为 90 平方米。\n【答案】（1）ABC （2）90\n\n[训练]\n1. 解析：选 D. 因为 \\(a\\in\\left(-\\frac{\\pi}{6},\\frac{\\pi}{2}\\right)\\)，\\(\\beta\\in[0,\\pi)\\)，所以 \\(-\\frac{\\pi}{3}<2a<\\pi\\)，\\(-\\frac{\\pi}{3}\\leqslant -\\frac{\\beta}{3}\\leqslant 0\\)，则 \\(-\\frac{2\\pi}{3}<2a-\\frac{\\beta}{3}<\\pi\\).\n2. 解析：由 \\(0\\leqslant a-b\\leqslant 1,2\\leqslant a+b\\leqslant 4\\)，两式相加得 \\(2\\leqslant 2a\\leqslant 5\\)，故 \\(1\\leqslant a\\leqslant \\frac52\\). 因为 \\(4a-2b=3(a-b)+(a+b),0\\leqslant 3(a-b)\\leqslant 3,2\\leqslant a+b\\leqslant 4\\)，所以 \\(4a-2b=3(a-b)+(a+b)\\in[2,7]\\).\n答案：\\(\\left[1,\\frac52\\right]\\) \\([2,7]\\)\n\n第4讲 基本不等式\n必备知识 自主排查\n【知识梳理】\n① \\(a>0,b>0\\) ② \\(a=b\\) ③ \\(\\frac{a+b}{2}\\) ④ \\(\\sqrt{ab}\\) ⑤ \\(2\\sqrt p\\) ⑥ \\(\\frac{q^2}{4}\\)\n【自我诊断】\n1. (1) × (2) × (3) × (4) ×\n2. 解析：选 B. 因为 \\(m>0,n>0\\)，由基本不等式得 \\(m+n\\geqslant 2\\sqrt{mn}\\)，即 \\(m+n\\geqslant 18\\)，当且仅当 \\(m=n=9\\) 时，等号成立，所以 \\(m+n\\) 的最小值是18.\n3. 解析：选 C. 因为 \\(x>1\\)，所以 \\(x-1>0\\)，所以 \\(x+\\frac1{x-1}=(x-1)+\\frac1{x-1}+1\\geqslant 2\\sqrt{(x-1)\\cdot\\frac1{x-1}}+1=3\\)，当且仅当 \\(x-1=\\frac1{x-1}\\)，即 \\(x=2\\) 时等号成立，故 \\(x+\\frac1{x-1}\\) 的最小值为3.\n\n4. 解析：设矩形场地的相邻边长分别为 \\(x\\ \\mathrm{m}, y\\ \\mathrm{m}\\)，则 \\(x+y=10\\)，所以矩形场地的面积为 \\(S=xy\\leqslant \\left(\\frac{x+y}{2}\\right)^2=25\\)，当且仅当 \\(x=y=5\\) 时取等号.\n答案：25\n5. 解析：由 \\(\\frac{a^2+b^2}{2}\\geqslant \\left(\\frac{a+b}{2}\\right)^2\\)，得 \\(a^2+b^2\\geqslant \\frac12(a+b)^2=\\frac12\\)，当且仅当 \\(a=b=\\frac12\\) 时等号成立.\n答案：\\(\\frac12\\)\n\n核心考点 师生共研\n[考点一]\n【例1】【解析】（1）因为 \\(0<a<\\sqrt2\\)，所以 \\(2-a^2>0\\)，所以 \\(a\\sqrt{2-a^2}=\\sqrt{a^2(2-a^2)}\\leqslant \\frac{a^2+(2-a^2)}{2}=1\\)，当且仅当 \\(a^2=2-a^2\\)，即 \\(a=1\\) 时取等号，所以 \\(a\\sqrt{2-a^2}\\) 的最大值为1.\n（2）\\(2^x+4^y\\geqslant 2\\sqrt{2^x\\cdot4^y}=2\\sqrt{2^{x+2y}}=2\\sqrt2\\)，当且仅当 \\(x=2y\\)，即 \\(x=\\frac12,y=\\frac14\\) 时，等号成立，故 \\(2^x+4^y\\) 的最小值为 \\(2\\sqrt2\\).\n【答案】（1）C （2）\\(2\\sqrt2\\)\n[训练]\n1. 解析：选 B. \\(f(x)=\\frac{x^2+x+1}{x}=x+\\frac1x+1\\geqslant 2+1=3\\)，当且仅当 \\(x=\\frac1x\\)，即 \\(x=1\\) 时，等号成立，故 \\(f(x)\\) 的最小值为3.\n2. 解析：选 A. 因为 \\(x>1,y>0,x+y=2\\)，则 \\(x-1>0,(x-1)+y=1\\)，可得 \\((x-1)y\\leqslant \\left[\\frac{(x-1)+y}{2}\\right]^2=\\frac14\\)，当且仅当 \\(x-1=y\\)，即 \\(x=\\frac32,y=\\frac12\\) 时，等号成立，所以 \\((x-1)y\\) 的最大值是 \\(\\frac14\\).\n\n[考点二]\n【例2】【解析】（1）由题意得 \\(a-1>0,2a+\\frac{4a}{a-1}=2a+\\frac{4(a-1)+4}{a-1}=2a+4+\\frac4{a-1}=2(a-1)+\\frac4{a-1}+6\\geqslant 2\\sqrt{2(a-1)\\cdot\\frac4{a-1}}+6=4\\sqrt2+6\\)，当且仅当 \\(2(a-1)=\\frac4{a-1}\\)，即 \\(a=\\sqrt2+1\\) 时，等号成立，所以 \\(2a+\\frac4{a-1}\\) 的最小值是 \\(4\\sqrt2+6\\).\n（2）因为 \\(0<x<1\\)，所以 \\(-3<-3x<0\\)，所以 \\(1<4-3x<4\\)，所以 \\(x(4-3x)=\\frac13\\cdot(3x)\\cdot(4-3x)\\leqslant \\frac13\\left(\\frac{3x+4-3x}{2}\\right)^2=\\frac43\\)，当且仅当 \\(3x=4-3x\\)，即 \\(x=\\frac23\\) 时，等号成立，故所求 \\(x\\) 的值为 \\(\\frac23\\).\n【答案】（1）D （2）\\(\\frac23\\)\n[训练]\n1. 解析：因为 \\(a>0,b>0\\)，且 \\(a+2b-4=0\\)，所以 \\(a+2b=4\\)，所以 \\(ab=\\frac12\\cdot a\\cdot 2b\\leqslant \\frac12\\times\\)\n\n\\(\\left(\\frac{a+2b}{2}\\right)^2=2\\)，当且仅当 \\(a=2b\\)，即 \\(a=2,b=1\\) 时等号成立，所以 \\(ab\\) 的最大值为2.\n答案：2\n2. 解析：因为 \\(x>1\\)，所以 \\(x-1>0\\)，\\(\\frac{x^2+3}{x-1}=\\frac{(x-1)^2+2(x-1)+4}{x-1}=x-1+2+\\frac4{x-1}\\geqslant 2+2\\sqrt{(x-1)\\cdot \\frac4{x-1}}=6\\)，当且仅当 \\(x-1=\\frac4{x-1}\\)，即 \\(x=3\\) 时，等号成立.\n答案：6\n\n[考点三]\n【例3】【解析】（1）将 \\(3m+2n=mn\\) 两边同时除以 \\(mn\\) 得，\\(\\frac3n+\\frac2m=1\\)，所以 \\(3m+2n=(3m+2n)\\left(\\frac3n+\\frac2m\\right)=\\frac{9m}{n}+6+6+\\frac{4n}{m}\\geqslant 24\\)，当且仅当 \\(\\frac{9m}{n}=\\frac{4n}{m}\\) 且 \\(3m+2n=mn\\)，即 \\(m=4,n=6\\) 时取等号. 所以 \\(3m+2n\\) 的最小值为24.\n（2）\\(a>0,b>0,c>0\\)，且 \\(a+b+c=2\\)，则 \\(\\frac4{a+1}+\\frac1{b+c}=\\frac13\\left(\\frac4{a+1}+\\frac1{b+c}\\right)(a+1+b+c)=\\frac13\\left[5+\\frac{4(b+c)}{a+1}+\\frac{a+1}{b+c}\\right]\\geqslant \\frac13\\left[5+2\\sqrt{\\frac{4(b+c)}{a+1}\\cdot\\frac{a+1}{b+c}}\\right]=3\\)，当且仅当 \\(\\frac{4(b+c)}{a+1}=\\frac{a+1}{b+c}\\)，即 \\(a=1,b+c=1\\) 时取等号，则 \\(\\frac4{a+1}+\\frac1{b+c}\\) 的最小值为3.\n【答案】（1）C （2）3\n[训练] 解析：由 \\(0<x<1\\)，得 \\(1-x>0\\).\n\\(\\frac1x+\\frac4{1-x}=\\left(\\frac1x+\\frac4{1-x}\\right)[x+(1-x)]=5+\\frac{1-x}{x}+\\frac{4x}{1-x}\\geqslant 5+2\\sqrt{\\frac{1-x}{x}\\cdot\\frac{4x}{1-x}}=9\\)，当且仅当 \\(\\frac{1-x}{x}=\\frac{4x}{1-x}\\)，即 \\(x=\\frac13\\) 时，等号成立，所以 \\(\\frac1x+\\frac4{1-x}\\) 的最小值是9.\n答案：9\n\n[考点四]\n【例4】【解析】方法一（消元法）：由 \\(x+3y+xy=9\\)，得 \\(x=\\frac{9-3y}{1+y}\\)，所以 \\(x+3y=\\frac{9-3y}{1+y}+3y=\\frac{9-3y+3y(1+y)}{1+y}=\\frac{9+3y^2}{1+y}=\\frac{3(1+y)^2-6(1+y)+12}{1+y}=3(1+y)+\\frac{12}{1+y}-6\\geqslant 2\\sqrt{3(1+y)\\cdot\\frac{12}{1+y}}-6=6\\)，当且仅当 \\(3(1+y)=\\frac{12}{1+y}\\)，即 \\(y=1,x=3\\) 时取等号，所以 \\(x+3y\\) 的最小值为6.\n方法二（换元法）：由已知得 \\(9-(x+3y)=xy=\\frac13\\cdot x\\cdot 3y\\leqslant \\frac13\\cdot\\left(\\frac{x+3y}{2}\\right)^2\\)，当且仅当 \\(x=3y\\)，即 \\(x=3,y=1\\) 时取等号. 所以 \\((x+3y)^2+12(x+3y)-108\\geqslant0\\)，",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/005.webp",
+    "sha256": "bdf9c010687c941e494658ff1d952afc8260f8825f2c064dbef2752a4be910e3"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 16567,
+      "completion_tokens_details": {
+        "reasoning_tokens": 13229
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 17918
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

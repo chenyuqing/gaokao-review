@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 82,
+  "kind": "transcription",
+  "markdown": "对点训练 1. 已知扇形的半径是 $2\\ \\mathrm{cm}$，面积是 $\\frac{5\\pi}{3}\\ \\mathrm{cm}^2$，则该扇形的圆心角（角度制）大小为______.\n\n2. 已知某扇形的周长是 $8$.\n(1) 当该扇形的面积最大时，求其圆心角 $\\theta$ 的大小；\n(2) 在(1)的条件下，求该扇形中所含弓形的面积.（注：弓形是指在圆中由弦及其所对的弧组成的图形.）\n\n题型三 三角函数的定义及其应用\n考向1 三角函数的定义\n[例2] (1)已知角 $\\alpha$ 顶点在坐标原点，始边与 $x$ 轴非负半轴重合，终边与单位圆交于点 $P\\left(-\\frac{3}{5},\\frac{4}{5}\\right)$，则 $\\sin\\alpha-\\tan\\alpha=$（ ）\nA. $\\frac{32}{15}$ B. $\\frac{11}{15}$ C. $-\\frac{8}{15}$ D. $-\\frac{29}{15}$\n(2)已知角 $\\alpha$ 的终边在第二象限，且终边上有一点 $P(-2,\\sqrt{2}m)$，$\\sin\\alpha=\\frac{\\sqrt{2}}{4}m$，则 $m=$______.\n\n【素养小结】 利用三角函数的定义解决问题的策略\n(1)已知角 $\\alpha$ 终边上一点 $P$ 的坐标，可求角 $\\alpha$ 的三角函数值. 先求点 $P$ 到原点的距离，再用三角函数的定义求解.\n(2)已知角 $\\alpha$ 的某个三角函数值，可求角 $\\alpha$ 终边上一点 $P$ 的坐标中的参数值，可根据定义中的两个量列方程求参数值.\n(3)已知角 $\\alpha$ 的终边所在的直线方程或角 $\\alpha$ 的大小，根据三角函数的定义可求角 $\\alpha$ 终边上某特定点的坐标.\n\n考向2 三角函数值的符号\n[例3] (1)设 $\\alpha$ 是第二象限角，且 $\\left\\lvert\\cos\\frac{\\alpha}{2}\\right\\rvert=-\\cos\\frac{\\alpha}{2}$，则 $\\frac{\\alpha}{2}$ 是 （ ）\nA. 第一象限角 B. 第二象限角\nC. 第三象限角 D. 第四象限角\n(2)已知 $\\alpha=985^\\circ$，则 $\\frac{\\sin\\alpha}{\\lvert\\sin\\alpha\\rvert}+\\frac{\\cos\\alpha}{\\lvert\\cos\\alpha\\rvert}+\\frac{\\tan\\alpha}{\\lvert\\tan\\alpha\\rvert}=$______.\n\n【素养小结】 三角函数值符号的判断方法\n要判定三角函数值的符号，关键是要搞清三角函数中的角是第几象限角，再根据正弦、余弦、正切函数值在各象限的符号确定函数值的符号. 如果不能确定角为第几象限角，那就要进行分类讨论求解.\n\n对点训练 1. 如果 $\\theta$ 是第一象限角，那么恒有 （ ）\nA. $\\sin\\frac{\\theta}{2}>0$ B. $\\sin\\frac{\\theta}{2}<0$\nC. $\\tan\\frac{\\theta}{2}>0$ D. $\\tan\\frac{\\theta}{2}<0$\n2. 若角 $\\theta$ 的终边经过点 $P(-6t,-8t)(t\\neq0)$，则 $2\\sin\\theta\\cos\\theta=$______.\n\n拓视野 三角函数线\n如图，设单位圆与 $x$ 轴的正半轴交于点 $A$，与角 $\\alpha$ 的终边交于点 $P$，过点 $P$ 作 $x$ 轴的垂线 $PM$，垂足为点 $M$，过点 $A$ 作单位圆的切线交 $OP$ 的延长线（或反向延长线）于点 $T$. 单位圆中的有向线段 $MP$，$OM$，$AT$ 分别叫做角 $\\alpha$ 的正弦线、余弦线、正切线.\n记作：$\\sin\\alpha=MP$，$\\cos\\alpha=OM$，$\\tan\\alpha=AT$.\n\n![图1 单位圆中角α的正弦线、余弦线、正切线示意图](figure:fig1)\n图1\n![图2 单位圆中角α的正弦线、余弦线、正切线示意图](figure:fig2)\n图2\n![图3 单位圆中角α的正弦线、余弦线、正切线示意图](figure:fig3)\n图3\n![图4 单位圆中角α的正弦线、余弦线、正切线示意图](figure:fig4)\n图4",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        587,
+        736,
+        734,
+        849
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/082-fig1.svg",
+      "kind": "source-trace",
+      "width": 255,
+      "height": 277,
+      "sourceDetail": "book/typeset/innovation/figures/082-fig1.webp",
+      "cropPixels": [
+        1020,
+        1807,
+        1275,
+        2084
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "81e9b05295886ec6a2bc29d0726755027558f68d70d91a5380ad309ea6b047f4",
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-edge-fixes.png",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-1.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        747,
+        736,
+        895,
+        849
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/082-fig2.svg",
+      "kind": "source-trace",
+      "width": 257,
+      "height": 277,
+      "sourceDetail": "book/typeset/innovation/figures/082-fig2.webp",
+      "cropPixels": [
+        1298,
+        1807,
+        1555,
+        2084
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "e4fe14aa2097f8378eea0578e4bd11743f0d04cc2dc8cd801e8e3821c1f028d8",
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-edge-fixes.png",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-1.png"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        578,
+        851,
+        734,
+        951
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/082-fig3.svg",
+      "kind": "source-trace",
+      "width": 271,
+      "height": 245,
+      "sourceDetail": "book/typeset/innovation/figures/082-fig3.webp",
+      "cropPixels": [
+        1004,
+        2090,
+        1275,
+        2335
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "3b15aaca786b770001f5cd22428c4347efcacb915e98e04e8868a7aa3c1c6c6f",
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-edge-fixes.png",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-1.png"
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        747,
+        851,
+        891,
+        951
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/082-fig4.svg",
+      "kind": "source-trace",
+      "width": 250,
+      "height": 245,
+      "sourceDetail": "book/typeset/innovation/figures/082-fig4.webp",
+      "cropPixels": [
+        1298,
+        2090,
+        1548,
+        2335
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "2307dc7c9a1e6e3b083bef09340b97ab31a50e12133ef6af88d685fcae9bcdf5",
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-edge-fixes.png",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-1.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/082.webp",
+    "sha256": "dd2431a9be4fa0bfa676dfee2c84c07e56e8b0e79ed494ae210df4f22ef89453"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 11812,
+      "completion_tokens_details": {
+        "reasoning_tokens": 10503
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 13163
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

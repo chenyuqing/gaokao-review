@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 215,
+  "kind": "transcription",
+  "markdown": "## 第 10 讲 培优课——定值、定点、定线问题\n\n### 考点一 定值问题\n\n**例1** （2026·台州模拟）已知抛物线 $\\Gamma_1: y^2=4x$ 的焦点为 $F$，准线为 $l$，双曲线 $\\Gamma_2: \\frac{x^2}{3}-\\frac{y^2}{6}=1$ 的左焦点为 $T$.\n\n![例1几何示意图](figure:fig1)\n\n(1) 求 $l$ 的方程和双曲线 $\\Gamma_2$ 的渐近线方程；\n(2) 设 $P$ 为 $l$ 上的动点，且直线 $PT$ 与双曲线 $\\Gamma_2$ 的左、右两支分别交于 $A,B$ 两点，直线 $PF$ 与抛物线 $\\Gamma_1$ 交于不同的两点 $C,D$，判断 $\\frac{1}{\\lvert AB\\rvert}+\\frac{\\sqrt{3}}{\\lvert CD\\rvert}$ 是否为定值，若是，请求出该定值；若不是，请说明理由.\n\n【感悟进阶】 圆锥曲线中定值问题的两大解法\n\n(1) 从特殊入手，求出定值，再证明这个值与变量无关.\n(2) 变量法的解题过程如下：\n①选择适当的动点坐标或动线方程中的系数为变量；\n②用上述变量表示要证明为定值的量；③把得到的式子化简，消去变量得到定值.\n\n**训练** （2026·江苏学情调研）已知椭圆 $C$ 的对称中心在坐标原点，以坐标轴为对称轴，右焦点为 $F(2,0)$，且经过 $\\left(-2,\\frac{\\sqrt{6}}{3}\\right)$.\n\n(1) 求椭圆 $C$ 的标准方程；\n(2) 过 $F$ 作不与坐标轴平行的直线交曲线 $C$ 于 $A,B$ 两点，过点 $A,B$ 分别向 $x$ 轴作垂线，垂足分别为点 $D,E$，直线 $AE$ 与直线 $BD$ 相交于 $P$ 点.\n求证：点 $P$ 的横坐标为定值.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        293,
+        125,
+        490,
+        288
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/215-fig1.svg",
+      "kind": "source-trace",
+      "width": 379,
+      "height": 473,
+      "sourceDetail": "book/typeset/main/figures/215-fig1.webp",
+      "cropPixels": [
+        499,
+        302,
+        878,
+        775
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "443c993e32178c11ab6277fdd49032146fb887d70f591e3968041ecd508a2772"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/215.webp",
+    "sha256": "68eb6cc2ef2fc13fdd53871221dd6b375954a2fa44be1b6ecc2573dbe77a75b8"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 6077,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 7428
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

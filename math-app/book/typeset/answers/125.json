@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 125,
+  "kind": "transcription",
+  "markdown": "令 $2k\\pi+\\frac{\\pi}{2}\\leqslant 2x+\\frac{\\pi}{3}\\leqslant 2k\\pi+\\frac{3\\pi}{2},k\\in\\mathbf{Z}.$\n解得 $k\\pi+\\frac{\\pi}{12}\\leqslant x\\leqslant k\\pi+\\frac{7\\pi}{12},k\\in\\mathbf{Z}.$\n所以 $f(x)$ 的单调递减区间为\n$\\left[k\\pi+\\frac{\\pi}{12},k\\pi+\\frac{7\\pi}{12}\\right],k\\in\\mathbf{Z}.$\n(2) 由 $x\\in\\left[0,\\frac{\\pi}{4}\\right]$, 可得 $2x+\\frac{\\pi}{3}\\in\\left[\\frac{\\pi}{3},\\frac{5\\pi}{6}\\right]$.\n又 $y=\\sin x$ 在 $\\left[\\frac{\\pi}{3},\\frac{\\pi}{2}\\right]$ 上单调递增，在 $\\left[\\frac{\\pi}{2},\\frac{5\\pi}{6}\\right]$ 上单调递减，\n所以函数 $f(x)$ 在 $\\left[0,\\frac{\\pi}{12}\\right]$ 上单调递增，\n$f(x)\\in[\\sqrt{3},2], f(x)$ 在 $\\left[\\frac{\\pi}{12},\\frac{\\pi}{4}\\right]$ 上单调递减，$f(x)\\in[1,2]$.\n所以若函数 $g(x)=f(x)-k$ 在 $\\left[0,\\frac{\\pi}{4}\\right]$ 上有两个不同的零点，即直线 $y=k$ 与 $y=f(x)$ 的图象在 $\\left[0,\\frac{\\pi}{4}\\right]$ 上有两个不同交点，如图所示，所以实数 $k$ 的取值范围为 $[\\sqrt{3},2)$.\n![函数图象](figure:fig1)\n### 第6讲 函数 $y=A\\sin(\\omega x+\\varphi)$ 的图象及应用\n1.解析：选A. 令$x=0$,得$y=\\sin\\left(-\\frac{\\pi}{3}\\right)=-\\frac{\\sqrt{3}}{2}$,排除B,D选项；令$x=-\\frac{\\pi}{3}$,得$y=0$,令$x=\\frac{\\pi}{6}$,得$y=0$,排除C选项,经检验,A符合题意.\n2.解析：选A. 在$y=\\sqrt{3}\\tan\\left(2x+\\frac{\\pi}{6}\\right)$中,令$x=0$,得$y=1$,所以$D(0,1)$；令$y=0$,解得$x=\\frac{k\\pi}{2}-\\frac{\\pi}{12}(k\\in\\mathbf{Z})$,故$E\\left(-\\frac{\\pi}{12},0\\right),F\\left(\\frac{5\\pi}{12},0\\right)$. 所以$\\triangle DEF$的面积为$\\frac12\\times\\left(\\frac{5\\pi}{12}+\\frac{\\pi}{12}\\right)\\times1=\\frac{\\pi}{4}$.\n3.解析：选B. 由题意$g(x)=f\\left(x+\\frac{\\pi}{3}\\right)=\\sin\\left(2x+\\varphi+\\frac{2\\pi}{3}\\right)\\left(\\lvert\\varphi\\rvert<\\frac{\\pi}{2}\\right)$是偶函数，从而 $\\begin{cases}\\varphi+\\frac{2\\pi}{3}=\\frac{\\pi}{2}+k\\pi,k\\in\\mathbf{Z},\\\\ \\lvert\\varphi\\rvert<\\frac{\\pi}{2},\\end{cases}$ 解得$k=0,\\varphi=-\\frac{\\pi}{6}$.\n4.解析：选A. 由题意可知，直线$x=\\frac{\\pi}{6}$是曲线$y=A\\sin\\left(\\frac{\\pi}{6}x+\\varphi\\right)+k$的一条对称轴，所以$6\\times\\frac{\\pi}{6}+\\varphi=k\\pi+\\frac{\\pi}{2},k\\in\\mathbf{Z}$，即$\\varphi=k\\pi-\\frac{\\pi}{2},k\\in\\mathbf{Z}$. 又$-\\pi<\\varphi<0$，所以$\\varphi=-\\frac{\\pi}{2}$.\n所以 $y=A\\sin\\left(\\frac{\\pi}{6}x-\\frac{\\pi}{2}\\right)+k$\n$=-A\\cos\\left(\\frac{\\pi}{6}x\\right)+k$.\n因为全年月平均温度的最大值为$32^\\circ\\mathrm{C}$，所以$A+k=32$.①\n又当$x=2$时，$y=-1$，所以$-A\\cos\\left(\\frac{\\pi}{6}\\times2\\right)+k=-1$，所以$A-2k=2$.②\n由①②解得$A=22,k=10$，\n所以$y=-22\\cos\\left(\\frac{\\pi}{6}t\\right)+10$.则当$t=12$时，$y=-22\\cos\\left(\\frac{\\pi}{6}\\times12\\right)+10=-12$.\n5.解析：选C. 由$\\lg x=1$,得$x=\\frac{1}{10}$或$x=10,y=\\lvert\\lg x\\rvert=\\begin{cases}-\\lg x,0<x<1,\\\\ \\lg x,x\\geqslant1.\\end{cases}$在同一平面直角坐标系中画出函数$y=\\cos x$与$y=\\lvert\\lg x\\rvert$的大致图象，如图所示.\n![函数图象](figure:fig2)\n由图象可知，两个函数的图象存在4个交点.\n6.解析：选BD. 由题意设$f(x)=A\\sin(\\omega x+\\varphi)$，则其图象上所有点的横坐标缩短到原来的$\\frac13$，纵坐标不变，得到曲线$y=A\\sin(3\\omega x+\\varphi)$，将曲线$y=A\\sin(3\\omega x+\\varphi)$上所有点的纵坐标缩短到原来的$\\frac12$，横坐标不变，得到曲线$y=\\frac{A}{2}\\sin(3\\omega x+\\varphi)$，将曲线$y=\\frac{A}{2}\\sin(3\\omega x+\\varphi)$向右平移$\\frac{\\pi}{12}$个单位长度得到曲线$y=\\frac{A}{2}\\sin\\left[3\\omega\\left(x-\\frac{\\pi}{12}\\right)+\\varphi\\right]=\\frac{A}{2}\\sin\\left(3\\omega x+\\varphi-\\frac{\\omega\\pi}{4}\\right)$. 所以$\\frac{A}{2}\\sin\\left(3\\omega x+\\varphi-\\frac{\\omega\\pi}{4}\\right)=\\sin\\left(2x-\\frac{\\pi}{3}\\right)$，则$\\frac{A}{2}=1,3\\omega=2,\\varphi-\\frac{\\omega\\pi}{4}=-\\frac{\\pi}{3}+2k\\pi,k\\in\\mathbf{Z}$. 得$A=2,\\omega=\\frac{2}{3},\\varphi=-\\frac{\\pi}{6}+2k\\pi,k\\in\\mathbf{Z}$. 所以$f(x)=2\\sin\\left(\\frac{2}{3}x-\\frac{\\pi}{6}+2k\\pi\\right),k\\in\\mathbf{Z}$. 易知$f(x)=2\\sin\\left(\\frac{2}{3}x-\\frac{\\pi}{6}\\right)=-2\\cos\\left(\\frac{2}{3}x-\\frac{\\pi}{6}+\\frac{\\pi}{2}\\right)=-2\\cos\\left(\\frac{2}{3}x+\\frac{\\pi}{3}\\right)$.\n7.解析：由题意，把$y=\\sin\\left(\\frac{x}{2}-\\frac{\\pi}{4}\\right)$的图象的横坐标缩短为原来的$\\frac14$，纵坐标不变，可得$y=\\sin\\left(2x+\\frac{\\pi}{4}\\right)$的图象，再把所得图象向右平移$\\frac{\\pi}{3}$个单位长度，可得$f(x)=\\sin\\left[2\\left(x-\\frac{\\pi}{3}\\right)+\\frac{\\pi}{4}\\right]=\\sin\\left(2x-\\frac{5\\pi}{12}\\right)$的图象.\n答案：$\\sin\\left(2x-\\frac{5\\pi}{12}\\right)$\n8.解析：从题图中可以看出，$6\\sim14$时的图象是函数$y=A\\sin(\\omega x+\\varphi)+b$半个周期的图象，\n所以$A=\\frac12\\times(30-10)=10,b=\\frac12\\times(30+10)=20,\\frac12\\times\\frac{2\\pi}{\\omega}=14-6=8$，所以$\\omega=\\frac{\\pi}{8}$.\n又$\\frac{\\pi}{8}\\times10+\\varphi=2k\\pi,k\\in\\mathbf{Z}$，解得$\\varphi=-\\frac{5\\pi}{4}+2k\\pi,k\\in\\mathbf{Z}$. 因为$0<\\varphi<\\pi$，所以$\\varphi=\\frac{3\\pi}{4}$，所以$y=10\\sin\\left(\\frac{\\pi}{8}x+\\frac{3\\pi}{4}\\right)+20,x\\in[6,14]$.\n答案：$y=10\\sin\\left(\\frac{\\pi}{8}x+\\frac{3\\pi}{4}\\right)+20,x\\in[6,14]$\n9.解析：由题意知$g(x)=2\\sin(x+\\varphi)$，根据函数$y=g(x)$的图象关于直线$x=\\frac{\\pi}{6}$对称，得$\\frac{\\pi}{6}+\\varphi=\\frac{\\pi}{2}+k\\pi(k\\in\\mathbf{Z})$. 即$\\varphi=\\frac{\\pi}{3}+k\\pi(k\\in\\mathbf{Z})$. 又$0<\\varphi<\\frac{\\pi}{2}$，所以$\\varphi=\\frac{\\pi}{3}$，则$g(x)=2\\sin\\left(x+\\frac{\\pi}{3}\\right)$，则$h(x)=f(x)g(x)=4\\sin x\\sin\\left(x+\\frac{\\pi}{3}\\right)=4\\sin x\\left(\\frac12\\sin x+\\frac{\\sqrt3}{2}\\cos x\\right)=2\\sin^2x+2\\sqrt3\\sin x\\cos x$【待核对】$=1-\\cos2x+\\sqrt3\\sin2x=2\\sin\\left(2x-\\frac{\\pi}{6}\\right)+1$，则函数$y=h(x)$的最小正周期$T=\\frac{2\\pi}{2}=\\pi$. 令$-\\frac{\\pi}{2}+2k\\pi\\leqslant2x-\\frac{\\pi}{6}\\leqslant\\frac{\\pi}{2}+2k\\pi(k\\in\\mathbf{Z})$，得$-\\frac{\\pi}{6}+k\\pi\\leqslant x\\leqslant\\frac{\\pi}{3}+k\\pi(k\\in\\mathbf{Z})$，故函数$y=h(x)$的单调递增区间是$\\left[-\\frac{\\pi}{6}+k\\pi,\\frac{\\pi}{3}+k\\pi\\right](k\\in\\mathbf{Z})$.\n10.解析：选C. 若两个正、余弦型函数的图象仅通过平移就可以重合，则这两个函数的振幅相等，最小正周期也相等. 对于A,$f(x)-g(x)=\\sin x-\\cos x=\\sqrt2\\sin\\left(x-\\frac{\\pi}{4}\\right)$，所以函数$y=f(x)-g(x)$的振幅为$\\sqrt2$，函数$y=f(x)$的振幅为1，所以这两个函数的振幅不相等，故$y=f(x)-g(x)$与$y=f(x)$的图象不能通过平移重合，A不符合题意；对于B,$[f(x)]^2-[g(x)]^2=\\sin^2x-\\cos^2x=-\\cos2x$，$f(x)g(x)=\\sin x\\cos x=\\frac12\\sin2x$，函数$y=[f(x)]^2-[g(x)]^2$的振幅为1，函数$y=f(x)g(x)$的振幅为$\\frac12$，所以$y=[f(x)]^2-[g(x)]^2$与$y=f(x)g(x)$的图象不能通过平移重合，B不符合题意；对于C,因为$f(f(x))=\\sin(\\sin x)$,$f(g(x))=\\sin(\\cos x)=\\sin\\left[\\sin\\left(x+\\frac{\\pi}{2}\\right)\\right]$，将函数$y=f(f(x))$的图象向左平移$\\frac{\\pi}{2}$个单位长度可与函数$y=f(g(x))$的图象重合，C符合题意；",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        110,
+        300,
+        215,
+        390
+      ],
+      "caption": "函数 $y=f(x)$ 与直线 $y=k$ 在 $[0,\\frac{\\pi}{4}]$ 上的交点示意图",
+      "src": "book/typeset/answers/figures/125-fig1.webp",
+      "kind": "source-detail",
+      "width": 182,
+      "height": 221
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        505,
+        325,
+        700,
+        405
+      ],
+      "caption": "$y=\\cos x$ 与 $y=\\lvert\\lg x\\rvert$ 的大致图象",
+      "src": "book/typeset/answers/figures/125-fig2.webp",
+      "kind": "source-detail",
+      "width": 339,
+      "height": 197
+    }
+  ],
+  "uncertain": [
+    "第9题 $h(x)$ 展开式中 $2\\sqrt3\\sin x\\cos x$ 前的符号（扫描模糊）"
+  ],
+  "source": {
+    "asset": "book/answers/pages/125.webp",
+    "sha256": "7f2a0a22e64fa03b2785be69e3c7d975fa64bd8cf0bc8eed7a6cbe52aee1af7e"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 17073,
+      "completion_tokens_details": {
+        "reasoning_tokens": 13815
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 18424
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

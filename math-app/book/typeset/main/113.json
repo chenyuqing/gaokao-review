@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 113,
+  "kind": "transcription",
+  "markdown": "**训练** 1. 为测量某大厦的高度，小张选取了大厦的一个最高点 $A$，点 $A$ 在大厦底部的射影为点 $O$，两个测量基点 $B$，$C$ 与 $O$ 在同一水平面上，他测得 $BC=102\\sqrt{7}$ 米，$\\angle BOC=120^\\circ$，在点 $B$ 处测得点 $A$ 的仰角为 $\\theta(\\tan \\theta=2)$，在点 $C$ 处测得点 $A$ 的仰角为 $45^\\circ$，则大厦的高度 $OA=$ ______ 米.\n\n![大厦高度测量示意图](figure:fig1)\n\n2. 如图，点 $A$ 为半径为2千米的圆形海岛的最东端，点 $B$ 为最北端，在点 $A$ 的正东4千米 $C$ 处停泊着一艘缉私艇，某刻，发现在 $B$ 处有一小船正以 $v$(千米/时)的速度向正北方向行驶，已知缉私艇的速度为 $3v$(千米/时). 为了在最短的时间内拦截小船检查，缉私艇应向西偏北 ______ 度方向行驶.\n（$\\tan 37^\\circ\\approx0.75,\\tan 53^\\circ\\approx1.33$，结果精确到整数）\n\n![圆形海岛与缉私艇示意图](figure:fig2)\n\n**考点二 多边形问题**\n\n**例4** 如图，平面四边形 $ABCD$ 内接于一个圆，且 $AB=5,BD=3\\sqrt{5}$，$A$ 为钝角，$\\sin A=\\frac{3}{5}$.\n\n![圆内接四边形示意图](figure:fig3)\n\n(1)求 $\\cos\\angle ADB$；\n(2)若 $BC=5$，求 $\\triangle BCD$ 的面积.\n\n**【感悟进阶】** 平面几何中解三角形问题的求解思路\n(1)把所提供的平面图形拆分成若干个三角形，然后在各个三角形内利用正弦、余弦定理求解.\n(2)寻找各个三角形之间的联系，交叉使用公共条件，求出结果.\n\n**训练** 如图，在平面四边形 $ABCD$ 中，$\\angle DAB=\\angle DCB=90^\\circ$，$\\angle ABC=60^\\circ$，$AB=2\\sqrt{3}$，$AD=4$.\n\n![平面四边形示意图](figure:fig4)\n\n(1)求 $\\cos\\angle DBC$ 的值；\n(2)求 $AC$ 的长度.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        322,
+        57,
+        462,
+        156
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/113-fig1.webp",
+      "kind": "source-detail",
+      "width": 312,
+      "height": 303,
+      "sourceDetail": "book/typeset/main/figures/113-fig1.webp",
+      "cropPixels": [
+        541,
+        135,
+        853,
+        438
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        350,
+        243,
+        474,
+        323
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/113-fig2.webp",
+      "kind": "source-detail",
+      "width": 251,
+      "height": 249,
+      "sourceDetail": "book/typeset/main/figures/113-fig2.webp",
+      "cropPixels": [
+        577,
+        590,
+        828,
+        839
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        343,
+        391,
+        445,
+        465
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/113-fig3.webp",
+      "kind": "source-detail",
+      "width": 227,
+      "height": 195,
+      "sourceDetail": "book/typeset/main/figures/113-fig3.webp",
+      "cropPixels": [
+        575,
+        952,
+        802,
+        1147
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        803,
+        120,
+        930,
+        220
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/113-fig4.webp",
+      "kind": "source-detail",
+      "width": 230,
+      "height": 408,
+      "sourceDetail": "book/typeset/main/figures/113-fig4.webp",
+      "cropPixels": [
+        1390,
+        268,
+        1620,
+        676
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/113.webp",
+    "sha256": "3c2298b69fcb21a65010cc3a46ca82a912a4ead403a23e7dfb3964b82d5461ba"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 11090,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 12441
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

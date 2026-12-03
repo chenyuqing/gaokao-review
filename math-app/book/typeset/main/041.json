@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 41,
+  "kind": "transcription",
+  "markdown": "(3)幂函数 $y=x^\\alpha$ 的性质\n\n①幂函数在 $(0,+\\infty)$ 上都有定义；\n\n②当 $\\alpha>0$ 时，幂函数的图象都过点② ______ 和③ ______，且在 $(0,+\\infty)$ 上单调递增；\n\n③当 $\\alpha<0$ 时，幂函数的图象都过点④ ______，且在 $(0,+\\infty)$ 上单调递减。\n\n2.根式与有理数指数幂\n\n（1）根式\n\n①如果 $x^n=a$，那么⑤ ______ 叫做 $a$ 的 $n$ 次方根；\n\n②式子 $\\sqrt[n]{a}$ 叫做⑥ ______，这里 $n$ 叫做根指数，$a$ 叫做被开方数；\n\n③$(\\sqrt[n]{a})^n=$⑦ ______，当 $n$ 为奇数时，$\\sqrt[n]{a^n}=$⑧ ______；当 $n$ 为偶数时，\n$$\n\\sqrt[n]{a^n}=\\lvert a\\rvert=\n\\begin{cases}\na, & a\\ge0,\\\\\n-a, & a<0.\n\\end{cases}\n$$\n\n（2）有理数指数幂\n\n|  |  |  |\n| --- | --- | --- |\n| 概念 | 正分数指数幂：$a^{\\frac{m}{n}}=$⑨ ______ | $a>0$，<br>$m,n\\in\\mathbf{N}^*$，<br>$n>1$ |\n|  | 负分数指数幂：$a^{-\\frac{m}{n}}=\\frac{1}{a^{\\frac{m}{n}}}=$⑩ ______ |  |\n|  | $0$ 的正分数指数幂等于 $0$，$0$ 的负分数指数幂没有意义 |  |\n| 运算性质 | $a^r a^s=a^{r+s}$ | $a>0,b>0$，<br>$r,s\\in\\mathbf{Q}$ |\n|  | $(a^r)^s=a^{rs}$ |  |\n|  | $(ab)^r=a^r b^r$ |  |\n\n3.对数\n\n|  |  |\n| --- | --- |\n| 概念 | 如果⑪ ______（$a>0$，且$a\\ne1$），那么数 $x$ 叫做以 $a$ 为底 $N$ 的对数，记作 $x=$⑫ ______，其中 $a$ 叫做对数的⑬ ______，$N$ 叫做⑭ ______ |\n| 性质 | 对数式与指数式的互化：<br>$a^x=N\\Leftrightarrow$⑮ ______（$a>0$，且$a\\ne1$） |\n|  | 负数和 $0$ 没有对数 |\n|  | $1$ 的对数是⑯ ______：$\\log_a1=$⑰ ______ |\n|  | 底数的对数是⑱ ______：$\\log_aa=$⑲ ______ |\n|  | 对数恒等式：$a^{\\log_aN}=$⑳ ______ |\n\n|  |  |  |\n| --- | --- | --- |\n| 运算性质 | $\\log_a(MN)=$㉑ ______ | $a>0$，且$a\\ne1$，<br>$M>0,N>0$ |\n|  | $\\log_a\\frac{M}{N}=$㉒ ______ |  |\n|  | $\\log_aM^n=$㉓ ______（$n\\in\\mathbf{R}$） |  |\n| 换底公式 | $\\log_ab=\\frac{\\log_cb}{\\log_ca}$（$a>0$，且$a\\ne1$，$b>0$，$c>0$，且$c\\ne1$） |  |\n\n常用结论\n\n1.幂函数 $y=x^\\alpha$ 的图象在第一象限内的变化规律\n\n（1）直线 $x=1$ 的右侧，图象由上至下，指数 $\\alpha$ 由大到小；\n\n（2）$y$ 轴和直线 $x=1$ 之间，图象由上至下，指数 $\\alpha$ 由小到大。\n\n2.换底公式的变形\n\n（1）$\\log_ab\\cdot\\log_ba=1$，即 $\\log_ab=\\frac{1}{\\log_ba}$（$a,b$ 均大于 $0$ 且不等于 $1$）；\n\n（2）$\\log_{a^m}b^n=\\frac{n}{m}\\log_ab$（$a,b$ 均大于 $0$ 且不等于 $1$，$m\\ne0$，$n\\in\\mathbf{R}$）。\n\n（3）$\\log_ab\\cdot\\log_bc=\\log_ac$（$a,b$ 均大于 $0$ 且不等于 $1$，$c>0$）。\n\n**自我诊断**\n\n1.判断正误（正确的打“√”，错误的打“×”）\n\n（1）函数 $y=2x^{\\frac{1}{2}}$ 是幂函数。 （ ）\n\n（2）$\\sqrt[4]{(-4)^4}=-4$。 （ ）\n\n（3）$\\log_2x^2=2\\log_2x$。 （ ）\n\n（4）若 $MN>0$，则 $\\log_a(MN)=\\log_aM+\\log_aN$。 （ ）\n\n（5）若幂函数的图象与坐标轴相交，则交点一定是原点。 （ ）\n\n2.（必修第一册 $P_{91}$ 练习 $T_1$ 改编）已知幂函数 $y=f(x)$ 的图象过点 $(2,\\frac{1}{2})$，则 $f(4)=$ （ ）\n\nA.$\\frac{1}{4}$ B.$4$ C.$\\frac{\\sqrt{2}}{2}$ D.$\\sqrt{2}$\n\n3.（必修第一册 $P_{122}$ 例1改编）若 $a^{\\frac{2}{3}}=\\frac{4}{25}$（$a>0$ 且 $a\\ne1$），则 $\\log_a\\frac{2}{5}=$ （ ）\n\nA.$\\frac{25}{4}$ B.$2$ C.$\\frac{1}{5}$ D.$5$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/041.webp",
+    "sha256": "7b919a5f1e79ab43abbaff13d140f4b99ec98b0f3013b3f04b5b89a2ac975b74"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 19490,
+      "completion_tokens_details": {
+        "reasoning_tokens": 17948
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 20841
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

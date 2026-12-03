@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 32,
+  "kind": "transcription",
+  "markdown": "6. (15 分)(2026·石家庄质量检测)已知函数 $f(x)=\\frac{e^x}{x}$.\n(1)当 $x>0$ 时,求函数 $f(x)$ 的最小值;(5 分)\n(2)若关于 $x$ 的不等式 $f(x)\\ge ax-a\\ln x+e-1$ 恒成立,求实数 $a$ 的取值范围.(10 分)\n\n7. (15 分)(2025·贵阳七校联考)已知函数 $f(x)=ax-\\ln x$.\n(1)讨论 $f(x)$ 的单调性;(6 分)\n(2)若 $a=1$,且 $f(x)\\le \\frac{2ke^x-x}{x}$,求 $k$ 的取值范围.(9 分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/032.webp",
+    "sha256": "90b42d1d76f6cee7f3f1304db68ac2094cc955ff4ad9d77d8d6bc40902ae5689"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 1894,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3245
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 71,
+  "kind": "transcription",
+  "markdown": "**第8讲 空间向量的应用（一）**\n\n**A 基础达标**\n\n1. 已知 \\(\\boldsymbol{n}_1=(\\sqrt{3},x,2)\\)，\\(\\boldsymbol{n}_2=(-3,\\sqrt{3},-2\\sqrt{3})\\) 分别是平面 \\(\\alpha,\\beta\\) 的法向量，若 \\(\\alpha\\perp\\beta\\)，则 \\(x=(\\quad)\\)\nA. \\(-7\\) B. \\(-1\\) C. \\(1\\) D. \\(7\\)\n\n2. 在空间直角坐标系中，平面 \\(\\alpha\\) 的法向量为 \\(\\boldsymbol{n}=(1,0,-2)\\)，直线 \\(l\\) 的方向向量为 \\(\\boldsymbol{a}=(-2,0,4)\\)，直线 \\(m\\) 的方向向量为 \\(\\boldsymbol{b}=(4,3,2)\\)，则下列结论中正确的是（ ）\nA. \\(l\\parallel\\alpha\\) 且 \\(m\\perp \\boldsymbol{a}\\)\nB. \\(l\\perp \\boldsymbol{a}\\) 且 \\(m\\parallel\\alpha\\)\nC. \\(l\\perp m\\) 且 \\(l\\perp\\alpha\\)\nD. \\(l\\perp m\\) 且 \\(m\\subset\\alpha\\)\n\n3. （2026·洛阳阶段考试）已知直线 \\(l\\) 的方向向量为 \\(\\boldsymbol{n}=(3,0,3)\\)，且直线 \\(l\\) 过点 \\(M(1,-1,-1)\\)，则点 \\(N(1,1,a)\\) 到直线 \\(l\\) 的距离的最小值为（ ）\nA. \\(1\\) B. \\(2\\) C. \\(\\sqrt{6}\\) D. \\(6\\)\n\n4. 在正三棱柱 \\(ABC-A_1B_1C_1\\) 中，\\(AA_1=2AB=2\\)，\\(E\\) 为 \\(AB\\) 的中点，\\(F\\) 为线段 \\(BB_1\\) 上的一点，且 \\(A_1C\\perp EF\\)，则 \\(\\frac{B_1F}{FB}=\\)（ ）\nA. \\(10\\) B. \\(12\\) C. \\(15\\) D. \\(20\\)\n\n5. 如图，\\(P\\) 为矩形 \\(ABCD\\) 所在平面外一点，\\(PA\\perp\\) 平面 \\(ABCD\\)，\\(Q\\) 为 \\(AP\\) 的中点，\\(AB=3\\)，\\(BC=4\\)，\\(PA=2\\)，则点 \\(P\\) 到平面 \\(BQD\\) 的距离为（ ）\n![第5题图](figure:fig1)\nA. \\(\\frac{5}{13}\\) B. \\(\\frac{12}{13}\\) C. \\(\\frac{13}{5}\\) D. \\(\\frac{13}{12}\\)\n\n6. （多选）（2025·湘豫名校联考模拟）如图，在三棱柱 \\(ABC-A_1B_1C_1\\) 中，\\(O\\) 是 \\(BC_1\\) 与 \\(B_1C\\) 的交点，\\(\\angle BAC=\\angle BAA_1=\\angle CAA_1=60^\\circ\\)，\\(AB=AC=AA_1=1\\)，则（ ）\n![第6题图](figure:fig2)\nA. \\(\\overrightarrow{AO}=\\overrightarrow{AB}+\\overrightarrow{AA_1}+\\overrightarrow{AC}\\)\nB. \\(\\lvert \\overrightarrow{AO}\\rvert=\\frac{\\sqrt{6}}{2}\\)\nC. \\(AO\\perp\\) 平面 \\(A_1BC\\)\nD. 点 \\(B_1\\) 到平面 \\(A_1BC\\) 的距离为 \\(\\frac{\\sqrt{6}}{6}\\)\n\n7. 已知 \\(V\\) 为矩形 \\(ABCD\\) 所在平面外一点，且 \\(VA=VB=VC=VD\\)，\\(\\overrightarrow{VP}=\\frac{1}{3}\\overrightarrow{VC}\\)，\\(\\overrightarrow{VM}=\\frac{2}{3}\\overrightarrow{VB}\\)，\\(\\overrightarrow{VN}=\\frac{2}{3}\\overrightarrow{VD}\\)。则 \\(VA\\) 与平面 \\(PMN\\) 的位置关系是____.\n\n8. 已知 \\(A(0,0,0),B(1,1,1),C(1,0,0),D(-1,2,1)\\)，其中 \\(A\\in\\alpha,B\\in\\alpha,C\\in\\beta,D\\in\\beta\\)，已知平面 \\(\\alpha\\parallel\\) 平面 \\(\\beta\\)，则平面 \\(\\alpha\\) 与平面 \\(\\beta\\) 间的距离为____.\n\n9. （13分）如图，在正三棱柱 \\(ABC-A_1B_1C_1\\) 中，各棱长均为 \\(4\\)，\\(N\\) 是 \\(CC_1\\) 的中点。\n![第9题图](figure:fig3)\n（1）求点 \\(N\\) 到直线 \\(AB\\) 的距离；（6分）\n（2）求点 \\(C_1\\) 到平面 \\(ABN\\) 的距离。（7分）",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        344,
+        494,
+        495,
+        584
+      ],
+      "caption": "第5题四棱锥示意图",
+      "src": "book/typeset/practice-b/figures/071-fig1.webp",
+      "kind": "source-detail",
+      "width": 262,
+      "height": 221
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        352,
+        692,
+        503,
+        782
+      ],
+      "caption": "第6题三棱柱示意图",
+      "src": "book/typeset/practice-b/figures/071-fig2.webp",
+      "kind": "source-detail",
+      "width": 263,
+      "height": 221
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        860,
+        312,
+        990,
+        418
+      ],
+      "caption": "第9题正三棱柱示意图",
+      "src": "book/typeset/practice-b/figures/071-fig3.webp",
+      "kind": "source-detail",
+      "width": 226,
+      "height": 261
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/071.webp",
+    "sha256": "7ef70473b3ed975ef5d5aa451c7b317d4e8ff5c8e32771695c051b6c6a49baaa"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 13928,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 15279
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

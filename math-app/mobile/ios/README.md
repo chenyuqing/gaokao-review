@@ -1,0 +1,89 @@
+# 高考数学 iOS
+
+独立应用：`cn.gaokao.math`，显示名「高考数学」。当前源码与本地构建版本 `0.3.2 (1)`，最低 iOS 17.0。与化学 App 并存。
+
+## 已实现
+
+- WKWebView 加载随包课程、公式字体、图标与脚本，资源只复制明确白名单，不递归打包构建目录。
+- 稳定本地地址 `gaokao-math://review/index.html`，学习记录按应用隔离。
+- 适配刘海、底部手势区和键盘；网页提供「收起键盘」按钮。
+- 「首页右上角人物按钮 → 我的与设置 → 应用版本」读取当前安装包的版本与构建号。
+- 模型密钥存储到 Keychain，支持 Responses、Chat Completions 和设备内运行的真实 Codex CLI 0.130.0。
+- 学习记录通过 iOS 分享面板导出 JSON。
+
+教材当前包含706页打印体、79组独立补充解答及随包原页，配图审校仍在进行；基础互动练习、错题与复习计划另行保留。[0.2.0 实施记录](../../docs/内容融合-0.2.0.md)是此前阶段记录。
+
+## 2026-12-03 版本 0.3.2 Codex CLI
+
+在「助教 → 模型设置」选择 Codex CLI，填写服务商的 HTTPS Base URL、密钥和模型。仅支持编程客户端的服务商应使用该协议。获取模型列表时保留已选协议；Responses 和 Chat Completions 仍可分别使用。
+
+- 原生能力检测读取实际运行组件，CLI 在设备内通过 iSH 执行。程序、运行库和 rootfs 与化学工程共享，学习数据和 Keychain 按数学应用隔离。
+- 讲次原页通过 CLI 的真实 image 参数传入，保留最近三幅图及各轮图片与题干的对应关系；补充版原页沿用实际来源。临时图片和对话在本轮结束时清除。
+- 简短回答仍保持完整的结构化信封，避免答案本身正确却无法显示。应用不开放 CLI shell 或文件修改工具。
+- 模型错误保留具体原因、错误码和参数名，隐藏密钥；首次启动预留运行环境初始化时间，等待超时与主动停止分别显示。
+- 保留 0.3.1 的离线打印体与补充解答加载修复。
+
+首次从源码构建前，在仓库根目录准备共享组件（需 Python 3.11 和完整 Xcode）：
+
+```sh
+python3.11 chemistry-app/mobile/ios/Scripts/prepare_codex.py --platform all
+python3.11 chemistry-app/mobile/ios/Scripts/verify_runtime.py --platform all
+```
+
+正式版本与离线网页包见 GitHub 的 math-v0.3.2 Release。iOS 采用开发签名安装到已配对 iPhone，公开 Release 提供源码工程及离线网页包；其他 iPhone 需使用自己的开发团队签名。没有 App Store 或 TestFlight 分发。
+
+本次 55 项 JavaScript 回归、iPhone 三项基础检查及真实图片问答与连续追问通过。最终包的 706 页打印体、79 组解答、六册代表页的 21 幅图通过 macOS 原生 WebKit 加载检查。完整范围见 [0.3.2 发布记录](../../docs/发布-0.3.2.md)。
+
+## 2026-12-03 版本 0.3.1 打印体加载修复
+
+- 0.3.0 的 `WKURLSchemeHandler` 返回普通 `URLResponse`，WebKit 的 `fetch` 因而得到 `status=0`、`ok=false`；打印体和补充解答虽已随包安装，仍被网页层拒绝。
+- 本地成功读取改为返回 `HTTPURLResponse` 200、正确的 MIME/UTF-8 与内容长度；缺失资源继续失败，网页层保留 `response.ok` 校验。
+- 使用生产 `LocalCourseware.swift` 和实际安装包资源的原生 WebKit 回归测试，修复前重现六册及解答的同一错误；修复后706页、79组解答全部加载通过，六册代表页的22幅图正常解码。
+- 回归运行在 macOS WebKit，不代替用户 iPhone 上的最终阅读确认。没有可用的 iOS Simulator runtime。
+
+从此目录运行原生回归测试：
+
+```sh
+DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcrun swiftc \
+  MathReview/LocalCourseware.swift Tests/LocalCoursewareSmoke.swift \
+  -o build/math-courseware-smoke
+build/math-courseware-smoke "$PWD/build/ReleaseData/Build/Products/Release-iphoneos/MathReview.app/Web"
+```
+
+证据：`../../tmp/typeset/ios-courseware-before.json`、`ios-courseware-after.json`、`ios-031-package-verification.json`。
+
+## 构建
+
+使用完整 Xcode 打开 `MathReview.xcodeproj`，选择 MathReview scheme，设置自己的开发团队和目标设备。命令行示例：
+
+```sh
+cd /Volumes/JD5-1TB/gaokao/math-app/mobile/ios
+DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer \
+xcodebuild -project MathReview.xcodeproj -scheme MathReview \
+  -configuration Release -destination 'generic/platform=iOS' \
+  -derivedDataPath build/ReleaseData -allowProvisioningUpdates \
+  DEVELOPMENT_TEAM=YOUR_TEAM_ID build
+```
+
+产物：`build/ReleaseData/Build/Products/Release-iphoneos/MathReview.app`。
+
+课程复制脚本声明 `Web` 输出目录，课程更新后会触发安装包重新签名。构建后可使用 `codesign --verify --deep --strict build/ReleaseData/Build/Products/Release-iphoneos/MathReview.app` 校验签名。
+
+## 2026-12-03 版本 0.2.0 本地验证
+
+- Release 构建与签名严格校验通过，包内主要课程资源与当前源码一致。
+- XCTest 脚本已更新为新版导航、题目与版本号，`build-for-testing` 编译通过；未运行真机测试。
+- 内容与数据层 13 项自动检查全部通过；浏览器检查完成作答、上下文、错题、计划、筛选、导出、离线重载和计时恢复。
+- 用户已暂停手机检查，本轮没有安装新包或启动 iPhone 操作。
+- 日志：`build/ios-020-release-final.log`、`build/ios-020-build-for-testing.log`。
+
+## 2026-12-03 旧版 0.1.2 安装记录
+
+- Debug build-for-testing、Release build 均成功。
+- Release 0.1.2 (1) 已安装到已配对的 iPhone 12；设备应用清单与启动回执均确认成功。
+- 真机首页截图检查通过：页面正常加载、刘海避让、底栏背景贴底、中央助教头像突出。
+- 真机键盘、分享、课程交互和版本页面尚未完成交互检查。XCTest runner 在建立连接前退出（code 74），测试方法未运行，不能算 UI 测试通过。
+- 用户正在使用手机，要求先结束检查，因此停止镜像与进一步真机操作检查。
+- 未配置真实模型服务，未验证真实服务端回答。
+
+本地证据在忽略的 `build/` 目录：`ios-build.log`、`ios-release.log`、`install-release.json`、`launch-release.json`、`installed-apps.json`、`iphone-math-home.png`、`ios-test-retry.log`。

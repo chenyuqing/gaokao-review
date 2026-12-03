@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 15,
+  "kind": "transcription",
+  "markdown": "### 考点三 不等式性质的综合应用\n\n【例 3】 (1)(多选)已知 $-1<a<5, -3<b<1$, 则以下结论正确的是 ( )\nA. $-15<ab<5$\nB. $-4<a+b<6$\nC. $-2<a-b<8$\nD. 当 $b\\ne 0$ 时, $-\\frac{5}{3}<\\frac{a}{b}<5$\n\n(2)民宿的改造中, 窗户面积与地板面积之比越大, 采光效果越好. 现有一地板面积为 180 平方米的民宿需要同时增加窗户和地板的面积, 已知地板增加的面积是窗户增加的面积的 2 倍, 且民宿改造后的采光效果不逊于改造前, 则改造前的窗户面积最大为______平方米.\n\n【感悟进阶】 求代数式的取值范围时应注意的事项\n(1)必须依照不等式的性质;\n(2)在多次运用不等式的性质时有可能扩大变量的取值范围, 解决途径是利用整体思想, 通过“一次性”不等关系的运算求得整体的范围.\n\n【训练】 1. 设 $\\alpha\\in \\left(-\\frac{\\pi}{6}, \\frac{\\pi}{2}\\right), \\beta\\in [0, \\pi]$, 则 $2\\alpha-\\frac{\\beta}{3}$ 的取值范围是 ( )\nA. $\\left(0, \\frac{2\\pi}{3}\\right)$\nB. $\\left(-\\frac{\\pi}{3}, \\frac{2\\pi}{3}\\right)$\nC. $\\left[-\\frac{\\pi}{3}, \\frac{2\\pi}{3}\\right)$\nD. $\\left(-\\frac{2\\pi}{3}, \\pi\\right)$\n\n2. 已知实数 $a, b$ 满足 $a-b\\in [0,1], a+b\\in [2,4]$, 则 $a$ 的取值范围为______, $4a-2b$ 的取值范围是______.\n\n温馨提示 巩固提升 $\\Rightarrow$ 请做: 第一章 第 3 讲\n\n# 第 4 讲 基本不等式\n\n**课标要求** 1. 了解基本不等式的推导过程. 2. 掌握基本不等式 $\\sqrt{ab}\\leqslant \\frac{a+b}{2}(a,b>0)$. 3. 结合具体实例, 能用基本不等式解决简单的最大值或最小值问题.\n\n## 必备知识 · 自主排查\n\n### 知识梳理\n\n1. 基本不等式: $\\sqrt{ab}\\leqslant \\frac{a+b}{2}$\n(1)基本不等式成立的条件是 $\\boxed{1}$______;\n(2)等号成立的条件是: 当且仅当 $\\boxed{2}$______时取等号;\n(3)其中 $\\boxed{3}$______叫做正数 $a, b$ 的算术平均数, $\\boxed{4}$______叫做正数 $a, b$ 的几何平均数.\n\n**提醒** 应用基本不等式求最值要注意: “一正, 二定, 三相等”, 忽略某个条件, 就会出错.\n\n2. 基本不等式与最值\n已知 $x>0, y>0$, 则\n(1)如果 $xy$ 是定值 $p$, 那么当且仅当 $x=y$ 时,\n$x+y$ 有最小值是 $\\boxed{5}$\n(简记: 积定和最小);\n(2)如果 $x+y$ 是定值 $q$, 那么当且仅当 $x=y$ 时, $xy$ 有最大值是 $\\boxed{6}$\n(简记: 和定积最大).\n\n**常用结论**\n1. $\\frac{b}{a}+\\frac{a}{b}\\geqslant 2(ab>0)$.\n2. $ab\\leqslant \\left(\\frac{a+b}{2}\\right)^2 (a, b\\in\\mathbf{R})$.\n3. $\\frac{a^2+b^2}{2}\\geqslant \\left(\\frac{a+b}{2}\\right)^2 (a, b\\in\\mathbf{R})$.\n4. $\\sqrt{\\frac{a^2+b^2}{2}}\\geqslant \\frac{a+b}{2}\\geqslant \\sqrt{ab}(a>0, b>0)$.\n以上不等式等号成立的条件均为 $a=b$.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/015.webp",
+    "sha256": "be069398a136a1aea498b9dbcf38fff989134cf9e1131be9a17fecad6edba10b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 3878,
+      "total_tokens": 5309,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2785
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

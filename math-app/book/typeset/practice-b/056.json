@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 56,
+  "kind": "transcription",
+  "markdown": "**B 综合运用**\n\n10.（2026·临沂模拟）设数列$\\{a_n\\}$的前$n$项和为$S_n$，且$S_n+na_n=1$，则满足$S_n>0.99$时，$n$的最小值为（　　）\nA. 49　　　　B. 50\nC. 99　　　　D. 100\n\n11.（2026·湖北重点中学联考）如图，将正奇数进行排列，我们将$3,7,13,21,31,\\cdots$都称为“拐角数”，则下面是“拐角数”的是（　　）\n![题11正奇数排列示意图](figure:fig1)\nA. 55　　　　B. 77\nC. 91　　　　D. 113\n\n12.已知数列$\\{a_n\\}$的各项都为正数，定义：$G_n=\\dfrac{a_1+2a_2+3a_3+\\cdots+na_n}{n}$为数列$\\{a_n\\}$的“匀称值”。若数列$\\{a_n\\}$的“匀称值”为$G_n=n+2$，则$a_{10}=$______.\n\n13.（15分）（1）已知$b_n=\\sin\\left(\\dfrac{n\\pi}{2}\\right)$，$c_n=n$，求数列$\\{b_nc_n\\}$的前40项和$S_{40}$；（7分）\n\n（2）数列$1,2,1,2,\\cdots$的最小正周期是多少？并求这个数列的前$n$项和$T_n$。（8分）\n\n**C 素养提升**\n\n14.（新定义）若项数为$n$的数列$\\{a_n\\}$满足：$a_i=a_{n+1-i}(i=1,2,3,\\cdots,n)$，我们称其为$n$项的“对称数列”。例如：数列$1,2,2,1$为4项的“对称数列”；数列$1,2,3,2,1$为5项的“对称数列”。设数列$\\{c_n\\}$为$2k-1(k\\geq2)$项的“对称数列”，其中$c_1,c_2,c_3,\\cdots,c_k$是公差为2的等差数列，数列$\\{c_n\\}$的最大项为8。若数列$\\{c_n\\}$的前$2k-1$项和为$S_{2k-1}=32$，则$k=$______.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        230,
+        238,
+        370,
+        355
+      ],
+      "caption": "题11正奇数排列示意图",
+      "src": "book/typeset/practice-b/figures/056-fig1.webp",
+      "kind": "source-detail",
+      "width": 243,
+      "height": 287
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/056.webp",
+    "sha256": "c7ad157b9a64f1f5ad27014bd42f7776fb3e97a9e0f079db0a9903ad4bbebd07"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6009,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5381
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 7360
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 264,
+  "kind": "transcription",
+  "markdown": "### 类型二 信息科技情境类新定义\n\n**例2** (2026·昆明月考)哈希表是一种利用键值的映射关系，将数据存储在特定位置的数据结构，常用的方法之一是“除留余数法”。例如，当除数为3时，键值为13的数据应存放于位置1中$(13\\div3\\text{余}1)$，从而可直接依据键值快速定位数据位置，多个数据可映射到同一位置(如键值10和13均映射到同一位置)。现有一个容量为7个位置(编号$0\\sim6$)的哈希表，以除留余数法(除数为7)进行映射，需要存储22个数据。设这7个位置存放的数据个数分别为$a_0,a_1,a_2,a_3,a_4,a_5,a_6$，则下列说法中正确的是 ( )\n\nA. 至少有1个位置存放了不少于5个数据\n\nB. 若这22个数据的键值恰好是$0\\sim44$间的所有奇数，则$a_0\\sim a_6$的中位数为2\n\nC. 若$a_0\\sim a_6$的方差为$s^2$，则$s^2$的最小值为0，最大值为$\\frac{2904}{49}$\n\nD. 若$a_0\\sim a_6$的极差为5，则最多有2个位置没有存放数据\n\n【解读新定义】 哈希表的数据存储规则：除以同一个数字余数相同的数存储在同一位置。由此找除以7的余数的特征即可。\n\n### 类型三 融合类新定义\n\n**例3** (2026·南京月考)定义1：已知向量 $a=(x_1,y_1),b=(x_2,y_2)$，我们把 $x_1y_2-x_2y_1$ 称为向量 $a$ 与 $b$ 的叉乘积，记作 $a\\times b$。定义2：具有某种共同性质的所有曲线的集合叫做曲线系，曲线系通常用含有参数的方程来表示。如：以定点 $(p,q)$ 为圆心的圆系方程可以记作 $O_n:(x-p)^2+(y-q)^2=r_n^2\\,(n\\in\\mathbb{N}^*)$。已知离心率 $e=\\frac{\\sqrt2}{2}$，焦点在 $x$ 轴上的椭圆系 $C_n:\\frac{x^2}{a_{n+1}}+\\frac{y^2}{a_n}=1\\,(n\\in\\mathbb{N}^*)$，记椭圆 $C_n$ 的左、右顶点分别为 $A_n,B_n$，上顶点为 $H_n$，且 $\\overrightarrow{H_1A_1}\\cdot\\overrightarrow{H_1B_1}=4\\sqrt2$。\n\n(1)求数列 $\\{a_n\\}$ 的通项公式；\n\n(2)$P_n(\\sqrt{a_n},y_n)(y_n>0)$ 为椭圆 $C_n$ 上的点，斜率为 $\\frac{\\sqrt2}{2}$ 的直线 $l$ 交椭圆 $C_n$ 于 $E_n,F_n$ 两点。\n\n①若直线 $P_nE_n$ 和 $P_nF_n$ 的斜率均存在，求直线 $P_nE_n$ 与 $P_nF_n$ 的斜率之和；\n\n②已知 $O$ 为坐标原点，直线 $E_nF_n$ 与 $x$ 轴交于点 $(b_n,0)$，若 $\\lvert\\overrightarrow{OE_n}\\times\\overrightarrow{OF_n}\\rvert=2^{n+\\frac12}$，证明：$\\sum_{i=1}^{n}\\frac{2}{b_i^2-2}<2$。\n\n【解读新定义】 向量 $a=(x_1,y_1),b=(x_2,y_2)$ 叉乘积的坐标运算为 $x_1y_2-x_2y_1$，解题时代入公式求值即可。满足某种共性的所有曲线可用曲线系方程表示，本题中给出了焦点在 $x$ 轴上，离心率 $e=\\frac{\\sqrt2}{2}$ 的椭圆系方程，解题时，可通过对 $n$ 赋值，数形结合理解新定义。\n\n**温馨提示** 巩固提升 请做：新定义问题",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/264.webp",
+    "sha256": "0758e5d75f66db0c9eb83d634966effa749bad153e2cb159c537fe49b870aeb9"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 9194,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8183
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 10545
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

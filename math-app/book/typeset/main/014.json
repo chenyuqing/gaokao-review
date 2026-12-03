@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 14,
+  "kind": "transcription",
+  "markdown": "### 核心考点 · 师生共研\n\n### 考点一 比较两个数(式)的大小\n\n**例1** (1)设 $a,b,c$ 的平均数为 $M$, $a$ 与 $b$ 的平均数为 $N$, $N$ 与 $c$ 的平均数为 $P$. 若 $a>b>c$, 则 ( )\n\nA. $N<P$  B. $P<M$\nC. $N<M$  D. $M+N<2P$\n\n(2)若 $a>0,b>0$, 则 $p=(ab)^{\\frac{a+b}{2}}$ 与 $q=a^a b^b$ 的大小关系是 ( )\n\nA. $p\\ge q$  B. $p\\le q$\nC. $p>q$  D. $p<q$\n\n【感悟进阶】\n\n比较两个数(式)大小的方法\n\n- 作差法：①作差；②变形；③判断差与0的大小关系；④得出结论\n- 作商法：①作商；②变形；③判断商与1的大小关系；④得出结论\n- 构造函数：将欲比较大小的数(式)视为函数值，利用函数的单调性比较大小\n\n**训练** 1. 若 $a,b\\in[0,+\\infty)$, $A=\\sqrt{a}+\\sqrt{b}$, $B=\\sqrt{a+b}$, 则 ( )\n\nA. $A\\le B$  B. $A\\ge B$\nC. $A<B$  D. $A>B$\n\n2. 若 $a=\\frac{\\ln 3}{3}$, $b=\\frac{\\ln 2}{2}$, 则 $a$ 与 $b$ 的大小关系是 _________.(用\">\"连接)\n\n### 考点二 不等式的基本性质\n\n**例2** (1)(多选)设 $a,b,c,d$ 为实数, 且 $a>b>0>c>d$, 则下列不等式正确的是 ( )\n\nA. $ac<bc$  B. $a-b<c-d$\nC. $ad>bc$  D. $\\frac{c}{a}-\\frac{d}{b}>0$\n\n(2)(多选)(2026·赤峰月考)已知实数 $a,b,c$ 满足 $a>b>c$, 且 $a+b+c=0$, 则下列结论中正确的是 ( )\n\nA. $a+b>0$  B. $ac<bc$\nC. $\\frac{1}{a-b}>\\frac{1}{b-c}$  D. $(a-c)(b-c)<\\frac{9}{4}c^2$\n\n【感悟进阶】 利用不等式的性质判断命题真假的两种方法\n\n(1)直接法:对于命题正确的,要利用不等式的相关性质证明;对于命题错误的,只需举出一个反例即可.\n\n(2)特殊值法:利用特殊值法排除错误选项.\n\n**训练** 1.(多选)(2026·长春月考)下列说法正确的是 ( )\n\nA. 若 $a>b>0$, 则 $ac^2>bc^2$\n\nB. 若 $a<b<0$, 则 $a^2>ab>b^2$\n\nC. 若 $a>b$ 且 $\\frac{1}{a}>\\frac{1}{b}$, 则 $ab<0$\n\nD. 若 $a>b>c>0$, 则 $\\frac{a}{b}<\\frac{a+c}{b+c}$\n\n2. 已知 $a>b>0$, $c<d<0$, $e<0$, 求证: $\\frac{e}{a-c}>\\frac{e}{b-d}$.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/014.webp",
+    "sha256": "cfeadc1a8fb72346741be5f034a52339bc72b17625b9a81489bdcd1bee14d499"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9245,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8359
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 10596
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

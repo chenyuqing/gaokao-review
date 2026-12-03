@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 21,
+  "kind": "transcription",
+  "markdown": "**训练**　已知二次函数的图象过点 $(-3,0),(1,0)$，且顶点到 $x$ 轴的距离为 $2$，则二次函数的解析式为 $\\underline{\\qquad\\qquad}$。\n\n**考点二　二次函数的图象**\n\n**例2**　（多选）已知函数 $f(x)=ax^2+bx+c$ 的图象如图所示，则（　　）\n\n![例2的二次函数图象](figure:fig1)\n\nA. $b>0$\n\nB. $c>0$\n\nC. $2b+c<0$\n\nD. $f\\left(\\frac{3}{2}+x\\right)=f\\left(\\frac{3}{2}-x\\right)$\n\n【感悟进阶】　识别二次函数图象应学会“三看”\n\n| 观察方法 | 内容 |\n| --- | --- |\n| 一看<br>符号 | 看二次项系数的符号，它确定了二次函数图象的开口方向 |\n| 二看<br>对称轴 | 看对称轴，它确定了二次函数图象的位置 |\n| 三看<br>特殊点 | 看函数图象上的一些特殊点，如函数图象与 $y$ 轴的交点、与 $x$ 轴的交点、函数图象的最高点或最低点等 |\n\n**训练**　1. 已知函数 $f(x)=ax^2+bx+c$，若 $a>b>c$，且 $a+b+c=0$，则函数 $f(x)$ 的图象可能是（　　）\n\nA. ![训练1选项A的二次函数图象](figure:fig2)\nB. ![训练1选项B的二次函数图象](figure:fig3)\nC. ![训练1选项C的二次函数图象](figure:fig4)\nD. ![训练1选项D的二次函数图象](figure:fig5)\n\n2. （多选）二次函数 $y=ax^2+bx+c$ 的图象如图所示，则下列说法正确的是（　　）\n\n![训练2的二次函数图象](figure:fig6)\n\nA. $2a+b=0$\nB. $4a+2b+c<0$\nC. $9a+3b+c<0$\nD. $abc<0$\n\n**考点三　二次函数的性质**\n\n**例3**　已知函数 $f(x)=ax^2-2ax+2+b(a>0)$，若 $f(x)$ 在区间 $[2,3]$ 上有最大值 $5$，最小值 $2$。\n\n(1) 求 $a,b$ 的值；\n\n(2) 若 $g(x)=f(x)-mx$ 在 $[2,4]$ 上单调，求 $m$ 的取值范围。\n\n【感悟进阶】　二次函数性质问题的类型及求解策略\n\n(1) 类型：①对称轴和区间都是固定的；②对称轴动，区间固定；③对称轴固定，区间动。\n\n(2) 求解策略：抓住“三点一轴”数形结合，三点是指区间两个端点和中点，一轴指的是对称轴。结合配方法，根据函数的单调性及分类讨论的思想求解。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        361,
+        170,
+        493,
+        300
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/021-fig1.svg",
+      "kind": "source-trace",
+      "width": 254,
+      "height": 397,
+      "sourceDetail": "book/typeset/main/figures/021-fig1.webp",
+      "cropPixels": [
+        607,
+        413,
+        861,
+        810
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "803635bd7d7e22d94ff6efccef2dca4ecd40d6f5de0b7d07104f48812be4b65a"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        90,
+        715,
+        181,
+        800
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/021-fig2.svg",
+      "kind": "source-trace",
+      "width": 180,
+      "height": 227,
+      "sourceDetail": "book/typeset/main/figures/021-fig2.webp",
+      "cropPixels": [
+        151,
+        1751,
+        331,
+        1978
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "17bebc14d0083258a33efc64a95a480325daa6018c131c2b02795b75676e441b"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        201,
+        715,
+        292,
+        800
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/021-fig3.svg",
+      "kind": "source-trace",
+      "width": 193,
+      "height": 226,
+      "sourceDetail": "book/typeset/main/figures/021-fig3.webp",
+      "cropPixels": [
+        319,
+        1751,
+        512,
+        1977
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "e51c1cb255166855012e32f465b078a8db0eb38a8b4c6534e11a62faa66dd91c"
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        313,
+        715,
+        403,
+        800
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/021-fig4.svg",
+      "kind": "source-trace",
+      "width": 230,
+      "height": 225,
+      "sourceDetail": "book/typeset/main/figures/021-fig4.webp",
+      "cropPixels": [
+        477,
+        1751,
+        707,
+        1976
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "5852f604fb3bee58cfd97358f4f52d09d8b35d5712ef67aada60a1dd22ee8e9c"
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        424,
+        715,
+        514,
+        800
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/021-fig5.svg",
+      "kind": "source-trace",
+      "width": 253,
+      "height": 224,
+      "sourceDetail": "book/typeset/main/figures/021-fig5.webp",
+      "cropPixels": [
+        645,
+        1751,
+        898,
+        1975
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "397e43935541ae2119e5fb4fb5b543336a0416246543454193c1c4a53f420f6d"
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        361,
+        815,
+        493,
+        915
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/021-fig6.svg",
+      "kind": "source-trace",
+      "width": 239,
+      "height": 349,
+      "sourceDetail": "book/typeset/main/figures/021-fig6.webp",
+      "cropPixels": [
+        622,
+        1992,
+        861,
+        2341
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "b9306120d10357611051a1e171f135623a6484ed826035fbfa99c30a1e93fad7"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/021.webp",
+    "sha256": "a8084be0c70b25343d331e7f750fa5ad3e07f7efd961da13eb69182a799571c2"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 13775,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 15126
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

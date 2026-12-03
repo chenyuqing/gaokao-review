@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 17,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】 运用代换法求最值的步骤\n(1)根据已知条件或其变形确定定值(常数).\n(2)把确定的定值(常数)变形为 1.\n(3)把“1”的表达式与所求最值的表达式相乘或相除,进而构造和或积的形式.\n(4)利用基本不等式求解最值.\n\n训练 已知 $0<x<1$,则 $\\frac{1}{x}+\\frac{4}{1-x}$ 的最小值是_______.\n\n考点四 消元法或换元法求最值\n例4 已知 $x>0,y>0,x+3y+xy=9$,则 $x+3y$ 的最小值为_______.\n\n【感悟进阶】 利用消元法、换元法求最值的方法\n(1)消元法,即根据条件建立两个量之间的函数关系,然后代入代数式转化为函数的最值求解.有时会出现多元的问题,解决方法是消元后利用基本不等式求解.\n(2)换元法,求较复杂的式子的最值时,通常利用换元法将式子恰当变形,简化式子,再利用基本不等式求解.\n\n训练 1. 设 $x>0,y>0,xy=2x+y+16$,则 $xy$ 的最小值为 ( )\nA. $\\frac{3+\\sqrt{73}}{2}$\nB. $4\\sqrt{2}$\nC. $\\frac{41+3\\sqrt{73}}{2}$\nD. $32$\n\n2. 若正数 $x,y$ 满足 $x^2-2xy+2=0$,则 $x+y$ 的最小值是_______.\n\n温馨提示 巩固提升 $\\rightarrow$ 请做: 第一章 第 4 讲\n\n第 5 讲 基本不等式的应用\n\n课标要求 1. 掌握基本不等式及其常见变形. 2. 会求与基本不等式有关的恒(能)成立问题. 3. 掌握基本不等式在实际问题中的应用.\n\n考点一 基本不等式的变形应用 考教衔接\n例1 (多选)(2020·新高考Ⅰ卷)已知 $a>0,b>0$,且 $a+b=1$,则 ( )\nA. $a^2+b^2\\geqslant \\frac{1}{2}$\nB. $2^{a-b}>\\frac{1}{2}$\nC. $\\log_2 a+\\log_2 b\\geqslant -2$\nD. $\\sqrt{a}+\\sqrt{b}\\leqslant \\sqrt{2}$\n\n细研真题\n真题源于教材人教 B 版必修第一册 $\\mathrm{P}_{79}$ 例 6.\n已知 $a,b\\in \\mathbf{R}$.求证:\n(1) $(a+b)^2\\geqslant 4ab$;\n(2) $2(a^2+b^2)\\geqslant (a+b)^2$.\n$\\diamondsuit$ 相似度 两题在核心考点、解题工具和思路上有不少相似之处,均以基本不等式为主要工具,通过对不等式进行“两边加减项”“结合已知条件代换”等推导结论.\n\n$\\diamondsuit$ 变式点 真题变式的核心要保留定值关系(或可转化为定值的关系),通过“改变约束关系(‘等量’到‘不等量’或增加参数)”“结合实际场景”或“引入新知识点”等进行变式.\n[变式] (多选)已知正实数 $a,b$ 满足 $a+b=1$,则下列不等式中正确的是 ( )\nA. $ab\\leqslant \\frac{1}{4}$\nB. $2a^2+2b^2\\geqslant 1$\nC. $a(b+1)<1$\nD. $\\frac{b}{a}+\\frac{2}{b}\\geqslant 5$\n\n【感悟进阶】 基本不等式的常见变形\n(1) $ab\\leqslant \\left(\\frac{a+b}{2}\\right)^2\\leqslant \\frac{a^2+b^2}{2}$.\n(2) $\\frac{2}{\\frac{1}{a}+\\frac{1}{b}}\\leqslant \\sqrt{ab}\\leqslant \\frac{a+b}{2}\\leqslant \\sqrt{\\frac{a^2+b^2}{2}}$ ($a>0,b>0$).\n\n训练 (2025·北京卷)已知 $a>0,b>0$,则 ( )\nA. $a^2+b^2>2ab$\nB. $\\frac{1}{a}+\\frac{1}{b}\\geqslant \\frac{1}{ab}$\nC. $a+b>\\sqrt{ab}$\nD. $\\frac{1}{a}+\\frac{1}{b}\\leqslant \\frac{2}{\\sqrt{ab}}$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/017.webp",
+    "sha256": "ad6ea9566b184aa5d13342319902c6da6a11830f540a33afc814dbae18e646d5"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 2552,
+      "total_tokens": 3983,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1371
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

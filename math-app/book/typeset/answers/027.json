@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 27,
+  "kind": "transcription",
+  "markdown": "令 $m(x)=\\ln x+1-\\frac{1}{x^2}(x>0)$，$m'(x)=\\frac{1}{x}+\\frac{2}{x^3}$，$m'(x)>0$，$m(x)$ 单调递增，$m(1)=0$，\n\n当 $x\\in(0,1)$ 时，$m(x)=t'(x)<0$，$t(x)$ 单调递减，当 $x\\in(1,+\\infty)$ 时，$m(x)=t'(x)>0$，$t(x)$ 单调递增，所以 $t(x)_{\\min}=t(1)=0$，\n\n所以 $t(x)=x\\ln x-1+\\frac{1}{x}\\ge t(1)=0$，\n\n所以 $f(x)\\ge x-1$。\n\n[训练]证明:设\n$$g(x)=f(\\ln a-x)-f(\\ln a+x)$$\n$$=-\\ln a-x+\\frac{a}{e^{\\ln a-x}}-\\left(\\ln a+x+\\frac{a}{e^{\\ln a+x}}\\right)$$\n$$=-2x+e^x-\\frac{1}{e^x},x>0,$$\n\n所以 $g'(x)=-2+e^x+\\frac{1}{e^x}$，\n\n易知 $e^x>0$，$\\frac{1}{e^x}>0$，所以由基本不等式可得\n$$g'(x)=-2+e^x+\\frac{1}{e^x}\\ge-2+2\\sqrt{e^x\\cdot\\frac{1}{e^x}}=0,$$\n\n当且仅当 $e^x=\\frac{1}{e^x}$，即 $x=0$ 时取等号，\n\n所以当 $x>0$ 时，$g'(x)>0$，所以 $g(x)$ 在 $(0,+\\infty)$ 上单调递增，所以 $g(x)>g(0)=0$，\n\n所以 $f(\\ln a-x)>f(\\ln a+x)$。\n\n[技法二]\n\n[例2][解] (1)由题意知，$x\\in(0,+\\infty)$，\n\n$f'(x)=\\ln x+2$，令 $f'(x)=0$，解得 $x=\\frac{1}{e^2}$，\n\n当 $x\\in\\left(0,\\frac{1}{e^2}\\right)$ 时，$f'(x)<0$，$f(x)$ 单调递减；\n\n当 $x\\in\\left(\\frac{1}{e^2},+\\infty\\right)$ 时，$f'(x)>0$，$f(x)$ 单调递增，\n\n所以 $f(x)_{\\min}=f\\left(\\frac{1}{e^2}\\right)=-\\frac{1}{e^2}$。\n\n(2)证明:因为 $x>0$，所以只需证明 $x\\ln x+x>\\frac{x}{e^{x+1}}-\\frac{2}{e^2}$，设 $g(x)=\\frac{x}{e^{x+1}}-\\frac{2}{e^2},x>0$，\n\n则 $g'(x)=\\frac{1-x}{e^{x+1}}$，当 $x\\in(0,1)$ 时，$g'(x)>0$，$g(x)$ 单调递增，当 $x\\in(1,+\\infty)$ 时，$g'(x)<0$，$g(x)$ 单调递减，所以 $g(x)_{\\max}=g(1)=-\\frac{1}{e^2}$，\n\n所以 $g(x)\\le-\\frac{1}{e^2}$，\n\n由(1)知 $f(x)=x\\ln x+x\\ge-\\frac{1}{e^2}$。\n\n又因为 $g(x)\\le-\\frac{1}{e^2}$ 取等号时，$x=1$，\n\n$f(x)\\ge-\\frac{1}{e^2}$ 取等号时，$x=\\frac{1}{e^2}$，\n\n所以等号不能同时取到，\n\n故 $x\\ln x+x>\\frac{x}{e^{x+1}}-\\frac{2}{e^2}$，则原不等式得证。\n\n[训练]证明:当 $x>0$ 时，要证 $f(x)<xe^x+\\frac{1}{e}$，只需证 $ex-\\ln x<e^x+\\frac{1}{ex}$，\n\n即 $ex-e^x<\\ln x+\\frac{1}{ex}$，\n\n令 $h(x)=\\ln x+\\frac{1}{ex}(x>0)$，\n\n则 $h'(x)=\\frac{ex-1}{ex^2}$，\n\n当 $x\\in\\left(0,\\frac{1}{e}\\right)$ 时，$h'(x)<0$，$h(x)$ 单调递减，当 $x\\in\\left(\\frac{1}{e},+\\infty\\right)$ 时，$h'(x)>0$，$h(x)$ 单调递增，则 $h(x)_{\\min}=h\\left(\\frac{1}{e}\\right)=0$，所以 $\\ln x+\\frac{1}{ex}\\ge0$。\n\n再令 $\\varphi(x)=ex-e^x(x>0)$，则 $\\varphi'(x)=e-e^x$，\n\n当 $x\\in(0,1)$ 时，$\\varphi'(x)>0$，$\\varphi(x)$ 单调递增，当 $x\\in(1,+\\infty)$ 时，$\\varphi'(x)<0$，$\\varphi(x)$ 单调递减，则 $\\varphi(x)_{\\max}=\\varphi(1)=0$，所以 $ex-e^x\\le0$。\n\n因为 $h(x)$ 与 $\\varphi(x)$ 不同时为 $0$，\n\n所以 $ex-e^x<\\ln x+\\frac{1}{ex}$，故原不等式成立。\n\n[微拓展] 与 $e^x,\\ln x$ 有关的不等式\n\n[类型一]\n\n[例1][解析] 因为 $e^x\\ge x+1$，当且仅当 $x=0$ 时等号成立，所以 $b=e^{0.01}>0.01+1=1.01$\n\n$=a$，故 $b>a$；又 $\\sqrt{x}\\le\\frac{1+x}{2}$，当且仅当 $x=1$ 时等号成立，则 $c=\\sqrt{1.02}<\\frac{1+1.02}{2}=1.01$\n\n$=a$，故 $c<a$。综上，$b>a>c$。\n\n【答案】C\n\n[类型二]\n\n[例2][解] (1)由题意得，$\\forall x\\in(1,+\\infty)$，$f'(x)=\\frac{1}{x}-a\\le0$ 恒成立，\n\n即 $\\forall x\\in(1,+\\infty)$，$a\\ge\\frac{1}{x}$ 恒成立。\n\n因为 $x>1$，所以 $0<\\frac{1}{x}<1$，所以 $a\\ge1$，即实数 $a$ 的取值范围为 $[1,+\\infty)$。\n\n(2)证明:由(1)得，当 $a=1$ 时，$f(x)$ 在 $(1,+\\infty)$ 上单调递减，所以 $f(x)=\\ln x-(x-1)<f(1)=0$，可得 $\\ln x<x-1(x>1)$，\n\n令 $x=1+\\frac{1}{2^n}$，则 $\\ln\\left(1+\\frac{1}{2^n}\\right)<\\frac{1}{2^n}$，\n\n所以 $\\ln\\left(1+\\frac{1}{2}\\right)+\\ln\\left(1+\\frac{1}{2^2}\\right)+\\ln\\left(1+\\frac{1}{2^3}\\right)+\\cdots+\\ln\\left(1+\\frac{1}{2^n}\\right)$\n\n$<\\frac{1}{2}+\\frac{1}{2^2}+\\frac{1}{2^3}+\\cdots+\\frac{1}{2^n}$\n\n$=1-\\frac{1}{2^n}<1$，即 $\\ln\\left[\\left(1+\\frac{1}{2}\\right)\\left(1+\\frac{1}{2^2}\\right)\\left(1+\\frac{1}{2^3}\\right)\\cdots\\left(1+\\frac{1}{2^n}\\right)\\right]<\\ln e$，所以 $\\left(1+\\frac{1}{2}\\right)\\left(1+\\frac{1}{2^2}\\right)\\left(1+\\frac{1}{2^3}\\right)\\cdots\\left(1+\\frac{1}{2^n}\\right)<e$，所以 $\\left(1+\\frac{1}{2}\\right)\\left(1+\\frac{1}{2^2}\\right)\\left(1+\\frac{1}{2^3}\\right)\\cdots\\left(1+\\frac{1}{2^n}\\right)<e$ 对任意的 $n\\in\\mathbb{N}^*$ 恒成立。\n\n[训练]\n\n1. 解析:选 B。设 $f(x)=e^x-x$，则 $f'(x)=e^x-1$，当 $x<0$ 时，$f'(x)<0$，当 $x>0$ 时，$f'(x)>0$，所以函数 $f(x)$ 在 $(-\\infty,0)$ 上单调递减，在 $(0,+\\infty)$ 上单调递增，所以 $f(x)\\ge f(0)=1>0$，即 $e^x>x$，因为 $c=e^a>a$，又 $\\ln b=c$，所以 $b=e^c>c$，所以 $a<c<b$。\n\n2. 证明:要证明 $f(x)+e^x>x^2+x+2$，\n\n只需证明 $e^x-\\ln x-2>0$，\n\n先证明当 $x>0$ 时，$e^x>x+1$，\n\n令 $g(x)=e^x-x-1(x>0)$，则 $g'(x)=e^x-1$，\n\n当 $x>0$ 时，$g'(x)>0$，$g(x)$ 单调递增，\n\n所以当 $x>0$ 时，$g(x)>g(0)=0$，即 $e^x>x+1$，\n\n所以 $e^x-\\ln x-2>x+1-\\ln x-2=x-\\ln x-1$。\n\n所以只需证明 $x-\\ln x-1\\ge0(x>0)$，\n\n令 $h(x)=x-\\ln x-1(x>0)$，\n\n则 $h'(x)=1-\\frac{1}{x}=\\frac{x-1}{x}(x>0)$，易知 $h(x)$\n\n在 $(0,1)$ 上单调递减，在 $(1,+\\infty)$ 上单调递增，所以 $h(x)\\ge h(1)=0$，即 $x-\\ln x-1\\ge0$ 成立，所以 $f(x)+e^x>x^2+x+2$ 成立。\n\n### 第9讲 培优课——函数的零点\n\n[技法一]\n\n[例1][解] (1)当 $a=1$ 时，$f(x)=x(\\ln x)^2$，\n\n定义域为 $(0,+\\infty)$，$f'(x)=1-\\frac{2\\ln x}{x}$。\n\n$f'(1)=1$，$f(1)=1$，则所求的切线方程为\n\n$y-1=x-1$，即 $x-y=0$。\n\n(2)由 $f(x)=0$，可得 $a=\\frac{(\\ln x)^2}{x}$，令 $g(x)=\\frac{(\\ln x)^2}{x}(x>0)$，$f(x)$ 有 $3$ 个零点等价于 $g(x)$ 的图象与直线 $y=a$ 有 $3$ 个交点。\n\n$$g'(x)=\\frac{2\\ln x\\cdot x-(\\ln x)^2}{x^2}=\\frac{\\ln x(2-\\ln x)}{x^2}.$$\n\n由 $g'(x)=0$，得 $x=1$ 或 $x=e^2$。\n\n当 $x$ 变化时，$g'(x)$，$g(x)$ 的变化如表所示：\n\n| $x$ | $(0,1)$ | $1$ | $(1,e^2)$ | $e^2$ | $(e^2,+\\infty)$ |\n|---|---|---|---|---|---|\n| $g'(x)$ | $-$ | $0$ | $+$ | $0$ | $-$ |\n| $g(x)$ | 单调递减 | $0$ | 单调递增 | $\\frac{4}{e^2}$ | 单调递减 |\n\n且 $x\\to0^+$ 时，$g(x)\\to+\\infty$，$x\\to+\\infty$ 时，$g(x)\\to0$。\n\n故 $g(x)$ 的大致图象如图，\n\n![函数 $g(x)=\\frac{(\\ln x)^2}{x}$ 的大致图象](figure:fig1)\n\n由图可知 $a$ 的取值范围是 $\\left(0,\\frac{4}{e^2}\\right)$。\n\n[训练]解:令 $f(x)=ax-\\ln x-2=0$，因为 $x>0$，所以 $a=\\frac{\\ln x+2}{x}$，令 $g(x)=\\frac{\\ln x+2}{x}$，\n\n$x>0$，则 $g'(x)=\\frac{-1-\\ln x}{x^2}$，令 $g'(x)>0$，则 $0<x<\\frac{1}{e}$；令 $g'(x)<0$，则 $x>\\frac{1}{e}$，故 $g(x)$\n\n在 $\\left(0,\\frac{1}{e}\\right)$ 上单调递增，在 $\\left(\\frac{1}{e},+\\infty\\right)$ 上单调递减，从而 $g(x)_{\\max}=g\\left(\\frac{1}{e}\\right)=e$，当 $x\\to0^+$ 时，$g(x)\\to-\\infty$，当 $x\\to+\\infty$ 时，$g(x)\\to0$，函数 $g(x)$ 的大致图象如图所示，\n\n![函数 $g(x)=\\frac{\\ln x+2}{x}$ 的大致图象及直线 $y=a$](figure:fig2)\n\n因此当 $a>e$ 时，直线 $y=a$ 与 $y=g(x)$ 的图象没有交点；当 $a=e$ 或 $a\\le0$ 时，直线 $y=a$ 与 $y=g(x)$ 的图象有 $1$ 个交点；当 $0<a<e$ 时，直线 $y=a$ 与 $y=g(x)$ 的图象有 $2$ 个交点。综上，当 $a>e$ 时，函数 $f(x)$ 没有零点；当 $a=e$ 或 $a\\le0$ 时，函数 $f(x)$ 有 $1$ 个零点；当 $0<a<e$ 时，函数 $f(x)$ 有 $2$ 个零点。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        750,
+        547,
+        856,
+        603
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/027-fig1.webp",
+      "kind": "source-detail",
+      "width": 209,
+      "height": 153,
+      "sourceDetail": "book/typeset/answers/figures/027-fig1.webp",
+      "cropPixels": [
+        1290,
+        1333,
+        1499,
+        1486
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        822,
+        778,
+        940,
+        833
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/027-fig2.webp",
+      "kind": "source-detail",
+      "width": 224,
+      "height": 176,
+      "sourceDetail": "book/typeset/answers/figures/027-fig2.webp",
+      "cropPixels": [
+        1416,
+        1877,
+        1640,
+        2053
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/027.webp",
+    "sha256": "62dfd350ffc3e7ff9979e4e2cbba2eca3c83a3cffc01b9a0a84b01a8d3fb1182"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19357,
+      "completion_tokens_details": {
+        "reasoning_tokens": 15920
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4224
+      },
+      "total_tokens": 23825
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

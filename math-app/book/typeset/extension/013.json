@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 13,
+  "kind": "transcription",
+  "markdown": "拓展 11 等和线定理\n\n[定理]\n(1) 其和为 1 的等和线\n点 \\(O,A,B\\) 为平面上不共线的三个点, 则 \\(\\overrightarrow{OC}=t\\overrightarrow{OA}+(1-t)\\overrightarrow{OB}\\Leftrightarrow\\) 点 \\(C\\) 在直线 \\(AB\\) 上.\n(2) 其和为 \\(k\\) 的等和线\n点 \\(O,A,B\\) 为平面上不共线的三个点, 则 \\(\\overrightarrow{OC}=t\\overrightarrow{OA}+(k-t)\\overrightarrow{OB}(k\\ne1,k\\in\\mathbf{R})\\Leftrightarrow\\) 点 \\(C\\) 的轨迹是平行于直线 \\(AB\\) 的一条直线.\n\n证明: (1) 因为 \\(\\overrightarrow{OC}=t\\overrightarrow{OA}+(1-t)\\overrightarrow{OB}\\), 所以 \\(\\overrightarrow{OC}-\\overrightarrow{OB}=t(\\overrightarrow{OA}-\\overrightarrow{OB})\\), 所以 \\(\\overrightarrow{BC}=t\\overrightarrow{BA}\\), 所以点 \\(C\\) 在直线 \\(AB\\) 上. 把推导步骤反过去就能知道从右往左推也是正确的.\n(2) ① 当 \\(k=0\\) 时, \\(\\overrightarrow{OC}=t(\\overrightarrow{OA}-\\overrightarrow{OB})=t\\overrightarrow{BA}\\), 所以点 \\(C\\) 的轨迹是过点 \\(O\\) 且平行于直线 \\(AB\\) 的一条直线(如图1).\n\n![图1](figure:fig1)\n![图2](figure:fig2)\n\n② 当 \\(k\\ne0\\) 且 \\(k\\ne1\\) 时, 取两点 \\(A_1,B_1\\) 使得 \\(\\overrightarrow{OA_1}=k\\overrightarrow{OA}\\), \\(\\overrightarrow{OB_1}=k\\overrightarrow{OB}\\), 因为 \\(\\overrightarrow{OC}=t\\overrightarrow{OA}+(k-t)\\overrightarrow{OB}\\), 所以 \\(\\overrightarrow{OC}=\\frac{t}{k}\\overrightarrow{OA_1}+\\left(1-\\frac{t}{k}\\right)\\overrightarrow{OB_1}\\), 所以点 \\(C\\) 在直线 \\(A_1B_1\\) 上. 因为 \\(\\overrightarrow{OA_1}=k\\overrightarrow{OA}\\), \\(\\overrightarrow{OB_1}=k\\overrightarrow{OB}\\), 所以 \\(A_1B_1\\parallel AB\\), 所以点 \\(C\\) 的轨迹是平行于直线 \\(AB\\) 的一条直线.\n同样地, 把推导步骤反过去就能知道从右往左推也是正确的.\n\n[性质] 等和线有如下性质：\n(1) 当等和线恰为直线 \\(AB\\) 时, \\(k=1\\);\n(2) 当等和线 \\(A_1B_1\\) 在点 \\(O\\) 和直线 \\(AB\\) 之间时, \\(k\\in(0,1)\\);\n(3) 当直线 \\(AB\\) 在点 \\(O\\) 和等和线 \\(A_1B_1\\) 之间时, \\(k\\in(1,+\\infty)\\);\n(4) 当等和线 \\(A_1B_1\\) 过点 \\(O\\) 时, \\(k=0\\);\n(5) 若两等和线关于点 \\(O\\) 对称, 则它们对应的定值 \\(k\\) 互为相反数;\n(6) 定值 \\(k\\) 与点 \\(O\\) 到等和线的距离有关, \\(\\lvert k\\rvert=\\frac{OA_1}{OA}=\\frac{OB_1}{OB}\\).\n\n**典例 剖析**\n\n【典例】边长为 2 的正六边形 \\(ABCDEF\\) 中, 动圆 \\(Q\\) 的半径为 1, 圆心在线段 \\(CD\\)(含端点)上运动, \\(P\\) 是圆 \\(Q\\) 上及其内部的动点, 设向量 \\(\\overrightarrow{AP}=m\\overrightarrow{AB}+n\\overrightarrow{AF}(m,n\\in\\mathbf{R})\\), 则 \\(m+n\\) 的取值范围是 (    )\n\n![正六边形与圆Q示意图](figure:fig3)\n\nA. \\((1,2]\\)\nB. \\([5,6]\\)\nC. \\([2,5]\\)\nD. \\([3,5]\\)\n\n**方法归纳**\n\n等和线“\\(\\overrightarrow{OC}=t\\overrightarrow{OA}+(k-t)\\overrightarrow{OB}(k\\in\\mathbf{R})\\)”建立了点 \\(C\\) 的轨迹与 \\(k\\) 值的关系. 因此关于等和线就有以下两种应用:\n第一种:在已知点 \\(C\\) 的位置情况下,求 \\(k\\) 的值或范围.\n第二种:在已知 \\(k\\) 的取值情况下,判断点 \\(C\\) 的位置.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        158,
+        537,
+        275,
+        639
+      ],
+      "caption": "图1 等和线示意图",
+      "src": "book/typeset/extension/figures/013-fig1.svg",
+      "kind": "source-trace",
+      "width": 203,
+      "height": 250,
+      "sourceDetail": "book/typeset/extension/figures/013-fig1.webp",
+      "cropPixels": [
+        275,
+        1320,
+        478,
+        1570
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-0.jpg",
+      "traceSourceSha256": "ab809eb508e218c813bc2f631f75f1ed084f65c68b8a02e3ebbd8e34179f0564",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-0.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        295,
+        537,
+        426,
+        639
+      ],
+      "caption": "图2 等和线示意图",
+      "src": "book/typeset/extension/figures/013-fig2.svg",
+      "kind": "source-trace",
+      "width": 228,
+      "height": 250,
+      "sourceDetail": "book/typeset/extension/figures/013-fig2.webp",
+      "cropPixels": [
+        512,
+        1320,
+        740,
+        1570
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-1.jpg",
+      "traceSourceSha256": "e7754929ca10ba04874049a0abaf8ca18a08539fdeff1632df1570197c8691cd",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-1.png"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        665,
+        513,
+        797,
+        599
+      ],
+      "caption": "正六边形与圆Q示意图",
+      "src": "book/typeset/extension/figures/013-fig3.svg",
+      "kind": "source-trace",
+      "width": 230,
+      "height": 212,
+      "sourceDetail": "book/typeset/extension/figures/013-fig3.webp",
+      "cropPixels": [
+        1155,
+        1260,
+        1385,
+        1472
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-1.jpg",
+      "traceSourceSha256": "8766921296718595d0aa12dd9276011377bb531997c8f7b982a587add60e0e90",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": true,
+      "traceGrayVersion": 1,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-gray-final.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/013.webp",
+    "sha256": "67655ca69fc620c6b1502aff0e4ec58497d0686e7f7c5b4f4276e1b77b39ef62"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7657,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6318
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 9008
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "逐幅按源页重新定位配图，核对标签、完整边界、连线和实虚线；裁剪证据在各图sourceReviewEvidence。照片保留源图，线稿按源笔画矢量化，输出另行核对。"
+      }
+    ]
+  }
+}

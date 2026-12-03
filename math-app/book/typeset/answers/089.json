@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 89,
+  "kind": "transcription",
+  "markdown": "第一章 集合、常用逻辑用语\n与不等式\n\n第1讲 集 合\n\n1. 解析：选 D. 由 $A=\\{-2,0,1\\},B=\\{y \\mid y=x^2,x\\in A\\}$ 可得 $B=\\{0,1,4\\}$,故 $A\\cup B=\\{-2,0,1,4\\}$.\n2. 解析：选 D. 因为 $M=\\{x \\mid x\\ge -1\\},N=\\{x \\mid -2<x<1\\}$,所以 $M\\cap N=\\{x \\mid -1\\le x<1\\}$.\n3. 解析：选 D. 根据 $a\\in\\{1,2,a^3\\}$,可分 $a=1,a=2,a=a^3$ 三种情况讨论求解.\n当 $a=1$ 时,$a^3=1$,显然集合中元素不满足互异性.\n当 $a=2$ 时,$a^3=8$,此时集合为 $\\{1,2,8\\}$,符合题意.\n当 $a=a^3$ 时,$a=0$ 或 $a=-1$(其中 $a=1$ 舍去).若 $a=0$,此时集合为 $\\{0,1,2\\}$,符合题意；若 $a=-1$,此时集合为 $\\{-1,1,2\\}$,符合题意.\n综上,$a$ 的取值集合为 $\\{0,-1,2\\}$.\n4. 解析：选 C. 易知 $P=(1,+\\infty)$,由 $x-2>0$,得 $x>2$,则 $M=(2,+\\infty)$,显然有 $M\\subseteq P$.\n5. 解析：选 A. 易知 $A=\\{x \\mid x^2+8x+16=0\\}=\\{-4\\},B=\\{x\\in\\mathbb{Z} \\mid x^2+6x+5\\le 0\\}=\\{x\\in\\mathbb{Z} \\mid -5\\le x\\le -1\\}=\\{-5,-4,-3,-2,-1\\}$,由题意可得 $\\{-4\\}\\subseteq Q\\subseteq\\{-5,-4,-3,-2,-1\\}$,则集合 $Q$ 中必有元素 $-4$,可能有元素 $-5,-3,-2,-1$,故满足条件的集合 $Q$ 的个数即集合 $\\{-5,-3,-2,-1\\}$ 的子集个数,有 $2^4=16$ 个.\n6. 解析：选 D. 因为 $A=\\{x \\mid -2<x<1\\},B=\\{x \\mid x\\le 2\\}$,所以 $A\\cup B=\\{x \\mid x\\le 2\\},A\\cap B=\\{x \\mid -2<x<1\\}$,所以 $\\complement_R(A\\cup B)=\\{x \\mid x>2\\}$,$\\complement_R(A\\cap B)=\\{x \\mid x\\le -2\\text{或}x\\ge 1\\}$.\n7. 解析：选 C. 由 $A\\cap B=C$ 可得集合 $C$ 中元素为集合 $A,B$ 的公共元素,需满足 $x^2+8=y^2+17$,即 $x^2-y^2=9$,即 $(x+y)(x-y)=9$,又 $x,y\\in\\mathbb{N}$,所以 $\\begin{cases}x+y=9,\\\\x-y=1\\end{cases}$ 或 $\\begin{cases}x+y=3,\\\\x-y=3.\\end{cases}$ 解得 $\\begin{cases}x=5,\\\\y=4\\end{cases}$ 或 $\\begin{cases}x=3,\\\\y=0.\\end{cases}$ 集合 $C=\\{17,33\\}$ 有 $2$ 个元素.\n8. 解析：选 ACD. $A=\\{x \\mid 2x+1\\ge 0,x\\in\\mathbb{Z}\\}=\\left\\{x \\mid x\\ge -\\frac{1}{2},x\\in\\mathbb{Z}\\right\\}$,$B=\\{-1,0,1,2\\}$,$A\\cap B=\\{0,1,2\\}$,故 A 正确；$A\\cup B=\\{x \\mid x\\ge -1,x\\in\\mathbb{Z}\\}$,故 B 错误；$\\complement_U A=\\left\\{x \\mid x<-\\frac{1}{2},x\\in\\mathbb{Z}\\right\\}$,所以 $(\\complement_U A)\\cap B=\\{-1\\}$,故 C 正确；由 $A\\cap B=\\{0,1,2\\}$,得 $A\\cap B$ 的真子集个数是 $2^3-1=7$,故 D 正确.\n9. 解析：选 ABC. $B=\\{x \\mid x^2-(a+1)x+a<0\\}=\\{x \\mid (x-1)(x-a)<0\\}$,所以当 $a>1$ 时,$B=\\{x \\mid 1<x<a\\}$；当 $a=1$ 时,$B=\\varnothing$；当 $a<1$ 时,$B=\\{x \\mid a<x<1\\}$.对于 A,若 $A\\cup B=B$,则 $A\\subseteq B$,故 $a\\ge 4$,故 A 正确；对于 B,若 $A\\cup B=A$,则 $B\\subseteq A$,故 $1\\le a\\le 4$,故 B 正确；对于 C,若 $B\\cap A=B$,则 $B\\subseteq A$,故 $1\\le a\\le 4$,故 C 正确；对于 D,若 $A\\cap B=\\varnothing$,则 $a\\le 1$,故 D 错误.\n10. 解析：由已知得 $A=\\{x \\mid 1<x<3\\}$,$\\complement_R A=\\{x \\mid x\\le 1\\text{或}x\\ge 3\\}$,故 $A\\cap B=\\{x \\mid 2<x<3\\}$,$(\\complement_R A)\\cup B=\\{x \\mid x\\le 1\\text{或}x>2\\}$.\n答案:$(2,3)$ $(-\\infty,1]\\cup(2,+\\infty)$\n\n［课后达标检测］\n\n11. 解析：以无理数分界写出一组即可，如 $A=\\{x\\in\\mathbb{Q}\\mid x<\\pi\\}$，$B=\\{x\\in\\mathbb{Q}\\mid x\\geqslant\\pi\\}$. \n答案：$A=\\{x\\in\\mathbb{Q}\\mid x<\\pi\\}$，$B=\\{x\\in\\mathbb{Q}\\mid x\\geqslant\\pi\\}$\n（答案不唯一）\n\n12. 解析：分以下三种情况讨论：\n① 当 $a=0$ 时，$B=\\varnothing\\subseteq A$，符合题意；\n② 当 $a>0$ 时，$B=\\{x\\mid ax+2\\leqslant0\\}=\\{x\\mid x\\leqslant-\\frac{2}{a}\\}$，则 $-\\frac{2}{a}\\leqslant-2$，因为 $a>0$，所以 $0<a\\leqslant1$；\n③ 当 $a<0$ 时，$B=\\{x\\mid ax+2\\leqslant0\\}=\\{x\\mid x\\geqslant-\\frac{2}{a}\\}$，则 $-\\frac{2}{a}>1$，因为 $a<0$，所以 $-2<a<0$.\n综上所述，实数 $a$ 的取值范围是 $(-2,1]$.\n答案：$(-2,1]$\n\n13. 解析：选 A. $A=\\left\\{n\\mid\\frac{6-n}{n}\\in\\mathbb{N},n\\in\\mathbb{N}\\right\\}=\\{1,2,3,6\\}$，其非空子集有 $2^4-1=15$ 个，当子集为单元素集 $\\{1\\},\\{2\\},\\{3\\},\\{6\\}$ 时，“和睦数”分别为 $1,2,3,6$，和为 $12$；当子集为双元素集 $\\{1,2\\},\\{1,3\\},\\{1,6\\},\\{2,3\\},\\{2,6\\},\\{3,6\\}$ 时，“和睦数”分别为 $3,4,7,5,8,9$，和为 $36$；当子集为三元素集 $\\{1,2,3\\},\\{1,2,6\\},\\{1,3,6\\},\\{2,3,6\\}$ 时，“和睦数”分别为 $4,7,8,7$，和为 $26$；当子集为四元素集 $\\{1,2,3,6\\}$ 时，“和睦数”为 $6+3-2+1=8$. 故“和睦数”的总和为 $12+36+26+8=82$.\n\n14. 解析：选 C. 设关注了“九章三号”的同学构成集合 $A$，关注了“可重复使用试验航天器”的同学构成集合 $B$，关注了“紫东太初 3.0”的同学构成集合 $C$，由题可得 $\\operatorname{card}(A)=15$，$\\operatorname{card}(B)=8$，$\\operatorname{card}(C)=14$，$\\operatorname{card}(A\\cap B)=3$，$\\operatorname{card}(A\\cap C)=3$，$\\operatorname{card}(A\\cup B\\cup C)=28$，如图，\n![集合 A、B、C 的韦恩图](figure:col2-fig1)\n可得 $\\operatorname{card}(A\\cup B\\cup C)=\\operatorname{card}(A)+\\operatorname{card}(B)+\\operatorname{card}(C)-\\operatorname{card}(A\\cap B)-\\operatorname{card}(A\\cap C)-\\operatorname{card}(B\\cap C)$，所以 $28=15+8+14-3-3-\\operatorname{card}(B\\cap C)$，即得 $\\operatorname{card}(B\\cap C)=3$，所以只关注了“紫东太初 3.0”的人数为 $14-3-3=8$.\n\n第 2 讲　常用逻辑用语\n\n1. 解析：选 C. $A,B$ 选项是全称量词命题，不符合题意，排除 $A,B$；$C,D$ 选项是存在量词命题，对于 $C$，存在 $x=0$ 使得 $x^2-3x+\\sqrt{2}=\\sqrt{2}>0$，$C$ 为真命题，故 $C$ 正确；对于 $D$，质数中只有 $2$ 的平方是偶数，$D$ 为假命题，故 $D$ 错误.\n\n2. 解析：选 D. 命题 $p:\\forall x\\geqslant0,\\ e^x\\geqslant1$ 或 $\\sin x\\leqslant1$，为全称量词命题，则 $\\neg p:\\exists x\\geqslant0,\\ e^x<1$ 且 $\\sin x>1$.\n\n3. 解析：选 A. 解一元二次不等式 $(a-1)(a-2)>0$，得 $a<1$ 或 $a>2$，则“$a<1$”是“$(a-1)\\cdot(a-2)>0$”的充分不必要条件.\n\n4. 解析：选 C. 因为 $f(x)=\\tan x$ 在 $(-1,1)$ 内单调递增，并且是奇函数，所以 $\\tan a+\\tan b>0\\Leftrightarrow\\tan a>-\\tan b\\Leftrightarrow\\tan a>\\tan(-b)\\Leftrightarrow a>-b\\Leftrightarrow a+b>0$，所以“$a+b>0$”是“$f(a)+f(b)>0$”的充要条件.\n\n5. 解析:选C.由 $p$ 为真命题,可知 $(-a)^2-4\\times1\\times1\\leq0$,解得 $-2\\leq a\\leq2$.由 $\\neg q$ 为真命题,可得 $\\forall x\\in\\mathbf{R},2^x\\geq a$ 恒成立,因为 $2^x>0$ 恒成立,所以 $a\\leq0$.综上所述,$a$ 的取值范围为 $[-2,0]$.\n\n6. 解析:选D.对于A,由 $\\lvert x\\rvert>\\lvert y\\rvert$,取 $x=-2,y=1$,则 $x<y$,由 $x>y$,取 $x=1,y=-2$,则 $\\lvert x\\rvert<\\lvert y\\rvert$,所以“$\\lvert x\\rvert>\\lvert y\\rvert$”是“$x>y$”的既不充分也不必要条件,A错误;对于B,由 $x^2>y^2$,取 $x=-2,y=1$,则 $x<y$,由 $x>y$,取 $x=1,y=-2$,则 $x^2<y^2$,所以“$x^2>y^2$”是“$x>y$”的既不充分也不必要条件,B错误;对于C,由 $\\frac{x}{y}>1$,取 $x=-2,y=-1$,则 $x<y$,由 $x>y$,取 $x=1,y=-2$,则 $\\frac{x}{y}<1$,所以“$\\frac{x}{y}>1$”是“$x>y$”的既不充分也不必要条件,C错误;对于D,因为 $x-y>1$,所以 $x>y+1>y$,即 $x>y$,当 $x>y$ 时,取 $x=2.5,y=2$,则 $x-y<1$,所以“$x-y>1$”是“$x>y$”的一个充分不必要条件,D正确.\n\n7. 解析:选AC.A,B选项,$a\\cdot b=(x+4,x)\\cdot(x,2)=x^2+4x+2x=0$,解得 $x=0$ 或 $x=-6$,故 $x=0$ 是 $a\\perp b$ 的充分条件,A正确,B错误;C,D选项,令 $x^2-2(x+4)=0$,解得 $x=4$ 或 $x=-2$,故 $a\\parallel b$ 是 $x=4$ 的必要条件,C正确,D错误.\n\n8. 解析:选BD.题图A中,开关 $S$ 闭合,灯泡 $L$ 亮,而灯泡 $L$ 亮开关 $S$ 不一定闭合,故A中 $p$ 是 $q$ 的充分不必要条件;题图B中,开关 $S$ 闭合,灯泡 $L$ 亮,且灯泡 $L$ 亮,则开关 $S$ 一定闭合,故B中 $p$ 是 $q$ 的充要条件;题图C中,开关 $S$ 闭合,灯泡 $L$ 不一定亮,灯泡 $L$ 亮,则开关 $S$ 一定闭合,故C中 $p$ 是 $q$ 的必要不充分条件;题图D中,开关 $S$ 闭合,灯泡 $L$ 亮,且灯泡 $L$ 亮,则一定有开关 $S$ 闭合,故D中 $p$ 是 $q$ 的充要条件.\n\n9. 解析:选ABD.对于A,假设 $x\\leq1,y\\leq1$,则 $x+y\\leq2$ 与已知矛盾,假设是错的,原命题为真命题,A正确;对于B,“任意 $x<1$,则 $x^2<1$”的否定是“存在 $x<1$,则 $x^2\\geq1$”,B正确;对于C,$x\\geq2$ 则 $x^2\\geq4$,$y\\geq2$ 则 $y^2\\geq4$,$x^2+y^2\\geq8$,则满足 $x^2+y^2\\geq4$,充分性成立,C错误;对于D,当 $a\\neq0$ 时,$ab$ 可能为零,当 $ab\\neq0$ 时,$a$ 一定不为零,则“$a\\neq0$”是“$ab\\neq0$”的必要不充分条件,D正确.\n\n10. 解析:因为命题“所有的素数都是奇数”是假命题,则命题“存在一个素数不是奇数”为真命题,所以为了证明“所有的素数都是奇数”是假命题,只要证明“存在一个素数不是奇数”为真命题.\n答案:存在一个素数不是奇数为真命题\n\n11. 解析:设 $A=\\{x\\mid x>a\\},B=\\{x\\mid x\\geq2\\}$.\n(1)因为 $p$ 是 $q$ 的充分不必要条件,所以 $A\\subsetneqq B$,所以 $a\\geq2$.\n(2)因为 $p$ 是 $q$ 的必要不充分条件,所以 $B\\subsetneqq A$,所以 $a<2$.\n答案:(1)$[2,+\\infty)$ (2)$(-\\infty,2)$\n\n12. 解析:由题意得“$\\forall x\\in\\mathbf{R},mx^2-mx+1>0$”为真命题.当 $m=0$ 时,$1>0$,符合题意;当",
+  "figures": [
+    {
+      "id": "col2-fig1",
+      "src": "book/typeset/answers/figures/089-col2-fig1.webp",
+      "bbox": [
+        533.6787564766839,
+        483.7133550488599,
+        641.335636154289,
+        585.9120521172639
+      ],
+      "caption": "集合 A、B、C 的韦恩图",
+      "kind": "source-detail",
+      "width": 187,
+      "height": 251
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/089.webp",
+    "sha256": "ab09dcb93296e1437299cd6699def1dbfbd17578b54aefde1d72083547b2ec64"
+  },
+  "provenance": {
+    "method": "vision-transcription-regions",
+    "requestedModel": "group/steady-1",
+    "regions": [
+      {
+        "pixels": [
+          52,
+          49,
+          602,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 11106,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "prompt_tokens": 1222,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 12328
+        }
+      },
+      {
+        "pixels": [
+          602,
+          49,
+          1117,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 15520,
+          "completion_tokens_details": {
+            "reasoning_tokens": 14200
+          },
+          "prompt_tokens": 1633,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 17153
+        }
+      },
+      {
+        "pixels": [
+          1117,
+          49,
+          1711,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 12488,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "prompt_tokens": 1277,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 13765
+        }
+      }
+    ]
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 153,
+  "kind": "transcription",
+  "markdown": "所以四边形 $OCDB$ 是平行四边形，所以 $OC\\parallel DB$.\n在 $\\triangle PAB$ 中，$Q,O$ 分别是 $AP,AB$ 的中点，所以 $QO\\parallel PB$，又 $QO\\not\\subset$ 平面 $PBD$，$PB\\subset$ 平面 $PBD$，所以 $QO\\parallel$ 平面 $PBD$. 同理可得 $OC\\parallel$ 平面 $PBD$. 又 $QO\\cap OC=O$，$QO,OC\\subset$ 平面 $QOC$，所以平面 $QOC\\parallel$ 平面 $PBD$，又 $QM\\subset$ 平面 $QOC$，所以 $QM\\parallel$ 平面 $PBD$.\n\n10. 解析：选 A. 如图，延长 $A_1A$，$ED$，$CB$ 相交于点 $P$，连接 $AP$，则 $AP$ 为平面 $ADE$ 与平面 $ABC$ 的交线. 由 $CE=2BD$ 知 $BP=BC$. 因为 $AB=BP=BC$，所以 $CA\\perp AP$. 因为 $EC\\perp$ 平面 $ABC$，所以 $EC\\perp AP$，则 $AP\\perp$ 平面 $ACE$，所以 $EA\\perp AP$，故 $\\angle EAC$ 为所求的角. 在 $\\mathrm{Rt}\\triangle ACE$ 中，$CE=AC$，所以 $\\angle EAC=\\frac{\\pi}{4}$.\n\n![立体几何辅助图](figure:fig1)\n\n11. 解析：选 B. 在圆 $O$ 所在平面内，过点 $O$ 作 $OM\\perp AC$，垂足为 $M$，作 $ON\\perp BC$，垂足为 $N$，连接 $SM$，$DN$. 因为 $AB$ 为底面的一条直径，所以 $AC\\perp BC$，所以 $OM\\parallel BC$，$ON\\parallel AC$. 又 $O$ 是 $AB$ 的中点，所以 $M$ 为 $AC$ 的中点，$N$ 为 $BC$ 的中点，因为 $SA=SC$，$DB=DC$，所以 $SM\\perp AC$，$DN\\perp BC$，所以 $\\angle SMO$ 为二面角 $S-AC-B$ 的平面角，$\\angle DNO$ 为二面角 $D-BC-A$ 的平面角，所以 $\\angle SMO=\\angle DNO$.\n\n![圆锥截面图](figure:fig2)\n\n因为在 $\\mathrm{Rt}\\triangle SOM$ 和 $\\mathrm{Rt}\\triangle DON$ 中，\n$$\n\\tan\\angle SMO=\\frac{SO}{MO},\\quad \\tan\\angle DNO=\\frac{DO}{NO},\n$$\n所以 $\\frac{SO}{MO}=\\frac{DO}{NO}$.\n因为 $D$ 为 $SO$ 上靠近点 $O$ 的一个三等分点，所以 $\\frac{NO}{MO}=\\frac{SO}{DO}=3$.\n设 $NO=m\\,(m>0)$，底面圆半径为 $R$，圆锥高 $SO=h$，则 $MO=3m$，$AC=2NO=2m$，$BC=2MO=6m$，\n所以 $(2R)^2=(2m)^2+(6m)^2$，即 $R^2=10m^2$，\n所以\n$$\nV_{\\text{三棱锥 }S-ABC}=\\frac{1}{3}S_{\\triangle ABC}\\cdot h=\\frac{1}{3}\\cdot\\frac{1}{2}\\cdot 2m\\cdot 6m\\cdot h=2m^2h,\n$$\n$$\nV_{\\text{圆锥 }SO}=\\frac{1}{3}\\pi R^2\\cdot h=\\frac{1}{3}\\cdot\\pi\\cdot 10m^2\\cdot h=\\frac{10}{3}\\pi m^2h,\n$$\n所以\n$$\n\\frac{V_{\\text{圆锥 }SO}}{V_{\\text{三棱锥 }S-ABC}}=\\frac{5\\pi}{3}.\n$$\n\n12. 解析：选 ABD. 对于 A，易知 $AB$ 为底面圆的直径，所以 $AE\\perp BE$，由题意知 $BC\\perp$ 平面 $ABE$，因为 $AE\\subset$ 平面 $ABE$，所以 $BC\\perp AE$，因为 $BE\\cap BF=B$，$BE,BF\\subset$ 平面 $BEF$，所以 $AE\\perp$ 平面 $BEF$，A 正确；\n对于 B，四面体 $ABEF$ 可补成分别以 $AE$，$EB$，$BF$ 为长、宽、高的长方体，则 $AF$ 为四面体 $ABEF$ 外接球的直径，设圆柱的底面半径为 $r$，因为正方形 $ABCD$ 为圆柱的轴截面，则 $AB=BC=2r$，$BF=r$，所以 $AF=\\sqrt{5}r$，因为四面体 $ABEF$ 外接球的表面积为 $20\\pi$，所\n\n以 $4\\pi\\times\\left(\\frac{\\sqrt{5}}{2}r\\right)^2=5\\pi r^2=20\\pi$，解得 $r=2$，所以该圆柱的体积 $V=\\pi r^2\\times 2r=16\\pi$，B 正确；\n对于 C，如图，连接 $CE$，由 A 知，$AE\\perp$ 平面 $BEF$，易得 $AE\\perp$ 平面 $BCE$，则 $\\angle ACE$ 为直线 $AC$ 与平面 $BEF$ 所成的角，因为 $E$ 为 $\\widehat{AB}$ 的中点，$AB=BC=4$，故 $AE=BE=2\\sqrt{2}$，\n\n![圆柱截面图](figure:fig3)\n\n由勾股定理得 $AC=\\sqrt{AB^2+BC^2}=4\\sqrt{2}$，\n在 $\\mathrm{Rt}\\triangle AEC$ 中，$\\sin\\angle ACE=\\frac{AE}{AC}=\\frac{1}{2}$，则 $\\angle ACE=\\frac{\\pi}{6}$，所以直线 $AC$ 与平面 $BEF$ 所成的角为 $\\frac{\\pi}{6}$，C 错误；\n对于 D，设点 $C$ 到平面 $AEF$ 的距离为 $d$，\n在 $\\mathrm{Rt}\\triangle BEF$ 中，由勾股定理得 $EF=\\sqrt{BE^2+BF^2}=\\sqrt{8+4}=2\\sqrt{3}$，\n由 $V_{\\text{棱锥 }C-AEF}=V_{\\text{棱锥 }A-CEF}$，得\n$$\n\\frac{1}{3}\\times\\frac{1}{2}\\times AE\\cdot EF\\cdot d=\\frac{1}{3}\\times\\frac{1}{2}CF\\cdot BE\\cdot AE,\n$$\n所以\n$$\nd=\\frac{CF\\cdot BE}{EF}=\\frac{2\\times 2\\sqrt{2}}{2\\sqrt{3}}=\\frac{2\\sqrt{6}}{3},\n$$\n即点 $C$ 到平面 $AEF$ 的距离为 $\\frac{2\\sqrt{6}}{3}$，D 正确.\n\n13. 解：(1) 证明：如图 1，连接 $AC$ 与 $BD$ 交于点 $O$，连接 $OP$，则 $O$ 是 $AC,BD$ 的中点，因为 $P$ 是 $CM$ 的中点，所以 $OP\\parallel AM$. 因为 $AM\\not\\subset$ 平面 $BDP$，$OP\\subset$ 平面 $BDP$，所以 $AM\\parallel$ 平面 $BDP$.\n\n![半圆与棱锥示意图1](figure:fig4)\n\n图 1\n\n(2) 证明：因为矩形 $ABCD$ 所在的平面和半圆弧 $AMD$ 所在的平面垂直，且交线为 $AD$. 因为 $AB\\perp AD$，$AB\\subset$ 平面 $ABCD$，所以 $AB\\perp$ 平面 $AMD$，因为 $AM\\subset$ 平面 $AMD$，所以 $AM\\perp AB$，又 $\\angle MAD=60^\\circ$，$AM\\perp MD$，$AD=4$，所以 $AM=2$，$MD=2\\sqrt{3}$，所以\n$$\nBM=\\sqrt{AB^2+AM^2}=2\\sqrt{2},\\quad BD=\\sqrt{2^2+4^2}=2\\sqrt{5},\n$$\n故 $BM^2+DM^2=BD^2$，所以 $BM\\perp DM$.\n(3) 如图 2，取 $BC$ 的中点 $N$，连接 $NP$，$ND$，因为 $P$ 为 $CM$ 的中点，所以 $NP\\parallel BM$，$NP=\\frac{1}{2}BM=\\sqrt{2}$，所以 $\\angle NPD$ 即为异面直线 $BM,DP$ 所成的角或其补角，\n\n![半圆与棱锥示意图2](figure:fig5)\n\n图 2\n\n由(2)知 $AB\\perp$ 平面 $AMD$，因为 $MD\\subset$ 平面 $AMD$，所以 $MD\\perp AB$，由于 $AB\\parallel CD$，故 $MD\\perp CD$，\n所以\n$$\nDP=\\frac{1}{2}MC=\\frac{1}{2}\\sqrt{MD^2+CD^2}\n$$\n$$\n=\\frac{1}{2}\\times\\sqrt{(2\\sqrt{3})^2+2^2}=2,\n$$\n又 $ND=2\\sqrt{2}$，所以\n$$\n\\cos\\angle NPD=\\frac{NP^2+DP^2-ND^2}{2NP\\cdot DP}=\\frac{2+4-8}{2\\times\\sqrt{2}\\times 2}=-\\frac{\\sqrt{2}}{4},\n$$\n故异面直线 $BM,DP$ 所成角的余弦值为 $\\frac{\\sqrt{2}}{4}$.\n\n14. 解：(1) 证明：因为 $\\angle ACB=90^\\circ$，所以 $AC\\perp BC$. 因为 $PA\\perp$ 底面 $ABC$，$BC\\subset$ 底面 $ABC$，所以 $PA\\perp BC$.\n因为 $PA,AC\\subset$ 平面 $PAC$，且 $PA\\cap AC=A$，所以 $BC\\perp$ 平面 $PAC$.\n因为 $BC\\subset$ 平面 $PBC$，所以平面 $PAC\\perp$ 平面 $PBC$.\n(2) 如图所示，取 $AB$ 的中点 $N$，$PC$ 的中点 $F$，连接 $MN$，$FM$，$FA$，设 $AC=BC=PA=a$.\n\n![三棱锥辅助图](figure:fig6)\n\n因为 $F,M$ 分别为 $PC,PB$ 的中点，所以 $FM\\parallel BC$，且 $FM=\\frac{1}{2}BC=\\frac{1}{2}a$.\n由(1)可得 $BC\\perp$ 平面 $PAC$，所以 $FM\\perp$ 平面 $PAC$，因为 $AF\\subset$ 平面 $PAC$，所以 $FM\\perp AF$，又 $AF\\perp PC$，$FM\\cap PC=F$，$FM,PC\\subset$ 平面 $PBC$，所以 $AF\\perp$ 平面 $PBC$，所以 $\\angle AMF$ 为 $AM$ 与平面 $PBC$ 所成的角 $\\beta$.\n因为 $\\triangle PAC$ 为等腰直角三角形，所以\n$$\nAF=\\frac{\\sqrt{2}}{2}AC=\\frac{\\sqrt{2}}{2}a,\n$$\n所以在 $\\mathrm{Rt}\\triangle FAM$ 中，\n$$\n\\tan\\angle AMF=\\tan\\beta=\\frac{AF}{FM}=\\frac{\\frac{\\sqrt{2}}{2}a}{\\frac{1}{2}a}=\\sqrt{2}.\n$$\n\n因为 $N,M$ 分别为 $AB,PB$ 的中点，所以 $MN\\parallel PA$，且 $MN=\\frac{1}{2}PA=\\frac{1}{2}a$，\n又 $PA\\perp$ 底面 $ABC$，所以 $MN\\perp$ 底面 $ABC$，\n所以 $\\angle MAN$ 为 $AM$ 与底面 $ABC$ 所成的角 $\\alpha$.\n因为 $\\triangle ABC$ 为等腰直角三角形，所以\n$$\nAN=\\frac{1}{2}AB=\\frac{\\sqrt{2}}{2}a,\n$$\n所以在 $\\mathrm{Rt}\\triangle AMN$ 中，\n$$\n\\tan\\angle MAN=\\tan\\alpha=\\frac{MN}{AN}=\\frac{\\frac{1}{2}a}{\\frac{\\sqrt{2}}{2}a}=\\frac{\\sqrt{2}}{2}.\n$$\n\n所以 $\\tan\\alpha\\tan\\beta=1$，因为 $\\alpha,\\beta$ 都是锐角，所以\n$$\n\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta=\\cos(\\alpha+\\beta)=0,\n$$\n所以 $\\alpha+\\beta=\\frac{\\pi}{2}$.\n\n第 7 讲　空间向量的概念与运算\n\n1. 解析：选 C. 因为 $A,B,C$ 三点共线，所以 $\\overrightarrow{AB}=x\\overrightarrow{BC}$，即 $e_1+e_2+e_3=xe_1+x\\lambda e_2+x\\mu e_3$，故\n$$\n\\begin{cases}\nx=1,\\\\nx\\lambda=1,\\\\nx\\mu=1,\n\\end{cases}\n$$\n解得\n$$\n\\begin{cases}\n\\lambda=1,\\\\\n\\mu=1,\n\\end{cases}\n$$\n所以 $\\lambda+\\mu=1+1=2$.\n\n2. 解析：选 A. 因为 $\\boldsymbol{a}=(1,1,0)$，$\\boldsymbol{b}=(-1,0,2)$，所以 $\\boldsymbol{a}\\cdot\\boldsymbol{b}=-1$，$\\lvert\\boldsymbol{a}\\rvert=\\sqrt{2}$，$\\lvert\\boldsymbol{b}\\rvert=\\sqrt{5}$. 又 $k\\boldsymbol{a}+\\boldsymbol{b}$ 与 $2\\boldsymbol{a}-\\boldsymbol{b}$ 互相垂直，所以\n$$\n(k\\boldsymbol{a}+\\boldsymbol{b})\\cdot(2\\boldsymbol{a}-\\boldsymbol{b})=2k\\lvert\\boldsymbol{a}\\rvert^2-k\\boldsymbol{a}\\cdot\\boldsymbol{b}+2\\boldsymbol{a}\\cdot\\boldsymbol{b}-\\lvert\\boldsymbol{b}\\rvert^2=0,\n$$\n即 $4k+k-2-5=0$，所以 $k=\\frac{7}{5}$.\n\n3. 解析：选 A. 依题意，$\\overrightarrow{AC}=(1,0,-1)$，$\\overrightarrow{OB}=(0,\\sqrt{2},-1)$，所以向量 $\\overrightarrow{AC}$ 与 $\\overrightarrow{OB}$ 夹角的余弦值为\n$$\n\\frac{\\overrightarrow{AC}\\cdot\\overrightarrow{OB}}{\\lvert\\overrightarrow{AC}\\rvert\\lvert\\overrightarrow{OB}\\rvert}=\\frac{1}{\\sqrt{2}\\times\\sqrt{3}}=\\frac{\\sqrt{6}}{6}.\n$$\n\n4. 解析：选 B. 由 $\\overrightarrow{EA}-\\lambda\\overrightarrow{EA}=\\frac{1}{3}\\overrightarrow{EB}+\\frac{1}{4}\\overrightarrow{EC}+\\lambda\\overrightarrow{AD}$ 得 $\\overrightarrow{EA}=\\frac{1}{3}\\overrightarrow{EB}+\\frac{1}{4}\\overrightarrow{EC}+\\lambda(\\overrightarrow{EA}+\\overrightarrow{AD})$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        255,
+        146,
+        325,
+        272
+      ],
+      "caption": "立体几何辅助图",
+      "src": "book/typeset/answers/figures/153-fig1.webp",
+      "kind": "source-detail",
+      "width": 122,
+      "height": 309
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        238,
+        296,
+        334,
+        411
+      ],
+      "caption": "圆锥与截面示意图",
+      "src": "book/typeset/answers/figures/153-fig2.webp",
+      "kind": "source-detail",
+      "width": 167,
+      "height": 282
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        516,
+        70,
+        633,
+        270
+      ],
+      "caption": "圆柱及辅助线示意图",
+      "src": "book/typeset/answers/figures/153-fig3.webp",
+      "kind": "source-detail",
+      "width": 204,
+      "height": 491
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        534,
+        448,
+        630,
+        542
+      ],
+      "caption": "半圆与棱锥示意图1",
+      "src": "book/typeset/answers/figures/153-fig4.webp",
+      "kind": "source-detail",
+      "width": 166,
+      "height": 231
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        526,
+        686,
+        628,
+        771
+      ],
+      "caption": "半圆与棱锥示意图2",
+      "src": "book/typeset/answers/figures/153-fig5.webp",
+      "kind": "source-detail",
+      "width": 177,
+      "height": 209
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        849,
+        253,
+        941,
+        363
+      ],
+      "caption": "三棱锥辅助图",
+      "src": "book/typeset/answers/figures/153-fig6.webp",
+      "kind": "source-detail",
+      "width": 160,
+      "height": 271
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/153.webp",
+    "sha256": "6a0a0ff2a5813f533383dda37e6cfd9deea6351b1edd5b7cbe05a20de0e9c600"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19293,
+      "completion_tokens_details": {
+        "reasoning_tokens": 15490
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4352
+      },
+      "total_tokens": 23761
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

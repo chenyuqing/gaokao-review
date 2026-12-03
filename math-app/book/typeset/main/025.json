@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 25,
+  "kind": "transcription",
+  "markdown": "**一题一课**　**一元二次不等式恒成立问题**\n\n(1) 一元二次不等式 $ax^2+bx+c>0$ 对任意实数 $x$ 恒成立\n$$\\Leftrightarrow \\begin{cases} a>0,\\\\ b^2-4ac<0.\\end{cases}$$\n\n(2) 一元二次不等式 $ax^2+bx+c<0$ 对任意实数 $x$ 恒成立\n$$\\Leftrightarrow \\begin{cases} a<0,\\\\ b^2-4ac<0.\\end{cases}$$\n\n**母题**　人教A版必修第一册 $P_{58}T_6$\n\n当 $k$ 取什么值时，一元二次不等式 $2kx^2+kx-\\frac{3}{8}<0$\n对一切实数 $x$ 都成立？\n\n**感悟**　母题考查由一元二次不等式在 $\\mathbf{R}$ 上恒成立求参数问题，其核心是结合二次函数图象，紧扣开口方向与判别式两大关键，数形结合让抽象的代数式变得直观。本节课让我们一起来探究一元二次不等式恒成立的几种情况吧！\n\n**探究一　“全域恒成立”探究参数**\n\n**例1**　(1) 已知关于 $x$ 的不等式 $kx^2-6kx+9\\ge0$\n对任意 $x\\in\\mathbf{R}$ 恒成立，则实数 $k$ 的取值范围是（　　）\n\nA. $[0,1]$\n\nB. $(0,1]$\n\nC. $(-\\infty,0)\\cup(1,+\\infty)$\n\nD. $(-\\infty,0]\\cup[1,+\\infty)$\n\n(2)（多选）对任意实数 $x$，不等式 $2kx^2+kx-3<0$\n恒成立，则实数 $k$ 可以是（　　）\n\nA. $0$　　B. $-24$\n\nC. $-20$　　D. $-2$\n\n**探究二　“区间限定”探究参数**\n\n**例2**　若不等式 $\\ln\\left(2kx^2+kx-\\frac{3}{8}\\right)<0$，对任意\n$x\\in[1,2]$ 恒成立，求 $k$ 的取值范围。\n\n**探究三　“角色互换”，由参数探究变量**\n\n**例3**　若不等式 $2kx^2+kx-\\frac{3}{8}<0$，对任意 $0\\le k\\le1$ 恒成立，求实数 $x$ 的取值范围。",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/025.webp",
+    "sha256": "bfeb24db2c86dcdf7add7c50927064f4a68ad04b0a98ec05546c1d715d88b20e"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 7853,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 9204
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

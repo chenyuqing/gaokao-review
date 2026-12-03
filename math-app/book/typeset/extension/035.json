@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 35,
+  "kind": "transcription",
+  "markdown": "15. (2024·新课标Ⅱ卷)已知双曲线 $C:x^2-y^2=m(m>0)$，点 $P_1(5,4)$ 在 $C$ 上，$k$ 为常数，$0<k<1$。按照如下方式依次构造点 $P_n(n=2,3,\\ldots)$：过 $P_{n-1}$ 作斜率为 $k$ 的直线与 $C$ 的左支交于点 $Q_{n-1}$，令 $P_n$ 为 $Q_{n-1}$ 关于 $y$ 轴的对称点。记 $P_n$ 的坐标为 $(x_n,y_n)$。\n\n(1) 若 $k=\\frac{1}{2}$，求 $x_2,y_2$；\n\n(2) 证明：数列 $\\{x_n-y_n\\}$ 是公比为 $\\frac{1+k}{1-k}$ 的等比数列；\n\n(3) 设 $S_n$ 为 $\\triangle P_nP_{n+1}P_{n+2}$ 的面积。证明：对任意的正整数 $n$，$S_n=S_{n+1}$。\n\n**第七章　立体几何与空间向量**\n\n1. (2024·新课标Ⅰ卷)已知圆柱和圆锥的底面半径相等，侧面积相等，且它们的高均为 $\\sqrt{3}$，则圆锥的体积为（　　）\n\nA. $2\\sqrt{3}\\pi$　　B. $3\\sqrt{3}\\pi$\n\nC. $6\\sqrt{3}\\pi$　　D. $9\\sqrt{3}\\pi$\n\n2. (2023·全国甲卷)在三棱锥 $P-ABC$ 中，$\\triangle ABC$ 是边长为 $2$ 的等边三角形，$PA=PB=2$，$PC=\\sqrt{6}$，则该棱锥的体积为（　　）\n\nA. $1$　　B. $\\sqrt{3}$\n\nC. $2$　　D. $3$\n\n3. (2022·新高考Ⅰ卷)南水北调工程缓解了北方一些地区水资源短缺问题，其中一部分水蓄入某水库。已知该水库水位为海拔 $148.5\\,\\mathrm{m}$ 时，相应水面的面积为 $140.0\\,\\mathrm{km}^2$；水位为海拔 $157.5\\,\\mathrm{m}$ 时，相应水面的面积为 $180.0\\,\\mathrm{km}^2$。将该水库\n在这两个水位间的形状看作一个棱台，则该水库水位从海拔 $148.5\\,\\mathrm{m}$ 上升到 $157.5\\,\\mathrm{m}$ 时，增加的水量约为 $(\\sqrt{7}\\approx2.65)$（　　）\n\nA. $1.0\\times10^9\\,\\mathrm{m}^3$　　B. $1.2\\times10^9\\,\\mathrm{m}^3$\n\nC. $1.4\\times10^9\\,\\mathrm{m}^3$　　D. $1.6\\times10^9\\,\\mathrm{m}^3$\n\n4. (2024·天津卷)已知 $m,n$ 是两条直线，$\\alpha$ 是一个平面。下列命题正确的是（　　）\n\nA. 若 $m//\\alpha$，$m\\perp n$，则 $n\\perp\\alpha$\n\nB. 若 $m\\perp\\alpha$，$m\\perp n$，则 $n\\perp\\alpha$\n\nC. 若 $m//\\alpha$，$n\\perp\\alpha$，则 $m\\perp n$\n\nD. 若 $m\\perp\\alpha$，$n\\perp\\alpha$，则 $m\\perp n$\n\n5. (2022·新高考Ⅱ卷)已知正三棱台的高为 $1$，上、下底面边长分别为 $3\\sqrt{3}$ 和 $4\\sqrt{3}$，其顶点都在同一球面上，则该球的表面积为（　　）\n\nA. $100\\pi$　　B. $128\\pi$\n\nC. $144\\pi$　　D. $192\\pi$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/035.webp",
+    "sha256": "f0b07f486d71342931dd88c20182719ee9a613d68955a355b25741e65f5852a7"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6707,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5792
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11175
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

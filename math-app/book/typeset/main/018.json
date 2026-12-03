@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 18,
+  "kind": "transcription",
+  "markdown": "**考点二 与基本不等式有关的恒（能）成立问题**\n\n**例2** （1）已知 $a>0,b>0$，若不等式 $\\frac{m}{a+b}\\le \\frac{a+b}{ab}$ 恒成立，则 $m$ 的最大值为（    ）\nA. $4$　　B. $6$\nC. $8$　　D. $9$\n\n（2）（2026·湖州联考）已知正实数 $x,y$ 满足 $3x+y=1$，若不等式 $\\frac{y}{x}+\\frac{1}{y}\\le m$ 有解，则实数 $m$ 的取值范围是 $\\underline{\\hspace{3cm}}$.\n\n**【感悟进阶】** 利用基本不等式解题的策略\n（1）应用基本不等式判断不等式是否成立：对所给不等式（或式子）变形，然后利用基本不等式求解.\n（2）条件不等式的最值问题：通过条件转化成能利用基本不等式的形式后求解.\n（3）求参数的值或范围：观察题目特点，利用基本不等式确定相关式子成立的条件，从而求得参数的值或范围.\n\n**☑训练** 已知 $x>0,y>0$，且 $x+2y=xy$，若不等式 $x+2y\\ge m^2-2m$ 恒成立，则实数 $m$ 的取值范围是（    ）\nA. $[-2,4]$\nB. $(-2,4)$\nC. $(-\\infty,-2]\\cup[4,+\\infty)$\nD. $(-\\infty,-2)\\cup(4,+\\infty)$\n\n**考点三 基本不等式的实际应用**\n\n**例3** （2026·甘肃联考）某企业2025年年初花费64万元购进一台新的设备，并立即投入使用，该设备使用后，每年的总收入预计为30万元，设备使用 $x(x\\in\\mathbf{N}^{*})$ 年后该设备的维修保养费用为 $x^2+4x$ 万元，盈利总额为 $y$ 万元.\n（1）求 $y$ 关于 $x$ 的函数关系式；\n（2）求该设备的年平均盈利额的最大值（年平均盈利额=盈利总额÷使用年数）.\n\n**【感悟进阶】** 利用基本不等式解决实际应用问题的思路\n（1）设变量时一般要把求最大值或最小值的变量定义为函数.\n（2）根据实际问题抽象出函数的解析式后，只需利用基本不等式求得函数的最值.\n（3）在求函数的最值时，一定要在定义域（使实际问题有意义的自变量的取值范围）内求解.\n\n**☑训练** （2026·天津月考）某同学为纪念话剧《一元钱》在南开首演一百一十周年设计了一座“和静庄舞台”.如图为“和静庄舞台”的平面示意图，四边形 $ABCD$ 与 $EFGH$ 为两个共中心但一定等大的正方形，位于中间的八边形区域（即两个正方形的公共部分）为舞台，阴影部分的五个等腰直角三角形为贵宾席，其余三个等腰直角三角形区域组成后台区域.试问：当贵宾席面积（即五个阴影等腰直角三角形面积总和）为定值 $P$ 时，舞台面积的最大值为（    ）\n![和静庄舞台平面示意图（标注 A、B、C、D、E、F、G、H）](figure:fig1)\nA. $\\frac{8+8\\sqrt{2}}{5}P$\nB. $4P$\nC. $(2+2\\sqrt{2})P$\nD. $4\\sqrt{2}P$\n\n**温馨提示** 巩固提升 → 请做：第一章 第5讲",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        720,
+        578,
+        918,
+        699
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/018-fig1.svg",
+      "kind": "source-trace",
+      "width": 370,
+      "height": 331,
+      "sourceDetail": "book/typeset/main/figures/018-fig1.webp",
+      "cropPixels": [
+        1236,
+        1415,
+        1606,
+        1746
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "f69c3613cf8d9da92f338d4f47bb299418548fb1b2df13eaccafa714f33c8762"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/018.webp",
+    "sha256": "4f3cf8bcbe7bdb4820bf2295ebabc14cdf9b6f0d4154af6e94ecc241ab66b126"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 12117,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 13468
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

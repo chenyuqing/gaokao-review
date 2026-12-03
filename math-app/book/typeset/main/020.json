@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 20,
+  "kind": "transcription",
+  "markdown": "**续 表**\n\n| 解析式 | $f(x)=ax^2+bx+c$<br>$(a>0)$ | $f(x)=ax^2+bx+c$<br>$(a<0)$ |\n|---|---|---|\n| 单调性 | 在 $\\left(-\\infty,-\\frac{b}{2a}\\right]$ 上单调递减；<br>在 $\\left[-\\frac{b}{2a},+\\infty\\right)$ 上单调递增 | 在 $\\left(-\\infty,-\\frac{b}{2a}\\right]$ 上单调递增；<br>在 $\\left[-\\frac{b}{2a},+\\infty\\right)$ 上单调递减 |\n| 对称性 | 函数的图象关于直线 $\\boxed{⑤}$ ______ 对称 |  |\n\n### 常用结论\n\n二次函数 $f(x)=ax^2+bx+c(a>0)$ 在闭区间 $[m,n]$ 上的最大、最小值的分布情况：\n\n(1) 当 $-\\frac{b}{2a}\\leqslant m$ 时，最小值为 $f(m)$，最大值为 $f(n)$；\n\n(2) 当 $m<-\\frac{b}{2a}\\leqslant \\frac{m+n}{2}$ 时，最小值为 $f\\left(-\\frac{b}{2a}\\right)$，最大值为 $f(n)$；\n\n(3) 当 $\\frac{m+n}{2}<-\\frac{b}{2a}\\leqslant n$ 时，最小值为 $f\\left(-\\frac{b}{2a}\\right)$，最大值为 $f(m)$；\n\n(4) 当 $-\\frac{b}{2a}>n$ 时，最小值为 $f(n)$，最大值为 $f(m)$。\n\n## 自我诊断\n\n1. 判断正误(正确的打“√”,错误的打“×”)\n\n(1) 二次函数 $y=ax^2+bx+c$ 的图象恒在 $x$ 轴下方，则 $a<0$ 且 $\\Delta<0$。　　　　（    ）\n\n(2) 若二次函数 $y=ax^2+bx+c$ 的两个零点确定，则二次函数的解析式确定。　　　　（    ）\n\n(3) 二次函数 $y=ax^2+bx+c(x\\in[m,n])$ 的最值一定是 $\\frac{4ac-b^2}{4a}$。　　　　（    ）\n\n2.(用结论)函数 $f(x)=x^2-2x+4,x\\in[0,3]$，则函数 $f(x)$ 的最大值是　　　　（    ）\n\nA. $4$　　　　B. $5$\n\nC. $6$　　　　D. $7$\n\n3.(必修第一册 $P_{100}T_4$ 改编)若函数 $f(x)=4x^2-kx-8$ 在 $[5,20]$ 上具有单调性，则实数 $k$ 的取值范围为______。\n\n4. 已知 $y=f(x)$ 为二次函数，若 $y=f(x)$ 在 $x=2$ 处取得最小值 $-4$，且 $y=f(x)$ 的图象经过原点，则函数解析式为______。\n\n## 核心考点 · 师生共研\n\n### 考点一　二次函数的解析式\n\n**例1**　已知二次函数 $f(x)$ 满足 $f(2)=-1$，$f(-1)=-1$，且 $f(x)$ 的最大值是 $8$，求二次函数 $f(x)$ 的解析式。\n\n### 【感悟进阶】求二次函数解析式的策略\n\n![二次函数解析式求法策略流程图](figure:fig1)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        540,
+        670,
+        910,
+        928
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/020-fig1.svg",
+      "kind": "source-trace",
+      "width": 678,
+      "height": 713,
+      "sourceDetail": "book/typeset/main/figures/020-fig1.webp",
+      "cropPixels": [
+        908,
+        1641,
+        1586,
+        2354
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "e8f091ddb0a24f564a745394f708b3011e97392cf725d67d0b3522ceec334077"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/020.webp",
+    "sha256": "0d48f82c1b4edc28ffb7e653ca516840f0bf1041d4a072717d285b2522582194"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 10094,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 11445
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

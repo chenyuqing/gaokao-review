@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 29,
+  "kind": "transcription",
+  "markdown": "$\\frac{1}{2}\\alpha r^2=2$，消去 $r$ 得 $36\\alpha=4(2+\\alpha)^2$，即 $\\alpha^2-5\\alpha+4=0$，解得 $\\alpha=1\\ \\mathrm{rad}$ 或 $\\alpha=4\\ \\mathrm{rad}$.\\n\\n$(2)$设圆心角为 $\\alpha$，则 $\\alpha=\\frac{\\widehat{CD}}{OD}=\\frac{\\widehat{AB}}{OA}$，所以\\n$$\\frac{\\frac{2\\pi}{3}}{OA+1}=\\frac{\\frac{\\pi}{3}}{OA},$$\\n解得 $OA=1\\ \\mathrm{m}$，所以 $OD=2\\ \\mathrm{m}$，$\\alpha=\\frac{\\pi}{3}$，所以此曲边四边形的面积为\\n$$\\frac{1}{2}\\widehat{CD}\\cdot OD-\\frac{1}{2}\\widehat{AB}\\cdot OA=\\frac{1}{2}\\times\\frac{2\\pi}{3}\\times2-\\frac{1}{2}\\times\\frac{\\pi}{3}\\times1=\\frac{\\pi}{2}\\ \\mathrm{m}^2.$$\\n\\n【答案】 $(1)1$ 或 $4$ $(2)\\frac{\\pi}{2}$\\n\\n［训练］解析：设该扇形的半径为 $R$，弧长为 $l$，圆心角为 $\\alpha$。由题意，得 $l+2R=20$，所以 $l=20-2R$，所以 $S_{\\text{扇形}}=\\frac{1}{2}lR=\\frac{1}{2}(20-2R)R=-R^2+10R=-(R-5)^2+25$，所以当 $R=5\\ \\mathrm{cm}$ 时，$S_{\\text{扇形}}$ 有最大值 $25\\ \\mathrm{cm}^2$。此时 $l=20-2\\times5=10\\ \\mathrm{cm}$，$\\alpha=\\frac{l}{R}=\\frac{10}{5}=2\\ \\mathrm{rad}$。所以当 $\\alpha=2\\ \\mathrm{rad}$ 时，扇形的面积最大。\\n\\n答案：$2$\\n\\n［考点三］\\n\\n［例3］［解析］ $(1)$依题意，$x<0$，$\\lvert OP\\rvert=\\sqrt{x^2+64}$（$O$ 为坐标原点），则 $\\sin\\alpha=\\frac{8}{\\sqrt{x^2+64}}=\\frac{4}{5}$，所以 $x=-6$。\\n\\n$(2)$在角 $\\theta$ 的终边所在的直线 $y=-2x$ 上任取一点 $P(a,-2a)(a\\ne0)$。\\n\\n方法一：则 $\\lvert OP\\rvert=\\sqrt{5}\\lvert a\\rvert$。由三角函数的定义知 $\\sin\\theta=\\frac{-2a}{\\sqrt{5}\\lvert a\\rvert}$，$\\cos\\theta=\\frac{a}{\\sqrt{5}\\lvert a\\rvert}$，故 $2\\sin\\theta\\cos\\theta=2\\cdot\\frac{-2a}{\\sqrt{5}\\lvert a\\rvert}\\cdot\\frac{a}{\\sqrt{5}\\lvert a\\rvert}=-\\frac{4}{5}$。\\n\\n方法二：则 $\\tan\\theta=-2$，$2\\sin\\theta\\cos\\theta=\\frac{2\\sin\\theta\\cos\\theta}{\\sin^2\\theta+\\cos^2\\theta}=\\frac{2\\tan\\theta}{\\tan^2\\theta+1}=-\\frac{4}{5}$。\\n\\n【答案】 $(1)A$ $(2)D$\\n\\n［例4］［解析］ 因为 $\\sin\\alpha\\cos\\alpha<0$，所以 $\\alpha$ 是第二或第四象限角，当 $\\alpha$ 是第二象限角时，$\\cos\\alpha<0$，$\\sin\\alpha>0$，满足 $\\cos\\alpha-\\sin\\alpha<0$；当 $\\alpha$ 是第四象限角时，$\\cos\\alpha>0$，$\\sin\\alpha<0$，则 $\\cos\\alpha-\\sin\\alpha>0$，不满足题意，所以 $\\alpha$ 是第二象限角。\\n\\n【答案】 $B$\\n\\n［训练］\\n\\n1.解析：选C.设 $O$ 为坐标原点，则 $\\lvert OP\\rvert^2=\\frac{1}{4}+y^2=1$，得 $y^2=\\frac{3}{4}$，即 $y=\\pm\\frac{\\sqrt{3}}{2}$。当 $y=\\frac{\\sqrt{3}}{2}$ 时，$\\sin\\alpha=\\frac{\\sqrt{3}}{2}$，$\\tan\\alpha=-\\sqrt{3}$，此时 $\\sin\\alpha\\tan\\alpha=-\\frac{3}{2}$；当 $y=-\\frac{\\sqrt{3}}{2}$ 时，$\\sin\\alpha=-\\frac{\\sqrt{3}}{2}$，$\\tan\\alpha=\\sqrt{3}$，此时 $\\sin\\alpha\\tan\\alpha=-\\frac{3}{2}$。所以 $\\sin\\alpha\\tan\\alpha=-\\frac{3}{2}$。\\n\\n2.解析：由题知，$\\sin\\theta<0$，$\\cos\\theta>0$，$\\tan\\theta<0$，所以 $y=\\frac{\\sin\\theta}{\\lvert\\sin\\theta\\rvert}+\\frac{\\cos\\theta}{\\lvert\\cos\\theta\\rvert}+\\frac{\\tan\\theta}{\\lvert\\tan\\theta\\rvert}=-1+1-1=-1$。\\n\\n答案：$-1$\\n\\n［微拓展］ 三角函数线\\n\\n［典例］［解析］ 在如图所示\\n\\n![单位圆与三角函数线示意图](figure:fig1)\\n\\n的单位圆中，由于 $\\sin\\frac{\\pi}{3}=\\frac{\\sqrt{3}}{2}$，$\\cos\\frac{\\pi}{3}=\\frac{1}{2}$，可设 $\\angle AOD=\\frac{\\pi}{3}$，$\\angle BOC=\\alpha$，则满足 $\\alpha\\in\\left(0,\\frac{\\pi}{2}\\right)$，且 $\\sin\\alpha=CB<DA=\\frac{\\sqrt{3}}{2}$，$\\cos\\alpha=OC>OD=\\frac{1}{2}$，所以 $\\alpha$ 的取值范围是 $\\left(0,\\frac{\\pi}{3}\\right)$。\\n\\n【答案】 $C$\\n\\n［训练］\\n\\n1.解析：要使函数 $f(\\alpha)$ 有意义，则 $\\sin\\alpha\\ge\\frac{1}{2}$。如图所示，\\n\\n![单位圆上满足正弦不小于二分之一的区域示意图](figure:fig2)\\n\\n画出单位圆，作直线 $y=\\frac{1}{2}$，交单位圆于 $P_1$，$P_2$ 两点，连接 $OP_1$，$OP_2$，则 $OP_1$ 与 $OP_2$ 围成的阴影部分区域（包括边界）即为角 $\\alpha$ 的终边的范围，故角 $\\alpha$ 的集合是 $\\left\\{\\alpha\\mid 2k\\pi+\\frac{\\pi}{6}\\le\\alpha\\le2k\\pi+\\frac{5\\pi}{6},k\\in\\mathbb{Z}\\right\\}$。\\n\\n答案：$\\left\\{\\alpha\\mid 2k\\pi+\\frac{\\pi}{6}\\le\\alpha\\le2k\\pi+\\frac{5\\pi}{6},k\\in\\mathbb{Z}\\right\\}$\\n\\n2.解析：如图所示，设单位\\n\\n![单位圆中的正弦线和正切线示意图](figure:fig3)\\n\\n圆与角 $\\alpha$ 的终边交于点 $P$，与 $x$ 轴的正半轴交于点 $A$，作 $PM\\perp x$ 轴，垂足为 $M$，作 $AT\\perp x$ 轴，交 $\\alpha$ 的终边于点 $T$。由三角函数线的定义，得 $\\sin\\alpha=MP$，$\\tan\\alpha=AT$，所以 $S_{\\triangle AOP}=\\frac{1}{2}\\cdot OA\\cdot MP=\\frac{1}{2}\\sin\\alpha$；$S_{\\text{扇形}AOP}=\\frac{1}{2}\\alpha$；$S_{\\triangle AOT}=\\frac{1}{2}\\cdot OA\\cdot AT=\\frac{1}{2}\\tan\\alpha$。又因为 $S_{\\triangle AOP}<S_{\\text{扇形}AOP}<S_{\\triangle AOT}$，所以 $\\sin\\alpha<\\alpha<\\tan\\alpha$。\\n\\n答案：$\\sin\\alpha<\\alpha<\\tan\\alpha$\\n\\n第2讲　同角三角函数的基本关系\\n与诱导公式\\n\\n必备知识　自主排查\\n\\n【知识梳理】\\n\\n①$\\sin^2\\alpha+\\cos^2\\alpha=1$　②$\\frac{\\sin\\alpha}{\\cos\\alpha}$　③$-\\sin\\alpha$\\n\\n④$\\cos\\alpha$　⑤$-\\cos\\alpha$　⑥$-\\tan\\alpha$\\n\\n【自我诊断】\\n\\n1.$(1)\\times$ $(2)\\times$ $(3)\\times$ $(4)\\times$\\n\\n2.解析：选CD.$\\sin(-x)=-\\sin x$，故A不正确；$\\sin\\left(\\frac{3\\pi}{2}-x\\right)=-\\cos x$，故B不正确；$\\cos\\left(\\frac{\\pi}{2}+x\\right)=-\\sin x$，故C正确；$\\cos(x-\\pi)=-\\cos x$，故D正确。\\n\\n3.解析：选A.因为角 $\\alpha$ 是第二象限角，所以 $\\cos\\alpha<0$，又 $\\sin^2\\alpha+\\cos^2\\alpha=1$，所以 $\\cos\\alpha=-\\sqrt{1-\\sin^2\\alpha}=-\\frac{12}{13}$。\\n\\n4.解析：$\\sin2490^\\circ=\\sin(7\\times360^\\circ-30^\\circ)=-\\sin30^\\circ=-\\frac{1}{2}$，$\\cos\\left(-\\frac{52\\pi}{3}\\right)=\\cos\\frac{52\\pi}{3}=\\cos\\left(16\\pi+\\pi+\\frac{\\pi}{3}\\right)=\\cos\\left(\\pi+\\frac{\\pi}{3}\\right)=-\\cos\\frac{\\pi}{3}=-\\frac{1}{2}$。\\n\\n答案：$-\\frac{1}{2}$　$-\\frac{1}{2}$\\n\\n5.解析：由题可得，$\\sin\\alpha+\\cos\\alpha=\\frac{2}{3}$，$\\sin\\alpha\\cos\\alpha=\\frac{a}{3}$。由 $(\\sin\\alpha+\\cos\\alpha)^2=1+2\\sin\\alpha\\cos\\alpha$ 可得，$\\frac{4}{9}=1+2\\times\\frac{a}{3}$，解得 $a=-\\frac{5}{6}$，经检验，当 $a=-\\frac{5}{6}$ 时，满足 $\\Delta>0$，即方程 $3x^2-2x+a=0$ 有两个实数根。\\n\\n答案：$-\\frac{5}{6}$\\n\\n核心考点　师生共研\\n\\n［考点一］\\n\\n［例1］［解析］ 因为 $\\alpha\\in\\left(\\frac{\\pi}{2},\\pi\\right)$，所以 $\\sin\\alpha>0$，$\\cos\\alpha<0$，又\\n$$\\begin{cases}\\sin^2\\alpha+\\cos^2\\alpha=1,\\\\\\frac{\\sin\\alpha}{\\cos\\alpha}=-\\frac{1}{2},\\end{cases}$$\\n解得\\n$$\\begin{cases}\\sin\\alpha=\\frac{\\sqrt{5}}{5},\\\\\\cos\\alpha=-\\frac{2\\sqrt{5}}{5},\\end{cases}$$\\n所以 $\\sin\\alpha-2\\cos\\alpha=\\frac{\\sqrt{5}}{5}+\\frac{4\\sqrt{5}}{5}=\\sqrt{5}$。\\n\\n【答案】 $A$\\n\\n［例2］［解析］ 由题意得，显然 $\\cos\\alpha\\ne0$，因为 $\\frac{\\sin\\alpha+3\\cos\\alpha}{3\\cos\\alpha-\\sin\\alpha}=\\frac{1}{5}$，所以 $\\frac{\\tan\\alpha+3}{3-\\tan\\alpha}=\\frac{1}{5}$，解得 $\\tan\\alpha=-2$，所以 $\\sin\\alpha(\\sin\\alpha+\\cos\\alpha)=\\frac{\\sin^2\\alpha+\\sin\\alpha\\cos\\alpha}{\\sin^2\\alpha+\\cos^2\\alpha}=\\frac{\\tan^2\\alpha+\\tan\\alpha}{\\tan^2\\alpha+1}=\\frac{4-2}{4+1}=\\frac{2}{5}$。\\n\\n【答案】 $C$\\n\\n［例3］［解析］ 因为 $\\sin\\theta+\\cos\\theta=\\frac{1}{5}$，①\\n\\n所以 $(\\sin\\theta+\\cos\\theta)^2=1+2\\sin\\theta\\cos\\theta=\\frac{1}{25}$，\\n\\n则 $2\\sin\\theta\\cos\\theta=-\\frac{24}{25}$，\\n\\n又因为 $\\theta\\in(0,\\pi)$，所以 $\\sin\\theta>0$，$\\cos\\theta<0$，\\n\\n所以 $\\theta\\in\\left(\\frac{\\pi}{2},\\pi\\right)$，故A正确；\\n\\n所以 $(\\sin\\theta-\\cos\\theta)^2=1-2\\sin\\theta\\cos\\theta=\\frac{49}{25}$，\\n\\n又 $\\sin\\theta-\\cos\\theta>0$，\\n\\n所以 $\\sin\\theta-\\cos\\theta=\\frac{7}{5}$，②故D正确；\\n\\n由①②联立可得，$\\sin\\theta=\\frac{4}{5}$，$\\cos\\theta=-\\frac{3}{5}$，$\\tan\\theta=\\frac{\\sin\\theta}{\\cos\\theta}=-\\frac{4}{3}$，故B，C错误。\\n\\n【答案】 $AD$\\n\\n［训练］\\n\\n1.解析：选A.因为 $\\tan\\alpha=2$，所以 $\\frac{1-3\\cos^2\\alpha}{\\sin2\\alpha}=\\frac{\\sin^2\\alpha-2\\cos^2\\alpha}{2\\sin\\alpha\\cos\\alpha}=\\frac{\\tan^2\\alpha-2}{2\\tan\\alpha}=\\frac{4-2}{4}=\\frac{1}{2}$。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        539,
+        121,
+        630,
+        196
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/029-fig1.webp",
+      "kind": "source-detail",
+      "width": 176,
+      "height": 194,
+      "sourceDetail": "book/typeset/answers/figures/029-fig1.webp",
+      "cropPixels": [
+        931,
+        292,
+        1107,
+        486
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        520,
+        305,
+        629,
+        375
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/029-fig2.webp",
+      "kind": "source-detail",
+      "width": 217,
+      "height": 182,
+      "sourceDetail": "book/typeset/answers/figures/029-fig2.webp",
+      "cropPixels": [
+        892,
+        744,
+        1109,
+        926
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        536,
+        511,
+        646,
+        585
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/029-fig3.webp",
+      "kind": "source-detail",
+      "width": 210,
+      "height": 195,
+      "sourceDetail": "book/typeset/answers/figures/029-fig3.webp",
+      "cropPixels": [
+        917,
+        1250,
+        1127,
+        1445
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/029.webp",
+    "sha256": "7293914c748a89f3b1fa09dbb3011793d00fbb4bea2cf883bbb83e0ba2137354"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19107,
+      "completion_tokens_details": {
+        "reasoning_tokens": 15419
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 23575
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

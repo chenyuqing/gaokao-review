@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-topic-5",
+  "markdown": "# 对数平均不等式（PDF第6—7页）\n\n## 第6页 拓展5：对数平均不等式\n设 $a>b>0$，记 $L=\\frac{a-b}{\\ln a-\\ln b}$，则\n$$\n\\sqrt{ab}<L<\\frac{a+b}{2}.\n$$\n\n左侧证明：令 $t=\\sqrt{\\frac ab}>1$，则\n$$\nL=\\frac{b(t^2-1)}{2\\ln t},\\qquad \\sqrt{ab}=bt.\n$$\n所要证的不等式等价于\n$$\n2\\ln t<t-\\frac1t.\n$$\n令\n$$\nF(t)=t-\\frac1t-2\\ln t,\\quad t>1,\n$$\n则\n$$\nF'(t)=1+\\frac1{t^2}-\\frac2t=\\frac{(t-1)^2}{t^2}>0\\quad(t>1).\n$$\n又 $F(1)=0$，所以 $F(t)>0$，即 $\\sqrt{ab}<L$。\n\n右侧证明：令 $x=\\frac ab>1$，则\n$$\nL=\\frac{b(x-1)}{\\ln x},\\qquad \\frac{a+b}{2}=\\frac{b(x+1)}2.\n$$\n所要证的不等式等价于\n$$\n\\ln x>\\frac{2(x-1)}{x+1}.\n$$\n令\n$$\nG(x)=\\ln x-\\frac{2(x-1)}{x+1},\\quad x>1,\n$$\n则\n$$\nG'(x)=\\frac1x-\\frac4{(x+1)^2}=\\frac{(x-1)^2}{x(x+1)^2}>0\\quad(x>1).\n$$\n又 $G(1)=0$，所以 $G(x)>0$，即 $L<\\frac{a+b}{2}$。\n\n综上，\n$$\n\\sqrt{ab}<\\frac{a-b}{\\ln a-\\ln b}<\\frac{a+b}{2}.\n$$\n\n## 第6页 典例剖析\n题干：$a_n=1+\\frac12+\\frac13+\\cdots+\\frac1n$，证明 $a_n<\\ln(2n+1)$。\n\n对每个 $k=1,2,\\ldots,n$，取 $a=2k+1,\\ b=2k-1$，则 $a>b>0$。由右侧不等式，\n$$\n\\frac{(2k+1)-(2k-1)}{\\ln(2k+1)-\\ln(2k-1)}\n<\\frac{(2k+1)+(2k-1)}2=2k.\n$$\n即\n$$\n\\frac{2}{\\ln\\frac{2k+1}{2k-1}}<2k\n\\quad\\Longrightarrow\\quad\n\\ln\\frac{2k+1}{2k-1}>\\frac1k.\n$$\n于是\n$$\na_n=\\sum_{k=1}^n\\frac1k\n<\\sum_{k=1}^n\\ln\\frac{2k+1}{2k-1}\n=\\ln\\frac31+\\ln\\frac53+\\cdots+\\ln\\frac{2n+1}{2n-1}\n=\\ln(2n+1).\n$$\n得证。\n\n## 第7页 尝试练习1（多选）\n题干：$a=\\frac{9-e}{3+e},\\ b=\\ln3,\\ c=2\\ln2-\\frac27$，判断选项。\n\n先证引理：当 $x>1$ 时，\n$$\n\\ln x>\\frac{2(x-1)}{x+1}.\n$$\n令\n$$\n\\varphi(x)=\\ln x-\\frac{2(x-1)}{x+1},\\quad x>1,\n$$\n则\n$$\n\\varphi'(x)=\\frac{(x-1)^2}{x(x+1)^2}>0.\n$$\n又 $\\varphi(1)=0$，故引理成立。\n\n比较 $a,b$：取 $x=\\frac3e>1$，由引理得\n$$\n\\ln\\frac3e>\\frac{2(\\frac3e-1)}{\\frac3e+1}\n=\\frac{2(3-e)}{3+e}.\n$$\n所以\n$$\nb=\\ln3=1+\\ln\\frac3e\n>1+\\frac{2(3-e)}{3+e}\n=\\frac{9-e}{3+e}=a.\n$$\n故 $a<b$，A错误，B正确。\n\n比较 $b,c$：取 $x=\\frac43>1$，由引理得\n$$\n\\ln\\frac43>\\frac{2(\\frac43-1)}{\\frac43+1}\n=\\frac27.\n$$\n于是\n$$\nc-b=2\\ln2-\\frac27-\\ln3\n=\\ln\\frac43-\\frac27>0.\n$$\n故 $b<c$，C错误，D正确。\n\n答案：B、D。\n\n## 第7页 尝试练习2\n题干：证明\n$$\n\\frac1{\\sqrt{1^2+1}}+\\frac1{\\sqrt{2^2+2}}+\\cdots+\\frac1{\\sqrt{n^2+n}}>\\ln(n+1).\n$$\n\n对每个 $k=1,2,\\ldots,n$，取 $a=k+1,\\ b=k$，则 $a>b>0$。由左侧不等式，\n$$\n\\sqrt{k(k+1)}\n<\\frac{(k+1)-k}{\\ln(k+1)-\\ln k}\n=\\frac1{\\ln\\frac{k+1}{k}}.\n$$\n两边均为正数，取倒数得\n$$\n\\frac1{\\sqrt{k^2+k}}>\\ln\\frac{k+1}{k}.\n$$\n求和得\n$$\n\\sum_{k=1}^n\\frac1{\\sqrt{k^2+k}}\n>\\sum_{k=1}^n\\ln\\frac{k+1}{k}\n=\\ln\\frac21+\\ln\\frac32+\\cdots+\\ln\\frac{n+1}{n}\n=\\ln(n+1).\n$$\n得证。\n\n说明：第7页下半部分“拓展6 泰勒公式”及其典例属于另一拓展内容，不属于本讲次“对数平均不等式”，故未列入本节。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "6:拓展5",
+    "6:典例",
+    "7:1",
+    "7:2"
+  ],
+  "checks": [
+    "第6页拓展5：左侧令 $t=\\sqrt{a/b}>1$，需证 $2\\ln t<t-\\frac1t$，该函数导数为 $(t-1)^2/t^2>0$；右侧令 $x=a/b>1$，需证 $\\ln x>2(x-1)/(x+1)$，该函数导数为 $(x-1)^2/[x(x+1)^2]>0$，两处严格性均由 $t>1,x>1$ 保证。",
+    "第6页典例：由 $2/\\ln((2k+1)/(2k-1))<2k$ 得 $\\ln((2k+1)/(2k-1))>1/k$，望远镜乘积为 $2n+1$；数值抽查 $n=1,2$ 均成立。",
+    "第7页练习1：独立数值为 a约1.0985325，b约1.0986123，c约1.1005801，故 a<b<c；选项 B、D 正确，A、C 错误。",
+    "第7页练习2：由左侧对数平均不等式得 $1/\\sqrt{k(k+1)}>\\ln((k+1)/k)$，求和望远镜为 $\\ln(n+1)$；数值抽查 $n=1,2$ 均成立。",
+    "覆盖核验：第7页下半部分“拓展6 泰勒公式”及其典例标题为另一拓展，不属于讲次“对数平均不等式”，不作为本节漏题处理。"
+  ],
+  "source": {
+    "digest": "2987134e4c52f82c61465dad869789650ebc848877b3e8d89780aaabd3c7b8b9",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 6,
+        "sha256": "60fc53d1f6d62bdb653ed87d9690f1106460b745517a79430338cf1edc2b2741"
+      },
+      {
+        "volume": "extension",
+        "page": 7,
+        "sha256": "03d840a94a6e883b76bc9951dff16a29fb5e80a8e314e985977cc6cf4b3c8730"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 11919,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 1813,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 13732
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 7368,
+        "completion_tokens_details": {
+          "reasoning_tokens": 5511
+        },
+        "prompt_tokens": 3201,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 10569
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [],
+    "unresolved": []
+  }
+}

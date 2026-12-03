@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 179,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】 利用向量法求点到平面的距离的步骤\n\n* **建系** $\\longrightarrow$ 结合图形的特点，建立恰当的空间直角坐标系\n* $\\quad\\downarrow$\n* **求向量** $\\longrightarrow$ 在坐标系中求出点$B$与平面内任一点$A$对应的向量$\\overrightarrow{AB}$\n* $\\quad\\downarrow$\n* **求法向量** $\\longrightarrow$ 设出平面的法向量$\\boldsymbol{n}$，利用向量垂直的条件转化为求解方程组，求出法向量$\\boldsymbol{n}$\n* $\\quad\\downarrow$\n* **得距离** $\\longrightarrow$ 代入点到平面的距离公式$d=\\frac{\\lvert \\overrightarrow{AB}\\cdot \\boldsymbol{n}\\rvert}{\\lvert \\boldsymbol{n}\\rvert}$，计算得出答案\n\n训练 1. 在棱长为$1$的正方体$ABCD-A_1B_1C_1D_1$中，$O$为平面$A_1ABB_1$的中心，$E$为$BC$的中点，则点$O$到直线$A_1E$的距离为 (　　)\n\nA. $\\frac{\\sqrt{2}}{6}$　　B. $\\frac{\\sqrt{6}}{6}$　　C. $\\frac{\\sqrt{3}}{6}$　　D. $\\frac{\\sqrt{2}}{3}$\n\n2. 在直三棱柱$ABC-A_1B_1C_1$中，$\\angle ABC=\\frac{\\pi}{2}$，$D$是棱$AC$的中点，且$AB=BC=BB_1=1$，则直线$AB_1$到平面$BC_1D$的距离为________.\n\n温馨提示 巩固提升 $\\Rightarrow$ 请做：第七章 第8讲\n\n# 第9讲 空间向量的应用(二)\n\n**课标要求** 会求异面直线所成的角、直线与平面所成的角以及平面与平面的夹角，体会空间向量在研究立体几何中的作用.\n\n## 必备知识·自主排查\n\n### 知识梳理\n\n1. 异面直线所成的角\n\n设异面直线$l_1,l_2$所成的角为$\\theta$，其方向向量分别为$\\boldsymbol{u},\\boldsymbol{v}$，则$\\cos\\theta=\\lvert \\cos\\langle \\boldsymbol{u},\\boldsymbol{v}\\rangle\\rvert=\\left\\lvert \\frac{\\boldsymbol{u}\\cdot \\boldsymbol{v}}{\\lvert \\boldsymbol{u}\\rvert \\lvert \\boldsymbol{v}\\rvert}\\right\\rvert=\\frac{\\lvert \\boldsymbol{u}\\cdot \\boldsymbol{v}\\rvert}{\\lvert \\boldsymbol{u}\\rvert \\lvert \\boldsymbol{v}\\rvert}$.\n\n2. 直线与平面所成的角\n\n如图所示，设$l$为平面$\\alpha$的斜线，$l\\cap \\alpha=A$，$\\boldsymbol{a}$为$l$的方向向量，$\\boldsymbol{n}$为平面$\\alpha$的法向量，$\\theta$为$l$与$\\alpha$所成的角，则\n\n$$\\sin\\theta=\\lvert \\cos\\langle \\boldsymbol{a},\\boldsymbol{n}\\rangle\\rvert=\\frac{\\lvert \\boldsymbol{a}\\cdot \\boldsymbol{n}\\rvert}{\\lvert \\boldsymbol{a}\\rvert \\lvert \\boldsymbol{n}\\rvert}.$$\n\n![直线与平面所成的角示意图](figure:fig1)\n\n3. 平面与平面的夹角\n\n设平面$\\alpha,\\beta$的法向量分别为$\\boldsymbol{n}_1,\\boldsymbol{n}_2$，平面$\\alpha$与平面$\\beta$的夹角为$\\theta$，则$\\cos\\theta=\\lvert \\cos\\langle \\boldsymbol{n}_1,\\boldsymbol{n}_2\\rangle\\rvert=\\left\\lvert \\frac{\\boldsymbol{n}_1\\cdot \\boldsymbol{n}_2}{\\lvert \\boldsymbol{n}_1\\rvert \\lvert \\boldsymbol{n}_2\\rvert}\\right\\rvert=\\frac{\\lvert \\boldsymbol{n}_1\\cdot \\boldsymbol{n}_2\\rvert}{\\lvert \\boldsymbol{n}_1\\rvert \\lvert \\boldsymbol{n}_2\\rvert}$.\n\n### 自我诊断\n\n1. 判断正误(正确的打“√”，错误的打“×”)\n\n(1)两直线的方向向量的夹角就是两条直线所成的角. (　　)\n\n(2)直线的方向向量和平面的法向量的夹角就是直线与平面所成的角. (　　)\n\n(3)两个平面的法向量的夹角是这两个平面的夹角. (　　)\n\n2. 若直线$l$的方向向量与平面$\\alpha$的法向量的夹角等于$130^\\circ$，则直线$l$与平面$\\alpha$所成的角等于 (　　)\n\nA. $40^\\circ$　　B. $50^\\circ$\n\nC. $130^\\circ$　　D. 以上均错\n\n3. 已知平面$\\alpha$的一个法向量为$\\boldsymbol{n}_1=\\left(\\frac{\\sqrt{3}}{2},-\\frac{1}{2},-\\sqrt{2}\\right)$，平面$\\beta$的一个法向量为$\\boldsymbol{n}_2=\\left(0,\\frac{1}{2},\\sqrt{2}\\right)$，则平面$\\alpha$与平面$\\beta$的夹角为 (　　)\n\nA. $120^\\circ$　　B. $30^\\circ$\n\nC. $60^\\circ$　　D. $30^\\circ$或$150^\\circ$\n\n4. (选择性必修第一册 $\\mathrm{P}_{38}\\mathrm{T}_1$ 改编)在直三棱柱$ABC-A_1B_1C_1$中，$\\angle BCA=90^\\circ$，$BC=CA=CC_1$，则$AC_1$与$CB_1$所成角的余弦值为 (　　)\n\nA. $\\frac{\\sqrt{3}}{2}$　　B. $\\frac{1}{2}$\n\nC. $\\frac{\\sqrt{30}}{10}$　　D. $-\\frac{1}{2}$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        323,
+        610,
+        471,
+        677
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/179-fig1.svg",
+      "kind": "source-trace",
+      "width": 293,
+      "height": 183,
+      "sourceDetail": "book/typeset/main/figures/179-fig1.webp",
+      "cropPixels": [
+        539,
+        1491,
+        832,
+        1674
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "8593730cfe689b820b25448c85421ffe5ce99440b7c73c05a930dc361a1d7780"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/179.webp",
+    "sha256": "218976864106c820ebf16d3d55e7bf1b2ceb2a6702971323d08f8cbb1c30ca41"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 3619,
+      "total_tokens": 5050,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1960
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

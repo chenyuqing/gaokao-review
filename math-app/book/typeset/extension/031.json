@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 31,
+  "kind": "transcription",
+  "markdown": "21. （2024·新课标Ⅰ卷）记 $\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$，已知 $\\sin C=\\sqrt{2}\\cos B$，\n$a^{2}+b^{2}-c^{2}=\\sqrt{2}ab$。\n(1) 求 $B$；\n(2) 若 $\\triangle ABC$ 的面积为 $3+\\sqrt{3}$，求 $c$。\n\n## 第五章　平面向量、复数\n\n1. （2023·北京卷）在复平面内，复数 $z$ 对应的点的坐标是 $(-1,\\sqrt{3})$，则 $z$ 的共轭复数 $\\overline{z}=$（  ）\nA. $1+\\sqrt{3}i$\nB. $1-\\sqrt{3}i$\nC. $-1+\\sqrt{3}i$\nD. $-1-\\sqrt{3}i$\n\n2. （2024·新课标Ⅰ卷）已知向量 $\\boldsymbol{a}=(0,1)$，$\\boldsymbol{b}=(2,x)$，若 $\\boldsymbol{b}\\perp(\\boldsymbol{b}-4\\boldsymbol{a})$，则 $x=$（  ）\nA. $-2$\nB. $-1$\nC. $1$\nD. $2$\n\n3. （2022·新高考Ⅰ卷）在 $\\triangle ABC$ 中，点 $D$ 在边 $AB$ 上，$BD=2DA$。记 $\\overrightarrow{CA}=\\boldsymbol{m}$，$\\overrightarrow{CD}=\\boldsymbol{n}$，则 $\\overrightarrow{CB}=$（  ）\nA. $3\\boldsymbol{m}-2\\boldsymbol{n}$\nB. $-2\\boldsymbol{m}+3\\boldsymbol{n}$\nC. $3\\boldsymbol{m}+2\\boldsymbol{n}$\nD. $2\\boldsymbol{m}+3\\boldsymbol{n}$\n\n4. （2024·新课标Ⅰ卷）若 $\\dfrac{z}{z-1}=1+i$，则 $z=$（  ）\nA. $-1-i$\nB. $-1+i$\nC. $1-i$\nD. $1+i$\n\n5. （2023·全国乙卷）设 $z=\\dfrac{2+i}{1+i^{2}+i^{5}}$，则 $\\overline{z}=$（  ）\nA. $1-2i$\nB. $1+2i$\nC. $2-i$\nD. $2+i$\n\n6. （2024·新课标Ⅱ卷）已知向量 $\\boldsymbol{a},\\boldsymbol{b}$ 满足 $\\lvert\\boldsymbol{a}\\rvert=1$，$\\lvert\\boldsymbol{a}+2\\boldsymbol{b}\\rvert=2$，且 $(\\boldsymbol{b}-2\\boldsymbol{a})\\perp\\boldsymbol{b}$，则 $\\lvert\\boldsymbol{b}\\rvert=$（  ）\nA. $\\dfrac{1}{2}$\nB. $\\dfrac{\\sqrt{2}}{2}$\nC. $\\dfrac{\\sqrt{3}}{2}$\nD. $1$\n\n7. （2023·全国甲卷）已知向量 $\\boldsymbol{a}=(3,1)$，$\\boldsymbol{b}=(2,2)$，则 $\\cos\\langle\\boldsymbol{a}+\\boldsymbol{b},\\boldsymbol{a}-\\boldsymbol{b}\\rangle=$（  ）\nA. $\\dfrac{1}{17}$\nB. $\\dfrac{\\sqrt{17}}{17}$\nC. $\\dfrac{\\sqrt{5}}{5}$\nD. $\\dfrac{2\\sqrt{5}}{5}$\n\n8. （2025·北京卷）已知平面直角坐标系 $xOy$ 中，$\\lvert\\overrightarrow{OA}\\rvert=\\lvert\\overrightarrow{OB}\\rvert=\\sqrt{2}$，$\\lvert\\overrightarrow{AB}\\rvert=2$，设 $C(3,4)$，则 $\\lvert2\\overrightarrow{CA}+\\overrightarrow{AB}\\rvert$ 的取值范围是（  ）\nA. $[6,14]$\nB. $[6,12]$\nC. $[8,14]$\nD. $[8,12]$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/031.webp",
+    "sha256": "f7c75897b301b960bb2742ec2efc544e2d171cf6d3e0984dd6a65968d2d02daa"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 11502,
+      "completion_tokens_details": {
+        "reasoning_tokens": 10535
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 15970
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 15,
+  "kind": "transcription",
+  "markdown": "### 第5讲 培优课——函数性质的综合应用\n\n**A 基础达标**\n\n1. 已知 $f(x)$ 是 $\\mathbf{R}$ 上的偶函数，且 $f(x)+f(x+2)=0$，当 $0\\le x\\le1$ 时，$f(x)=1-x^2$，则 $f(2\\,025.5)=$ （　　）\nA. $-0.75$　　B. $-0.25$\nC. $0.25$　　D. $0.75$\n\n2. 已知奇函数 $f(x)$ 的图象关于直线 $x=1$ 对称且 $f(5)=1$，则 $f(2\\,025)=$ （　　）\nA. $-1$　　B. $1$\nC. $0$　　D. $3$\n\n3. 已知函数 $f(x+1)$ 是偶函数，且在 $[1,+\\infty)$ 上单调递增，设 $a=f\\left(-\\frac12\\right),b=f(2),c=f(3)$，则 $a,b,c$ 的大小关系为 （　　）\nA. $b<a<c$　　B. $c<b<a$\nC. $b<c<a$　　D. $a<b<c$\n\n4. $(2026\\cdot\\text{石家庄质检})$ 已知函数 $f(x)$ 为定义在 $\\mathbf{R}$ 上的奇函数，且在 $[0,+\\infty)$ 上单调递减，满足 $f(\\log_2 a)-f(\\log_{\\frac12} a)\\le2f(3)$，则实数 $a$ 的取值范围为 （　　）\nA. $\\left(0,\\frac18\\right)$　　B. $\\left[\\frac18,8\\right]$\nC. $(0,8]$　　D. $[8,+\\infty)$\n\n5. 定义在 $\\mathbf{R}$ 上的函数 $y=f(x)$ 与 $y=g(x)$ 的图象关于直线 $x=1$ 对称，且函数 $y=g(2x-1)+1$ 为奇函数，则函数 $y=f(x)$ 图象的对称中心是 （　　）\nA. $(-1,-1)$　　B. $(-1,1)$\nC. $(3,1)$　　D. $(3,-1)$\n\n6. （多选）已知定义在 $\\mathbf{R}$ 上的奇函数 $f(x)$ 满足 $f(x+2)=-f(x)$，且 $f(x)$ 在 $[-1,0]$ 上单调递增，则下列命题正确的是 （　　）\nA. $f(x)$ 是周期函数\nB. $f(x)$ 的图象关于直线 $x=1$ 对称\nC. $f(x)$ 在 $[1,2]$ 上单调递增\nD. $f(2)=f(0)$\n\n7. 已知 $f(x)$ 是定义在 $\\mathbf{R}$ 上且以 $3$ 为周期的偶函数，若 $f(1)<1$，$f(5)=2a-3$，则实数 $a$ 的取值范围为 ______.\n\n8. 设函数 $f(x)=\\frac{x^3+(2x+1)^2+3}{x^2+1}$ 在区间 $[-2,2]$ 上的最大值为 $M$，最小值为 $N$，则 $M+N$ 的值为 ______.\n\n9. （13分）对于定义在 $\\mathbf{R}$ 上的函数 $f(x)$，可以证明“点 $A(m,n)$ 是 $f(x)$ 的图象的一个对称中心”的充要条件是“$f(m-x)+f(m+x)=2n$，$x\\in\\mathbf{R}$”。求函数 $f(x)=x^3+3x^2$ 的图象的一个对称中心.\n\n**B 综合运用**\n\n10. $(2025\\cdot\\text{东北三省四市联考})$ 已知函数 $f(x)$ 是定义在 $\\mathbf{R}$ 上的偶函数，函数 $g(x)=(x-2)f(x)$ 的图象关于点 $(2,0)$ 中心对称，若 $g(-1)=3$，则 $f(3)=$ （　　）\nA. $-3$　　B. $-1$　　C. $0$　　D. $1$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/015.webp",
+    "sha256": "e64e56bbc4c6b5e6171022532340e73a15181c933275d44ec974841bd509fe71"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 8414,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 9765
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

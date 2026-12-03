@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 165,
+  "kind": "transcription",
+  "markdown": "2. 已知正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 2, $M,N$ 分别为 $A_1B_1,B_1C_1$ 的中点,过 $M,N$ 的平面截该正方体所得截面为四边形,则该截面的最大面积为 ( )\n\nA. $2\\sqrt{2}$\nB. $2\\sqrt{5}$\nC. $\\dfrac{3\\sqrt{10}}{2}$\nD. $\\dfrac{9}{2}$\n\n3. 如图,在棱长为 2 的正方体 $ABCD-A_1B_1C_1D_1$ 中,$M$ 为棱 $DD_1$ 的中点,$N$ 为棱 $B_1C_1$ 的中点,设直线 $A_1D_1$ 与平面 $MNC$ 交于点 $Q$,则 $D_1Q=$ ( )\n\n![正方体截面示意图](figure:fig1)\n\nA. 2\nB. $\\dfrac{3}{2}$\nC. 1\nD. $\\dfrac{1}{2}$\n\n4. 已知正四面体棱长为 4,所有与它四个顶点距离相等的平面截这个四面体所得截面的面积之和为 ( )\n\nA. 4\nB. $4\\sqrt{3}$\nC. $12+4\\sqrt{3}$\nD. $16+4\\sqrt{3}$\n\n5. 如图,在直三棱柱 $ABC-A_1B_1C_1$ 中,$AB=1,BC=2,AC=\\sqrt{5}$,$AA_1=3,M$ 为线段 $BB_1$ 上的一动点,则过 $A,M,C_1$ 三点的平面截该三棱柱所得截面的最小周长为 ________.\n\n![直三棱柱截面示意图](figure:fig2)\n\n# 第 5 讲 空间直线、平面的垂直\n\n**课标要求** 1. 以立体几何的定义、公理和定理为出发点,了解空间中线面垂直、面面垂直的有关性质与判定定理.\n2. 能运用基本事实、定理和已获得的结论证明一些有关空间图形垂直关系的简单命题.\n\n## 必备知识·自主排查\n\n### 知识梳理\n\n#### 1. 直线与平面垂直\n(1)定义:如果直线 $l$ 与平面 $\\alpha$ 内的 $\\boxed{1}$ 直线都垂直,则直线 $l$ 与平面 $\\alpha$ 互相垂直,记作 $l \\perp \\alpha$. 直线 $l$ 叫做平面 $\\alpha$ 的垂线,平面 $\\alpha$ 叫做直线 $l$ 的垂面.\n(2)判定定理与性质定理\n\n| 类别 | 文字语言 | 图形语言 | 符号语言 |\n| :--- | :--- | :--- | :--- |\n| 判定定理 | 如果一条直线与一个平面内的两条 $\\boxed{2}$ 直线垂直,那么该直线与此平面垂直 | ![线面垂直判定定理示意图](figure:fig3) | $\\left.\\begin{aligned} & a \\subset \\alpha \\\\ & b \\subset \\alpha \\\\ & a \\cap b = O \\\\ & l \\perp a \\\\ & l \\perp b \\end{aligned}\\right\\} \\Rightarrow l \\perp \\alpha$ |\n| 性质定理 | 垂直于同一个平面的两条直线 $\\boxed{3}$ | ![线面垂直性质定理示意图](figure:fig4) | $\\left.\\begin{aligned} & a \\perp \\alpha \\\\ & b \\perp \\alpha \\end{aligned}\\right\\} \\Rightarrow a \\parallel b$ |\n\n**提醒** 证明线面垂直时,平面内的两条直线必须是相交直线.\n\n#### 2. 平面与平面垂直\n(1)定义:两个平面相交,如果它们所成的二面角是 $\\boxed{4}$,就说这两个平面互相垂直.\n(2)判定定理与性质定理\n\n| 类别 | 文字语言 | 图形语言 | 符号语言 |\n| :--- | :--- | :--- | :--- |\n| 判定定理 | 如果一个平面过另一个平面的 $\\boxed{5}$,那么这两个平面垂直 | ![面面垂直判定定理示意图](figure:fig5) | $\\left.\\begin{aligned} & l \\perp \\alpha \\\\ & l \\subset \\beta \\end{aligned}\\right\\} \\Rightarrow \\alpha \\perp \\beta$ |\n| 性质定理 | 两个平面垂直,如果一个平面内有一条线垂直于这两个平面的 $\\boxed{6}$,那么这条直线与另一个平面垂直 | ![面面垂直性质定理示意图](figure:fig6) | $\\left.\\begin{aligned} & \\alpha \\perp \\beta \\\\ & l \\subset \\beta \\\\ & \\alpha \\cap \\beta = a \\\\ & l \\perp a \\end{aligned}\\right\\} \\Rightarrow l \\perp \\alpha$ |\n\n**常用结论**\n1. 若两条平行线中的一条垂直于一个平面,则另一条也垂直于这个平面.\n2. 一条直线垂直于两平行平面中的一个,则这一条直线与另一个平面也垂直.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        355,
+        191,
+        483,
+        301
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/165-fig1.svg",
+      "kind": "source-trace",
+      "width": 235,
+      "height": 280,
+      "sourceDetail": "book/typeset/main/figures/165-fig1.webp",
+      "cropPixels": [
+        610,
+        464,
+        845,
+        744
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "71bbc0d3a68151b2d1bdc4f1baea73d71b115cf8d9c8b484a1e9eedceb59c40a"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        788,
+        190,
+        922,
+        292
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/165-fig2.svg",
+      "kind": "source-trace",
+      "width": 243,
+      "height": 260,
+      "sourceDetail": "book/typeset/main/figures/165-fig2.webp",
+      "cropPixels": [
+        1364,
+        462,
+        1607,
+        722
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "26b82275b326499bb35464257938f02d55c81d16283e2e38328c69d348469130"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        295,
+        762,
+        387,
+        804
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/165-fig3.svg",
+      "kind": "source-trace",
+      "width": 182,
+      "height": 200,
+      "sourceDetail": "book/typeset/main/figures/165-fig3.webp",
+      "cropPixels": [
+        504,
+        1818,
+        686,
+        2018
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "2a124d892a6a663d3fd64fc0cc0927c7c8ac4f2a385ff75e7ca860ec4f4b5eb3"
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        295,
+        843,
+        394,
+        893
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/165-fig4.svg",
+      "kind": "source-trace",
+      "width": 198,
+      "height": 163,
+      "sourceDetail": "book/typeset/main/figures/165-fig4.webp",
+      "cropPixels": [
+        498,
+        2065,
+        696,
+        2228
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "fcbbc043cc4560cbc484cec62c8ceee7d08280c8137152f0d7ee809049d0eb09"
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        737,
+        646,
+        841,
+        706
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/165-fig5.svg",
+      "kind": "source-trace",
+      "width": 209,
+      "height": 164,
+      "sourceDetail": "book/typeset/main/figures/165-fig5.webp",
+      "cropPixels": [
+        1271,
+        1577,
+        1480,
+        1741
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "0f468e402e3d140531ba91cdb80274330c79fee5040b7f2dafc86b7b506e10aa"
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        741,
+        750,
+        841,
+        808
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/165-fig6.svg",
+      "kind": "source-trace",
+      "width": 202,
+      "height": 155,
+      "sourceDetail": "book/typeset/main/figures/165-fig6.webp",
+      "cropPixels": [
+        1276,
+        1835,
+        1478,
+        1990
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "66211c187a6ceb1d2328143d98c54c133afc8aa72c3ab39e0c31231df4f526ef"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/165.webp",
+    "sha256": "93f0925d34a21a468d61e7ea298f5679fe18a640bef8002d9c594e1a6f17cf1c"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 9105,
+      "total_tokens": 10536,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7641
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

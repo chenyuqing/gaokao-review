@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 66,
+  "kind": "transcription",
+  "markdown": "### B 综合运用\n\n10. 如图，点 $N$ 为正方形 $ABCD$ 的中心，平面 $ECD\\perp$ 平面 $ABCD$，且 $ED=EC=\\sqrt{2}CD$，$M$ 为线段 $ED$ 的中点，则（ ）\n![题10空间几何图](figure:fig1)\n\nA. $BM=EN$，且直线 $BM,EN$ 是相交直线\nB. $BM\\ne EN$，且直线 $BM,EN$ 是相交直线\nC. $BM=EN$，且直线 $BM,EN$ 是异面直线\nD. $BM\\ne EN$，且直线 $BM,EN$ 是异面直线\n\n11. 如图，在长方体 $ABCD-A_1B_1C_1D_1$ 中，$O,O_1$ 分别为矩形 $ABCD$，矩形 $A_1B_1C_1D_1$ 对角线的交点，则平面 $A_1BC_1$ 与平面 $BB_1D_1$ 的交线为（ ）\n![题11长方体示意图](figure:fig2)\n\nA. 直线 $OO_1$    B. 直线 $OB_1$\nC. 直线 $O_1B$    D. 直线 $OD_1$\n\n12. （多选）如图，直三棱柱 $ABC-A_1B_1C_1$ 中，点 $E,F,G,H$ 分别为 $BB_1,CC_1,A_1B_1,A_1C_1$ 的中点，则下列说法正确的是（ ）\n![题12直三棱柱示意图](figure:fig3)\n\nA. $E,F,G,H$ 四点共面\nB. $EF\\parallel GH$\nC. $EG,FH,AA_1$ 三线不共点\nD. $\\angle EGB_1=\\angle FHC_1$\n\n13. （13分）在梯形 $ABCD$ 中，$AB\\parallel CD$，$E,F$ 分别为 $BC$ 和 $AD$ 的中点，$DN\\parallel BC$，$DN$ 与 $EF$ 相交于点 $M$。将平面 $DCEF$ 沿 $EF$ 翻折起来，使 $CD$ 到 $C'D'$ 的位置，$G,H$ 分别为 $AD'$ 和 $BC'$ 的中点。\n![题13翻折前示意图](figure:fig4) $\\longrightarrow$ ![题13翻折后示意图](figure:fig5)\n\n求证：（1）四边形 $EFGH$ 为平行四边形；（7分）\n（2）$\\angle C'EB=\\angle D'MN$。（6分）\n\n### C 素养提升\n\n14. 如图是一座山的示意图，山呈圆锥形，圆锥的底面半径为 $10$ 千米，母线长为 $40$ 千米，$B$ 是母线 $SA$ 上一点，且 $AB=10$ 千米。为了发展旅游业，要建设一条最短的从 $A$ 绕山一周到 $B$ 的观光铁路。这条铁路从 $A$ 出发后首先上坡，随后下坡，则上坡段铁路的长度为 ______ 千米。\n![题14圆锥示意图](figure:fig6)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        315,
+        65,
+        460,
+        165
+      ],
+      "caption": "题10空间几何图（E,M,C,N,D,A,B）",
+      "src": "book/typeset/practice-b/figures/066-fig1.webp",
+      "kind": "source-detail",
+      "width": 252,
+      "height": 245
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        215,
+        280,
+        430,
+        390
+      ],
+      "caption": "题11长方体示意图（A1,D1,B1,C1,A,D,B,C,O,O1）",
+      "src": "book/typeset/practice-b/figures/066-fig2.webp",
+      "kind": "source-detail",
+      "width": 374,
+      "height": 270
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        360,
+        405,
+        485,
+        535
+      ],
+      "caption": "题12直三棱柱示意图（A,A1,B,B1,C,C1,E,F,G,H）",
+      "src": "book/typeset/practice-b/figures/066-fig3.webp",
+      "kind": "source-detail",
+      "width": 217,
+      "height": 319
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        95,
+        585,
+        275,
+        680
+      ],
+      "caption": "题13翻折前示意图（A,B,C,D,E,F,M,N）",
+      "src": "book/typeset/practice-b/figures/066-fig4.webp",
+      "kind": "source-detail",
+      "width": 313,
+      "height": 233
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        265,
+        585,
+        435,
+        680
+      ],
+      "caption": "题13翻折后示意图（A,B,C',D',E,F,G,H,M,N）",
+      "src": "book/typeset/practice-b/figures/066-fig5.webp",
+      "kind": "source-detail",
+      "width": 296,
+      "height": 233
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        775,
+        750,
+        925,
+        915
+      ],
+      "caption": "题14圆锥示意图（S,A,B）",
+      "src": "book/typeset/practice-b/figures/066-fig6.webp",
+      "kind": "source-detail",
+      "width": 261,
+      "height": 405
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/066.webp",
+    "sha256": "4d45a9bc06435dcd199af188518d33b684ecc692b20bef0f6683502750e90dc1"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 13885,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 15236
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,11 +1,11 @@
 # 高考复习系列
 
-按学科组织的离线复习应用。首个学科是高考化学，下一科计划开发高考数学。
+按学科组织的离线复习应用。化学已提供完整复习内容，数学正在建设广东高考复习内容，并提供独立 iOS 预览版。
 
 | 学科 | 当前内容 | 获取方式 |
 | --- | --- | --- |
 | 化学 | 219 张知识卡、11 个专题、36 组考点、16 个分子模型、12 项交互实验、436 张关联课件原页 | [Android 安装包及版本记录](https://github.com/chenyuqing/gaokao-review/releases) · [iOS 工程](chemistry-app/mobile/ios) |
-| 数学 | 应用规划中，已完成同系列西瓜图标 | [图标](math-app/assets/icons/gaokao-math-1024.png) |
+| 数学 | 广东 2027 届内容预览：706 页打印体、79 组补充解答、基础练习、错题与复习计划、内置 CLI 助教 | [数学应用](math-app) · [iOS 工程与安装说明](math-app/mobile/ios) · [设计调研](math-app/docs/广东高考数学产品设计调研.md) |
 
 ## 化学怎么用
 
@@ -78,8 +78,30 @@ python3 chemistry-app/tests/review.py
 
 [化学复习源码](chemistry-app/互动复习) · [按题型整理的知识点](chemistry-app/按题型整理的化学知识点) · [手机设计稿](chemistry-app/手机设计稿)
 
+## 数学预览
+在仓库根目录运行以下命令，然后打开本地 8081 端口即可预览广东高考数学首版。
+
+```sh
+python3 -m http.server 8081 --bind 127.0.0.1 --directory math-app
+```
+
+首版设计依据与广东卷别说明见 [产品设计调研](math-app/docs/广东高考数学产品设计调研.md)。
+
+数学当前版本为 **0.3.2 (1)**，支持 iOS 17.0 及以上，内置真实 Codex CLI 0.130.0，另支持 Responses / Chat Completions。在「助教 → 模型设置」配置服务商、模型与人格，顶部及底部头像跟随人格选择。教材原页可随提问发送，并保留最近三幅图片用于连续追问。离线教材包含 706 页打印体和 79 组独立补充解答，0.3.1 的本地加载修复继续保留；配图审校和正式真题内容仍在建设。版本可在「首页右上角人物按钮 → 我的与设置 → 应用版本」查看。构建、签名和验证范围见 [iOS 说明](math-app/mobile/ios/README.md)，数学发布使用独立的 math-v0.3.2 标签。公开版本提供源码工程及离线网页包，iOS 开发签名包用于已配对设备安装。
+
+十个核心页面与中央助教已完成首批融合，保留原有配色和突出的中央头像。每章提供一个基础单元、概念、分步例题和三道原创练习；学习分析基于逐次提交，错题可重练，学习计划可顺延。10 题计时自测支持暂存恢复、答题卡、标记和到时交卷。正式广东真题整卷、其他讲次及解答题评分仍在建设，当前自测不换算高考估分。
+
+[内容与导航融合方案](math-app/docs/内容与导航融合方案.md) · [0.2.0 实施与验证记录](math-app/docs/内容融合-0.2.0.md)
+
+数学内容、公式、旧数据迁移和学习记录回归检查：
+
+```sh
+node --test math-app/tests/*.test.cjs
+```
+
 ## 应用图标
 
-化学 1.4 使用抱烧瓶的西瓜图标，数学预留抱三角尺的同系列图标，分别带「高考化学」「高考数学」文字。[化学 1024px 图标](chemistry-app/assets/icons/gaokao-chemistry-1024.png) · [数学 1024px 图标](math-app/assets/icons/gaokao-math-1024.png)
+
+化学 1.4 使用抱烧瓶的西瓜图标，数学使用抱三角尺的同系列图标，分别带「高考化学」「高考数学」文字。[化学 1024px 图标](chemistry-app/assets/icons/gaokao-chemistry-1024.png) · [数学 1024px 图标](math-app/assets/icons/gaokao-math-1024.png)
 
 原参考图、角色说明和 Illo 提示词保存在 `branding/watermelon/`。安装 Pillow 后运行 `python3 branding/watermelon/export_icons.py`，可从已生成原图重建 1024px 图标与化学应用的 iOS / Android 图标资源；该命令不调用绘图接口。

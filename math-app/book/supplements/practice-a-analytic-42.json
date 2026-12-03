@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "practice-a-analytic-42",
+  "markdown": "# 第8讲 抛物线（practice-a PDF 第85—86页）\n\n## PDF第85页\n\n### 1.（2026·焦作模拟）\n**结论：C。**\n曲线 $AOB$ 关于 $y$ 轴对称，且 $\\lvert AB\\rvert=4$，所以 $A,B$ 的横坐标为 $\\pm2$。由 $x^2=4y$ 得 $y=1$，取 $B(2,1)$。抛物线 $x^2=4y$ 的焦点为 $F(0,1)$，故\n$$\\lvert BF\\rvert=\\sqrt{(2-0)^2+(1-1)^2}=2.$$\n因此选 C。\n\n### 2.（2026·石家庄质量检测）\n**结论：D。**\n抛物线 $C:y^2=2px$ 的焦点为 $\\left(\\frac p2,0\\right)$，准线为 $x=-\\frac p2$。设 $A(x_A,y_A)$。点 $A$ 到 $y$ 轴距离为 $9$，故 $x_A=9$。由抛物线定义，\n$$\\lvert AF\\rvert=x_A+\\frac p2=9+\\frac p2=12,$$\n解得 $p=6$。选 D。\n\n### 3.（2026·安徽期中）\n**结论：C。**\n抛物线 $y^2=8x$ 中 $2p=8$，故 $p=4$，焦点 $F(2,0)$，准线为 $x=-2$。设 $A(x_1,y_1),B(x_2,y_2),C(x_3,y_3)$。因为 $F$ 是三角形 $ABC$ 的重心，所以\n$$\\frac{x_1+x_2+x_3}{3}=2,\\qquad x_1+x_2+x_3=6.$$\n抛物线上任一点 $(x,y)$ 到焦点距离等于到准线距离，即 $x+2$。因此\n$$\\lvert AF\\rvert+\\lvert BF\\rvert+\\lvert CF\\rvert=(x_1+2)+(x_2+2)+(x_3+2)=6+6=12.$$\n选 C。\n\n### 4.（2026·汕头期末）\n**结论：B。**\n抛物线 $C:y^2=2px$ 的焦点为 $F\\left(\\frac p2,0\\right)$，$\\lvert OF\\rvert=\\frac p2$。点 $M(x_0,4)$ 在抛物线上，故\n$$16=2px_0,\\qquad x_0=\\frac{8}{p}.$$\n又\n$$\\lvert MF\\rvert=x_0+\\frac p2=2\\lvert OF\\rvert=p,$$\n所以 $x_0=\\frac p2$。于是\n$$\\frac{8}{p}=\\frac p2,\\qquad p^2=16,\\qquad p=4.$$\n故 $C:y^2=8x$，选 B。\n\n### 5.（2025·武汉二调）\n**结论：A。**\n抛物线 $y^2=2px$ 的焦点为 $\\left(\\frac p2,0\\right)$。设过焦点的直线为\n$$x=my+\\frac p2.$$\n代入 $y^2=2px$ 得\n$$y^2-2pmy-p^2=0.$$\n设交点 $A(x_1,y_1),B(x_2,y_2)$，则\n$$y_1+y_2=2pm,\\qquad y_1y_2=-p^2.$$\n于是\n$$\\lvert y_1-y_2\\rvert=\\sqrt{(2pm)^2+4p^2}=2p\\sqrt{1+m^2},$$\n故弦长\n$$\\lvert AB\\rvert=\\sqrt{1+m^2}\\lvert y_1-y_2\\rvert=2p(1+m^2)=12,$$\n即\n$$p(1+m^2)=6.\\tag{1}$$\n原点 $O$ 到直线 $x-my-\\frac p2=0$ 的距离为\n$$d=\\frac{p}{2\\sqrt{1+m^2}}.$$\n因此\n$$S_{\\triangle OAB}=\\frac12\\lvert AB\\rvert d=\\frac12\\cdot12\\cdot\\frac{p}{2\\sqrt{1+m^2}}=\\frac{3p}{\\sqrt{1+m^2}}=4\\sqrt6,$$\n即\n$$\\frac{p}{\\sqrt{1+m^2}}=\\frac{4\\sqrt6}{3}.\\tag{2}$$\n由（1）（2）相除得\n$$1+m^2=\\frac32,$$\n代入（1）得 $p=4$。选 A。\n\n### 6.（多选）（2026·广西质量监测）\n**结论：ABD。**\n直线 $l:x=ty+1$ 过抛物线 $C:y^2=2px$ 的焦点 $F\\left(\\frac p2,0\\right)$，故 $1=\\frac p2$，即 $p=2$，A正确。此时 $C:y^2=4x$。\n\n联立 $y^2=4x$ 与 $x=ty+1$，得\n$$y^2-4ty-4=0.$$\n设 $A(x_1,y_1),B(x_2,y_2)$，则\n$$y_1+y_2=4t,\\qquad y_1y_2=-4.$$\n由 $\\overrightarrow{AF}=2\\overrightarrow{FB}$，比较纵坐标得\n$$-y_1=2y_2,\\qquad y_1=-2y_2.$$\n代入 $y_1y_2=-4$，得\n$$-2y_2^2=-4,\\qquad y_2^2=2.$$\n于是 $y_2=\\pm\\sqrt2$，$y_1=\\mp2\\sqrt2$，从而\n$$x_1=\\frac{y_1^2}{4}=2,\\qquad x_2=\\frac{y_2^2}{4}=\\frac12.$$\n因此\n$$\\lvert AF\\rvert=\\sqrt{(2-1)^2+(2\\sqrt2)^2}=3,$$\nB正确；\n$$t=\\frac{x_1-1}{y_1}=\\frac{1}{\\pm2\\sqrt2}=\\pm\\frac{\\sqrt2}{4},$$\nC所给的 $\\pm2\\sqrt2$ 错误；\n线段 $AB$ 中点横坐标为\n$$\\frac{x_1+x_2}{2}=\\frac{2+\\frac12}{2}=\\frac54,$$\nD正确。故选 ABD。\n\n### 7.（2024·上海卷）\n**结论：$4\\sqrt2$。**\n抛物线 $y^2=4x$ 的准线为 $x=-1$。设 $P(x_P,y_P)$。由题意\n$$x_P+1=9,\\qquad x_P=8.$$\n代入抛物线得\n$$y_P^2=4\\times8=32,\\qquad \\lvert y_P\\rvert=4\\sqrt2.$$\n点 $P$ 到 $x$ 轴的距离为 $\\lvert y_P\\rvert=4\\sqrt2$。\n\n### 8.（2026·宁波模拟）\n**结论：$\\sqrt2$。**\n抛物线 $y^2=4x$ 的焦点 $F(1,0)$，$O(0,0)$。设 $P(x_P,y_P)$。由抛物线定义，\n$$\\lvert PF\\rvert=x_P+1=3,$$\n故 $x_P=2$，从而\n$$y_P^2=4\\times2=8,\\qquad \\lvert y_P\\rvert=2\\sqrt2.$$\n所以\n$$S_{\\triangle OPF}=\\frac12\\lvert OF\\rvert\\cdot\\lvert y_P\\rvert=\\frac12\\times1\\times2\\sqrt2=\\sqrt2.$$\n\n### 9.（13分）（2026·白银期末）\n**（1）结论：$C:x^2=2y$。**\n抛物线 $x^2=2py$ 的焦点为 $\\left(0,\\frac p2\\right)$，准线为 $y=-\\frac p2$。焦点到准线距离为\n$$\\frac p2-\\left(-\\frac p2\\right)=p.$$\n由题意 $p=1$，故\n$$C:x^2=2y.$$\n\n**（2）结论：$S_{\\triangle OMN}=4$。**\n直线 $MN$ 与 $y$ 轴垂直，设 $MN:y=h$。由抛物线 $x^2=2y$ 关于 $y$ 轴对称，可设\n$$M(-a,h),\\qquad N(a,h),\\qquad a>0.$$\n因为 $M,N$ 在抛物线上，所以\n$$a^2=2h,\\qquad h=\\frac{a^2}{2}.$$\n又 $OM=ON$，若 $\\triangle OMN$ 为等腰直角三角形，则直角在 $O$，即 $OM\\perp ON$。于是\n$$\\overrightarrow{OM}\\cdot\\overrightarrow{ON}=(-a,h)\\cdot(a,h)=-a^2+h^2=0,$$\n故 $h=a$。代入 $h=\\frac{a^2}{2}$ 得\n$$a=\\frac{a^2}{2},\\qquad a>0,\\qquad a=2,$$\n于是 $h=2$，$M(-2,2),N(2,2)$，$\\lvert MN\\rvert=4$。因此\n$$S_{\\triangle OMN}=\\frac12\\lvert MN\\rvert\\cdot h=\\frac12\\times4\\times2=4.$$\n\n## PDF第86页\n\n### 10.（2025·汉中二模）\n**结论：B。**\n设抛物线方程为\n$$x^2=2py\\quad(p>0),$$\n焦点到准线的距离为 $p$。取底径处横坐标 $x=\\pm5$，口径处横坐标 $x=\\pm13$。设底径所在高度为 $y_0$，则口径高度为 $y_0+10$。于是\n$$25=2py_0,\\qquad 169=2p(y_0+10).$$\n两式相减得\n$$144=20p,\\qquad p=\\frac{36}{5}.$$\n所以焦点到准线的距离为 $\\frac{36}{5}\\,\\mathrm{cm}$，选 B。\n\n### 11.（2026·菏泽模拟）\n**结论：B。**\n设抛物线 $y^2=4x$ 上的点用参数表示为\n$$P(t)=(t^2,2t).$$\n设\n$$A(t_1),B(t_2),C(t_3).$$\n对于弦 $PQ$，若 $P(u),Q(v)$，则\n$$k_{PQ}=\\frac{2u-2v}{u^2-v^2}=\\frac{2}{u+v},$$\n所以\n$$\\frac1{k_{PQ}}=\\frac{u+v}{2}.$$\n由题意\n$$\\frac1{k_1}-\\frac1{k_2}+\\frac1{k_3}=1,$$\n即\n$$\\frac{t_1+t_2}{2}-\\frac{t_2+t_3}{2}+\\frac{t_3+t_1}{2}=1.$$\n化简得\n$$t_1=1.$$\n因此\n$$A(1,2).$$\n选 B。\n\n### 12.（多选）\n**结论：BC。**\n抛物线 $C:y^2=-2px$ 的焦点为 $F\\left(-\\frac p2,0\\right)$，准线为 $x=\\frac p2$。点 $A(-1,m)$ 到准线的距离为\n$$\\frac p2-(-1)=\\frac p2+1.$$\n由抛物线定义\n$$\\lvert AF\\rvert=\\frac p2+1=2,$$\n故 $p=2$。于是 $C:y^2=-4x$，准线为 $x=1$，B正确。\n\n点 $A(-1,m)$ 在 $C$ 上，故\n$$m^2=-4\\times(-1)=4,\\qquad m=\\pm2.$$\n所以 A中的 $m=2$ 不完整，A错误。\n\n焦点 $F(-1,0)$。直线 $AF$ 为 $x=-1$，与 $C$ 的另一交点为 $B(-1,-m)$。当 $m=2$ 时，$A(-1,2),B(-1,-2)$；当 $m=-2$ 时同理。故\n$$\\lvert AB\\rvert=4.$$\n原点 $O$ 到直线 $AB:x=-1$ 的距离为 $1$，所以\n$$S_{\\triangle AOB}=\\frac12\\times4\\times1=2,$$\nC正确。直线 $AB$ 的方程为 $x=-1$，不是 $y=x-1$ 或 $y=-x-1$，D错误。故选 BC。\n\n### 13.（15分）\n**（1）结论：$C:x^2=4y$，$P(2,1)$。**\n抛物线 $C:x^2=2py$ 的焦点为 $\\left(0,\\frac p2\\right)$，准线为 $y=-\\frac p2$。点 $P(x,1)$ 到焦点的距离等于到准线的距离，故\n$$1+\\frac p2=2,$$\n解得 $p=2$。因此\n$$C:x^2=4y.$$\n又 $P(x,1)$ 在第一象限且在 $C$ 上，所以\n$$x^2=4,\\qquad x=2.$$\n故 $P(2,1)$。\n\n**（2）结论：$\\lvert AB\\rvert=4$。**\n设过点 $\\left(-1,\\frac12\\right)$ 的直线 $l$ 为\n$$y-\\frac12=k(x+1),$$\n即\n$$y=kx+k+\\frac12.$$\n与 $x^2=4y$ 联立：\n$$x^2=4\\left(kx+k+\\frac12\\right),$$\n$$x^2-4kx-(4k+2)=0.$$\n设 $A(x_1,\\frac{x_1^2}{4}),B(x_2,\\frac{x_2^2}{4})$，则\n$$x_1+x_2=4k,\\qquad x_1x_2=-(4k+2).$$\n直线 $PA$ 的斜率为\n$$k_{PA}=\\frac{\\frac{x_1^2}{4}-1}{x_1-2}=\\frac{x_1+2}{4},$$\n同理\n$$k_{PB}=\\frac{x_2+2}{4}.$$\n因为 $\\angle APB$ 的平分线与 $y$ 轴垂直，即角平分线为水平线，所以 $PA$ 与 $PB$ 关于水平线对称，斜率互为相反数：\n$$\\frac{x_1+2}{4}+\\frac{x_2+2}{4}=0,$$\n即\n$$x_1+x_2=-4.$$\n于是\n$$4k=-4,\\qquad k=-1.$$\n代回方程得\n$$x^2+4x+2=0,$$\n所以\n$$x_1+x_2=-4,\\qquad x_1x_2=2.$$\n弦长\n$$\\lvert AB\\rvert=\\sqrt{1+k^2}\\cdot\\lvert x_1-x_2\\rvert.$$\n而\n$$\\lvert x_1-x_2\\rvert=\\sqrt{(x_1+x_2)^2-4x_1x_2}=\\sqrt{16-8}=2\\sqrt2.$$\n因此\n$$\\lvert AB\\rvert=\\sqrt{1+(-1)^2}\\cdot2\\sqrt2=\\sqrt2\\cdot2\\sqrt2=4.$$\n\n### 14.（多选）（2026·广州段考）\n**结论：ACD。**\n当 $p=1$ 时，$C:y^2=2x$。绕顶点逆时针旋转 $90^\\circ$ 得开口向上的抛物线 $y=\\frac12x^2$，故 A正确。\n\n第一象限交点由\n$$y^2=2x,\\qquad y=\\frac12x^2$$\n解得非原点的交点为 $A(2,2)$。第四象限相应交点为 $B(2,-2)$，故\n$$\\lvert AB\\rvert=4,$$\nB错误。\n\n第一象限花瓣由 $y=\\frac12x^2$ 与 $y=\\sqrt{2x}$ 围成。设直线 $x+y=t$，令\n$$s=\\sqrt{1+2t}\\quad(1\\le s\\le3).$$\n它与两边界交点的横坐标分别为\n$$\\sqrt{1+2t}-1,\\qquad t+1-\\sqrt{1+2t}.$$\n两交点关于 $y=x$ 对称，故弦长为\n$$L(t)=\\sqrt2\\left(2\\sqrt{1+2t}-t-2\\right).$$\n代入 $t=\\frac{s^2-1}{2}$，得\n$$L(t)=\\frac{\\sqrt2}{2}(s-1)(3-s)=\\frac{\\sqrt2}{2}\\left[1-(s-2)^2\\right]\\le\\frac{\\sqrt2}{2}.$$\n当 $s=2$，即 $t=\\frac32$ 时取等号，故 C正确。\n\n第一象限花瓣面积\n$$S_1=\\int_0^2\\left(\\sqrt{2x}-\\frac{x^2}{2}\\right)\\,dx\n=\\frac83-\\frac43=\\frac43.$$\n四片花瓣总面积为\n$$S=4S_1=\\frac{16}{3}>4,$$\n故 D正确。故选 ACD。\n\n---\n\n**说明：** 本页未出现知识梳理填空、自我诊断、例题等其他栏目，故只对本讲实际页面中的第1—14题作独立解答。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "85:1",
+    "85:2",
+    "85:3",
+    "85:4",
+    "85:5",
+    "85:6",
+    "85:7",
+    "85:8",
+    "85:9",
+    "86:10",
+    "86:11",
+    "86:12",
+    "86:13",
+    "86:14"
+  ],
+  "checks": [
+    "第1题：B(2,1)，F(0,1)，距离为2，选C。",
+    "第2题：9+p/2=12，p=6，选D；若写A坐标，纵坐标应为±6√3。",
+    "第3题：重心横坐标和为6，焦半径和=6+6=12，选C。",
+    "第4题：x0=p/2，16=p^2，p=4，C:y^2=8x，选B。",
+    "第5题：p(1+m^2)=6且3p/√(1+m^2)=4√6，得1+m^2=3/2，p=4，选A。",
+    "第6题：p=2，AF=3，t=±√2/4，中点横坐标5/4，选ABD。",
+    "第7题：x=8，|y|=4√2。",
+    "第8题：x=2，|y|=2√2，面积√2。",
+    "第9题：p=1得x^2=2y；a=h=2，面积4。",
+    "第10题：144=20p，p=36/5，选B。",
+    "第11题：参数式化简得t1=1，A(1,2)，选B。",
+    "第12题：p=2，m=±2，准线x=1，面积2，AB:x=-1，选BC。",
+    "第13题：p=2，P(2,1)；k=-1，弦长4。",
+    "第14题：A(2,2)，B(2,-2)，|AB|=4；最大弦长√2/2；总面积16/3>4，选ACD。"
+  ],
+  "source": {
+    "digest": "4519543bdf5c2fc14e35ee88d24d3c1afa2d297df08e7a4efb38a7d686826a4c",
+    "pages": [
+      {
+        "volume": "practice-a",
+        "page": 85,
+        "sha256": "911ff94869fc693cce8519cf6dc3b5897fd15dcefcb082ce1f94b23f5baae31b"
+      },
+      {
+        "volume": "practice-a",
+        "page": 86,
+        "sha256": "63f8f4aaed76951913d99138e0538d80b5bb3fab2bb900fab8db9cb27a3061f0"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 17770,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 4015,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 256
+        },
+        "total_tokens": 21785
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 15773,
+        "completion_tokens_details": {
+          "reasoning_tokens": 10872
+        },
+        "prompt_tokens": 8955,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 24728
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "候选正文未发现实质错误；仅核验记录第2题若写A(9,±6√2)应更正为A(9,±6√3)，不影响p=6与选项D。"
+    ],
+    "unresolved": []
+  }
+}

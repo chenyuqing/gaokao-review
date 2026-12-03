@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 30,
+  "kind": "transcription",
+  "markdown": "**B 综合运用**\n\n10. 在同一平面直角坐标系内，函数 $y=f(x)$ 及其导函数 $y=f'(x)$ 的图象如图所示，已知两图象有且仅有一个公共点，其坐标为 $(0,1)$，则（ ）\n\n![第10题函数图象](figure:fig1)\n\nA. 函数 $y=f(x)+x$ 的最大值为1\n\nB. 函数 $y=\\frac{e^x}{f(x)}$ 的最小值为1\n\nC. 函数 $y=f(x)\\cdot e^x$ 的最大值为1\n\nD. 函数 $y=\\frac{f(x)}{e^x}$ 的最小值为1\n\n11. 如图所示的几何体由一个正四棱锥和一个正四棱柱组合而成. 已知正四棱锥的侧棱长为3，正四棱柱的高为1，则该几何体体积的最大值为（ ）\n\n![第11题几何体示意图](figure:fig2)\n\nA. 15\n\nB. 16\n\nC. $\\frac{62}{3}$\n\nD. $\\frac{64}{3}$\n\n12. 已知函数 $f(x)=\\begin{cases} e^{-x}+x, & x\\le 1,\\\\ \\ln x+x+a, & x>1, \\end{cases}$ 若函数 $f(x)$ 无最小值，则 $a$ 的取值范围是________.\n\n13. (15分) 已知函数 $f(x)=\\ln x-ax, x\\in(0,e]$，其中 $e$ 为自然对数的底数.\n\n(1) 若1为 $f(x)$ 的极值点，求 $f(x)$ 的单调区间和最大值；(6分)\n\n(2) 是否存在实数 $a$，使得 $f(x)$ 的最大值是 $-3$？若存在，求出 $a$ 的值；若不存在，请说明理由. (9分)\n\n**C 素养提升**\n\n14. (新定义)(2026·天津期中)对于三次函数 $f(x)=ax^3+bx^2+cx+d(a\\ne 0)$，定义：设 $f''(x)$ 是函数 $y=f(x)$ 的导函数 $y=f'(x)$ 的导数，若 $f''(x)=0$ 有实数解 $x_0$，则称点 $(x_0,f(x_0))$ 为函数 $y=f(x)$ 的“拐点”，此时 $f(x)$ 的图象关于“拐点”对称. 已知函数 $f(x)=x^3-3x^2+2x-2$ 的“拐点”为 $A$，则点 $A$ 的坐标为________，曲线 $y=f(x)$ 在点 $A$ 处的切线为 $y=g(x)$，若存在 $x\\in(0,+\\infty)$，使不等式 $ax(g(x)+1)+\\ln x\\ge0$ 成立，则实数 $a$ 的取值范围是________.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        355,
+        62,
+        512,
+        155
+      ],
+      "caption": "第10题函数图象（含坐标轴与两条曲线）",
+      "src": "book/typeset/practice-b/figures/030-fig1.webp",
+      "kind": "source-detail",
+      "width": 272,
+      "height": 229
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        355,
+        190,
+        515,
+        305
+      ],
+      "caption": "第11题几何体示意图（含棱长3与高1标注）",
+      "src": "book/typeset/practice-b/figures/030-fig2.webp",
+      "kind": "source-detail",
+      "width": 278,
+      "height": 282
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/030.webp",
+    "sha256": "f4373629b541387ec9fc7961370b202f12537f42382bf36276e97210ced1b23a"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6472,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5702
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 7823
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

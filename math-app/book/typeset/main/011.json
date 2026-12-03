@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 11,
+  "kind": "transcription",
+  "markdown": "4.(多选)(必修第一册 $P_{34}T_5$ 改编)对任意实数 $a$，$b,c$,给出下列命题,其中假命题是 (    )\nA.“$a=b$”是“$ac=bc$”的充要条件\nB.“$a>b$”是“$a^2>b^2$”的充分条件\nC.“$a<5$”是“$a<3$”的必要条件\nD.“$a+5$ 是无理数”是“$a$ 是无理数”的充分不必要条件\n\n5.(用结论)若“$\\forall x\\in\\mathbf{R},x^2-ax-2a>0$”是假命题,则实数 $a$ 的取值范围是__________.\n\n**核心考点 师生共研**\n\n**考点一 充分条件、必要条件的判定**\n\n例1 (1)(2025·豫西北教研联盟质检)下列选项中,$p$ 是 $q$ 的充要条件的是 (    )\nA. 已知非零向量 $\\boldsymbol{a},\\boldsymbol{b},\\boldsymbol{c}$,$p:\\boldsymbol{a}\\cdot\\boldsymbol{c}=\\boldsymbol{b}\\cdot\\boldsymbol{c}$,$q:\\boldsymbol{a}=\\boldsymbol{b}$\nB. 已知 $x\\in\\mathbf{R}$,$p:x^2+2x-3<0$,$q:0<x<1$\nC. 在 $\\triangle ABC$ 中,$p:A>B$,$q:\\sin A>\\sin B$\nD. 直线 $l_1:ax+2y+6=0,l_2:x+(a-1)y+3=0$,$p:l_1\\parallel l_2$,$q:a=-2$\n(2)(2026·西安期中)已知符号函数 $\\operatorname{sgn}(x)=\n\\begin{cases}\n1,x>0,\\\\\n0,x=0,\\\\\n-1,x<0,\n\\end{cases}$\n若 $a,b\\in\\mathbf{R}$,则“$ab\\le0$”是“$\\operatorname{sgn}(a)+\\operatorname{sgn}(b)=0$”的 (    )\nA.充分不必要条件\nB.必要不充分条件\nC.充要条件\nD.既不充分也不必要条件\n\n【感悟进阶】 充分条件、必要条件的两种判定方法\n(1)定义法:根据 $p\\Rightarrow q,q\\Rightarrow p$ 进行判断.\n(2)集合法:根据 $p,q$ 成立时对应集合之间的包含关系进行判断.\n注意 (1)分清条件与结论;(2)从充分性、必要性两个方面进行判断;(3)直接判断比较困难时,可举反例说明.\n\n训练 1.(2026·泰安模拟)已知 $a,b$ 为空间中两条直线,$\\alpha$ 为平面,$a\\not\\subset\\alpha,b\\subset\\alpha$,则 $a\\perp b$ 是 $a\\perp\\alpha$ 的 (    )\nA.充分不必要条件\nB.必要不充分条件\nC.充要条件\nD.既不充分也不必要条件\n\n2.(2026·菏泽模拟)已知数列 $\\{a_n\\}$,则“$\\forall m,n\\in\\mathbf{N}^*,a_{m+n}=a_m+a_n$”是“数列$\\{a_n\\}$为等差数列”的 (    )\nA.充分不必要条件\nB.必要不充分条件\nC.充要条件\nD.既不充分也不必要条件\n\n**考点二 充分条件、必要条件的探究与应用**\n\n例2 已知命题 $p$:实数 $x$ 满足 $a<x<4a$, $a>0$,命题 $q$:实数 $x$ 满足 $2<x<4$.\n(1)若 $a=1$,则 $p$ 是 $q$ 的什么条件?\n(2)若 $p$ 是 $q$ 的必要条件,求实数 $a$ 的取值范围.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/011.webp",
+    "sha256": "27407a75f74d025a7a012ff77352deae1c2ac2e6b942f065db0ec22d1e083895"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 15516,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 16867
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 20,
+  "kind": "transcription",
+  "markdown": "**B 综合运用**\n\n10. 已知 $f(x)=2^x-2^{-x}$，则使 $f(x)<f(-3x^2+4)$ 成立的实数 $x$ 的取值范围是 （    ）\n\nA. $\\left(-\\frac{4}{3},1\\right)$\n\nB. $\\left(-1,\\frac{4}{3}\\right)$\n\nC. $(-\\infty,1)\\cup\\left(\\frac{4}{3},+\\infty\\right)$\n\nD. $\\left(-\\infty,-\\frac{4}{3}\\right)\\cup(1,+\\infty)$\n\n11. （多选）（2025·大湾区模拟）设函数 $f(x)=\\frac{3^x-3^{-x}}{2}$，$g(x)=\\frac{3^x+3^{-x}}{2}$，则 （    ）\n\nA. 函数 $y=f(x)\\cdot g(x)$ 为奇函数\n\nB. $f(2x)=2f(x)\\cdot g(x)$\n\nC. 函数 $y=\\frac{f(x)}{g(x)}$ 的值域为 $(-1,1)$\n\nD. 函数 $y=\\frac{g(x)}{f(x)}$ 在其定义域上为增函数\n\n12. 当 $0<x<\\frac{1}{2}$ 时，方程 $a^x=\\frac{1}{x}$（$a>0$ 且 $a\\ne1$）有解，则实数 $a$ 的取值范围是 $\\underline{\\qquad\\qquad}$.\n\n13. （13分）已知定义域为 $\\mathbf{R}$ 的函数 $f(x)=a^x-(k-1)\\cdot a^{-x}$（$a>0$ 且 $a\\ne1$）是奇函数.\n\n(1) 求实数 $k$ 的值；（5分）\n\n(2) 若 $f(1)<0$，判断函数 $f(x)$ 的单调性，若 $f(m^2-2)+f(m)>0$，求实数 $m$ 的取值范围.（8分）\n\n**C 素养提升**\n\n14. （新定义）（15分）定义在区间 $D$ 上的函数 $f(x)$，如果满足：对任意 $x\\in D$，存在常数 $M>0$，都有 $-M\\leqslant f(x)\\leqslant M$ 成立，则称 $f(x)$ 是 $D$ 上的有界函数，其中 $M$ 称为函数 $f(x)$ 的上界.\n\n已知 $f(x)=4^x+a\\cdot2^x-2$.\n\n(1) 当 $a=-2$ 时，求函数 $f(x)$ 在 $(0,+\\infty)$ 上的值域，并判断函数 $f(x)$ 在 $(0,+\\infty)$ 上是否为有界函数，请说明理由；（6分）\n\n(2) 若函数 $f(x)$ 在 $(-\\infty,0)$ 上是以 $2$ 为上界的有界函数，求实数 $a$ 的取值范围.（9分）",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/020.webp",
+    "sha256": "7aa9ff01f8821d7614feb32d94e903d88aefcf5eafbe15de1a3c24a1e0f27896"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 5966,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 7317
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

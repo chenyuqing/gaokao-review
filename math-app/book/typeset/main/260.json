@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 260,
+  "kind": "transcription",
+  "markdown": "**类型二 以数列为背景的融合问题**\n\n**例2** 已知数列 $\\{a_n\\}$ 满足 $\\frac{f(a_n)-f(b)}{a_n-b}=f'(a_{n+1})$（$b$ 为常数），$f(x)$ 为可导函数。\n(1) 若 $f(x)=x^2$ 且 $a_1=1$，求数列 $\\{a_n\\}$ 的通项公式（结果用 $b$ 表示）；\n(2) 若 $f(x)=e^x-\\frac{1}{2}x^2-mx$（$x>0$）。\n① 证明：当 $m\\le1$ 时，$f(x)$ 为单调函数；\n② 若数列 $\\{a_n\\}$ 为正项数列且 $a_n>b>0$，证明：$a_n>a_{n+1}$。\n\n**训练** 1. 已知 $A,B,C$ 是同一条直线上三个不同的点，$O$ 为直线外一点。在正项等比数列 $\\{a_n\\}$ 中，已知 $a_1>2$，$\\overrightarrow{OA}=a_2\\overrightarrow{OB}+a_3\\overrightarrow{OC}$，则 $\\{a_n\\}$ 的公比 $q$ 的取值范围是（    ）\nA. $(0,1+\\sqrt{3})$ \\quad B. $(1+\\sqrt{3},+\\infty)$\nC. $(0,1+\\sqrt{2})$ \\quad D. $(1+\\sqrt{2},+\\infty)$\n\n2. 如图，正三角形 $ABC$ 的边长为 $1$，取 $BC$ 边的中点 $E$，作正三角形 $BDE$；取 $DE$ 边的中点 $G$，作正三角形 $DFG$；如此继续下去，可得到一系列三角形：$\\triangle ABC,\\triangle BDE,\\triangle DFG,\\cdots$，记这些三角形的面积分别为 $S_1,S_2,S_3,\\cdots$。若 $S_1+S_2+\\cdots+S_n\\ge \\frac{675\\sqrt{3}}{2026}$，则 $n$ 的最小值是 ______。\n\n![正三角形系列示意图](figure:fig1)\n\n**类型三 以函数与导数为背景的融合问题**\n\n**例3** 已知函数 $f(x)=e^x\\cos x$（$e$ 为自然对数的底数）。\n(1) 求 $f(x)$ 的单调递增区间；\n(2) 记 $x_n$ 为函数 $f(x)$ 在 $(0,+\\infty)$ 上从小到大排列的第 $n$ 个极值点（$n\\in\\mathbf{N}^{*}$），求数列 $\\left\\{\\frac{\\sqrt{2}e^{\\frac{\\pi}{4}}}{\\pi}-x_n\\cdot\\lvert f(x_n)\\rvert\\right\\}$ 的前 $20$ 项和。\n\n**训练** 1. 在等比数列 $\\{a_n\\}$ 中，$a_{1014}=1$，若函数 $f(x)=x(x-a_1)(x-a_2)\\cdots(x-a_{2027})$，则 $f'(0)=$（    ）\nA. $2027!$ \\quad B. $-2027!$\nC. $1$ \\quad D. $-1$\n\n2. （2025·八省联考）已知曲线 $C:y=x^3-\\frac{2}{x}$，两条直线 $l_1,l_2$ 均过坐标原点 $O$，$l_1$ 和 $C$ 交于 $M,N$ 两点，$l_2$ 和 $C$ 交于 $P,Q$ 两点。若 $\\triangle OPM$ 的面积为 $\\sqrt{2}$，则 $\\triangle MNQ$ 的面积为 ______。\n\n**温馨提示** 巩固提升→ 请做：融合问题（一）",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        346,
+        449,
+        538,
+        553
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/260-fig1.webp",
+      "kind": "source-detail",
+      "width": 344,
+      "height": 265,
+      "sourceDetail": "book/typeset/main/figures/260-fig1.webp",
+      "cropPixels": [
+        596,
+        1098,
+        940,
+        1363
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/260.webp",
+    "sha256": "9dbe16d172d40361f5772aebeeb2357f1f9872829b2eaf0cbeb614481a3c7b3a"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 9999,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 11350
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

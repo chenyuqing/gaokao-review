@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 212,
+  "kind": "transcription",
+  "markdown": "**【技法点拨】** 已知抛物线的焦点为 $F$，准线为 $l$，经过点 $F$ 的直线交抛物线于 $A,B$ 两点，$AA'\\perp l$，$BB'\\perp l$。\n(1) 如图1，连接 $A'F$，则 $A'F$ 平分 $\\angle AFO$；连接 $B'F$，则 $B'F$ 平分 $\\angle BFO$，所以 $\\triangle A'B'F$ 为直角三角形。\n![图1：抛物线，准线 $l$，$y$ 轴，$x$ 轴，$A'$、$A$、$O$、$F$、$B'$、$B$](figure:fig1) ![图2：抛物线，准线 $l$，$y$ 轴，$x$ 轴，$A'$、$A$、$M'$、$M$、$O$、$F$、$B'$、$B$](figure:fig2)\n图1　　图2\n(2) 如图2，设 $AB$ 的中点为 $M$，过点 $M$ 作准线 $l$ 的垂线，垂足为 $M'$，以线段 $AB$ 为直径的圆与准线 $l$ 相切于点 $M'$，连接 $M'A,M'B$，则 $\\triangle M'AB$ 为直角三角形。利用此图，还可以证明 $M'A,M'B$ 分别是 $\\angle A'AF,\\angle B'BF$ 的平分线。\n\n**探究三　焦点弦与端点坐标间的关系**\n\n**例3**　过焦点 $F$ 的直线 $l$ 与抛物线 $y^2=2px(p>0)$ 相交于 $A,B$ 两点，过点 $A,B$ 分别作准线的垂线，垂足分别为 $C,D$，证明：\n![例3图：抛物线 $y^2=2px$，准线，$C$、$A$、$O$、$F$、$D$、$B$、$x$、$y$](figure:fig3)\n(1) $A,O,D$ 三点共线；\n(2) $B,O,C$ 三点共线。\n\n**尝试训练**\n\n1. 已知抛物线方程为 $y^2=2px(p>0)$，$O$ 为坐标原点，过抛物线焦点 $F$ 的直线交抛物线于 $A,B$ 两点，$A,B$ 的纵坐标之积为 $-8$，且 $\\lvert AF\\rvert=3\\lvert BF\\rvert$，则 $\\triangle OAB$ 的面积是 （ ）\nA. $4\\sqrt{2}$　　B. $\\frac{1}{4}$　　C. $\\frac{4\\sqrt{3}}{3}$　　D. $\\frac{8\\sqrt{3}}{3}$\n\n2. 如图，过抛物线 $y^2=2px(p>0)$ 的焦点 $F$ 的直线交抛物线于点 $A,B$，交其准线 $l$ 于点 $C$，若 $F$ 是 $AC$ 的中点，且 $\\lvert AF\\rvert=4$，则线段 $\\lvert AB\\rvert$ 的长为 （ ）\n![第2题图：抛物线，准线 $l$，$y$ 轴，$x$ 轴，$A$、$F$、$O$、$B$、$C$](figure:fig4)\nA. $5$　　B. $6$　　C. $\\frac{16}{3}$　　D. $\\frac{20}{3}$\n\n3.（多选）(2025·全国一卷)已知抛物线 $C:y^2=6x$ 的焦点为 $F$，过 $F$ 的一条直线交 $C$ 于 $A,B$ 两点，过 $A$ 作直线 $l:x=-\\frac{3}{2}$ 的垂线，垂足为 $D$，过 $F$ 且与直线 $AB$ 垂直的直线交 $l$ 于点 $E$，则 （ ）\nA. $\\lvert AD\\rvert=\\lvert AF\\rvert$　　B. $\\lvert AE\\rvert=\\lvert AB\\rvert$\nC. $\\lvert AB\\rvert\\ge 6$　　D. $\\lvert AE\\rvert\\cdot\\lvert BE\\rvert\\ge 18$\n\n## 第9讲　培优课——求值、证明问题\n\n**考点一　求值问题**\n\n**例1**　（2026·郑州模拟）已知两定点 $F_1(-1,0)$，$F_2(1,0)$，动点 $P$ 满足 $\\lvert PF_1\\rvert+\\lvert PF_2\\rvert=\\sqrt{2}\\lvert F_1F_2\\rvert$。\n(1) 求点 $P$ 的轨迹方程；\n(2) 过 $F_2(1,0)$ 的直线 $l$ 与动点 $P$ 的轨迹交于 $A,B$ 两点，与直线 $x=2$ 交于点 $C$，$O$ 为坐标原点，若 $S_{\\triangle OAC}:S_{\\triangle OBC}=3:1$，求直线 $l$ 的方程。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        90,
+        90,
+        200,
+        170
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/212-fig1.svg",
+      "kind": "source-trace",
+      "width": 324,
+      "height": 426,
+      "sourceDetail": "book/typeset/main/figures/212-fig1.webp",
+      "cropPixels": [
+        135,
+        200,
+        459,
+        626
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "aeee352a6fc59a951f2a0fc563d23179e8f2b5ffac41f6a61eeb3e1a21e325f4"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        225,
+        90,
+        335,
+        170
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/212-fig2.svg",
+      "kind": "source-trace",
+      "width": 228,
+      "height": 238,
+      "sourceDetail": "book/typeset/main/figures/212-fig2.webp",
+      "cropPixels": [
+        375,
+        202,
+        603,
+        440
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "ef17b1f04a139712cf81bc542ed6b5041d2396ba867e80c84ef6fdce599178f4"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        325,
+        310,
+        470,
+        425
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/212-fig3.svg",
+      "kind": "source-trace",
+      "width": 280,
+      "height": 300,
+      "sourceDetail": "book/typeset/main/figures/212-fig3.webp",
+      "cropPixels": [
+        545,
+        756,
+        825,
+        1056
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "42b0e276a907e6ee6710f3744d3b98e301ec0a6405bec3a02a4a8bc872abb0e7"
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        765,
+        355,
+        915,
+        455
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/212-fig4.svg",
+      "kind": "source-trace",
+      "width": 313,
+      "height": 523,
+      "sourceDetail": "book/typeset/main/figures/212-fig4.webp",
+      "cropPixels": [
+        1309,
+        867,
+        1622,
+        1390
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "499fdf64aa4670aaac30a616488a0be743ce552b7958311121eeac09fd1e3d5b"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/212.webp",
+    "sha256": "b10deacc58a7101c202e0302584ca579bc21c3320ebeb2950d8eebf3e526e349"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 18633,
+      "completion_tokens_details": {
+        "reasoning_tokens": 17197
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 19984
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

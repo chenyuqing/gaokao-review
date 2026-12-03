@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 113,
+  "kind": "transcription",
+  "markdown": "# 第五章\nDI WU ZHANG\n# 平面向量、复数\n\n## 第 1 讲　平面向量的概念及线性运算\n\n**课标要求**　1.理解平面向量的意义、几何表示和两个向量相等的含义.　2.掌握平面向量加、减运算及运算规则,理解其几何意义.　3.掌握平面向量数乘运算及运算规则,理解其几何意义,理解两个平面向量共线的含义.　4.了解平面向量的线性运算性质及其几何意义.\n\n**落实 ⇒ 必备知识**\n\n**【理　主干知识】**\n\n1.向量的有关概念\n(1)向量:既有大小又有① $\\underline{\\qquad}$ 的量叫做向量,向量的大小叫做向量的② $\\underline{\\qquad}$.\n(2)零向量:长度为③ $\\underline{\\qquad}$ 的向量,其方向是任意的.\n(3)单位向量:长度等于④ $\\underline{\\qquad}$ 个单位长度的向量.\n(4)平行向量:方向⑤ $\\underline{\\qquad}$ 的非零向量,又叫共线向量,规定:$\\boldsymbol{0}$ 与任意向量平行.\n(5)相等向量:长度相等且方向⑥ $\\underline{\\qquad}$ 的向量.\n(6)相反向量:长度相等且方向⑦ $\\underline{\\qquad}$ 的向量.\n\n2.向量的线性运算\n\n| 向量运算 | 法则(或几何意义) | 运算律 |\n|---|---|---|\n| 加法 | ![三角形法则](figure:fig1) ![平行四边形法则](figure:fig2)<br>三角形法则　平行四边形法则 | 交换律:$\\boldsymbol{a}+\\boldsymbol{b}=⑧$ $\\underline{\\qquad}$;<br>结合律:$(\\boldsymbol{a}+\\boldsymbol{b})+\\boldsymbol{c}=⑨$ $\\underline{\\qquad}$ |\n| 减法 | ![三角形法则](figure:fig3)<br>三角形法则 | $\\boldsymbol{a}-\\boldsymbol{b}=\\boldsymbol{a}+(-\\boldsymbol{b})$ |\n| 数乘 | $\\lvert \\lambda \\boldsymbol{a} \\rvert=⑩$ $\\underline{\\qquad}$;<br>当 $\\lambda>0$ 时,$\\lambda \\boldsymbol{a}$ 的方向与 $\\boldsymbol{a}$ 的方向⑪ $\\underline{\\qquad}$;<br>当 $\\lambda<0$ 时,$\\lambda \\boldsymbol{a}$ 的方向与 $\\boldsymbol{a}$ 的方向⑫ $\\underline{\\qquad}$;<br>当 $\\lambda=0$ 时,$\\lambda \\boldsymbol{a}=⑬$ $\\underline{\\qquad}$ | $\\lambda(\\mu \\boldsymbol{a})=⑭$ $\\underline{\\qquad}$;<br>$(\\lambda+\\mu)\\boldsymbol{a}=⑮$ $\\underline{\\qquad}$;<br>$\\lambda(\\boldsymbol{a}+\\boldsymbol{b})=⑯$ $\\underline{\\qquad}$ |\n\n3.向量共线定理\n向量 $\\boldsymbol{a}(\\boldsymbol{a}\\ne \\boldsymbol{0})$ 与 $\\boldsymbol{b}$ 共线的充要条件是:存在唯一一个实数 $\\lambda$,使⑰ $\\underline{\\qquad}$.\n\n**【练　基本技能】**\n\n1.已知向量 $\\boldsymbol{a},\\boldsymbol{b}$,化简 $4\\boldsymbol{a}+3\\boldsymbol{b}-2(\\boldsymbol{a}-\\boldsymbol{b})=$（　　）\nA. $3\\boldsymbol{a}-2\\boldsymbol{b}$\nB. $2\\boldsymbol{a}-5\\boldsymbol{b}$\nC. $2\\boldsymbol{a}+5\\boldsymbol{b}$\nD. $2\\boldsymbol{a}-\\boldsymbol{b}$\n\n2.(必修第二册 $P_{10}$ $T_4$ 改编)下列各式化简结果正确的是（　　）\nA. $\\overrightarrow{AB}+\\overrightarrow{AC}=\\overrightarrow{BC}$\nB. $\\overrightarrow{AM}+\\overrightarrow{MB}+\\overrightarrow{BO}+\\overrightarrow{OM}=\\overrightarrow{AM}$\nC. $\\overrightarrow{AB}+\\overrightarrow{BC}-\\overrightarrow{AC}=0$\nD. $\\overrightarrow{AB}-\\overrightarrow{AD}-\\overrightarrow{DC}=\\overrightarrow{BC}$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        142,
+        808,
+        227,
+        853
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/113-fig1.svg",
+      "kind": "source-trace",
+      "width": 149,
+      "height": 109,
+      "sourceDetail": "book/typeset/innovation/figures/113-fig1.webp",
+      "cropPixels": [
+        246,
+        1985,
+        395,
+        2094
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-3.png",
+      "traceSourceSha256": "dce2aa104081af333448f65581700026803323d44e24836167987d73d997f86d",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-3.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        231,
+        812,
+        324,
+        853
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/113-fig2.svg",
+      "kind": "source-trace",
+      "width": 161,
+      "height": 99,
+      "sourceDetail": "book/typeset/innovation/figures/113-fig2.webp",
+      "cropPixels": [
+        402,
+        1995,
+        563,
+        2094
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-3.png",
+      "traceSourceSha256": "af023d7914936b1101236ee00ce2453113d041cc5874276700a5492fd9bb9664",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-3.png"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        189,
+        887,
+        283,
+        930
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/113-fig3.svg",
+      "kind": "source-trace",
+      "width": 163,
+      "height": 104,
+      "sourceDetail": "book/typeset/innovation/figures/113-fig3.webp",
+      "cropPixels": [
+        328,
+        2179,
+        491,
+        2283
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-3.png",
+      "traceSourceSha256": "8232ccb32212b776a2de83c49fb5d34896a3e79ee4b24ce48b8c85011be78cb4",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-3.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/113.webp",
+    "sha256": "090d9401a116f196a1c257c142d0b93635c7793482615c9903ec627ec7668eb6"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 15813,
+      "completion_tokens_details": {
+        "reasoning_tokens": 14763
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 17164
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

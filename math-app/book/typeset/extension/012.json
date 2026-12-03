@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 12,
+  "kind": "transcription",
+  "markdown": "## 典例 剖析\n\n【典例】如图所示，在平面直角坐标系中，锐角 $\\alpha,\\beta\\left(\\beta>\\alpha\\right)$ 的终边分别与单位圆交于 $A,B$ 两点，点 $A\\left(\\frac{4}{5},\\frac{3}{5}\\right)$。\n\n![单位圆中角α、β的终边与点A、B示意图](figure:fig1)\n\n(1)若点 $B\\left(\\frac{5}{13},\\frac{12}{13}\\right)$，求 $\\cos(\\alpha-\\beta)\\cos 2\\beta+\\sin(\\beta-\\alpha)\\cdot\\sin 2\\beta$ 的值；\n\n(2)若 $\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=\\frac{3\\sqrt{10}}{10}$，求 $\\sin\\beta$。\n\n## 解题感悟\n\n### 单位圆、向量与三角函数间的联系\n\n单位圆为三角函数提供了一个直观的几何模型，向量则为三角函数的运算和推导提供了代数工具。三者之间的联系不仅加深了对三角函数的理解，也为解决实际问题提供了多种方法和思路。\n\n## 尝试 练习\n\n1. 点 $A,B$ 在单位圆 $O$ 上，向量 $\\overrightarrow{OA},\\overrightarrow{OB}$ 的夹角为 $120^\\circ$，$P$ 为单位圆上的动点，$C$ 为线段 $OA$ 上靠近 $A$ 的三等分点，$D$ 为线段 $OB$ 上靠近 $B$ 的四等分点，设 $\\overrightarrow{OP}=3x\\overrightarrow{OC}+4y\\overrightarrow{OD}\\left(x,y\\in\\mathbf{R}\\right)$，则 $4x+6y$ 的最大值为 $\\underline{\\qquad\\qquad}$。\n\n2. (2026·北京期中)如图所示，$M$ 是单位圆与 $x$ 轴正半轴的交点，点 $P$ 在单位圆上，$\\angle MOP=x$，四边形 $OMQP$ 为平行四边形，函数 $f(x)=\\overrightarrow{OM}\\cdot\\overrightarrow{OQ}+\\sin x$。\n\n![单位圆与平行四边形OMQP示意图](figure:fig2)\n\n(1)求函数 $f(x)$ 的表达式及单调递减区间；\n\n(2)若 $f(x)$ 在 $[0,t]$ 上仅存在两个零点，求 $t$ 的取值范围。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        360,
+        98,
+        486,
+        179
+      ],
+      "caption": "单位圆中角α、β的终边与点A、B示意图",
+      "src": "book/typeset/extension/figures/012-fig1.svg",
+      "kind": "source-trace",
+      "width": 219,
+      "height": 200,
+      "sourceDetail": "book/typeset/extension/figures/012-fig1.webp",
+      "cropPixels": [
+        625,
+        240,
+        844,
+        440
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/edge-fixes.png",
+      "traceSourceSha256": "84190b1b1a7b948a1e66bd59f5a615d8a04e3aadd423dd14285ef8e1c4f1dbc7",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-0.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        797,
+        215,
+        930,
+        299
+      ],
+      "caption": "单位圆与平行四边形OMQP示意图",
+      "src": "book/typeset/extension/figures/012-fig2.svg",
+      "kind": "source-trace",
+      "width": 231,
+      "height": 207,
+      "sourceDetail": "book/typeset/extension/figures/012-fig2.webp",
+      "cropPixels": [
+        1384,
+        528,
+        1615,
+        735
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-0.jpg",
+      "traceSourceSha256": "98e3a06f36457f94b937b659e893fcfacce4c4600f0947a65b8a57ecdb5135a0",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-0.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/012.webp",
+    "sha256": "894bf5580d54e8bb1efb7cd907d31aaf715fa449c408a635cb13d216e6dc9f39"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6341,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5695
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10809
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "逐幅按源页重新定位配图，核对标签、完整边界、连线和实虚线；裁剪证据在各图sourceReviewEvidence。照片保留源图，线稿按源笔画矢量化，输出另行核对。"
+      }
+    ]
+  }
+}

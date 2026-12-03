@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 65,
+  "kind": "transcription",
+  "markdown": "第3讲 圆的方程及位置关系\n\n必备知识 自主排查\n\n【知识梳理】\n①定点 ②定长 ③$\\left(-\\frac{D}{2},-\\frac{E}{2}\\right)$ ④$\\sqrt{\\frac{D^2+E^2-4F}{4}}$【待核对】 ⑤$\\boxed{=}$ ⑥$\\boxed{>}$ ⑦$\\boxed{<}$ ⑧$\\boxed{=}$ ⑨$\\boxed{<}$ ⑩$\\boxed{d>r_1+r_2}$ ⑪$\\boxed{d=r_1+r_2}$ ⑫$\\boxed{\\lvert r_1-r_2\\rvert<d<r_1+r_2}$ ⑬$\\boxed{d=\\lvert r_1-r_2\\rvert}$ ⑭$\\boxed{d<\\lvert r_1-r_2\\rvert}$ ⑮$\\boxed{相交}$ ⑯$\\boxed{内切或外切}$ ⑰$\\boxed{外离或内含}$\n\n【自我诊断】\n1. (1)$\\sqrt{}$ (2)$\\times$ (3)$\\times$ (4)$\\sqrt{}$ (5)$\\times$\n2. 解析：选D.因为圆心为$(-1,2)$且与$x$轴相切，所以半径$r=2$，则圆的方程为$(x+1)^2+(y-2)^2=4$.\n3. 解析：选C.圆$C_1:x^2+y^2=1$的圆心$C_1(0,0)$，半径$r_1=1$，圆$C_2:x^2+y^2-6x-8y+9=0$，即$C_2:(x-3)^2+(y-4)^2=16$，圆心$C_2(3,4)$，半径$r_2=4$，则$\\lvert C_1C_2\\rvert=\\sqrt{3^2+4^2}=5=r_1+r_2$，所以两圆外切.\n4. 解析：方程$x^2+y^2+2ax+2ay+2a^2+a-1=0$可化为$(x+a)^2+(y+a)^2=1-a$，它表示圆，需满足$1-a>0$，故$a<1$.\n答案：$(-\\infty,1)$\n5. 解析：设所求圆的方程为$x^2+y^2-2x-15+\\lambda(2x-y-1)=0$，因为此圆过原点，所以可得$-15-\\lambda=0$，解得$\\lambda=15$，将$\\lambda=15$代入所设方程并化简可得所求圆的方程为$x^2+y^2+28x-15y=0$.\n答案：$x^2+y^2+28x-15y=0$\n\n核心考点 师生共研\n\n[考点一]\n【例1】【解析】(1)设圆心坐标为$(t,0)$，因为圆心在$x$轴上且圆与$y$轴相切，所以$\\lvert t\\rvert$即为半径，则根据题意得$\\sqrt{(-1-t)^2+(-3-0)^2}=\\lvert t\\rvert$，解得$t=-5$.所以圆心坐标为$(-5,0)$，半径为$5$，则该圆的方程为$(x+5)^2+y^2=25$，化为圆的一般方程得$x^2+y^2+10x=0$.\n(2)由圆的标准方程可知，该圆的圆心坐标为$(a,-b)$，半径为$\\sqrt{a^2+b^2}$，故A,D不正确；因为$(0-a)^2+(0+b)^2=a^2+b^2$，所以该圆过原点，故B正确；在圆的方程$(x-a)^2+(y-b)^2=a^2+b^2$中，令$y=0$，有$(x-a)^2+b^2=a^2+b^2$，解得$x=2a$或$x=0$，因为$a>0$，所以该圆与$x$轴相交于两个不同的点，故C正确.\n【答案】(1)C (2)BC\n\n[训练]解析：方法一：设$\\odot M$的方程为$(x-a)^2+(y-b)^2=r^2(r>0)$.\n则$\\begin{cases}2a+b-1=0,\\\\(3-a)^2+b^2=r^2,\\\\(a-1)^2+b^2=r^2,\\end{cases}$解得$\\begin{cases}a=1,\\\\b=-1,\\\\r^2=5.\\end{cases}$\n所以$\\odot M$的方程为$(x-1)^2+(y+1)^2=5$.\n方法二：因为点$M$在直线$2x+y-1=0$上，所以设点$M$为$(a,1-2a)$，又因为点$(3,0)$和$(0,1)$均在$\\odot M$上，所以点$M$到两点的距离相等且为半径$r$，所以$\\sqrt{(a-3)^2+(1-2a)^2}=\\sqrt{a^2+(-2a)^2}=r$，\n即$a^2-6a+9+4a^2-4a+1=5a^2$，解得$a=1$，所以$M(1,-1)$，$r=\\sqrt5$，所以$\\odot M$的方程为$(x-1)^2+(y+1)^2=5$.\n方法三：设点$A(3,0),B(0,1)$，$\\odot M$的半径为$r$，则$k_{AB}=\\frac{1-0}{0-3}=-\\frac13$，$AB$的中点坐标为$\\left(\\frac32,\\frac12\\right)$，所以$AB$垂直平分线的方程为$y-\\frac12=3\\left(x-\\frac32\\right)$，即$3x-y-4=0$.\n联立$\\begin{cases}3x-y-4=0,\\\\2x+y-1=0,\\end{cases}$解得$\\begin{cases}x=1,\\\\y=-1,\\end{cases}$\n所以$M(1,-1)$，所以$r^2=\\lvert MA\\rvert^2=(3-1)^2+[0-(-1)]^2=5$，\n所以$\\odot M$的方程为$(x-1)^2+(y+1)^2=5$.\n答案：$(x-1)^2+(y+1)^2=5$\n\n[考点二]\n【例2】【解析】方法一：由题意知圆心$(0,-2)$到直线$y=\\sqrt3 x+2$的距离$d=\\frac{\\lvert0-(-2)+2\\rvert}{\\sqrt{(\\sqrt3)^2+(-1)^2}}=2$，因为圆上到直线$y=\\sqrt3 x+2$的距离为$1$的点有且仅有两个，所以$\\lvert d-r\\rvert<1$，即$\\lvert2-r\\rvert<1$，所以$1<r<3$.\n方法二：设与直线$y=\\sqrt3 x+2$距离为$1$的平行直线的方程为$y=\\sqrt3 x+c(c\\ne2)$，\n由$\\frac{\\lvert c-2\\rvert}{\\sqrt{(\\sqrt3)^2+(-1)^2}}=1$得$c=0$或$c=4$，记$l_1:y=\\sqrt3 x$，$l_2:y=\\sqrt3 x+4$，则圆与$l_1,l_2$共有两个交点，由于圆心$(0,-2)$位于直线$l_1$下方，所以圆只能与$l_1$相交且与$l_2$相离，所以$\\frac{\\lvert\\sqrt3\\times0-(-2)\\rvert}{2}<r<\\frac{\\lvert\\sqrt3\\times0-(-2)-4\\rvert}{2}$，即$1<r<3$.\n![例2方法二示意图](figure:fig1)\n快解(特殊值法)：圆心$(0,-2)$到直线$y=\\sqrt3 x+2$的距离$d=\\frac{\\lvert0-(-2)+2\\rvert}{\\sqrt{(\\sqrt3)^2+(-1)^2}}=2$，当$r=1$时，圆上有一个点到直线$y=\\sqrt3 x+2$的距离为$1$；当$r=3$时，圆上有三个点到直线$y=\\sqrt3 x+2$的距离为$1$，所以要使圆上有且仅有两个点到直线$y=\\sqrt3 x+2$的距离为$1$，则$1<r<3$.\n【答案】B\n变式1 解析：选C.$(x-1)^2+(y-1)^2=9$的圆心为$(1,1)$，半径为$r=3$，圆心$(1,1)$到直线$3x-4y+11=0$的距离为$\\frac{\\lvert3-4+11\\rvert}{5}=2$，如图，故到直线$3x-4y+11=0$的距离为$1$的点$P$共有$3$个.\n![变式1示意图](figure:fig2)\n变式2 解析：由圆$C:(x-1)^2+(y-b)^2=2$，可得圆心$C(1,b)$，半径$r=\\sqrt2$，如图所示，过圆心$C$作直线$3x-4y=0$的垂线，垂足为$A$，延长$CA$交圆$C$于点$B$，要使得圆$C$上有$4$个点到直线$3x-4y=0$的距离为$2$，则满足$\\lvert CA\\rvert<1$，又由圆心$C$到直线$3x-4y=0$的距离$d=\\frac{\\lvert3-4b\\rvert}{\\sqrt{3^2+(-4)^2}}=\\frac{\\lvert3-4b\\rvert}{5}<1$，解得$-\\frac12<b<2$，即实数$b$的取值范围是$\\left(-\\frac12,2\\right)$.\n![变式2示意图](figure:fig3)\n答案：$\\left(-\\frac12,2\\right)$\n\n[训练]解析：选B.圆$C:(x-1)^2+y^2=1$的圆心坐标为$(1,0)$，半径为$1$，若直线$l$与圆$C$有公共点，则$\\frac{\\lvert k-3\\rvert}{\\sqrt{k^2+1}}\\le1$，解得$k\\ge\\frac{\\sqrt3}{3}$，所以“$k>\\frac{\\sqrt3}{3}$”是“直线$l$与圆$C$有公共点”的充分不必要条件.\n\n[考点三]\n【例3】【解】(1)因为$A(0,0),B(8,-6)$，所以$AB$的中点为$(4,-3)$，且$\\lvert AB\\rvert=\\sqrt{8^2+(-6)^2}=10$，因为圆$C_1$是以线段$AB$为直径的圆，即圆心为$C_1(4,-3)$，半径$r_1=\\frac12\\lvert AB\\rvert=5$，所以圆$C_1$的标准方程为$(x-4)^2+(y+3)^2=25$.\n(2)圆$C_2:x^2+(y+2)^2=4$的圆心为$C_2(0,-2)$，半径$r_2=2$.\n又$C_1C_2=\\sqrt{4^2+(-3+2)^2}=\\sqrt{17}$，所以$\\lvert r_1-r_2\\rvert<\\lvert C_1C_2\\rvert<r_1+r_2$，故两圆相交，其公切线条数为$2$，此时有公共弦，则两圆方程作差得到公共弦所在直线的一般式方程为$4x-y=0$.\n[训练]解析：选BCD.由题意知，圆心$C_1(3,0)$，$C_2(0,a)$，$\\lvert C_1C_2\\rvert=\\sqrt{9+a^2}$，$r_1=1$，$r_2=4$.\n若圆$C_1$和圆$C_2$外离，则$\\lvert C_1C_2\\rvert=\\sqrt{9+a^2}>r_1+r_2=5$，解得$a>4$或$a<-4$，故A错误；\n若圆$C_1$和圆$C_2$外切，$\\lvert C_1C_2\\rvert=\\sqrt{9+a^2}=5$，解得$a=\\pm4$，故B正确；\n当$a=0$时，$\\lvert C_1C_2\\rvert=3=r_2-r_1$，圆$C_1$和圆$C_2$内切，故C正确；\n当$a=-2$时，$3<\\lvert C_1C_2\\rvert=\\sqrt{13}<5$，圆$C_1$和圆$C_2$相交，故D正确.\n\n[微拓展] 阿氏圆\n【典例】【解析】对于A，设$P(x,y)$，由$\\frac{\\lvert PA\\rvert}{\\lvert PB\\rvert}=\\frac12$，得$\\frac{\\sqrt{(x+2)^2+y^2}}{\\sqrt{(x-4)^2+y^2}}=\\frac12$，化简得$(x+4)^2+y^2=16$，故A正确；\n对于B，当点$P$到$x$轴距离最大时，$\\triangle PAB$的面积最大，所以$\\triangle PAB$面积的最大值是$S=\\frac12\\times6\\times4=12$，故B正确；\n对于C，设$M(x_1,y_1)$，则$\\sqrt{x_1^2+y_1^2}=2\\sqrt{(x_1+2)^2+y_1^2}$，化简得$\\left(x_1+\\frac83\\right)^2+y_1^2=\\frac{16}{9}$，因为$\\sqrt{\\left(-4+\\frac83\\right)^2+(0-0)^2}=\\frac43<\\frac43$，所以$C$上不存在点$M$，使得$\\lvert MO\\rvert=2\\lvert MA\\rvert$，故C错误；\n对于D，因为$\\frac{\\lvert PA\\rvert}{\\lvert PB\\rvert}=\\frac12$，所以$\\lvert PB\\rvert=2\\lvert PA\\rvert$，所以$\\lvert PB\\rvert+2\\lvert PD\\rvert=2\\lvert PA\\rvert+2\\lvert PD\\rvert\\ge2\\lvert AD\\rvert=4\\sqrt5$，当且仅当$P$为线段$AD$与圆$C$的交点时，等号成立，故D正确.\n【答案】ABD",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        399,
+        161,
+        525,
+        254
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/065-fig1.webp",
+      "kind": "source-detail",
+      "width": 268,
+      "height": 245,
+      "sourceDetail": "book/typeset/answers/figures/065-fig1.webp",
+      "cropPixels": [
+        655,
+        384,
+        923,
+        629
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        390,
+        435,
+        520,
+        530
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/065-fig2.webp",
+      "kind": "source-detail",
+      "width": 308,
+      "height": 265,
+      "sourceDetail": "book/typeset/answers/figures/065-fig2.webp",
+      "cropPixels": [
+        629,
+        1048,
+        937,
+        1313
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        545,
+        438,
+        670,
+        535
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/065-fig3.webp",
+      "kind": "source-detail",
+      "width": 230,
+      "height": 250,
+      "sourceDetail": "book/typeset/answers/figures/065-fig3.webp",
+      "cropPixels": [
+        940,
+        1071,
+        1170,
+        1321
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [
+    "左栏知识梳理④半径公式处根号内分母是否为4，位置约在左栏第6行。",
+    "左栏知识梳理⑫至⑭绝对值符号的显示不够清晰，位置约在左栏第7至8行。"
+  ],
+  "source": {
+    "asset": "book/answers/pages/065.webp",
+    "sha256": "fb6af9e222f45ea4dcfce66225969279c25b0f070471df04e96703fca360ea25"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 14982,
+      "completion_tokens_details": {
+        "reasoning_tokens": 11192
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1152
+      },
+      "total_tokens": 16333
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

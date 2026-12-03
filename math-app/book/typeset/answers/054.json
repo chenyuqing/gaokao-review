@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 54,
+  "kind": "transcription",
+  "markdown": "（2）因为 $\\angle AOB=120^\\circ=\\frac{2\\pi}{3}$，$OA=OB=2$，则\n$$\nPA=\\sqrt{PO^2+OA^2}=4,\n$$\n所以劣弧即缺少的圆弧 $\\overset{\\frown}{AB}$ 的长度为 $\\frac{2\\pi}{3}\\times2=\\frac{4\\pi}{3}$，占底面圆周的 $\\frac{1}{3}$，\n圆 $O$ 的周长为 $2\\pi\\times2=4\\pi$，则几何体所在的圆锥的侧面展开图是扇形，扇形的圆心角为 $\\frac{4\\pi}{4}=\\pi$，如图，\n\n![扇形侧面展开图](figure:fig1)\n\n所以侧面展开图中 $\\overset{\\frown}{AMB}$ 的长度为 $4\\pi-\\frac{4\\pi}{3}=\\frac{8\\pi}{3}$，则 $\\angle APB=\\frac{\\frac{8\\pi}{3}}{4}=\\frac{2\\pi}{3}$，\n所以\n$$\nAB^2=PA^2+PB^2-2\\times PA\\times PB\\times\\cos\\angle APB=16+16-2\\times4\\times4\\times\\left(-\\frac{1}{2}\\right)=48,\n$$\n所以 $AB=4\\sqrt{3}$，则从点 $A$ 出发沿曲面运动到 $B$ 的最短路线的距离是 $4\\sqrt{3}$.\n\n【答案】（1）B （2）$4\\sqrt{3}$\n\n【训练】解析：选C. 将正三棱柱 $ABC-A'B'C'$ 沿侧棱 $AA'$ 展开，得到的侧面展开图如图所示，\n\n![正三棱柱侧面展开图](figure:fig2)\n\n依题意 $AB=BC=CA=1\\ \\mathrm{cm}$，则 $AA_1=3\\ \\mathrm{cm}$，又因为侧面积为 $9\\ \\mathrm{cm}^2$，所以 $AA_1\\cdot A_1A_1'=9$，得 $A_1A_1'=3\\ \\mathrm{cm}$.\n依题意沿着三棱柱的侧面绕行一周到达点 $A'$ 的最短路线为 $AA_1'=\\sqrt{AA_1^2+A_1A_1'^2}=\\sqrt{3^2+3^2}=3\\sqrt{2}\\ \\mathrm{cm}$.\n\n## 第4讲　空间直线、平面的平行\n\n## 必备知识　自主排查\n\n【知识梳理】\n\n①一条直线　②交线　③相交直线　④相交\n\n⑤交线\n\n【自我诊断】\n\n1.（1）×　（2）×　（3）×　（4）√\n\n2.解析：选D. 因为直线 $a\\parallel$ 平面 $\\alpha$，直线 $a$ 与平面 $\\alpha$ 无公共点，因此直线 $a$ 与平面 $\\alpha$ 内的任意一条直线都不相交.\n\n3.解析：选CD. 若 $m\\parallel n$，$n\\parallel\\alpha$，则 $m\\parallel\\alpha$ 或 $m\\subset\\alpha$，故A不正确；若 $m\\parallel\\alpha$，$n\\subset\\alpha$，则 $m\\parallel n$ 或 $m$ 与 $n$ 异面，故B不正确；若 $\\alpha\\parallel\\beta$，则 $\\alpha$ 与 $\\beta$ 没有公共点，又因为 $m\\subset\\alpha$，所以 $m$ 与 $\\beta$ 没有公共点，所以 $m\\parallel\\beta$，故C正确；由线面垂直的性质可以证得，故D正确.\n\n4.解析：连接 $BD$，设 $AC\\cap BD=O$，连接 $OE$（图略），则 $OE\\parallel BD_1$，$OE\\subset$ 平面 $ACE$，$BD_1\\not\\subset$ 平面 $ACE$，所以 $BD_1\\parallel$ 平面 $ACE$.\n\n答案：平行\n\n5.解析：由面面平行的性质定理得，$CD\\parallel AB$，所以 $\\frac{PC}{PA}=\\frac{CD}{AB}$，所以 $AB=\\frac{PA\\cdot CD}{PC}=\\frac{5\\times1}{2}=\\frac{5}{2}$.\n\n答案：$\\frac{5}{2}$\n\n## 核心考点　师生共研\n\n［考点一］\n\n【例1】【证明】 方法一：取 $PD$ 的中点 $H$，连接 $HF$，$CH$.\n因为 $F$ 为 $PA$ 的中点，所以 $HF\\parallel AD$，且 $HF=\\frac{1}{2}AD$，又 $E$ 为 $BC$ 的中点，四边形 $ABCD$ 为平行四边形，所以 $EC\\parallel AD$，且 $EC=\\frac{1}{2}AD$，\n则 $HF\\parallel EC$，且 $HF=EC$，所以四边形 $EFHC$ 为平行四边形，所以 $EF\\parallel CH$.\n又 $EF\\not\\subset$ 平面 $PCD$，$CH\\subset$ 平面 $PCD$，故 $EF\\parallel$ 平面 $PCD$.\n\n![四棱锥辅助线示意图](figure:fig3)\n\n方法二：取 $AD$ 的中点 $G$，连接 $FG$，$EG$. 因为 $F$ 是 $PA$ 的中点，所以 $FG\\parallel PD$，又 $FG\\not\\subset$ 平面 $PCD$，$PD\\subset$ 平面 $PCD$，所以 $FG\\parallel$ 平面 $PCD$. 同理得 $EG\\parallel$ 平面 $PCD$.\n又 $FG\\cap EG=G$，$FG,EG\\subset$ 平面 $EFG$，所以平面 $EFG\\parallel$ 平面 $PCD$.\n又 $EF\\subset$ 平面 $EFG$，所以 $EF\\parallel$ 平面 $PCD$.\n\n![四棱锥中点辅助线示意图](figure:fig4)\n\n【例2】【证明】 因为 $E$ 为 $AD$ 的中点，所以 $DE=\\frac{1}{2}AD=BC$. 又因为 $DE\\parallel BC$，所以四边形 $BCDE$ 为平行四边形，所以 $BE\\parallel CD$. 又因为 $BE\\not\\subset$ 平面 $PCD$，$CD\\subset$ 平面 $PCD$，所以 $BE\\parallel$ 平面 $PCD$. 因为 $BE\\subset$ 平面 $BEF$，平面 $BEF\\cap$ 平面 $PCD=FG$，所以 $BE\\parallel FG$.\n\n【训练】证明：（1）连接 $BD$，设 $AC\\cap BD=O$，连接 $NO$. 因为底面 $ABCD$ 是平行四边形，所以 $O$ 是 $BD$ 的中点，又 $N$ 是 $PB$ 的中点，所以 $PD\\parallel NO$.\n又 $NO\\subset$ 平面 $ANC$，$PD\\not\\subset$ 平面 $ANC$，所以 $PD\\parallel$ 平面 $ANC$.\n（2）因为底面 $ABCD$ 为平行四边形，所以 $AD\\parallel BC$，因为 $BC\\not\\subset$ 平面 $ADMN$，$AD\\subset$ 平面 $ADMN$，所以 $BC\\parallel$ 平面 $ADMN$.\n因为平面 $PBC\\cap$ 平面 $ADMN=MN$，$BC\\subset$ 平面 $PBC$，所以 $BC\\parallel MN$. 又 $N$ 是 $PB$ 的中点，所以 $M$ 是 $PC$ 的中点.\n\n![棱锥截面辅助线示意图](figure:fig5)\n\n［考点二］\n\n【例3】【证明】（1）因为 $E,F$ 分别为 $B_1C_1$，$A_1B_1$ 的中点，所以 $EF\\parallel A_1C_1$，因为 $A_1C_1\\subset$ 平面 $A_1C_1G$，$EF\\not\\subset$ 平面 $A_1C_1G$，所以 $EF\\parallel$ 平面 $A_1C_1G$. 因为 $F,G$ 分别为 $A_1B_1$，$AB$ 的中点，$A_1B_1\\parallel AB$，所以 $A_1F\\parallel BG$，所以四边形 $A_1GBF$ 为平行四边形，则 $BF\\parallel A_1G$. 因为 $A_1G\\subset$ 平面 $A_1C_1G$，$BF\\not\\subset$ 平面 $A_1C_1G$，所以 $BF\\parallel$ 平面 $A_1C_1G$. 又 $EF\\cap BF=F$，$EF,BF\\subset$ 平面 $BEF$，所以平面 $A_1C_1G\\parallel$ 平面 $BEF$.\n（2）因为平面 $A_1C_1G\\cap BC=H$，$BC\\subset$ 平面 $ABC$，所以平面 $A_1C_1G$ 与平面 $ABC$ 有公共点 $H$. 又平面 $A_1C_1G$ 与平面 $ABC$ 有公共点 $G$，所以平面 $A_1C_1G\\cap$ 平面 $ABC=GH$. 因为平面 $ABC\\parallel$ 平面 $A_1B_1C_1$，平面 $A_1C_1G\\cap$ 平面 $A_1B_1C_1=A_1C_1$，所以 $A_1C_1\\parallel GH$. 因为 $G$ 为 $AB$ 的中点，所以 $H$ 为 $BC$ 的中点.\n\n［考点三］\n\n【例4】【解】（1）证明：如图，连接 $CP$ 并延长与 $DA$ 的延长线交于 $M$ 点，连接 $MD_1$，\n\n![正方体与棱锥辅助线示意图](figure:fig6)\n\n因为四边形 $ABCD$ 为正方形，所以 $BC\\parallel AD$，\n故 $\\triangle PBC\\sim\\triangle PDM$，所以 $\\frac{CP}{PM}=\\frac{BP}{PD}=\\frac{2}{3}$，又 $\\frac{CQ}{QD_1}=\\frac{2}{3}$，所以 $\\frac{CQ}{QD_1}=\\frac{CP}{PM}=\\frac{2}{3}$，所以 $PQ\\parallel MD_1$，又 $MD_1\\subset$ 平面 $A_1D_1DA$，$PQ\\not\\subset$ 平面 $A_1D_1DA$，故 $PQ\\parallel$ 平面 $A_1D_1DA$.\n（2）当 $\\frac{AB}{AP}$ 的值为 $\\frac{3}{5}$ 时，能使平面 $PQR\\parallel$ 平面 $A_1D_1DA$，如图，证明如下：因为 $\\frac{AR}{AB}=\\frac{3}{5}$，\n\n![长方体平面平行证明示意图](figure:fig7)\n\n即 $\\frac{BR}{RA}=\\frac{2}{3}$，故 $\\frac{BR}{RA}=\\frac{BP}{PD}$，所以 $PR\\parallel DA$.\n又 $DA\\subset$ 平面 $A_1D_1DA$，$PR\\not\\subset$ 平面 $A_1D_1DA$，所以 $PR\\parallel$ 平面 $A_1D_1DA$. 又由（1）知 $PQ\\parallel$ 平面 $A_1D_1DA$，$PQ\\cap PR=P$，$PQ,PR\\subset$ 平面 $PQR$，所以平面 $PQR\\parallel$ 平面 $A_1D_1DA$.\n\n【训练】解：（1）证明：因为四边形 $EFGH$ 为平行四边形，所以 $EF\\parallel HG$. 因为 $HG\\subset$ 平面 $ABD$，$EF\\not\\subset$ 平面 $ABD$，所以 $EF\\parallel$ 平面 $ABD$. 又因为 $EF\\subset$ 平面 $ABC$，平面 $ABD\\cap$ 平面 $ABC=AB$，所以 $EF\\parallel AB$，又因为 $EF\\subset$ 平面 $EFGH$，$AB\\not\\subset$ 平面 $EFGH$，所以 $AB\\parallel$ 平面 $EFGH$.\n同理可得 $CD\\parallel$ 平面 $EFGH$.\n（2）设 $EF=x(0<x<4)$.\n由（1）知 $EF\\parallel AB$，$FG\\parallel CD$，所以 $\\frac{CF}{BC}=\\frac{x}{4}$，\n则 $\\frac{FG}{6}=\\frac{BF}{BC}=\\frac{BC-CF}{BC}=1-\\frac{x}{4}$，\n所以 $FG=6-\\frac{3}{2}x$，\n因为四边形 $EFGH$ 为平行四边形，所以四边形 $EFGH$ 的周长 $L=2\\left(x+6-\\frac{3}{2}x\\right)=12-x$. 又因为 $0<x<4$，所以 $8<L<12$，故四边形 $EFGH$ 周长的取值范围是 $(8,12)$.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        139,
+        319,
+        270,
+        388
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/054-fig1.webp",
+      "kind": "source-detail",
+      "width": 252,
+      "height": 188,
+      "sourceDetail": "book/typeset/answers/figures/054-fig1.webp",
+      "cropPixels": [
+        223,
+        770,
+        475,
+        958
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        204,
+        462,
+        340,
+        538
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/054-fig2.webp",
+      "kind": "source-detail",
+      "width": 250,
+      "height": 196,
+      "sourceDetail": "book/typeset/answers/figures/054-fig2.webp",
+      "cropPixels": [
+        347,
+        1130,
+        597,
+        1326
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        492,
+        159,
+        649,
+        264
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/054-fig3.webp",
+      "kind": "source-detail",
+      "width": 282,
+      "height": 282,
+      "sourceDetail": "book/typeset/answers/figures/054-fig3.webp",
+      "cropPixels": [
+        850,
+        386,
+        1132,
+        668
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        478,
+        446,
+        647,
+        554
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/054-fig4.webp",
+      "kind": "source-detail",
+      "width": 314,
+      "height": 287,
+      "sourceDetail": "book/typeset/answers/figures/054-fig4.webp",
+      "cropPixels": [
+        815,
+        1090,
+        1129,
+        1377
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        496,
+        585,
+        650,
+        691
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/054-fig5.webp",
+      "kind": "source-detail",
+      "width": 279,
+      "height": 283,
+      "sourceDetail": "book/typeset/answers/figures/054-fig5.webp",
+      "cropPixels": [
+        855,
+        1419,
+        1134,
+        1702
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        687,
+        550,
+        858,
+        671
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/054-fig6.webp",
+      "kind": "source-detail",
+      "width": 314,
+      "height": 310,
+      "sourceDetail": "book/typeset/answers/figures/054-fig6.webp",
+      "cropPixels": [
+        1184,
+        1343,
+        1498,
+        1653
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        718,
+        899,
+        881,
+        989
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/054-fig7.webp",
+      "kind": "source-detail",
+      "width": 296,
+      "height": 231,
+      "sourceDetail": "book/typeset/answers/figures/054-fig7.webp",
+      "cropPixels": [
+        1240,
+        2203,
+        1536,
+        2434
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/054.webp",
+    "sha256": "d8b21851fe5c87026794f443bf128a40e861674979e6f79ec2006ed090497729"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 18029,
+      "completion_tokens_details": {
+        "reasoning_tokens": 14804
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4352
+      },
+      "total_tokens": 22497
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

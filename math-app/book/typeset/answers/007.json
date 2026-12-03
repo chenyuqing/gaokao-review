@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 7,
+  "kind": "transcription",
+  "markdown": "[考点一]\n\n[例1][解] 方法一（利用一般式）：\n设 $f(x)=ax^2+bx+c(a<0)$.\n由题意得\n$$\n\\begin{cases}\n4a+2b+c=-1,\\\\\na-b+c=-1,\\\\\n\\dfrac{4ac-b^2}{4a}=8,\n\\end{cases}\n$$\n解得\n$$\n\\begin{cases}\na=-4,\\\\\nb=4,\\\\\nc=7.\n\\end{cases}\n$$\n所以所求二次函数的解析式为 $f(x)=-4x^2+4x+7$.\n\n方法二（利用顶点式）：\n设 $f(x)=a(x-m)^2+n(a<0)$. \n因为 $f(2)=f(-1)$，所以抛物线的对称轴为直线 $x=\\dfrac{2+(-1)}{2}=\\dfrac12$，所以 $m=\\dfrac12$. 根据题意，函数有最大值 $8$，所以 $n=8$.\n所以 $f(x)=a\\left(x-\\dfrac12\\right)^2+8$.\n因为 $f(2)=-1$，所以 $a\\left(2-\\dfrac12\\right)^2+8=-1$，\n解得 $a=-4$，所以 $f(x)=-4\\left(x-\\dfrac12\\right)^2+8=-4x^2+4x+7$.\n\n方法三（利用两根式）：\n由已知得 $f(x)+1=0$ 的两根为 $x_1=2,x_2=-1$，\n故可设 $f(x)+1=a(x-2)(x+1)(a<0)$，\n即 $f(x)=ax^2-ax-2a-1$.\n又函数 $f(x)$ 有最大值 $8$，\n即 $\\dfrac{4a(-2a-1)-(-a)^2}{4a}=8$，\n解得 $a=-4$. 故所求函数的解析式为 $f(x)=-4x^2+4x+7$.\n\n[训练]解析：因为二次函数的图象过点 $(-3,0)$，$(1,0)$，所以可设二次函数为 $y=a(x+3)\\cdot(x-1)(a\\ne0)$，整理得 $y=ax^2+2ax-3a$，顶点的纵坐标为 $\\dfrac{-12a^2-4a^2}{4a}=-4a$，由于二次函数图象的顶点到 $x$ 轴的距离为 $2$，所以 $\\lvert-4a\\rvert=2$，即 $a=\\pm\\dfrac12$，所以二次函数的解析式为 $y=\\dfrac12x^2+x-\\dfrac32$ 或 $y=-\\dfrac12x^2-x+\\dfrac32$.\n\n答案：$y=\\dfrac12x^2+x-\\dfrac32$ 或 $y=-\\dfrac12x^2-x+\\dfrac32$\n\n[考点二]\n\n[例2][解析] 由题图，知 $a>0,c>0,-\\dfrac ba=1+2=3$，即 $b=-3a$，所以 $b<0$，所以A错误，B正确；因为 $f(2)=4a+2b+c=0$，所以 $2b+c=-4a<0$，所以C正确；因为函数 $f(x)$ 图象的对称轴为直线 $x=\\dfrac32$，则 $f\\left(\\dfrac32+x\\right)=f\\left(\\dfrac32-x\\right)$，所以D正确.\n【答案】BCD\n\n[训练]\n1.解析：选D.由 $a>b>c$ 且 $a+b+c=0$，得 $a>0,c<0$，所以函数图象开口向上，排除A，C；又 $f(0)=c<0$，排除B.故选D.\n2.解析：选ACD.由题中二次函数图象开口向下知 $a<0$，对称轴为直线 $x=-\\dfrac b{2a}=1$，即 $2a$\n$+b=0$，故 $b>0$.又因为 $f(0)=c>0$，所以 $abc<0$，$f(2)=f(0)=4a+2b+c>0$，$f(3)=f(-1)=9a+3b+c<0$.故选ACD.\n\n[考点三]\n\n[例3][解] （1）$f(x)=a(x-1)^2+2+b-a(a>0)$. 易知 $f(x)$ 在 $[2,3]$ 上单调递增，故\n$$\n\\begin{cases}\nf(3)=5,\\quad 9a-6a+2+b=5,\\\\\nf(2)=2,\\quad 4a-4a+2+b=2,\n\\end{cases}\n$$\n解得\n$$\n\\begin{cases}\na=1,\\\\\nb=0.\n\\end{cases}\n$$\n（2）因为 $f(x)=x^2-2x+2$，则 $g(x)=x^2-2x+2-mx=x^2-(2+m)x+2$，因为 $g(x)$ 在 $[2,4]$ 上单调，所以 $\\dfrac{2+m}{2}\\le2$ 或 $\\dfrac{2+m}{2}\\ge4$，解得 $m\\le2$ 或 $m\\ge6$. 故 $m$ 的取值范围是 $(-∞,2]\\cup[6,+∞)$.\n\n[训练]解：（1）当 $a=2$ 时，$f(x)=x^2+3x-3$，$x\\in[-2,3]$，函数 $f(x)$ 图象的对称轴为直线 $x=-\\dfrac32\\in[-2,3]$，所以 $f(x)_{\\min}=f\\left(-\\dfrac32\\right)=\\dfrac94-\\dfrac92-3=-\\dfrac{21}{4}$，$f(x)_{\\max}=f(3)=15$，所以 $f(x)$ 的值域为 $\\left[-\\dfrac{21}{4},15\\right]$.\n\n（2）函数 $f(x)$ 图象的对称轴为直线 $x=-\\dfrac{2a-1}{2}$.\n当 $-\\dfrac{2a-1}{2}\\le1$，即 $a\\ge-\\dfrac12$ 时，$f(x)_{\\max}=f(3)=6a+3$，\n所以 $6a+3=1$，即 $a=-\\dfrac13$，满足题意；\n当 $-\\dfrac{2a-1}{2}>1$，即 $a<-\\dfrac12$ 时，$f(x)_{\\max}=f(-1)=-2a-1$，\n所以 $-2a-1=1$，即 $a=-1$，满足题意.\n综上可知，$a=-\\dfrac13$ 或 $a=-1$.\n\n第7讲  一元二次不等式\n\n必备知识  自主排查\n\n【知识梳理】\n\n$\\boxed{1}\\ 2\\quad \\boxed{2}\\ -\\dfrac{b}{2a}\\quad \\boxed{3}\\ \\{x\\mid x<x_1,\\text{或}x>x_2\\}$\n\n$\\boxed{4}\\ \\varnothing\\quad \\boxed{5}\\ \\varnothing$\n\n【自我诊断】\n\n1.（1）$\\times$ （2）$\\checkmark$ （3）$\\times$\n\n2.解析：由 $(x+1)(3-2x)\\ge0$，得 $(x+1)(2x-3)\\le0$，所以不等式的解集为 $\\{x\\mid-1\\le x\\le\\dfrac32\\}$.\n答案：$\\{x\\mid-1\\le x\\le\\dfrac32\\}$\n\n3.解析：原不等式等价于 $(x-3)(x-1)<0$，解得 $1<x<3$.\n答案：$(1,3)$\n\n4.解析：依题意知\n$$\n\\begin{cases}\n-\\dfrac ba=-\\dfrac12+\\dfrac13,\\\\\n\\dfrac2a=\\left(-\\dfrac12\\right)\\times\\dfrac13,\n\\end{cases}\n$$\n解得\n$$\n\\begin{cases}\na=-12,\\\\\nb=-2,\n\\end{cases}\n$$\n故 $a+b=-14$.\n答案：$-14$\n\n5.解析：由题意得 $\\Delta=4a^2-4\\times1\\times18<0$，解得 $-3\\sqrt2<a<3\\sqrt2$.\n答案：$(-3\\sqrt2,3\\sqrt2)$\n\n[考点一]\n\n[例1][解] （1）$-2x^2+x+3<0$ 可化为 $2x^2-x-3>0$，解得 $x<-1$ 或 $x>\\dfrac32$. 则原不等式的解集为 $(-∞,-1)\\cup\\left(\\dfrac32,+∞\\right)$.\n\n（2）原不等式等价于\n$$\n\\begin{cases}\nx^2+2x-1>-1,\\\\\nx^2+2x-1\\le2,\n\\end{cases}\n$$\n即\n$$\n\\begin{cases}\nx^2+2x>0,\\quad \\text{①}\\\\\nx^2+2x-3\\le0.\\quad \\text{②}\n\\end{cases}\n$$\n由①得 $x<-2$ 或 $x>0$；\n由②得 $-3\\le x\\le1$.画出数轴，如图，\n\n![图形说明](figure:fig1)\n\n可得原不等式的解集为 $\\{x\\mid-3\\le x<-2$，或 $0<x\\le1\\}$.\n\n[例2][解] 原不等式可化为 $(ax-1)(x-1)<0$，因为 $a>0$，所以 $\\left(x-\\dfrac1a\\right)(x-1)<0$.\n当 $a>1$ 时，$0<\\dfrac1a<1$，解得 $\\dfrac1a<x<1$；\n当 $a=1$ 时，解集为 $\\varnothing$；当 $0<a<1$ 时，$\\dfrac1a>1$，\n解得 $1<x<\\dfrac1a$.\n综上，当 $0<a<1$ 时，原不等式的解集为\n$\\{x\\mid1<x<\\dfrac1a\\}$；\n当 $a=1$ 时，原不等式的解集为 $\\varnothing$；当 $a>1$\n时，原不等式的解集为 $\\{x\\mid\\dfrac1a<x<1\\}$.\n\n[训练]\n1.解析：不等式 $-2x^2+3x+5>0$ 等价于 $(2x-5)(x+1)<0$，解得 $-1<x<\\dfrac52$，则原不等式的解集为 $\\left(-1,\\dfrac52\\right)$.\n答案：$\\left(-1,\\dfrac52\\right)$\n\n2.解：原不等式可化为 $12x^2-ax-a^2>0$，\n即 $(4x+a)(3x-a)>0$，令 $(4x+a)(3x-a)=0$，解得 $x_1=-\\dfrac a4,x_2=\\dfrac a3$.\n当 $a>0$ 时，$x_1<x_2$，原不等式的解集为\n$\\left(-∞,-\\dfrac a4\\right)\\cup\\left(\\dfrac a3,+∞\\right)$；\n当 $a=0$ 时，$x_1=x_2=0$，\n原不等式的解集为 $(-∞,0)\\cup(0,+∞)$；\n当 $a<0$ 时，$x_1>x_2$，原不等式的解集为\n$\\left(-∞,\\dfrac a3\\right)\\cup\\left(-\\dfrac a4,+∞\\right)$.\n\n[考点二]\n\n[例3][解析] 因为关于 $x$ 的不等式 $ax^2+bx+c>0$ 的解集为 $(-∞,-2)\\cup(3,+∞)$，所以 $a>0$，A正确；\n$-2$ 和 $3$ 是关于 $x$ 的方程 $ax^2+bx+c=0$ 的两根，由根与系数的关系得\n$$\n\\begin{cases}\n-2+3=-\\dfrac ba,\\\\\n-2\\times3=\\dfrac ca,\n\\end{cases}\n$$\n则\n$$\n\\begin{cases}\nb=-a,\\\\\nc=-6a,\n\\end{cases}\n$$\n所以 $a+b+c=-6a<0$，B错误；\n不等式 $bx+c>0$ 可化为 $-ax-6a>0$，得 $x<-6$，C正确；",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        725,
+        412,
+        854,
+        440
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/007-fig1.webp",
+      "kind": "source-detail",
+      "width": 234,
+      "height": 79,
+      "sourceDetail": "book/typeset/answers/figures/007-fig1.webp",
+      "cropPixels": [
+        1254,
+        1007,
+        1488,
+        1086
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/007.webp",
+    "sha256": "adbf4872f3f17444e45ab6f07cf01374245c230b11446cd8008b26c4dc81cb37"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19211,
+      "completion_tokens_details": {
+        "reasoning_tokens": 16280
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 23679
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

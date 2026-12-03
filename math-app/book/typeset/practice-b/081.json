@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 81,
+  "kind": "transcription",
+  "markdown": "13.(本小题满分 15 分)已知直线 $l_1$ 的方程为 $2x+2y-5=0$,直线 $l_2$ 在 $y$ 轴上的截距为 $\\frac{1}{2}$,且 $l_1\\perp l_2$.\n\n(1)求直线 $l_1$ 和 $l_2$ 的交点坐标;(7分)\n\n(2)已知直线 $l_3$ 经过 $l_1$ 与 $l_2$ 的交点,且与两坐标轴的正半轴围成的三角形的面积为 $\\frac{25}{8}$,求直线 $l_3$ 的方程.(8分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/081.webp",
+    "sha256": "3c0ec111fc8f2ef44e5a1aa695dbf74ebf94613927ceaba6db0a940c831a978b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 1296,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 2647
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

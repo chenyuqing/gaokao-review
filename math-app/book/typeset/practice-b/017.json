@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 17,
+  "kind": "transcription",
+  "markdown": "班级：________________ 姓名：________________ 学号：________________\n\n# 第6讲 幂函数与指、对数式的运算\n\n**A 基础达标**\n\n1. 已知 $a>0$，则 $\\dfrac{a^2}{\\sqrt{a}\\cdot\\sqrt[3]{a^2}}=$ （ ）\nA. $a^{\\frac{1}{7}}$【待核对】\nB. $a^{\\frac{5}{6}}$\nC. $a^{-\\frac{5}{6}}$\nD. $a^{\\frac{5}{3}}$\n\n2. （2026·南京学情调研）已知 $a^x=4,\\log_a 3=y$，则 $a^{x+y}=$ （ ）\nA. $5$\nB. $6$\nC. $7$\nD. $12$\n\n3. 计算 $2\\log_2 2-\\log_2\\dfrac{32}{9}+(\\sqrt{2}-1)^0+\\log_2 8-25^{\\log_5 3}$ 的结果为 （ ）\nA. $-7$\nB. $-3$\nC. $0$\nD. $-6$\n\n4. 已知幂函数 $f(x)=mx^n$ 的图象过点 $(\\sqrt{2},2\\sqrt{2})$，设 $a=f(m),b=f(n),c=f(\\ln 2)$，则 （ ）\nA. $c<b<a$\nB. $c<a<b$\nC. $b<c<a$\nD. $a<b<c$\n\n5. 某品牌计算器在计算对数 $\\log_b a$ 时需按“$\\log(a,b)$”。某学生在用计算器计算 $\\log_b a$ 时（其中 $a>1$ 且 $b>1$）顺序弄错，误按成“$\\log(b,a)$”，所得结果为正确值的 $4$ 倍，则下列结论正确的是 （ ）\nA. $a=2b$\nB. $b=2a$\nC. $a=b^2$\nD. $b=a^2$\n\n6. （多选）下列选项中正确的有 （ ）\nA. $\\left(\\dfrac{4}{2^{\\sqrt{2}}}\\right)^{2+\\sqrt{2}}=4$\nB. $\\log_6 9\\times\\log_{27}32=\\dfrac{10}{9}$\nC. 若 $a+a^{-1}=3$，则 $a^2+a^{-2}-3^{1+\\log_3 2}=2$\nD. 若 $3^x=4^y=M$，且 $\\dfrac{2}{x}+\\dfrac{1}{y}=1$，则 $M=36$\n\n7. 求值：$\\left(\\dfrac{25}{9}\\right)^{0.5}+\\left(\\dfrac{27}{64}\\right)^{-\\frac{1}{3}}+0.1^{-2}-\\dfrac{31}{9}\\times\\pi^0=$ ________。\n\n8. 若 $2m+5n=\\dfrac{1}{2}$，则 $\\log_2(4^m\\times32^n)=$ ________。\n\n9. （13分）已知幂函数 $f(x)=(m^2+4m+4)x^{m+2}$ 在 $(0,+\\infty)$ 上单调递减。\n（1）求 $m$ 的值；（6分）\n（2）若 $(2a-1)^{-m}<(a+3)^{-m}$，求 $a$ 的取值范围。（7分）",
+  "figures": [],
+  "uncertain": [
+    "第1题选项A指数分母（可能为6或7）"
+  ],
+  "source": {
+    "asset": "book/practice-b/pages/017.webp",
+    "sha256": "6a7e67782f8c720ac5db8f6ac1db582220516caf72df9d31765ffcc54ab39788"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 8583,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7712
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 9934
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

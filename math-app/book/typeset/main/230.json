@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 230,
+  "kind": "transcription",
+  "markdown": "核心考点 · 师生共研\n\n### 考点一 成对数据的相关性\n\n**例1** 某滑雪场统计了其开业第 $x$ 天相应的滑雪人数 $y$（单位：百人）的数据，如表所示。\n\n| 天数代码 $x$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n|---|---|---|---|---|---|---|---|\n| 滑雪人数<br>$y$/百人 | 11 | 13 | 16 | 15 | 20 | 21 | 23 |\n\n根据第 1 至 7 天的数据分析，可用线性回归模型来拟合 $y$ 与 $x$ 的关系，请用样本相关系数加以说明。（保留两位有效数字）\n\n参考数据及公式：$\\sum_{i=1}^{7} x_i y_i = 532$，\n\n$$\\sqrt{\\sum_{i=1}^{7}(x_i-\\bar{x})^2\\sum_{i=1}^{7}(y_i-\\bar{y})^2}\\approx 57.48.$$\n\n对于一组数据 $(x_1,y_1),(x_2,y_2),\\cdots,(x_n,y_n)$，其样本相关系数\n\n$$r=\\frac{\\sum_{i=1}^{n}(x_i-\\bar{x})(y_i-\\bar{y})}{\\sqrt{\\sum_{i=1}^{n}(x_i-\\bar{x})^2\\sum_{i=1}^{n}(y_i-\\bar{y})^2}}.$$\n\n【感悟进阶】 判断两个变量线性相关性的方法\n\n(1) 画散点图：散点有明显的从左下角到右上角沿直线分布的趋势，两个变量正相关；散点有明显的从左上角到右下角沿直线分布的趋势，两个变量负相关。\n\n(2) 样本相关系数：根据成对样本数据，直接求出 $r$，当 $r>0$ 时，两个变量正相关；当 $r<0$ 时，两个变量负相关；$\\lvert r\\rvert$ 越接近于 1，两个变量线性相关程度越强。\n\n**注意** 样本相关系数 $r$ 为判定两个变量是否线性相关的指标，且绝对值越大，线性相关程度越强，而不是 $r$ 越大，线性相关程度越强。\n\n**训练** 1. 调查某种群花萼长度和花瓣长度，所得数据如图所示，其中样本相关系数 $r=0.8245$，下列说法正确的是 （ ）\n\n![花萼长度与花瓣长度散点图](figure:fig1)\n\nA. 花瓣长度和花萼长度没有相关性\nB. 花瓣长度和花萼长度呈负相关\nC. 花瓣长度和花萼长度呈正相关\nD. 若从样本中抽取一部分，则这部分的样本相关系数一定是 $0.8245$\n\n2. 对于 $x,y$ 两个变量，有四组成对样本数据，分别算出它们的样本相关系数 $r$ 如下，则线性相关程度最强的是 （ ）\n\nA. $-0.82$ B. $0.78$\nC. $-0.69$ D. $0.87$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        670,
+        580,
+        915,
+        745
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/230-fig1.webp",
+      "kind": "source-detail",
+      "width": 466,
+      "height": 416,
+      "sourceDetail": "book/typeset/main/figures/230-fig1.webp",
+      "cropPixels": [
+        1137,
+        1419,
+        1603,
+        1835
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/230.webp",
+    "sha256": "d6949ad075ec707d71631b74df10f5cacb2e18ea16a1756f55ad7f079b169464"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 8126,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 9477
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

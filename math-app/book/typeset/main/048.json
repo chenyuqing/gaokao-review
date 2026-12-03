@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 48,
+  "kind": "transcription",
+  "markdown": "(2)(多选)已知 $f(x)=\\frac{\\text{e}^x+1}{\\text{e}^x-1}$, 则 $(\\qquad)$\n\nA. $f(x)$为奇函数\n\nB. $f(x)$在$(-\\infty,0)\\cup(0,+\\infty)$上单调递减\n\nC. $f(x)$的值域为$(-\\infty,-1)\\cup(1,+\\infty)$\n\nD. $f(f(x))$的定义域为$\\{x\\mid x\\neq 0\\}$\n\n【感悟进阶】 涉及指数函数的综合问题, 首先要掌握指数函数的相关性质, 其次要明确复合函数的构成, 涉及值域、单调区间、最值等问题时, 可以借助“同增异减”这一性质分析判断.\n\n训练 已知函数 $f(x)=\\left(\\frac{2}{3}\\right)^{\\lvert x\\rvert-a}$.\n\n(1)求 $f(x)$的单调区间;\n\n(2)若 $f(x)$的最大值是 $\\frac{9}{4}$, 求实数 $a$ 的值.\n\n【温馨提示】 巩固提升 $\\rightarrow$ 请做: 第二章 第7讲\n\n# 第8讲 对数函数\n\n**课标要求** 1. 了解对数函数的概念, 能画出具体对数函数的图象, 了解对数函数的单调性与特殊点. 2. 知道对数函数 $y=\\log_a x$ 与指数函数 $y=a^x(a>0\\text{, 且 } a\\neq 1)$互为反函数.\n\n## 必备知识 · 自主排查\n\n### 知识梳理\n\n#### 1. 对数函数的定义\n函数 $y=\\log_a x(a>0\\text{, 且 } a\\neq 1)$叫做对数函数, 其中 $x$ 是自变量, 定义域是 $\\boxed{1}$.\n\n**点拨** 对数函数 $y=\\log_a x$ 的 3 个特征\n\n(1)底数 $a>0$, 且 $a\\neq 1$;\n\n(2)自变量 $x>0$;\n\n(3)系数为 1.\n\n#### 2. 对数函数的图象与性质\n\n| 底数 | $a>1$ | $0<a<1$ |\n| :--- | :--- | :--- |\n| **图象** | ![底数a>1时对数函数的图象](figure:fig1) | ![底数0<a<1时对数函数的图象](figure:fig2) |\n| **定义域** | $(0,+\\infty)$ | $(0,+\\infty)$ |\n| **值域** | $\\boxed{2}$ | $\\boxed{2}$ |\n| **定点** | 图象过定点 $\\boxed{3}$, 即恒有 $\\log_a 1=0$ | 图象过定点 $\\boxed{3}$, 即恒有 $\\log_a 1=0$ |\n| **性质** | 当 $x>1$ 时, 恒有 $y>0$;<br>当 $0<x<1$ 时, 恒有 $y<0$; | 当 $x>1$ 时, 恒有 $y<0$;<br>当 $0<x<1$ 时, 恒有 $y>0$; |\n| | 在 $(0,+\\infty)$ 上是<br>$\\boxed{4}$ | 在 $(0,+\\infty)$ 上是<br>$\\boxed{5}$ |\n\n#### 3. 反函数\n指数函数 $y=a^x(a>0\\text{, 且 } a\\neq 1)$与对数函数 $y=\\log_a x(a>0\\text{, 且 } a\\neq 1)$互为反函数, 它们的定义域与值域正好互换.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        158,
+        874,
+        305,
+        942
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/048-fig1.svg",
+      "kind": "source-trace",
+      "width": 268,
+      "height": 177,
+      "sourceDetail": "book/typeset/main/figures/048-fig1.webp",
+      "cropPixels": [
+        267,
+        2142,
+        535,
+        2319
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "cd1af918412ed3e8dfbefbd5ac8a36d27aed53501a4d565adc0873fed8ea62cf"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        327,
+        874,
+        472,
+        942
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/048-fig2.svg",
+      "kind": "source-trace",
+      "width": 267,
+      "height": 177,
+      "sourceDetail": "book/typeset/main/figures/048-fig2.webp",
+      "cropPixels": [
+        563,
+        2142,
+        830,
+        2319
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "6546e277c8aa5adfbc091d588ae51a403df8f776c0a496a3e8660e68480e1e96"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/048.webp",
+    "sha256": "49c62ba306d4d24f8069b739fe99f2ad235ee48f77cb7c634405d9c37b6a797f"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 6332,
+      "total_tokens": 7763,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5294
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 55,
+  "kind": "transcription",
+  "markdown": "时，治疗该病有效，则下列说法正确的是（ ）\nA. $a=3$\nB. 按规定注射一次该药物，治疗该病的有效时长为 $6\\ \\mathrm{h}$\nC. 注射该药物 $\\frac{1}{8}\\ \\mathrm{h}$ 后每毫升血液中的含药量为 $0.5\\ \\mu\\mathrm{g}$\nD. 按规定注射一次该药物，治疗该病的有效时长为 $\\frac{191}{32}\\ \\mathrm{h}$\n\n【素养小结】 判断函数图象与实际问题变化过程相吻合的方法\n(1) 构建函数模型法：当根据题意易构建函数模型时，先建立函数模型，再结合模型选图象.\n(2) 验证法：根据实际问题中两变量的变化快慢等特点，结合图象的变化趋势，验证是否吻合，从中排除不符合实际情况的答案，从而选出符合实际情况的答案.\n\n**对点训练** 如图，一个高为 $H$ 且装满水的鱼缸，其底部装有一排水小孔，当小孔打开时，水从孔中匀速流出，水流完所用时间为 $T$. 若鱼缸水深为 $h$ 时，水流出所用时间为 $t$，则函数 $h=f(t)$ 的图象大致是（ ）\n\n![鱼缸示意图](figure:fig1)\n\n![四个函数图象选项 A、B、C、D](figure:fig2)\n\n**题型二 已知函数模型解决实际问题**\n\n**考教衔接**\n\n[例2]（多选）（2023·新课标Ⅰ卷）噪声污染问题越来越受到重视. 用声压级来度量声音的强弱，定义声压级 $L_p=20\\times\\lg\\frac{p}{p_0}$，其中常数 $p_0$（$p_0>0$）是听觉下限阈值，$p$ 是实际声压. 下表为不同声源的声压级：\n\n| 声源 | 与声源的距离/m | 声压级/dB |\n|---|---|---|\n| 燃油汽车 | 10 | 60～90 |\n| 混合动力汽车 | 10 | 50～60 |\n| 电动汽车 | 10 | 40 |\n\n已知在距离燃油汽车、混合动力汽车、电动汽车 $10\\ \\mathrm{m}$ 处测得实际声压分别为 $p_1,p_2,p_3$，则（ ）\nA. $p_1\\ge p_2$\nB. $p_2>10p_3$\nC. $p_3=100p_0$\nD. $p_1\\le100p_2$\n\n**细研真题**\n\n真题来源于教材人教A版必修第一册 $P_{141}\\ T_{10}$.\n\n声强级 $L_I$（单位：dB）由公式 $L_I=10\\lg\\left(\\frac{I}{10^{-12}}\\right)$ 给出，其中 $I$ 为声强（单位：$\\mathrm{W/m^2}$）.\n\n(1) 一般人听觉能忍受的最高声强为 $1\\ \\mathrm{W/m^2}$，能听到的最低声强为 $10^{-12}\\ \\mathrm{W/m^2}$. 求人听觉的声强级范围.\n\n(2) 平时常人交谈时的声强约为 $10^{-6}\\ \\mathrm{W/m^2}$，求其声强级.\n\n◆相似度 两题都围绕“用对数公式来度量声音相关物理量（声强级/声压级）”展开，核心都涉及对数函数在声学度量中的应用，方法都利用对数公式进行计算.\n\n◆变式点 可以变换真题中公式参数数据及考查角度，也可变换题中公式形式（如变为指数形式）.\n\n[变式] 在一个空房间中大声讲话会产生回音，这个现象叫做“混响”. 用声强来度量声音的强弱，假设讲话瞬间发出声音的声强为 $W_0$，则经过 $t$ 秒后这段声音的声强变为 $W(t)=W_0e^{-\\frac{t}{\\tau}}$，其中 $\\tau$ 是一个常数. 把混响时间 $T_R$ 定义为声音的声强衰减到原来的 $10^{-6}$ 所需的时间，则 $T_R$ 约为（参考数据：$\\ln2\\approx0.7,\\ln5\\approx1.6$）（ ）\nA. $6.72\\tau$\nB. $8.3\\tau$\nC. $13.8\\tau$\nD. $14.8\\tau$\n\n【素养小结】 根据给定函数模型解决实际问题的技巧\n(1) 认清函数模型，明确其中的变量，弄清楚哪些为待定系数.\n(2) 根据已知条件，确定模型中的待定系数.\n(3) 分析函数模型，借助函数的性质解决相关问题.\n\n**对点训练**（2025·北京卷）在一定条件下，某人工智能大语言模型训练 $N$ 个单位的数据量所需要时间 $T=k\\log_2 N$（单位：小时），其中 $k$ 为常数. 在此条件下，已知训练数据量 $N$ 从 $10^6$ 个单位增加到 $1.024\\times10^9$ 个单位时，训练时间增加 $20$ 小时；当训练数据量 $N$ 从 $1.024\\times10^9$ 个单位增加到 $4.096\\times10^9$ 个单位时，训练时间增加（ ）\nA. $2$\nB. $4$\nC. $20$\nD. $40$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        343,
+        459,
+        480,
+        533
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/055-fig1.svg",
+      "kind": "source-trace",
+      "width": 238,
+      "height": 181,
+      "sourceDetail": "book/typeset/innovation/figures/055-fig1.webp",
+      "cropPixels": [
+        596,
+        1127,
+        834,
+        1308
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "6b6f6ff65a2739b4c837116718cf2394dfa37b3aaaeff8c8da7f1d73999dd5f5",
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-0.png",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": true,
+      "traceGrayVersion": 1,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-0.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        77,
+        586,
+        486,
+        668
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/055-fig2.svg",
+      "kind": "source-trace",
+      "width": 710,
+      "height": 201,
+      "sourceDetail": "book/typeset/innovation/figures/055-fig2.webp",
+      "cropPixels": [
+        134,
+        1439,
+        844,
+        1640
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "60534c041207e42b13b1dfa309bcc6ef1ab30366bca0baf299f63936588e42cc",
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-0.png",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-0.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/055.webp",
+    "sha256": "c312c55af3a180fffce516e75a9f1cacc5538631e5bd7190d1f7e0817c604da3"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 11977,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 13328
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "practice-b-analytic-43",
+  "markdown": "# PDF 第89页（第11讲 培优课——最值（范围）问题）\n\n## 第1题\n结论：D。\n\n设 $r_1=|QF_1|,r_2=|QF_2|$，则 $r_1+r_2=2a$，$|F_1F_2|=2c$。由余弦定理，\n$$\\cos\\angle F_1QF_2=\\frac{r_1^2+r_2^2-4c^2}{2r_1r_2}=\\frac{(r_1+r_2)^2-2r_1r_2-4c^2}{2r_1r_2}=\\frac{2b^2}{r_1r_2}-1.$$\n令 $\\angle F_1QF_2=120^\\circ$，得 $r_1r_2=4b^2$。椭圆上 $r_1=a+ex,r_2=a-ex$，所以\n$$r_1r_2=a^2-e^2x^2\\le a^2,$$\n且短轴端点处取到最大值。因此存在所求点等价于 $4b^2\\le a^2$，即\n$$4(a^2-c^2)\\le a^2\\iff e^2=\\frac{c^2}{a^2}\\ge\\frac34.$$\n又 $0<e<1$，故 $e\\in\\left[\\frac{\\sqrt3}{2},1\\right)$，选 D。\n\n## 第2题\n结论：C。\n\n圆 $M$ 的圆心为 $S(0,3)$，半径为 $r=\\frac1{\\sqrt2}$。设 $P(x,y)$ 在抛物线 $x^2=4y$ 上，则 $y\\ge0$，且\n$$|PS|^2=x^2+(y-3)^2=4y+(y-3)^2=(y-1)^2+8\\ge8.$$\n故 $|PS|_{\\min}=2\\sqrt2$，在 $y=1$，即 $P(\\pm2,1)$ 处取到。由于 $2\\sqrt2>\\frac1{\\sqrt2}$，所以\n$$|PQ|_{\\min}=|PS|_{\\min}-r=2\\sqrt2-\\frac1{\\sqrt2}=\\frac{3\\sqrt2}{2}.$$\n选 C。\n\n## 第3题\n结论：$34$。\n\n设 $A(t_1^2,2t_1),B(t_2^2,2t_2)$。弦 $AB$ 的方程为\n$$(t_1+t_2)y=2x+2t_1t_2.$$\n它过 $(2,0)$，故 $0=4+2t_1t_2$，即 $t_1t_2=-2$。\n\n对抛物线上点 $X(t^2,2t)$，有\n$$|MX|^2=(t^2+1)^2+(2t)^2=t^4+6t^2+1.$$\n令 $u=t_1^2,v=t_2^2$，则 $uv=4$。于是\n$$|MA|^2+|MB|^2=u^2+v^2+6(u+v)+2.$$\n设 $s=u+v$，则 $s\\ge2\\sqrt{uv}=4$，且 $u^2+v^2=s^2-8$，所以\n$$|MA|^2+|MB|^2=s^2+6s-6.$$\n该式在 $s\\ge4$ 上递增，最小值为\n$$4^2+6\\cdot4-6=34.$$\n当 $t_1=\\sqrt2,t_2=-\\sqrt2$ 时取到。\n\n## 第4题\n结论：$\\left(\\frac53,+\\infty\\right)$。\n\n设 $|F_1F_2|=2c$。因为 $\\triangle PF_1F_2$ 以 $PF_1$ 为底边，所以两条等腰边为 $PF_2$ 与 $F_1F_2$，故\n$$|PF_2|=|F_1F_2|=2c.$$\n三角形非退化，故 $10<2c+2c$，即 $c>\\frac52$。又 $P$ 在第一象限，双曲线交点在右支，故 $|PF_1|-|PF_2|>0$，即 $10-2c>0$，所以 $c<5$。因此\n$$\\frac52<c<5.$$\n\n对椭圆 $C_1$，\n$$2a_1=|PF_1|+|PF_2|=10+2c,\\qquad a_1=5+c,\\qquad e_1=\\frac{c}{5+c}.$$\n对双曲线 $C_2$，\n$$2a_2=|PF_1|-|PF_2|=10-2c,\\qquad a_2=5-c,\\qquad e_2=\\frac{c}{5-c}.$$\n令\n$$E(c)=2e_1+e_2=\\frac{2c}{5+c}+\\frac{c}{5-c}.$$\n则\n$$E'(c)=\\frac{10}{(5+c)^2}+\\frac{5}{(5-c)^2}>0,$$\n所以 $E(c)$ 在 $\\left(\\frac52,5\\right)$ 上递增。并且\n$$\\lim_{c\\to\\frac52^+}E(c)=\\frac53,\\qquad \\lim_{c\\to5^-}E(c)=+\\infty.$$\n故取值范围为 $\\left(\\frac53,+\\infty\\right)$。\n\n## 第5题\n### (1)\n抛物线 $y^2=2px$ 的焦点为 $F\\left(\\frac p2,0\\right)$。当 $l\\perp x$ 轴时，$l:x=\\frac p2$，代入得\n$$y^2=2p\\cdot\\frac p2=p^2,$$\n所以 $y=\\pm p$，从而 $|AB|=2p=4$，得 $p=2$。\n\n因此\n$$C:y^2=4x,\\qquad F(1,0).$$\n\n### (2)\n准线为 $x=-1$，由 $M(t,2)$ 在准线上得 $M(-1,2)$。\n\n过固定点 $F$ 的直线到点 $M$ 的距离不超过 $|MF|$，最大时直线 $l\\perp MF$。因为\n$$|MF|=\\sqrt{(1+1)^2+(0-2)^2}=2\\sqrt2,$$\n且 $MF$ 的斜率为 $-1$，故最大时 $l$ 的斜率为 $1$，即\n$$l:y=x-1.$$\n\n联立 $y=x-1$ 与 $y^2=4x$，得\n$$(x-1)^2=4x\\iff x^2-6x+1=0.$$\n设交点横坐标为 $x_1,x_2$，则 $x_1+x_2=6,x_1x_2=1$，于是\n$$|x_1-x_2|=\\sqrt{(x_1+x_2)^2-4x_1x_2}=\\sqrt{36-4}=4\\sqrt2.$$\n直线斜率为 $1$，故\n$$|AB|=\\sqrt{1+1^2}\\,|x_1-x_2|=\\sqrt2\\cdot4\\sqrt2=8.$$\n因此\n$$S_{\\triangle MAB}=\\frac12|AB|\\cdot d_{\\max}=\\frac12\\cdot8\\cdot2\\sqrt2=8\\sqrt2.$$\n\n# PDF 第90页\n\n## 第6题\n### (1)\n设 $M(x,y)$。由题意\n$$\\sqrt{(x-4)^2+y^2}=2|x-1|.$$\n平方整理得\n$$(x-4)^2+y^2=4(x-1)^2\\iff 3x^2-y^2=12.$$\n所以\n$$C:\\frac{x^2}{4}-\\frac{y^2}{12}=1.$$\n\n### (2)\n由(1)知 $A(-2,0),B(2,0)$。设 $P(1,m),m\\ne0$。\n\n直线 $PA$ 为\n$$y=\\frac m3(x+2).$$\n令 $u=x+2$，代入 $3x^2-y^2=12$，得\n$$3(u-2)^2-\\frac{m^2}{9}u^2=12\\iff u\\left[\\left(3-\\frac{m^2}{9}\\right)u-12\\right]=0.$$\n非零交点对应\n$$u_D=\\frac{12}{3-m^2/9}=\\frac{108}{27-m^2},$$\n故\n$$x_D=u_D-2=\\frac{2(m^2+27)}{27-m^2}.$$\n要使 $D$ 在右支且异于 $B$，需 $x_D>2$，得 $0<m^2<27$。\n\n直线 $PB$ 为\n$$y=-m(x-2).$$\n令 $v=x-2$，代入 $3x^2-y^2=12$，得\n$$3(v+2)^2-m^2v^2=12\\iff v[(3-m^2)v+12]=0.$$\n非零交点对应\n$$v_E=-\\frac{12}{3-m^2}=\\frac{12}{m^2-3},$$\n故\n$$x_E=2+v_E=\\frac{2(m^2+3)}{m^2-3}.$$\n要使 $E$ 在右支且异于 $B$，需 $x_E>2$，得 $m^2>3$。\n\n综合可得\n$$m^2\\in(3,27).$$\n\n## 第7题\n### (1)\n由 $e=\\frac ca=\\frac{2\\sqrt2}{3}$，得\n$$b^2=a^2-c^2=a^2\\left(1-\\frac89\\right)=\\frac{a^2}{9}.$$\n下顶点 $A(0,-b)$，右顶点 $B(a,0)$，故\n$$|AB|^2=a^2+b^2=a^2+\\frac{a^2}{9}=\\frac{10a^2}{9}=10.$$\n所以 $a^2=9,b^2=1$，即\n$$C:\\frac{x^2}{9}+y^2=1.$$\n\n### (2)①\n此时 $A(0,-1)$，设 $P(m,n)$，且 $m\\ne0$。记\n$$L=|AP|^2=m^2+(n+1)^2.$$\n因为 $R$ 在射线 $AP$ 上，可设\n$$R=A+\\lambda(P-A),\\qquad \\lambda\\ge0.$$\n由 $|AP|\\cdot|AR|=3$，得 $\\lambda L=3$，即 $\\lambda=\\frac3L$。因此\n$$R=\\left(\\frac{3m}{L},-1+\\frac{3(n+1)}{L}\\right),$$\n即\n$$R=\\left(\\frac{3m}{m^2+(n+1)^2},-1+\\frac{3(n+1)}{m^2+(n+1)^2}\\right).$$\n\n### (2)②\n直线 $OP$ 的斜率为 $\\frac nm$，直线 $OR$ 的斜率为\n$$\\frac{-1+\\frac{3(n+1)}L}{\\frac{3m}{L}}=\\frac{-L+3(n+1)}{3m}.$$\n由题意，\n$$\\frac{-L+3(n+1)}{3m}=3\\cdot\\frac nm.$$\n代入 $L=m^2+(n+1)^2$，整理得\n$$m^2+n^2+8n-2=0,$$\n即\n$$m^2+(n+4)^2=18.$$\n所以 $P$ 在以 $K(0,-4)$ 为圆心、半径 $3\\sqrt2$ 的圆上，且 $m\\ne0$。\n\n对固定 $Q$，圆上点 $P$ 到 $Q$ 的最大距离为\n$$|QK|+3\\sqrt2.$$\n设 $Q(x,y)$ 在椭圆 $\\frac{x^2}{9}+y^2=1$ 上，则 $x^2=9(1-y^2)$，于是\n$$|QK|^2=x^2+(y+4)^2=9(1-y^2)+(y+4)^2=25+8y-8y^2.$$\n当 $y=\\frac12$ 时取最大值，故\n$$|QK|_{\\max}^2=25+4-2=27,\\qquad |QK|_{\\max}=3\\sqrt3.$$\n因此\n$$|PQ|_{\\max}=3\\sqrt3+3\\sqrt2=3(\\sqrt2+\\sqrt3).$$\n取 $Q=\\left(\\pm\\frac{3\\sqrt3}{2},\\frac12\\right)$ 时可取到，此时对应的最远点 $P$ 的横坐标非零，满足 $m\\ne0$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "PDF89:1",
+    "PDF89:2",
+    "PDF89:3",
+    "PDF89:4",
+    "PDF89:5",
+    "PDF90:6",
+    "PDF90:7"
+  ],
+  "checks": [
+    "题面覆盖：按给定原文，PDF第89页第1—5题、PDF第90页第6—7题均纳入；题为文字条件，未发现漏题或需由图形补充的条件。",
+    "第1题：由 $r_1r_2=4b^2$ 与 $r_1r_2\\le a^2$ 得 $e\\ge\\sqrt3/2$，短轴端点取等，答案D。",
+    "第2题：圆心到抛物线距离平方为 $(y-1)^2+8$，最小为 $8$，故最短点圆距离为 $2\\sqrt2-1/\\sqrt2=3\\sqrt2/2$，答案C。",
+    "第3题：$t_1t_2=-2$，令 $s=t_1^2+t_2^2\\ge4$，和式为 $s^2+6s-6$，最小值 $34$。",
+    "第4题：非退化与第一象限给出 $5/2<c<5$，$E'(c)>0$，下端开区间极限为 $5/3$，上端趋于无穷。",
+    "第5题：$p=2$；最大距离对应 $l:y=x-1$，距离 $2\\sqrt2$，弦长 $8$，面积 $8\\sqrt2$。",
+    "第6题：$D$ 在右支需 $0<m^2<27$，$E$ 在右支需 $m^2>3$，交集为 $(3,27)$；端点处无非 $B$ 第二交点。",
+    "第7题：椭圆为 $x^2/9+y^2=1$，$P$ 的约束圆为 $m^2+(n+4)^2=18$，$|QK|_{\\max}=3\\sqrt3$，故 $|PQ|_{\\max}=3(\\sqrt2+\\sqrt3)$，取等时 $m\\ne0$。"
+  ],
+  "source": {
+    "digest": "3ec9052f70f596b13da4610a53c49f5ba02d04d08aeaf696ea6157622c2d54b5",
+    "pages": [
+      {
+        "volume": "practice-b",
+        "page": 89,
+        "sha256": "7782cfd084971258bc28228f4c1c85320da9061301346ea0d8433feaf90faf97"
+      },
+      {
+        "volume": "practice-b",
+        "page": 90,
+        "sha256": "2791238faaf2887eb4c2f34f6036ab714f1cf764c3ea825b4c6e3f47768e7ab9"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 22266,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 1373,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 23639
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 15727,
+        "completion_tokens_details": {
+          "reasoning_tokens": 12160
+        },
+        "prompt_tokens": 4626,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 20353
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [],
+    "unresolved": []
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 58,
+  "kind": "transcription",
+  "markdown": "11.（多选）(2026·保定模拟)记等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，已知 $S_n=Pn^2+Qn+M$，其中 $P,Q,M$ 为实数，则（ ）\nA. $M=0$\nB. 若 $\\{a_n\\}$ 为递增数列，则 $P>0$\nC. 若 $Q=0$，则 $a_3=4a_1$\nD. 若 $P+Q+M=0$，则 $a_1=0$\n\n12. 定义：在数列 $\\{a_n\\}$ 中，若满足 $\\frac{a_{n+2}}{a_{n+1}}-\\frac{a_{n+1}}{a_n}=d$（$n\\in\\mathbf{N}^*$），其中 $d$ 为常数，则称数列 $\\{a_n\\}$ 为“等比差”数列。已知“等比差”数列 $\\{a_n\\}$ 中，$a_1=a_2=1$，$a_3=3$，则 $\\frac{a_{12}}{a_{10}}=$________。\n\n13. (15分)(2026·南京模拟)已知数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n$ 满足 $\\frac{S_n}{n}=a_n+(1-n)t$，$n\\in\\mathbf{N}^*$，$t$ 为常数，且 $a_2=a_1+2$。\n(1)求 $t$ 的值；(5分)\n(2)证明：$\\{a_n\\}$ 为等差数列；(5分)\n\n(3)若 $n^2<S_n<(n+1)^2$，$n\\in\\mathbf{N}^*$，求 $a_1$ 的取值范围。(5分)\n\nC 素养提升\n\n14. (文化情境)(2026·河南模拟) 鬼工球，又称同心球，要求制作者使用一整块完整的材料，将其雕成每层均同球心的数层空心球。若鬼工球最内层的空心球上有2个雕孔，且向外每层雕孔依次增加 $d$ 个（$d$ 为常数）。现制作3个层数分别为 $3,6,m$ 的鬼工球，其中6层的鬼工球比3层的鬼工球共多出30个雕孔，三个鬼工球之间的雕孔数相差最多者为36，则 $m=$（ ）\n\n![鬼工球实物示意图](figure:fig1)\n\nA. $2$  \nB. $5$  \nC. $7$  \nD. $8$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        805,
+        650,
+        930,
+        735
+      ],
+      "caption": "鬼工球实物示意图",
+      "src": "book/typeset/practice-a/figures/058-fig1.webp",
+      "kind": "source-detail",
+      "width": 217,
+      "height": 209
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/058.webp",
+    "sha256": "595a55653f432f721c84ed8b4c5da1ef17a7d3556091b718ae0a86cac9ef240e"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 5039,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4372
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 6390
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

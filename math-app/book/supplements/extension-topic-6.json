@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-topic-6",
+  "markdown": "# 拓展6 泰勒公式（PDF第7页）\n\n本页知识梳理为泰勒公式及麦克劳林展开式，无填空；本页实际题目为“尝试练习”1、2和“典例剖析”。第8页末“拓展7”属于相邻讲次，不纳入本节。\n\n## 第7页 尝试练习1（多选）\n**题干**：已知 $a=\\frac{9-e}{3+e},b=\\ln3,c=2\\ln2-\\frac{2}{7}$，判断选项。\n\n**结论**：选 B、D。\n\n**推导**：令 $t=\\frac{3-e}{3}\\in(0,1)$，则 $e=3(1-t)$，于是\n$$\na=\\frac{9-e}{3+e}=\\frac{2+t}{2-t},\\qquad b=\\ln3=1-\\ln(1-t).\n$$\n因此\n$$\nb-a=-\\ln(1-t)-\\frac{2t}{2-t}.\n$$\n而\n$$\n-\\ln(1-t)=\\sum_{n=1}^{\\infty}\\frac{t^n}{n},\\qquad\n\\frac{2t}{2-t}=\\frac{t}{1-t/2}=\\sum_{n=1}^{\\infty}\\frac{t^n}{2^{n-1}}.\n$$\n当 $n=1,2$ 时两项系数相等；当 $n\\ge3$ 时，$\\frac1n>\\frac1{2^{n-1}}$，故 $-\\ln(1-t)>\\frac{2t}{2-t}$，从而 $b>a$。所以 A 错，B 对。\n\n又\n$$\nb<c\\iff \\ln3<2\\ln2-\\frac27\\iff \\ln\\frac43>\\frac27.\n$$\n由交错级数估计\n$$\n\\ln\\frac43=\\ln\\left(1+\\frac13\\right)\n>\\frac13-\\frac1{2\\cdot3^2}+\\frac1{3\\cdot3^3}-\\frac1{4\\cdot3^4}\n=\\frac{31}{108}>\\frac27,\n$$\n故 $c>b$。所以 C 错，D 对。\n\n**答案**：B、D。\n\n## 第7页 尝试练习2\n**题干**：设 $n\\in\\mathbb N^*$，证明\n$$\n\\frac1{\\sqrt{1^2+1}}+\\frac1{\\sqrt{2^2+2}}+\\cdots+\\frac1{\\sqrt{n^2+n}}>\\ln(n+1).\n$$\n\n**结论**：不等式对任意 $n\\in\\mathbb N^*$ 成立。\n\n**证明**：先证对任意 $x>0$，有\n$$\n\\ln(1+x)<\\frac{x}{\\sqrt{1+x}}.\n$$\n令 $u=\\sqrt{1+x}>1$，则待证式等价于\n$$\n2\\ln u<u-\\frac1u.\n$$\n设 $h(u)=u-\\frac1u-2\\ln u$，则\n$$\nh'(u)=1+\\frac1{u^2}-\\frac2u=\\frac{(u-1)^2}{u^2}\\ge0,\n$$\n且 $h(1)=0$，所以当 $u>1$ 时 $h(u)>0$，不等式成立。\n\n取 $x=\\frac1k$，得\n$$\n\\ln\\left(1+\\frac1k\\right)<\\frac{1/k}{\\sqrt{1+1/k}}\n=\\frac1{\\sqrt{k^2+k}}.\n$$\n对 $k=1,2,\\ldots,n$ 求和：\n$$\n\\sum_{k=1}^n\\frac1{\\sqrt{k^2+k}}\n>\\sum_{k=1}^n\\ln\\left(1+\\frac1k\\right)\n=\\sum_{k=1}^n\\ln\\frac{k+1}{k}\n=\\ln(n+1).\n$$\n证毕。\n\n## 第7页 典例剖析\n**题干**：已知 $a=\\frac{31}{32},b=\\cos\\frac14,c=4\\sin\\frac14$，比较大小。\n\n**结论**：A，即 $c>b>a$。\n\n**推导**：令 $x=\\frac14$，则 $a=1-\\frac{x^2}{2}$，$b=\\cos x$，$c=4\\sin x$。\n\n先比较 $b,a$：设 $F(x)=\\cos x-1+\\frac{x^2}{2}$，则\n$$\nF'(x)=-\\sin x+x>0\\quad(x>0),\n$$\n且 $F(0)=0$，故 $\\cos x>1-\\frac{x^2}{2}$，即 $b>a$。\n\n再比较 $c,b$：因 $\\tan x>x$（由 $(\\tan x-x)'=\\tan^2x>0$ 且 $\\tan0-0=0$ 可得），故\n$$\n\\tan\\frac14>\\frac14\\implies 4\\sin\\frac14>\\cos\\frac14,\n$$\n即 $c>b$。因此 $c>b>a$。\n\n**答案**：A。\n\n# 拓展6 泰勒公式（PDF第8页）\n\n## 第8页 尝试练习1\n**题干**：设 $a=0.1e^{0.1}$，$b=\\frac19$，$c=-\\ln0.9$，比较大小。\n\n**结论**：C，即 $c<a<b$。\n\n**推导**：令 $x=0.1=\\frac1{10}$，则 $a=xe^x$，$b=\\frac19$，$c=-\\ln(1-x)$。\n\n先比较 $a,b$：当 $0<x<1$ 时，\n$$\\ne^x=1+x+\\frac{x^2}{2!}+\\cdots<1+x+x^2+\\cdots=\\frac1{1-x},\n$$\n故\n$$\na=xe^x<\\frac{x}{1-x}=\\frac{1/10}{9/10}=\\frac19=b.\n$$\n\n再比较 $c,a$：设 $G(x)=xe^x+\\ln(1-x)$，则 $G(0)=0$，且\n$$\nG'(x)=e^x(1+x)-\\frac1{1-x}.\n$$\n对 $0<x\\le\\frac1{10}$，有\n$$\n(1-x^2)e^x>(1-x^2)(1+x)=1+x-x^2-x^3>1,\n$$\n故 $G'(x)>0$，从而 $G(x)>0$。于是\n$$\nxe^x+\\ln(1-x)>0\\implies -\\ln(1-x)<xe^x,\n$$\n即 $c<a$。因此 $c<a<b$。\n\n**答案**：C。\n\n## 第8页 尝试练习2\n**题干**：用麦克劳林公式估算 $\\sin2$（精确到小数点后两位）。\n\n**结论**：C，即约为 $0.91$。\n\n**推导**：由\n$$\n\\sin x=x-\\frac{x^3}{3!}+\\frac{x^5}{5!}-\\frac{x^7}{7!}+\\frac{x^9}{9!}-\\cdots,\n$$\n取 $x=2$，得\n$$\n\\sin2\n=2-\\frac{2^3}{3!}+\\frac{2^5}{5!}-\\frac{2^7}{7!}+\\frac{2^9}{9!}-\\frac{2^{11}}{11!}+\\cdots\n$$\n计算前五项：\n$$\n2-\\frac86+\\frac{32}{120}-\\frac{128}{5040}+\\frac{512}{362880}\n=0.9093474427\\cdots.\n$$\n下一项绝对值为\n$$\n\\frac{2^{11}}{11!}=\\frac{2048}{39916800}\\approx0.0000513065,\n$$\n故\n$$\n0.9092961<\\sin2<0.9093475,\n$$\n所以 $\\sin2\\approx0.9093$，精确到小数点后两位为 $0.91$。\n\n**答案**：C。\n\n## 补充说明\n本页“方法归纳”及“拓展7”引入文字不是本讲题目；本讲所给题目均可确定，无缺前提题。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "7:尝试练习1",
+    "7:尝试练习2",
+    "7:典例",
+    "8:尝试练习1",
+    "8:尝试练习2"
+  ],
+  "checks": [
+    "第7页尝试练习1数值校验：a≈1.0985325，b=ln3≈1.0986123，c=2ln2-2/7≈1.1005801，故a<b<c，选B、D。",
+    "第7页尝试练习2数值校验：n=1时1/√2≈0.7071068>ln2≈0.6931472；n=2时1/√2+1/√6≈1.1153551>ln3≈1.0986123。",
+    "第7页典例数值校验：a=31/32=0.96875，b=cos(1/4)≈0.9689124，c=4sin(1/4)≈0.9896158，故c>b>a，选A。",
+    "第8页尝试练习1数值校验：a=0.1e^{0.1}≈0.1105171，b=1/9≈0.1111111，c=-ln0.9≈0.1053605，故c<a<b，选C。",
+    "第8页尝试练习2数值校验：sin2≈0.9092974，四舍五入到小数点后两位为0.91，选C。"
+  ],
+  "source": {
+    "digest": "bde214a14b9efd499a3eecd0b2c75c61e574ace902d4eadf3f314abe74384798",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 7,
+        "sha256": "03d840a94a6e883b76bc9951dff16a29fb5e80a8e314e985977cc6cf4b3c8730"
+      },
+      {
+        "volume": "extension",
+        "page": 8,
+        "sha256": "1e626bc0794066773deae4c231111bfc264c13fd2f843595e48390028926f29c"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 16916,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 1917,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 18833
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 7564,
+        "completion_tokens_details": {
+          "reasoning_tokens": 5207
+        },
+        "prompt_tokens": 4204,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 11768
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [],
+    "unresolved": []
+  }
+}

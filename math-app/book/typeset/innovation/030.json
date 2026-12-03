@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 30,
+  "kind": "transcription",
+  "markdown": "[对点训练] 1. 已知函数 $f(x)=a-\\frac{2}{2^x+1}(x\\in\\mathbf{R})$，若函数 $f(x)-2$ 是奇函数，则实数 $a$ 的值为（ ）\nA. 0\nB. 1\nC. 3\nD. 5\n\n2. 已知 $f(x)$ 是奇函数，$g(x)$ 是偶函数，且 $f(x)+g(x)=\\frac{1}{x-1}$，则 $f(x)=$ ______ ，$g(x)=$ ______ .\n\n题型二 函数的周期性 [考教衔接]\n\n[例 4] (2025·全国一卷)已知 $f(x)$ 是定义在 $\\mathbf{R}$ 上且周期为 2 的偶函数，当 $2\\leqslant x\\leqslant 3$ 时，$f(x)=5-2x$，则 $f\\left(-\\frac{3}{4}\\right)=$（ ）\nA. $-\\frac{1}{2}$\nB. $-\\frac{1}{4}$\nC. $\\frac{1}{4}$\nD. $\\frac{1}{2}$\n\n[细研真题]\n\n真题源于教材人教 A 版必修第一册 $\\mathrm{P}_{214}$ 习题 $5.4\\mathrm{T}_{15}$：已知函数 $y=f(x)$ 是定义在 $\\mathbf{R}$ 上周期为 2 的奇函数，若 $f(0.5)=1$，求 $f(1)$，$f(3.5)$ 的值.\n\n与必修第一册 $\\mathrm{P}_{214}$ 习题 $5.4\\mathrm{T}_{18}$：已知函数 $y=f(x)(x\\in\\mathbf{R})$ 是周期函数，周期为 2，其部分图象如图所示，\n\n![函数y=f(x)的部分图象](figure:fig1)\n\n(1)写出函数 $y=f(x)$ 的解析式；\n(2)画出函数 $y=f(x+1)$ 的图象.\n\n$\\varDelta$ 相似度 真题是两习题的合成，将函数的基本特征或特性巧妙嫁接.\n\n![图象法解题示意图](figure:fig2)\n\n事实上，根据两道习题蕴含的信息，可用图象妙解考题. 从图易知当 $-1\\leqslant x\\leqslant 0$ 时，$f(x)=2x+1$，所以 $f\\left(-\\frac{3}{4}\\right)=-\\frac{1}{2}$. 原考题中的函数可表示为 $f(x)=-2\\lvert x-2k\\rvert+1, x\\in[2k-1,2k+1), k\\in\\mathbf{Z}$. 当 $k=0$ 时，$x\\in[-1,1)$，$f(x)=-2\\lvert x\\rvert+1$，所以 $f\\left(-\\frac{3}{4}\\right)=-\\frac{1}{2}$. 源于 $\\mathrm{T}_{18(1)}$ 的函数解析式 $f(x)=\\lvert x-2k\\rvert, x\\in[2k-1,2k+1), k\\in\\mathbf{Z}$.\n\n$\\varDelta$ 变式点 可以变换函数的性质（如偶函数改为奇函数），变换已知区间与表达式，还可与函数的其他性质结合.\n\n[变式 1] 已知函数 $f(x)$ 的定义域为 $\\mathbf{R}$，当 $x<0$ 时，$f(x)=x^3-1$，当 $-1\\leqslant x\\leqslant 1$ 时，$f(-x)=-f(x)$；当 $x>\\frac{1}{2}$ 时，$f\\left(x+\\frac{1}{2}\\right)=f\\left(x-\\frac{1}{2}\\right)$，则 $f\\left(\\frac{13}{2}\\right)=$（ ）\nA. $-\\frac{9}{8}$\nB. $-\\frac{7}{8}$\nC. $\\frac{9}{8}$\nD. $\\frac{7}{8}$\n\n[变式 2] 已知 $f(x)$ 是定义在 $\\mathbf{R}$ 上且周期为 2 的奇函数，当 $2<x<3$ 时，$f(x)=5-2x$，则 $f(x)$ 在 $(-1,0)$ 上的解析式为 ______ .\n\n【素养小结】 函数周期性的判定与应用\n\n(1)判定：判断函数为周期函数只需证明 $f(x+T)=f(x)(T\\neq 0)$ 即可，且周期为 $T$，函数的周期性常与函数的其他性质综合命题；\n\n(2)应用：根据函数的周期性，可以由函数的局部性质得到函数的整体性质，即周期性与奇偶性都具有将未知区间上的问题转化到已知区间上的功能. 在解决具体问题时，要注意结论：若 $T$ 是函数的周期，则 $kT(k\\in\\mathbf{Z}$ 且 $k\\neq 0)$ 也是函数的周期.\n\n[对点训练] 1. 若偶函数 $f(x)$ 对任意 $x\\in\\mathbf{R}$ 都有 $f(x+3)=-\\frac{1}{f(x)}$，且当 $x\\in[2,3]$ 时，$f(x)=4x$，则 $f(2\\ 026)=$（ ）\nA. 8\nB. $-8$\nC. 12\nD. $-12$\n\n2. 已知函数 $y=f(x)$ 是以 4 为周期的周期函数，且当 $x\\in[-2,2)$ 时，$f(x)=\\frac{x}{2}+1$，则当 $x\\in[4,8)$ 时，$f(x)$ 的解析式为 ______ .\n\n温馨提示 巩固提升 $\\rightarrow$ 请做：第二章 第 3 讲",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        204,
+        640,
+        391,
+        699
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/030-fig1.svg",
+      "kind": "source-trace",
+      "width": 325,
+      "height": 144,
+      "sourceDetail": "book/typeset/innovation/figures/030-fig1.webp",
+      "cropPixels": [
+        355,
+        1573,
+        680,
+        1717
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "08a83365179626a925ae6b97a6f198788e2ddd47be3ddff44b36c340a4bdf6a7",
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-0.png",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-0.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        220,
+        787,
+        386,
+        868
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/030-fig2.svg",
+      "kind": "source-trace",
+      "width": 288,
+      "height": 199,
+      "sourceDetail": "book/typeset/innovation/figures/030-fig2.webp",
+      "cropPixels": [
+        382,
+        1933,
+        670,
+        2132
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "93e0d6d2f70388363b7c2f88f7dcdc67e9e24fc617c4e31426808426416e2575",
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-0.png",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-0.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/030.webp",
+    "sha256": "cf6d257eb7dfa4832ac761accd7ae3796c9d4aad91b0847c43811ad706b056f0"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 3233,
+      "total_tokens": 4664,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1651
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "book-trigonometry-13",
+  "markdown": "# 第8讲 正弦、余弦定理的应用（一）修订解答\n\n## PDF第106页\n\n### 知识梳理：测量中的有关术语\n本页术语表无待填空白。要点：仰角、俯角是目标视线与水平视线的夹角；方位角从指北方向顺时针转到目标方向，范围$0^\\circ\\leqslant\\theta<360^\\circ$；方向角通常写为北偏东$\\alpha$、南偏西$\\alpha$等；坡比$i=\\frac{h}{l}=\\tan\\theta$。\n\n### 1. 点$P$在点$Q$的北偏东$44^\\circ55'$方向\n结论：选 C。\n推导：从$P$看点$Q$的方向与从$Q$看点$P$的方向相反，故为南偏西$44^\\circ55'$。A、B方向不对；D角度也不对。\n\n### 2. 测量树高\n结论：选 A，树高为$(30\\sqrt3+30)\\ \\mathrm{m}$。\n推导：设树脚为$O$，树高$PO=h$。由仰角得\n$$AO=\\frac{h}{\\tan30^\\circ}=\\sqrt3h,\\quad BO=\\frac{h}{\\tan45^\\circ}=h.$$\n图中$B$在$A$与树之间，故\n$$AB=AO-BO=(\\sqrt3-1)h=60,$$\n所以\n$$h=\\frac{60}{\\sqrt3-1}=30(\\sqrt3+1)=30\\sqrt3+30.$$\n\n### 3. 测量障碍物两侧$A,B$的距离（多选）\n结论：选 A、B。按图C项为$\\alpha,\\beta,\\gamma$。\n推导：设$AB=c$，$BC=a$，$CA=b$。\nA：已知$a,b,\\gamma$，由余弦定理\n$$c^2=a^2+b^2-2ab\\cos\\gamma,$$\n$c>0$唯一确定。\nB：已知$a,\\beta,\\gamma$，则$\\alpha=180^\\circ-\\beta-\\gamma$，由正弦定理\n$$\\frac{c}{\\sin\\gamma}=\\frac{a}{\\sin\\alpha},$$\n$c$唯一确定。\nC：只知三个角，只能确定形状，不能确定长度。\nD：已知$a,\\beta,b$属于边边角情形，可能有两解或无解，不一定唯一。\n\n### 4. 货船营救问题\n结论：护航舰航行的方位角为$75^\\circ$，追上所需时间为$1$小时。\n推导：设护航舰经过$t$小时在$D$处追上货船。货船从$C$到$D$的距离为$10t$，护航舰从$A$到$D$的距离为$10\\sqrt3t$，且$AC=10$。在$\\triangle ACD$中，$\\angle ACD=120^\\circ$，由余弦定理\n$$(10\\sqrt3t)^2=10^2+(10t)^2-2\\cdot10\\cdot10t\\cos120^\\circ.$$\n即\n$$300t^2=100+100t^2+100t,$$\n化简得$2t^2-t-1=0$，解得$t=1$（负值舍去）。\n此时$AC=CD=10$，$\\angle ACD=120^\\circ$，故$\\angle CAD=30^\\circ$。由$AC$的方位角$45^\\circ$顺时针转$30^\\circ$得$AD$的方位角为$75^\\circ$。\n\n## PDF第107页\n\n### 例1 圆内接平面四边形$ABCD$\n结论：(1) $\\cos\\angle ADB=\\frac{2\\sqrt5}{5}$；(2) $S_{\\triangle BCD}=15$。\n推导：\n(1) 因为$A$为钝角且$\\sin A=\\frac35$，所以\n$$\\cos A=-\\frac45.$$\n在$\\triangle ABD$中，设$AD=x$，由余弦定理\n$$BD^2=AB^2+AD^2-2AB\\cdot AD\\cos A,$$\n即\n$$45=25+x^2-2\\cdot5\\cdot x\\left(-\\frac45\\right)=25+x^2+8x,$$\n所以$x^2+8x-20=0$，得$AD=2$（负值舍去）。再由余弦定理\n$$\\cos\\angle ADB=\\frac{AD^2+BD^2-AB^2}{2AD\\cdot BD}\n=\\frac{4+45-25}{2\\cdot2\\cdot3\\sqrt5}\n=\\frac{24}{12\\sqrt5}\n=\\frac{2\\sqrt5}{5}.$$\n(2) 四边形$ABCD$内接于圆，$\\angle BCD=180^\\circ-\\angle BAD$，故\n$$\\cos\\angle BCD=-\\cos A=\\frac45,\\quad \\sin\\angle BCD=\\sin A=\\frac35.$$\n设$CD=y$，在$\\triangle BCD$中由余弦定理\n$$BD^2=BC^2+CD^2-2BC\\cdot CD\\cos\\angle BCD,$$\n即\n$$45=25+y^2-2\\cdot5\\cdot y\\cdot\\frac45=25+y^2-8y,$$\n所以$y^2-8y-20=0$，得$CD=10$（负值舍去）。于是\n$$S_{\\triangle BCD}=\\frac12\\cdot BC\\cdot CD\\cdot\\sin\\angle BCD\n=\\frac12\\cdot5\\cdot10\\cdot\\frac35=15.$$\n\n### 对点训练（题型一）\n结论：(1) $\\sin\\angle ABD=\\frac{\\sqrt{21}}{7}$；(2) $CD=\\sqrt3$。\n推导：\n(1) 在$\\triangle ABD$中，\n$$BD^2=AB^2+AD^2-2AB\\cdot AD\\cos60^\\circ\n=9+4-2\\cdot3\\cdot2\\cdot\\frac12=7,$$\n故$BD=\\sqrt7$。由正弦定理\n$$\\frac{\\sin\\angle ABD}{AD}=\\frac{\\sin60^\\circ}{BD},$$\n所以\n$$\\sin\\angle ABD=\\frac{2\\cdot\\frac{\\sqrt3}{2}}{\\sqrt7}=\\frac{\\sqrt3}{\\sqrt7}=\\frac{\\sqrt{21}}{7}.$$\n(2) 取坐标$A(0,0)$，$B(3,0)$，由$AD=2$且$\\angle DAB=60^\\circ$，可取\n$$D(1,\\sqrt3).$$\n又$\\angle ABC=60^\\circ$，$BC=1$，在凸四边形$ABCD$中$C$应在$AB$上方，故\n$$C\\left(3-\\frac12,\\frac{\\sqrt3}{2}\\right)=\\left(\\frac52,\\frac{\\sqrt3}{2}\\right).$$\n于是\n$$CD^2=\\left(\\frac52-1\\right)^2+\\left(\\frac{\\sqrt3}{2}-\\sqrt3\\right)^2\n=\\frac94+\\frac34=3,$$\n所以$CD=\\sqrt3$。\n\n## PDF第108页\n\n### 例2 物流中转站距离问题\n结论：$BD=\\sqrt{10}$。\n推导：在$\\triangle ABC$中，由余弦定理\n$$BC^2=6^2+(3\\sqrt2)^2-2\\cdot6\\cdot3\\sqrt2\\cos135^\\circ\n=36+18+36=90,$$\n故$BC=3\\sqrt{10}$。设$\\angle ABC=B$，则\n$$\\cos B=\\frac{AB^2+BC^2-AC^2}{2AB\\cdot BC}\n=\\frac{36+90-18}{2\\cdot6\\cdot3\\sqrt{10}}\n=\\frac{3}{\\sqrt{10}}.$$\n设$BD=AD=x$。因$D$在$BC$上，$\\angle ABD=B$。在$\\triangle ABD$中，\n$$AD^2=AB^2+BD^2-2AB\\cdot BD\\cos B,$$\n即\n$$x^2=36+x^2-2\\cdot6\\cdot x\\cdot\\frac{3}{\\sqrt{10}},$$\n所以$36=12x\\cdot\\frac{3}{\\sqrt{10}}$，解得$x=\\sqrt{10}$。\n\n### 对点训练（考向1 距离问题）\n结论：航行时间为$\\frac{5}{14}\\ \\mathrm{h}$，最近距离为$\\frac{15\\sqrt{21}}{7}\\ \\mathrm{km}$。\n推导：设航行$t$小时。取$A(0,0)$，$B(0,10)$。甲船位置为$(0,4t)$，乙船速度为$6$，方向北偏东$60^\\circ$，故乙船位置为\n$$(6t\\sin60^\\circ,10+6t\\cos60^\\circ)=(3\\sqrt3t,10+3t).$$\n两船距离平方为\n$$d^2=(3\\sqrt3t)^2+(10+3t-4t)^2=27t^2+(10-t)^2\n=28t^2-20t+100.$$\n当\n$$t=\\frac{20}{2\\cdot28}=\\frac{5}{14}$$\n时取最小值。此时\n$$d_{\\min}^2=100-\\frac{20^2}{4\\cdot28}\n=100-\\frac{25}{7}=\\frac{675}{7},$$\n故\n$$d_{\\min}=\\sqrt{\\frac{675}{7}}=\\frac{15\\sqrt{21}}{7}.$$\n\n### 例3 三角高程测量\n结论：$A,C$两点到水平面的高度差约为$373\\ \\mathrm{m}$。\n推导：设$A,B,C$到水平面的高度分别为$h_A,h_B,h_C$，水平投影为$A',B',C'$。由$C$测得$B$的仰角为$15^\\circ$，且$h_B-h_C=100$，故\n$$B'C'=\\frac{100}{\\tan15^\\circ}=100\\cot15^\\circ.$$\n在水平三角形$A'B'C'$中，\n$$\\angle A'C'B'=45^\\circ,\\quad \\angle A'B'C'=60^\\circ,$$\n故$\\angle B'A'C'=75^\\circ$。由正弦定理\n$$\\frac{A'B'}{\\sin45^\\circ}=\\frac{B'C'}{\\sin75^\\circ},$$\n所以\n$$A'B'=100\\cot15^\\circ\\cdot\\frac{\\sin45^\\circ}{\\sin75^\\circ}.$$\n利用$\\cot15^\\circ=2+\\sqrt3$，$\\frac{\\sin45^\\circ}{\\sin75^\\circ}=\\sqrt3-1$，得\n$$A'B'=100(2+\\sqrt3)(\\sqrt3-1)=100(\\sqrt3+1).$$\n由$B$测得$A$的仰角为$45^\\circ$，得\n$$h_A-h_B=A'B'=100(\\sqrt3+1).$$\n于是\n$$h_A-h_C=(h_A-h_B)+(h_B-h_C)=100(\\sqrt3+1)+100=100(\\sqrt3+2).$$\n取$\\sqrt3\\approx1.732$，高度差约为\n$$100(1.732+2)=373.2,$$\n精确到$1$为$373$。\n\n### 对点训练（考向2 高度问题）\n结论：山高$MN=150\\ \\mathrm{m}$。\n推导：设无人机$A$在地面的投影为$E$，则$AE=100$。由$A$看$C$的俯角为$45^\\circ$，得\n$$CE=AE=100.$$\n设$CN=x$。图中$N,C,E$共线，且$C$在$N,E$之间。在直角三角形$MCN$中，$\\angle MCN=60^\\circ$，所以\n$$MN=\\sqrt3x.$$\n设过$A$的水平线与$MN$交于$D$，则\n$$AD=NE=NC+CE=x+100,\\quad MD=MN-AE=\\sqrt3x-100.$$\n由$A$看$M$的仰角为$15^\\circ$，得\n$$\\tan15^\\circ=\\frac{MD}{AD}=\\frac{\\sqrt3x-100}{x+100}.$$\n利用$\\tan15^\\circ=2-\\sqrt3$，得\n$$\\sqrt3x-100=(2-\\sqrt3)(x+100),$$\n解得$x=50\\sqrt3$。因此\n$$MN=\\sqrt3x=\\sqrt3\\cdot50\\sqrt3=150.$$\n\n### 例4 河流扇形与建筑物角度问题\n结论：$\\cos\\angle COB=\\frac56$。\n推导：设建筑物高$AB=h$，$B$为$AB$在水平面上的垂足。由仰角条件：\n$$BC=\\frac{h}{\\tan45^\\circ}=h,$$\n$$BO=\\frac{h}{\\tan30^\\circ}=\\sqrt3h,$$\n$$BE=\\frac{h}{\\tan60^\\circ}=\\frac{h}{\\sqrt3}.$$\n又$E$在扇形圆弧$CD$上，且$O,E,B$共线，故$OC=OE$。由图中$E$在$B,O$之间，\n$$OE=BO-BE=\\sqrt3h-\\frac{h}{\\sqrt3}=\\frac{2h}{\\sqrt3}.$$\n于是\n$$OC=OE=\\frac{2h}{\\sqrt3}.$$\n在$\\triangle BOC$中，由余弦定理\n$$\\cos\\angle COB=\\frac{BO^2+OC^2-BC^2}{2BO\\cdot OC}\n=\\frac{3h^2+\\frac{4h^2}{3}-h^2}{2\\cdot\\sqrt3h\\cdot\\frac{2h}{\\sqrt3}}\n=\\frac{\\frac{10}{3}h^2}{4h^2}\n=\\frac56.$$\n\n### 对点训练（考向3 角度问题）\n结论：缉私艇应向西偏北$37^\\circ$方向行驶。\n推导：取海岛圆心为$O(0,0)$，半径$2$。则$A(2,0)$，$B(0,2)$，$C$在$A$正东$4$千米处，故$C(6,0)$。小船从$B$向正北行驶，设经$t$小时被拦截，令$u=vt$，则小船位置为\n$$S(0,2+u).$$\n缉私艇速度为$3v$，故\n$$CS=3vt=3u.$$\n由距离公式\n$$CS^2=6^2+(2+u)^2=(3u)^2,$$\n即\n$$36+(u+2)^2=9u^2.$$\n化简得\n$$2u^2-u-10=0,$$\n解得$u=\\frac52$（负值舍去）。拦截点$S=(0,4.5)$。从$C(6,0)$到$S(0,4.5)$，向西为$6$，向北为$4.5$。设西偏北角为$\\alpha$，则\n$$\\tan\\alpha=\\frac{4.5}{6}=0.75.$$\n由题给$\\tan37^\\circ\\approx0.75$，故$\\alpha\\approx37^\\circ$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "106:知识梳理",
+    "106:1",
+    "106:2",
+    "106:3",
+    "106:4",
+    "107:例1",
+    "107:对点训练(题型一)",
+    "108:例2",
+    "108:对点训练(考向1)",
+    "108:例3",
+    "108:对点训练(考向2)",
+    "108:例4",
+    "108:对点训练(考向3)"
+  ],
+  "checks": [
+    "106-1：北偏东$44^\\circ55'$的反方向为南偏西$44^\\circ55'$，选C。",
+    "106-2：$h=30\\sqrt3+30\\approx81.96$，且$60/(\\sqrt3-1)=30(\\sqrt3+1)$。",
+    "106-3：A由余弦定理唯一确定$AB$；B由$\\alpha=180^\\circ-\\beta-\\gamma$及正弦定理唯一确定$AB$；C仅角不能定长；D为边边角不一定唯一。",
+    "106-4：$t=1$时$|AD|^2=100+100+100=300=(10\\sqrt3)^2$；方向向量约为$(16.73,4.48)$，方位角$\\arctan(16.73/4.48)\\approx75^\\circ$。",
+    "107-例1(1)：$AD=2$代回$45=25+4+8$成立；$\\cos\\angle ADB=24/(12\\sqrt5)=2\\sqrt5/5$。",
+    "107-例1(2)：$CD=10$代回$45=25+100-80=45$；面积$\\frac12\\cdot5\\cdot10\\cdot\\frac35=15$。",
+    "107-对点(1)：$BD=\\sqrt7$，$\\sin\\angle ABD=\\sqrt3/\\sqrt7=\\sqrt{21}/7\\approx0.6547$。",
+    "107-对点(2)：坐标$C(5/2,\\sqrt3/2),D(1,\\sqrt3)$，$CD^2=9/4+3/4=3$。",
+    "108-例2：$BC=3\\sqrt{10}$，$\\cos B=3/\\sqrt{10}$，$x=3/(3/\\sqrt{10})=\\sqrt{10}$。",
+    "108-对点距离：$t=5/14$，$d^2=675/7$，$d=15\\sqrt{21}/7\\approx9.82$。",
+    "108-例3：$A'B'=100(\\sqrt3+1)$，高度差$100(\\sqrt3+2)\\approx373.2$，取整为$373$。",
+    "108-对点高度：$CN=50\\sqrt3$，$MN=\\sqrt3CN=150$。",
+    "108-例4：$BO=\\sqrt3h$，$BE=h/\\sqrt3$，$OC=OE=2h/\\sqrt3$；余弦值为$(3+4/3-1)/(2\\cdot\\sqrt3\\cdot2/\\sqrt3)=5/6$。",
+    "108-对点角度：$u=2.5$，$CS=\\sqrt{36+4.5^2}=7.5=3u$；$\\tan\\alpha=4.5/6=0.75$，$\\alpha\\approx37^\\circ$。"
+  ],
+  "source": {
+    "digest": "dc42f3141f738a079079725632928094d0c5d94c6df35e90c12affb6615fd65a",
+    "pages": [
+      {
+        "volume": "innovation",
+        "page": 106,
+        "sha256": "cb2d0bfb7ed434654eccb51a7bf92151978697b10e97f45d6fb07ffb11925230"
+      },
+      {
+        "volume": "innovation",
+        "page": 107,
+        "sha256": "05514eabcafe4d43e8c711b91df8100998b7a1987b95179a21e9ba4448c1234b"
+      },
+      {
+        "volume": "innovation",
+        "page": 108,
+        "sha256": "988623f31fdd2699ba39dc814087d9cfcf3cc5c6f93fa0f057be233688fa86b6"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 22582,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 5526,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 5376
+        },
+        "total_tokens": 28108
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 17787,
+        "completion_tokens_details": {
+          "reasoning_tokens": 13135
+        },
+        "prompt_tokens": 10095,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 27882
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "第106页第3题C项按图明确为$\\alpha,\\beta,\\gamma$（OCR曾作$a,\\beta,\\gamma$待核对），不影响答案A、B。"
+    ],
+    "unresolved": []
+  }
+}

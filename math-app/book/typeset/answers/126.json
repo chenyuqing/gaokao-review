@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 126,
+  "kind": "transcription",
+  "markdown": "对于D，\\(g(f(x))=\\cos(\\sin x)=\\sin\\left(\\sin x+\\frac{\\pi}{2}\\right)\\)，函数 \\(y=f(f(x))\\) 与 \\(y=g(f(x))\\) 的图象不能通过平移重合，D不符合题意。\n11.解析：选BC。由题意可知，\\(AC=2\\)。设 \\(B(x_0,-2)\\)，则 \\(2\\left(x_0-\\frac{\\pi}{6}\\right)=\\frac{2\\pi}{3}\\)，所以 \\(x_0-\\frac{\\pi}{6}=\\frac{\\pi}{3}\\)，所以 \\(\\frac{T}{2}=\\frac{1}{2}\\cdot\\frac{2\\pi}{\\omega}=\\frac{\\pi}{3}\\)，解得 \\(\\omega=3\\)，则 \\(f(x)=4\\sin(3x+\\varphi)\\)，故A错误，B正确；将点 \\(A\\left(\\frac{\\pi}{6},2\\right)\\) 代入得，\\(4\\sin\\left(3\\times\\frac{\\pi}{6}+\\varphi\\right)=2\\)，即 \\(\\sin\\left(\\frac{\\pi}{2}+\\varphi\\right)=\\frac{1}{2}\\)，由于点 \\(A\\) 在 \\(f(x)\\) 的单调递增区间上，所以 \\(\\frac{\\pi}{2}+\\varphi=2k\\pi+\\frac{\\pi}{6},k\\in\\mathbf Z\\)，则 \\(\\varphi=2k\\pi-\\frac{\\pi}{3},k\\in\\mathbf Z\\)，所以 \\(f(x)=4\\sin\\left(3x+2k\\pi-\\frac{\\pi}{3}\\right)=4\\sin\\left(3x-\\frac{\\pi}{3}\\right)\\)，故 \\(f\\left(\\frac{\\pi}{36}\\right)=4\\sin\\left(\\frac{\\pi}{12}-\\frac{\\pi}{3}\\right)=4\\sin\\left(-\\frac{\\pi}{4}\\right)=-2\\sqrt{2}\\)，故C正确，D错误。\n12.解：(1)表格如下：\n| \\(2x-\\frac{\\pi}{6}\\) | \\(-\\frac{\\pi}{6}\\) | \\(0\\) | \\(\\frac{\\pi}{2}\\) | \\(\\pi\\) | \\(\\frac{3\\pi}{2}\\) | \\(\\frac{11\\pi}{6}\\) |\n|---|---|---|---|---|---|---|\n| \\(x\\) | \\(0\\) | \\(\\frac{\\pi}{12}\\) | \\(\\frac{\\pi}{3}\\) | \\(\\frac{7\\pi}{12}\\) | \\(\\frac{5\\pi}{6}\\) | \\(\\pi\\) |\n| \\(f(x)\\) | \\(-\\frac{1}{2}\\) | \\(0\\) | \\(1\\) | \\(0\\) | \\(-1\\) | \\(-\\frac{1}{2}\\)【待核对】 |\n函数 \\(f(x)\\) 在 \\([0,\\pi]\\) 上的图象如图。\n![函数 \\(f(x)\\) 在 \\([0,\\pi]\\) 上的图象](figure:fig1)\n(2)由题得 \\(g(x)=\\sin\\left[2\\left(x-\\frac{\\pi}{3}\\right)-\\frac{\\pi}{6}\\right]+1=\\sin\\left(2x-\\frac{5\\pi}{6}\\right)+1\\)，所以 \\(g(x)\\ge\\frac{1}{2}\\) 即为 \\(\\sin\\left(2x-\\frac{5\\pi}{6}\\right)\\ge-\\frac{1}{2}\\)，则 \\(2k\\pi-\\frac{\\pi}{6}\\le2x-\\frac{5\\pi}{6}\\le2k\\pi+\\frac{7\\pi}{6},k\\in\\mathbf Z\\)，解得 \\(k\\pi+\\frac{\\pi}{3}\\le x\\le k\\pi+\\pi,k\\in\\mathbf Z\\)。所以不等式 \\(g(x)\\ge\\frac{1}{2}\\) 的解集为 \\(\\left\\{x\\mid k\\pi+\\frac{\\pi}{3}\\le x\\le k\\pi+\\pi,k\\in\\mathbf Z\\right\\}\\)。\n13.解析：选D。将函数 \\(f(x)=3\\sin\\omega x(\\omega>0)\\) 的图象向右平移得函数 \\(g(x)=3\\sin(\\omega x-\\varphi)\\) \\((0<\\varphi<\\pi)\\) 的图象，由于 \\(B,A\\) 分别是 \\(f(x),g(x)\\) 图象的一个对称中心，结合题图可知 \\(AB=\\frac{\\varphi}{\\omega}\\)，又 \\(S_{\\triangle ABP_1}=\\frac{1}{2}\\times AB\\times3\\times2=15\\)，所以 \\(AB=\\frac{\\varphi}{\\omega}=5\\)。由 \\(AP\\perp AP_1\\)，可得 \\(BP_1=BP=AB=5\\)。设 \\(f(x)\\) 的最小正周期为 \\(T\\)，则 \\(\\frac{1}{4}T=\\sqrt{BP^2-3^2}=4\\)，所以 \\(T=\\frac{2\\pi}{\\omega}=16\\)。解得 \\(\\omega=\\frac{\\pi}{8},\\varphi=5\\omega=\\frac{5\\pi}{8}\\)，所以 \\(g(x)=3\\sin\\left(\\frac{\\pi}{8}x-\\frac{5\\pi}{8}\\right)\\)。\n周测八\n1.解析：选C。对于A，C，D三个选项观察得函数定义域都为 \\(\\mathbf R\\)，即定义域关于原点对称；对于B，定义域为 \\(\\left\\{x\\mid x\\ne\\frac{\\pi}{2}+k\\pi,k\\in\\mathbf Z\\right\\}\\)，所以B不符合题意；对于A，\\(f(x)=\\sin x\\cos x=\\frac{1}{2}\\sin2x\\)，所以 \\(f(x)\\) 的最小正周期为 \\(\\pi\\)，且 \\(f(x)\\) 是奇函数，所以A不符合题意；对于C，\\(f(x)=\\cos^2x-\\sin^2x=\\cos2x\\)，所以 \\(f(x)\\) 的最小正周期为 \\(\\pi\\)，且 \\(f(x)\\) 是偶函数，所以C符合题意；对于D，\\(f\\left(x+\\frac{\\pi}{2}\\right)=\\left\\lvert\\sin2\\left(x+\\frac{\\pi}{2}\\right)\\right\\rvert=\\lvert\\sin2x\\rvert=f(x)\\)，所以 \\(\\frac{\\pi}{2}\\) 为 \\(f(x)\\) 的周期，所以D不符合题意。\n2.解析：选B。设该简谐振动的最大正周期为 \\(T,T>0\\)，由题意可知 \\(DE=EF\\)，则有 \\(\\left(\\frac{T}{2}\\right)^2+(2\\sqrt{3})^2=T^2\\)，解得 \\(T=4\\)。所以频率 \\(f=\\frac{1}{T}=\\frac{1}{4}=0.25\\)。\n3.解析：选D。由诱导公式得 \\(a=\\sin\\left(\\pi-\\frac{\\pi}{7}\\right)=\\sin\\frac{\\pi}{7},b=\\sin\\left(\\pi-\\frac{3\\pi}{7}\\right)=\\sin\\frac{3\\pi}{7},c=\\sin\\left(\\frac{\\pi}{2}-\\frac{3\\pi}{14}\\right)=\\sin\\frac{2\\pi}{7}\\)。因为 \\(y=\\sin x\\) 在 \\(\\left(0,\\frac{\\pi}{2}\\right)\\) 上单调递增，所以 \\(\\sin\\frac{3\\pi}{7}>\\sin\\frac{2\\pi}{7}>\\sin\\frac{\\pi}{7}\\)，即 \\(b>c>a\\)。\n4.解析：选A。由题图知 \\(A=2\\)，且 \\(\\frac{T}{4}=\\frac{5}{6}-\\frac{1}{3}=\\frac{1}{2}\\)，则 \\(T=2\\)，所以 \\(\\omega=\\pi\\)。又 \\(f\\left(\\frac{1}{3}\\right)=2\\sin\\left(\\pi\\times\\frac{1}{3}+\\varphi\\right)=2\\)，则 \\(\\sin\\left(\\frac{\\pi}{3}+\\varphi\\right)=1\\)，所以 \\(\\frac{\\pi}{3}+\\varphi=\\frac{\\pi}{2}+2k\\pi,k\\in\\mathbf Z\\)，所以 \\(\\varphi=\\frac{\\pi}{6}+2k\\pi,k\\in\\mathbf Z\\)。又 \\(\\lvert\\varphi\\rvert<\\frac{\\pi}{2}\\)，所以 \\(\\varphi=\\frac{\\pi}{6}\\)，所以 \\(f(x)=2\\sin\\left(\\pi x+\\frac{\\pi}{6}\\right)\\)。\n5.解析：选D。由 \\(f(x)=\\sin(\\omega x+\\varphi)\\) 图象的相邻两条对称轴间的距离为3，可得 \\(T=6\\)，所以 \\(\\omega=\\frac{2\\pi}{T}=\\frac{\\pi}{3}\\)，所以 \\(f(x)=\\sin\\left(\\frac{\\pi}{3}x+\\varphi\\right)\\)。又由 \\(f(1-x)=f(x+3)\\)，可得直线 \\(x=2\\) 为 \\(f(x)\\) 图象的一条对称轴，所以 \\(\\frac{\\pi}{3}\\times2+\\varphi=k\\pi+\\frac{\\pi}{2},k\\in\\mathbf Z\\)，解得 \\(\\varphi=-\\frac{\\pi}{6}+k\\pi,k\\in\\mathbf Z\\)。又因为 \\(0<\\varphi<\\pi\\)，所以 \\(\\varphi=\\frac{5\\pi}{6}\\)。\n6.解析：选D。因为函数 \\(f(x)\\) 的图象过点 \\(B(0,-1)\\)，所以 \\(2\\sin\\varphi=-1\\)。又 \\(\\lvert\\varphi\\rvert<\\frac{\\pi}{2}\\)，故 \\(\\varphi=-\\frac{\\pi}{6}\\)。因为函数 \\(f(x)\\) 在区间 \\(\\left(\\frac{\\pi}{18},\\frac{\\pi}{3}\\right)\\) 上单调，且图象向左平移 \\(\\pi\\) 个单位长度后和原来的图象重合，所以\n$$\\begin{cases}\\frac{\\pi}{3}-\\frac{\\pi}{18}\\le\\frac{1}{2}\\cdot\\frac{2\\pi}{\\omega},\\\\\\ k\\cdot\\frac{2\\pi}{\\omega}=\\pi(k\\in\\mathbf Z),\\end{cases}$$\n解得 \\(\\omega\\le\\frac{18}{5}\\)，又 \\(\\omega>0\\)，所以 \\(\\omega=2\\)，\\(\\omega=2k(k\\in\\mathbf Z)\\)。于是 \\(f(x)=2\\sin\\left(2x-\\frac{\\pi}{6}\\right)\\)。令 \\(2x-\\frac{\\pi}{6}=m\\pi+\\frac{\\pi}{2},m\\in\\mathbf Z\\)，解得 \\(x=\\frac{m\\pi}{2}+\\frac{\\pi}{3},m\\in\\mathbf Z\\)。所以函数 \\(f(x)\\) 图象的对称轴方程为 \\(x=\\frac{m\\pi}{2}+\\frac{\\pi}{3},m\\in\\mathbf Z\\)。因为当 \\(x_1,x_2\\in\\left(-\\frac{17\\pi}{12},-\\frac{2\\pi}{3}\\right)\\)，且 \\(x_1\\ne x_2\\) 时，\\(f(x_1)=f(x_2)\\)，\\(-\\frac{2\\pi}{3}-\\left(-\\frac{17\\pi}{12}\\right)=\\frac{3\\pi}{4}<\\pi\\)，所以 \\(x_1+x_2\\in\\left(-\\frac{17\\pi}{6},-\\frac{4\\pi}{3}\\right)\\)，且 \\(\\frac{x_1+x_2}{2}=\\frac{m\\pi}{2}+\\frac{\\pi}{3},m\\in\\mathbf Z\\)，所以当 \\(m=-3\\) 时，符合题意，此时 \\(\\frac{x_1+x_2}{2}=-\\frac{3\\pi}{2}+\\frac{\\pi}{3}=-\\frac{7\\pi}{6}\\)，即 \\(x_1+x_2=-\\frac{7\\pi}{3}\\)，因此有 \\(f(x_1+x_2)=2\\sin\\left(-\\frac{29\\pi}{6}\\right)=2\\times\\left(-\\frac{1}{2}\\right)=-1\\)。\n7.解析：选AB。\\(f(x)=2\\sin\\left(x+\\frac{\\pi}{4}\\right)\\cdot\\cos\\left(x+\\frac{\\pi}{4}\\right)=\\sin\\left(2x+\\frac{\\pi}{2}\\right)=\\cos2x\\)，所以 \\(f(x)_{\\max}=1\\)，故A正确；最小正周期 \\(T=\\frac{2\\pi}{2}=\\pi\\)，故B正确；当 \\(x\\in\\left(0,\\frac{\\pi}{2}\\right)\\) 时，令 \\(t=2x\\in(0,\\pi)\\)，因为 \\(y=\\cos t\\) 在 \\((0,\\pi)\\) 上单调递减，所以 \\(f(x)\\) 在 \\(\\left(0,\\frac{\\pi}{2}\\right)\\) 上单调递减，故C错误；\\(f\\left(\\frac{\\pi}{4}\\right)=\\cos\\frac{\\pi}{2}=0\\)，直线 \\(x=\\frac{\\pi}{4}\\) 不是函数 \\(f(x)\\) 图象的对称轴，故D错误。\n8.解析：选BC。对于A，因为 \\(y=\\sin\\lvert x\\rvert\\) 是偶函数，不是周期函数，\\(y=\\lvert\\cos x\\rvert\\) 是偶函数，也是周期函数，故 \\(f(x)\\) 不是周期函数，故A错误；对于B，因为 \\(f\\left(\\frac{3\\pi}{4}\\right)=\\sqrt{2},f\\left(\\frac{3\\pi}{2}\\right)=-1\\)，\\(f\\left(\\frac{3\\pi}{4}\\right)-f\\left(\\frac{3\\pi}{2}\\right)=\\sqrt{2}+1>2\\)，故B正确；对于C，当 \\(x\\in[0,2\\pi]\\) 时，方程 \\(f(x)=g(x)\\) 可化为 \\(\\lvert\\cos x\\rvert=\\sin2x\\)。当 \\(\\cos x>0\\) 时，\\(\\sin x=\\frac{1}{2}\\)，此时 \\(x=\\frac{\\pi}{6}\\) 满足方程；当 \\(\\cos x=0\\) 时，此时 \\(x=\\frac{\\pi}{2}\\) 或 \\(x=\\frac{3\\pi}{2}\\) 满足方程；当 \\(\\cos x<0\\) 时，\\(\\sin x=-\\frac{1}{2}\\)，此时 \\(x=\\frac{7\\pi}{6}\\) 满足方程，故C正确；",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        38,
+        215,
+        216,
+        270
+      ],
+      "caption": "函数 f(x) 在 [0,π] 上的图象",
+      "src": "book/typeset/answers/figures/126-fig1.webp",
+      "kind": "source-detail",
+      "width": 309,
+      "height": 135
+    }
+  ],
+  "uncertain": [
+    "左栏第12题表格 f(x) 行最后一格符号（左栏表格末尾）"
+  ],
+  "source": {
+    "asset": "book/answers/pages/126.webp",
+    "sha256": "1a0b1a4135d5a2e6587646ca9f9ac857bc36a096020402bb1118b71086674a03"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 17268,
+      "completion_tokens_details": {
+        "reasoning_tokens": 13341
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1152
+      },
+      "total_tokens": 18619
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "practice-a-analytic-43",
+  "markdown": "## PDF第87页\n\n### 1.（13分）（2026·潍坊模拟）\n\n(1) 抛物线标准形为 $y^2=2px$，焦点为 $(p/2,0)$。由焦点 $(1,0)$ 得 $p=2$，故 $E:y^2=4x$。\n\n(2) 设 $A=(t^2,2t)$，$B=(s^2,2s)$。弦 $AB$ 的方程为 $2x-(t+s)y+2ts=0$。代入 $M(2,0)$ 得 $4+2ts=0$，即 $ts=-2$，故 $t\\ne0$。直线 $OA$ 为 $y=\\frac{2}{t}x$，过 $B$ 且垂直于 $y$ 轴的直线为 $y=2s$，联立得 $x=ts=-2$。因此 $P=(-2,2s)$，点 $P$ 恒在定直线 $l:x=-2$ 上。\n\n### 2.（15分）（2026·菏泽月考）\n\n(1) 由 $b^2=1$ 及焦距 $2c=2\\sqrt5$ 得 $c=\\sqrt5$，于是 $a^2=c^2-b^2=4$。故 $C:\\frac{x^2}{4}-y^2=1$，且 $A_1=(-2,0)$，$A_2=(2,0)$。\n\n(2) 右支参数化为\n$$X(t)=\\left(\\frac{2(1+t^2)}{1-t^2},\\frac{2t}{1-t^2}\\right),\\quad -1<t<1.$$\n设 $M=X(r)$，$N=X(s)$，且 $r,s\\ne0$。设 $MN$ 的方程为 $\\alpha x+\\beta y+\\gamma=0$。代入参数式并去分母，得\n$$(2\\alpha-\\gamma)t^2+2\\beta t+(2\\alpha+\\gamma)=0,$$\n其两根为 $r,s$，故 $rs=\\frac{2\\alpha+\\gamma}{2\\alpha-\\gamma}$。又 $T(4,0)$ 在直线上，$4\\alpha+\\gamma=0$，即 $\\gamma=-4\\alpha$；若 $\\alpha=0$，直线为 $y=0$，不能与右支交于两个不同点，故 $\\alpha\\ne0$。于是\n$$rs=\\frac{2\\alpha-4\\alpha}{2\\alpha+4\\alpha}=-\\frac13.$$\n而\n$$k_1=\\frac{y_M}{x_M+2}=\\frac r2,\\qquad k_2=\\frac{y_N}{x_N-2}=\\frac1{2s}.$$\n所以\n$$\\frac{k_1}{k_2}=\\frac{r/2}{1/(2s)}=rs=-\\frac13,$$\n为定值。\n\n## PDF第88页\n\n### 3.（15分）（2026·长春质量监测）\n\n(1) 焦点 $F(\\frac p2,0)$，准线 $l:x=-\\frac p2$。设 $M=(-\\frac p2,m)$。由 $k_{MF}=-1$ 得 $\\frac{m}{-p}=-1$，即 $m=p$。于是\n$$S_{\\triangle OFM}=\\frac12\\cdot\\frac p2\\cdot p=\\frac{p^2}{4}=1,$$\n结合 $p>0$ 得 $p=2$。故 $C:y^2=4x$，$F=(1,0)$，$l:x=-1$。\n\n(2) 设 $N=(-1,q)$。令 $A=(u^2,2u)$，$B=(v^2,2v)$。弦 $AB$ 过 $F(1,0)$，由弦方程 $2x-(u+v)y+2uv=0$ 代入 $F$ 得 $uv=-1$，故 $v=-\\frac1u$，$u\\ne0$。于是\n$$k_{NA}+k_{NB}=\\frac{2u-q}{u^2+1}+\\frac{2v-q}{v^2+1}\n=\\frac{2u-q}{u^2+1}+\\frac{-2u-qu^2}{u^2+1}=-q.$$\n又 $k_{NF}=\\frac{0-q}{1-(-1)}=-\\frac q2$，条件化为\n$$-q=\\left(-\\frac q2\\right)^2=\\frac{q^2}{4},$$\n即 $q^2+4q=0$，所以 $q=0$ 或 $q=-4$。因此存在定点 $N=(-1,0)$ 或 $N=(-1,-4)$。\n\n### 4.（17分）（2026·金华模拟）\n\n(1) 由 $A(2,0)$ 在椭圆上得 $a^2=4$。由 $B(1,\\frac{\\sqrt3}{2})$ 在椭圆上得\n$$\\frac14+\\frac{3}{4b^2}=1,$$\n故 $b^2=1$。于是 $c=\\sqrt{a^2-b^2}=\\sqrt3$，离心率\n$$e=\\frac ca=\\frac{\\sqrt3}{2}.$$\n\n(2) 设 $Q=(-1,0)$。\n\n① 先设 $l:y=k(x+1)$，因 $D,E$ 不在 $x$ 轴上，$k\\ne0$。代入椭圆方程得\n$$(1+4k^2)x^2+8k^2x+4k^2-4=0.$$\n其判别式 $\\Delta=16(1+3k^2)$，故\n$$DE=\\sqrt{1+k^2}\\,|x_D-x_E|\n=\\frac{4\\sqrt{(1+k^2)(1+3k^2)}}{1+4k^2}.$$\n点 $A(2,0)$ 到 $l:kx-y+k=0$ 的距离为 $d=\\frac{3|k|}{\\sqrt{1+k^2}}$，所以\n$$S_{\\triangle ADE}=\\frac12 DE\\cdot d\n=\\frac{6|k|\\sqrt{1+3k^2}}{1+4k^2}.$$\n令其等于 $\\sqrt5$，设 $u=k^2>0$，平方整理得\n$$28u^2-4u-5=0,$$\n解得 $u=\\frac12$ 或 $u=-\\frac5{14}$，舍去负值，故 $k=\\pm\\frac{\\sqrt2}{2}$。竖直直线 $x=-1$ 时，$D,E=(-1,\\pm\\frac{\\sqrt3}{2})$，面积为 $\\frac{3\\sqrt3}{2}\\ne\\sqrt5$。因此所求直线为\n$$y=\\frac{\\sqrt2}{2}(x+1)\\quad\\text{或}\\quad y=-\\frac{\\sqrt2}{2}(x+1).$$\n\n② 仍设 $l:y=k(x+1)$，$k\\ne0$，令 $D=(x_1,k(x_1+1))$，$E=(x_2,k(x_2+1))$。由韦达定理\n$$x_1+x_2=-\\frac{8k^2}{1+4k^2},\\qquad x_1x_2=\\frac{4k^2-4}{1+4k^2}.$$\n设 $AD,AE$ 与 $y$ 轴交点的纵坐标分别为 $\\mu,\\nu$，则\n$$\\mu=\\frac{2k(x_1+1)}{2-x_1},\\qquad \\nu=\\frac{2k(x_2+1)}{2-x_2}.$$\n于是\n$$\\mu\\nu=4k^2\\frac{(x_1+1)(x_2+1)}{(2-x_1)(2-x_2)}.$$\n计算得\n$$(x_1+1)(x_2+1)=-\\frac3{1+4k^2},\\qquad (2-x_1)(2-x_2)=\\frac{36k^2}{1+4k^2},$$\n故 $\\mu\\nu=-\\frac13$。以 $M=(0,\\mu)$，$N=(0,\\nu)$ 为直径端点的圆方程为\n$$x^2+(y-\\mu)(y-\\nu)=0.$$\n令 $y=0$，得 $x^2=-\\mu\\nu=\\frac13$，所以圆被 $x$ 轴截得的弦长为\n$$2\\sqrt{-\\mu\\nu}=\\frac{2\\sqrt3}{3}.$$\n当 $l:x=-1$ 时，$D,E=(-1,\\pm\\frac{\\sqrt3}{2})$，得 $\\mu,\\nu=\\pm\\frac{\\sqrt3}{3}$，仍有 $\\mu\\nu=-\\frac13$，弦长不变。因此弦长为定值 $\\frac{2\\sqrt3}{3}$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "87:1",
+    "87:2",
+    "88:3",
+    "88:4"
+  ],
+  "checks": [
+    "87:1：取 $u=1,v=-2$，得 $A=(1,2),B=(4,-4)$，$AB$ 过 $(2,0)$，$P=(-2,-4)$，在 $x=-2$ 上。",
+    "87:2：取 $l:y=x-4$ 复算得 $k_1/k_2=-1/3$，与参数法 $rs=-1/3$ 一致。",
+    "88:3：$p=2$ 时 $M=(-1,2)$，面积 $1$；取 $u=2,v=-1/2$，$N=(-1,-4)$ 时斜率和为 $4$，$k_{NF}^2=4$；$N=(-1,0)$ 时两边为 $0$。",
+    "88:4①：$k=\\sqrt2/2$ 时面积 $\\sqrt5$；竖直割线面积 $3\\sqrt3/2$，排除。",
+    "88:4②：$\\mu\\nu=-1/3$，弦长 $2\\sqrt3/3$；竖直割线同样满足。"
+  ],
+  "source": {
+    "digest": "a374b5b782e33e9f0290f8c43418fa260848d8adef572af36b3e91f8dc35bd59",
+    "pages": [
+      {
+        "volume": "practice-a",
+        "page": 87,
+        "sha256": "8f69c9e88f0d89e027a6d91e437be6d11d9ed7685b36bea578fade1796f279a8"
+      },
+      {
+        "volume": "practice-a",
+        "page": 88,
+        "sha256": "9cc62a627e2d3f48ca9216ca80f464c72b27bb47c53d998276e5c88b5fedaf56"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 20989,
+        "completion_tokens_details": {
+          "reasoning_tokens": 17766
+        },
+        "prompt_tokens": 5165,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 26154
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 15589,
+        "completion_tokens_details": {
+          "reasoning_tokens": 13053
+        },
+        "prompt_tokens": 5364,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 20953
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "第3题(2)候选解答中斜率之和的中间变形有笔误，已用 $v=-1/u$ 重新化简为 $-q$，结论 $N=(-1,0)$ 或 $(-1,-4)$ 不变。",
+      "其余题目的方程、定值、面积、定点结论经独立复算均正确。"
+    ],
+    "unresolved": []
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 69,
+  "kind": "transcription",
+  "markdown": "周测十三\n\n（满分：100分 时间：80分钟）\n\n一、单项选择题（本题共6小题，每小题5分，共30分。在每小题给出的四个选项中，只有一项是符合题目要求的。）\n1. 下列说法正确的是（ ）\nA. 有两个侧面是矩形的棱柱是直棱柱\nB. 以直角三角形的一条直角边为轴旋转一周所得的旋转体是圆锥\nC. 在圆柱的上、下底面的圆周上各取一点，则这两点的连线是圆柱的母线\nD. 过圆锥顶点的截面中，轴截面面积最大\n2. 下列条件中能确定直线$a$与平面$\\alpha$平行的是（ ）\nA. $a\\not\\subset\\alpha,b\\subset\\alpha,a\\parallel b$\nB. $b\\subset\\alpha,a\\parallel b$\nC. $b\\subset\\alpha,c\\subset\\alpha,a\\parallel b,a\\parallel c$\nD. $b\\subset\\alpha,A\\in a,B\\in a,C\\in b,D\\in b$，且$AC=BD$\n3. 如图，在四面体$ABCD$中，若$AB=CB$，$AD=CD$，$E$是$AC$的中点，则下列结论正确的是（ ）\n![四面体图](figure:fig1)\nA. 平面$ABC\\perp$平面$ABD$\nB. 平面$ABD\\perp$平面$BDC$\nC. 平面$ABC\\perp$平面$BDE$\nD. 平面$ABC\\perp$平面$ADC$\n4. 如图，圆锥$OP$的高为1，侧面积$S=2\\sqrt{3}\\pi$，$M,N$是底面圆$O$上的两个动点，则$\\triangle PMN$面积的最大值为（ ）\n![圆锥图](figure:fig2)\nA. $\\sqrt{3}$ B. $2$ C. $1$ D. $\\frac{1}{2}$\n5. 如图所示，在三棱柱$ABC-A_1B_1C_1$中，若点$E,F$分别满足$\\overrightarrow{AE}=\\frac{2}{3}\\overrightarrow{AB}$，$\\overrightarrow{AF}=\\frac{2}{3}\\overrightarrow{AC}$，平面$EB_1C_1F$将三棱柱分成体积为$V_1,V_2$的两部分，则$V_1:V_2=$（ ）\n![三棱柱图](figure:fig3)\nA. $19:8$ B. $2:1$\nC. $17:10$ D. $16:11$\n6. 在三棱锥$P-ABC$中，$\\triangle PAB,\\triangle ABC$均为边长为2的等边三角形，平面$PAB\\perp$平面$ABC$，则三棱锥$P-ABC$的外接球的表面积为（ ）\nA. $\\frac{5\\pi}{3}$ B. $\\frac{10\\pi}{3}$ C. $\\frac{20\\pi}{3}$ D. $\\frac{40\\pi}{3}$\n\n二、多项选择题（本题共2小题，每小题6分，共12分。在每小题给出的选项中，有多项符合题目要求。全部选对的得6分，部分选对的得部分分，有选错的得0分。）\n7. 已知圆台的上底面半径为1，下底面半径为3，球$O$与圆台的两个底面和侧面都相切，则下列命题中正确的有（ ）\nA. 圆台的母线长为4\nB. 圆台的体积为$26\\sqrt{3}\\pi$\nC. 圆台的表面积为$26\\pi$\nD. 球$O$的表面积为$12\\pi$\n8. （2026·厦门质检）如图，一个漏斗的上面部分可视为长方体$ABCD-A'B'C'D'$，下面部分可视为正四棱锥$P-ABCD$，$O$为正方形$ABCD$的中心，两部分的高都是正方形$ABCD$边长的一半，则（ ）\n![漏斗实物示意图](figure:fig4)\n![组合体图](figure:fig5)\nA. $A'O\\perp AB$\nB. $A'O\\parallel$平面$APD$\nC. 平面$AA'P\\perp$平面$BDP$\nD. $CC'$与$A'P$为相交直线\n三、填空题（本题共3小题，每小题5分，共15分。请把正确答案填在题中横线上。）\n9. 如图，已知直三棱柱底面的直观图是一个等腰直角三角形$OAB$，斜边长$OB=2$，若该直三棱柱的侧棱长为4，则该直三棱柱的体积为$\\underline{\\hspace{2cm}}$.\n![直观图](figure:fig6)\n10. 如图，在四棱锥$S-ABCD$中，底面$ABCD$为平行四边形，点$E$是$SA$上一点，当$SE:SA=\\underline{\\hspace{2cm}}$时，$SC\\parallel$平面$EBD$.\n![四棱锥图](figure:fig7)\n11. 如图，在正方体$ABCD-A_1B_1C_1D_1$中，$E$是$BC$的中点，平面$\\alpha$经过直线$BD$且与直线$C_1E$平行，若正方体的棱长为2，则平面$\\alpha$截正方体所得的多边形的面积为$\\underline{\\hspace{2cm}}$.\n![正方体图](figure:fig8)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        270,
+        330,
+        450,
+        465
+      ],
+      "caption": "四面体$ABCD$，$E$为$AC$中点，图中标注$A,B,C,D,E$",
+      "src": "book/typeset/practice-a/figures/069-fig1.webp",
+      "kind": "source-detail",
+      "width": 313,
+      "height": 332
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        280,
+        520,
+        440,
+        615
+      ],
+      "caption": "圆锥$OP$，底面圆心$O$，底面圆上点$M,N$，图中标注$P,O,M,N$",
+      "src": "book/typeset/practice-a/figures/069-fig2.webp",
+      "kind": "source-detail",
+      "width": 278,
+      "height": 233
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        270,
+        655,
+        450,
+        785
+      ],
+      "caption": "三棱柱$ABC-A_1B_1C_1$，点$E,F$，平面$EB_1C_1F$，图中标注$A,B,C,A_1,B_1,C_1,E,F,V_1,V_2$",
+      "src": "book/typeset/practice-a/figures/069-fig3.webp",
+      "kind": "source-detail",
+      "width": 313,
+      "height": 319
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        540,
+        290,
+        660,
+        415
+      ],
+      "caption": "漏斗实物示意图",
+      "src": "book/typeset/practice-a/figures/069-fig4.webp",
+      "kind": "source-detail",
+      "width": 208,
+      "height": 307
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        670,
+        285,
+        920,
+        415
+      ],
+      "caption": "长方体$ABCD-A'B'C'D'$与正四棱锥$P-ABCD$组合图，图中标注$A,B,C,D,A',B',C',D',O,P$",
+      "src": "book/typeset/practice-a/figures/069-fig5.webp",
+      "kind": "source-detail",
+      "width": 434,
+      "height": 319
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        705,
+        425,
+        905,
+        520
+      ],
+      "caption": "等腰直角三角形$OAB$的直观图，坐标轴$x',y'$，图中标注$O,A,B$",
+      "src": "book/typeset/practice-a/figures/069-fig6.webp",
+      "kind": "source-detail",
+      "width": 347,
+      "height": 233
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        530,
+        630,
+        710,
+        770
+      ],
+      "caption": "第10题图：四棱锥$S-ABCD$，$E$在$SA$上，图中标注$S,A,B,C,D,E$",
+      "src": "book/typeset/practice-a/figures/069-fig7.webp",
+      "kind": "source-detail",
+      "width": 312,
+      "height": 344
+    },
+    {
+      "id": "fig8",
+      "bbox": [
+        770,
+        630,
+        935,
+        770
+      ],
+      "caption": "第11题图：正方体$ABCD-A_1B_1C_1D_1$，$E$在$BC$上，图中标注$A,B,C,D,A_1,B_1,C_1,D_1,E$",
+      "src": "book/typeset/practice-a/figures/069-fig8.webp",
+      "kind": "source-detail",
+      "width": 287,
+      "height": 344
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/069.webp",
+    "sha256": "68c0a5ca5f77b57d8df7b56de4ec5b246c1299328bf853c4e11257e2636dda2d"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 11242,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9518
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 12593
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 83,
+  "kind": "transcription",
+  "markdown": "第 6 讲 双曲线\n\n**A 基础达标**\n\n1. 已知曲线 $C$ 的方程为 $\\frac{x^2}{k+1}+\\frac{y^2}{5-k}=1(k\\in\\mathbf{R})$，若曲线 $C$ 是焦点在 $y$ 轴上的双曲线，则实数 $k$ 的取值范围是（　　）\nA. $-1<k<5$\nB. $k>5$\nC. $k<-1$\nD. $k\\ne -1$ 或 $5$\n\n2. (2026·潍坊模拟) 若双曲线 $E:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的焦距是其实轴长的 $2$ 倍，则 $E$ 的渐近线方程为（　　）\nA. $y=\\pm\\frac{\\sqrt3}{3}x$\nB. $y=\\pm\\sqrt3 x$\nC. $y=\\pm\\frac{\\sqrt5}{5}x$\nD. $y=\\pm\\sqrt5 x$\n\n3. (2026·哈尔滨月考) 已知圆 $A:(x+3)^2+y^2=4$，$B(3,0)$，点 $P$ 在圆 $A$ 上运动，设线段 $PB$ 的垂直平分线和直线 $PA$ 的交点为 $Q$，则 $Q$ 点的轨迹方程为（　　）\nA. $x^2-\\frac{y^2}{8}=1(x\\ge1)$\nB. $x^2-\\frac{y^2}{8}=1$\nC. $x^2-\\frac{y^2}{6}=1(x\\ge1)$\nD. $x^2-\\frac{y^2}{6}=1$\n\n4. 已知双曲线 $C:\\frac{x^2}{4}-\\frac{y^2}{2}=1$ 的右焦点为 $F$，点 $P$ 在 $C$ 的一条渐近线上，$O$ 为坐标原点，若 $\\lvert PO\\rvert=\\lvert PF\\rvert$，则 $\\triangle PFO$ 的面积为（　　）\nA. $\\frac{3\\sqrt2}{4}$\nB. $\\frac{3\\sqrt2}{2}$\nC. $2\\sqrt2$\nD. $3\\sqrt2$\n\n5. (2026·深圳模拟) 已知双曲线 $E$ 的中心为原点，焦点在 $x$ 轴上，两条渐近线的夹角为 $60^\\circ$，且点 $(1,1)$ 在 $E$ 上，则 $E$ 的离心率为（　　）\nA. $\\sqrt3$\nB. $\\frac{2\\sqrt5}{3}$\nC. $2$\nD. $\\frac{2\\sqrt3}{3}$ 或 $2$\n\n6. (多选) 已知双曲线 $C:\\frac{x^2}{4}-\\frac{y^2}{b^2}=1(b>0)$ 的右焦点为 $F$，直线 $l:x+by=0$ 是 $C$ 的一条渐近线，$P$ 是 $l$ 上一点，则（　　）\nA. $C$ 的虚轴长为 $2\\sqrt2$\nB. $C$ 的离心率为 $\\sqrt6$\nC. $\\lvert PF\\rvert$ 的最小值为 $2$\nD. 直线 $PF$ 的斜率不等于 $-\\frac{\\sqrt2}{2}$\n\n7. 已知直线 $l:\\sqrt3 x-y-2\\sqrt3=0$ 过双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的一个焦点，且与 $C$ 的一条渐近线平行，则 $C$ 的实轴长为 ______。\n\n8. (2026·烟台模拟) 设 $F_1,F_2$ 为双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的左、右焦点，过 $F_2$ 且倾斜角为 $60^\\circ$ 的直线与 $C$ 在第一象限的部分交于点 $P$，若 $\\triangle PF_1F_2$ 为等腰三角形，则 $C$ 的离心率为 ______。\n\n9. (13分) 已知双曲线 $C$ 的对称轴为坐标轴，且 $C$ 经过点 $A(-2,\\sqrt6),B(\\sqrt2,-\\sqrt2)$.\n(1) 求双曲线 $C$ 的方程；(6分)\n(2) 求双曲线 $C$ 的实轴长、离心率、焦点到渐近线的距离.(7分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/083.webp",
+    "sha256": "b7fa09c4c3a5cf0285f0f2d299540534c4f9b910b1c04727c3eace898ea4c8a5"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 5889,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4717
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 7240
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

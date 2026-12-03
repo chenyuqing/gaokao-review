@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 175,
+  "kind": "transcription",
+  "markdown": "(1)向量 $\\overrightarrow{MN}$ 是否与向量 $\\overrightarrow{AB},\\overrightarrow{AA_1}$ 共面？\n(2)直线 $MN$ 是否与平面 $ABB_1A_1$ 平行？\n\n【感悟进阶】\n\n| 方法 | 内容 | 结论 |\n| --- | --- | --- |\n| 向量共线的判定 | 充分利用条件找到实数$\\lambda$，使$\\boldsymbol{a}=\\lambda\\boldsymbol{b}$（$\\lambda\\in\\mathbf{R},\\boldsymbol{b}\\neq\\boldsymbol{0}$）<br>充分利用空间向量的运算法则，结合具体图形，通过化简，计算得出$\\boldsymbol{a}=\\lambda\\boldsymbol{b}$（$\\lambda\\in\\mathbf{R},\\boldsymbol{b}\\neq\\boldsymbol{0}$） | $\\boldsymbol{a}\\parallel\\boldsymbol{b}$ |\n| 向量法证明四点共面 | 熟练地进行向量表示，恰当运用向量共面的充要条件 |  |\n\n![向量共线判定与四点共面证明方法结构图](figure:fig1)\n\n训练 已知 $\\boldsymbol{a},\\boldsymbol{b},\\boldsymbol{c}$ 是空间中不共面的向量，若\n$\\overrightarrow{AB}=2\\boldsymbol{a}-\\boldsymbol{b}+\\boldsymbol{c}$，$\\overrightarrow{AC}=\\boldsymbol{a}+2\\boldsymbol{b}-\\boldsymbol{c}$，$\\overrightarrow{AD}=-\\boldsymbol{a}+m\\boldsymbol{b}+n\\boldsymbol{c}$。\n(1)若 $B,C,D$ 三点共线，求 $m,n$ 的值；\n(2)若 $A,B,C,D$ 四点共面，求 $mn$ 的最大值。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        75,
+        467,
+        505,
+        568
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/175-fig1.webp",
+      "kind": "source-detail",
+      "width": 757,
+      "height": 258,
+      "sourceDetail": "book/typeset/main/figures/175-fig1.webp",
+      "cropPixels": [
+        125,
+        1142,
+        882,
+        1400
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/175.webp",
+    "sha256": "5f7423d15c12687de153a2220509f873b72b812d2f5a027804218b1df13775e3"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6739,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 8090
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

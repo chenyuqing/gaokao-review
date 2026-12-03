@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 103,
+  "kind": "transcription",
+  "markdown": "4. 用“五点法”作函数 \\(y=\\cos\\left(4x-\\frac{\\pi}{6}\\right)\\) 在一个周期内的图象时，第四个关键点的坐标是______.\n5. 为了得到函数 \\(y=2\\sin\\left(5x-\\frac{\\pi}{3}\\right)\\) 的图象，可以将函数 \\(y=2\\sin 5x\\) 的图象向______平移______个单位长度.\n\n**核心考点·师生共研**\n\n**考点一 五点法作图**\n\n**例1** 用“五点法”画出函数 \\(y=\\sqrt{3}\\sin \\frac{x}{2}+\\cos \\frac{x}{2}\\) 的图象，并指出这个函数的最小正周期与单调区间.\n\n【感悟进阶】 用“五点法”作函数 \\(y=A\\sin(\\omega x+\\varphi)\\) 的简图的关键点\n\n(1)通过变量代换，设 \\(z=\\omega x+\\varphi\\)，由 \\(z\\) 取 \\(0,\\frac{\\pi}{2},\\pi,\\frac{3\\pi}{2},2\\pi\\) 求出相应的 \\(x\\).\n\n(2)通过列表，计算得出五点坐标，描点、连线后得出图象，其中相邻两点的横向距离均为 \\(\\frac{T}{4}\\).\n\n☑ 训练 已知函数 \\(f(x)=\\cos\\left(2x-\\frac{\\pi}{3}\\right)\\)，试作出函数 \\(f(x)\\) 在 \\([0,\\pi]\\) 上的图象.\n\n**考点二 三角函数图象及变换**\n\n**例2** （多选）已知曲线 \\(C_1:y=\\cos x\\)，\\(C_2:y=\\sin\\left(2x+\\frac{2\\pi}{3}\\right)\\)，则下面结论正确的是 （    ）\n\nA. 把曲线 \\(C_1\\) 向左平移 \\(\\frac{\\pi}{6}\\) 个单位长度，再把得到的曲线上各点的横坐标缩短到原来的 \\(\\frac{1}{2}\\)，纵坐标不变，得到曲线 \\(C_2\\)\n\nB. 把曲线 \\(C_1\\) 向左平移 \\(\\frac{\\pi}{12}\\) 个单位长度，再把得到的曲线上各点的横坐标缩短到原来的 \\(\\frac{1}{2}\\)，纵坐标不变，得到曲线 \\(C_2\\)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/103.webp",
+    "sha256": "6aa0509ca02d2246ac19c442e2b760a81a489e13d1b88389229816ee0d0d04b0"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 6380,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 7731
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

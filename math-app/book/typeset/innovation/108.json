@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 108,
+  "kind": "transcription",
+  "markdown": "**题型二 解三角形的实际应用**\n\n**考向1 距离问题**\n\n[例2] 某政府准备在三个村 $A,B,C$ 之间修建一个物流中转站，若把村庄所在地视为点 $A,B,C$，已知 $\\angle BAC=135^\\circ$，$AB=6$，$AC=3\\sqrt{2}$。通过前期的勘测，中转站 $D$ 选在 $B,C$ 两村的连线上，且 $D$ 与 $A,B$ 两村之间的距离相等，则 $B,D$ 之间的距离为______。\n\n**【素养小结】**解决距离问题的两个注意事项\n(1)选定或确定要创建的三角形，首先确定所求量所在的三角形，若其他量已知，则直接求解；若有未知量，则把未知量放在另一个确定的三角形中求解。\n(2)确定用正弦定理还是余弦定理，如果都可以用，就选便于计算的定理。\n\n[对点训练] 已知甲船在岛 $B$ 的正南方向的 $A$ 处，$AB=10\\ \\mathrm{km}$，甲船以每小时 $4\\ \\mathrm{km}$ 的速度向正北航行，同时，乙船自 $B$ 出发以每小时 $6\\ \\mathrm{km}$ 的速度向北偏东 $60^\\circ$ 的方向驶去。当甲、乙两船距离最近时，它们所航行的时间是______$\\mathrm{h}$，最近距离是______$\\mathrm{km}$。\n\n**考向2 高度问题**\n\n[例3] (2026·黄浦模拟)三角高程测量法是珠峰高程的测量方法之一。如图是三角高程测量法的一个示意图，现有 $A,B,C$ 三点，且 $A,B,C$ 在同一水平面上的投影 $A',B',C'$ 满足 $\\angle A'C'B'=45^\\circ$，$\\angle A'B'C'=60^\\circ$。由 $C$ 点测得 $B$ 点的仰角为 $15^\\circ$，$BB'$ 与 $CC'$ 的差为 $100$；由 $B$ 点测得 $A$ 点的仰角为 $45^\\circ$，则 $A,C$ 两点到水平面的高度差约为______。($\\sqrt{3}\\approx1.732$，结果精确到$1$)\n\n![三角高程测量示意图](figure:fig1)\n\n**【素养小结】**解决高度问题的关注点\n(1)在处理有关高度问题时，理解仰角、俯角（在铅垂面上所成的角）、方向（位）角（在水平面上所成的角）是关键。\n(2)注意山或塔垂直于地面或海平面，把空间问题转化为平面问题。\n\n[对点训练] 如图，无人机在离地面高 $100\\ \\mathrm{m}$ 的 $A$ 处，观测到山顶 $M$ 处的仰角为 $15^\\circ$，山脚 $C$ 处的俯角为 $45^\\circ$，已知 $\\angle MCN=60^\\circ$，则山的高度 $MN$ 为______$\\mathrm{m}$。\n\n![无人机观测山高示意图](figure:fig2)\n\n**考向3 角度问题**\n\n[例4] 如图，河流的一侧是以 $O$ 为圆心的扇形区域 $OCD$，河的另一侧有一建筑物 $AB$ 垂直于水平面，假设扇形 $OCD$ 与 $B$ 处于同一水平面上，记 $OB$ 交 $CD$ 于点 $E$。若在 $C,O,E$ 处看 $A$ 的仰角分别为 $45^\\circ,30^\\circ$ 和 $60^\\circ$，则 $\\angle COB$ 的余弦值为______。\n\n![河流扇形与建筑物角度示意图](figure:fig3)\n\n**【素养小结】**解决角度问题的三个注意事项\n(1)测量角度时，首先应明确方位角及方向角的含义。\n(2)求角的大小时，先在三角形中求出角的正弦或余弦值。\n(3)在解应用题时，要根据题意画出正确的示意图，通过这一步可将实际问题转化为可用数学方法解决的问题，解题过程中也要注意体会正弦、余弦定理综合使用的优点。\n\n[对点训练] 如图，点 $A$ 为半径为 $2$ 千米的圆形海岛的最东端，点 $B$ 为最北端，在点 $A$ 的正东 $4$ 千米 $C$ 处停泊着一艘缉私艇，某刻，发现在 $B$ 处有一小船正以 $v$(千米/时)的速度向正北方向行驶，已知缉私艇的速度为 $3v$(千米/时)。为了在最短的时间内拦截小船检查，缉私艇应向西偏北______度方向行驶。($\\tan 37^\\circ\\approx0.75$，$\\tan 53^\\circ\\approx1.33$，结果精确到整数)\n\n![圆形海岛拦截示意图](figure:fig4)\n\n**温馨提示**\n\n巩固提升→ 请做：第四章 第8讲",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        347,
+        559,
+        504,
+        672
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/108-fig1.svg",
+      "kind": "source-trace",
+      "width": 273,
+      "height": 278,
+      "sourceDetail": "book/typeset/innovation/figures/108-fig1.webp",
+      "cropPixels": [
+        603,
+        1372,
+        876,
+        1650
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-2.png",
+      "traceSourceSha256": "a9c304d28ba282dc08633fb76147c48a3cef3970a11b1de798617cabb50905d9",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-2.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        752,
+        58,
+        941,
+        149
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/108-fig2.svg",
+      "kind": "source-trace",
+      "width": 329,
+      "height": 225,
+      "sourceDetail": "book/typeset/innovation/figures/108-fig2.webp",
+      "cropPixels": [
+        1306,
+        142,
+        1635,
+        367
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-edge-fixes.png",
+      "traceSourceSha256": "ad71442a1a7b1517a37ad138fbe5a8f3721e7a5f6d9cbf004b95b350c0820ee8",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-2.png"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        755,
+        224,
+        943,
+        331
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/108-fig3.svg",
+      "kind": "source-trace",
+      "width": 326,
+      "height": 264,
+      "sourceDetail": "book/typeset/innovation/figures/108-fig3.webp",
+      "cropPixels": [
+        1312,
+        550,
+        1638,
+        814
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-edge-fixes.png",
+      "traceSourceSha256": "32a808cd1bc57f7006b58daf9f66075bb5748333ce628cadbd1880995d5378a1",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-2.png"
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        804,
+        713,
+        943,
+        789
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/108-fig4.svg",
+      "kind": "source-trace",
+      "width": 241,
+      "height": 186,
+      "sourceDetail": "book/typeset/innovation/figures/108-fig4.webp",
+      "cropPixels": [
+        1397,
+        1752,
+        1638,
+        1938
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-2.png",
+      "traceSourceSha256": "65f30b713b173db8ef7e2ab4b33ea4d1c4750731d44427ca6887eeb8ea194d15",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-2.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/108.webp",
+    "sha256": "988623f31fdd2699ba39dc814087d9cfcf3cc5c6f93fa0f057be233688fa86b6"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 10638,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 11989
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

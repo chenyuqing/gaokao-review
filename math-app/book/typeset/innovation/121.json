@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 121,
+  "kind": "transcription",
+  "markdown": "# 第4讲 平面向量中的综合问题\n\n## 题型一 平面向量中的最值问题\n\n### 考向1 与系数有关的最值(范围)\n\n[例1] (2026·长沙模拟)如图，在$\\triangle ABC$中，点$O$是$BC$的中点，过点$O$的直线分别交直线$AB$，$AC$于不同的两点$M$，$N$，若$\\overrightarrow{AB}=m\\overrightarrow{AM}$，$\\overrightarrow{AC}=n\\overrightarrow{AN}$，$m>0,n>0$，则$\\frac{2}{m}+\\frac{8}{n}$的最小值为（ ）\n\n![例1三角形示意图](figure:fig1)\n\nA.2　　B.9\n\nC.10　　D.18\n\n【素养小结】 与系数有关的最值(范围)的求解步骤\n(1)利用向量的运算将问题转化为相应的等式关系；\n(2)运用基本不等式或函数的性质求其最值。\n\n[对点训练] 如图，扇形的半径为1，圆心角$\\angle BAC=\\frac{5\\pi}{6}$，点$P$在$\\overset{\\frown}{BC}$上运动，$\\overrightarrow{AP}=\\lambda\\overrightarrow{AB}+\\mu\\overrightarrow{AC}$，则$\\sqrt{3}\\lambda-\\mu$的最小值是（ ）\n\n![扇形示意图](figure:fig2)\n\nA.2　　B.$\\sqrt{3}$\n\nC.$-\\sqrt{3}$　　D.$-1$\n\n### 考向2 与数量积有关的最值(范围)\n\n[例2] 在直角梯形$ABCD$中，已知$AB\\parallel CD$，$\\angle DAB=90^\\circ$，$AB=2AD=2CD=4$，点$F$是$BC$边的中点，点$E$是$CD$边上一个动点，则$\\overrightarrow{EA}\\cdot\\overrightarrow{EF}$的取值范围是（ ）\n\n![直角梯形示意图](figure:fig3)\n\nA.$\\left[-\\frac{1}{2},0\\right]$　　B.$[0,1]$\n\nC.$\\left[-\\frac{1}{4},0\\right]$　　D.$\\left[-\\frac{1}{4},2\\right]$\n\n【素养小结】 与数量积有关的最值(范围)的求解方法\n(1)坐标法：通过建立直角坐标系，运用向量的坐标运算转化为代数问题处理；\n(2)向量法：运用向量数量积的定义、不等式等有关向量知识解决。\n\n[对点训练] 在等腰直角三角形$ABC$中，$\\angle ABC=90^\\circ$，$AB=BC=2$，$M,N$为$AC$边上的两个动点($M,N$不与$A,C$重合)，且满足$\\lvert MN\\rvert=\\sqrt{2}$，则$\\overrightarrow{BM}\\cdot\\overrightarrow{BN}$的取值范围为______。\n\n### 考向3 与模有关的最值(范围)\n\n[例3] (1)已知平面向量$x,y,z$满足$x=(2,0)$，$z=(0,1)$，$x\\cdot y=2$，则$\\lvert x+y-z\\rvert$的最小值为（ ）\n\nA.$\\frac{1}{2}$　　B.1\n\nC.2　　D.3\n\n(2)在$\\triangle ABC$中，若$AB=6$，$\\angle BAC=\\frac{\\pi}{3}$，则对$\\forall \\lambda\\in\\mathbf{R}$，$\\lvert\\overrightarrow{AB}-\\lambda\\overrightarrow{AC}\\rvert$的最小值为______。\n\n【素养小结】 与模有关的最值(范围)的求解方法\n(1)代数法：把所求的模表示成某个变量的函数，或通过建立平面直角坐标系，借助向量的坐标表示；需要构造不等式，利用基本不等式、三角函数的性质求解；\n(2)几何法(数形结合法)：弄清所求的模表示的几何意义，注意题目中所给的垂直、平行以及其他数量关系，进行合理的转化，使得计算过程更加简单；结合动点表示的图形求解。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        367,
+        207,
+        481,
+        303
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/121-fig1.svg",
+      "kind": "source-trace",
+      "width": 198,
+      "height": 235,
+      "sourceDetail": "book/typeset/innovation/figures/121-fig1.webp",
+      "cropPixels": [
+        638,
+        509,
+        836,
+        744
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-4.png",
+      "traceSourceSha256": "3f782728d70df688664c6051f92ce132b30a833d651473f98af062e769942ca8",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-4.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        341,
+        564,
+        488,
+        625
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/121-fig2.svg",
+      "kind": "source-trace",
+      "width": 256,
+      "height": 149,
+      "sourceDetail": "book/typeset/innovation/figures/121-fig2.webp",
+      "cropPixels": [
+        592,
+        1386,
+        848,
+        1535
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-edge-fixes.png",
+      "traceSourceSha256": "585a25e86b58d2d763a407c496231f40b56ba97ceb5f8d1fb3a97303c84ee2e5",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-5.png"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        345,
+        754,
+        486,
+        820
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/121-fig3.svg",
+      "kind": "source-trace",
+      "width": 246,
+      "height": 164,
+      "sourceDetail": "book/typeset/innovation/figures/121-fig3.webp",
+      "cropPixels": [
+        599,
+        1851,
+        845,
+        2015
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-edge-fixes.png",
+      "traceSourceSha256": "bc4db9f5404ae30b0c79392102ee8248e509ab5101cb4133788afe25f65263bc",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-5.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/121.webp",
+    "sha256": "783770389b8bf7e6aaff5f0e628e0b142ce73b4e153ffcf55b94de0a725e86df"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 14484,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 15835
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

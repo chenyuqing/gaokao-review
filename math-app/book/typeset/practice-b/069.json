@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 69,
+  "kind": "transcription",
+  "markdown": "# 第 6 讲 几何法求空间角与距离\n\n## A 基础达标\n\n1. 已知过平面 $\\alpha$ 外一动点 $A$ 的斜线 $l$ 与平面 $\\alpha$ 所成角为 $\\frac{\\pi}{6}$，并且斜线 $l$ 交平面 $\\alpha$ 于定点 $B$，若动点 $A$ 与平面 $\\alpha$ 的距离为 $1$，则斜线段 $AB$ 在平面 $\\alpha$ 上的射影所形成的图形的面积为（ ）\n\nA. $3\\pi$ \\quad B. $2\\pi$ \\quad C. $\\pi$ \\quad D. $\\frac{\\pi}{2}$\n\n2. 在长方体 $ABCD-A_1B_1C_1D_1$ 中，$AB=1$，$BC=2$，$AA_1=3$，则点 $B$ 到直线 $A_1C$ 的距离为（ ）\n\nA. $\\frac{2}{7}$ \\quad B. $\\frac{2\\sqrt{35}}{7}$ \\quad C. $\\frac{\\sqrt{35}}{7}$ \\quad D. $1$\n\n3. (2026·惠州调研) 在正方体 $ABCD-A_1B_1C_1D_1$ 中，棱 $BC,A_1B_1$ 的中点分别为 $E,F$，则直线 $EF$ 与平面 $ABB_1A_1$ 所成角的正弦值为（ ）\n\nA. $\\frac{\\sqrt{5}}{5}$ \\quad B. $\\frac{\\sqrt{6}}{6}$ \\quad C. $\\frac{2\\sqrt{5}}{5}$ \\quad D. $\\frac{\\sqrt{30}}{6}$\n\n4. 已知在三棱锥 $S-ABC$ 中，$SA\\perp SB$，$SB\\perp SC$，$SA\\perp SC$，且 $\\triangle ABC$ 为等边三角形，则二面角 $S-AB-C$ 的正切值为（ ）\n\nA. $\\frac{\\sqrt{3}}{2}$ \\quad B. $\\sqrt{2}$ \\quad C. $\\sqrt{3}$ \\quad D. $2$\n\n5. (2026·浙江联考) 在三棱锥 $A-BCD$ 中，$AB=BC=CD=DA=AC=2$，则三棱锥 $A-BCD$ 的体积的最大值为（ ）\n\nA. $2$ \\quad B. $2\\sqrt{3}$ \\quad C. $1$ \\quad D. $\\sqrt{3}$\n\n6. (多选) 如图，在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 为平行四边形，$\\angle DAB=\\frac{\\pi}{3}$，$AB=2AD=2PD$，$PD\\perp$ 底面 $ABCD$，则（ ）\n\n![四棱锥P-ABCD示意图](figure:fig1)\n\nA. $PA\\perp BD$\n\nB. $BC\\perp$ 平面 $PBD$\n\nC. 异面直线 $AB$ 与 $PC$ 所成角的余弦值为 $\\frac{\\sqrt{5}}{5}$\n\nD. $PB$ 与平面 $ABCD$ 所成的角为 $\\frac{\\pi}{3}$\n\n7. 在矩形 $ABCD$ 中，$AD=1$，$AB=\\sqrt{3}$，沿 $AC$ 将此矩形折成一个二面角，折后 $AD$ 与平面 $ABC$ 所成的角为 $60^\\circ$，则折得的二面角 $D-AC-B$ 的大小为 ______.\n\n8. 如图，已知 $\\mathrm{Rt}\\triangle ABC$ 的斜边 $BC\\parallel$ 平面 $\\alpha$，$A$ 在平面 $\\alpha$ 上，$AB,AC$ 与平面 $\\alpha$ 所成的角分别为 $30^\\circ,45^\\circ$，$BC=6$，则 $BC$ 到平面 $\\alpha$ 的距离为 ______.\n\n![直角三角形与平面α的位置示意图](figure:fig2)\n\n9. (13分)(2025·上海卷)如图，$P$ 是圆锥的顶点，$O$ 是底面圆心，$AB$ 是底面直径，且 $AB=2$.\n\n![圆锥示意图](figure:fig3)\n\n(1) 若直线 $PA$ 与圆锥底面所成的角为 $\\frac{\\pi}{3}$，求圆锥的侧面积；(5分)\n\n(2) 已知 $Q$ 是母线 $AP$ 的中点，点 $C,D$ 在底面圆周上，且弧 $AC$ 的长为 $\\frac{\\pi}{3}$，$CD\\parallel AB$，设点 $M$ 在线段 $OC$ 上，证明：直线 $QM\\parallel$ 平面 $PBD$。(8分)\n\n## B 综合运用\n\n10. 在正三棱柱 $ABC-A_1B_1C_1$ 中，$AB=CE=2BD$，点 $D,E$ 分别是侧棱 $BB_1,CC_1$ 上的点，则平面 $ADE$ 与平面 $ABC$ 的夹角为（ ）\n\nA. $\\frac{\\pi}{4}$ \\quad B. $\\frac{\\pi}{3}$ \\quad C. $\\frac{\\pi}{6}$ \\quad D. $\\frac{3\\pi}{4}$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        330,
+        620,
+        490,
+        700
+      ],
+      "caption": "四棱锥P-ABCD示意图",
+      "src": "book/typeset/practice-b/figures/069-fig1.webp",
+      "kind": "source-detail",
+      "width": 278,
+      "height": 196
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        740,
+        140,
+        940,
+        205
+      ],
+      "caption": "直角三角形与平面α的位置示意图",
+      "src": "book/typeset/practice-b/figures/069-fig2.webp",
+      "kind": "source-detail",
+      "width": 348,
+      "height": 159
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        745,
+        225,
+        945,
+        340
+      ],
+      "caption": "圆锥示意图",
+      "src": "book/typeset/practice-b/figures/069-fig3.webp",
+      "kind": "source-detail",
+      "width": 347,
+      "height": 282
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/069.webp",
+    "sha256": "22372ec9badcce67758050d769359e1667d2b9e8353f1229aef89a41f9bc5b74"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 12889,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 14240
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

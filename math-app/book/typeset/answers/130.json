@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 130,
+  "kind": "transcription",
+  "markdown": "因为 $B\\in(0,\\pi)$，所以 $\\sin B\\ne0$，所以 $\\cos A=\\frac12$，又 $A\\in(0,\\pi)$，所以 $A=\\frac\\pi3$。\n\n(2)如图，因为 $AM$ 是边 $BC$ 的中线，\n\n![图形说明](figure:fig1)\n\n所以 $\\overrightarrow{AM}=\\frac12(\\overrightarrow{AB}+\\overrightarrow{AC})$，\n\n则 $\\overrightarrow{AM}^2=\\frac14(\\overrightarrow{AB}^2+\\overrightarrow{AC}^2+2\\lvert\\overrightarrow{AB}\\rvert\\lvert\\overrightarrow{AC}\\rvert\\cos\\frac\\pi3)$。\n\n不妨设 $c=1$，则 $AM=\\frac{\\sqrt{21}}2$。\n\n所以 $\\left(\\frac{\\sqrt{21}}2\\right)^2=\\frac14\\times(1^2+b^2+b)$，即 $b^2+b-20=0$，解得 $b=4$ 或 $b=-5$（舍去），所以 $AN=\\frac b2=2$。\n\n在 $\\triangle ABN$ 中，$\\frac{AN}{\\sin\\angle ABN}=\\frac{AB}{\\sin\\angle ANB}$，\n\n即 $\\frac2{\\sin\\angle ABN}=\\frac1{\\sin\\left(\\frac\\pi3+\\angle ABN\\right)}$，\n\n解得 $\\cos\\angle ABN=0$，又 $\\angle ABN\\in\\left(0,\\frac{2\\pi}3\\right)$，所以 $\\angle ABN=\\frac\\pi2$，所以在 $\\mathrm{Rt}\\triangle ABN$ 中，$BN=\\sqrt{AN^2-c^2}=\\sqrt{4-1}=\\sqrt3$。\n\n易知 $P$ 是 $\\triangle ABC$ 的重心，所以 $BP=\\frac23BN=\\frac{2\\sqrt3}3$，所以 $\\tan\\angle MPN=\\tan\\angle APB=\\frac{AB}{BP}=\\frac1{\\frac{2\\sqrt3}3}=\\frac{\\sqrt3}2$。\n\n4. 解：(1)证明：设 $BO=x,CO=y$，则 $DO=2\\sqrt2-x$，$AO=2-y$。在 $\\triangle BOC$ 和 $\\triangle AOD$ 中，$BC=AD$，由余弦定理得，\n\n$$x^2+y^2-2xy\\cos\\frac\\pi4=(2\\sqrt2-x)^2+(2-y)^2-2(2\\sqrt2-x)(2-y)\\cos\\frac\\pi4.$$\n\n整理得 $x=\\sqrt2$。\n\n所以 $BO=\\frac12BD$，即 $O$ 为 $BD$ 的中点。\n\n(2)由正弦定理得，$\\frac{BO}{\\sin C}=\\frac{BC}{\\sin\\frac\\pi4}=\\frac{AD}{\\sin\\frac\\pi4}=\\frac{DO}{\\sin A}$，由 $BO=DO$，得 $\\sin C=\\sin A$。\n\n若 $C=A$，则 $\\triangle BOC$ 和 $\\triangle DOA$ 为全等的等腰直角三角形，$A=\\frac\\pi2$，$B=\\frac\\pi4$，不符合条件。\n\n所以 $C+A=\\pi$。\n\n此时 $A=\\pi-C=\\pi-\\left(\\frac{3\\pi}4-B\\right)=B+\\frac\\pi4$，\n\n$$\\sqrt5\\sin2A+\\cos B=\\sqrt5\\sin\\left(2B+\\frac\\pi2\\right)+\\cos B=\\sqrt5\\cos2B+\\cos B=\\sqrt5(2\\cos^2B-1)+\\cos B=\\sqrt5.$$\n\n由 $0<B<\\pi$，解得 $\\cos B=\\frac{2\\sqrt5}5$ 或 $\\cos B=-\\frac{\\sqrt5}2$（舍去），\n\n此时 $\\sin B=\\frac{\\sqrt5}5$，$\\sin C=\\sin\\left(\\frac{3\\pi}4-B\\right)=\\frac{\\sqrt2}2(\\sin B+\\cos B)=\\frac{3\\sqrt{10}}{10}$。\n\n在 $\\triangle BOC$ 中，由正弦定理 $\\frac{OC}{\\sin B}=\\frac{OB}{\\sin C}$，\n\n得 $OC=\\frac23$。\n\n第10讲 培优课——三角函数与\n解三角形中的最值问题\n\n1. 解析：选 $B$。因为 $l,l+1,l+2$ 是钝角三角形的三边长，所以 $l>0$，且 $l+2<l+(l+1)$，所以 $l>1$。设最长边所对的角为 $C$，由题意知，$\\cos C<0$，即\n\n$$\\cos C=\\frac{l^2+(l+1)^2-(l+2)^2}{2l(l+1)}<0,$$\n\n所以 $l^2-2l-3<0$，解得 $-1<l<3$，所以 $1<l<3$。\n\n2. 解析：选 $D$。$f(x)=\\cos x+(x+1)\\sin x+1$，$x\\in[0,2\\pi]$，则 $f'(x)=-\\sin x+\\sin x+(x+1)\\cos x=(x+1)\\cos x$。令 $f'(x)=0$，解得 $x=-1$（舍去），$x=\\frac\\pi2$ 或 $x=\\frac{3\\pi}2$。因为\n\n$$f\\left(\\frac\\pi2\\right)=\\cos\\frac\\pi2+\\left(\\frac\\pi2+1\\right)\\sin\\frac\\pi2+1=\\frac\\pi2+2,$$\n\n$$f\\left(\\frac{3\\pi}2\\right)=\\cos\\frac{3\\pi}2+\\left(\\frac{3\\pi}2+1\\right)\\sin\\frac{3\\pi}2+1=-\\frac{3\\pi}2,$$\n\n又 $f(0)=\\cos0+(0+1)\\sin0+1=2$，$f(2\\pi)=\\cos2\\pi+(2\\pi+1)\\sin2\\pi+1=2$，\n\n所以 $f(x)_{\\max}=f\\left(\\frac\\pi2\\right)=\\frac\\pi2+2$，$f(x)_{\\min}=f\\left(\\frac{3\\pi}2\\right)=-\\frac{3\\pi}2$。\n\n3. 解析：选 $A$。由正弦定理可得，$(a-b)(a+b)=(c-b)c$，即 $b^2+c^2-a^2=bc$，\n\n所以 $\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac12$，则 $A=\\frac\\pi3$，\n\n又 $\\frac b{\\sin B}=\\frac c{\\sin C}=\\frac a{\\sin\\frac\\pi3}=2$，\n\n所以 $b=2\\sin B,c=2\\sin C$，\n\n所以 $b^2+c^2=4(\\sin^2B+\\sin^2C)$\n\n$=4\\sin^2B+4\\sin^2(A+B)$\n\n$=4\\times\\frac{1-\\cos2B}{2}+4\\times\\frac{1-\\cos[2(A+B)]}{2}$\n\n$=\\sqrt3\\sin2B-\\cos2B+4$\n\n$=2\\sin\\left(2B-\\frac\\pi6\\right)+4$。\n\n又 $\\triangle ABC$ 是锐角三角形，所以 $B\\in\\left(\\frac\\pi6,\\frac\\pi2\\right)$，\n\n则 $2B-\\frac\\pi6\\in\\left(\\frac\\pi6,\\frac{5\\pi}6\\right)$，\n\n所以 $\\sin\\left(2B-\\frac\\pi6\\right)\\in\\left(\\frac12,1\\right]$，\n\n所以 $b^2+c^2$ 的取值范围是 $(5,6]$。\n\n4. 解析：选 $BCD$。在 $\\triangle ABC$ 中，由 $A,\\angle ABC,C$ 成等差数列，可得 $2\\angle ABC=A+C$，因为 $A+\\angle ABC+C=\\pi$，所以 $\\angle ABC=\\frac\\pi3$，又由余弦定理得 $b^2=a^2+c^2-2ac\\cos\\angle ABC$，可得 $a^2+c^2-ac=3$。\n\n对于 $A$，因为 $a^2+c^2-ac\\ge2ac-ac=ac$（当且仅当 $a=c$ 时，等号成立），所以 $ac\\le3$，所以 $\\triangle ABC$ 的面积 $S=\\frac12ac\\sin\\angle ABC\\le\\frac12\\times3\\times\\frac{\\sqrt3}2=\\frac{3\\sqrt3}4$，所以 $\\triangle ABC$ 面积的最大值为 $\\frac{3\\sqrt3}4$，故 $A$ 错误；\n\n对于 $B$，由 $a^2+c^2-ac=(a+c)^2-3ac\\ge(a+c)^2-3\\times\\left(\\frac{a+c}2\\right)^2=\\frac14(a+c)^2$（当且仅当 $a=c$ 时，等号成立），可得 $\\frac14(a+c)^2\\le3$，\n\n所以 $a+c\\le2\\sqrt3$，所以 $\\triangle ABC$ 周长的最大值为 $2\\sqrt3+\\sqrt3=3\\sqrt3$，故 $B$ 正确；\n\n对于 $C$，由 $a^2+c^2-ac=3$，可得 $a^2+c^2=3+ac$，因为 $D$ 是 $AC$ 边的中点，所以 $\\overrightarrow{BD}=\\frac12(\\overrightarrow{BA}+\\overrightarrow{BC})$，则\n\n$$\\overrightarrow{BD}^2=\\frac14\\left(\\overrightarrow{BA}^2+\\overrightarrow{BC}^2+2\\overrightarrow{BA}\\cdot\\overrightarrow{BC}\\right)=\\frac14(c^2+a^2+ac)=\\frac14(3+2ac)\\le\\frac14(3+2\\times3)=\\frac94,$$\n\n所以 $\\lvert\\overrightarrow{BD}\\rvert\\le\\frac32$，即中线 $BD$ 长度的最大值为 $\\frac32$，故 $C$ 正确；\n\n对于 $D$，由正弦定理可得 $\\frac b{\\sin\\angle ABC}=\\frac c{\\sin C}=2$，\n\n则 $c=2\\sin C=2\\sin[\\pi-(A+\\angle ABC)]=2\\sin\\left(\\frac{2\\pi}3-A\\right)$，因为 $A\\in\\left(0,\\frac\\pi2\\right)$，所以 $\\frac{2\\pi}3-A\\in\\left(\\frac\\pi6,\\frac{2\\pi}3\\right)$，则 $c=2\\sin\\left(\\frac{2\\pi}3-A\\right)\\in(1,2]$，\n\n所以当 $A$ 为锐角时，可得 $c\\in(1,2)$，故 $D$ 正确。\n\n5. 解：(1)因为 $\\frac{b+c}{a-b}=\\frac{\\sin A+\\sin B}{\\sin C}$，\n\n所以 $\\frac{b+c}{a-b}=\\frac{a+b}c$，即 $b^2+c^2-a^2=-bc$，\n\n可得 $\\cos A=\\frac{b^2+c^2-a^2}{2bc}=-\\frac12$，\n\n因为 $0<A<\\pi$，所以 $A=\\frac{2\\pi}3$。\n\n(2)由 $S_{\\triangle ABC}=S_{\\triangle ABM}+S_{\\triangle ACM}$，可得\n\n$$\\frac12bc\\cdot\\frac{\\sqrt3}{2}=\\frac12c\\cdot\\sqrt3+\\frac12b\\cdot\\sqrt3\\cdot\\frac12,$$\n\n即 $bc=2c+b$，\n\n可得 $\\frac2b+\\frac1c=1$，所以 $2b+c=(2b+c)\\cdot\\left(\\frac2b+\\frac1c\\right)=4+\\frac{2c}b+\\frac{2b}c+1\\ge9$，\n\n当且仅当 $b=c=3$ 时等号成立，所以 $2b+c$ 的最小值为 $9$。\n\n6. 解：(1)由题知 $f(A)=\\boldsymbol m\\cdot\\boldsymbol n$\n\n$$=(2\\sin A,\\sqrt3\\sin A+\\sqrt3\\cos A)\\cdot(\\cos A,\\cos A-\\sin A)=2\\sin A\\cos A+\\sqrt3\\cos^2A-\\sqrt3\\sin^2A$$\n\n$$=\\sin2A+\\sqrt3\\cos2A=2\\sin\\left(2A+\\frac\\pi3\\right).$$\n\n因为 $\\frac\\pi6\\le A\\le\\frac{2\\pi}3$，所以 $\\frac{2\\pi}3\\le2A+\\frac\\pi3\\le\\frac{5\\pi}3$，\n\n所以 $-1\\le\\sin\\left(2A+\\frac\\pi3\\right)\\le\\frac{\\sqrt3}2$，\n\n所以 $f(A)\\in[-2,\\sqrt3]$，\n\n所以函数 $f(A)$ 的最大值为 $\\sqrt3$。\n\n(2)因为 $f(A)=2\\sin\\left(2A+\\frac\\pi3\\right)=0$，\n\n所以 $2A+\\frac\\pi3=k\\pi,k\\in\\mathbb Z$，\n\n所以 $A=\\frac{k\\pi}2-\\frac\\pi6,k\\in\\mathbb Z$。\n\n因为 $A\\in\\left[\\frac\\pi6,\\frac{2\\pi}3\\right]$，所以 $A=\\frac\\pi3$。\n\n在 $\\triangle ABC$ 中，由正弦定理得，\n\n$$\\frac a{\\sin A}=\\frac b{\\sin B}=\\frac c{\\sin C}=\\frac{\\sqrt3}{\\sin\\frac\\pi3}=2.$$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        257,
+        70,
+        352,
+        230
+      ],
+      "caption": "三角形ABC及点M、N、P的几何示意图",
+      "src": "book/typeset/answers/figures/130-fig1.webp",
+      "kind": "source-detail",
+      "width": 165,
+      "height": 393
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/130.webp",
+    "sha256": "6581ff5c5976b8b77ff06b6532fe6b09f698efe28cd0c35b04bcda67a9820238"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 17849,
+      "completion_tokens_details": {
+        "reasoning_tokens": 14869
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4352
+      },
+      "total_tokens": 22317
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

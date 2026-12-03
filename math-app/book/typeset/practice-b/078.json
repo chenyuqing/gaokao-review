@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 78,
+  "kind": "transcription",
+  "markdown": "11. (多选) 已知圆 $C:x^2-4x+y^2=0$，直线 $l:(m+1)x+2y-3-m=0(m\\in\\mathbf{R})$，则下列说法正确的是（　　）\nA. 直线 $l$ 恒过定点 $(-1,1)$\nB. 直线 $l$ 与圆 $C$ 一定有公共点\nC. 当 $m=-3$ 时，圆 $C$ 上恰有两个点到直线 $l$ 的距离等于 $1$\nD. 圆 $C$ 与圆 $x^2-y^2-2x+8y+1=0$ 只有一条公切线\n\n12. 在平面直角坐标系 $Oxy$ 中，圆 $C$ 的方程为 $x^2+y^2-8x+15=0$。若直线 $y=kx-2$ 上至少存在一点，使得以该点为圆心，$1$ 为半径的圆与圆 $C$ 有公共点，则 $k$ 的最大值是 ______.\n\n13. (15分) 已知圆 $C_1:x^2+y^2-2mx+4y+m^2-5=0$ 和圆 $C_2:x^2+y^2+2x=0$.\n(1) 当 $m=1$ 时，判断圆 $C_1$ 和圆 $C_2$ 的位置关系；(6分)\n(2) 是否存在实数 $m$，使得圆 $C_1$ 和圆 $C_2$ 内含？若存在，求出 $m$ 的值；若不存在，请说明理由。(9分)\n\n**素养提升**\n\n14. (15分) 已知圆 $C_1:x^2+y^2+2x-4y+1=0$，圆 $C_2:x^2+y^2-4x-5=0$.\n(1) 试判断圆 $C_1$ 与圆 $C_2$ 是否相交. 若相交，求两圆公共弦所在直线的方程；若不相交，请说明理由.(7分)\n(2) 若直线 $y=kx+1$ 与圆 $C_1$ 交于 $A,B$ 两点，且以线段 $AB$ 为直径的圆经过坐标原点 $O$，求实数 $k$ 的值.(8分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/078.webp",
+    "sha256": "340eda638c2834861b36308e16e9d06efcfc9777d7164129279a5044cfa96230"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 3866,
+      "completion_tokens_details": {
+        "reasoning_tokens": 3294
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 5217
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

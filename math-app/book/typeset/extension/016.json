@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 16,
+  "kind": "transcription",
+  "markdown": "**方法归纳**\n(1)可补成长方体的四面体大致可分为两种形式：\n①一个面在长方体的底面上(不一定有三条共点棱两两垂直)，以长方体的一条棱作为高。\n②以长方体的面对角线作为棱。\n(2)长方体的体对角线等于其外接球直径。\n\n### 尝试 练习\n1. 已知四面体 $PABC$ 中，$\\angle ABC=\\frac{\\pi}{3}, PA=BC=2AB=2$，则当四面体 $PABC$ 的体积最大时，其外接球的表面积为（    ）\nA. $6\\pi$    B. $7\\pi$    C. $8\\pi$    D. $9\\pi$\n\n2. 在空间四面体 $ABCD$ 中，$\\overrightarrow{AM}=\\overrightarrow{MC}, \\overrightarrow{BN}=2\\overrightarrow{ND}$，且 $AB=AD=BC=CD=\\sqrt{10}, AC=BD=3\\sqrt{2}$，则直线 $MN$ 与直线 $BC$ 所成角的余弦值为 ______。\n\n## 拓展 14 祖暅原理及其应用\n\n人教 A 版必修第二册 $P_{121}$ 探究与发现：\n祖暅是南北朝时期伟大的科学家，在数学领域做出了突出的贡献。他提出了体积计算原理：“幂势既同，则积不容异”。“势”即高，“幂”即面积，后人称为“祖暅原理”。用现代语言描述为：夹在两个平行平面之间的两个几何体，被平行于这两个平面的任意平面所截，如果截得的两个截面的面积总相等，那么这两个几何体的体积相等。\n\n![祖暅原理示意图](figure:fig1)\n\n代数语言为：如图，平面 $\\alpha\\parallel$ 平面 $\\beta$，两个几何体 $T_1,T_2$ 夹在 $\\alpha$ 与 $\\beta$ 之间，任意平面 $\\gamma\\parallel\\alpha$（或 $\\gamma\\parallel\\beta$，$\\gamma$ 可以与 $\\alpha$ 或 $\\beta$ 重合）。\n平面 $\\gamma$ 截 $T_1,T_2$ 的截面面积分别为 $S_1$ 与 $S_2$，若 $S_1=S_2$，则 $V_{T_1}=V_{T_2}$。\n简记为等高(势)等面(幂)等体积(容)。\n\n### 典例 剖析\n\n【典例】某同学在暑期社会实践中，了解到火电厂的冷却塔常用的外形可以看作是双曲线的一部分绕其虚轴旋转所形成的曲面(如图). 现有某火电厂的冷却塔设计图纸，其外形的双曲线方程为 $\\frac{x^2}{2}-\\frac{y^2}{4}=1(-2\\le y\\le 1)$，内部虚线为该双曲线的渐近线，则该同学利用“祖暅原理”算得此冷却塔的体积为 ______。\n\n![原页冷却塔照片](figure:fig3)\n\n![双曲线示意图](figure:fig2)\n\n**方法总结**\n\n**利用祖暅原理求体积注意事项**\n(1)明确原理条件：祖暅原理要求两个几何体夹在两个平行平面之间，否则无法直接应用该原理。\n(2)构造辅助几何体：需构造与目标几何体满足祖暅原理条件的辅助几何体(如圆柱、圆锥、棱柱等)，并通过已知体积公式计算辅助几何体体积，进而得出目标几何体体积。构造时要确保两者在等高处截面面积相等。\n(3)确定截面面积表达式：准确计算目标几何体和辅助几何体在任意高度的截面面积是关键。需根据几何体形状，通过几何关系(如相似三角形、圆的面积公式等)推导截面面积与高度的关系式，并验证两者截面面积相等。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        189,
+        594,
+        391,
+        674
+      ],
+      "caption": "祖暅原理示意图",
+      "src": "book/typeset/extension/figures/016-fig1.svg",
+      "kind": "source-trace",
+      "width": 351,
+      "height": 197,
+      "sourceDetail": "book/typeset/extension/figures/016-fig1.webp",
+      "cropPixels": [
+        329,
+        1458,
+        680,
+        1655
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-2.jpg",
+      "traceSourceSha256": "f2f3f89922b0aa36a37307e3e3d59bc61d1a31beb28b0f46b2df838f43b2d53f",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-2.png"
+    },
+    {
+      "id": "fig3",
+      "caption": "原页冷却塔照片",
+      "src": "book/typeset/extension/figures/016-fig3.webp",
+      "sourceDetail": "book/typeset/extension/figures/016-fig3.webp",
+      "cropPixels": [
+        1021,
+        1180,
+        1200,
+        1390
+      ],
+      "bbox": [
+        588,
+        480,
+        691,
+        566
+      ],
+      "width": 179,
+      "height": 210,
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-2.jpg",
+      "kind": "source-photo"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        748,
+        474,
+        872,
+        571
+      ],
+      "caption": "双曲线示意图",
+      "src": "book/typeset/extension/figures/016-fig2.svg",
+      "kind": "source-trace",
+      "width": 215,
+      "height": 237,
+      "sourceDetail": "book/typeset/extension/figures/016-fig2.webp",
+      "cropPixels": [
+        1300,
+        1165,
+        1515,
+        1402
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-2.jpg",
+      "traceSourceSha256": "10310412cf1b020b78b44c5fe6c58e19505c4c4bec23e619f8fb4418b5d01535",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-2.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/016.webp",
+    "sha256": "fd65029e5d43261dcbff0dc122137f4abd87d3950158d1ee228b2659c2482f84"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 16353,
+      "completion_tokens_details": {
+        "reasoning_tokens": 15419
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 17704
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "逐幅按源页重新定位配图，核对标签、完整边界、连线和实虚线；裁剪证据在各图sourceReviewEvidence。照片保留源图，线稿按源笔画矢量化，输出另行核对。"
+      }
+    ]
+  }
+}

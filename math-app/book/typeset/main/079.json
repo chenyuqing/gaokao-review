@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 79,
+  "kind": "transcription",
+  "markdown": "# 第 8 讲 培优课——利用导数证明不等式\n\n### 技法一 作差构造法\n\n**例 1** (2026·长沙模拟)已知函数 $f(x)=x^2\\ln x$.\n\n(1)求函数 $f(x)$ 的极值;\n\n(2)证明:对任意的 $x\\in(0,+\\infty)$, 有 $f(x)\\geqslant x-1$.\n\n【感悟进阶】 作差构造函数证明不等式的基本步骤\n\n(1)作差或变形:将不等式 $f(x)>g(x)$(或 $f(x)<g(x)$)变形为 $f(x)-g(x)>0$(或 $f(x)-g(x)<0$);\n\n(2)构造新的函数:$h(x)=f(x)-g(x)$;\n\n(3)利用导数研究函数 $h(x)$ 的性质,得到所证不等式.\n\n**训练** 已知函数 $f(x)=x+\\frac{a}{\\mathrm{e}^x}$. 若 $a>0$, 则当 $x>0$ 时, 求证: $f(\\ln a-x)>f(\\ln a+x)$.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/079.webp",
+    "sha256": "0fd95ccb3902b7ff9b7a10293fbd198fb17ed2b2831b65bb2e4fa774723cce0b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 1116,
+      "total_tokens": 2547,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 806
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

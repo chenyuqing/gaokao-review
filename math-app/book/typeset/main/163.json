@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 163,
+  "kind": "transcription",
+  "markdown": "训练. 如图，在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是菱形，$AC$ 与 $BD$ 交于点 $O$，$E,F$ 分别是棱 $PA,PB$ 的中点，连接 $OE,OF,EF$.\n(1)求证：平面 $OEF\\parallel$ 平面 $PCD$.\n(2)若平面 $ABCD\\cap$ 平面 $OEF=l$，求证：$AB\\parallel l$.\n\n![四棱锥与截面线段的几何示意图](figure:fig1)\n\n考点三  平行关系的综合应用\n\n例4 如图，在正方体 $ABCD-A_1B_1C_1D_1$ 中，$P,Q$ 分别为对角线 $BD,CD_1$ 上的点，且 $\\frac{CQ}{QD_1}=\\frac{BP}{PD}=\\frac{2}{3}$.\n\n![正方体中点线位置的几何示意图](figure:fig2)\n\n(1)求证：$PQ\\parallel$ 平面 $A_1D_1DA$；\n(2)若 $R$ 是 $AB$ 上的点，$\\frac{AR}{AB}$ 的值为多少时，能使平面 $PQR\\parallel$ 平面 $A_1D_1DA$？请给出证明.\n\n【感悟进阶】利用线面平行的判定和性质定理，可以实现与线线、面面平行的转化，尤其在截面图的画法中，常用来确定交线的位置. 对于最值问题，常用观察特殊位置或函数思想来解决.\n\n训练. 如图所示，四边形 $EFGH$ 为空间四边形 $ABCD$ 的一个截面，若该截面为平行四边形.\n\n![空间四边形的平行四边形截面示意图](figure:fig3)\n\n(1)求证：$AB\\parallel$ 平面 $EFGH$，$CD\\parallel$ 平面 $EFGH$；\n(2)若 $AB=4,CD=6$，求四边形 $EFGH$ 周长的取值范围.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        333,
+        55,
+        491,
+        158
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/163-fig1.webp",
+      "kind": "source-detail",
+      "width": 297,
+      "height": 303,
+      "sourceDetail": "book/typeset/main/figures/163-fig1.webp",
+      "cropPixels": [
+        561,
+        130,
+        858,
+        433
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        337,
+        499,
+        490,
+        586
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/163-fig2.webp",
+      "kind": "source-detail",
+      "width": 276,
+      "height": 223,
+      "sourceDetail": "book/typeset/main/figures/163-fig2.webp",
+      "cropPixels": [
+        580,
+        1221,
+        856,
+        1444
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        752,
+        305,
+        932,
+        378
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/163-fig3.webp",
+      "kind": "source-detail",
+      "width": 331,
+      "height": 190,
+      "sourceDetail": "book/typeset/main/figures/163-fig3.webp",
+      "cropPixels": [
+        1293,
+        744,
+        1624,
+        934
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/163.webp",
+    "sha256": "2e6b652f94d18b6369fd1de2d87d35ac1ee84da259768a9e64d7f3619a174acd"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7455,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6900
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11923
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

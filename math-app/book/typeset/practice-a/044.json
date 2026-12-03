@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 44,
+  "kind": "transcription",
+  "markdown": "**B 综合运用**\n\n10.（2026·温州模拟）已知函数 \\(f(x)=\\sin x\\)，\\(g(x)=\\cos x\\)，则两个函数的图象仅通过平移就可以重合的是（ ）\nA. \\(y=f(x)-g(x)\\) 与 \\(y=f(x)\\)\nB. \\(y=[f(x)]^{2}-[g(x)]^{2}\\) 与 \\(y=f(x)g(x)\\)\nC. \\(y=f(f(x))\\) 与 \\(y=f(g(x))\\)\nD. \\(y=f(f(x))\\) 与 \\(y=g(f(x))\\)\n\n11.（多选）已知函数 \\(f(x)=4\\sin(\\omega x+\\varphi)(\\omega>0)\\) 的图象如图，点 \\(A\\left(\\frac{\\pi}{6},2\\right)\\)，\\(B\\) 在 \\(f(x)\\) 的图象上，过 \\(A,B\\) 分别作 \\(x\\) 轴的垂线，垂足分别为 \\(C,D\\)。若四边形 \\(ACBD\\) 为平行四边形，且面积为 \\(\\frac{2\\pi}{3}\\)，则下列结论正确的是（ ）\n![第11题函数图象](figure:fig1)\nA. \\(\\omega=2\\)\nB. \\(\\omega=3\\)\nC. \\(f\\left(\\frac{\\pi}{36}\\right)=-2\\sqrt{2}\\)\nD. \\(f\\left(\\frac{\\pi}{36}\\right)=2\\sqrt{2}\\)\n\n12.（15分）已知函数 \\(f(x)=\\sin\\left(2x-\\frac{\\pi}{6}\\right)\\).\n(1)完善下面的表格，并作出函数 \\(f(x)\\) 在 \\([0,\\pi]\\) 上的图象；(7分)\n\n|  |  |  |  |  |\n| --- | --- | --- | --- | --- |\n| \\(2x-\\frac{\\pi}{6}\\) | \\(-\\frac{\\pi}{6}\\) | \\(0\\) | \\(\\pi\\) | \\(\\frac{11\\pi}{6}\\) |\n| \\(x\\) |  |  |  | \\(\\frac{5\\pi}{6}\\) |\n| \\(f(x)\\) |  | \\(1\\) |  |  |\n\n![第12题(1)函数图象](figure:fig2)\n(2)将函数 \\(f(x)\\) 的图象向右平移 \\(\\frac{\\pi}{3}\\) 个单位长度后再向上平移1个单位长度得到 \\(g(x)\\) 的图象，解不等式 \\(g(x)\\ge \\frac{1}{2}\\).（8分）\n\n**C 素养提升**\n\n13.（2026·南昌摸底考）如图所示，将函数 \\(f(x)=3\\sin \\omega x(\\omega>0)\\) 的图象向右平移得到函数 \\(g(x)=3\\sin(\\omega x-\\varphi)(0<\\varphi<\\pi)\\) 的图象，其中 \\(P\\) 和 \\(P_1\\) 分别是 \\(f(x)\\) 图象上相邻的最高点和最低点，点 \\(B,A\\) 分别是 \\(f(x),g(x)\\) 图象的一个对称中心. 若 \\(AP\\perp AP_1\\)，\\(S_{\\triangle APP_1}=15\\)，则 \\(g(x)=\\)（ ）\n![第13题函数图象](figure:fig3)\nA. \\(3\\sin\\left(\\frac{\\pi}{2}x-\\frac{2\\pi}{3}\\right)\\)\nB. \\(3\\sin\\left(\\frac{\\pi}{4}x-\\frac{3\\pi}{4}\\right)\\)\nC. \\(3\\sin\\left(\\frac{\\pi}{6}x-\\frac{5\\pi}{6}\\right)\\)\nD. \\(3\\sin\\left(\\frac{\\pi}{8}x-\\frac{5\\pi}{8}\\right)\\)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        375,
+        325,
+        505,
+        435
+      ],
+      "caption": "第11题函数图象",
+      "src": "book/typeset/practice-a/figures/044-fig1.webp",
+      "kind": "source-detail",
+      "width": 226,
+      "height": 270
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        545,
+        20,
+        790,
+        125
+      ],
+      "caption": "第12题(1)函数图象",
+      "src": "book/typeset/practice-a/figures/044-fig2.webp",
+      "kind": "source-detail",
+      "width": 425,
+      "height": 258
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        550,
+        675,
+        765,
+        790
+      ],
+      "caption": "第13题函数图象",
+      "src": "book/typeset/practice-a/figures/044-fig3.webp",
+      "kind": "source-detail",
+      "width": 374,
+      "height": 282
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/044.webp",
+    "sha256": "529c92c1fb52812176376c5e16830c3b55d09b1a33ba3088c9faeed94d9a245c"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 12829,
+      "completion_tokens_details": {
+        "reasoning_tokens": 11751
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 14180
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 109,
+  "kind": "transcription",
+  "markdown": "班级：________ 姓名：________ 学号：________\n\n融合创新问题\n\n融合问题（二）\n\nA 基础达标\n\n1. 从 $1\\sim10$ 这 10 个整数中一次性随机抽取 2 个整数作为 $m,n$ 的值，则双曲线 $E:\\frac{x^2}{m^2}-\\frac{y^2}{n^2}=1$ 的离心率为 $\\frac{\\sqrt{10}}{3}$ 的概率为 （ ）\n\nA. $\\frac{1}{5}$ B. $\\frac{2}{15}$ C. $\\frac{1}{15}$ D. $\\frac{1}{30}$\n\n2. 已知某人每次投篮命中率为 $p(0<p<1)$，投进一球得 1 分，投不进得 0 分，记投篮一次的得分为 $X$，则 $\\frac{4D(X)-1}{[E(X)]^2}$ 的最大值为 （ ）\n\nA. $-\\frac{1}{2}$ B. $0$ C. $\\frac{1}{2}$ D. $1$\n\n3. (2026·武汉调研) 已知连续型随机变量 $\\xi$ 服从正态分布 $N\\left(\\frac{1}{2},\\frac{1}{4}\\right)$，记函数 $f(x)=P(\\xi\\le x)$，则 $f(x)$ 的图象 （ ）\n\nA. 关于直线 $x=\\frac{1}{2}$ 对称 B. 关于直线 $x=\\frac{1}{4}$ 对称\n\nC. 关于点 $\\left(\\frac{1}{2},\\frac{1}{2}\\right)$ 成中心对称 D. 关于点 $\\left(\\frac{1}{4},\\frac{1}{4}\\right)$ 成中心对称\n\n4. (2026·常州模拟) 如图，已知圆柱的斜截面是一个椭圆，该椭圆的长轴 $AC$ 为圆柱的轴截面对角线，短轴长等于圆柱的底面直径。将圆柱侧面沿母线 $AB$ 展开，则椭圆对应的曲线在展开图中恰好为一个周期的正弦曲线。若该段正弦曲线是函数 $y=\\sqrt{3}\\sin \\omega x(\\omega>0)$ 图象的一部分，且其对应的椭圆的离心率为 $\\frac{\\sqrt{3}}{2}$，则 $\\omega$ 的值为 （ ）\n\n![第4题圆柱斜截面与侧面展开图](figure:fig1)\n\nA. $\\frac{\\sqrt{3}}{2}$ B. $1$ C. $3$ D. $2$\n\n5. (2026·济南月考) 已知点 $P$ 在圆 $x^2+y^2=\\pi^2$ 上运动，若过点 $P$ 可以作曲线 $y=\\sin x(-\\pi\\le x\\le\\pi)$ 的切线，则点 $P$ 的轨迹长度是 （ ）\n\nA. $\\frac{\\pi}{2}$ B. $\\frac{\\pi^2}{2}$ C. $\\frac{3\\pi}{2}$ D. $\\frac{3\\pi^2}{2}$\n\n6. 已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的左、右焦点分别为 $F_1,F_2$，且点 $F_2$ 与抛物线 $y^2=4x$ 的焦点重合，椭圆 $E$ 与过点 $P(4,2)$ 的幂函数 $f(x)=x^\\alpha$ 的图象交于点 $Q$，且幂函数的图象在点 $Q$ 处的切线过点 $F_1$，则椭圆的离心率为 （ ）\n\nA. $\\frac{\\sqrt{5}+1}{2}$ B. $\\frac{\\sqrt{3}-1}{2}$ C. $\\frac{\\sqrt{5}-1}{2}$ D. $\\sqrt{3}-1$\n\n7. (2025·江淮十校联考) 设双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的两条渐近线的倾斜角分别为 $\\alpha,\\beta$，若 $\\alpha=3\\beta$，则双曲线 $C$ 的离心率为________.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        603,
+        539,
+        921,
+        597
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-a/figures/109-fig1.svg",
+      "kind": "source-trace",
+      "width": 552,
+      "height": 142,
+      "sourceDetail": "book/typeset/practice-a/figures/109-fig1.webp",
+      "cropPixels": [
+        1048,
+        1325,
+        1600,
+        1467
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "69aa6ce3ac64b6af59a264193bc9183a8b55c7a406bb8785c9f23c8832e92d30",
+      "sourceRegionReviewed": true,
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/practice-a109-111-traces.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/109.webp",
+    "sha256": "1f3e0af06d14bbb8a0b5e5f138fbb6bca43732985dd689420f9c4f444762508b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9553,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 10904
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "原自动裁剪错位；按源页定位第4题圆柱与展开图、第12题相切圆、第13题折叠前后图，恢复完整图形和标签，不改变题目文字。"
+      }
+    ]
+  }
+}

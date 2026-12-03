@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 18,
+  "kind": "transcription",
+  "markdown": "### 方法点拨\n**非坐标系下求法向量的关注点**\n(1) 法向量有方向性，其正反方向均满足条件.\n(2) 计算时需确保平面内的向量选取正确，避免共线或计算错误.\n(3) 若题目中已知直线与平面垂直，该直线的方向向量可直接作为平面的法向量.\n\n### 尝试 练习\n1. 在典例中，直线 $BD_1$ 与平面 $ACC_1A_1$ 所成角的正弦值为 (    )\nA. $\\frac{1}{2}$ B. $\\frac{\\sqrt{2}}{2}$ C. $\\frac{\\sqrt{3}}{2}$ D. $\\frac{\\sqrt{2}}{3}$\n\n2. 如图，在矩形 $ABCD$ 和 $ABEF$ 中，$AB=4$，$AD=AF=3$，$\\angle DAF=\\frac{\\pi}{3}$，$\\overrightarrow{DM}=\\lambda\\overrightarrow{DB}$，$\\overrightarrow{AN}=\\lambda\\overrightarrow{AE}$，$0<\\lambda<1$，记 $\\overrightarrow{AB}=\\boldsymbol{a}$，$\\overrightarrow{AD}=\\boldsymbol{b}$，$\\overrightarrow{AF}=\\boldsymbol{c}$. 若 $MN$ 是平面 $ABCD$ 的法向量，则 $\\lambda=$ ________.\n![矩形 ABCD 和 ABEF 示意图](figure:fig1)\n\n## 拓展 16 直线的方向向量与参数方程\n\n人教 A 版选择性必修第一册 $P_{68}$ 探究与发现：\n直线的方程除了点斜式、斜截式、两点式、截距式、一般式外，还有一种形式的直线方程与向量有紧密的联系，它由一个定点和这条直线的方向向量唯一确定.\n如图，设直线 $l$ 过点 $P_0(x_0,y_0)$，且一个方向向量为 $\\boldsymbol{v}=(m,n)$，$P(x,y)$ 是直线 $l$ 上任意一点，则 $\\overrightarrow{P_0P}$ 与 $\\boldsymbol{v}$ 共线. 根据向量共线的充要条件，存在唯一的实数 $t$，使 $\\overrightarrow{P_0P}=t\\boldsymbol{v}$，即 $(x-x_0,y-y_0)=t(m,n)$，所以\n$$\\begin{cases}\nx=x_0+mt,\\\\\ny=y_0+nt.\n\\end{cases}$$\n①这就是直线的参数方程.\n![直线 l 及其方向向量示意图](figure:fig2)\n①式消去 $t$ 可得 $y-y_0=\\frac{n}{m}(x-x_0)$，即为直线过点 $P_0(x_0,y_0)$、斜率 $k=\\frac{n}{m}$ 的点斜式方程，从而 $l$ 的方向向量 $\\boldsymbol{v}=(m,n)=m\\left(1,\\frac{n}{m}\\right)=m(1,k)$.\n所以，我们经常称直线的方向向量为 $(1,k)$.\n①式消去 $t$ 也可得 $nx-my-nx_0+my_0=0$，即为直线的一般式方程 $Ax+By+C=0$.\n\n因此我们得直线 $l:Ax+By+C=0$ 的一个方向向量为 $(-B,A)$.\n从而若直线 $l_1:A_1x+B_1y+C_1=0$，$l_2:A_2x+B_2y+C_2=0$.\n(1) $l_1\\perp l_2\\Leftrightarrow A_1A_2+B_1B_2=0$；\n(2) $l_1\\parallel l_2\\Leftrightarrow A_1B_2-A_2B_1=0$，且 $A_1C_2-A_2C_1\\ne 0$（或 $B_1C_2-B_2C_1\\ne 0$）.\n证明：易知，$l_1$ 与 $l_2$ 的一个方向向量分别为 $\\boldsymbol{v}_1=(-B_1,A_1)$，$\\boldsymbol{v}_2=(-B_2,A_2)$.\n(1) $l_1\\perp l_2\\Leftrightarrow \\boldsymbol{v}_1\\perp \\boldsymbol{v}_2\\Leftrightarrow (-B_1)(-B_2)+A_1A_2=0\\Leftrightarrow A_1A_2+B_1B_2=0$.\n(2) $l_1\\parallel l_2\\Leftrightarrow \\boldsymbol{v}_1\\parallel \\boldsymbol{v}_2\\Leftrightarrow -B_1A_2-(-B_2)A_1=0\\Leftrightarrow A_1B_2-A_2B_1=0$.\n当 $A_1C_2-A_2C_1=0$（或 $B_1C_2-B_2C_1=0$）时，$A_1:B_1:C_1=A_2:B_2:C_2$，两直线重合.\n所以 $l_1\\parallel l_2\\Leftrightarrow A_1B_2-A_2B_1=0$，且 $A_1C_2-A_2C_1\\ne 0$（或 $B_1C_2-B_2C_1\\ne 0$）.\n\n### 典例 剖析\n【典例】(1)(2026·杭州模拟)与圆 $x^2+y^2=1$ 相切且方向向量为 $(1,\\sqrt{3})$ 的直线的方程为 ________.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        652,
+        226,
+        803,
+        301
+      ],
+      "caption": "矩形 ABCD 和 ABEF 示意图",
+      "src": "book/typeset/extension/figures/018-fig1.svg",
+      "kind": "source-trace",
+      "width": 263,
+      "height": 185,
+      "sourceDetail": "book/typeset/extension/figures/018-fig1.webp",
+      "cropPixels": [
+        1132,
+        555,
+        1395,
+        740
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-3.jpg",
+      "traceSourceSha256": "260b60e5f81314ea86e617e1528f02445efca7959390cf8f1ea8ceb084e794f8",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-3.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        350,
+        529,
+        496,
+        621
+      ],
+      "caption": "直线 l 及其方向向量示意图",
+      "src": "book/typeset/extension/figures/018-fig2.svg",
+      "kind": "source-trace",
+      "width": 254,
+      "height": 228,
+      "sourceDetail": "book/typeset/extension/figures/018-fig2.webp",
+      "cropPixels": [
+        608,
+        1298,
+        862,
+        1526
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-3.jpg",
+      "traceSourceSha256": "5ee680e0f6dd0a41898e51b3ac529e0fb3d5d5197589123e348014d7e65f0196",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-3.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/018.webp",
+    "sha256": "8f9c31536bcee5b96e8e2a3dfe0062007908cc3ca2f7a34421f814e7bdcd13ba"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 11448,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 12799
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "逐幅按源页重新定位配图，核对标签、完整边界、连线和实虚线；裁剪证据在各图sourceReviewEvidence。照片保留源图，线稿按源笔画矢量化，输出另行核对。"
+      }
+    ]
+  }
+}

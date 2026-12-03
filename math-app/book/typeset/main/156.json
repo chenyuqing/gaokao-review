@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 156,
+  "kind": "transcription",
+  "markdown": "训练 1. (2026·宿迁模拟)已知圆锥的轴截面为正三角形，外接球的半径为1，则圆锥的体积为 ( )\nA. $\\frac{3\\pi}{8}$ B. $\\frac{3\\pi}{4}$ C. $\\frac{9\\pi}{8}$ D. $\\frac{9\\pi}{4}$\n\n2. (2026·台州模拟)已知某个正三棱台的上、下底面面积分别为 $3\\sqrt{3}$ 和 $12\\sqrt{3}$，高为6，则该正三棱台的外接球半径为 ( )\nA. 4 B. $2\\sqrt{5}$ C. 3 D. $2\\sqrt{6}$\n\n3. 如图，在四棱锥 $E-ABCD$ 中，四边形 $ABCD$ 为矩形，$CE \\perp$ 平面 $ABCD$，$AB=6$，$BC=CE=4$，则该四棱锥的外接球的表面积为 ______。\n\n![四棱锥示意图，顶点D、A、B、C、E](figure:fig1)\n\n题型二 内切球问题\n\n例4 已知正四棱锥的侧棱长为 $\\sqrt{5}$，底面边长为2，则该四棱锥的内切球的体积为 ( )\nA. $\\frac{4\\sqrt{3}}{3}$ B. $\\frac{4\\sqrt{3}\\pi}{27}$ C. $\\frac{4\\pi}{3}$ D. $4\\sqrt{3}$\n\n【感悟进阶】 几何体与球相切问题的解题策略\n(1)体积分割法求内切球半径；\n(2)作出合适的截面(过球心、切点等)，在平面上求解；\n(3)多球相切问题，连接各球球心，转化为处理多面体问题。\n\n训练 1. 如图，该几何体为两个底面半径为1，高为1的相同的圆锥形成的组合体，设它的体积为 $V_1$，它的内切球的体积为 $V_2$，则 $V_1:V_2=$ ( )\nA. $2:\\sqrt{3}$ B. $2\\sqrt{2}:3$\nC. $3:\\sqrt{2}$ D. $\\sqrt{2}:1$\n\n![两个圆锥形成的组合体示意图，顶点P、P'、A、B、O'](figure:fig2)\n\n2. 一个球与一个正三棱柱的三个侧面和两个底面都相切，已知这个球的体积为 $\\frac{4\\pi}{3}$，那么这个正三棱柱的体积是 ( )\nA. $12\\sqrt{3}$ B. $2\\sqrt{3}$\nC. $6\\sqrt{3}$ D. $48\\sqrt{3}$\n\n温馨提示 巩固提升→ 请做：第七章 第2讲\n\n一题一课 深析球的切、接\n\n球的切、接问题是高考的热点内容，常以客观题的形式出现，近年考查球的切、接问题有所变化，一是与多面体的棱相切，二是多球相切，解决此类问题的关键是平面化或转化为特殊几何体的切、接问题来解决。\n\n母题 人教A版必修第二册 P119 例4\n\n如图，圆柱的底面直径和高都等于球的直径，求球与圆柱的体积之比。\n\n![圆柱内切球示意图，球心O、半径R](figure:fig3)\n\n感悟 母题围绕球与圆柱，展现了通过几何体基本参数与公式研究体积关系的思路；由此可延伸出棱切球(如正方体的棱切球，需结合面对角线等研究体积关系)、多球相切(如多等径球外切时，利用球心距与半径的关系，结合几何体性质求解相关问题)，下面让我们对棱切球、多球相切进行探究！\n\n探究一 球与几何体棱相切\n\n例1 已知正三棱锥 $P-ABC$ 的底面边长为 $2\\sqrt{3}$，侧棱长为 $2\\sqrt{2}$，若球 $H$ 与正三棱锥所有的棱都相切，则这个球的半径为 ______。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        383,
+        156,
+        512,
+        267
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/156-fig1.webp",
+      "kind": "source-detail",
+      "width": 254,
+      "height": 516,
+      "sourceDetail": "book/typeset/main/figures/156-fig1.webp",
+      "cropPixels": [
+        640,
+        378,
+        894,
+        894
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        759,
+        156,
+        922,
+        270
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/156-fig2.webp",
+      "kind": "source-detail",
+      "width": 300,
+      "height": 347,
+      "sourceDetail": "book/typeset/main/figures/156-fig2.webp",
+      "cropPixels": [
+        1313,
+        378,
+        1613,
+        725
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        285,
+        665,
+        500,
+        814
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/156-fig3.webp",
+      "kind": "source-detail",
+      "width": 499,
+      "height": 572,
+      "sourceDetail": "book/typeset/main/figures/156-fig3.webp",
+      "cropPixels": [
+        374,
+        1619,
+        873,
+        2191
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/156.webp",
+    "sha256": "e8b34571b7400298008468597fa2564d45c0a1ae02defb6264dabe49cc3a19e3"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9250,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 10601
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

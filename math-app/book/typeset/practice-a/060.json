@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 60,
+  "kind": "transcription",
+  "markdown": "13.（本小题满分15分）(2026·安徽联考)已知数列 $\\{a_n\\}$ 满足 $a_{n+2}=6a_{n+1}-9a_n(n\\in\\mathbf{N}^{*})$，且 $a_1=3$，$a_2=18$.\n(1)证明：数列 $\\{a_{n+1}-3a_n\\}$ 是等比数列；(7分)\n(2)求数列 $\\{a_n\\}$ 的通项公式.(8分)\n\n14.（本小题满分15分）(2025·江南十校联考)设 $\\{a_n\\}$ 是各项均为正数的无穷数列，其前 $n$ 项和为 $S_n$. 若 $\\sqrt{a_n}\\cdot a_{n+2}=a_{n+1}$ 对任意 $n\\in\\mathbf{N}^{*}$ 都成立，且 $2S_{n+1}=S_n+2$.\n(1)求数列 $\\{a_n\\}$ 的通项公式；(6分)\n(2)已知首项为 $x_1$，公比 $q$ 满足 $\\lvert q\\rvert<1$ 的无穷等比数列 $\\{x_n\\}$，当 $n$ 无限增大时，其前 $n$ 项和无限趋近于常数 $\\frac{x_1}{1-q}$，则称该常数为无穷等比数列 $\\{x_n\\}$ 的各项和. 现从数列 $\\{a_n\\}$ 中抽取部分项构成无穷等比数列 $\\{b_n\\}$，且 $\\{b_n\\}$ 的各项和不大于 $\\frac{1}{15}$，求 $b_1$ 的最大值.(9分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/060.webp",
+    "sha256": "dfa58ae596e422251f8e13b98250c6c2cb57f1a992555bda3a8f7919d767ddc9"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 2007,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1590
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 3358
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 38,
+  "kind": "transcription",
+  "markdown": "2. 已知 $f(x)=\\ln(1-x)$, 函数 $g(x)$ 的图象与 $f(x)$ 的图象关于点 $(1,0)$ 对称, 则 $g(x)$ 的解析式为 $\\underline{\\qquad\\qquad}$.\n\n### 考点三 双对称问题\n\n**例4** 已知 $f(x)$ 是定义域为 $(-\\infty,+\\infty)$ 的奇函数, 满足 $f(1-x)=f(1+x)$. 若 $f(1)=2$, 则 $f(1)+f(2)+f(3)+\\dots+f(50)=$ ( )\nA. $-50$\nB. $0$\nC. $2$\nD. $50$\n\n【感悟进阶】 对于双对称问题, 一般会涉及周期, 对称与周期有关的一般结论如下:\n(1) 若 $f(x)$ 的图象关于直线 $x=a, x=b$ 对称, 则 $T=2\\lvert a-b\\rvert(a\\neq b)$.\n(2) 若 $f(x)$ 的图象关于点 $(a,0),(b,0)$ 对称, 则 $T=2\\lvert a-b\\rvert(a\\neq b)$.\n(3) 若 $f(x)$ 的图象关于直线 $x=a$, 点 $(b,0)$ 对称, 则 $T=4\\lvert a-b\\rvert(a\\neq b)$.\n\n**训练** 1. 设 $f(x)$ 是定义在 $\\mathbf{R}$ 上的偶函数, 且 $f(1+x)=f(1-x)$, 当 $-1\\leqslant x\\leqslant 0$ 时, $f(x)=1+x$, 则 $f(8.6)=\\underline{\\qquad\\qquad}$.\n2. 已知函数 $f(x)$ 的图象关于原点对称, 且满足 $f(x+1)+f(3-x)=0$, 当 $x\\in(2,4)$ 时, $f(x)=-\\log_{\\frac{1}{7}}(x-1)+m$, 若 $\\frac{f(2\\,025)-1}{2}=f(-1)$, 则实数 $m$ 的值为 $\\underline{\\qquad\\qquad}$.\n\n温馨提示 巩固提升 $\\Rightarrow$ 请做: 第二章 第4讲\n\n# 第5讲 培优课——函数性质的综合应用\n\n### 类型一 函数的奇偶性与单调性\n\n**例1** (1)(2026·日照模拟) 已知定义在 $\\mathbf{R}$ 上的函数 $y=f(x)$ 满足以下条件:\n① $f(-x)-f(x)=0$; ②对任意 $x_1,x_2\\in[0,+\\infty)$, 当 $x_1\\neq x_2$ 时都有 $\\frac{f(x_1)-f(x_2)}{x_1-x_2}>0$, 则 $f(-\\sqrt{5}), f(\\pi), f(-3)$ 的大小关系是 ( )\nA. $f(\\pi)>f(-3)>f(-\\sqrt{5})$\nB. $f(\\pi)>f(-\\sqrt{5})>f(-3)$\nC. $f(\\pi)<f(-3)<f(-\\sqrt{5})$\nD. $f(\\pi)<f(-\\sqrt{5})<f(-3)$\n\n(2)(2026·泉州月考) 已知定义在 $[a-1,2a]$ 上的偶函数 $f(x)$, 当 $x\\in[0,2a]$ 时, $f(x)$ 单调递减, 则关于 $x$ 的不等式 $f(x-1)>f(2x-3a)$ 的解集是 ( )\nA. $\\left(0,\\frac{2}{3}\\right)$\nB. $\\left[\\frac{1}{6},\\frac{5}{6}\\right]$\nC. $\\left(\\frac{1}{3},\\frac{2}{3}\\right)$\nD. $\\left(\\frac{2}{3},\\frac{5}{6}\\right]$\n\n【感悟进阶】 (1) 比较函数值的大小问题, 可以利用奇偶性, 把不在同一单调区间上的两个或多个自变量的函数值转化到同一单调区间上, 再利用函数的单调性比较大小.\n(2) 对于抽象函数不等式的求解, 应变形为 $f(x_1)>f(x_2)$ 的形式, 再结合单调性, 脱去“$f$”变成常规不等式, 转化为 $x_1<x_2$ (或 $x_1>x_2$) 求解.\n\n**训练** (多选) 已知 $f(x)$ 是定义在 $\\mathbf{R}$ 上的奇函数, 且在 $(-\\infty,0)$ 上单调递增, 若 $f(-1)=f(2)=1$, 则下列不等式成立的是 ( )\nA. $f\\left(-\\frac{3}{2}\\right)>-1$\nB. $f(-1)>f(1)$\nC. $f(3)>1$\nD. $f\\left(\\frac{1}{2}\\right)>-1$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/038.webp",
+    "sha256": "c22e521b990161905a4ac252ac6abb21b4468cecb4b287c88a9ab3517b3be448"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 2698,
+      "total_tokens": 4129,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1446
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

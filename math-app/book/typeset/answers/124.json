@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 124,
+  "kind": "transcription",
+  "markdown": "2.解析:选A.因为 $f(x)=\\sqrt{2}\\cos(\\frac{\\pi}{2}-2x)=\\sqrt{2}\\sin 2x$，所以 $T=\\frac{2\\pi}{2}=\\pi$，又 $f(x)$ 的定义域为 $\\mathbf{R}$，$f(-x)=\\sqrt{2}\\sin(-2x)=-\\sqrt{2}\\sin 2x=-f(x)$，所以 $f(x)$ 是最小正周期为 $\\pi$ 的奇函数。\n\n3.解析:选A.因为函数 $f(x)=3\\cos(\\omega x+\\theta)$ 对任意的 $x$ 都有 $f(\\frac{2\\pi}{5}+x)=f(-x)$，所以函数 $f(x)$ 的图象关于直线 $x=\\frac{\\pi}{5}$ 对称，可得 $f(\\frac{\\pi}{5})$ 是函数的最值，所以 $f(\\frac{\\pi}{5})=\\pm 3$。\n\n4.解析:选C.如图，![第4题解析中的函数图象示意图](figure:fig1) 作出函数 $y=\\cos x$，$x\\in[-\\frac{\\pi}{3},\\frac{\\pi}{2}]$ 的图象及直线 $y=a$。由图可知，当 $a\\in[\\frac{1}{2},1)$ 时，直线 $y=a$ 与 $y=\\cos x$，$x\\in[-\\frac{\\pi}{3},\\frac{\\pi}{2}]$ 的图象有两个交点，即关于 $x$ 的方程 $f(x)=a$ 在 $[-\\frac{\\pi}{3},\\frac{\\pi}{2}]$ 上有两个不同的根。所以实数 $a$ 的取值范围为 $[\\frac{1}{2},1)$。\n\n5.解析:选C.由函数 $f(x)=\\sin(\\omega x-\\frac{\\pi}{6})(\\omega>0)$ 在 $(-\\frac{\\pi}{3},\\frac{\\pi}{6})$ 上单调递增，得 $\\frac{2\\pi}{\\omega}\\ge 2[\\frac{\\pi}{6}-(-\\frac{\\pi}{3})]=\\pi$，解得 $0<\\omega\\le 2$。由 $f(x)$ 的图象关于点 $(\\frac{\\pi}{3},0)$ 对称，得 $\\frac{\\pi}{3}\\omega-\\frac{\\pi}{6}=k\\pi$，$k\\in\\mathbf{N}$。解得 $\\omega=3k+\\frac{1}{2}$，$k\\in\\mathbf{N}$，于是 $k=0$，$\\omega=\\frac{1}{2}$，$f(x)=\\sin(\\frac{1}{2}x-\\frac{\\pi}{6})$，所以 $f(\\frac{2\\pi}{3})=\\sin(\\frac{1}{2}\\times\\frac{2\\pi}{3}-\\frac{\\pi}{6})=\\sin\\frac{\\pi}{6}=\\frac{1}{2}$。\n\n6.解析:选BC.对于A，令 $f(x)=0$，则 $x=\\frac{k\\pi}{2}$，$k\\in\\mathbf{Z}$，又 $g(\\frac{k\\pi}{2})\\ne 0$，故A错误；对于B，$f(x)$ 与 $g(x)$ 的最大值都为1，故B正确；对于C，$f(x)$ 与 $g(x)$ 的最小正周期都为 $\\pi$，故C正确；对于D，$f(x)$ 图象的对称轴方程为 $2x=\\frac{\\pi}{2}+k\\pi$，$k\\in\\mathbf{Z}$，即 $x=\\frac{\\pi}{4}+\\frac{k\\pi}{2}$，$k\\in\\mathbf{Z}$。$g(x)$ 图象的对称轴方程为 $2x-\\frac{\\pi}{4}=\\frac{\\pi}{2}+k\\pi$，$k\\in\\mathbf{Z}$，即 $x=\\frac{3\\pi}{8}+\\frac{k\\pi}{2}$，$k\\in\\mathbf{Z}$。故 $f(x)$ 与 $g(x)$ 的图象的对称轴不相同，故D错误。\n\n7.解析:因为函数 $f(x)$ 是奇函数，所以 $f(0)=2\\sin(-\\frac{\\pi}{2})+m=-2+m=0$，得 $m=2$，即当 $x\\le 0$ 时，$f(x)=2\\sin(x-\\frac{\\pi}{2})+2=-2\\cos x+2$，所以 $f(\\frac{4\\pi}{3})=-f(-\\frac{4\\pi}{3})=-[-2\\cos(-\\frac{4\\pi}{3})+2]=-3$。\n\n答案：$-3$\n\n8.解析:由 $f(x)=\\cos(\\omega x+\\varphi)$ 的最小正周期为 $4\\pi$，得 $\\omega=\\frac{1}{2}$，因为 $f(x)\\le f(\\frac{\\pi}{3})$ 恒成立，所以 $f(x)_{\\max}=f(\\frac{\\pi}{3})$，即 $\\frac{1}{2}\\times\\frac{\\pi}{3}+\\varphi=2k\\pi(k\\in\\mathbf{Z})$，又因为 $\\lvert\\varphi\\rvert<\\frac{\\pi}{2}$，所以 $\\varphi=-\\frac{\\pi}{6}$，故 $f(x)=\\cos(\\frac{1}{2}x-\\frac{\\pi}{6})$。令 $\\frac{1}{2}x-\\frac{\\pi}{6}=\\frac{\\pi}{2}+k\\pi(k\\in\\mathbf{Z})$，得 $x=2k\\pi+\\frac{4\\pi}{3}(k\\in\\mathbf{Z})$。故 $f(x)$ 图象的对称中心为 $(2k\\pi+\\frac{4\\pi}{3},0)(k\\in\\mathbf{Z})$。\n\n答案：$(2k\\pi+\\frac{4\\pi}{3},0)(k\\in\\mathbf{Z})$\n\n9.解:(1)由题意得 $2\\times\\frac{\\pi}{6}+\\varphi=k\\pi+\\frac{\\pi}{2}$，$k\\in\\mathbf{Z}$，即 $\\varphi=k\\pi+\\frac{\\pi}{6}$，$k\\in\\mathbf{Z}$。又 $\\varphi\\in(-\\frac{\\pi}{2},\\frac{\\pi}{2})$，所以 $\\varphi=\\frac{\\pi}{6}$。\n\n(2)由(1)可知，$f(x)=2\\sin(2x+\\frac{\\pi}{6})-1$。当 $x\\in[-\\frac{\\pi}{6},\\frac{\\pi}{3}]$ 时，$2x+\\frac{\\pi}{6}\\in[-\\frac{\\pi}{6},\\frac{5\\pi}{6}]$，又 $y=\\sin x$ 在 $[-\\frac{\\pi}{6},\\frac{\\pi}{2}]$ 上单调递增，在 $[\\frac{\\pi}{2},\\frac{5\\pi}{6}]$ 上单调递减，当 $2x+\\frac{\\pi}{6}=\\frac{\\pi}{2}$ 时，$x=\\frac{\\pi}{6}$，所以函数 $f(x)$ 在 $[-\\frac{\\pi}{6},\\frac{\\pi}{3}]$ 上的最大值为 $f(\\frac{\\pi}{6})$，最小值为 $f(-\\frac{\\pi}{6})$。又 $f(-\\frac{\\pi}{6})=2\\sin[2\\times(-\\frac{\\pi}{6})+\\frac{\\pi}{6}]-1=-2$，$f(\\frac{\\pi}{6})=2\\sin(2\\times\\frac{\\pi}{6}+\\frac{\\pi}{6})-1=1$。所以当 $x\\in[-\\frac{\\pi}{6},\\frac{\\pi}{3}]$ 时，函数 $f(x)$ 的值域为 $[-2,1]$。\n\n10.解析:选B.依题意，$f(x+\\frac{\\pi}{12})+1=\\sin[2\\omega x+\\frac{\\pi}{6}(\\omega-1)]+b+1$。由 $y=f(x+\\frac{\\pi}{12})+1$ 为奇函数，得 $b+1=0$，且 $\\frac{\\pi}{6}(\\omega-1)=k\\pi$，$k\\in\\mathbf{N}$，解得 $b=-1$，$\\omega=6k+1(k\\in\\mathbf{N})$，由 $\\frac{2\\pi}{3}<T<\\frac{3\\pi}{2}$，得 $\\frac{2\\pi}{3}<\\frac{2\\pi}{2\\omega}<\\frac{3\\pi}{2}$，解得 $\\frac{2}{3}<\\omega<\\frac{3}{2}$，因此 $\\omega=1$，$f(x)=\\sin(2x-\\frac{\\pi}{6})-1$，所以 $f(\\frac{\\pi}{4})=\\sin\\frac{\\pi}{3}-1=\\frac{\\sqrt{3}}{2}-1$。\n\n11.解析:选A.设 $f(x)$ 的最小正周期为 $T$，根据题意有 $$\\begin{cases}\\frac{\\pi}{12}\\omega+\\varphi=\\frac{\\pi}{2}+2k\\pi,\\\\\\frac{\\pi}{3}\\omega+\\varphi=m\\pi,\\end{cases}\\quad m,k\\in\\mathbf{Z}.$$ 由正弦函数的对称性可知 $\\frac{\\pi}{3}-\\frac{\\pi}{12}=\\frac{(2n+1)T}{4}$，$n\\in\\mathbf{Z}$。即 $\\frac{\\pi}{4}=\\frac{2n+1}{2\\omega}\\pi$，$n\\in\\mathbf{Z}$，所以 $\\omega=4n+2$，$n\\in\\mathbf{Z}$。又 $f(x)$ 在 $[-\\frac{5\\pi}{12},\\frac{\\pi}{12}]$ 上单调递增，则 $\\frac{T}{2}\\ge\\frac{\\pi}{12}-(-\\frac{5\\pi}{12})$，又 $\\omega>0$，所以 $\\frac{\\pi}{\\omega}\\ge\\frac{\\pi}{2}$，解得 $0<\\omega\\le 2$，所以 $\\omega=2$，则 $\\varphi=\\frac{\\pi}{3}+2k\\pi$，因为 $\\varphi\\in(-\\pi,\\pi)$，所以 $k=0$ 时，$\\varphi=\\frac{\\pi}{3}$，所以 $f(x)=\\sin(2x+\\frac{\\pi}{3})$。当 $x\\in[0,\\frac{\\pi}{2}]$ 时，$2x+\\frac{\\pi}{3}\\in[\\frac{\\pi}{3},\\frac{4\\pi}{3}]$，由正弦函数的单调性可知 $f(x)_{\\min}=\\sin\\frac{4\\pi}{3}=-\\frac{\\sqrt{3}}{2}$。\n\n12.解析:选CD.对于A，$T=\\frac{\\pi}{\\omega}=2\\pi\\Rightarrow\\omega=\\frac{1}{2}$，故A错误；对于B，由选项A知 $f(x)=\\tan(\\frac{x}{2}-\\frac{\\pi}{4})$，令 $\\frac{x}{2}-\\frac{\\pi}{4}=\\frac{k\\pi}{2}$，$k\\in\\mathbf{Z}$，则 $x=\\frac{\\pi}{2}+k\\pi$，$k\\in\\mathbf{Z}$，所以 $f(x)$ 图象的对称中心为 $(k\\pi+\\frac{\\pi}{2},0)(k\\in\\mathbf{Z})$，故B错误；对于C，当 $x\\in(-\\frac{\\pi}{2},\\frac{\\pi}{2})$ 时，$\\frac{x}{2}-\\frac{\\pi}{4}\\in(-\\frac{\\pi}{2},0)$，$f(x)$ 在 $(-\\frac{\\pi}{2},\\frac{\\pi}{2})$ 上单调递增，故C正确；对于D，设函数 $g(x)=f(x+\\frac{\\pi}{2})=\\tan\\frac{x}{2}$，则 $g(-x)=-g(x)$，显然 $g(x)$ 的定义域关于原点对称，故 $f(x+\\frac{\\pi}{2})$ 是奇函数，故D正确。\n\n13.解:(1)$f(x)=4\\sin\\omega x(\\frac{1}{2}\\sin\\omega x+\\frac{\\sqrt{3}}{2}\\cos\\omega x)-1=2\\sin^{2}\\omega x+2\\sqrt{3}\\sin\\omega x\\cos\\omega x-1=\\sqrt{3}\\sin 2\\omega x-\\cos 2\\omega x=2\\sin(2\\omega x-\\frac{\\pi}{6})$。因为 $f(x)$ 的最小正周期为 $\\pi$，所以 $\\frac{2\\pi}{2\\omega}=\\pi$，所以 $\\omega=1$，所以 $f(x)=2\\sin(2x-\\frac{\\pi}{6})$。令 $-\\frac{\\pi}{2}+2k\\pi\\le 2x-\\frac{\\pi}{6}\\le\\frac{\\pi}{2}+2k\\pi$，$k\\in\\mathbf{Z}$，解得 $-\\frac{\\pi}{6}+k\\pi\\le x\\le\\frac{\\pi}{3}+k\\pi$，$k\\in\\mathbf{Z}$。所以 $f(x)$ 的单调递增区间为 $[-\\frac{\\pi}{6}+k\\pi,\\frac{\\pi}{3}+k\\pi](k\\in\\mathbf{Z})$。\n\n(2)由(1)及题意，令 $2x-\\frac{\\pi}{6}=k\\pi$，$k\\in\\mathbf{Z}$，解得 $x=\\frac{\\pi}{12}+\\frac{k\\pi}{2}$，$k\\in\\mathbf{Z}$，所以 $f(x)$ 图象的对称中心为 $(\\frac{\\pi}{12}+\\frac{k\\pi}{2},0)$，$k\\in\\mathbf{Z}$。\n\n14.解:(1)因为 $f(x)=2\\sin x\\cos x+\\sqrt{3}\\cos 2x=\\sin 2x+\\sqrt{3}\\cos 2x=2\\sin(2x+\\frac{\\pi}{3})$。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        75,
+        145,
+        205,
+        215
+      ],
+      "caption": "第4题解析中的函数图象示意图，含曲线 y=cos x、水平直线 y=a 及横轴刻度 -π/3、O、π/2",
+      "src": "book/typeset/answers/figures/124-fig1.webp",
+      "kind": "source-detail",
+      "width": 226,
+      "height": 172
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/124.webp",
+    "sha256": "d6e0dd78d2522f7566ead55a4afc1bc50e6975caaea409da88c3cf2310a36481"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 15286,
+      "completion_tokens_details": {
+        "reasoning_tokens": 11717
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 16637
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

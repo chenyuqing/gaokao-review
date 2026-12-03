@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 25,
+  "kind": "transcription",
+  "markdown": "# 第 2 讲 函数的单调性与最值\n\n**课标要求** 1. 借助函数图象，会用符号语言表达函数的单调性、最值. 2. 理解函数的单调性、最值的实际意义，掌握函数单调性的简单应用.\n\n## 落实 $\\Rightarrow$ 必备知识\n\n### [理 $\\Rightarrow$ 主干知识]\n\n#### 1. 函数的单调性\n(1) 增函数和减函数\n\n| 类别 | 增函数 | 减函数 |\n| :--- | :--- | :--- |\n| 定义 | 一般地，设函数 $f(x)$ 的定义域为 $D$，区间 $I \\subseteq D$：如果 $\\forall\\ x_1, x_2 \\in I$<br>当 $x_1 < x_2$ 时，都有 $\\fbox{ 1 }$，那么就称函数 $f(x)$ 在区间 $I$ 上单调递增.<br>特别地，当函数 $f(x)$ 在它的定义域上单调递增时，我们就称它是增函数 | 一般地，设函数 $f(x)$ 的定义域为 $D$，区间 $I \\subseteq D$：如果 $\\forall\\ x_1, x_2 \\in I$<br>当 $x_1 < x_2$ 时，都有 $\\fbox{ 2 }$，那么就称函数 $f(x)$ 在区间 $I$ 上单调递减.<br>特别地，当函数 $f(x)$ 在它的定义域上单调递减时，我们就称它是减函数 |\n| 图象 | ![增函数图象](figure:fig1) | ![减函数图象](figure:fig2) |\n\n(2) 单调区间的定义\n\n如果函数 $y=f(x)$ 在区间 $I$ 上 $\\fbox{ 3 }$ 或 $\\fbox{ 4 }$，那么就说函数 $y=f(x)$ 在这一区间具有(严格的)单调性，区间 $I$ 叫做 $y=f(x)$ 的单调区间.\n\n#### 2. 函数的最值\n\n| 前提 | 一般地，设函数 $y=f(x)$ 的定义域为 $D$，如果存在实数 $M$ 满足 | 一般地，设函数 $y=f(x)$ 的定义域为 $D$，如果存在实数 $M$ 满足 |\n| :--- | :--- | :--- |\n| 条件 | (1) $\\forall\\ x \\in D$，都有 $\\fbox{ 5 }$；<br>(2) $\\exists\\ x_0 \\in D$，使得 $\\fbox{ 6 }$ | (1) $\\forall\\ x \\in D$，都有 $\\fbox{ 7 }$；<br>(2) $\\exists\\ x_0 \\in D$，使得 $\\fbox{ 8 }$ |\n| 结论 | $M$ 为最大值 | $M$ 为最小值 |\n\n### [练 $\\Rightarrow$ 基本技能]\n\n1. 若函数 $f(x)$ 在 $(-\\infty, -1]$ 上单调递增，则下列关系式中成立的是 (    )\n   A. $f\\left(-\\frac{3}{2}\\right) < f(-1) < f(-2)$\n   B. $f(-1) < f\\left(-\\frac{3}{2}\\right) < f(-2)$\n   C. $f(-2) < f(-1) < f\\left(-\\frac{3}{2}\\right)$\n   D. $f(-2) < f\\left(-\\frac{3}{2}\\right) < f(-1)$\n\n2. (必修第一册 $\\mathrm{P}_{81}$ 例 5 改编) 已知函数 $f(x) = \\frac{1}{x+1}$ ($x \\in [0, 3]$)，则函数 $f(x)$ 的最小值为 (    )\n   A. $-1$\n   B. $\\frac{1}{4}$\n   C. $1$\n   D. $4$\n\n3. (多选) 关于函数 $y = -\\frac{5}{x}$ 的单调性的叙述正确的是 (    )\n   A. 函数在 $(-\\infty, 0)$ 上单调递增\n   B. 函数在 $(-\\infty, 0) \\cup (0, +\\infty)$ 上单调递增\n   C. 函数在 $[0, +\\infty)$ 上单调递增\n   D. 函数的单调递增区间是 $(-\\infty, 0)$ 和 $(0, +\\infty)$\n\n4. 函数 $y = \\sqrt{x^2 + 3x}$ 的单调递增区间为\\_\\_\\_\\_\\_\\_\\_\\_.\n5. 已知函数 $f(x)$ 的定义域为 $\\mathbf{R}$，且对任意两个实数 $a, b(a \\ne b)$，总有 $\\frac{f(a)-f(b)}{a-b} > 0$，则满足 $f(2x-3) < f(1)$ 的实数 $x$ 的取值范围是\\_\\_\\_\\_\\_\\_\\_.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        147,
+        573,
+        295,
+        653
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/025-fig1.svg",
+      "kind": "source-trace",
+      "width": 258,
+      "height": 195,
+      "sourceDetail": "book/typeset/innovation/figures/025-fig1.webp",
+      "cropPixels": [
+        255,
+        1408,
+        513,
+        1603
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "91e4bf164754301996baa5589383e816897711c253a7dc3e952117afb69608cc",
+      "sourceRegionReviewed": true,
+      "traceVersion": 2,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/round5-traces.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        316,
+        573,
+        462,
+        653
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/025-fig2.svg",
+      "kind": "source-trace",
+      "width": 253,
+      "height": 195,
+      "sourceDetail": "book/typeset/innovation/figures/025-fig2.webp",
+      "cropPixels": [
+        549,
+        1408,
+        802,
+        1603
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "8dd2aba207f5d9d194fbf42e5d52205f4ca5291248ed98f26cb972fae81bdc4a",
+      "sourceRegionReviewed": true,
+      "traceVersion": 2,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/round5-traces.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/025.webp",
+    "sha256": "131ee2ea7812ecfdf502a6f1c89d17462b8465a8fcfe85552746337c808f70a6"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 3470,
+      "total_tokens": 4901,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2176
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "对照原图重新裁剪指定配图，保留完整标签、实虚线与原笔画；矢量输出另作视觉核验。",
+        "figures": [
+          "fig1",
+          "fig2"
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "note": "浏览器实际渲染SVG并对照原图检查点名、连线和实虚线，完整标签已保留。"
+      }
+    ]
+  }
+}

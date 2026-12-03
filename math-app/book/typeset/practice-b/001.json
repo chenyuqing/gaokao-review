@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 1,
+  "kind": "transcription",
+  "markdown": "# CONTENTS 目录\n\n第一章 集合、常用逻辑用语与不等式 373\n\n第2讲 常用逻辑用语 373\n\n第4讲 基本不等式 375\n\n周测一 377\n\n第7讲 一元二次不等式 379\n\n第二章 函 数 381\n\n第1讲 函数的概念及其表示 381\n\n第3讲 函数的奇偶性与周期性 383\n\n第5讲 培优课——函数性质的综合应用 385\n\n第6讲 幂函数与指、对数式的运算 387\n\n第8讲 对数函数 389\n\n第10讲 函数与方程 391\n\n周测四 393\n\n第三章 一元函数的导数及其应用 395\n\n第2讲 导数与函数的单调性 395\n\n第4讲 培优课——导数中的函数构造 397\n\n第6讲 导数与函数的最值 399\n\n第7讲 培优课——不等式的恒(能)成立 401\n\n第9讲 培优课——函数的零点 403\n\n第四章 三角函数与解三角形 405\n\n第1讲 任意角和弧度制、三角函数的概念 405\n\n第3讲 两角和、差及倍角公式 407\n\n周测七 409\n\n第5讲 三角函数的图象与性质 411\n\n第2课时 三角函数的图象与性质(二) 411\n\n周测八 413\n\n第8讲 正弦、余弦定理的应用(一) 415\n\n第10讲 培优课——三角函数与解三角形中的最值问题 417\n\n第五章 平面向量、复数 419\n\n第1讲 平面向量的概念及线性运算 419\n\n第3讲 平面向量的数量积及应用 421\n\n第5讲 复 数 423",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/001.webp",
+    "sha256": "5a9a427760233df1d3ee818efccdd5a7bbcac2ee76bf1cfdafce66f1fe95c0c5"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 5352,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 6703
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

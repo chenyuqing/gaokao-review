@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-topic-13",
+  "markdown": "## 拓展13 可补成长方体的几种四面体模型\n\n说明：本讲知识梳理为模型公式，无填空；PDF第15页页首的嵌套正方形、谢尔宾斯基三角形属于上一讲，PDF第16页页尾的拓展14属于下一讲，均不纳入本节。以下按当前讲次题目标注。\n\n### PDF第15页\n\n#### 【典例】（多选）\n**题干定位**：边长2的正方形 $SG_1G_2G_3$ 中，$E,F$ 分别是 $G_1G_2,G_2G_3$ 的中点，$D$ 是 $EF$ 的中点，将 $\\triangle SG_1E,\\triangle SG_3F$ 沿 $SE,SF$ 折起，使 $G_1,G_3$ 重合于 $G$。\n\n**答案**：A、B、D。\n\n**解析**：\n取折叠前平面为 $z=0$，令\n$S=(0,2,0),\\ G_1=(0,0,0),\\ G_2=(2,0,0),\\ G_3=(2,2,0)$，\n则 $E=(1,0,0),\\ F=(2,1,0)$。折叠后 $G$ 满足\n$GS=2,\\ GE=1,\\ GF=1$。设 $G=(x,y,z)$，有\n\\[\nx^2+(y-2)^2+z^2=4,\\quad (x-1)^2+y^2+z^2=1,\\quad (x-2)^2+(y-1)^2+z^2=1.\n\\]\n解得 $G=(\\frac43,\\frac23,\\pm\\frac23)$，取折起一侧 $z>0$，得 $G=(\\frac43,\\frac23,\\frac23)$。\n\nA：$G_2$ 到 $E,F$ 的距离也为 $1,1$，故 $G_2$ 与 $G$ 都在以 $EF$ 为轴且到 $E,F$ 距离分别为 $1,1$ 的圆上；绕 $EF$ 旋转可把 $G_2$ 转到 $G$，故A真。\n\nB：$\\vec{SG}=(\\frac43,-\\frac43,\\frac23)$，$\\vec{EF}=(1,1,0)$，点积为 $0$，故 $SG\\perp EF$，B真。\n\nC：$G$ 在平面 $SEF$ 上的射影为 $H=(\\frac43,\\frac23,0)$，而 $\\triangle SEF$ 的重心为 $(1,1,0)$，二者不同，故C假。\n\nD：设过 $S,E,F,G$ 的球心为 $O=(h,k,l)$。由到 $S,E,F$ 距离相等得 $h=\\frac56,k=\\frac76$；再由到 $E,G$ 距离相等得 $l=-\\frac13$。于是\n$R^2=OE^2=(\\frac56-1)^2+(\\frac76)^2+(-\\frac13)^2=\\frac32$，\n$R=\\frac{\\sqrt6}{2}$，球体积\n$V=\\frac43\\pi R^3=\\sqrt6\\pi$。D真。\n\n因此选 A、B、D。\n\n### PDF第16页\n\n#### 【尝试练习1】\n**题干定位**：四面体 $PABC$ 中，$\\angle ABC=\\frac\\pi3$，$PA=BC=2AB=2$，求体积最大时其外接球表面积。\n\n**答案**：C（$8\\pi$）。\n\n**解析**：\n由 $PA=BC=2AB=2$ 得 $PA=2,BC=2,AB=1$。在 $\\triangle ABC$ 中，\n\\[\nAC^2=AB^2+BC^2-2AB\\cdot BC\\cos\\frac\\pi3=1+4-2=3,\n\\]\n故 $AC=\\sqrt3$，且 $AB^2+AC^2=BC^2$，所以 $AB\\perp AC$，\n$S_{\\triangle ABC}=\\frac12\\cdot1\\cdot\\sqrt3=\\frac{\\sqrt3}{2}$。固定底面 $ABC$，体积 $V=\\frac13S_{\\triangle ABC}h$，其中 $h$ 为 $P$ 到底面距离。因 $PA=2$，所以 $h\\le PA=2$，等号当 $PA\\perp$ 平面 $ABC$ 时成立。故体积最大时 $PA,AB,AC$ 两两垂直，是墙角模型。\n外接球半径\n\\[\nR=\\frac12\\sqrt{PA^2+AB^2+AC^2}\n=\\frac12\\sqrt{4+1+3}=\\sqrt2.\n\\]\n表面积 $S=4\\pi R^2=8\\pi$。\n\n#### 【尝试练习2】\n**题干定位**：四面体 $ABCD$ 中，$\\vec{AM}=\\vec{MC}$，$\\vec{BN}=2\\vec{ND}$，且 $AB=AD=BC=CD=\\sqrt{10}$，$AC=BD=3\\sqrt2$，求直线 $MN$ 与直线 $BC$ 所成角的余弦值。\n\n**答案**：$\\frac{\\sqrt{15}}{30}$。\n\n**解析**：\n因对棱相等，可取坐标\n\\[\nA=(\\frac32,\\frac12,\\frac32),\\quad B=(\\frac32,-\\frac12,-\\frac32),\\quad\nC=(-\\frac32,\\frac12,-\\frac32),\\quad D=(-\\frac32,-\\frac12,\\frac32).\n\\]\n直接验算得 $AB=AD=BC=CD=\\sqrt{10}$，$AC=BD=3\\sqrt2$，满足条件。\n$M$ 为 $AC$ 中点，故 $M=(0,\\frac12,0)$。\n由 $\\vec{BN}=2\\vec{ND}$ 得\n$N=\\frac{B+2D}{3}=(-\\frac12,-\\frac12,\\frac12)$。\n于是\n\\[\n\\vec{MN}=(-\\frac12,-1,\\frac12),\\qquad \\vec{BC}=(-3,1,0).\n\\]\n\\[\n\\vec{MN}\\cdot\\vec{BC}=\\frac12,\\quad\n\\lvert\\vec{MN}\\rvert=\\sqrt{\\frac14+1+\\frac14}=\\frac{\\sqrt6}{2},\\quad\n\\lvert\\vec{BC}\\rvert=\\sqrt{10}.\n\\]\n直线所成角取锐角，故\n\\[\n\\cos\\theta=\\frac{\\lvert\\vec{MN}\\cdot\\vec{BC}\\rvert}{\\lvert\\vec{MN}\\rvert\\lvert\\vec{BC}\\rvert}\n=\\frac{1/2}{(\\sqrt6/2)\\sqrt{10}}\n=\\frac1{2\\sqrt{15}}=\\frac{\\sqrt{15}}{30}.\n\\]\n\n### 知识梳理公式说明（非题目）\n(1)墙角模型：三条共点棱两两垂直，长度分别为 $a,b,c$，外接球直径等于对应长方体体对角线，故 $2R=\\sqrt{a^2+b^2+c^2}$。\n\n(2)侧棱垂直于底面的非直角顶点模型，按图2补成长方体后，外接球直径等于长方体体对角线，故 $R=\\frac{\\sqrt{a^2+b^2+c^2}}2$。\n\n(3)对棱相等模型：设补形长方体的三棱长为 $x,y,z$，四面体六棱为面对角线，则 $a^2=y^2+z^2,\\ b^2=x^2+z^2,\\ c^2=x^2+y^2$，故\n\\[\nR=\\frac12\\sqrt{x^2+y^2+z^2}\n=\\frac{\\sqrt{a^2+b^2+c^2}}{2\\sqrt2}.\n\\]\n(4)按图4补成长方体后，外接球直径即长方体体对角线。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "15:典例",
+    "16:尝试练习1",
+    "16:尝试练习2"
+  ],
+  "checks": [
+    "典例：G=(4/3,2/3,2/3)，SG·EF=0，投影H=(4/3,2/3,0)≠重心(1,1,0)，外接球R=√6/2，V=√6π",
+    "练习1：AC=√3，最大时PA⊥平面ABC，R=√2，表面积=8π",
+    "练习2：坐标验算得MN·BC=1/2，MN长度=√6/2，BC长度=√10，cos=√15/30"
+  ],
+  "source": {
+    "digest": "0ebd215d3806c09eb99b55694d52abf37c0c2b8c9cf5be643ee10b54fe36d6ae",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 15,
+        "sha256": "a1fba6210414b5091095792879a93e0cb4fde780be66e0f183681e7fbe61644b"
+      },
+      {
+        "volume": "extension",
+        "page": 16,
+        "sha256": "fd65029e5d43261dcbff0dc122137f4abd87d3950158d1ee228b2659c2482f84"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 14397,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 3971,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 18368
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 19308,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 5977,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 25285
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "无实质计算错误；仅补入典例题干中“D是EF的中点”这一原题条件，并把知识梳理(2)的说明改为“按图2补成长方体后外接球直径等于体对角线”，使模型表述更严谨。"
+    ],
+    "unresolved": [],
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "method": "source-preserving-layout-change",
+        "previousDigest": "af93bcc76dcd0f1da49acc2b5cd6b8a7e0630dfb771c7c08d9c5fb7d21419505",
+        "currentDigest": "0ebd215d3806c09eb99b55694d52abf37c0c2b8c9cf5be643ee10b54fe36d6ae",
+        "note": "第16页仅补回相邻拓展14的冷却塔照片；本讲四面体题目和图示条件不变。"
+      }
+    ]
+  }
+}

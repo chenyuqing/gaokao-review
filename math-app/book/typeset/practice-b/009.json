@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 9,
+  "kind": "transcription",
+  "markdown": "# 第7讲 一元二次不等式\n\n## A 基础达标\n\n1. 已知全集 $U=\\mathbf{R}$，集合 $A=\\{x\\mid x^2-3x<4\\}$，集合 $B=\\{x\\mid \\lvert x\\rvert\\ge 2\\}$，则 $(\\complement_U B)\\cup A=$（　　）\nA. $(-2,4)$　B. $(-4,2)$　C. $(-2,2)$　D. $(-4,4)$\n\n2. 不等式 $\\frac{3}{x+2}\\le 1$ 的解集为（　　）\nA. $\\{x\\mid -2\\le x<1\\}$\nB. $\\{x\\mid -2<x\\le 1\\}$\nC. $\\{x\\mid x\\le -2\\text{或 }x>1\\}$\nD. $\\{x\\mid x<-2\\text{或 }x\\ge 1\\}$\n\n3. 不等式 $(x^2-2x-3)(x^2-4x+4)<0$ 的解集是（　　）\nA. $\\{x\\mid x<-1,\\text{或 }x>3\\}$\nB. $\\{x\\mid -1<x<2,\\text{或 }2<x<3\\}$\nC. $\\{x\\mid -1<x<3\\}$\nD. $\\{x\\mid -2<x<3\\}$\n\n4. 若关于 $x$ 的不等式 $x^2-4x-2-a>0$ 在区间 $(1,4)$ 内有解，则实数 $a$ 的取值范围是（　　）\nA. $(-\\infty,-2)$\nB. $(-2,+\\infty)$\nC. $(-6,+\\infty)$\nD. $(-\\infty,-6)$\n\n5. （多选）解关于 $x$ 的不等式 $ax^2+(2-4a)x-8>0$，则下列说法中正确的是（　　）\nA. 当 $a=0$ 时，不等式的解集为 $\\{x\\mid x>4\\}$\nB. 当 $a<0$ 时，不等式的解集为 $\\{x\\mid x>4\\text{或 }x<-\\frac{2}{a}\\}$\nC. 当 $a<0$ 时，不等式的解集为 $\\{x\\mid -\\frac{2}{a}<x<4\\}$\nD. 当 $a=-\\frac{1}{2}$ 时，不等式的解集为 $\\varnothing$\n\n6. （多选）若关于 $x$ 的不等式 $ax^2-bx+c>0$ 的解集为 $M=\\{x\\mid -1<x<2\\}$，则下列选项正确的是（　　）\nA. 不等式 $ax^2+bx+c>0$ 的解集是 $\\{x\\mid -2<x<1\\}$\nB. $4a+2b+c<0$\nC. 不等式 $\\frac{bx}{ax-b}\\le 2$ 的解集为 $\\{x\\mid 1<x\\le 2\\}$\nD. 设关于 $x$ 的不等式 $ax^2-bx+c+1>0$ 的解集为 $N$，则 $M\\subseteq N$\n\n7. 若不等式 $x^2+x+m^2<0$ 的解集不是空集，则实数 $m$ 的取值范围为 ________.\n\n8. 某小型服装厂生产一种风衣，日销售量 $x$（件）与单价 $p$（元）之间的关系为 $p=160-2x$，生产 $x$（$x\\in\\mathbf{N}$）件所需成本为 $c$（元），其中 $c=500+30x$，若要求每天获利不少于 1 300 元，则日销售量 $x$ 的取值范围是 ________.\n\n9. （13分）已知关于 $x$ 的不等式 $-x^2+ax+b>0$.\n（1）若该不等式的解集为 $(-4,2)$，求 $a,b$ 的值；（4分）\n（2）若 $b=a+1$，求此不等式的解集.（9分）",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/009.webp",
+    "sha256": "5bc45e2c16f897313119e6742a897a93d35e12561f5822be33a787af0d46559f"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 9968,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8924
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 11319
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

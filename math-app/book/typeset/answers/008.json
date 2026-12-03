@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 8,
+  "kind": "transcription",
+  "markdown": "不等式 $cx^2-bx+a<0$ 可化为 $-6ax^2+ax+a<0$，即 $6x^2-x-1>0$，\n解得 $x<-\\frac{1}{3}$ 或 $x>\\frac{1}{2}$，D正确。\n【答案】 ACD\n[训练]解析:根据题中二次函数 $y=x^2+bx+c$ 的图象可知，$-1,2$ 为方程 $x^2+bx+c=0$ 的两根，故 $-1+2=-b,-1\\times2=c$，即 $b=-1,c=-2$，则 $bx^2-cx+3\\le0$ 即 $-x^2+2x+3\\le0$，也即 $(x-3)(x+1)\\ge0$，解得 $x\\ge3$ 或 $x\\le-1$。故所求不等式的解集为 $(-\\infty,-1]\\cup[3,+\\infty)$。\n答案:$(-\\infty,-1]\\cup[3,+\\infty)$\n\n【考点三】\n【例4】【解析】 A选项,不等式化简为$(x+1)\\cdot(x-5)(x-1)>0$，由穿根法可知不等式的解集为$x<-1$或$1<x<5$，A正确；B选项，$\\frac{2x+1}{x-2}\\le1\\Leftrightarrow \\frac{2x+1}{x-2}-1\\le0\\Leftrightarrow \\frac{x+3}{x-2}\\le0\\Leftrightarrow (x+3)(x-2)\\le0 \\Leftrightarrow -3\\le x<2$，B正确；C选项，$\\lvert x-2\\rvert\\ge1$【待核对】$\\Leftrightarrow x-2\\ge1$或$x-2\\le-1$，即$x\\ge3$或$x\\le1$，C错误；D选项,原不等式等价于$\\begin{cases}x+1\\ge1,\\\\2x^2+1\\le(x+1)^2,\\end{cases}$ 即$\\begin{cases}x\\ge0,\\\\x^2-2x\\le0,\\end{cases}$ 解得$0\\le x\\le2$。所以原不等式的解集为$\\{x\\mid0<x\\le2\\}$，D正确。\n【答案】 ABD\n[训练]\n1.解析:选A.根据题意可知，若$\\frac{x-2}{x}\\ge0$，可得 $\\left\\lvert\\frac{x-2}{x}\\right\\rvert=\\frac{x-2}{x}$恒成立，不等式无解，故$\\frac{x-2}{x}<0$，即$x(x-2)<0$，解得$0<x<2$.\n综上，该不等式的解集是$(0,2)$.\n2.解析:选B.由不等式$\\sqrt{x^2-3x}\\le2$可得不等式组$\\begin{cases}x^2-3x\\ge0,\\\\x^2-3x\\le4,\\end{cases}$ 解得$A=\\{x\\mid-1\\le x\\le0$或$3\\le x\\le4\\}$。所以$A\\cap B=\\{x\\mid-1\\le x\\le0$或$3\\le x\\le4\\}\\cap\\{x\\mid x>\\frac12\\}=\\{x\\mid3\\le x\\le4\\}$，即$A\\cap B=[3,4]$.\n\n一课一题 一元二次不等式\n恒成立问题\n【探究一】\n【例1】【解析】(1)当$k=0$时，$9>0$恒成立，符合题意；当$k\\ne0$时，要使$kx^2-6kx+9\\ge0$对任意$x\\in\\mathbf R$恒成立，只需$\\begin{cases}k>0,\\\\\\Delta=36k^2-4\\times9k\\le0,\\end{cases}$ 解得$0<k\\le1$。综上实数$k$的取值范围是$[0,1]$。故选A.\n(2)当$k=0$时，不等式即为$-3<0$，不等式恒成立；\n当$k\\ne0$时，若不等式恒成立，则$\\begin{cases}k<0,\\\\\\Delta=k^2+24k<0,\\end{cases}$ 解得$-24<k<0$。综上，$-24<k\\le0$，故选ACD.\n【答案】 (1)A (2)ACD\n\n【探究二】\n【例2】【解】 原不等式等价于$0<2kx^2+kx-\\frac38<1$对任意$x\\in[1,2]$恒成立。若$x\\in[1,2]$,\n则$2x^2+x\\in[3,10]$，将$2kx^2+kx-\\frac38>0$变形为$k>\\frac{3}{8(2x^2+x)}$，$y=\\frac{3}{8(2x^2+x)}$在$x\\in[1,2]$上的最大值为$\\frac{3}{8\\times3}=\\frac18$，所以$k>\\frac18$.\n将$2kx^2+kx-\\frac38<1$变形为$k<\\frac{11}{8(2x^2+x)}$，$y=\\frac{11}{8(2x^2+x)}$在$x\\in[1,2]$上的最小值为$\\frac{11}{8\\times10}=\\frac{11}{80}$，所以$k<\\frac{11}{80}$。则实数$k$的取值范围为$\\left(\\frac18,\\frac{11}{80}\\right)$。\n\n【探究三】\n【例3】【解】 若不等式对任意$0\\le k\\le1$恒成立，则$(2x^2+x)k-\\frac38<0$，\n即$\\begin{cases}(2x^2+x)\\times1-\\frac38<0,\\\\(2x^2+x)\\times0-\\frac38<0,\\end{cases}$ 解得$-\\frac34<x<\\frac14$.\n所以实数$x$的取值范围为$\\left(-\\frac34,\\frac14\\right)$。\n\n【探究四】\n【例4】【解】 记$f(x)=2kx^2+kx-\\frac38$，若恰有一个整数$x$使得不等式恒成立，则$k>0$。因为$-\\frac38<0$，且$f(x)=2kx^2+kx-\\frac38$图象的对称轴为直线$x=-\\frac{k}{4k}=-\\frac14$，所以该整数解为$x=0$。结合二次函数$f(x)=2kx^2+kx-\\frac38(k>0)$的图象，可得$\\begin{cases}f(1)\\ge0,\\\\f(-1)\\ge0,\\end{cases}$ 即$\\begin{cases}3k-\\frac38\\ge0,\\\\k-\\frac38\\ge0,\\end{cases}$ 解得$k\\ge\\frac38$。所以实数$k$的取值范围是$\\left[\\frac38,+\\infty\\right)$。\n\n【尝试训练】\n1.解析:选D.因为命题$p:\\forall x\\in\\mathbf R,ax^2+2x+3>0$为真命题，即不等式$ax^2+2x+3>0$的解集为$\\mathbf R$。若$a=0$，则不等式$ax^2+2x+3>0$可化为$2x+3>0$，解得$x>-\\frac32$，不等式的解集不是$\\mathbf R$，不符合题意；若$a\\ne0$，则根据一元二次不等式解集的形式可知$\\begin{cases}a>0,\\\\\\Delta=2^2-12a<0,\\end{cases}$ 解得$a>\\frac13$.\n综上可知，$a>\\frac13$.\n2.解析:选B.由题可得$\\forall x\\in\\mathbf R,2kx^2-2kx-1<0$是真命题，当$k=0$时，不等式显然成立。当$k\\ne0$时，可知函数$y=2kx^2-2kx-1$的图象恒在$x$轴下方，则$\\begin{cases}k<0,\\\\\\Delta=4k^2+8k<0,\\end{cases}$ 解得$-2<k<0$。综上可得$-2<k\\le0$.\n3.解析:选C.由$x^2-(m+3)x+2m+2<0$【待核对】，得$(x-2)(x-(m+1))\\le0$。因为该不等式的整数解恰有4个，则$-2<m+1\\le-1$或$5\\le m+1<6$，所以$-3<m\\le-2$或$4\\le m<5$.\n4.解:把不等式的左端看成关于$a$的函数，记$f(a)=(x-2)a+x^2-4x+4,a\\in[-1,1]$，故由$f(a)>0$对于任意的$a\\in[-1,1]$恒成\n立，得$\\begin{cases}f(-1)>0,\\\\f(1)>0,\\end{cases}$ 即$\\begin{cases}x^2-5x+6>0,\\\\x^2-3x+2>0,\\end{cases}$ 解得$x<1$或$x>3$.\n\n第二章 函数\n第1讲 函数的概念及其表示\n必备知识 自主排查\n【知识梳理】\n①解析法 ②定义域 ③对应关系 ④不同 ⑤对应关系\n【自我诊断】\n1.(1)$\\surd$ (2)$\\times$ (3)$\\surd$ (4)$\\times$\n2. AD\n3.解析:选C.令$t=\\frac1x,t\\ne0$且$t\\ne-1$.则有$x=\\frac1t$，所以$f(t)=\\frac{1}{1+\\frac1t}=\\frac{t}{t+1},t\\ne0$且$t\\ne-1$，所以$f(x)=\\frac{x}{x+1},x\\ne0$且$x\\ne-1$.\n4.解析:由$\\begin{cases}1-x\\ge0,\\\\x+3\\ge0,\\end{cases}$ 解得$-3\\le x\\le1$，所以$f(x)$的定义域为$[-3,1]$.\n答案:$[-3,1]$\n5.解析:因为$f(-3)=\\sqrt{-3+3}=0$，所以$f(f(-3))=f(0)=\\frac12$.\n答案:$\\frac12$\n核心考点 师生共研\n【考点一】\n【例1】【解析】 (1)由题意得$\\begin{cases}1-x>0,\\\\x+1>0,\\\\x\\ne0,\\end{cases}$ 解得$-1<x<0$或$0<x<1$。所以该函数的定义域是$(-1,0)\\cup(0,1)$.\n(2)由函数$y=f(2x-1)$的定义域是$[-1,3]$，得$-1\\le x\\le3$，则$-3\\le2x-1\\le5$，因此在函数$y=\\frac{f(x)}{\\sqrt{x+2}}$中有$\\begin{cases}-3\\le x\\le5,\\\\x+2>0,\\end{cases}$ 解得$-2<x\\le5$，所以$y=\\frac{f(x)}{\\sqrt{x+2}}$的定义域为$(-2,5]$.\n【答案】 (1)C (2)A\n训练 解析:由题意得$\\begin{cases}x+a\\ge0,\\\\x-b\\ne0,\\end{cases}$ 则$\\begin{cases}x\\ge-a,\\\\x\\ne b.\\end{cases}$ 因为函数$f(x)=\\frac{\\sqrt{x+a}}{x-b}$的定义域为$[3,+\\infty)$，所以$-a=3,b<3$，即$a=-3,b<3$。\n答案:$-3\\ (-\\infty,3)$【待核对】\n【考点二】\n【例2】【解】 (1)令$1-\\sqrt{x}=t,t\\in(-\\infty,1]$，则$x=(1-t)^2$，所以$f(t)=1-(1-t)^2=2t-t^2,t\\in(-\\infty,1]$. 即$f(x)=2x-x^2,x\\in(-\\infty,1]$.\n(2)设$f(x)=ax^2+bx+c(a\\ne0)$，则$f'(x)=2ax+b$，所以$2ax+b=2x+2$，则$a=1,b=2$，所以$f(x)=x^2+2x+c$.\n又$x^2+2x+c=0$有两个相等实根，所以$\\Delta=4-4c=0$，则$c=1$.\n故$f(x)=x^2+2x+1$.\n(3)因为$f(x)-2f(-x)=2x$，①\n所以$f(-x)-2f(x)=-2x$，②\n由①+②×2化简得，$f(x)=\\frac{2}{3}x$.",
+  "figures": [],
+  "uncertain": [
+    "左栏例4 C选项中 $\\lvert x-2\\rvert\\ge1$ 的绝对值符号略模糊，已按绝对值转录，见正文【待核对】。",
+    "中栏第3题解析中 $x^2-(m+3)x+2m+2<0$ 的不等号略模糊，可能为 $\\le$，见正文【待核对】。",
+    "右栏“训练”答案 $-3\\ (-\\infty,3)$ 的书写格式略模糊，见正文【待核对】。"
+  ],
+  "source": {
+    "asset": "book/answers/pages/008.webp",
+    "sha256": "1c19bd83e40b5d74343b8b02d47ca3e222236b0b831ce720991aa2528ca9e680"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 16160,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 17511
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 63,
+  "kind": "transcription",
+  "markdown": "(3)函数 $y=\\sin \\frac{\\pi}{4}$ 的导数为 $y'=\\cos \\frac{\\pi}{4}$. （    ）\n\n(4)曲线的切线与曲线不一定只有一个公共点. （    ）\n\n2.(选择性必修第二册 $P_{78}T_2$ 改编)下列函数求导正确的是 （    ）\n\nA. $(\\sin x-\\sin \\frac{\\pi}{6})'=\\cos x-\\sin \\frac{\\pi}{6}$\n\nB. $(x\\cos x)'=\\cos x-x\\sin x$\n\nC. $(e^{2x})'=2e^x$\n\nD. $(2^x+x^2)'=2^x+2x$\n\n3. 如图，直线 $l$ 是曲线 $y=f(x)$ 在点 $(5,6)$ 处的切线，则 $f'(5)=\\underline{\\qquad}$.\n\n![题3图：曲线 $y=f(x)$ 与切线 $l$，点 $(5,6)$，原点 $O$，刻度 $2,5,6$](figure:fig1)\n\n4.(选择性必修第二册 $P_{78}T_3$ 改编)曲线 $f(x)=e^x+\\frac{1}{x}$ 在 $x=1$ 处的切线方程为 $\\underline{\\qquad}$.\n\n5. (用结论)观察 $(x^2)'=2x,(x^4)'=4x^3,(\\cos x)'=-\\sin x$，由归纳推理可得：若定义在 $\\mathbf{R}$ 上的函数 $f(x)$ 满足 $f(-x)=f(x)$，记 $g(x)$ 为 $f(x)$ 的导函数，则 $g(-x)=\\underline{\\qquad}$.\n\n## 核心考点·师生共研\n\n### 考点一 导数的基本概念\n\n**例1** 若函数 $f(x)$ 在 $x=1$ 处的导数为 $2$，则\n$$\\lim_{\\Delta x\\to 0}\\frac{f(1+\\Delta x)-f(1)}{2\\Delta x}=$$\n（    ）\n\nA. $2$ \\quad B. $1$ \\quad C. $\\frac{1}{2}$ \\quad D. $6$\n\n**【感悟进阶】** 求函数 $y=f(x)$ 在 $x=x_0$ 处的导数的步骤\n\n(1)求平均变化率 $\\frac{\\Delta y}{\\Delta x}=\\frac{f(x_0+\\Delta x)-f(x_0)}{\\Delta x}$；\n\n(2)求瞬时变化率，即取极限 $\\lim_{\\Delta x\\to 0}\\frac{\\Delta y}{\\Delta x}$，得到 $f'(x_0)$。\n\n**训练** 1. 一个港口的某一观测点的水位在退潮的过程中，水面高度 $y$(单位：cm)关于时间 $t$(单位：s)的函数为 $y=h(t)=\\frac{100}{2t+1}$，当 $t=3$ 时，水面下降的速度为 （    ）\n\nA. $-\\frac{200}{49}$ cm/s \\quad B. $\\frac{200}{49}$ cm/s\n\nC. $-\\frac{100}{49}$ cm/s \\quad D. $\\frac{100}{49}$ cm/s\n\n2. $\\lim_{h\\to 0}\\frac{\\sin(x+2h)-\\sin x}{h}=$ （    ）\n\nA. $0$ \\quad B. $2\\cos x$\n\nC. $\\cos 2x$ \\quad D. $2\\cos 2x$\n\n### 考点二 导数的运算\n\n**例2** 求下列函数的导数.\n\n(1)$y=x^2+\\log_3 x$；(2)$y=x^2\\sin x$；\n\n(3)$y=1+\\cos^2 x$；(4)$y=\\frac{e^{2x+1}}{x}$.\n\n**【感悟进阶】** (1)求函数的导数要准确地把函数拆分成基本初等函数的和、差、积、商，再利用运算法则求导。\n\n(2)抽象函数求导，恰当赋值是关键，然后活用方程思想求解。\n\n(3)复合函数求导，应由外到内逐层求导，必要时要进行换元。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        615,
+        30,
+        835,
+        140
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/063-fig1.webp",
+      "kind": "source-detail",
+      "width": 570,
+      "height": 342,
+      "sourceDetail": "book/typeset/main/figures/063-fig1.webp",
+      "cropPixels": [
+        1046,
+        69,
+        1616,
+        411
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/063.webp",
+    "sha256": "b7659df59554b8d3d94cda5052c93952553c8929a54dcc027096fa292a00d4ca"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 13234,
+      "completion_tokens_details": {
+        "reasoning_tokens": 12141
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 14585
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

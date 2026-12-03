@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 3,
+  "kind": "transcription",
+  "markdown": "# 第一部分 教材拓展\n\n## 拓展 1 集合中元素的个数——容斥原理\n\n人教 A 版必修第一册 $P_{15}$ 阅读与思考：\n\n在研究集合时，经常遇到有关集合中元素的个数问题，一般地，若有限集合 $A=\\{a_1,a_2,\\cdots,a_n\\}$，将 $A$ 中的元素个数记为 $\\operatorname{card}(A)=n$。\n\n关于集合中的元素个数有下面的关系：\n\n**二元容斥原理**\n\n![韦恩图：左圆 $A$，右圆 $B$，交集 $A\\cap B$](figure:fig1)\n\n$$\\operatorname{card}(A\\cup B)=\\operatorname{card}(A)+\\operatorname{card}(B)-\\operatorname{card}(A\\cap B)；$$\n\n**三元容斥原理**\n\n$$\\operatorname{card}(A\\cup B\\cup C)=\\operatorname{card}(A)+\\operatorname{card}(B)+\\operatorname{card}(C)-\\operatorname{card}(A\\cap B)-\\operatorname{card}(A\\cap C)-\\operatorname{card}(B\\cap C)+\\operatorname{card}(A\\cap B\\cap C)。$$\n\n如果把 $A,B$ 看成事件，则 $P(A\\cup B)=P(A)+P(B)-P(AB)$，称为事件概率容斥原理。\n\n**典例剖析**\n\n【典例】（2026·上饶模拟）某校校园文化节拟开展“笔墨飘香书汉字”书法大赛，全校共有 37 名同学提交了作品进行参赛，有 20 人提交了楷书作品，有 14 人提交了隶书作品，有 16 人提交了行书作品，同时提交楷书作品和隶书作品的有 4 人，同时提交楷书作品和行书作品的有 5 人，同时提交隶书作品和行书作品的有 6 人，则同时提交三种作品的有（    ）\n\nA. 4 人　　B. 3 人\nC. 2 人　　D. 1 人\n\n**尝试练习**\n\n1. 高一某班共有 45 名学生，该班参加数学强基班的学生有 25 人，参加物理强基班的学生有 18 人，既参加数学强基班又参加物理强基班的学生有 8 人，则既没有参加数学强基班又没有参加物理强基班的学生有（    ）\n\nA. 10 人　　B. 11 人\nC. 12 人　　D. 13 人\n\n2. （2023·全国甲卷）某地的中学生中有 60% 的同学爱好滑冰，50% 的同学爱好滑雪，70% 的同学爱好滑冰或爱好滑雪，在该地的中学生中随机调查一位同学，若该同学爱好滑雪，则该同学也爱好滑冰的概率为（    ）\n\nA. 0.8　　B. 0.6\nC. 0.5　　D. 0.4\n\n## 拓展 2 互为反函数的两个函数图象间的关系\n\n人教 A 版必修第一册 $P_{135}$ 探究与发现：\n\n指数函数 $y=a^x$（$a>0$，且 $a\\ne1$）与对数函数 $y=\\log_a x$（$a>0$，且 $a\\ne1$）互为反函数，图象关于直线 $y=x$ 对称。也就是说，指数函数 $y=a^x$（$a>0$，且 $a\\ne1$）的图象上任意一点 $P(x_0,y_0)$ 关于直线 $y=x$ 的对称点 Q 在对数函数 $y=\\log_a x$（$a>0$，且 $a\\ne1$）的图象上，可以从指数式与对数式的互化关系及对数函数的定义上来直观解释（注意双箭头与单箭头）。\n\n指数式与对数式互化（双箭头）：\n\n$$a^x=y \\iff x=\\log_a y$$\n\n交换自变量与因变量的字母 $x,y$（原图单箭头及上下连线）：\n\n$$x=\\log_a y \\xrightarrow{\\text{交换 }x,y} y=\\log_a x$$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        201,
+        366,
+        331,
+        434
+      ],
+      "caption": "韦恩图：左圆 $A$，右圆 $B$，交集 $A\\cap B$",
+      "src": "book/typeset/extension/figures/003-fig1.svg",
+      "kind": "source-trace",
+      "width": 225,
+      "height": 165,
+      "sourceDetail": "book/typeset/extension/figures/003-fig1.webp",
+      "cropPixels": [
+        350,
+        900,
+        575,
+        1065
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-0.jpg",
+      "traceSourceSha256": "17a06e63cc95e95173b78f747483c61c0219216a335482700474ea265241dd9c",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-0.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/003.webp",
+    "sha256": "6c55a4287c66b1a5ca6e2fc77471ad6e08cf24ec037de1eeea9e52b323e0731d"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 14284,
+      "completion_tokens_details": {
+        "reasoning_tokens": 13216
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 15635
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "放大原页核对指数式/对数式的双箭头及变量交换连线，转为两组公式文字；原图单箭头表示交换变量，不作为同一组变量的普通蕴含。例题和练习条件未变。",
+        "evidence": "tmp/typeset/review-detail/extension-round7/003-text-detail.png"
+      },
+      {
+        "date": "2026-12-03",
+        "note": "逐幅按源页重新定位配图，核对标签、完整边界、连线和实虚线；裁剪证据在各图sourceReviewEvidence。照片保留源图，线稿按源笔画矢量化，输出另行核对。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 58,
+  "kind": "transcription",
+  "markdown": "### B 综合运用\n\n10. 若数列 $\\{a_n\\}$ 满足 $a_{n+1}=3a_n+2$，则称 $\\{a_n\\}$ 为“$\\lambda$数列”，已知数列 $\\left\\{\\frac{1}{b_n}-1\\right\\}$ 为“$\\lambda$数列”，且 $b_1=2$，则 $b_4=$ (   )\n\nA. $\\frac{2}{81}$　　B. $\\frac{2}{27}$　　C. $\\frac{1}{8}$　　D. $\\frac{1}{4}$\n\n11. (2026·长沙月考)已知 $S_n$ 为数列 $\\{a_n\\}$ 的前 $n$ 项和，且 $S_n=2a_n-2$，若 $\\lambda a_n\\geqslant 2\\log_2 a_n+3$ 对任意正整数 $n$ 恒成立，则实数 $\\lambda$ 的最小值为 (   )\n\nA. $4$　　B. $\\frac{7}{2}$　　C. $3$　　D. $\\frac{5}{2}$\n\n12. (多选)(2026·重庆期中)已知等比数列 $\\{a_n\\}$ 的公比 $q=-\\frac{1}{2}$，其前 $n$ 项和记为 $S_n$，且 $S_6=21$，则 (   )\n\nA. $a_4a_8=1$　　B. $a_n\\geqslant a_2$\n\nC. $S_n\\leqslant 21$　　D. $S_n\\geqslant 16$\n\n13. (15分)(2026·厦门模拟)已知数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，满足 $S_n+a_n=n+3$。\n\n(1)证明：数列 $\\{a_n-1\\}$ 是等比数列；(7分)\n\n(2)记数列 $\\left\\{\\frac{a_n}{a_n-1}\\right\\}$ 的前 $n$ 项和为 $T_n$，求满足 $T_n>2\\,026$ 的最小正整数 $n$ 的值。(8分)\n\n### C 素养提升\n\n14. (2026·合肥诊断)已知 $n$ 为正整数，有穷数列 $a_k=2^k(1\\leqslant k\\leqslant n,\\ k\\in\\mathbb{N}^*)$ 中所有可能的乘积 $a_ia_j(1\\leqslant i\\leqslant j\\leqslant n)$ 的和记为 $T_n$，例如，当 $n=3$ 时，$T_3=a_1^2+a_1a_2+a_1a_3+a_2^2+a_2a_3+a_3^2=140$，则 $T_n=$________。",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/058.webp",
+    "sha256": "864e8f3268365fe9aaadb6ca3e991d71ca3e4875f9ad36882907c2a4df864dd1"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6681,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6016
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11149
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 88,
+  "kind": "transcription",
+  "markdown": "3. (15分)(2026·长春质量监测)已知 $F$ 为抛物线 $C:y^2=2px(p>0)$ 的焦点，$O$ 为坐标原点，过焦点 $F$ 作一条直线 $l_0$ 交 $C$ 于 $A,B$ 两点，点 $M$ 在 $C$ 的准线 $l$ 上，且直线 $MF$ 的斜率为 $-1$，$\\triangle OFM$ 的面积为 $1$。\n\n(1)求抛物线 $C$ 的方程；(5分)\n\n(2)试问在 $l$ 上是否存在定点 $N$，使得直线 $NA$ 与 $NB$ 的斜率之和等于直线 $NF$ 斜率的平方？若存在，求出点 $N$ 的坐标；若不存在，请说明理由。(10分)\n\n4. (17分)(2026·金华模拟)已知 $A(2,0)$ 和 $B\\left(1,\\frac{\\sqrt{3}}{2}\\right)$ 为椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 上两点。\n\n(1)求椭圆 $C$ 的离心率；(4分)\n\n(2)过点 $(-1,0)$ 的直线 $l$ 与椭圆 $C$ 交于 $D,E$ 两点($D,E$ 不在 $x$ 轴上)。\n\n①若 $\\triangle ADE$ 的面积为 $\\sqrt{5}$，求直线 $l$ 的方程；(6分)\n\n②直线 $AD$ 和 $AE$ 分别与 $y$ 轴交于 $M,N$ 两点，求证：以 $MN$ 为直径的圆被 $x$ 轴截得的弦长为定值。(7分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/088.webp",
+    "sha256": "9cc62a627e2d3f48ca9216ca80f464c72b27bb47c53d998276e5c88b5fedaf56"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "prompt_tokens": 1367,
+      "completion_tokens": 1656,
+      "total_tokens": 3023,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1207
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

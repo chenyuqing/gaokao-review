@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 55,
+  "kind": "transcription",
+  "markdown": "一题一课 空间几何体的截面问题\n\n[探究一]\n[例1][解析] 如图所示。![例1图](figure:fig1) 在正方体中，$BD\\perp AC$，$BD\\perp AA_1$，又$AC\\cap AA_1=A$，$AC,AA_1\\subset$平面$AA_1C_1C$，则$BD\\perp$平面$AA_1C_1C$，又$AC_1\\subset$平面$AA_1C_1C$，则$BD\\perp AC_1$，同理，$BA_1\\perp AC_1$，又$BD\\cap BA_1=B$，$BD,BA_1\\subset$平面$BDA_1$，所以$AC_1\\perp$平面$BDA_1$，同理，$AC_1\\perp$平面$CB_1D_1$，由直线与平面垂直的性质得与平面$BDA_1$和平面$CB_1D_1$平行的平面都与$AC_1$垂直，由图知在平面$BDA_1$和平面$CB_1D_1$之间的平面，截正方体所得截面的形状为六边形；在平面$BDA_1$和平面$CB_1D_1$之外的平面，截正方体所得截面的形状为三角形。\n[答案] AD\n[探究二]\n[例2][解析] (1)如图所示。![例2图](figure:fig2) 在三棱锥$P-ABC$中，过$E$分别作$EF\\parallel AB$，$EH\\parallel PC$，过点$H$作$HG\\parallel AB$，连接$FG$，可得$EF\\parallel HG$，故$E,F,G,H$四点共面。因为$AB\\subset$平面$EFGH$，$EF\\subset$平面$EFGH$，所以$AB\\parallel$平面$EFGH$，同理可证，$PC\\parallel$平面$EFGH$，因为$PC\\subset$平面$PBC$，平面$PBC\\cap$平面$EFGH=FG$，所以$PC\\parallel FG$，故$EH\\parallel FG$，所以截面即为平行四边形$EFGH$，又由$E$为线段$AP$上靠近点$P$的三等分点，且$AB+2PC=9$，所以$EF=\\frac{1}{3}AB$，$EH=\\frac{2}{3}PC$，所以平行四边形$EFGH$的周长为$2(EF+EH)=\\frac{2}{3}(AB+2PC)=6$。\n(2)如图，![例2(2)图](figure:fig3) 延长$GF$交$B_1B$的延长线于点$N$，连接$EN$交$AB$于点$P$，则$P$为$AB$的中点，连接$PF$，取$D_1C_1$的中点$K$，$D_1A_1$的中点$J$，连接$KG,EJ,KJ$，则$KG\\parallel EP,EJ\\parallel GF,KJ\\parallel PF$，故平面$EFG$截正方体所得的截面图形为正六边形，且边长为$\\frac{\\sqrt{2}}{2}$，所以截面面积为$6\\times\\frac{1}{2}\\times\\frac{\\sqrt{2}}{2}\\times\\frac{\\sqrt{2}}{2}\\times\\frac{\\sqrt{3}}{2}=\\frac{3\\sqrt{3}}{4}$。\n[答案] (1)B (2)$\\frac{3\\sqrt{3}}{4}$\n[尝试训练]\n1.解析：选C。如图，![尝试训练1图](figure:fig4) 设$AB=6$，分别延长$AE$，$A_1B_1$交于点$G$，此时$B_1G=3$，连接$FG$交$B_1C_1$于$H$，连接$EH$，设平面$AEF$与平面$DCC_1D_1$的交线为$l$，则$F\\in l$。因为平面$ABB_1A_1\\parallel$平面$DCC_1D_1$，平面$AEF\\cap$平面$ABB_1A_1=AE$，平面$AEF\\cap$平面$DCC_1D_1=l$，所以$l\\parallel AE$，设$l\\cap D_1D=I$，则$FI\\parallel AE$，此时$\\triangle FDI\\sim\\triangle ABE$，故$DI=\\frac{4}{3}$，连接$AI$，所以五边形$AIFHE$为所求截面图形。\n2.解析：选D。如图所示，![解析2图](figure:fig5) 面积最大的截面四边形为等腰梯形$MNCA$，其中$MN=\\sqrt{2}$，$AC=2\\sqrt{2}$，$AM=CN=\\sqrt{5}$，高为$h=\\sqrt{5-\\frac{1}{2}}=\\frac{3\\sqrt{2}}{2}$，故面积为$\\frac{1}{2}\\times(\\sqrt{2}+2\\sqrt{2})\\times\\frac{3\\sqrt{2}}{2}=\\frac{9}{2}$。\n3.解析：选D。在平面$CDD_1C_1$中，延长$CM$，$C_1D_1$交于点$P$，连接$PN$，交$A_1D_1$于$Q$。![解析3图](figure:fig6) 在$\\triangle PCC_1$中，$D_1M\\parallel CC_1$，$D_1M=\\frac{1}{2}CC_1$，则$D_1P=C_1D_1$，又在$\\triangle PC_1N$中，$D_1Q\\parallel NC_1$，$D_1P=C_1D_1$，则$D_1Q=\\frac{1}{2}NC_1=\\frac{1}{4}B_1C_1=\\frac{1}{2}$。\n4.解析：选C。如图1，$E,F,G$分别为正四面体棱的中点，此时它的四个顶点到截面$EFG$的距离相等，$\\triangle EFG$是边长为2的等边三角形，$S_{\\triangle EFG}=\\sqrt{3}$，这样的截面有4个。如图2，$E,F,M,N$分别为正四面体棱的中点，此时它的四个顶点到截面$EFMN$的距离相等，四边形$EFMN$是边长为2的正方形，$S_{\\text{四边形}EFMN}=4$，这样的截面有3个。所以满足条件的截面的面积之和为$12+4\\sqrt{3}$。![图1](figure:fig7) ![图2](figure:fig8)\n5.解析：由题意可知过$A,M,C_1$三点的平面截该三棱柱所得截面的周长即$\\triangle AMC_1$的周长，因为直三棱柱$ABC-A_1B_1C_1$的各侧面均为矩形，所以$AC_1=\\sqrt{AC^2+CC_1^2}=\\sqrt{14}$，直三棱柱$ABC-A_1B_1C_1$的部分侧面展开图如图所示，![解析5图](figure:fig9) 则在矩形$ACC_1A_1$中，$AM+MC_1\\geqslant AC_1=\\sqrt{AC^2+CC_1^2}=3\\sqrt{2}$，所以过$A,M,C_1$三点的平面截该三棱柱所得截面的最小周长为$3\\sqrt{2}+\\sqrt{14}$。\n答案：$3\\sqrt{2}+\\sqrt{14}$\n第5讲 空间直线、平面的垂直\n必备知识 自主排查\n【知识梳理】\n①任意一条 ②相交 ③平行 ④直二面角\n⑤垂线 ⑥交线\n【自我诊断】\n1. (1)$\\times$ (2)$\\times$ (3)$\\times$ (4)$\\times$\n2.解析：选B。因为三角形的两边$AC,BC$有交点$C$，且直线$l$和$AC,BC$同时垂直，所以该直\n线垂直于$\\triangle ABC$所在平面，故该直线$l$与$AB$垂直。\n3.解析：选ABD。对于A，若$m\\perp\\alpha$，则取$\\alpha$内任意两条相交直线$a,b$，使得$m\\perp a,m\\perp b$，又$m\\parallel n$，则$n\\perp a,n\\perp b$，由线面垂直的判定定理得$n\\perp\\alpha$，故A正确；对于B，一条直线垂直于两个平行平面中的一个平面，则也垂直于另一个平面，故B正确；对于C，若$\\alpha\\perp\\beta,m\\perp\\alpha$，则$m\\parallel\\beta$或$m\\subset\\beta$，故C错误；对于D，两个相交平面同时垂直于第三个平面，则它们的交线也垂直于第三个平面，D正确。\n4.解析：因为$PA\\perp$平面$ABC$，且$PA\\subset$平面$PAB$，所以平面$PAB\\perp$平面$ABC$。同理，平面$PAC\\perp$平面$ABC$。由$PA\\perp$平面$ABC$，得$PA\\perp BC$，又$BC\\perp AC$，$PA\\cap AC=A$，$PA,AC\\subset$平面$PAC$，所以$BC\\perp$平面$PAC$。因为$BC\\subset$平面$PBC$，所以平面$PBC\\perp$平面$PAC$。综上，题图中相互垂直的平面有3对。\n答案：3\n5.解析：因为$PO\\perp\\alpha$，$OA,OB,OC\\subset\\alpha$，所以$PO\\perp OA,PO\\perp OB,PO\\perp OC$，即$\\angle POA=\\angle POB=\\angle POC=90^\\circ$，因为$PA=PB=PC$，所以$\\triangle POA\\cong\\triangle POB\\cong\\triangle POC$，所以$OA=OB=OC$，所以点$O$是$\\triangle ABC$的外心。\n答案：外【待核对】\n核心考点 师生共研\n[考点一]\n[例1][证明] (1)因为$BP\\perp$平面$ADP$，$AD\\subset$平面$ADP$，所以$BP\\perp AD$，因为$AD\\perp AB$，$AB\\cap BP=B$，$AB,BP\\subset$平面$ABP$，所以$AD\\perp$平面$ABP$。\n(2)因为四边形$ABCD$是正方形，所以$BC\\perp AB$，因为$AB=BP=\\frac{\\sqrt{2}}{2}AP$，所以$AB^2+BP^2=AP^2$，所以$AB\\perp BP$。又因为$BC\\cap BP=B$，$BC,BP\\subset$平面$PBC$，所以$AB\\perp$平面$PBC$。因为$PC\\subset$平面$PBC$，所以$AB\\perp PC$。\n[训练]证明：因为$AB\\perp$平面$PAD$，$AE\\subset$平面$PAD$，所以$AE\\perp AB$，又$AB\\parallel CD$，所以$AE\\perp CD$。因为$AD=AP$，$E$是$PD$的中点，所以$AE\\perp PD$。又$CD\\cap PD=D$，$CD,PD\\subset$平面$PCD$，所以$AE\\perp$平面$PCD$。因为$MN\\perp AB$，$AB\\parallel CD$，所以$MN\\perp CD$。又因为$MN\\perp PC$，$PC\\cap CD=C$，$PC,CD\\subset$平面$PCD$，所以$MN\\perp$平面$PCD$，所以$AE\\parallel MN$。\n[考点二]\n[例2][证明] (1)因为$PA=PD$，$E$为$AD$的中点，所以$PE\\perp AD$，因为底面$ABCD$为矩形，所以$BC\\parallel AD$，所以$PE\\perp BC$。\n(2)因为底面$ABCD$为矩形，所以$AB\\perp AD$，又因为平面$PAD\\perp$平面$ABCD$，平面$PAD\\cap$平面$ABCD=AD$，$AB\\subset$平面$ABCD$，所以$AB\\perp$平面$PAD$。又$PD\\subset$平面$PAD$，所以$AB\\perp PD$。又因为$PA\\perp PD$，且$PA\\cap AB=A$，$PA,AB\\subset$平面$PAB$，所以$PD\\perp$平面$PAB$。又$PD\\subset$平面$PCD$，所以平面$PAB\\perp$平面$PCD$。\n[训练]证明：在三棱柱$ABC-A_1B_1C_1$中，四边形$BCC_1B_1$为平行四边形，因为$BC=CC_1$，",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        248,
+        40,
+        332,
+        138
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/055-fig1.webp",
+      "kind": "source-detail",
+      "width": 176,
+      "height": 253,
+      "sourceDetail": "book/typeset/answers/figures/055-fig1.webp",
+      "cropPixels": [
+        414,
+        93,
+        590,
+        346
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        242,
+        188,
+        330,
+        282
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/055-fig2.webp",
+      "kind": "source-detail",
+      "width": 172,
+      "height": 257,
+      "sourceDetail": "book/typeset/answers/figures/055-fig2.webp",
+      "cropPixels": [
+        409,
+        441,
+        581,
+        698
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        242,
+        358,
+        334,
+        482
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/055-fig3.webp",
+      "kind": "source-detail",
+      "width": 179,
+      "height": 318,
+      "sourceDetail": "book/typeset/answers/figures/055-fig3.webp",
+      "cropPixels": [
+        413,
+        871,
+        592,
+        1189
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        242,
+        533,
+        334,
+        641
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/055-fig4.webp",
+      "kind": "source-detail",
+      "width": 173,
+      "height": 284,
+      "sourceDetail": "book/typeset/answers/figures/055-fig4.webp",
+      "cropPixels": [
+        415,
+        1304,
+        588,
+        1588
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        520,
+        25,
+        644,
+        126
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/055-fig5.webp",
+      "kind": "source-detail",
+      "width": 239,
+      "height": 258,
+      "sourceDetail": "book/typeset/answers/figures/055-fig5.webp",
+      "cropPixels": [
+        885,
+        56,
+        1124,
+        314
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        516,
+        168,
+        644,
+        284
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/055-fig6.webp",
+      "kind": "source-detail",
+      "width": 244,
+      "height": 302,
+      "sourceDetail": "book/typeset/answers/figures/055-fig6.webp",
+      "cropPixels": [
+        880,
+        408,
+        1124,
+        710
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        396,
+        427,
+        490,
+        522
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/055-fig7.webp",
+      "kind": "source-detail",
+      "width": 194,
+      "height": 258,
+      "sourceDetail": "book/typeset/answers/figures/055-fig7.webp",
+      "cropPixels": [
+        677,
+        1029,
+        871,
+        1287
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig8",
+      "bbox": [
+        516,
+        427,
+        614,
+        522
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/055-fig8.webp",
+      "kind": "source-detail",
+      "width": 198,
+      "height": 259,
+      "sourceDetail": "book/typeset/answers/figures/055-fig8.webp",
+      "cropPixels": [
+        876,
+        1028,
+        1074,
+        1287
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig9",
+      "bbox": [
+        516,
+        541,
+        644,
+        648
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/055-fig9.webp",
+      "kind": "source-detail",
+      "width": 242,
+      "height": 283,
+      "sourceDetail": "book/typeset/answers/figures/055-fig9.webp",
+      "cropPixels": [
+        882,
+        1313,
+        1124,
+        1596
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [
+    "右栏“答案：外”后疑缺“心”字，位置约右栏中下部。"
+  ],
+  "source": {
+    "asset": "book/answers/pages/055.webp",
+    "sha256": "0b6c34b737453b5f2803f0173c1dd3b4b96d05be6cdb60a41ef0c9fac1b7a2dc"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 18585,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 19936
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

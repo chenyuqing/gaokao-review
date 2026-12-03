@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 93,
+  "kind": "transcription",
+  "markdown": "周测十八\n\n（满分：100分　时间：80分钟）\n\n一、单项选择题（本题共6小题，每小题5分，共30分.在每小题给出的四个选项中，只有一项是符合题目要求的.）\n\n1. 某中学初中部共有120名教师，高中部共有150名教师，其性别比例如图所示，则该校女教师的人数为（　　）\n\n![题1性别比例饼图](figure:fig1)\n\nA. $128$　　B. $144$\nC. $174$　　D. $167$\n\n2. 数据 $7,3,6,5,10,14,9,8,12$ 的第$60$百分位数为（　　）\n\nA. $14$　　B. $9.5$　　C. $8$　　D. $9$\n\n3. 为了调查学生对网络课程的热爱程度，研究人员随机调查了相同数量的男、女学生，发现有$80\\%$的男生喜欢网络课程，有$40\\%$的女生不喜欢网络课程，若依据小概率值$\\alpha=0.001$的独立性检验，认为是否喜欢网络课程与性别无关，依据小概率值$\\alpha=0.01$的独立性检验，认为是否喜欢网络课程与性别有关，则被调查的男、女学生总数量可能为（　　）\n\n附：$$\\chi^2=\\frac{n(ad-bc)^2}{(a+b)(c+d)(a+c)(b+d)}$$，其中 $n=a+b+c+d$.\n\n| $\\alpha$ | 0.1 | 0.05 | 0.01 | 0.001 |\n|---|---|---|---|---|\n| $x_\\alpha$ | 2.706 | 3.841 | 6.635 | 10.828 |\n\nA. $130$　　B. $190$\nC. $240$　　D. $250$\n\n4. 某企业2025年12个月的收入与支出数据的折线图如图.已知利润$=$收入$-$支出，根据该折线图，下列说法错误的是（　　）\n\n![题4收入与支出折线图](figure:fig2)\n\nA. 该企业2025年1月至6月的总利润低于2025年7月至12月的总利润\nB. 该企业2025年1月至6月的平均收入低于2025年7月至12月的平均收入\nC. 该企业2025年9月至12月的支出持续增长\nD. 该企业2025年11月份的月利润最大\n\n5. （2025·金华十校模拟）一组不全相等的数据，去掉一个最大值，则下列数字特征一定改变的是（　　）\nA. 极差　　B. 中位数　　C. 平均数　　D. 众数\n\n6. （2026·武汉调研）随着DeepSeek的流行，各种AI大模型层出不穷，现有甲、乙两个AI大模型，在对甲、乙两个大模型进行深度体验后，6位评委分别对甲、乙进行打分（满分10分），得到如下统计表，则下列结论不正确的是（　　）\n\n| 模型名称 | 评委编号 |  |  |  |  |  |\n|---|---|---|---|---|---|---|\n|  | 1 | 2 | 3 | 4 | 5 | 6 |\n| 甲 | 7.0 | 9.3 | 8.3 | 9.2 | 8.9 | 8.9 |\n| 乙 | 8.1 | 9.1 | 8.5 | 8.6 | 8.7 | 8.6 |\n\nA. 甲得分的平均数大于乙得分的平均数　　B. 甲得分的众数大于乙得分的众数\nC. 甲得分的中位数大于乙得分的中位数　　D. 甲得分的方差大于乙得分的方差",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        630,
+        115,
+        900,
+        225
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-a/figures/093-fig1.svg",
+      "kind": "source-trace",
+      "width": 498,
+      "height": 413,
+      "sourceDetail": "book/typeset/practice-a/figures/093-fig1.webp",
+      "cropPixels": [
+        1086,
+        277,
+        1584,
+        690
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "358cc3f1aa375ada751ac829427df411d6d228d304fe1ddef3fc1954ff31c45a"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        675,
+        370,
+        970,
+        510
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-a/figures/093-fig2.svg",
+      "kind": "source-trace",
+      "width": 651,
+      "height": 371,
+      "sourceDetail": "book/typeset/practice-a/figures/093-fig2.webp",
+      "cropPixels": [
+        1039,
+        904,
+        1690,
+        1275
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "2fee02e13bff3baeaeb2f3ce358b8fb93721a8e00b2d61317ce0eb79a63204fa"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/093.webp",
+    "sha256": "3395abbd522d67ea2b9f0d5bb5744adb8649c9626f5b29cc9e8ac4b8f85956a2"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 11923,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 13274
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

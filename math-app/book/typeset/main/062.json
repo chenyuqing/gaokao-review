@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 62,
+  "kind": "transcription",
+  "markdown": "# 第三章 一元函数的导数及其应用\n\n## 第1讲 导数的概念及运算\n\n**课标要求** 1. 了解导数的概念，掌握基本初等函数的导数公式。 2. 通过函数图象，理解导数的几何意义。\n3. 能利用基本初等函数的导数公式和导数的四则运算法则，求简单函数的导数，能求简单的复合函数（形如 \\(f(ax+b)\\)）的导数。\n\n## 必备知识 · 自主排查\n\n### 知识梳理\n\n1. 导数的基本概念\n\n（1）函数 \\(y=f(x)\\) 在 \\(x=x_0\\) 处的导数记作 \\(f'(x_0)\\) 或 \\(y'\\mid_{x=x_0}\\)，\n\n即\n$$\nf'(x_0)=\\lim_{\\Delta x\\to 0}\\frac{\\Delta y}{\\Delta x}=\\lim_{\\Delta x\\to 0}\\frac{f(x_0+\\Delta x)-f(x_0)}{\\Delta x}.\n$$\n\n（2）函数 \\(y=f(x)\\) 的导函数\n$$\nf'(x)=\\lim_{\\Delta x\\to 0}\\frac{f(x+\\Delta x)-f(x)}{\\Delta x}.\n$$\n\n2. 导数的几何意义\n\n函数 \\(y=f(x)\\) 在 \\(x=x_0\\) 处的导数 \\(f'(x_0)\\) 就是曲线 \\(y=f(x)\\) 在点 \\(P(x_0,y_0)\\) 处的 ①________，相应的切线方程为 \\(y-f(x_0)=f'(x_0)(x-x_0)\\)。\n\n3. 基本初等函数的导数公式\n\n| 基本初等函数 | 导数 |\n| --- | --- |\n| \\(f(x)=c(c为常数)\\) | \\(f'(x)=\\)②________ |\n| \\(f(x)=x^\\alpha(\\alpha\\in\\mathbf{R},且\\alpha\\ne0)\\) | \\(f'(x)=\\)③________ |\n| \\(f(x)=\\sin x\\) | \\(f'(x)=\\)④________ |\n| \\(f(x)=\\cos x\\) | \\(f'(x)=\\)⑤________ |\n| \\(f(x)=e^x\\) | \\(f'(x)=\\)⑥________ |\n| \\(f(x)=a^x(a>0,且a\\ne1)\\) | \\(f'(x)=\\)⑦________ |\n| \\(f(x)=\\ln x\\) | \\(f'(x)=\\)⑧________ |\n| \\(f(x)=\\log_a x\\)<br>\\((a>0,且a\\ne1)\\) | \\(f'(x)=\\)⑨________ |\n\n4. 导数的运算\n\n（1）\\([f(x)\\pm g(x)]'=\\)⑩________。\n\n（2）\\([f(x)g(x)]'=\\)⑪________。\n\n（3）\\(\\left[\\frac{f(x)}{g(x)}\\right]'=\\frac{f'(x)g(x)-f(x)g'(x)}{[g(x)]^2}(g(x)\\ne0)\\)。\n\n5. 复合函数的导数\n\n复合函数 \\(y=f(g(x))\\) 的导数与函数 \\(y=f(u),u=g(x)\\) 的导数间的关系为 \\(y'_x=\\)⑫________，即 \\(y\\) 对 \\(x\\) 的导数等于 \\(y\\) 对 \\(u\\) 的导数与 \\(u\\) 对 \\(x\\) 的导数的乘积。\n\n### 常用结论\n\n1. 奇函数的导函数是偶函数，偶函数的导函数是奇函数，周期函数的导函数还是周期函数。\n\n2. 函数 \\(y=f(x)\\) 在 \\(x=x_0\\) 处的导数 \\(f'(x_0)\\) 反映了函数 \\(f(x)\\) 在 \\(x=x_0\\) 处的瞬时变化率，其正负反映了变化的方向，其大小 \\(\\lvert f'(x_0)\\rvert\\) 反映了变化的快慢，\\(\\lvert f'(x_0)\\rvert\\) 越大，曲线在这点处的切线越“陡”。\n\n### 自我诊断\n\n1. 判断正误（正确的打“√”，错误的打“×”）\n\n（1）\\(f'(x_0)\\) 是函数 \\(y=f(x)\\) 在 \\(x=x_0\\) 附近的平均变化率。 （ ）\n\n（2）求 \\(f'(x_0)\\) 时，可先求 \\(f(x_0)\\)，再求 \\(f'(x_0)\\)。 （ ）",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/062.webp",
+    "sha256": "176a09ef195873853ff66cbb08c1f6fdabf890d66209ea80dd3f6fdc0950a9f9"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9947,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11298
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

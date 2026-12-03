@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 40,
+  "kind": "transcription",
+  "markdown": "3. 解析：(1) 原式 $=\\overrightarrow{AB}+\\overrightarrow{BO}+\\overrightarrow{OM}+\\overrightarrow{MB}$\n$$=\\overrightarrow{AB}.$$\n(2) 原式 $=\\overrightarrow{NP}+\\overrightarrow{PN}=0.$\n答案：(1) $\\overrightarrow{AB}$ (2) $0$\n\n4. 解析：由点 $C$ 在线段 $AB$\n![线段AB及点C](figure:fig1)\n上，且 $\\frac{AC}{CB}=\\frac{5}{2}$，可画出图形，如图。设 $AC=5$，则 $CB=2$，所以 $AB=7$。因为 $\\overrightarrow{AC}$ 和 $\\overrightarrow{AB}$ 同向，所以 $\\overrightarrow{AC}=\\frac{5}{7}\\overrightarrow{AB}$。因为 $\\overrightarrow{BC}$ 和 $\\overrightarrow{AB}$ 反向，所以 $\\overrightarrow{BC}=-\\frac{2}{7}\\overrightarrow{AB}$。\n答案：$\\frac{5}{7}$ $-\\frac{2}{7}$\n\n5. 解析：因为 $A,B,C$ 三点共线，所以 $3x+(2-5x)=1$，解得 $x=\\frac{1}{2}$。\n答案：$\\frac{1}{2}$\n\n核心考点 师生共研\n\n[考点一]\n\n[例1][解析] 若 $\\boldsymbol b=\\boldsymbol 0$，则 $\\boldsymbol a\\parallel\\boldsymbol b,\\boldsymbol b\\parallel\\boldsymbol c$，无法得到 $\\boldsymbol a\\parallel\\boldsymbol c$。$A$ 不正确；当 $\\lvert\\boldsymbol a\\rvert=\\lvert\\boldsymbol b\\rvert$ 且 $\\boldsymbol a\\parallel\\boldsymbol b$ 时，$\\boldsymbol a,\\boldsymbol b$ 的方向可能相反，此时 $\\boldsymbol a$ 与 $\\boldsymbol b$ 是相反向量，即 $\\boldsymbol a=-\\boldsymbol b$；当 $\\boldsymbol a=\\boldsymbol b$ 时，$\\boldsymbol a$ 与 $\\boldsymbol b$ 的模相等且方向相同，即 $\\lvert\\boldsymbol a\\rvert=\\lvert\\boldsymbol b\\rvert$ 且 $\\boldsymbol a\\parallel\\boldsymbol b$，故“$\\lvert\\boldsymbol a\\rvert=\\lvert\\boldsymbol b\\rvert$ 且 $\\boldsymbol a\\parallel\\boldsymbol b$”是“$\\boldsymbol a=\\boldsymbol b$”的必要不充分条件，$B$ 不正确；若 $\\overrightarrow{AB}=\\overrightarrow{DC}$，则 $A,B,C,D$ 四点共线或不共线，当四点不共线时，$A,B,C,D$ 才能组成平行四边形，$C$ 不正确；由单位向量和共线向量定义可知，与非零向量 $\\boldsymbol a$ 共线的单位向量为 $\\pm\\frac{\\boldsymbol a}{\\lvert\\boldsymbol a\\rvert}$，$D$ 正确。\n[答案] $D$\n\n[训练]\n\n1. 解析：选 $C$。因为向量 $\\frac{\\boldsymbol a}{\\lvert\\boldsymbol a\\rvert}$ 的方向与向量 $\\boldsymbol a$ 方向相同，向量 $\\frac{\\boldsymbol b}{\\lvert\\boldsymbol b\\rvert}$ 的方向与向量 $\\boldsymbol b$ 方向相同，且 $\\frac{\\boldsymbol a}{\\lvert\\boldsymbol a\\rvert}=\\frac{\\boldsymbol b}{\\lvert\\boldsymbol b\\rvert}$，所以向量 $\\boldsymbol a$ 与向量 $\\boldsymbol b$ 方向相同，故可排除 $A,B,D$。当 $\\boldsymbol a=2\\boldsymbol b$ 时，$\\frac{\\boldsymbol a}{\\lvert\\boldsymbol a\\rvert}=\\frac{2\\boldsymbol b}{\\lvert2\\boldsymbol b\\rvert}=\\frac{\\boldsymbol b}{\\lvert\\boldsymbol b\\rvert}$，故 $\\boldsymbol a=2\\boldsymbol b$ 是使 $\\frac{\\boldsymbol a}{\\lvert\\boldsymbol a\\rvert}=\\frac{\\boldsymbol b}{\\lvert\\boldsymbol b\\rvert}$ 成立的充分条件。\n\n2. 解析：选 $ABC$。由已知条件可知，$\\overrightarrow{EF}$ 与 $\\overrightarrow{CD}$ 方向相同，长度相等，故 $\\overrightarrow{EF}=\\overrightarrow{CD}$，$A$ 正确；$\\overrightarrow{AB}$ 与 $\\overrightarrow{DE}$ 方向相反，是共线向量，$B$ 正确；$\\overrightarrow{BD}$ 与 $\\overrightarrow{CD}$ 方向相反，长度相等，故 $\\overrightarrow{BD}$ 与 $\\overrightarrow{CD}$ 是相反向量，$C$ 正确；$\\overrightarrow{AE}=\\frac{1}{2}\\overrightarrow{AC}$，$D$ 错误。\n\n[考点二]\n\n[例2][解析] 设 $\\overrightarrow{OA}=\\boldsymbol a$，$\\overrightarrow{OB}=\\boldsymbol b$，以 $OA,OB$ 为邻边作平行四边形 $OACB$，如图所示，\n![平行四边形OACB及对角线](figure:fig2)\n则 $\\boldsymbol a+\\boldsymbol b=\\overrightarrow{OC}$，$\\boldsymbol a-\\boldsymbol b=\\overrightarrow{BA}$，因为 $\\lvert\\boldsymbol a\\rvert=\\lvert\\boldsymbol b\\rvert=\\lvert\\boldsymbol a-\\boldsymbol b\\rvert$，所以 $\\lvert\\overrightarrow{OA}\\rvert=\\lvert\\overrightarrow{OB}\\rvert=\\lvert\\overrightarrow{BA}\\rvert$，所以 $\\triangle OAB$ 是等边三角形，$\\angle BOA=\\frac{\\pi}{3}$，四边形 $OACB$ 为菱形。\n在菱形 $OACB$ 中，对角线 $OC$ 平分 $\\angle BOA$，\n所以向量 $\\boldsymbol a$ 与向量 $\\boldsymbol a+\\boldsymbol b$ 的夹角是 $\\frac{\\pi}{6}$。\n[答案] $\\frac{\\pi}{6}$\n\n[例3][解析] 连接 $EB,EC$，因为 $E,F$ 分别为 $AD,BC$ 的中点，\n![梯形及中点连线图](figure:fig3)\n所以 $\\overrightarrow{EA}=-\\overrightarrow{ED}$，\n$$\\overrightarrow{EF}=\\frac{1}{2}\\left(\\overrightarrow{EB}+\\overrightarrow{EC}\\right),$$\n又 $\\overrightarrow{EB}=\\overrightarrow{EA}+\\overrightarrow{AB}$，$\\overrightarrow{EC}=\\overrightarrow{ED}+\\overrightarrow{DC}$，所以\n$$\\overrightarrow{EF}=\\frac{1}{2}\\left(\\overrightarrow{EB}+\\overrightarrow{EC}\\right)=\\frac{1}{2}\\left(\\overrightarrow{EA}+\\overrightarrow{AB}+\\overrightarrow{ED}+\\overrightarrow{DC}\\right)=\\frac{1}{2}\\left(\\overrightarrow{AB}+\\overrightarrow{DC}\\right).$$\n[答案] $\\frac{1}{2}\\left(\\overrightarrow{AB}+\\overrightarrow{DC}\\right)$\n\n[例4][解析] 连接 $AE$（图略），由题意可得\n$$\\overrightarrow{AF}=\\frac{1}{2}\\left(\\overrightarrow{AD}+\\overrightarrow{AE}\\right)=\\frac{1}{2}\\left(\\overrightarrow{AD}+\\overrightarrow{AB}+\\overrightarrow{BE}\\right)$$\n$$=\\frac{1}{2}\\left(\\overrightarrow{AD}+\\overrightarrow{AB}+\\frac{3}{4}\\overrightarrow{BC}\\right)=\\frac{1}{2}\\overrightarrow{AB}+\\frac{7}{8}\\overrightarrow{AD},$$\n又 $\\overrightarrow{AF}=\\lambda\\overrightarrow{AB}+\\mu\\overrightarrow{AD}$，所以 $\\mu=\\frac{7}{8}$。\n[答案] $C$\n\n[训练]解析：选 $A$。依题意，得\n$$\\overrightarrow{BE}=\\overrightarrow{BA}+\\overrightarrow{AD}+\\overrightarrow{DE}=-\\boldsymbol m+\\boldsymbol n+\\overrightarrow{EC}$$\n$$=-\\boldsymbol m+\\boldsymbol n+\\overrightarrow{BC}-\\overrightarrow{BE}=-\\boldsymbol m+4\\boldsymbol n-\\overrightarrow{BE},$$\n所以 $\\overrightarrow{BE}=-\\frac{1}{2}\\boldsymbol m+2\\boldsymbol n$。\n\n[考点三]\n\n[例5][解析] (1) $A,B,C$ 三点共线的充要条件是 $\\overrightarrow{AB}=m\\overrightarrow{AC}$ 且 $m\\in\\mathbb{R}$，因为 $\\overrightarrow{AB}=\\boldsymbol a+\\lambda\\boldsymbol b$，$\\overrightarrow{AC}=\\mu\\boldsymbol a+\\boldsymbol b$，又 $\\overrightarrow{AB}=m\\overrightarrow{AC}$，所以 $\\boldsymbol a+\\lambda\\boldsymbol b=m\\mu\\boldsymbol a+m\\boldsymbol b$，即\n$$\\begin{cases}1=m\\mu,\\\\lambda=m,\\end{cases}$$\n所以 $\\lambda\\mu=1$。\n(2) 如图所示，因为 $\\overrightarrow{AD}=\\frac{3}{4}\\overrightarrow{DC}$，所以 $\\overrightarrow{AC}=\\frac{7}{3}\\overrightarrow{AD}$。\n![三角形ABC中D、P位置图](figure:fig4)\n所以 $\\overrightarrow{AP}=m\\overrightarrow{AB}+\\frac{3}{5}\\overrightarrow{AC}=m\\overrightarrow{AB}+\\frac{7}{5}\\overrightarrow{AD}$。因为 $B,P,D$ 三点共线，所以 $m+\\frac{7}{5}=1$，解得 $m=-\\frac{2}{5}$。\n[答案] (1) $C$ (2) $-\\frac{2}{5}$\n\n[训练]\n\n1. 解析：选 $A$。因为 $\\boldsymbol a=(2k-1)\\boldsymbol e_1+2\\boldsymbol e_2$，$\\boldsymbol b=\\boldsymbol e_1-\\boldsymbol e_2$ 且 $\\boldsymbol a\\parallel\\boldsymbol b$，所以设 $\\boldsymbol a=t\\boldsymbol b\\,(t\\in\\mathbb{R})$，即 $(2k-1)\\boldsymbol e_1+2\\boldsymbol e_2=t(\\boldsymbol e_1-\\boldsymbol e_2)$，又 $\\boldsymbol e_1,\\boldsymbol e_2$ 不共线，所以\n$$\\begin{cases}2k-1=t,\\\\2=-t,\\end{cases}$$\n解得\n$$\\begin{cases}t=-2,\\\\k=-\\frac{1}{2}.\\end{cases}$$\n\n2. 解析：选 $C$。由 $\\overrightarrow{AD}=2\\overrightarrow{DB}$，可得 $\\overrightarrow{AB}=\\frac{3}{2}\\overrightarrow{AD}$，即 $\\overrightarrow{AP}=m\\overrightarrow{AC}+\\frac{1}{2}\\overrightarrow{AB}=m\\overrightarrow{AC}+\\frac{3}{4}\\overrightarrow{AD}$。因为 $C,P,D$ 三点共线，所以 $m+\\frac{3}{4}=1$，则 $m=\\frac{1}{4}$。\n\n必备知识 自主排查\n\n【知识梳理】\n\n① 不共线向量\n② $\\boldsymbol a=\\lambda_1\\boldsymbol e_1+\\lambda_2\\boldsymbol e_2$\n③ $(x_1+x_2,y_1+y_2)$\n④ $(x_1-x_2,y_1-y_2)$\n⑤ $(\\lambda x_1,\\lambda y_1)$\n⑥ $\\sqrt{x_1^2+y_1^2}$\n⑦ $(x_2-x_1,y_2-y_1)$\n⑧ $\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$\n⑨ $x_1y_2-x_2y_1=0$\n\n【自我诊断】\n\n1. (1) $\\times$ (2) $\\checkmark$ (3) $\\checkmark$\n\n2. 解析：选 $B$。对于 $A$，因为零向量与任意向量平行，所以 $A$ 中的两个向量不可以作为基底；对于 $B$，$\\boldsymbol e_1=(-1,2)$ 与 $\\boldsymbol e_2=(5,7)$ 对应坐标不成比例，两向量不共线，可以作为基底；对于 $C$，$\\boldsymbol e_1=(3,5)$，$\\boldsymbol e_2=(6,10)$，$\\boldsymbol e_1=\\frac{1}{2}\\boldsymbol e_2$，两向量共线，不可以作为基底；对于 $D$，$\\boldsymbol e_1=(2,-3)$，$\\boldsymbol e_2=\\left(\\frac{1}{2},-\\frac{3}{4}\\right)$，$\\boldsymbol e_1=4\\boldsymbol e_2$，两向量共线，不可以作为基底。\n\n3. 解析：选 $A$。如图所示，\n![三角形OAB中P的位置图](figure:fig5)\n$$\\overrightarrow{OP}=\\overrightarrow{OA}+\\overrightarrow{AP}$$\n$$=\\overrightarrow{OA}+\\frac{1}{3}\\overrightarrow{AB}$$\n$$=\\overrightarrow{OA}+\\frac{1}{3}\\left(\\overrightarrow{OB}-\\overrightarrow{OA}\\right)=\\frac{2}{3}\\overrightarrow{OA}+\\frac{1}{3}\\overrightarrow{OB}.$$\n\n4. 解析：选 $B$。由题意得，$P$ 是 $\\triangle OAB$ 的重心，又 $\\overrightarrow{OA}=(5,-2)$，$\\overrightarrow{OB}=(-4,-3)$，所以 $A(5,-2),B(-4,-3),O(0,0)$，所以 $P$ 点坐标为 $\\left(\\frac{1}{3},-\\frac{5}{3}\\right)$。\n\n5. 解析：因为 $\\boldsymbol a=(2,3)$，$\\boldsymbol b=(x,-6)$，$\\boldsymbol a\\parallel\\boldsymbol b$，所以 $2\\times(-6)-3x=0$，解得 $x=-4$，所以当 $x=-4$ 时，$\\boldsymbol a$ 与 $\\boldsymbol b$ 共线。\n答案：$-4$\n\n核心考点 师生共研\n\n[考点一]\n\n[例1][解析] (1) 如图，\n![四边形及内部线段图](figure:fig6)\n因为 $\\overrightarrow{BE}=3\\overrightarrow{EF}$，所以\n$$\\overrightarrow{BE}=\\frac{3}{4}\\overrightarrow{BF},\\quad \\overrightarrow{CF}=-\\overrightarrow{AH}=-\\frac{3}{4}\\overrightarrow{AE},$$\n所以\n$$\\overrightarrow{BF}=\\overrightarrow{BC}+\\overrightarrow{CF}=\\boldsymbol a-\\frac{3}{4}\\overrightarrow{AE},\tag{①}$$\n$$\\overrightarrow{BE}=\\frac{3}{4}\\overrightarrow{BF}=\\boldsymbol b+\\overrightarrow{AE}.\tag{②}$$\n由①$+\\frac{3}{4}\\times$②得，\n$$\\frac{25}{16}\\overrightarrow{BF}=\\boldsymbol a+\\frac{3}{4}\\boldsymbol b,$$\n即 $\\overrightarrow{BF}=\\frac{16}{25}\\boldsymbol a+\\frac{12}{25}\\boldsymbol b$。\n\n(2) 如图所示，\n![梯形ABCD及点M图](figure:fig7)\n$$\\overrightarrow{CD}=\\overrightarrow{CB}+\\overrightarrow{BA}+\\overrightarrow{AD}=-2\\overrightarrow{AD}-\\overrightarrow{AB}+\\overrightarrow{AD}=-\\overrightarrow{AD}-\\overrightarrow{AB},$$\n$$\\overrightarrow{CM}=\\frac{1}{3}\\overrightarrow{CD}=-\\frac{1}{3}\\overrightarrow{AD}-\\frac{1}{3}\\overrightarrow{AB},$$\n所以\n$$\\overrightarrow{BM}=\\overrightarrow{BC}+\\overrightarrow{CM}=2\\overrightarrow{AD}-\\frac{1}{3}\\overrightarrow{AD}-\\frac{1}{3}\\overrightarrow{AB}=-\\frac{1}{3}\\overrightarrow{AB}+\\frac{5}{3}\\overrightarrow{AD}.$$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        240,
+        110,
+        352,
+        127
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/040-fig1.webp",
+      "kind": "source-detail",
+      "width": 204,
+      "height": 73,
+      "sourceDetail": "book/typeset/answers/figures/040-fig1.webp",
+      "cropPixels": [
+        412,
+        259,
+        616,
+        332
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        251,
+        838,
+        354,
+        915
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/040-fig2.webp",
+      "kind": "source-detail",
+      "width": 192,
+      "height": 206,
+      "sourceDetail": "book/typeset/answers/figures/040-fig2.webp",
+      "cropPixels": [
+        428,
+        2046,
+        620,
+        2252
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        564,
+        132,
+        640,
+        196
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/040-fig3.webp",
+      "kind": "source-detail",
+      "width": 148,
+      "height": 186,
+      "sourceDetail": "book/typeset/answers/figures/040-fig3.webp",
+      "cropPixels": [
+        975,
+        310,
+        1123,
+        496
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        563,
+        609,
+        641,
+        684
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/040-fig4.webp",
+      "kind": "source-detail",
+      "width": 168,
+      "height": 200,
+      "sourceDetail": "book/typeset/answers/figures/040-fig4.webp",
+      "cropPixels": [
+        954,
+        1489,
+        1122,
+        1689
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        840,
+        347,
+        929,
+        413
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/040-fig5.webp",
+      "kind": "source-detail",
+      "width": 190,
+      "height": 173,
+      "sourceDetail": "book/typeset/answers/figures/040-fig5.webp",
+      "cropPixels": [
+        1454,
+        846,
+        1644,
+        1019
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        840,
+        636,
+        950,
+        723
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/040-fig6.webp",
+      "kind": "source-detail",
+      "width": 201,
+      "height": 226,
+      "sourceDetail": "book/typeset/answers/figures/040-fig6.webp",
+      "cropPixels": [
+        1454,
+        1555,
+        1655,
+        1781
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        842,
+        840,
+        935,
+        916
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/040-fig7.webp",
+      "kind": "source-detail",
+      "width": 194,
+      "height": 202,
+      "sourceDetail": "book/typeset/answers/figures/040-fig7.webp",
+      "cropPixels": [
+        1441,
+        2058,
+        1635,
+        2260
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/040.webp",
+    "sha256": "4e437783bcab6745cb8e42401889f67119929c0b3891853073b2dfad3796e219"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 18924,
+      "completion_tokens_details": {
+        "reasoning_tokens": 15498
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4352
+      },
+      "total_tokens": 23392
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  },
+  "formatCorrections": [
+    "2026-12-03：修复2处公式排版语法（矩阵/分段换行转义或括号），保持题目和算式不变。"
+  ]
+}

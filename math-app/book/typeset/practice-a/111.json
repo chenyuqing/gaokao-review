@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 111,
+  "kind": "transcription",
+  "markdown": "11. 如图，灯笼的主体可看作是将一个椭圆绕其短轴旋转一周得到的，这样的旋转体统称为椭球体. 已知椭圆 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 绕其短轴旋转一周得到的椭球体的体积和表面积可以用公式 $V=\\frac{4\\pi}{3}a^2b$ 和 $S=\\frac{4\\pi}{3}(a^2+2ab)$ 计算. 若灯笼主体的体积为 $\\frac{32\\pi}{3}$，其对应的椭圆的长半轴长 $a\\leq 4$，则该灯笼主体表面积的取值范围为 $\\underline{\\qquad\\qquad\\qquad}$.\n\n![题11：原页灯笼照片](figure:lantern)\n\n12. 设 $C_1,C_2,\\cdots,C_n,\\cdots$ 是坐标平面上的一系列圆，它们的圆心都在 $x$ 轴的正半轴上，且都与直线 $y=\\frac{\\sqrt{3}}{3}x$ 相切，对每一个正整数 $n$，圆 $C_n$ 都与圆 $C_{n+1}$ 相互外切，以 $r_n$ 表示圆 $C_n$ 的半径，已知 $\\{r_n\\}$ 为递增数列，若 $r_1=1$，则 $r_n=$ $\\underline{\\qquad\\qquad\\qquad}$.\n\n![题12：坐标系中圆与直线相切示意图](figure:fig1)\n\n13.（15分）（2025·河南九师联盟模拟）如图1，在半径为 2 的扇形 $OPQ$ 中，$\\angle POQ=\\frac{\\pi}{3}$，$C$ 是 $\\widehat{PQ}$ 上的动点（不含 $P,Q$），过点 $C$ 作 $CD\\parallel OQ$，交 $OP$ 于点 $D$. 当 $\\triangle OCD$ 的面积取得最大值时，将扇形 $OCQ$ 沿着 $OC$ 折起到 $OCE$，使得平面 $OCE\\perp$ 平面 $OPC$（如图2所示）.\n\n![图1：扇形 $OPQ$ 及点 $C,D$](figure:fig2)\n\n![图2：折叠后图形及点 $O,C,E,D,P$](figure:fig3)\n\n(1) 求图2中 $OD$ 的长度；（7分）\n\n(2) 求图2中直线 $CD$ 与 $PE$ 所成角的余弦值.(8分)",
+  "figures": [
+    {
+      "id": "lantern",
+      "caption": "第11题灯笼照片（原页）",
+      "src": "book/typeset/practice-a/figures/111-lantern.webp",
+      "sourceDetail": "book/typeset/practice-a/figures/111-lantern.webp",
+      "kind": "source-photo",
+      "width": 166,
+      "height": 199,
+      "cropPixels": [
+        1403,
+        167,
+        1569,
+        366
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true
+    },
+    {
+      "id": "fig1",
+      "bbox": [
+        786,
+        183,
+        914,
+        254
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-a/figures/111-fig1.svg",
+      "kind": "source-trace",
+      "width": 223,
+      "height": 175,
+      "sourceDetail": "book/typeset/practice-a/figures/111-fig1.webp",
+      "cropPixels": [
+        1365,
+        450,
+        1588,
+        625
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "5284cc90e9db1c900489512f9b07cdd274fe06e17dc7e8eccab20a49d1aa2154",
+      "sourceRegionReviewed": true,
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/practice-a109-111-traces.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        580,
+        270,
+        727,
+        375
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-a/figures/111-fig2.svg",
+      "kind": "source-trace",
+      "width": 255,
+      "height": 258,
+      "sourceDetail": "book/typeset/practice-a/figures/111-fig2.webp",
+      "cropPixels": [
+        1008,
+        662,
+        1263,
+        920
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "e3dbc50cd3686c57b16adc4960d2392253ce0917e8309ea60c46f2be4f092994",
+      "sourceRegionReviewed": true,
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/practice-a109-111-traces.png"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        769,
+        285,
+        912,
+        375
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-a/figures/111-fig3.svg",
+      "kind": "source-trace",
+      "width": 250,
+      "height": 220,
+      "sourceDetail": "book/typeset/practice-a/figures/111-fig3.webp",
+      "cropPixels": [
+        1335,
+        700,
+        1585,
+        920
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "2b0277c8e6247ac8ee060478b186bcef4606e7da0e255a9b9c263c5813ae889b",
+      "sourceRegionReviewed": true,
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/practice-a109-111-traces.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/111.webp",
+    "sha256": "e096ef7ddf9674bcd432630fc8ba71e8ec18b4368e259d892593fe2c840cd5ea"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 8153,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 9504
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "原自动裁剪错位；按源页定位第4题圆柱与展开图、第12题相切圆、第13题折叠前后图，恢复完整图形和标签，不改变题目文字。"
+      },
+      {
+        "date": "2026-12-03",
+        "note": "补回第11题源页灯笼照片；照片保留原图，不作为几何线稿矢量化。题目文字未变。"
+      }
+    ]
+  }
+}

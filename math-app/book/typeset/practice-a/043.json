@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 43,
+  "kind": "transcription",
+  "markdown": "第 6 讲  函数 $y=A\\sin(\\omega x+\\varphi)$ 的图象及应用\n\n**A 基础达标**\n\n1. 函数 $y=\\sin(2x-\\frac{\\pi}{3})$ 在区间 $\\left[-\\frac{\\pi}{2},\\pi\\right]$ 上的简图是（　　）\n\n![第1题四个函数图象选项A、B、C、D](figure:fig1)\n\n2. 如图，函数 $y=\\sqrt{3}\\tan(2x+\\frac{\\pi}{6})$ 的部分图象与坐标轴分别交于点 $D,E,F$，则 $\\triangle DEF$ 的面积为（　　）\n\n![第2题函数图象与坐标轴交点D、E、F](figure:fig2)\n\nA. $\\frac{\\pi}{4}$　　B. $\\frac{\\pi}{2}$　　C. $\\pi$　　D. $2\\pi$\n\n3. （2026·临沂模拟）将函数 $f(x)=\\sin(2x+\\varphi)$，$(\\lvert\\varphi\\rvert<\\frac{\\pi}{2})$ 的图象向左平移 $\\frac{\\pi}{3}$ 个单位长度得到函数 $g(x)$ 的图象. 若 $g(x)$ 的图象关于 $y$ 轴对称，则 $\\varphi=$（　　）\n\nA. $-\\frac{\\pi}{12}$　　B. $-\\frac{\\pi}{6}$　　C. $\\frac{\\pi}{3}$　　D. $\\frac{\\pi}{6}$\n\n4. （2026·重庆联考）某地区2025年全年月平均温度 $y$（单位：℃）与月份 $t$ 之间近似满足 $y=A\\sin(\\frac{\\pi}{6}t+\\varphi)+k(A>0,-\\pi<\\varphi<0)$。已知该地区2月份的平均温度为 $-1$ ℃，全年月平均温度最高的月份为6月份，且平均温度为 $32$ ℃，则该地区12月份的平均温度为（　　）\n\nA. $-12$ ℃　　B. $-10$ ℃　　C. $-9$ ℃　　D. $-6$ ℃\n\n5. （2025·浙江新阵地教育联盟联考）函数 $y=\\cos x$ 与 $y=\\lvert\\lg x\\rvert$ 的图象的交点个数是（　　）\n\nA. $2$　　B. $3$　　C. $4$　　D. $6$\n\n6. （多选）（2026·北京调研）把函数 $y=f(x)$ 图象上所有点的横坐标缩短到原来的 $\\frac{1}{3}$（纵坐标不变），再把所得图象上所有点的纵坐标缩短到原来的 $\\frac{1}{2}$（横坐标不变），最后把所得图象向右平移 $\\frac{\\pi}{12}$ 个单位长度，得到函数 $y=\\sin(2x-\\frac{\\pi}{3})$ 的图象，则 $f(x)$ 的解析式可以为（　　）\n\nA. $f(x)=-2\\cos 2x$\n\nB. $f(x)=-2\\cos(\\frac{2}{3}x+\\frac{\\pi}{3})$\n\nC. $f(x)=\\frac{1}{2}\\cos(\\frac{2}{3}x-\\frac{5\\pi}{6})$\n\nD. $f(x)=2\\sin(\\frac{2}{3}x-\\frac{\\pi}{6})$\n\n7. 将函数 $f(x)$ 的图象向左平移 $\\frac{\\pi}{3}$ 个单位长度，再把所得的图象保持纵坐标不变，横坐标伸长到原来的 $4$ 倍得到 $y=\\sin(\\frac{x}{2}+\\frac{\\pi}{4})$ 的图象，则 $f(x)=$ ________.\n\n8. 如图，某地一天从 $6\\sim14$ 时的温度变化曲线近似满足函数 $y=A\\sin(\\omega x+\\varphi)+b(A>0,\\omega>0,0<\\varphi<\\pi)$，则这段曲线的函数解析式为 ________.\n\n![第8题温度变化曲线](figure:fig3)\n\n9. （13分）把函数 $f(x)=2\\sin x$ 的图象向左平移 $\\varphi(0<\\varphi<\\frac{\\pi}{2})$ 个单位长度，得到函数 $y=g(x)$ 的图象，函数 $y=g(x)$ 的图象关于直线 $x=\\frac{\\pi}{6}$ 对称. 记函数 $h(x)=f(x)g(x)$，求函数 $y=h(x)$ 的最小正周期和单调递增区间.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        118,
+        168,
+        352,
+        276
+      ],
+      "caption": "第1题四个函数图象选项A、B、C、D",
+      "src": "book/typeset/practice-a/figures/043-fig1.webp",
+      "kind": "source-detail",
+      "width": 406,
+      "height": 265
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        252,
+        302,
+        365,
+        385
+      ],
+      "caption": "第2题函数图象与坐标轴交点D、E、F",
+      "src": "book/typeset/practice-a/figures/043-fig2.webp",
+      "kind": "source-detail",
+      "width": 196,
+      "height": 204
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        775,
+        404,
+        960,
+        495
+      ],
+      "caption": "第8题温度变化曲线",
+      "src": "book/typeset/practice-a/figures/043-fig3.webp",
+      "kind": "source-detail",
+      "width": 322,
+      "height": 224
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/043.webp",
+    "sha256": "66271cf1cff5d8d37eefddb9aabb99433466be349b70ec3264107785e9e3ecb4"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 10694,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 12045
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 70,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】 利用 $f(x)$ 与 $x^n$ 构造函数\n\n(1)如果题目中出现 $n f(x)+x f'(x)$ 形式，构造函数 $F(x)=x^n f(x)$.\n\n(2)如果题目中出现 $x f'(x)-n f(x)$ 形式，构造函数 $F(x)=\\frac{f(x)}{x^n}$.\n\n**角度2 利用 $f(x)$ 与 $e^x$ 构造函数**\n\n**例2** 设函数 $y=f(x),x\\in\\mathbf{R}$ 的导函数为 $f'(x)$，且 $f(-x)=f(x),f'(x)<f(x)$，则下列不等式成立的是（　　）\n\nA. $f(0)<e^{-1}f(1)<e^2f(2)$\n\nB. $e^2f(2)<f(0)<e^{-1}f(1)$\n\nC. $e^2f(2)<e^{-1}f(1)<f(0)$\n\nD. $e^{-1}f(1)<f(0)<e^2f(2)$\n\n【感悟进阶】 利用 $f(x)$ 与 $e^x$ 构造函数\n\n(1)对于 $f'(x)+n f(x)>0$（或$<0$），构造函数 $F(x)=e^{nx}f(x)$.\n\n(2)对于 $f'(x)-n f(x)>0$（或$<0$），构造函数 $F(x)=\\frac{f(x)}{e^{nx}}$.\n\n**角度3 利用 $f(x)$ 与 $\\sin x,\\cos x$ 构造函数**\n\n**例3** （多选）已知定义在 $\\left(0,\\frac{\\pi}{2}\\right)$ 上的函数 $f(x)$，$f'(x)$ 是 $f(x)$ 的导函数，且 $\\cos x f'(x)+\\sin x f(x)<0$ 恒成立，则下列不等式一定成立的是（　　）\n\nA. $f\\left(\\frac{\\pi}{6}\\right)>\\sqrt{2}f\\left(\\frac{\\pi}{4}\\right)$\n\nB. $\\sqrt{3}f\\left(\\frac{\\pi}{6}\\right)>f\\left(\\frac{\\pi}{3}\\right)$\n\nC. $f\\left(\\frac{\\pi}{6}\\right)>\\sqrt{3}f\\left(\\frac{\\pi}{3}\\right)$\n\nD. $\\sqrt{2}f\\left(\\frac{\\pi}{6}\\right)>\\sqrt{3}f\\left(\\frac{\\pi}{4}\\right)$\n\n【感悟进阶】 利用 $f(x)$ 与 $\\sin x,\\cos x$ 构造\n\n(1)对于 $f'(x)\\sin x+f(x)\\cos x>0$（或$<0$），构造函数 $F(x)=f(x)\\sin x$.\n\n(2)对于 $f'(x)\\sin x-f(x)\\cos x>0$（或$<0$），构造函数 $F(x)=\\frac{f(x)}{\\sin x}$.\n\n(3)对于 $f'(x)\\cos x+f(x)\\sin x>0$（或$<0$），构造函数 $F(x)=\\frac{f(x)}{\\cos x}$.\n\n(4)对于 $f'(x)\\cos x-f(x)\\sin x>0$（或$<0$），构造函数 $F(x)=f(x)\\cos x$.\n\n**训练**\n\n1. 已知定义在 $\\mathbf{R}$ 上的函数 $f(x)$，其导函数为 $f'(x)$，当 $x>0$ 时，$f'(x)-\\frac{f(x)}{x}<0$，若 $a=2f(1),b=f(2),c=4f\\left(\\frac{1}{2}\\right)$，则 $a,b,c$ 的大小关系是（　　）\n\nA. $c<b<a$\n\nB. $c<a<b$\n\nC. $a<b<c$\n\nD. $b<a<c$\n\n2. 已知函数 $f(x)$ 是奇函数，且当 $x>0$ 时，$f'(x)\\sin x+f(x)\\cos x>0$，则下列说法正确的是（　　）\n\nA. $f\\left(\\frac{5\\pi}{6}\\right)<-f\\left(\\frac{7\\pi}{6}\\right)<-f\\left(-\\frac{\\pi}{6}\\right)$\n\nB. $-f\\left(\\frac{7\\pi}{6}\\right)<f\\left(\\frac{5\\pi}{6}\\right)<-f\\left(-\\frac{\\pi}{6}\\right)$\n\nC. $-f\\left(-\\frac{\\pi}{6}\\right)<-f\\left(\\frac{7\\pi}{6}\\right)<f\\left(\\frac{5\\pi}{6}\\right)$\n\nD. $-f\\left(-\\frac{\\pi}{6}\\right)<f\\left(\\frac{5\\pi}{6}\\right)<-f\\left(\\frac{7\\pi}{6}\\right)$\n\n3. 已知定义在 $\\mathbf{R}$ 上的函数 $f(x)$ 满足 $f(x)+f'(x)>1,f(1)=4$，则不等式 $e^x f(x)>e^x+3e$ 的解集为（　　）\n\nA. $(-\\infty,0)$\n\nB. $(-\\infty,1)$\n\nC. $(0,+\\infty)$\n\nD. $(1,+\\infty)$\n\n**类型二 同构法构造函数**\n\n**角度1 通过数值构造函数**\n\n**例4** 已知 $a=\\frac{2}{3}+\\ln\\frac{3}{2},b=1+\\frac{1}{e},c=\\frac{1}{2}+\\ln 2$，则（　　）\n\nA. $c<b<a$\n\nB. $b<c<a$\n\nC. $c<a<b$\n\nD. $a<c<b$\n\n【感悟进阶】 当要比较的各数为某些函数的函数值时，要仔细观察这些数值的共同之处，构造一个或两个函数，使要比较的数成为该函数的函数值，然后利用函数的单调性比较大小.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/070.webp",
+    "sha256": "515ceb931a3275ca6f5d4f8558ff8fd3c19d40359bf417cf81ce36c87c77ac1e"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 7112,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 8463
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 108,
+  "kind": "transcription",
+  "markdown": "14.(本小题满分 $15$ 分)(2026·江西模拟)DeepSeek,全称杭州深度求索人工智能基础技术研究有限公司,2024 年末 DeepSeek-R1 一经发布,引发全球轰动,其科技水准直接对标美国的 OpenAI GPT-4. 为提高工作效率,$M$ 公司引入 DeepSeek,并对员工进行了 DeepSeek 培训. 公司规定:只有培训合格才能上岗,否则将补训.\n\n(1)若员工甲、乙、丙培训合格的概率分别为 $\\frac{2}{3},\\frac{1}{2},\\frac{1}{2}$,求甲、乙、丙三人中至少有一人不需要补训的概率;(4 分)\n\n(2)为了提升员工使用 DeepSeek 的能力,$M$ 公司在培训过后举办了一次 DeepSeek 知识竞赛. 已知参加这次知识竞赛员工的竞赛成绩 $Z$ 近似服从正态分布 $N(90,9)$,若该公司共有 $2\\,000$ 名员工,试估计这些员工中成绩超过 $93$ 分的人数;(结果精确到个位)(5 分)\n\n(3)参加了知识竞赛的员工还可继续参与第二轮答题赢重奖活动,活动规则如下:共有 $3$ 道题,每答对 $1$ 道题奖励现金 $800$ 元. 已知参与知识竞赛的员工甲答对每道题的概率均为 $\\frac{3}{4}$,且每题答对与否相互独立,记甲获得总奖金为 $X$ 元,求 $X$ 的分布列与数学期望 $E(X)$.(6 分)\n\n参考数据:若 $Z\\sim N(\\mu,\\sigma^2)$,则 $P(\\mu-\\sigma\\leqslant Z\\leqslant \\mu+\\sigma)\\approx0.6827$,$P(\\mu-2\\sigma\\leqslant Z\\leqslant \\mu+2\\sigma)\\approx0.9545$,$P(\\mu-3\\sigma\\leqslant Z\\leqslant \\mu+3\\sigma)\\approx0.9973$.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/108.webp",
+    "sha256": "8c3a2f735a109bc76828a732121715a5f47961d4c00674e84d095aaa2ca25527"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 8142,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 9493
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 7,
+  "kind": "transcription",
+  "markdown": "周测一\n\n（满分：100分 时间：80分钟）\n\n一、单项选择题（本题共6小题，每小题5分，共30分. 在每小题给出的四个选项中，只有一项是符合题目要求的.）\n1.（2026·陕西适应性检测）已知集合 $A=\\{-1,0,1\\}$，$B=\\{x\\mid 0\\le x<3,x\\in\\mathbf N\\}$，则 $A\\cup B=$（ ）\nA. $\\{0,1\\}$\nB. $\\{-1,0,1\\}$\nC. $\\{-1,0,1,2\\}$\nD. $\\{2\\}$\n2. 已知 $0<x<2$，则 $y=2x\\sqrt{4-x^2}$ 的最大值为（ ）\nA. $2$\nB. $4$\nC. $5$\nD. $6$\n3. 已知集合 $A=\\{x\\mid x<a\\}$，$B=\\{x\\mid 1\\le x<2\\}$，且 $A\\cup(\\complement_{\\mathbf R}B)=\\mathbf R$，则实数 $a$ 的取值范围是（ ）\nA. $\\{a\\mid a\\le1\\}$\nB. $\\{a\\mid a<1\\}$\nC. $\\{a\\mid a\\ge2\\}$\nD. $\\{a\\mid a>2\\}$\n4. 已知 $a<b<c,a+b+c=0$，则（ ）\nA. $ab<b^2$\nB. $ac>bc$\nC. $\\frac1a<\\frac1c$\nD. $\\frac{c-a}{c-b}<1$\n5. 设 $a,b\\in\\mathbf R$，则“$ab<0$”是“$\\frac{a}{\\lvert a\\rvert}+\\frac{b}{\\lvert b\\rvert}=0$”的（ ）\nA. 充分不必要条件\nB. 必要不充分条件\nC. 充要条件\nD. 既不充分也不必要条件\n6. 已知不等式 $\\left(x+ay\\right)\\left(\\frac1x+\\frac1y\\right)\\ge16$ 对任意正实数 $x,y$ 恒成立，则正实数 $a$ 的最小值为（ ）\nA. $2$\nB. $4$\nC. $6$\nD. $9$\n\n二、多项选择题（本题共2小题，每小题6分，共12分. 在每小题给出的选项中，有多项符合题目要求. 全部选对的得6分，部分选对的得部分分，有选错的得0分.）\n7. 下列四个结论中正确的是（ ）\nA. $\\exists x,y\\in\\mathbf R,x^2+y^2-4x+2y+5=0$\nB. 命题“$\\exists x\\in\\mathbf R,3x^2-2x-1>0$”的否定是“$\\forall x\\in\\mathbf R,3x^2-2x-1<0$”\nC. $\\forall x\\in\\mathbf R,x^2+x>\\frac14$\nD. “$a>b$”是“$a>b+1$”的必要不充分条件\n8. 已知非空数集 $A\\subseteq\\mathbf R$，同时满足以下两个性质：\n(1) 若 $a,b\\in A$，则 $ab\\in A$；(2) 若 $a\\in A$，则 $\\frac1a\\in A$，则称 $A$ 为一个“封闭集”. 以下说法正确的是（ ）\nA. 若 $A$ 为一个“封闭集”，则 $1\\in A$\nB. 若 $A$ 为一个“封闭集”，且 $a,b\\in A$，则 $\\frac ab\\in A$\nC. 若 $A,B$ 都是“封闭集”，则 $A\\cap B$ 是“封闭集”的充要条件是 $A\\subseteq B$ 或 $B\\subseteq A$\nD. 若 $A,B$ 都是“封闭集”，则 $A\\cup B$ 是“封闭集”的充要条件是 $A\\subseteq B$ 或 $B\\subseteq A$\n\n三、填空题（本题共3小题，每小题5分，共15分. 请把正确答案填在题中横线上.）\n9.（2026·上海月考）已知 $a,b\\in\\mathbf R$，且 $-2<a<b<3$，则 $a-b$ 的取值范围是________.\n10. 周朝时期的商高提出了“勾三股四弦五”的勾股定理的特例，其中“弦”指的是直角三角形的斜边. 现将两个全等的直角三角形拼接成一个矩形，若这两个直角三角形的“弦”的长度为 $2\\sqrt2$，则该矩形周长的最大值为________.\n11. 在 $1$ 和 $11$ 之间插入 $m$ 个数，使得这 $m+2$ 个数成等差数列. 若这 $m$ 个数中第 $1$ 个为 $a$，第 $m$ 个为 $b$，则 $\\frac1a+\\frac{25}{b}$ 的最小值是________.\n\n四、解答题（本题共3小题，共43分. 解答应写出必要的文字说明、证明过程或演算步骤.）\n12.（本小题满分13分）已知集合 $A=\\{x\\mid 0<x<3\\}$，$B=\\{x\\mid a-3<x<2a-1\\}$.\n(1) 若 $a=4$，求 $(\\complement_{\\mathbf R}A)\\cup B$；(6分)\n(2) 若 $A\\cup B=B$，求实数 $a$ 的取值范围. (7分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/007.webp",
+    "sha256": "4ef13ab23e3544c088f243fccf6da763a24bedcf255672abe3338d9af8406a4a"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 14860,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 16211
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

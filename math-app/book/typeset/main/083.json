@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 83,
+  "kind": "transcription",
+  "markdown": "**技法二 函数性质法**\n\n**例2** （2025·安徽六校入学测试节选）已知函数\n\n$f(x)=-x\\sin x+\\frac{3}{2}$，试求 $f(x)$ 在区间 $[0,\\pi]$ 上的零点个数.\n\n【感悟进阶】 利用函数性质研究函数的零点，主要是根据函数单调性、最值或极值的符号确定函数零点的个数，此类问题在求解过程中可以通过数形结合的方法确定函数存在零点的条件.\n\n**训练** 已知函数 $f(x)=2\\ln x-x^2+m$ 在 $\\left[\\frac{1}{\\mathrm{e}},\\mathrm{e}\\right]$ 上有两个零点，求实数 $m$ 的取值范围.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/083.webp",
+    "sha256": "2c7c76d8677e277bcdab564c12229c62967cf310d2105d27ece1bf6fa3bed71e"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 2524,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 3875
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

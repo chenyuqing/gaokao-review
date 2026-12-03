@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 29,
+  "kind": "transcription",
+  "markdown": "第6讲　导数与函数的最值\n\nA 基础达标\n\n1. 函数 $f(x)=2x+\\sin x$ 在区间 $[0,\\pi]$ 上的 （ ）\n   A. 最小值为 $0$，最大值为 $\\pi+1$\n   B. 最小值为 $0$，最大值为 $2\\pi$\n   C. 最小值为 $\\pi+1$，最大值为 $2\\pi$\n   D. 最小值为 $0$，最大值为 $2$\n\n2. 若 $3$ 为函数 $f(x)=\\frac{1}{2}x^2-ax-3\\ln x$ 的极值点，则函数 $f(x)$ 的最小值为 （ ）\n   A. $-\\frac{1}{2}$\n   B. $-\\frac{3}{2}$\n   C. $-\\frac{3}{2}-3\\ln 3$\n   D. $3-3\\ln 3$\n\n3. 若函数 $f(x)=\\frac{x}{x^2+a}$（$a>0$）在 $[1,+\\infty)$ 上的最大值为 $\\frac{\\sqrt{3}}{3}$，则 $a=$ （ ）\n   A. $\\sqrt{3}-1$\n   B. $\\frac{3}{4}$\n   C. $\\frac{4}{3}$\n   D. $\\sqrt{3}+1$\n\n4. 某莲藕种植塘每年的固定成本是 $2$ 万元，每年最大规模的种植量是 $10$ 万斤，每种植 $1$ 斤莲藕，成本增加 $1$ 元. 销售额 $y$（单位：万元）与莲藕种植量 $x$（单位：万斤）满足关系式 $y=-\\frac{1}{6}x^3+ax^2+x$（$a$ 为常数）. 若种植 $3$ 万斤，销售利润是 $\\frac{23}{2}$ 万元，则要使销售利润最大，每年需种植莲藕 （ ）\n   A. $7$ 万斤\n   B. $8$ 万斤\n   C. $9$ 万斤\n   D. $10$ 万斤\n\n5. 已知函数 $f(x)=\\ln x+ax$ 在 $(0,1)$ 上有最大值，则 $a$ 的取值范围是 （ ）\n   A. $(0,+\\infty)$\n   B. $(0,1)$\n   C. $(-\\infty,-1)$\n   D. $(-1,0)$\n\n6. （多选）已知函数 $f(x)=(x^2-3x+1)e^x$，则下列说法中正确的是 （ ）\n   A. $f(x)$ 在 $\\mathbf{R}$ 上有两个极值点\n   B. $f(x)$ 无最大值、无最小值\n   C. $f(x)$ 有最小值、无最大值\n   D. $f(x)$ 在 $\\mathbf{R}$ 上有三个零点\n\n7. 函数 $f(x)=\\frac{\\ln x}{x^2}$ 的最大值为________.\n\n8. 已知函数 $f(x)=m\\ln x+\\frac{1}{x}$ 的最小值为 $-m$，则 $m=$________.\n\n9. （13分）（2026·泉州质检）已知函数 $f(x)=e^x(x^2+a)(a<0)$ 的图象在点 $(0,f(0))$ 处的切线与坐标轴所围成的三角形的面积为 $\\frac{3}{2}$.\n   （1）求 $a$；（5分）\n   （2）求 $f(x)$ 在区间 $[-4,2]$ 上的最大值和最小值.（8分）",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/029.webp",
+    "sha256": "bd2568e8fe7835e7c58da891f250a8773a3077a8a1ba319a3037adb171db9f0c"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 5517,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4661
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9985
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

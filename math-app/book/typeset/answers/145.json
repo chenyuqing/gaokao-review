@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 145,
+  "kind": "transcription",
+  "markdown": "即$(a_1+2d)^2=a_1\\cdot(a_1+8d)$，因为$d\\neq0$，所以$d=a_1$，所以\n$$\\frac{a_1+a_3+a_9}{a_2+a_4+a_{10}}=\\frac{3a_1+10d}{3a_1+13d}=\\frac{13a_1}{16a_1}=\\frac{13}{16}.$$\n2. 解析：选D. 设等比数列$\\{a_n\\}$的公比为$q(q>1)$，\n由$a_1a_9=a_5$，得$a_5^2=a_5$，解得$a_5=1$，\n因此$a_n=a_5q^{n-5}=q^{n-5}$，\n则$T_n=q^{-4+(-3)+(-2)+\\cdots+(n-5)}=q^{\\frac{n(n-9)}{2}}$，\n由$T_n>1$，得$q^{\\frac{n(n-9)}{2}}>1$，又$q>1$，解得$n>9$，\n所以$n$的最小值为10.\n\n3. 解析：选B. 由题得，$a_2,a_{10}$是方程$x^2+20x+25=0$的两个根，则$a_2+a_{10}=-20,a_2a_{10}=25$，所以$a_2,a_{10}$都为负数，又因为$\\{a_n\\}$是等比数列，$a_6=a_2q^4<0$，\n所以$a_6^2=a_2a_{10}=25$，则$a_6=-5$.\n\n4. 解析：选B. 方法一：因为$a_{n+2}=a_n+2(-1)^n$，\n所以当$n$为偶数时，$a_{n+2}-a_n=2$，所以数列$\\{a_n\\}$中的偶数项构成公差为2的等差数列；\n当$n$为奇数时，$a_{n+2}-a_n=-2$，所以数列$\\{a_n\\}$中的奇数项构成公差为-2的等差数列，\n又$a_1=2,a_2=0$，所以数列$\\{a_n\\}$的前30项和为$(a_1+a_3+a_5+\\cdots+a_{29})+(a_2+a_4+a_6+\\cdots+a_{30})=15a_1+\\frac{15\\times14}{2}\\times(-2)+15a_2+\\frac{15\\times14}{2}\\times2=15a_1=30$.\n\n方法二：因为$a_{n+2}=a_n+2(-1)^n$ ①，\n所以当$n\\ge2$时，$a_{n+1}=a_{n-1}+2(-1)^{n-1}$ ②，\n①+②得，$a_{n+1}+a_{n+2}=a_{n-1}+a_n(n\\ge2)$，又$a_1=2,a_2=0$，所以$a_1+a_2=a_3+a_4=a_5+a_6=\\cdots=a_{29}+a_{30}=2$，所以数列$\\{a_n\\}$的前30项和为$(a_1+a_2)+(a_3+a_4)+(a_5+a_6)+\\cdots+(a_{29}+a_{30})=15(a_1+a_2)=2\\times15=30$.\n\n5. 解析：选C. 设从外往里第$n$个正方形的边长为$a_n$，则由已知可得$a_n=a_{n+1}\\cdot\\sin15^\\circ+a_{n+1}\\cdot\\cos15^\\circ$，又$a_1=9$，所以$a_n\\neq0$，$\\frac{a_{n+1}}{a_n}=\\frac{1}{\\sin15^\\circ+\\cos15^\\circ}=\\frac{1}{\\sqrt2\\sin60^\\circ}=\\frac{\\sqrt6}{3}$，所以$\\{a_n\\}$是以9为首项，$\\frac{\\sqrt6}{3}$为公比的等比数列，所以$a_5=9\\times\\left(\\frac{\\sqrt6}{3}\\right)^4=4$.\n\n6. 解析：选B. 由题知，数列$\\{a_n\\}$的前$n$项和$S_n=n^2+n$，当$n\\ge2$时，$a_n=S_n-S_{n-1}=2n$，当$n=1$时，$a_1=2$也满足上式，所以$a_n=2n$. 所以数列$\\{a_n\\}$的各项为$2,4,6,8,10,\\cdots$，又数列$\\{2^{n-1}\\}$的各项为$1,2,4,8,16,\\cdots$，数列$\\{a_n\\}$与数列$\\{2^{n-1}\\}$的公共项从小到大排列得到数列$\\{b_n\\}$，所以$b_n=2^n$，所以$a_n\\cdot b_n=n\\cdot2^{n+1}$，\n所以$T_n=1\\times2^2+2\\times2^3+3\\times2^4+\\cdots+n\\cdot2^{n+1}$，①\n$2T_n=1\\times2^3+2\\times2^4+\\cdots+(n-1)\\cdot2^{n+1}+n\\cdot2^{n+2}$，②\n则①-②得$-T_n=(2^2+2^3+2^4+\\cdots+2^{n+1})-n\\cdot2^{n+2}=\\frac{2^2(1-2^n)}{1-2}-n\\cdot2^{n+2}=(1-n)\\cdot2^{n+2}-4$，\n所以$T_n=(n-1)\\cdot2^{n+2}+4$.\n当$n\\ge2$时，$T_n-T_{n-1}=(n-1)\\cdot2^{n+2}+4-(n-2)\\cdot2^{n+1}-4=n\\cdot2^{n+1}>0$.\n\n所以 $T_n=(n-1)\\cdot 2^{n+2}+4$ 单调递增.\n当 $n=7$ 时, $T_7=6\\times 2^9+4=3\\,076>2\\,027$, 当\n$n=6$ 时, $T_6=5\\times 2^8+4=1\\,284<2\\,027$, 所以\n满足 $T_n<2\\,027$ 的正整数 $n$ 的最大值为 $6$.\n7. 解析:选 ABD.由等比数列 $\\{a_n\\}$ 的前 $n$ 项和\n$S_n=2^{n-r}-2^{-6}$, 得 $a_1=S_1=2^{1-r}-2^{-6}, a_{n+1}$\n$=S_{n+1}-S_n=2^{n+1-r}-2^{n-r}=2^{n-r}$.\n\n对于 A, 等比数列 $\\{a_n\\}$ 的公比 $q=\\frac{a_{n+2}}{a_{n+1}}=$\n$\\frac{2^{n+1-r}}{2^{n-r}}=2$, A 正确;\n对于 B,由 $a_2=2a_1$, 得 $2^{1-r}=2(2^{1-r}-2^{-6})$,\n即 $2^{1-r}=2^{-5}$, 解得 $r=6$, B 正确;\n对于 C, $a_n=2^{n-7}$, 则 $a_3+a_4+a_5=2^{-4}+2^{-3}$\n$+2^{-2}=\\frac{7}{16}$, C 错误;\n对于 D, $T_n=a_1a_2a_3\\cdots a_n=$\n$2^{-6+(-5)+(-4)+\\cdots+(n-7)}=2^{\\frac{n(n-13)}{2}}$,\n当 $n=6$ 或 $n=7$ 时, $\\frac{n(n-13)}{2}$ 取得最小值\n$-21$, 又函数 $y=2^x$ 单调递增, 因此当 $n=6$\n或 $n=7$ 时, $T_n$ 取得最小值, D 正确.\n8. 解析:选 AD.当 $n=1$ 时, 可得 $a_1=2$, 故 A\n正确;由 $a_1+2a_2+\\cdots+2^{n-1}a_n=n\\cdot 2^n$ ①,\n得 $a_1+2a_2+\\cdots+2^{n-2}a_{n-1}=(n-1)\\cdot 2^{n-1}$,\n$n\\geqslant 2$ ②, ①-②得 $2^{n-1}a_n=n\\cdot 2^n-(n-1)\\cdot$\n$2^{n-1}=(n+1)\\cdot 2^{n-1}$,\n则 $a_n=n+1,n\\geqslant 2$, 又 $a_1=2$ 也适合上式, 故\n$a_n=n+1,n\\in\\mathbf{N}^*$, 则数列 $\\{a_n\\}$ 是首项为 2, 公\n差为 1 的等差数列, 故 B 错误;由 B 得 $S_n=$\n$2n+\\frac{n(n-1)}{2}\\times 1=\\frac{n^2+3n}{2}, S_{2n}=\\frac{4n^2+6n}{2},$\n$S_{3n}=\\frac{9n^2+9n}{2}$, 而 $S_n+S_{3n}=\\frac{n^2+3n}{2}+$\n$\\frac{9n^2+9n}{2}=5n^2+6n,2S_{2n}=4n^2+6n$, 则 $S_n+$\n$S_{3n}\\ne 2S_{2n}$, 即 $S_n,S_{2n},S_{3n}$ 不构成等差数列,\n故 C 错误;由 B 知 $\\frac{1}{a_na_{n+1}}=\\frac{1}{(n+1)(n+2)}=$\n$\\frac{1}{n+1}-\\frac{1}{n+2}$, 则数列 $\\left\\{\\frac{1}{a_na_{n+1}}\\right\\}$ 的前 100 项和\n为 $\\frac{1}{2}-\\frac{1}{3}+\\frac{1}{3}-\\frac{1}{4}+\\cdots+\\frac{1}{101}-\\frac{1}{102}=\\frac{1}{2}$\n$-\\frac{1}{102}=\\frac{50}{102}=\\frac{25}{51}$, 故 D 正确.\n9. 解析:由数列 $\\{S_n\\}$ 是递增数列可知数列 $\\{a_n\\}$\n从第 2 项起, 各项都大于零, 结合数列 $\\{a_n\\}$ 为\n递减数列, 考虑 $\\{a_n\\}$ 为公比在 0 到 1 之间的\n等比数列, 显然, $a_n=\\left(\\frac{1}{2}\\right)^n$ 符合条件.\n答案: $\\left(\\frac{1}{2}\\right)^n$ (答案不唯一)\n10. 解析:因为 $f(x)=x^2+x$, 所以 $f'(x)=2x$\n$+1$, 所以 $\\frac{f(x_n)}{f'(x_n)}=\\frac{x_n^2+x_n}{2x_n+1}$,\n则 $x_{n+1}=x_n-\\frac{x_n^2+x_n}{2x_n+1}=\\frac{x_n^2}{2x_n+1}$.\n因为 $x_1=1$, 所以 $x_2=\\frac{1}{3},x_3=\\frac{1}{15}$.\n答案: $\\frac{1}{15}$\n11. 解析:由题意可知, 依次剪去一个更小的半\n圆, 其半径为前一个被剪去半圆半径的一半,\n故每次剪去的半圆的面积组成了首项为 $\\frac{\\pi a^2}{2}$,\n\n公比为 $\\frac{1}{4}$ 的等比数列.第 $n$ 块纸板 $P_n$ 是剪了 $n-1$ 次后得到的，\n\n故\n$$S_n=\\frac{4\\pi a^2}{2}-\\frac{\\frac{\\pi a^2}{2}\\left[1-\\left(\\frac{1}{4}\\right)^{n-1}\\right]}{1-\\frac{1}{4}}$$\n$$=2\\pi a^2\\left[\\frac{2}{3}+\\frac{1}{3}\\times\\left(\\frac{1}{4}\\right)^{n-1}\\right].$$\n故\n$$S_4=2\\pi a^2\\left[\\frac{2}{3}+\\frac{1}{3}\\times\\left(\\frac{1}{4}\\right)^3\\right]=\\frac{43}{32}\\pi a^2;$$\n$\\exists n\\in\\mathbf{N}^{*}$，使得 $S_n<\\frac{16\\pi}{3}$ 成立，故只需 $\\frac{4\\pi a^2}{3}<\\frac{16\\pi}{3}$，解得 $a^2<4$，而 $a>0$，所以 $0<a<2$.\n\n答案: $\\frac{43}{32}\\pi a^2$ $\\quad(0,2)$\n\n12. 解:(1)由题意,可得 $6a_3=8a_1+a_5$,\n所以 $6q^2=8+q^4$,解得 $q^2=4$ 或 $q^2=2$,\n又 $q$ 为正整数,所以 $q=2$,\n又 $a_1=2$,所以 $a_n=2^n$.\n\n由 $2n^2-(3+b_n)n+\\frac{3}{2}b_n=(2n-b_n)\\cdot\\left(n-\\frac{3}{2}\\right)=0$,得 $b_n=2n$.\n\n(2)因为 $b_1=2$,所以 $a_1$ 与 $a_2$ 之间插入 2 个 2,\n$b_2=4$,所以 $a_2$ 与 $a_3$ 之间插入 4 个 2,$b_3=6$,\n所以 $a_3$ 与 $a_4$ 之间插入 6 个 2,$\\cdots$,所以 $\\{c_n\\}$\n的前 100 项是由 90 个 2 及 $a_1,a_2,a_3,\\cdots,a_9,a_{10}$ 构成,所以\n$$T_{100}=(a_1+a_2+\\cdots+a_{10})+2\\times90=\\frac{2(1-2^{10})}{1-2}+180=2\\,226.$$\n\n13. 解:(1)因为 $f(x)=2\\sin\\frac{\\pi}{2}x$,\n\n令 $\\lvert f(x)\\rvert=2$,即 $\\left\\lvert\\sin\\frac{\\pi}{2}x\\right\\rvert=1$,\n\n所以 $\\frac{\\pi}{2}x=k\\pi+\\frac{\\pi}{2},k\\in\\mathbf{Z}$,解得 $x=2k+1$ $(k\\in\\mathbf{Z})$,所以方程 $\\lvert f(x)\\rvert=2$ 的正数解从小到大依次为 $1,3,5,7,\\cdots$,所以 $a_n=2n-1$.\n\n(2)证明:由(1)知 $b_n=\\frac{1}{a_{n+1}^2}=\\frac{1}{(2n+1)^2}=$\n$$\\frac{1}{4n^2+4n+1}<\\frac{1}{4n^2+4n}=\\frac{1}{4}\\left(\\frac{1}{n}-\\frac{1}{n+1}\\right),$$\n所以 $T_n=b_1+b_2+\\cdots+b_n$\n$$<\\frac{1}{4}\\left(1-\\frac{1}{2}+\\frac{1}{2}-\\frac{1}{3}+\\cdots+\\frac{1}{n}-\\frac{1}{n+1}\\right)$$\n$$=\\frac{1}{4}\\left(1-\\frac{1}{n+1}\\right)<\\frac{1}{4}.$$\n\n14. 解:(1)设数列 $\\{a_n\\}$ 的公差为 $d$,数列 $\\{b_n\\}$ 的公比为 $q(q\\ne0)$,\n\n则由题得\n$$\\begin{cases}2+d=2q+1,\\\\2+2d=2q^2,\\end{cases}$$\n解得\n$$\\begin{cases}d=3,\\\\q=2,\\end{cases}$$\n所以 $a_n=2+3(n-1)=3n-1,b_n=2\\times2^{n-1}=2^n$.\n\n(2)①证明:由(1)及题意知,$a_{n+1}b_{n+1}=(3n+2)2^{n+1}$, $p_n a_n b_n-(3n-1)2^n p_n=0$ 或 $p_n a_n b_n=(3n-1)2^n>0$.\n当 $p_n a_n b_n=(3n-1)2^n>0$ 时,\n设 $S_n=p_1a_1b_1+p_2a_2b_2+\\cdots+p_{n-1}a_{n-1}b_{n-1}+p_na_nb_n=2\\times2+5\\times2^2+\\cdots+(3n-4)2^{n-1}+(3n-1)2^n$,所以\n$$2S_n=2\\times2^2+5\\times2^3+\\cdots+(3n-4)2^n+(3n-1)2^{n+1},$$\n所以\n$$-S_n=4+3\\times(2^2+2^3+\\cdots+2^n)-(3n-1)2^{n+1}=4+3\\times\\frac{2^2(1-2^{n-1})}{1-2}-(3n-1)\\cdot2^{n+1}=-8+(4-3n)2^{n+1}.$$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/145.webp",
+    "sha256": "74694a60f42874ecf0f0e3034fb5afa61311fd46d9ea447dc5240b440b999738"
+  },
+  "provenance": {
+    "method": "vision-transcription-regions",
+    "requestedModel": "group/steady-1",
+    "regions": [
+      {
+        "pixels": [
+          52,
+          49,
+          604,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 13463,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "prompt_tokens": 1222,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 256
+          },
+          "total_tokens": 14685
+        }
+      },
+      {
+        "pixels": [
+          604,
+          49,
+          1122,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 12905,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "prompt_tokens": 1167,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 256
+          },
+          "total_tokens": 14072
+        }
+      },
+      {
+        "pixels": [
+          1122,
+          49,
+          1711,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 13605,
+          "completion_tokens_details": {
+            "reasoning_tokens": 12100
+          },
+          "prompt_tokens": 1277,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 256
+          },
+          "total_tokens": 14882
+        }
+      }
+    ]
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

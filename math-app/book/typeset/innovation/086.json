@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 86,
+  "kind": "transcription",
+  "markdown": "**第3讲 两角和、差及倍角公式**\n\n**课标要求** 1. 经历推导两角差的余弦公式的过程，知道两角差的余弦公式的意义。 2. 能从两角差的余弦公式推导出两角和与差的正弦、余弦、正切公式，二倍角的正弦、余弦、正切公式，了解它们的内在联系。\n\n**落实 必备知识**\n\n**【理 主干知识】**\n\n两角和与差的正弦、余弦、正切公式\n\n\n\n公式推导关系：两角差公式$\\xrightarrow{\\beta\\text{代}-\\beta}$两角和公式；两角和公式$\\xrightarrow{\\alpha\\text{代}\\beta}$二倍角公式；右侧正切公式同样分别由$\\beta$代$-\\beta$、$\\alpha$代$\\beta$得到。\n\n**两角差公式**\n\n$$\\sin(\\alpha-\\beta)=\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta$$\n\n$$\\cos(\\alpha-\\beta)=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta$$\n\n两式相除，得到\n\n$$\\tan(\\alpha-\\beta)=\\frac{\\tan\\alpha-\\tan\\beta}{1+\\tan\\alpha\\tan\\beta}$$\n\n**两角和公式**\n\n$$\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta$$\n\n$$\\cos(\\alpha+\\beta)=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta$$\n\n两式相除，得到\n\n$$\\tan(\\alpha+\\beta)=\\frac{\\tan\\alpha+\\tan\\beta}{1-\\tan\\alpha\\tan\\beta}$$\n\n**二倍角公式**\n\n$$\\sin2\\alpha=2\\sin\\alpha\\cos\\alpha$$\n\n$$\\begin{aligned}\\cos2\\alpha&=\\cos^2\\alpha-\\sin^2\\alpha\\\\&=2\\cos^2\\alpha-1\\\\&=1-2\\sin^2\\alpha\\end{aligned}$$\n\n两式相除，得到\n\n$$\\tan2\\alpha=\\frac{2\\tan\\alpha}{1-\\tan^2\\alpha}$$\n\n**提醒** 二倍角公式实际就是由两角和公式中令$\\beta=\\alpha$所得。逆用即为“降幂公式”，在考题中常有体现。\n\n**【练 基本技能】**\n\n1.（必修第一册 $P_{219}$ 例4(2)改编）$\\sin15^\\circ\\sin45^\\circ-\\cos15^\\circ\\cos45^\\circ=$ （ ）\nA. $\\frac12$ B. $\\frac{\\sqrt3}{2}$ C. $-\\frac12$ D. $-\\frac{\\sqrt3}{2}$\n\n2. 已知$\\alpha$为第四象限角，且$\\cos2\\alpha=\\frac13$，则$\\sin\\alpha=$ （ ）\nA. $-\\frac{\\sqrt6}{3}$ B. $\\frac{\\sqrt6}{3}$ C. $-\\frac{\\sqrt3}{3}$ D. $\\frac{\\sqrt3}{3}$\n\n3.（多选）下列等式成立的是 （ ）\nA. $\\sin^2 6^\\circ-\\cos^2 6^\\circ=\\cos12^\\circ$\nB. $4\\sin15^\\circ\\cos15^\\circ=1$\nC. $\\sin6^\\circ-\\cos6^\\circ=-\\sqrt2\\sin39^\\circ$\nD. $\\frac{\\sqrt3-\\tan15^\\circ}{1+\\sqrt3\\tan15^\\circ}=1$\n\n4. 如图，三个相同的正方形相接，则$\\tan(\\beta-\\alpha)=$ ______。\n\n![三个相同的正方形相接，标有$\\alpha,\\beta$的示意图](figure:fig2)\n\n5. 已知角$\\alpha,\\beta$满足$\\cos(\\alpha-\\beta)=\\frac16,\\cos(\\alpha+\\beta)=\\frac13$，则$\\tan\\alpha\\tan\\beta=$ ______。\n\n**常用结论**\n\n1. 公式的常用变形：$\\tan\\alpha\\pm\\tan\\beta=\\tan(\\alpha\\pm\\beta)(1\\mp\\tan\\alpha\\tan\\beta)$，若$\\alpha+\\beta=\\frac{\\pi}{4}$，则$(1+\\tan\\alpha)(1+\\tan\\beta)=2$。\n2. 升幂、降幂公式：$1+\\cos2\\alpha=2\\cos^2\\alpha$，$1-\\cos2\\alpha=2\\sin^2\\alpha$，$1+\\sin2\\alpha=(\\sin\\alpha+\\cos\\alpha)^2$，$1-\\sin2\\alpha=(\\sin\\alpha-\\cos\\alpha)^2$，$\\cos^2\\alpha=\\frac{1+\\cos2\\alpha}{2}$，$\\sin^2\\alpha=\\frac{1-\\cos2\\alpha}{2}$。\n3. 辅助角公式：$a\\sin\\alpha+b\\cos\\alpha=\\sqrt{a^2+b^2}\\sin(\\alpha+\\varphi)$，其中$\\sin\\varphi=\\frac{b}{\\sqrt{a^2+b^2}}$，$\\cos\\varphi=\\frac{a}{\\sqrt{a^2+b^2}}$。",
+  "figures": [
+    {
+      "id": "fig2",
+      "bbox": [
+        655,
+        636,
+        831,
+        684
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/086-fig2.svg",
+      "kind": "source-trace",
+      "width": 307,
+      "height": 116,
+      "sourceDetail": "book/typeset/innovation/figures/086-fig2.webp",
+      "cropPixels": [
+        1137,
+        1563,
+        1444,
+        1679
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "fc7065883fe1cbf1fba91f65d750141ba6908f4fba1674d6f34525cdfac1fb95",
+      "sourceRegionReviewed": true,
+      "traceVersion": 2,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/round5-traces.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/086.webp",
+    "sha256": "21341d0c47f634a1a3c53dc552323845805109ab205f2f29b3c795545a5b3f16"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 12329,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 13680
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "对照原页核对两角差、和、倍角公式表及推导箭头，去除重复流程图。三个正方形的真实题图继续保留。"
+      },
+      {
+        "date": "2026-12-03",
+        "note": "对照原图重新裁剪指定配图，保留完整标签、实虚线与原笔画；矢量输出另作视觉核验。",
+        "figures": [
+          "fig2"
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "note": "浏览器实际渲染SVG并对照原图检查点名、连线和实虚线，完整标签已保留。"
+      },
+      {
+        "date": "2026-12-03",
+        "note": "320px实测四列表格挤压公式，改为按两角差、两角和、二倍角分组的独立公式；各公式、相除关系及推导箭头均保留，题目未改。"
+      }
+    ]
+  }
+}

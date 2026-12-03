@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 46,
+  "kind": "transcription",
+  "markdown": "# 第 7 讲 指数函数\n\n**课标要求** 1. 了解指数函数的实际意义, 理解指数函数的概念. 2. 会画具体指数函数的图象, 了解指数函数的单调性与特殊点.\n\n## 必备知识·自主排查\n\n### 知识梳理\n\n1. 指数函数的定义\n\n   函数 $y=\\framebox{1}\\quad(a>0,\\text{且 }a\\neq 1)$ 叫做指数函数, 其中指数 $x$ 是自变量, 定义域是 $\\mathbf{R}$.\n\n2. 指数函数的图象与性质\n\n| 底数 | $a>1$ | $0<a<1$ |\n| :--- | :--- | :--- |\n| 图象 | ![指数函数图象 $a>1$](figure:fig1) | ![指数函数图象 $0<a<1$](figure:fig2) |\n| | 定义域为 $\\framebox{2}$, 值域为 $\\framebox{3}$ | |\n| | 图象过定点 $\\framebox{4}$ | |\n| 性质 | 当 $x>0$ 时, 恒有 $y>1$;<br>当 $x<0$ 时, 恒有 $0<y<1$ | 当 $x>0$ 时, 恒有 $0<y<1$;<br>当 $x<0$ 时, 恒有 $y>1$ |\n| | 在定义域 $\\mathbf{R}$ 上为 $\\framebox{5}$ | 在定义域 $\\mathbf{R}$ 上为 $\\framebox{6}$ |\n\n**提醒** 指数函数 $y=a^x\\,(a>0,\\text{且 }a\\neq 1)$ 的图象和性质跟 $a$ 的取值有关, 应分 $a>1$ 与 $0<a<1$ 来研究.\n\n**常用结论**\n\n1. 指数函数图象的画法\n\n   画指数函数 $y=a^x\\,(a>0,\\text{且 }a\\neq 1)$ 的图象, 应抓住三个关键点: $(1,a), (0,1), \\left(-1,\\dfrac{1}{a}\\right)$.\n\n2. 函数 $y=a^x$ 与 $y=\\left(\\dfrac{1}{a}\\right)^x\\,(a>0,\\text{且 }a\\neq 1)$ 的图象关于 $y$ 轴对称.\n\n3. 如图所示, 是下列指数函数的图象\n\n   (1) $y=a^x$, (2) $y=b^x$, (3) $y=c^x$, (4) $y=d^x$, 则 $c>d>1>a>b>0$, 即在第一象限内, 指数函数的图象越高, 底数越大.\n\n   ![指数函数图象底数大小比较](figure:fig3)\n\n### 自我诊断\n\n1. 判断正误(正确的打“$\\checkmark$”, 错误的打“$\\times$”)\n\n   (1) 函数 $y=3\\cdot 2^x$ 与 $y=3^{x+1}$ 都不是指数函数. ( )\n\n   (2) 指数函数的图象一定在 $x$ 轴的上方. ( )\n\n   (3) 若 $a^m<a^n\\,(a>0,\\text{且 }a\\neq 1)$, 则 $m<n$. ( )\n\n2. (多选)下列函数中, 值域为 $(0,+\\infty)$ 的是 ( )\n\n   A. $y=x^2$\n\n   B. $y=\\dfrac{2}{x}$\n\n   C. $y=2^x$\n\n   D. $y=3^{x-1}$\n\n3. (用结论)若 $a>0$ 且 $a\\neq 1$, 则函数 $f(x)=a^{x-4}+3$ 的图象恒过的定点的坐标为 $\\underline{\\qquad\\qquad}$.\n\n4. (必修第一册 $\\mathrm{P}_{119}\\mathrm{T}_3$ 改编)已知 $2^{x-1}<2^{3-x}$, 则 $x$ 的取值范围是 $\\underline{\\qquad\\qquad}$.\n\n5. 若函数 $f(x)=a^x$ 在 $[-1,1]$ 上的最大值为 $2$, 则 $a=\\underline{\\qquad\\qquad}$.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        165,
+        410,
+        287,
+        470
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/046-fig1.svg",
+      "kind": "source-trace",
+      "width": 224,
+      "height": 164,
+      "sourceDetail": "book/typeset/main/figures/046-fig1.webp",
+      "cropPixels": [
+        280,
+        1002,
+        504,
+        1166
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "65b83090ace8f8cff1b79a7142154815826546abf4fa8fa7f7d9f40caeb8f743"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        338,
+        410,
+        460,
+        470
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/046-fig2.svg",
+      "kind": "source-trace",
+      "width": 226,
+      "height": 165,
+      "sourceDetail": "book/typeset/main/figures/046-fig2.webp",
+      "cropPixels": [
+        582,
+        1002,
+        808,
+        1167
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "7d8e06acf10a981167f43628c81b8ae4ccbb7899f96c44b51f89797da1bf140c"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        660,
+        365,
+        788,
+        452
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/046-fig3.svg",
+      "kind": "source-trace",
+      "width": 238,
+      "height": 229,
+      "sourceDetail": "book/typeset/main/figures/046-fig3.webp",
+      "cropPixels": [
+        1141,
+        886,
+        1379,
+        1115
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "e9de0e78fc97b5060fe2b727fe4a0c841389726ae7d8e05e8563fd2f64d56fa9"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/046.webp",
+    "sha256": "192d6f1a73ed4532400c2331ef352b14096e31ab4b392643eb3fffca605a82fc"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 4597,
+      "total_tokens": 6028,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3383
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

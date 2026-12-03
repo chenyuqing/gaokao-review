@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 159,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】 共面、共线、共点问题的证明方法\n（1）共面：先确定一个平面，然后再证其余的线（或点）在这个平面内.\n（2）共线：先由两点确定一条直线，再证其他各点都在这条直线上.\n（3）共点：先证其中两条直线交于一点，再证其他直线经过该点.\n\n训练\n1.（多选）下列说法中正确的是（ ）\nA. 不共面的四点中，其中任意三点不共线\nB. 若点 $A,B,C,D$ 共面，点 $A,B,C,E$ 共面，则点 $A,B,C,D,E$ 共面\nC. 若直线 $a,b$ 共面，直线 $a,c$ 共面，则直线 $b,c$ 共面\nD. 过直线外一点和直线上三点的三条直线共面\n2. 如图，在正方体 $ABCD-A\\_1B\\_1C\\_1D\\_1$ 中，$E$ 为棱 $D\\_1C\\_1$ 上靠近点 $D\\_1$ 的三等分点. 设 $AE$ 与平面 $BB\\_1D\\_1D$ 的交点为 $O$，则（ ）\n![正方体及交点示意图](figure:fig1)\nA. 三点 $D\\_1,O,B$ 共线，且 $OB=2OD\\_1$\nB. 三点 $D\\_1,O,B$ 共线，且 $OB=3OD\\_1$\nC. 三点 $D\\_1,O,B$ 不共线，且 $OB=2OD\\_1$\nD. 三点 $D\\_1,O,B$ 不共线，且 $OB=3OD\\_1$\n\n考点二  空间两条直线位置关系的判断\n例2  如图，在正四棱台 $ABCD-A\\_1B\\_1C\\_1D\\_1$ 中，$E,F,G,H$ 分别为棱 $A\\_1D\\_1,B\\_1C\\_1,BC,AD$ 的中点，则（ ）\n![正四棱台及棱中点示意图](figure:fig2)\nA. 直线 $HE$ 与直线 $GF$ 是异面直线\nB. 直线 $HE$ 与直线 $BB\\_1$ 是异面直线\nC. 直线 $HE$ 与直线 $CC\\_1$ 共面\nD. 直线 $HE$ 与直线 $BF$ 共面\n\n【感悟进阶】 判断空间直线的位置关系一般有两种方法：一是构造几何体（如长方体、空间四边形等）模型来判断. 二是排除法. 特别地，对于异面直线的判定常用到结论：“平面外一点 $A$ 与平面内一点 $B$ 的连线和平面内不经过点 $B$ 的直线是异面直线.”\n\n训练\n1. 已知空间三条不同的直线 $l,m,n$，若 $l$ 与 $m$ 异面，且 $l$ 与 $n$ 异面，则（ ）\nA. $m$ 与 $n$ 异面\nB. $m$ 与 $n$ 相交\nC. $m$ 与 $n$ 平行\nD. $m$ 与 $n$ 异面、相交、平行均有可能\n2.（多选）如图，在正方体 $ABCD-A\\_1B\\_1C\\_1D\\_1$ 中，$M,N$ 分别为棱 $D\\_1C\\_1,C\\_1C$ 的中点，则（ ）\n![正方体及棱中点示意图](figure:fig3)\nA. 直线 $AM$ 与 $CC\\_1$ 是相交直线\nB. 直线 $AM$ 与 $BN$ 是平行直线\nC. 直线 $BN$ 与 $MB\\_1$ 是异面直线\nD. 直线 $A\\_1M$ 与 $BN$ 是相交直线\n\n考点三  空间图形的折展问题\n例3  （1）如图为正方体的平面展开图，则图中的 $AB,CD,EF,GH$ 在原正方体中互为异面直线的对数为（ ）\n![正方体平面展开图](figure:fig4)\nA. $1$\nB. $3$\nC. $4$\nD. $5$\n（2）（2026·上海期中）如图几何体是圆锥的一部分，其中 $\\angle AOB=120\\circ$，$OA=OB=2$，$PO=2\\sqrt{3}$. 从点 $A$ 出发沿曲面运动到 $B$ 的最短路线的距离是________.\n![圆锥一部分的几何体示意图](figure:fig5)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        342,
+        382,
+        487,
+        480
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/159-fig1.webp",
+      "kind": "source-detail",
+      "width": 264,
+      "height": 263,
+      "sourceDetail": "book/typeset/main/figures/159-fig1.webp",
+      "cropPixels": [
+        588,
+        930,
+        852,
+        1193
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        336,
+        630,
+        493,
+        744
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/159-fig2.webp",
+      "kind": "source-detail",
+      "width": 282,
+      "height": 311,
+      "sourceDetail": "book/typeset/main/figures/159-fig2.webp",
+      "cropPixels": [
+        579,
+        1521,
+        861,
+        1832
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        779,
+        307,
+        931,
+        417
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/159-fig3.webp",
+      "kind": "source-detail",
+      "width": 275,
+      "height": 301,
+      "sourceDetail": "book/typeset/main/figures/159-fig3.webp",
+      "cropPixels": [
+        1347,
+        734,
+        1622,
+        1035
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        650,
+        570,
+        822,
+        695
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/159-fig4.webp",
+      "kind": "source-detail",
+      "width": 309,
+      "height": 317,
+      "sourceDetail": "book/typeset/main/figures/159-fig4.webp",
+      "cropPixels": [
+        1124,
+        1395,
+        1433,
+        1712
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        790,
+        730,
+        930,
+        850
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/159-fig5.webp",
+      "kind": "source-detail",
+      "width": 256,
+      "height": 337,
+      "sourceDetail": "book/typeset/main/figures/159-fig5.webp",
+      "cropPixels": [
+        1364,
+        1756,
+        1620,
+        2093
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/159.webp",
+    "sha256": "04e9acfe97ceceb94266cdbadd5c7d32bb1863553ab05ded4f1a588defd8f224"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 13856,
+      "completion_tokens_details": {
+        "reasoning_tokens": 12518
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 18324
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

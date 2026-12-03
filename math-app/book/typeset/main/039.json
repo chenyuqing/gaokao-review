@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 39,
+  "kind": "transcription",
+  "markdown": "**类型二　函数的奇偶性与周期性**\n\n**例2**　（多选）已知定义在 $\\mathbf{R}$ 上的函数 $f(x)$ 满足  \n$f(x-1)=-f\\left(x+\\frac{1}{2}\\right),f(0)=-2$，且 $f\\left(x-\\frac{3}{4}\\right)$ 为奇函数，则 （　）  \nA. $f(x)$为奇函数  \nB. $f(x)$为偶函数  \nC. $f(x)$是一个周期为3的周期函数  \nD. $f(2\\,025)=-2$\n\n【感悟进阶】　周期性与奇偶性结合的问题多考查求函数值、比较大小等，常利用奇偶性和周期性将所求函数值的自变量转化到已知解析式的函数定义域内，或已知单调性的区间内求解。\n\n**训练**　1. 已知函数 $f(x)$ 的图象关于原点对称，且周期为4，$f(3)=-2$，则 $f(2\\,025)=$ （　）  \nA. 2　B. 0  \nC. -2　D. -4  \n2.（多选）已知函数 $f(x)$ 的定义域为 $\\mathbf{R}$，若 $f(x+1)$ 与 $f(x-1)$ 都是偶函数，则 （　）  \nA. $f(x)$是偶函数  \nB. $f(x)$是奇函数  \nC. $f(x+3)$是偶函数  \nD. $f(x)$是周期为4的周期函数\n\n**类型三　函数的奇偶性、对称性及周期性**\n\n**例3**　（多选）已知 $f(x)$ 是定义域为 $\\mathbf{R}$ 的函数，满足 $f(x-1)=f(x+3),f(4-x)=f(x)$，当 $0\\le x\\le 2$ 时，$f(x)=x^2-x$，则下列说法正确的是 （　）  \nA. $f(x)$的一个周期为4  \nB. $f(x)$的图象只关于直线 $x=2$ 对称  \nC. 当 $0\\le x\\le 6$ 时，函数 $f(x)$ 有5个零点  \nD. 当 $6\\le x\\le 8$ 时，函数 $f(x)$ 的最小值为 $-\\frac{1}{2}$\n\n【感悟进阶】　解决函数性质的综合问题，一般要利用周期性与对称性缩小自变量的值或转换自变量所在的区间，然后利用单调性解决相关问题。\n\n**训练**　1.（2025·阜阳部分学校联考）已知函数 $f(x)$ 的定义域为 $\\mathbf{R}$，且 $f(x+3)=-f(x)$，$f(1-2x)=f(1+2x),f(1)=2,f(2)=f(1)-f(0)$，则 $\\sum\\limits_{k=1}^{12}f(k)=$ （　）  \nA. 2　B. -1　C. 1　D. -2  \n2.（多选）已知 $f(x+1)$ 是奇函数，$f(x)$ 的图象关于直线 $x=-1$ 对称，则下列结论正确的是（　）  \nA. $f(x)$是周期为4的周期函数  \nB. $f(x-5)$为偶函数  \nC. $f(x)$的图象关于点 $(-3,0)$ 对称  \nD. $f(5)=0$\n\n温馨提示　巩固提升　请做：第二章　第5讲\n\n**微拓展　破解抽象函数问题的方法**\n\n1. 所谓抽象函数，是指没有明确给出函数表达式，只给出它具有的某些特征或性质，并用一种符号表示的函数。解决抽象函数问题的常用方法：一是通过赋值、代换等方法，推导出相关量或抽象函数的性质；二是使抽象函数具体化。  \n2. 常见的抽象函数模型  \n(1) $f(x\\pm y)=f(x)\\pm f(y)$ 可看作 $f(x)=kx(k\\ne 0)$ 的抽象表达式；  \n(2) $f(x+y)=f(x)f(y),f(x-y)=\\frac{f(x)}{f(y)}$ 可看作 $f(x)=a^x(a>0,\\text{且}a\\ne 1)$ 的抽象表达式；  \n(3) $f(xy)=f(x)+f(y),f\\left(\\frac{x}{y}\\right)=f(x)-f(y)$ 可看作 $f(x)=\\log_a x(a>0,\\text{且}a\\ne 1)$ 的抽象表达式；  \n(4) $f(xy)=f(x)f(y),f\\left(\\frac{x}{y}\\right)=\\frac{f(x)}{f(y)}$ 可看作 $f(x)=x^a$ 的抽象表达式；  \n(5) $f(x+y)=f(x)+f(y)+2axy-c$ 可看作 $f(x)=ax^2+bx+c(a\\ne 0)$ 的抽象表达式。",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/039.webp",
+    "sha256": "b62796b315256b4eb2faf92bf60fc48aaf889d30cdc7f8b9634d96d11a969ea3"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 12871,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 14222
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

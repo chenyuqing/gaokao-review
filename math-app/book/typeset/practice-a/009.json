@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 9,
+  "kind": "transcription",
+  "markdown": "第 6 讲　二次函数\n\nA 基础达标\n\n1. 函数 $y=x^2-2ax+3$ 在 $(-\\infty,3]$ 上单调递减，则实数 $a$ 的取值范围是  （　　）\nA. $[3,+\\infty)$　　B. $(-\\infty,3]$\nC. $[-3,+\\infty)$　　D. $(-\\infty,-3]$\n\n2. 若二次函数 $g(x)$ 满足 $g(1)=1$，$g(-1)=5$，且图象过原点，则 $g(x)$ 的解析式为  （　　）\nA. $g(x)=2x^2-3x$　　B. $g(x)=3x^2-2x$\nC. $g(x)=3x^2+2x$　　D. $g(x)=-3x^2-2x$\n\n3. 函数 $y=ax+b$ 和 $y=ax^2+bx+c$ 在同一平面直角坐标系内的图象可以是  （　　）\n\n![第3题选项A函数图象](figure:fig1)\n\n![第3题选项B函数图象](figure:fig2)\n\n![第3题选项C函数图象](figure:fig3)\n\n![第3题选项D函数图象](figure:fig4)\n\n4. 已知 $f(x)=-x^2+2ax+1$，则  （　　）\nA. $f(a)>f(a-1)>f(a+1)$\nB. $f(a)>f(a-1)=f(a+1)$\nC. $f(a)<f(a-1)=f(a+1)$\nD. $f(a+1)>f(a-1)>f(a)$\n\n5.（多选）设 $abc<0$，则函数 $y=ax^2+bx+c$ 的图象可能是  （　　）\n\n![第5题选项A函数图象](figure:fig5)\n\n![第5题选项B函数图象](figure:fig6)\n\n![第5题选项C函数图象](figure:fig7)\n\n![第5题选项D函数图象](figure:fig8)\n\n6.（多选）已知函数 $f(x)=x^2-2x+a$ 有两个零点为 $x_1,x_2$，则下列结论正确的是  （　　）\nA. $a<1$\nB. 若 $x_1x_2\\ne0$，则 $\\frac{1}{x_1}+\\frac{1}{x_2}=\\frac{2}{a}$\nC. $f(-1)=f(3)$\nD. 函数 $y=f(\\lvert x\\rvert)$ 有 $4$ 个零点\n\n7. 已知二次函数 $f(x)$ 的图象经过点 $(4,3)$，且图象被 $x$ 轴截得的线段长为 $2$，并且对任意 $x\\in\\mathbf{R}$，都有 $f(2-x)=f(2+x)$，则 $f(x)$ 的解析式为\n________\n\n8. 已知二次函数 $f(x)=x^2+bx+c$ 满足 $f(1+x)=f(1-x)$，则 $f(-1)$ 与 $f(4)$ 的大小关系是 ________.（用“<”连接）\n\n9.（13 分）已知函数 $f(x)=x^2-tx-1$.\n（1）若 $f(x)$ 在区间 $(-1,2)$ 上不单调，求实数 $t$ 的取值范围；（5 分）\n（2）若 $x\\in[-1,2]$，求 $f(x)$ 的最小值 $g(t)$.（8 分）",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        98,
+        397,
+        184,
+        477
+      ],
+      "caption": "第3题选项A函数图象",
+      "src": "book/typeset/practice-a/figures/009-fig1.webp",
+      "kind": "source-detail",
+      "width": 150,
+      "height": 197
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        201,
+        397,
+        287,
+        477
+      ],
+      "caption": "第3题选项B函数图象",
+      "src": "book/typeset/practice-a/figures/009-fig2.webp",
+      "kind": "source-detail",
+      "width": 150,
+      "height": 197
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        303,
+        397,
+        390,
+        477
+      ],
+      "caption": "第3题选项C函数图象",
+      "src": "book/typeset/practice-a/figures/009-fig3.webp",
+      "kind": "source-detail",
+      "width": 151,
+      "height": 197
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        405,
+        397,
+        483,
+        477
+      ],
+      "caption": "第3题选项D函数图象",
+      "src": "book/typeset/practice-a/figures/009-fig4.webp",
+      "kind": "source-detail",
+      "width": 136,
+      "height": 197
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        98,
+        643,
+        184,
+        715
+      ],
+      "caption": "第5题选项A函数图象",
+      "src": "book/typeset/practice-a/figures/009-fig5.webp",
+      "kind": "source-detail",
+      "width": 150,
+      "height": 177
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        201,
+        643,
+        287,
+        715
+      ],
+      "caption": "第5题选项B函数图象",
+      "src": "book/typeset/practice-a/figures/009-fig6.webp",
+      "kind": "source-detail",
+      "width": 150,
+      "height": 177
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        303,
+        643,
+        390,
+        715
+      ],
+      "caption": "第5题选项C函数图象",
+      "src": "book/typeset/practice-a/figures/009-fig7.webp",
+      "kind": "source-detail",
+      "width": 151,
+      "height": 177
+    },
+    {
+      "id": "fig8",
+      "bbox": [
+        405,
+        643,
+        487,
+        715
+      ],
+      "caption": "第5题选项D函数图象",
+      "src": "book/typeset/practice-a/figures/009-fig8.webp",
+      "kind": "source-detail",
+      "width": 143,
+      "height": 177
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/009.webp",
+    "sha256": "e6a082bacc54d1c0a08dbce085fee19b94a07fec4932d3c095a28b2c82792861"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 8346,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7260
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 12814
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

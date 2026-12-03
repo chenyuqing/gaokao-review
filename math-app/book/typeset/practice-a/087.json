@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 87,
+  "kind": "transcription",
+  "markdown": "# 第10讲　培优课——定值、定点、定线问题\n\n1.（13分）（2026·潍坊模拟）已知抛物线 $E$ 的顶点为坐标原点 $O$，焦点为 $(1,0)$，过点 $M(2,0)$ 的直线与 $E$ 交于 $A,B$ 两点，过点 $B$ 作 $y$ 轴的垂线与直线 $OA$ 相交于点 $P$．\n\n（1）求抛物线 $E$ 的标准方程；（5分）\n\n（2）证明：点 $P$ 在定直线 $l$ 上．（8分）\n\n2.（15分）（2026·菏泽月考）已知双曲线 $C:\\frac{x^2}{a^2}-y^2=1(a>0)$ 的焦距为 $2\\sqrt{5}$，且左、右顶点分别为 $A_1,A_2$，过点 $T(4,0)$ 的直线 $l$ 与双曲线 $C$ 的右支交于 $M,N$ 两点．\n\n![双曲线 $C$、直线 $l$ 与点 $A_1,A_2,O,T,M,N$ 的位置示意图](figure:fig1)\n\n（1）求双曲线 $C$ 的方程；（5分）\n\n（2）记直线 $A_1M,A_2N$ 的斜率分别为 $k_1,k_2$，证明：$\\frac{k_1}{k_2}$ 是定值．（10分）",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        720,
+        90,
+        937,
+        196
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-a/figures/087-fig1.svg",
+      "kind": "source-trace",
+      "width": 408,
+      "height": 366,
+      "sourceDetail": "book/typeset/practice-a/figures/087-fig1.webp",
+      "cropPixels": [
+        1225,
+        190,
+        1633,
+        556
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "b50b3df8935df615ee0ccb3c114c330113b1e948e53f14202763bcecd022c53a"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/087.webp",
+    "sha256": "8f69c9e88f0d89e027a6d91e437be6d11d9ed7685b36bea578fade1796f279a8"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 7440,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7032
+      },
+      "prompt_tokens": 1953,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9393
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

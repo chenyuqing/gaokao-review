@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 2,
+  "kind": "transcription",
+  "markdown": "图书在版编目(CIP)数据\n\n优化方案.新高考.高考总复习.数学/张学宪主\n编.--武汉:崇文书局,2021.3(2026.1重印)\nISBN 978-7-5403-6180-8\n\nⅠ.①优…Ⅱ.①张…Ⅲ.①中学数学课-高中-升\n学参考资料 Ⅳ.①G634\n\n中国版本图书馆CIP数据核字(2021)第034585号\n\n优化方案.新高考.高考总复习.数学\nYOUHUA FANG'AN XIN GAOKAO GAOKAO ZONG FUXI SHUXUE\n\n责任编辑:胡 英 赵义龙\n出版发行:崇文书局\n(武汉市洪山区雄楚大街268号省出版文化城C座11楼)\n印 刷:山东水浒印务有限公司\n开 本:$890\\ \\mathrm{mm}\\times 1\\,240\\ \\mathrm{mm}$ $1/16$\n印 张:47\n字 数:1175千字\n版 次:2021年3月第1版\n印 次:2026年1月第13次印刷\n定 价:148.90元\n\n版权所有·侵权必究\n如发现印装质量问题,影响阅读,请与承印厂联系调换(电话:0537-7363766)。",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/002.webp",
+    "sha256": "d75bfc946591a1e1ab2ec437bbdabac762ce8995964567b18a6833d80e8fb9bf"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 941,
+      "completion_tokens_details": {
+        "reasoning_tokens": 615
+      },
+      "prompt_tokens": 1951,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 768
+      },
+      "total_tokens": 2892
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

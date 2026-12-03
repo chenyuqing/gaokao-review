@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 33,
+  "kind": "transcription",
+  "markdown": "班级：______ 姓名：______ 学号：______\n\n# 第9讲 培优课——函数的零点\n\n1.（2026·深圳月考）函数 $f(x)=\\ln x+x^2-ex$ 的零点所在的区间是 （ ）\nA. $(\\frac{1}{e},1)$  B. $(1,2)$  C. $(2,e)$  D. $(e,3)$\n\n2. 已知函数 $f(x)=x^3+bx^2+cx+b^2(b<0)$ 在 $x=-1$ 处有极值，且极值为 $8$，则 $f(x)$ 的零点个数为 （ ）\nA. $1$  B. $2$  C. $3$  D. $4$\n\n3.（多选）已知函数 $f(x)=x^3-3ax+2$ 有两个极值点，则 （ ）\nA. $f(x)$ 的图象关于点 $(0,2)$ 对称  B. $f(x)$ 的极值之和为 $-4$\nC. $\\exists a\\in\\mathbf{R}$，使得 $f(x)$ 有三个零点  D. 当 $0<a<1$ 时，$f(x)$ 只有一个零点\n\n4.（2026·天津期中）已知 $a>0$，函数 \n$$f(x)=\\begin{cases} \\dfrac{\\ln(x+1)}{x+1}, & -1<x<a, \\\\ x^2-ax, & x\\ge a. \\end{cases}$$\n若存在实数 $k$，使得方程 $f(x)=k$ 恰有三个不同的实数解，则 $a$ 的取值范围为 ______.\n\n5.（13分）已知函数 $f(x)=(x-1)e^x-x^2$。求：\n（1）函数的单调区间；（6分）\n（2）$f(x)$ 的零点个数。（7分）",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/033.webp",
+    "sha256": "507d61316978d90cd999d42cb9caa2b359592d876738023fded8b48f93e1dbd1"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7791,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7333
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 9142
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

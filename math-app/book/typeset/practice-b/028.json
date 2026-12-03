@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 28,
+  "kind": "transcription",
+  "markdown": "7.已知 \\(x,y\\) 为正实数，\\(\\ln x+\\ln y=\\frac{1}{y}-x\\)，则 ( )  \nA. \\(x>y\\)　　　B. \\(x<y\\)  \nC. \\(x+y>1\\)　　D. \\(x+y<1\\)\n\n8.(多选)已知 \\(e\\) 是自然对数的底数，则下列不等关系中错误的是 ( )  \nA. \\(\\ln 2>\\frac{2}{e}\\)　　　B. \\(\\ln 3<\\frac{3}{e}\\)  \nC. \\(\\ln \\pi>\\frac{\\pi}{e}\\)　　　D. \\(\\frac{\\ln 3}{\\ln \\pi}<\\frac{3}{\\pi}\\)\n\n9.(多选)已知定义在 \\((0,+\\infty)\\) 上的函数 \\(f(x)\\) 满足 \\(xf'(x)-1>0\\)，则下列结论正确的是 ( )  \nA. \\(f(2)-\\ln 2>f(1)\\)  \nB. \\(f(4)-f(2)>\\ln 2\\)  \nC. \\(f(2)+\\ln 2>f(e)+1\\)  \nD. \\(f(e^2)-f(e)>1\\)\n\n10.已知函数 \\(f(x)\\) 的定义域是 \\((0,+\\infty)\\)，其导函数为 \\(f'(x)\\)，且满足 \\(f'(x)\\ln x+\\frac{1}{x}f(x)>0\\)，则 \\(f(e)\\underline{\\quad}0\\).（填“\\(>\\)”“\\(<\\)”或“\\(=\\)”）\n\n11.已知定义在 \\(\\mathbf{R}\\) 上的可导函数 \\(f(x)\\) 满足：\\(f(x)+f'(x)>0\\)，\\(f(\\frac{1}{2})=\\frac{1}{\\sqrt{e}}\\)，则 \\(f(x)>\\frac{1}{e^x}\\) 的解集为 \\(\\underline{\\quad}\\).\n\n12.若 \\(f(x)\\) 是 \\(\\mathbf{R}\\) 上可导的奇函数，当 \\(x\\geqslant 0\\) 时，\\(f'(x)-\\cos x<0\\)，则不等式 \\(f(x)<\\sin x\\) 的解集为 \\(\\underline{\\quad}\\).\n\n**B 综合运用**\n\n13.已知 \\(a<5\\)，且 \\(ae^5=5e^a\\)，\\(b<4\\) 且 \\(be^4=4e^b\\)，\\(c<3\\) 且 \\(ce^3=3e^c\\)，则 ( )  \nA. \\(c<b<a\\)　　　B. \\(b<c<a\\)  \nC. \\(a<c<b\\)　　　D. \\(a<b<c\\)\n\n14.若对于任意正数 \\(x,y\\)，不等式 \\(x(1+\\ln x)\\geqslant x\\ln y-ay\\) 恒成立，则实数 \\(a\\) 的取值范围是 ( )  \nA. \\(\\left(0,\\frac{1}{e}\\right]\\)　　　B. \\(\\left[\\frac{1}{e^3},\\frac{1}{e}\\right]\\)  \nC. \\(\\left[\\frac{1}{e^2},+\\infty\\right)\\)　　D. \\(\\left[\\frac{1}{e^3},+\\infty\\right)\\)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/028.webp",
+    "sha256": "28c8079500b145dad735aec972b1ccc6f25fa60831eff37fd1c76c1cb3711ae5"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 5422,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4519
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 6773
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 128,
+  "kind": "transcription",
+  "markdown": "对于 C，因为 $B=60^\\circ,b^2=ac$，则 $\\cos B=\\frac{a^2+c^2-b^2}{2ac}=\\frac12$，即 $\\frac{a^2+c^2-ac}{2ac}=\\frac12$，所以 $(a-c)^2=0$，得 $a=c$，则 $\\triangle ABC$ 是等边三角形，故 C 正确；\n对于 D，由 $b=a\\cos C+c\\sin A$，\n得 $\\sin B=\\sin(A+C)=\\sin A\\cos C+\\cos A\\sin C$\n$=\\sin A\\cos C+\\sin C\\sin A$，故 $\\cos A\\sin C=\\sin C\\sin A$。因为 $0^\\circ<A,C<180^\\circ$，所以 $\\sin C\\ne0$，所以 $\\sin A=\\cos A$，所以 $A=45^\\circ$，故 D 错误。\n\n7. 解析：设内角 $A,B,C$ 的对边分别为 $a,b,c$，因为 $\\sin A:\\sin B:\\sin C=3:2:4$，所以 $a:b:c=3:2:4$，设 $a=3k,b=2k,c=4k,k>0$，则\n\n$$\\cos B=\\frac{c^2+a^2-b^2}{2ca}=\\frac{16k^2+9k^2-4k^2}{2\\times4k\\times3k}=\\frac78.$$\n\n答案：$\\frac78$\n\n8. 解析：在 $\\triangle ABC$ 中，内角 $A,B,C$ 的对边分别为 $a,b,c$，由题设知 $\\frac12bc\\sin A=\\frac{\\sqrt3}{4}bc=\\sqrt3$，则 $bc=4$，又 $\\overrightarrow{BA}\\cdot\\overrightarrow{BC}=\\overrightarrow{AB}\\cdot(\\overrightarrow{AB}-\\overrightarrow{AC})=\\overrightarrow{AB}^{\\,2}-\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=c^2-bc\\cos A=6$，所以 $c^2+2=6$，得 $c=2$，则 $b=2$，综上，$AC=2$。\n\n答案：$2$\n\n9. 解：（1）因为 $\\sqrt3b+c\\sin A-\\sqrt3c\\cos A=0$，由正弦定理可得 $\\sqrt3\\sin B+\\sin C\\sin A-\\sqrt3\\sin C\\cos A=0$。\n在 $\\triangle ABC$ 中，$\\sin B=\\sin(A+C)=\\sin A\\cos C+\\cos A\\sin C$，\n所以 $\\sqrt3(\\sin A\\cos C+\\cos A\\sin C)+\\sin A\\sin C-\\sqrt3\\sin C\\cos A=0$，\n化简得 $\\sqrt3\\sin A\\cos C+\\sin A\\sin C=0$。\n因为 $0<A<\\pi$，所以 $\\sin A\\ne0$，\n所以 $\\sqrt3\\cos C+\\sin C=0$，即 $\\tan C=-\\sqrt3$，\n又 $0<C<\\pi$，所以 $C=\\frac{2\\pi}{3}$。\n\n（2）在 $\\triangle ABC$ 中，由余弦定理 $c^2=a^2+b^2-2ab\\cos C$，\n得 $49=a^2+b^2+ab=(a+b)^2-ab=64-ab$，\n所以 $ab=15$，所以 $S_{\\triangle ABC}=\\frac12ab\\sin C=\\frac12\\times15\\times\\sin\\frac{2\\pi}{3}=\\frac{15\\sqrt3}{4}$。\n\n10. 解析：选 B。因为 $c+c\\cos A=\\sqrt3a\\sin C$，所以由正弦定理得 $\\sin C+\\sin C\\cos A=\\sqrt3\\sin A\\sin C$，因为 $C\\in(0,\\pi)$，所以 $\\sin C\\ne0$，故 $1+\\cos A=\\sqrt3\\sin A$，即 $2\\sin\\left(A-\\frac{\\pi}{6}\\right)=1$，\n故 $\\sin\\left(A-\\frac{\\pi}{6}\\right)=\\frac12$。\n因为 $A\\in(0,\\pi)$，所以 $A-\\frac{\\pi}{6}\\in\\left(-\\frac{\\pi}{6},\\frac{5\\pi}{6}\\right)$，\n故 $A-\\frac{\\pi}{6}=\\frac{\\pi}{6}$，解得 $A=\\frac{\\pi}{3}$。\n由余弦定理的推论得 $\\cos A=\\frac{b^2+c^2-a^2}{2bc}$，\n即 $\\frac{(b+c)^2-2bc-a^2}{2bc}=\\frac12$，\n因为 $a=3,b+c=3\\sqrt2$，\n所以 $\\frac{18-2bc-9}{2bc}=\\frac12$，解得 $bc=3$。\n故 $S_{\\triangle ABC}=\\frac12bc\\sin A=\\frac12\\times3\\times\\frac{\\sqrt3}{2}=\\frac{3\\sqrt3}{4}$。\n\n11. 解析：选 AC。若 $\\triangle ABC$ 为锐角三角形，则 $A+B>\\frac{\\pi}{2}$，即 $\\frac{\\pi}{2}>B>\\frac{\\pi}{2}-A$，故 $\\sin B>\\sin\\left(\\frac{\\pi}{2}-A\\right)=\\cos A$，故 A 正确；\n对于 B，因为 $B=\\frac{\\pi}{3},a=2\\sqrt3$，且 $\\triangle ABC$ 有一解，则 $b=a\\sin B$ 或 $b\\ge a$，解得 $b=3$ 或 $b\\ge2\\sqrt3$，故 B 错误；\n若 $b\\cos C+c\\cos B=b$，则 $\\sin B\\cos C+\\sin C\\cos B=\\sin B$，即 $\\sin(B+C)=\\sin B$，即 $\\sin A=\\sin B$，又 $A,B$ 为三角形的内角，故 $A=B$，所以 $\\triangle ABC$ 是等腰三角形，故 C 正确；\n若 $AB=3,AC=5,\\cos C=\\frac{13}{14}$，则\n\n$$\\cos C=\\frac{a^2+b^2-c^2}{2ab}=\\frac{a^2+25-9}{10a}=\\frac{13}{14},$$\n\n解得 $a=7$ 或 $a=\\frac{16}{7}$，且 $\\sin C=\\sqrt{1-\\cos^2C}=\\frac{3\\sqrt3}{14}$。当 $a=7$ 时，$\\cos A<0$，$A$ 为钝角，故 $S_{\\triangle ABC}=\\frac12ab\\sin C=\\frac{15\\sqrt3}{4}$；当 $a=\\frac{16}{7}$ 时，$\\cos B<0$，$B$ 为钝角，故 $S_{\\triangle ABC}=\\frac12ab\\sin C=\\frac{60\\sqrt3}{49}$，故 D 错误。\n\n12. 解析：由题意 $\\triangle EFD$ 为等边三角形，则 $\\angle EDA=\\frac{\\pi}{3}$，所以 $\\angle BDA=\\frac{2\\pi}{3}$，根据条件 $\\triangle AFC\\cong\\triangle BDA$，所以 $BD=AF=1$，在 $\\triangle ABD$ 中，$AD=3,BD=1,AB^2=AD^2+BD^2-2AD\\cdot BD\\cdot\\cos\\angle BDA=3^2+1^2-2\\times3\\times1\\times\\left(-\\frac12\\right)=13$，所以 $AB=\\sqrt{13}$。\n\n答案：$\\sqrt{13}$\n\n13. 解：（1）由 $\\frac{\\sin A-\\sin B}{c-b}=\\frac{\\sin C}{a+b}$ 及正弦定理得 $\\frac{a-b}{c-b}=\\frac{c}{a+b}$，\n得 $b^2+c^2-a^2=bc$，所以 $\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{bc}{2bc}=\\frac12$，由 $0^\\circ<A<180^\\circ$，得 $A=60^\\circ$。\n\n（2）如图，\n\n![三角形几何示意图](figure:fig1)\n\n因为 $\\overrightarrow{BD}=2\\overrightarrow{DA},BC=DC$，\n所以 $AD=\\frac13c,DC=a$，\n在 $\\triangle ADC$ 中，由余弦定理得 $DC^2=AD^2+AC^2-2AD\\cdot AC\\cos A$，\n即 $a^2=\\frac{c^2}{9}+b^2-\\frac13bc$；\n在 $\\triangle ABC$ 中，由余弦定理\n得 $BC^2=AB^2+AC^2-2AB\\cdot AC\\cos A$，\n即 $a^2=c^2+b^2-bc$。①\n所以 $\\frac{c^2}{9}+b^2-\\frac13bc=c^2+b^2-bc$，\n得 $c\\left(\\frac43c-b\\right)=0$，由 $c>0$，解得 $b=\\frac43c$，\n代入①得 $a^2=\\frac{13}{9}c^2$，由 $a>0$，解得 $a=\\frac{\\sqrt{13}}{3}c$。\n在 $\\triangle ABC$ 中，由余弦定理的推论得 $\\cos B=\\frac{a^2+c^2-b^2}{2ac}=\\frac{\\frac{13}{9}c^2+c^2-\\frac{16}{9}c^2}{2\\frac{\\sqrt{13}}{3}c^2}=\\frac{\\sqrt{13}}{13}$。\n\n14. 解：（1）由 $\\sin^2A-\\sin^2B=\\sin^2C-\\sqrt3\\cdot\\sin B\\sin C$ 可得 $a^2-b^2=c^2-\\sqrt3bc$，\n故 $\\sqrt3bc=c^2+b^2-a^2$，\n进而 $\\cos A=\\frac{c^2+b^2-a^2}{2bc}=\\frac{\\sqrt3bc}{2bc}=\\frac{\\sqrt3}{2}$，\n由于 $A\\in(0,\\pi)$，故 $A=\\frac{\\pi}{6}$，\n又 $2\\cos B=\\sin C$，故 $2\\cos B=\\sin(B+A)=\\sin\\left(B+\\frac{\\pi}{6}\\right)=\\frac{\\sqrt3}{2}\\sin B+\\frac12\\cos B$，\n化简可得 $\\sin B=\\sqrt3\\cos B$，故 $\\tan B=\\sqrt3$，\n由于 $B\\in(0,\\pi)$，故 $B=\\frac{\\pi}{3}$，进而 $C=\\pi-B-A=\\frac{\\pi}{2}$，故 $\\triangle ABC$ 为直角三角形。\n\n（2）由于 $B=\\frac{\\pi}{3},A=\\frac{\\pi}{6}$，且 $\\triangle ABC$ 为直角三角形，设 $AB=2x$，则 $AC=\\sqrt3x,BC=x,AD=\\frac13AB=\\frac{2x}{3}$，\n故在 $\\triangle ACD$ 中，由余弦定理可得 $CD^2=AD^2+AC^2-2AD\\cdot AC\\cos A$，即 $4=\\left(\\frac{2x}{3}\\right)^2+(\\sqrt3x)^2-2\\times\\frac{2x}{3}\\times\\sqrt3x\\times\\frac{\\sqrt3}{2}$，解得 $x^2=\\frac{36}{13}$，\n故 $S_{\\triangle ACD}=\\frac12AD\\cdot AC\\cdot\\sin A=\\frac12\\times\\frac{2x}{3}\\times\\sqrt3x\\times\\frac12=\\frac{\\sqrt3}{6}x^2=\\frac{\\sqrt3}{6}\\times\\frac{36}{13}=\\frac{6\\sqrt3}{13}$。\n\n![三角形几何示意图](figure:fig2)\n\n**第 8 讲　正弦、余弦定理的应用（一）**\n\n1. 解析：选 A。在 $\\triangle ABC$ 中，$\\angle ACB=30^\\circ$，$\\angle CAB=105^\\circ$，所以 $\\angle ABC=180^\\circ-30^\\circ-105^\\circ=45^\\circ$，由正弦定理 $\\frac{AC}{\\sin\\angle ABC}=\\frac{AB}{\\sin\\angle ACB}$，得 $AB=\\frac{AC\\cdot\\sin\\angle ACB}{\\sin\\angle ABC}=\\frac{50\\cdot\\sin30^\\circ}{\\sin45^\\circ}=\\frac{50\\times\\frac12}{\\frac{\\sqrt2}{2}}=25\\sqrt2\\ \\mathrm{m}$。\n\n2. 解析：选 C。如图所示，由题意知 $\\angle BAC=60^\\circ,\\angle BAD=75^\\circ$，所以 $\\angle CAD=\\angle CDA=15^\\circ$，可得 $CD=CA=10$，在 $\\mathrm{Rt}\\triangle ABC$ 中，$AB=AC\\cos60^\\circ=5$，所以这艘船的速度为 $\\frac{5}{0.5}=10$ 海里/时。\n\n![航海方位角示意图](figure:fig3)\n\n3. 解析：选 B。依题意，过点 $C$ 作 $CD\\perp BA$，交 $BA$ 的延长线于点 $D$，如图，则 $AB=5\\sqrt3-5,AC=5\\sqrt2,\\angle ACD=45^\\circ$。\n\n![航海方向角示意图](figure:fig4)\n\n在 $\\mathrm{Rt}\\triangle ADC$ 中，$AD=DC=5$。在 $\\mathrm{Rt}\\triangle BDC$ 中，$BD=5\\sqrt3,DC=5$，所以 $\\tan\\angle BCD=\\frac{BD}{DC}=\\sqrt3$。又因为 $0^\\circ<\\angle BCD<90^\\circ$，所以 $\\angle BCD=60^\\circ$，则乙船的目标方向线（由观测点看目标的视线）的方向是南偏西 $60^\\circ$。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        557,
+        669,
+        647,
+        756
+      ],
+      "caption": "三角形及线段关系示意图",
+      "src": "book/typeset/answers/figures/128-fig1.webp",
+      "kind": "source-detail",
+      "width": 156,
+      "height": 214
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        768,
+        401,
+        871,
+        470
+      ],
+      "caption": "三角形中点与分割示意图",
+      "src": "book/typeset/answers/figures/128-fig2.webp",
+      "kind": "source-detail",
+      "width": 179,
+      "height": 169
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        726,
+        703,
+        903,
+        796
+      ],
+      "caption": "航海方位角示意图",
+      "src": "book/typeset/answers/figures/128-fig3.webp",
+      "kind": "source-detail",
+      "width": 308,
+      "height": 228
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        842,
+        795,
+        953,
+        862
+      ],
+      "caption": "航海方向角示意图",
+      "src": "book/typeset/answers/figures/128-fig4.webp",
+      "kind": "source-detail",
+      "width": 192,
+      "height": 164
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/128.webp",
+    "sha256": "6e0b95c3ef35f63707228f4675e0c5364c1299ca8474e62427195f9f7e26a768"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 17470,
+      "completion_tokens_details": {
+        "reasoning_tokens": 13935
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4352
+      },
+      "total_tokens": 21938
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

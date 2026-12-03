@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 78,
+  "kind": "transcription",
+  "markdown": "**技法二  分类讨论法**\n\n**例2** （2026·宁波模拟节选）已知函数 $f(x)=\\ln(1+x)+ax^2-x(a\\in\\mathbf{R})$。当 $x\\ge 0$ 时，$f(x)\\ge 0$ 恒成立，求 $a$ 的取值范围。\n\n【感悟进阶】 当不等式不好进行分离参数求解时，关键是将恒成立问题转化为求函数的最值问题，此类问题的关键是对参数进行分类讨论，在参数的每一段区间上求函数的最值，并判断是否符合题意，若不符合题意，只需找一个值或一段区间内的函数值不符合题意即可。\n\n**训练** （2026·沈阳质量监测）函数 $f(x)=e^{2x}+(a-2)e^x-ax$。\n\n(1) 当 $a=-2e$ 时，求函数 $f(x)$ 的极值和极值点；\n\n(2) 若 $f(x)\\ge a-1$ 在 $x\\in[0,+\\infty)$ 上恒成立，求实数 $a$ 的取值范围。\n\n温馨提示 巩固提升→ 请做：第三章 第7讲",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/078.webp",
+    "sha256": "11061ebf33f1961f7ec5f384d08d5acfaae454f88dc803df7f35bdd4a96c9262"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 2786,
+      "completion_tokens_details": {
+        "reasoning_tokens": 2498
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 4137
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

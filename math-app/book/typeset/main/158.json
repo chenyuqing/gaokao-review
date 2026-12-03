@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 158,
+  "kind": "transcription",
+  "markdown": "2. 空间中直线与直线的位置关系\n\n(1) 位置关系\n共面直线：⑧______直线；⑨______直线。\n异面直线：不同在⑩______平面内，没有公共点.\n\n(2) 等角定理：如果空间中两个角的两条边分别对应平行，那么这两个角⑪______.\n\n3. 空间中直线与平面、平面与平面的位置关系\n(1) 直线与平面的三种位置关系是⑫______，⑬______，⑭______.\n(2) 平面与平面的两种位置关系是⑮______，⑯______.\n\n提醒　直线 $a$ 和平面 $\\alpha$ 相交、直线 $a$ 和平面 $\\alpha$ 平行统称为直线 $a$ 在平面 $\\alpha$ 外，记作 $a\\not\\subset\\alpha$.\n\n常用结论\n1. 异面直线的判定：过平面外一点和平面内一点的直线，与平面内不过该点的直线是异面直线.\n2. 几个唯一性结论\n(1) 过直线外一点有且只有一条直线与已知直线平行；\n(2) 过直线外一点有且只有一个平面与已知直线垂直；\n(3) 过平面外一点有且只有一条直线与已知平面垂直.\n\n自我诊断\n\n1. 判断正误(正确的打“√”，错误的打“×”)\n(1) 若 $P\\in\\alpha$，$P\\in\\beta$，且 $\\alpha\\cap\\beta=l$，则 $P\\in l$. （　　）\n(2) 若直线 $a\\cap b=A$，则直线 $a$ 与 $b$ 能够确定一个平面. （　　）\n(3) 若 $A\\in l$，$B\\in l$ 且 $A\\in\\alpha$，$B\\in\\alpha$，则 $l\\subset\\alpha$. （　　）\n(4) 分别在两个平面内的两条直线是异面直线. （　　）\n2. (必修第二册 $P_{131}$ 练习 $T_1$ 改编) 已知 $\\alpha$ 是一个平面，$m,n$ 是两条直线，$A$ 是一个点，若 $m\\not\\subset\\alpha$，$n\\subset\\alpha$，且 $A\\in m$，$A\\in\\alpha$，则 $m,n$ 的位置关系不可能是（　　）\nA. 垂直　　B. 相交　　C. 异面　　D. 平行\n3. (用结论)如图，在直三棱柱 $ABC-A_1B_1C_1$ 的棱所在的直线中，直线 $BC_1$ 的异面直线的条数为（　　）\nA. 1　　B. 2\nC. 3　　D. 4\n\n![直三棱柱 $ABC-A_1B_1C_1$ 示意图（图中标注 $A,B,C,A_1,B_1,C_1$）](figure:fig1)\n\n4. 经过平面外一点可以作______个平面平行于这个平面；可以作______条直线平行于这个平面.\n5. 如图，在三棱柱 $ABC-A_1B_1C_1$ 中，$E,F,G$ 分别为棱 $A_1C_1,B_1C_1,BB_1$ 的中点，则 $\\angle EFG$ 与 $\\angle ABC_1$ 的关系是______.\n\n![三棱柱 $ABC-A_1B_1C_1$ 示意图（图中标注 $A,B,C,A_1,B_1,C_1,E,F,G$）](figure:fig2)\n\n核心考点·师生共研\n\n考点一　基本事实的应用\n\n例1　已知在正方体 $ABCD-A_1B_1C_1D_1$ 中，$E,F$ 分别为 $D_1C_1,C_1B_1$ 的中点，$AC\\cap BD=P$，$A_1C_1\\cap EF=Q$. 求证：\n(1) $D,B,F,E$ 四点共面；\n(2) 若 $A_1C$ 交平面 $DBFE$ 于点 $R$，则 $P,Q,R$ 三点共线；\n(3) $DE,BF,CC_1$ 三线交于一点.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        801,
+        320,
+        900,
+        415
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/158-fig1.webp",
+      "kind": "source-detail",
+      "width": 234,
+      "height": 318,
+      "sourceDetail": "book/typeset/main/figures/158-fig1.webp",
+      "cropPixels": [
+        1372,
+        775,
+        1606,
+        1093
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        801,
+        540,
+        900,
+        635
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/158-fig2.webp",
+      "kind": "source-detail",
+      "width": 202,
+      "height": 261,
+      "sourceDetail": "book/typeset/main/figures/158-fig2.webp",
+      "cropPixels": [
+        1386,
+        1304,
+        1588,
+        1565
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/158.webp",
+    "sha256": "77f20e167df86c48b68ea9f64dee65fcb10e704605856c57e0cd962c505749c0"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 10047,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 11398
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

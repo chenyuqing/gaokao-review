@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 16,
+  "kind": "transcription",
+  "markdown": "## 自我诊断\n\n1. 判断正误（正确的打“√”，错误的打“×”）\n(1) 函数 $y=x+\\frac{1}{x}$ 的最小值是2. （ ）\n(2) 两个不等式 $a^2+b^2\\geqslant 2ab$ 与 $\\frac{a+b}{2}\\geqslant \\sqrt{ab}$ 成立的条件是相同的. （ ）\n(3) $ab\\leqslant \\left(\\frac{a+b}{2}\\right)^2$ 成立的条件是 $ab>0$. （ ）\n(4) 函数 $f(x)=\\sin x+\\frac{2}{\\sin x}\\left(0<x<\\frac{\\pi}{2}\\right)$ 的最小值为 $2\\sqrt{2}$. （ ）\n\n2. 已知 $m>0,n>0,mn=81$, 则 $m+n$ 的最小值是 （ ）\nA. 9　　B. 18　　C. $9\\sqrt{3}$　　D. 27\n\n3. 已知 $x>1$, 则 $x+\\frac{1}{x-1}$ 的最小值为 （ ）\nA. 1　　B. 2　　C. 3　　D. 4\n\n4. (必修第一册 $P_{46}$ 例3(2)改编) 若把总长为20 m的篱笆围成一个矩形场地, 则矩形场地的最大面积是 ______ $\\mathrm{m}^2$.\n\n5. (用结论) 若 $a>0,b>0$, 且 $a+b=1$, 则 $a^2+b^2$ 的最小值为 ______.\n\n## 核心考点 · 师生共研\n\n### 考点一 直接法求最值\n\n**例1** (1)(2025·漯河高级中学期中)已知 $0<a<\\sqrt{2}$, 则 $a\\sqrt{2-a^2}$ 的最大值为 （ ）\nA. $\\frac{1}{2}$　　B. $\\frac{\\sqrt{2}}{2}$　　C. 1　　D. $\\sqrt{2}$\n\n(2) 若实数 $x,y$ 满足 $x+2y=1$, 则 $2^x+4^y$ 的最小值为 ______.\n\n**【感悟进阶】** 利用基本不等式求“和”式的最小值时, 一般运用变形 $a+b\\geqslant 2\\sqrt{ab}(a,b>0)$, 这时必须确保“积”是定值; 求“积”式的最大值时, 一般运用变形 $ab\\leqslant \\left(\\frac{a+b}{2}\\right)^2(a,b\\in\\mathbf{R})$, 这时必须确保“和”是定值.\n\n**易错点** 需检验是否满足等号成立的条件.\n\n**训练** 1. 函数 $f(x)=\\frac{x^2+x+1}{x}(x>0)$ 的最小值是 （ ）\nA. 2　　B. 3　　C. 4　　D. 5\n\n2. 已知 $x>1,y>0,x+y=2$, 则 $(x-1)y$ 的最大值是 （ ）\nA. $\\frac{1}{4}$　　B. $\\frac{1}{2}$　　C. $\\frac{4}{9}$　　D. 1\n\n### 考点二 配凑法求最值\n\n**例2** (1) 已知 $a>1$, 则 $2a+\\frac{4a}{a-1}$ 的最小值是 （ ）\nA. $2\\sqrt{2}+6$　　B. $2\\sqrt{3}+4$　　C. $4\\sqrt{3}+4$　　D. $4\\sqrt{2}+6$\n\n(2) 已知 $0<x<1$, 则 $x(4-3x)$ 取得最大值时, $x$ 的值为 ______.\n\n**【感悟进阶】** 利用配凑法求最值, 最主要的是将式子配凑成“和为常数”或“积为常数”的形式.\n\n**训练** 1. 若 $a>0,b>0$, 且 $a+2b-4=0$, 则 $ab$ 的最大值为 ______.\n\n2. 已知 $x>1$, 则 $\\frac{x^2+3}{x-1}$ 的最小值为 ______.\n\n### 考点三 常数代换法求最值\n\n**例3** (1) 若 $m>0,n>0$, 且 $3m+2n=mn$, 则 $3m+2n$ 的最小值为 （ ）\nA. 20　　B. 18　　C. 24　　D. 12\n\n(2) 若实数 $a,b,c$ 满足 $a>0,b>0,c>0$, 且 $a+b+c=2$, 则 $\\frac{4}{a+1}+\\frac{1}{b+c}$ 的最小值为 ______.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/016.webp",
+    "sha256": "39ed63d07864df238fff44abc704c372e3d7769bcffc0664aa3029ab421c979e"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9675,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8486
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 11026
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

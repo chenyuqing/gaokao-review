@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 115,
+  "kind": "transcription",
+  "markdown": "当 $x\\in\\left(\\frac{1}{a},+\\infty\\right)$ 时,$f'(x)>0$,$f(x)$ 单调\n递增.\n综上,当 $a\\le0$ 时,$f(x)$ 在区间 $(0,+\\infty)$ 上单调递减;当 $a>0$ 时,$f(x)$ 在 $\\left(0,\\frac{1}{a}\\right)$ 上单调递减,在 $\\left(\\frac{1}{a},+\\infty\\right)$ 上单调递增.\n\n(2)当 $a=1$ 时,由 $f(x)\\le\\frac{2ke^x-x}{x}$,得 $x-\\ln x\\le\\frac{2ke^x-x}{x}$,整理得 $2ke^x\\ge x^2+x-x\\ln x$,\n即 $2k\\ge\\frac{x^2+x-x\\ln x}{e^x}$.\n令 $h(x)=\\frac{x^2+x-x\\ln x}{e^x}(x>0)$,\n则\n$$h'(x)=\\frac{(2x+1-\\ln x-1)e^x-(x^2+x-x\\ln x)e^x}{(e^x)^2}=\\frac{(x-\\ln x)(1-x)}{e^x},$$\n由(1)知,当 $a=1$ 时,$f(x)=x-\\ln x$ 的最小值为 $f(1)=1>0$,即 $x-\\ln x>0$ 在 $(0,+\\infty)$ 上恒成立,所以当 $x\\in(0,1)$ 时,$h'(x)>0$,$h(x)$ 单调递增;当 $x\\in(1,+\\infty)$ 时,$h'(x)<0$,$h(x)$ 单调递减.\n故当 $x=1$ 时,$h(x)$ 取得最大值 $h(1)=\\frac{2}{e}$,\n所以 $2k\\ge\\frac{2}{e}$,即 $k\\ge\\frac{1}{e}$,\n故 $k$ 的取值范围为 $\\left[\\frac{1}{e},+\\infty\\right)$.\n\n第8讲  培优课——利用导数\n证明不等式\n\n1.证明:当 $x>0$ 时,要证 $f(x)\\le x-1$,\n即证 $\\ln x-x^2+x\\le0$,\n令 $g(x)=\\ln x-x^2+x(x>0)$,\n则\n$$g'(x)=\\frac{1}{x}-2x+1=\\frac{1+x-2x^2}{x}=-\\frac{(x-1)(2x+1)}{x},$$\n当 $0<x<1$ 时,$g'(x)>0$,$g(x)$ 单调递增;\n当 $x>1$ 时,$g'(x)<0$,$g(x)$ 单调递减,\n所以 $g(x)\\le g(1)=0$,\n即当 $x>0$ 时,$f(x)\\le x-1$.\n\n2.解:(1)由题意知,函数 $f(x)$ 的定义域为 $\\mathbb{R}$,\n且 $f'(x)=\\frac{a-b-ax}{e^x}$,\n因为当 $x=1$ 时,$f(x)$ 有极大值 $\\frac{1}{e}$,\n所以\n$$\\begin{cases}f(1)=\\frac{1}{e},\\\\f'(1)=0,\\end{cases}$$\n解得\n$$\\begin{cases}a=1,\\\\b=0.\\end{cases}$$\n经检验,当 $a=1$,$b=0$ 时,$f(x)=\\frac{x}{e^x}$ 在 $x=1$ 处有极大值 $\\frac{1}{e}$,所以 $a=1$,$b=0$.\n\n(2)证明:由(1)知,$f(x)=\\frac{x}{e^x}$,\n当 $x>0$ 时,要证 $f(x)<\\frac{x}{1+x}$,即证 $\\frac{x}{e^x}<\\frac{x}{1+x}$,等价于证明 $e^x>x+1$.\n设 $g(x)=e^x-x-1(x>0)$,则 $g'(x)=e^x-1$,\n当 $x>0$ 时,$g'(x)=e^x-1>0$,\n\n所以 $g(x)$ 在 $(0,+\\infty)$ 上单调递增,\n所以 $g(x)>g(0)=0$ 在 $(0,+\\infty)$ 上恒成立,\n即 $e^x>x+1$ 在 $(0,+\\infty)$ 上恒成立,\n故当 $x>0$ 时,$f(x)<\\frac{x}{1+x}$.\n\n3.解:(1)当 $a=e$ 时,$f(x)=xe^x-e^x+1$,\n则 $f'(x)=(x+1)e^x-e^x=xe^x$,\n当 $x\\in(0,+\\infty)$ 时,$f'(x)>0$,则 $f(x)$ 单调递增;当 $x\\in(-\\infty,0)$ 时,$f'(x)<0$,则 $f(x)$ 单调递减.故函数 $f(x)$ 的单调递减区间为 $(-\\infty,0)$,单调递增区间为 $(0,+\\infty)$.\n(2)证明:因为 $a\\ge e$,所以当 $x\\ge0$ 时,$a^x\\ge e^x$,则 $xa^x\\ge xe^x$;当 $x<0$ 时,$a^x\\le e^x$,则 $xa^x\\ge xe^x$,所以 $xa^x-e^x+1\\ge xe^x-e^x+1$,由(1)可得,$xe^x-e^x+1\\ge0$,所以 $a\\ge e$ 时,$f(x)\\ge0$.\n\n4.解:(1)由 $f(x)=e^x-mx$ 得 $f'(x)=e^x-m$.\n当 $m\\le0$ 时,$f'(x)>0$,$f(x)$ 在 $\\mathbb{R}$ 上单调递增,不合题意.\n当 $m>0$ 时,由 $f'(x)>0$ 得 $x>\\ln m$,由 $f'(x)<0$ 得 $x<\\ln m$,所以 $f(x)$ 在 $(-\\infty,\\ln m)$ 上单调递减,在 $(\\ln m,+\\infty)$ 上单调递增,所以 $f(x)_{\\min}=f(\\ln m)=e^{\\ln m}-m\\ln m=m-m\\ln m<0$,故 $m>e$.\n因为 $f(0)=1>0$,$x\\to+\\infty$ 时,$f(x)\\to+\\infty$,\n所以 $f(x)$ 在 $(0,\\ln m)$ 和 $(\\ln m,+\\infty)$ 内分别存在一个零点,符合题意,\n所以 $m$ 的取值范围为 $(e,+\\infty)$.\n\n(2)证明:①不妨设 $a>b>0$,则要证\n$$\\frac{a-b}{\\ln a-\\ln b}<\\frac{a+b}{2}$$\n等价于证\n$$\\frac{2(a-b)}{a+b}<\\ln\\frac{a}{b},$$\n即证\n$$\\frac{2\\left(\\frac{a}{b}-1\\right)}{\\frac{a}{b}+1}<\\ln\\frac{a}{b}.$$\n令 $t=\\frac{a}{b}>1$,即证 $\\ln t-\\frac{2(t-1)}{t+1}>0$ 对任意的 $t\\in(1,+\\infty)$ 恒成立.\n令 $g(t)=\\ln t-\\frac{2(t-1)}{t+1}$,$t>1$,\n则\n$$g'(t)=\\frac{1}{t}-\\frac{4}{(t+1)^2}=\\frac{(t-1)^2}{t(t+1)^2}>0,$$\n所以 $g(t)$ 在 $(1,+\\infty)$ 上单调递增,故 $g(t)>g(1)=0$,所以\n$$\\frac{a-b}{\\ln a-\\ln b}<\\frac{a+b}{2}.$$\n②由(1)得,$f(x)$ 在 $(0,\\ln m)$ 和 $(\\ln m,+\\infty)$ 内分别存在一个零点,由 $m>e$ 得 $f(1)=e-m<0$,设 $x_1<x_2$,则 $0<x_1<1<x_2$,\n因为 $e^x-mx=0$ 等价于 $x=\\ln x+\\ln m$,\n所以 $x_1-\\ln x_1=x_2-\\ln x_2$,即\n$$\\frac{x_2-x_1}{\\ln x_2-\\ln x_1}=1,$$\n由①得,\n$$1=\\frac{x_1-x_2}{\\ln x_1-\\ln x_2}<\\frac{x_1+x_2}{2},$$\n即 $x_1+x_2>2$,\n所以\n$$x_1^2+x_2^2+x_1x_2=\\frac{x_1^2+x_2^2}{2}+\\frac{(x_1+x_2)^2}{2}>\\left(\\frac{x_1+x_2}{2}\\right)^2+\\frac{(x_1+x_2)^2}{2}>1^2+\\frac{2^2}{2}=3.$$\n\n第9讲  培优课——函数的零点\n\n1.解析:选 C.$f'(x)=\\frac{1}{x}+2x-e=\\frac{2x^2-ex+1}{x}$,\n$x>0$,在关于 $x$ 的方程 $2x^2-ex+1=0$ 中,$\\Delta=e^2-8<0$,即 $2x^2-ex+1=0$ 在 $(0,+\\infty)$ 上无实数根,故 $f'(x)>0$,$f(x)$ 在 $(0,+\\infty)$ 上单调递增,因此 $f(x)$ 至多有一个零点.\n$f(2)=\\ln2+4-2e<0$,$f(e)=\\ln e+e^2-e^2$\n\n>0,因此 $f(x)=\\ln x+x^2-ex$ 的零点所在的区间是 $(2,e)$.\n\n2.解析:选 C.由题意得 $f'(x)=3x^2+2bx+c$,\n因为函数 $f(x)=x^3+bx^2+cx+b^2(b<0)$ 在 $x=-1$ 处有极值,且极值为8,所以 $f(-1)=-1+b-c+b^2=8$,$f'(-1)=3-2b+c=0$,解得\n$$\\begin{cases}b=-2,\\\\c=-7,\\end{cases}$$\n或\n$$\\begin{cases}b=3,\\\\c=3,\\end{cases}$$\n(舍去),故 $f(x)=x^3-2x^2-7x+4$,$f'(x)=3x^2-4x-7=(x+1)(3x-7)$.当 $x\\in(-\\infty,-1)$ 或 $\\left(\\frac{7}{3},+\\infty\\right)$ 时,$f'(x)>0$,函数 $f(x)$ 单调递增,当 $x\\in\\left(-1,\\frac{7}{3}\\right)$ 时,$f'(x)<0$,函数 $f(x)$ 单调递减.又因为 $f(-3)<0$,$f(-1)>0$,$f\\left(\\frac{7}{3}\\right)<0$,$f(4)>0$,所以 $f(x)$ 有3个零点.\n\n3.解析:选 ACD.$f(x)$ 的图象可由奇函数 $g(x)=x^3-3ax$ 的图象向上平移2个单位长度得到,故 $f(x)$ 的图象关于点 $(0,2)$ 对称,A正确;\n设 $f(x)$ 的极值点分别为 $x_1$,$x_2(x_1<x_2)$,则由对称性可知 $x_1+x_2=0$,$f(x_1)+f(x_2)=2\\times2=4$,即 $f(x)$ 的极值之和为4,B错误;\n$f'(x)=3x^2-3a$,依题意,关于 $x$ 的方程 $3x^2-3a=0$ 有两个不同的根,则 $a>0$,$x_1=-\\sqrt{a}$,$x_2=\\sqrt{a}$,当 $x<-\\sqrt{a}$ 时,$f'(x)>0$,当 $-\\sqrt{a}<x<\\sqrt{a}$ 时,$f'(x)<0$,当 $x>\\sqrt{a}$ 时,$f'(x)>0$,所以 $f(x)$ 在区间 $(-\\infty,-\\sqrt{a})$ 上单调递增,在区间 $(-\\sqrt{a},\\sqrt{a})$ 上单调递减,在区间 $(\\sqrt{a},+\\infty)$ 上单调递增,又当 $x\\to+\\infty$ 时,$f(x)\\to+\\infty$,当 $x\\to-\\infty$ 时,$f(x)\\to-\\infty$,所以作出 $f(x)$ 的大致图象如图,\n\n![函数 $f(x)$ 的大致图象](figure:fig1)\n\n由图象可知,当 $f(x_2)=f(\\sqrt{a})<0$,即 $a>1$ 时,$f(x)$ 的图象与 $x$ 轴有三个交点,即 $\\exists a\\in\\mathbb{R}$,使得 $f(x)$ 有三个零点,C正确;当 $0<a<1$ 时,$f(\\sqrt{a})=a\\sqrt{a}-3a\\sqrt{a}+2=2(1-a\\sqrt{a})>0$,此时 $f(x)$ 只有一个零点,D正确.\n\n4.解析:方程 $f(x)=k$ 恰有三个不同的实数解,即函数 $y=f(x)$ 的图象与直线 $y=k$ 有三个不同的交点.因为 $a>0$,且当 $x\\ge a$ 时,\n$$f(x)=x^2-ax=\\left(x-\\frac{a}{2}\\right)^2-\\frac{a^2}{4},$$\n所以 $f(x)$ 在 $[a,+\\infty)$ 上单调递增,且 $f(x)\\ge0$;\n所以 $\\forall k\\in\\mathbb{R}$,当 $x\\ge a$ 时,函数 $y=f(x)$ 的图象与直线 $y=k$ 最多有一个交点.\n所以要想函数 $y=f(x)$ 的图象与直线 $y=k$ 有三个不同的交点,须使当 $x\\in(-1,a)$ 时,函数 $y=f(x)$ 的图象与直线 $y=k$ 至少有两个交点.\n令 $g(x)=\\frac{\\ln(x+1)}{x+1}$,$x>-1$,\n所以\n$$g'(x)=\\frac{1-\\ln(x+1)}{(x+1)^2}.$$\n令 $g'(x)=0$,得 $x=e-1$ 时,\n当 $-1<x<e-1$ 时,$g'(x)>0$;当 $x>e-1$ 时,$g'(x)<0$,所以 $g(x)$ 在 $(-1,e-1)$ 上单调递增,在 $(e-1,+\\infty)$ 上单调递减,在 $x=e-1$ 处取得极大值,即最大值 $\\frac{1}{e}$.\n函数 $y=g(x)$ 的简图如图,",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        848,
+        481,
+        951,
+        594
+      ],
+      "caption": "函数 $f(x)$ 的大致图象",
+      "src": "book/typeset/answers/figures/115-fig1.webp",
+      "kind": "source-detail",
+      "width": 179,
+      "height": 278
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/115.webp",
+    "sha256": "55f7911cae45cd1bbf2471cd2b9de852fd8df5fe245d11b04a446751c7eb30d3"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 16313,
+      "completion_tokens_details": {
+        "reasoning_tokens": 12703
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4096
+      },
+      "total_tokens": 20781
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

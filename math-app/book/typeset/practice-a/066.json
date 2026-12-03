@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 66,
+  "kind": "transcription",
+  "markdown": "11. 已知三棱锥 $P-ABC$ 中，$PA\\perp$ 平面 $ABC$，$\\angle ABC=60^\\circ$，$PA=AC=2$，则此三棱锥外接球的表面积为（　　）\nA. $\\frac{14\\pi}{3}$　　B. $\\frac{28\\pi}{3}$　　C. $10\\pi$　　D. $5\\pi$\n\n12. 已知 $\\triangle ABC$ 中，$CA\\perp CB$，$AB=2$，若将 $\\triangle ABC$ 绕直线 $AB$ 旋转一周，所得几何体的内切球半径为 $\\frac{2}{3}BC$，则该内切球的表面积为 ______．\n\n13. （13分）如图，$\\triangle BCD$ 是圆锥底面圆的内接三角形，$BD=4$，$\\cos\\angle BCD=\\frac{\\sqrt{6}}{3}$，$PA$ 为圆锥的母线，且圆锥的侧面展开图是一个半圆．\n（1）求圆锥的外接球的表面积；（6分）\n（2）用平行于底面的平面截去圆锥的上半部分，若剩下的圆台有内切球，求圆台的体积．（7分）\n\n![圆锥及其底面内接三角形示意图](figure:fig1)\n\n**素养提升**\n\n14. （2026·湖北十一校联考）如图，在棱长为 1 的正方体内部，有 8 个以正方体顶点为球心且半径相等的部分球体 $O_i(i=1,2,\\cdots,8)$，有 1 个以正方体的中心为球心的球 $O_0$，$O_0$ 与 $O_i(i=1,2,\\cdots,8)$ 均相切，则该 9 部分的体积和的最大值为（　　）\nA. $\\frac{\\sqrt{3}\\pi}{4}$　　B. $(2\\sqrt{3}-3)\\pi$\nC. $\\left(\\sqrt{3}-\\frac{3}{2}\\right)\\pi$　　D. $\\frac{\\sqrt{3}\\pi}{8}$\n\n![正方体内部分球体示意图](figure:fig2)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        725,
+        185,
+        945,
+        335
+      ],
+      "caption": "圆锥及其底面内接三角形示意图，标有 $P,D,A,B,C$",
+      "src": "book/typeset/practice-a/figures/066-fig1.webp",
+      "kind": "source-detail",
+      "width": 382,
+      "height": 369
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        785,
+        795,
+        965,
+        915
+      ],
+      "caption": "正方体内部分球体示意图，标有 $O_1$ 至 $O_8$ 与 $O_0$",
+      "src": "book/typeset/practice-a/figures/066-fig2.webp",
+      "kind": "source-detail",
+      "width": 312,
+      "height": 294
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/066.webp",
+    "sha256": "071bf283b07fd99553ea1568f751ad507b70488edad83d6f4e93c84de5030c16"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6999,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 8350
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

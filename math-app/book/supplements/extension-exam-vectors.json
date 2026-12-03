@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-exam-vectors",
+  "markdown": "## 平面向量、复数·真题再练（PDF第31页）\n说明：PDF第31页顶部第21题（2024·新课标Ⅰ卷解三角形）不属于本讲“平面向量、复数”，按其他讲次残题不纳入；本讲次有效题目为第1—8题。\n\n### 第1题（2023·北京卷）\n**题干：** 复平面内，复数 $z$ 对应点坐标是 $(-1,\\sqrt{3})$，求 $\\overline z$。\n**结论：** 选 D，$\\overline z=-1-\\sqrt{3}i$。\n**推导：** 点 $(-1,\\sqrt{3})$ 对应 $z=-1+\\sqrt{3}i$，共轭复数虚部变号，故 $\\overline z=-1-\\sqrt{3}i$。A、B 实部错误；C 虚部符号未变。\n\n### 第2题（2024·新课标Ⅰ卷）\n**题干：** $\\boldsymbol a=(0,1)$，$\\boldsymbol b=(2,x)$，若 $\\boldsymbol b\\perp(\\boldsymbol b-4\\boldsymbol a)$，求 $x$。\n**结论：** 选 D，$x=2$。\n**推导：** $\\boldsymbol b-4\\boldsymbol a=(2,x-4)$。垂直条件给出\n$$\\boldsymbol b\\cdot(\\boldsymbol b-4\\boldsymbol a)=(2,x)\\cdot(2,x-4)=4+x(x-4)=x^2-4x+4=(x-2)^2=0,$$\n故 $x=2$。代回 $x=2$ 时点积为 $0$，其余选项均不满足。\n\n### 第3题（2022·新高考Ⅰ卷）\n**题干：** $\\triangle ABC$ 中，$D$ 在边 $AB$ 上，$BD=2DA$，$\\overrightarrow{CA}=\\boldsymbol m$，$\\overrightarrow{CD}=\\boldsymbol n$，求 $\\overrightarrow{CB}$。\n**结论：** 选 B，$\\overrightarrow{CB}=-2\\boldsymbol m+3\\boldsymbol n$。\n**推导：** $\\overrightarrow{AD}=\\overrightarrow{CD}-\\overrightarrow{CA}=\\boldsymbol n-\\boldsymbol m$。由 $BD=2DA$ 且 $D$ 在 $AB$ 上，得 $\\overrightarrow{AB}=3\\overrightarrow{AD}=3(\\boldsymbol n-\\boldsymbol m)$。于是\n$$\\overrightarrow{CB}=\\overrightarrow{CA}+\\overrightarrow{AB}=\\boldsymbol m+3(\\boldsymbol n-\\boldsymbol m)=3\\boldsymbol n-2\\boldsymbol m.$$\n故选 B。\n\n### 第4题（2024·新课标Ⅰ卷）\n**题干：** 若 $\\dfrac{z}{z-1}=1+i$，求 $z$。\n**结论：** 选 C，$z=1-i$。\n**推导：** 由题意 $z=(1+i)(z-1)=(1+i)z-(1+i)$，移项得 $iz=1+i$，所以\n$$z=\\frac{1+i}{i}=(1+i)(-i)=1-i.$$\n代回：$\\dfrac{1-i}{-i}=1+i$，排除其余选项。\n\n### 第5题（2023·全国乙卷）\n**题干：** 设 $z=\\dfrac{2+i}{1+i^2+i^5}$，求 $\\overline z$。\n**结论：** 选 B，$\\overline z=1+2i$。\n**推导：** $i^2=-1$，$i^5=i$，故分母 $1+i^2+i^5=1-1+i=i$。于是\n$$z=\\frac{2+i}{i}=(2+i)(-i)=1-2i,$$\n所以 $\\overline z=1+2i$。A 是 $z$，不是 $\\overline z$；C、D 实虚部不符。\n\n### 第6题（2024·新课标Ⅱ卷）\n**题干：** $\\lvert\\boldsymbol a\\rvert=1$，$\\lvert\\boldsymbol a+2\\boldsymbol b\\rvert=2$，且 $(\\boldsymbol b-2\\boldsymbol a)\\perp\\boldsymbol b$，求 $\\lvert\\boldsymbol b\\rvert$。\n**结论：** 选 B，$\\lvert\\boldsymbol b\\rvert=\\dfrac{\\sqrt2}{2}$。\n**推导：** 由垂直条件\n$$(\\boldsymbol b-2\\boldsymbol a)\\cdot\\boldsymbol b=\\lvert\\boldsymbol b\\rvert^2-2\\boldsymbol a\\cdot\\boldsymbol b=0\n\\Rightarrow \\boldsymbol a\\cdot\\boldsymbol b=\\frac12\\lvert\\boldsymbol b\\rvert^2.$$\n又\n$$\\lvert\\boldsymbol a+2\\boldsymbol b\\rvert^2=\\lvert\\boldsymbol a\\rvert^2+4\\boldsymbol a\\cdot\\boldsymbol b+4\\lvert\\boldsymbol b\\rvert^2=4.$$\n代入 $\\lvert\\boldsymbol a\\rvert=1$ 与 $\\boldsymbol a\\cdot\\boldsymbol b=\\frac12\\lvert\\boldsymbol b\\rvert^2$，得\n$$1+2\\lvert\\boldsymbol b\\rvert^2+4\\lvert\\boldsymbol b\\rvert^2=4\n\\Rightarrow 6\\lvert\\boldsymbol b\\rvert^2=3\n\\Rightarrow \\lvert\\boldsymbol b\\rvert^2=\\frac12.$$\n故 $\\lvert\\boldsymbol b\\rvert=\\dfrac{\\sqrt2}{2}$。代回可得 $\\boldsymbol a\\cdot\\boldsymbol b=\\frac14$，满足垂直条件。\n\n### 第7题（2023·全国甲卷）\n**题干：** $\\boldsymbol a=(3,1)$，$\\boldsymbol b=(2,2)$，求 $\\cos\\langle\\boldsymbol a+\\boldsymbol b,\\boldsymbol a-\\boldsymbol b\\rangle$。\n**结论：** 选 B，$\\cos\\langle\\boldsymbol a+\\boldsymbol b,\\boldsymbol a-\\boldsymbol b\\rangle=\\dfrac{\\sqrt{17}}{17}$。\n**推导：**\n$$\\boldsymbol a+\\boldsymbol b=(5,3),\\quad \\boldsymbol a-\\boldsymbol b=(1,-1).$$\n于是\n$$(\\boldsymbol a+\\boldsymbol b)\\cdot(\\boldsymbol a-\\boldsymbol b)=5\\cdot1+3\\cdot(-1)=2,$$\n$$\\lvert\\boldsymbol a+\\boldsymbol b\\rvert=\\sqrt{5^2+3^2}=\\sqrt{34},\\quad\n\\lvert\\boldsymbol a-\\boldsymbol b\\rvert=\\sqrt{1^2+(-1)^2}=\\sqrt2.$$\n故\n$$\\cos\\langle\\boldsymbol a+\\boldsymbol b,\\boldsymbol a-\\boldsymbol b\\rangle\n=\\frac{2}{\\sqrt{34}\\sqrt2}\n=\\frac{2}{2\\sqrt{17}}\n=\\frac1{\\sqrt{17}}\n=\\frac{\\sqrt{17}}{17}.$$\nA 把 $\\frac1{\\sqrt{17}}$ 误写成 $\\frac1{17}$；C、D 数值不符。\n\n### 第8题（2025·北京卷）\n**题干：** 平面直角坐标系 $xOy$ 中，$\\lvert\\overrightarrow{OA}\\rvert=\\lvert\\overrightarrow{OB}\\rvert=\\sqrt2$，$\\lvert\\overrightarrow{AB}\\rvert=2$，$C(3,4)$，求 $\\lvert2\\overrightarrow{CA}+\\overrightarrow{AB}\\rvert$ 的取值范围。\n**结论：** 选 D，取值范围为 $[8,12]$。\n**推导：** 记 $\\boldsymbol a=\\overrightarrow{OA}$，$\\boldsymbol b=\\overrightarrow{OB}$，$\\boldsymbol c=\\overrightarrow{OC}=(3,4)$。由 $\\lvert\\boldsymbol a\\rvert=\\lvert\\boldsymbol b\\rvert=\\sqrt2$，$\\lvert\\boldsymbol a-\\boldsymbol b\\rvert=2$，得\n$$\\lvert\\boldsymbol a+\\boldsymbol b\\rvert^2=2(\\lvert\\boldsymbol a\\rvert^2+\\lvert\\boldsymbol b\\rvert^2)-\\lvert\\boldsymbol a-\\boldsymbol b\\rvert^2\n=2(2+2)-4=4,$$\n所以 $\\lvert\\boldsymbol a+\\boldsymbol b\\rvert=2$。并且对任意长度为 $2$ 的 $\\boldsymbol s$，取 $\\boldsymbol u\\perp\\boldsymbol s$，$\\lvert\\boldsymbol u\\rvert=1$，令 $\\boldsymbol a=\\frac{\\boldsymbol s}{2}+\\boldsymbol u$，$\\boldsymbol b=\\frac{\\boldsymbol s}{2}-\\boldsymbol u$，则满足题设，故 $\\boldsymbol a+\\boldsymbol b$ 可取遍以原点为圆心、半径为 $2$ 的圆。\n又\n$$2\\overrightarrow{CA}+\\overrightarrow{AB}=2(\\boldsymbol a-\\boldsymbol c)+(\\boldsymbol b-\\boldsymbol a)=\\boldsymbol a+\\boldsymbol b-2\\boldsymbol c.$$\n令 $\\boldsymbol s=\\boldsymbol a+\\boldsymbol b$，则 $\\lvert\\boldsymbol s\\rvert=2$，且 $\\lvert2\\boldsymbol c\\rvert=2\\lvert\\overrightarrow{OC}\\rvert=2\\sqrt{3^2+4^2}=10$。因此\n$$\\lvert2\\overrightarrow{CA}+\\overrightarrow{AB}\\rvert=\\lvert\\boldsymbol s-2\\boldsymbol c\\rvert$$\n表示圆 $\\lvert\\boldsymbol s\\rvert=2$ 上点到定点 $2\\boldsymbol c$ 的距离，其范围为\n$$[10-2,10+2]=[8,12].$$\n故选 D。端点分别在 $\\boldsymbol s$ 与 $\\boldsymbol c$ 同向、反向时取得。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "31:1",
+    "31:2",
+    "31:3",
+    "31:4",
+    "31:5",
+    "31:6",
+    "31:7",
+    "31:8"
+  ],
+  "checks": [
+    "第1题：$z=-1+\\sqrt3 i$，$\\overline z=-1-\\sqrt3 i$，对应选项D。",
+    "第2题：$x=2$ 时 $\\boldsymbol b-4\\boldsymbol a=(2,-2)$，$(2,2)\\cdot(2,-2)=0$。",
+    "第3题：$\\overrightarrow{AD}=\\boldsymbol n-\\boldsymbol m$，$\\overrightarrow{AB}=3(\\boldsymbol n-\\boldsymbol m)$，故 $\\overrightarrow{CB}=3\\boldsymbol n-2\\boldsymbol m$，选B。",
+    "第4题：$z=1-i$ 时 $\\frac{1-i}{-i}=1+i$，选C。",
+    "第5题：分母 $1+i^2+i^5=i$，$z=(2+i)/i=1-2i$，故 $\\overline z=1+2i$，选B。",
+    "第6题：由垂直得 $\\boldsymbol a\\cdot\\boldsymbol b=\\frac12\\lvert\\boldsymbol b\\rvert^2$，结合 $\\lvert\\boldsymbol a+2\\boldsymbol b\\rvert^2=4$ 得 $\\lvert\\boldsymbol b\\rvert^2=\\frac12$，选B。",
+    "第7题：$\\boldsymbol a+\\boldsymbol b=(5,3)$，$\\boldsymbol a-\\boldsymbol b=(1,-1)$，点积为2，模长积为 $2\\sqrt{17}$，故 $\\cos=1/\\sqrt{17}=\\sqrt{17}/17$，选B。",
+    "第8题：$\\lvert\\boldsymbol a+\\boldsymbol b\\rvert=2$，且 $2\\overrightarrow{CA}+\\overrightarrow{AB}=\\boldsymbol a+\\boldsymbol b-2\\boldsymbol c$，定点 $2\\boldsymbol c$ 到圆心距离为10，圆半径为2，故范围为 $[8,12]$，选D。",
+    "第21题：为解三角形内容，不属于本讲平面向量、复数，按其他讲次残题排除。"
+  ],
+  "source": {
+    "digest": "0a3f46c468e83570716341d9eee6dd0f1895c6cb487f35df0ae02b3b06b08a38",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 31,
+        "sha256": "f7c75897b301b960bb2742ec2efc544e2d171cf6d3e0984dd6a65968d2d02daa"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 14948,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 1160,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 16108
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 5686,
+        "completion_tokens_details": {
+          "reasoning_tokens": 2739
+        },
+        "prompt_tokens": 4012,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 9698
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "候选答案第1—8题的选项与推导均正确；但原说明将本页可见题目表述为仅第1—8题不完整，已注明PDF第31页顶部第21题属于其他讲次残题并排除，不纳入本讲次解答。"
+    ],
+    "unresolved": []
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 115,
+  "kind": "transcription",
+  "markdown": "**考向2 向量的线性运算**\n\n[例2] (1) 在$\\triangle ABC$中，点$M,N$满足 $\\overrightarrow{AM}=2\\overrightarrow{MB}$，$\\overrightarrow{BN}=3\\overrightarrow{NC}$，则 $\\overrightarrow{MN}=$ （    ）\n\nA. $\\frac{5}{12}\\overrightarrow{AB}+\\frac{3}{4}\\overrightarrow{AC}$\n\nB. $-\\frac{5}{12}\\overrightarrow{AB}+\\frac{3}{4}\\overrightarrow{AC}$\n\nC. $\\frac{5}{12}\\overrightarrow{AB}-\\frac{3}{4}\\overrightarrow{AC}$\n\nD. $-\\frac{5}{12}\\overrightarrow{AB}-\\frac{3}{4}\\overrightarrow{AC}$\n\n(2) 在平行四边形$ABCD$中，$M$为$BC$的中点，$\\overrightarrow{AC}=m\\overrightarrow{AM}+n\\overrightarrow{BD}$，则$m-n=$________.\n\n【素养小结】 平面向量的线性运算的求解策略\n\n(1) 尽可能转化到平行四边形或三角形中，选用从同一顶点出发的向量或首尾相接的向量.\n\n(2) 充分利用三角形中位线、相似三角形对应边成比例等平面几何性质，把未知向量转化为已知向量.\n\n(3) 求参数问题可以通过向量的运算将向量表示出来，进行比较，求参数的值.\n\n[对点训练] 1. 在$\\triangle ABC$中，点$D$满足 $\\overrightarrow{CD}=\\frac{1}{2}(\\overrightarrow{CA}+\\overrightarrow{CB})$，且 $\\overrightarrow{AB}=2\\overrightarrow{CD}$，则$\\angle ACB=$ （    ）\n\nA. $\\frac{\\pi}{6}$\n\nB. $\\frac{\\pi}{4}$\n\nC. $\\frac{\\pi}{3}$\n\nD. $\\frac{\\pi}{2}$\n\n2. 已知半径为1的圆$O$的内接正十二边形的顶点依次为 $A_1,A_2,A_3,\\cdots,A_{12}$，$P$为圆$O$内的任意动点（不包含边界），若 $\\overrightarrow{A_1P}+\\overrightarrow{A_2P}+\\overrightarrow{A_3P}+\\cdots+\\overrightarrow{A_{12}P}=\\lambda\\overrightarrow{OP}$，则$\\lambda=$________.\n\n**题型三 向量共线定理的应用**\n\n[例3] (1) 如图，在$\\triangle ABC$中，$\\overrightarrow{AN}=\\frac{1}{2}\\overrightarrow{NC}$，$P$是线段$BN$上的一点，若 $\\overrightarrow{AP}=m\\overrightarrow{AB}+\\frac{1}{5}\\overrightarrow{AC}$，则实数$m=$ （    ）\n\n![三角形示意图](figure:fig1)\n\nA. $-\\frac{2}{5}$\n\nB. $-\\frac{1}{2}$\n\nC. $\\frac{1}{2}$\n\nD. $\\frac{2}{5}$\n\n(2) 设$e_1,e_2$是两个不共线的向量，$\\overrightarrow{AB}=e_1+3e_2$，$\\overrightarrow{AD}=2e_1-e_2$. $\\overrightarrow{BC}=3e_1-ke_2$，且$B,C,D$三点共线，则实数$k$的值为________.\n\n【素养小结】 利用共线向量定理解题的策略\n\n(1) $\\boldsymbol{a}\\parallel\\boldsymbol{b}\\Leftrightarrow \\boldsymbol{a}=\\lambda\\boldsymbol{b}(\\boldsymbol{b}\\ne \\boldsymbol{0})$是判断两个向量共线的主要依据.\n\n(2) 若 $\\boldsymbol{a}$ 与 $\\boldsymbol{b}$ 不共线且 $\\lambda\\boldsymbol{a}=\\mu\\boldsymbol{b}$，则 $\\lambda=\\mu=0$.\n\n(3) 已知$O,A,B$是不共线的三点，且 $\\overrightarrow{OP}=m\\overrightarrow{OA}+n\\overrightarrow{OB}(m,n\\in\\mathbf{R})$，则$A,P,B$三点共线的充要条件是$m+n=1$.\n\n注意 证明三点共线时，需说明共线的两个向量有公共点.\n\n[对点训练] 1. 已知 $\\overrightarrow{AB}=\\boldsymbol{a}+5\\boldsymbol{b}$，$\\overrightarrow{BC}=-2\\boldsymbol{a}+8\\boldsymbol{b}$，$\\overrightarrow{CD}=3\\boldsymbol{a}-3\\boldsymbol{b}$（$\\boldsymbol{a}$和$\\boldsymbol{b}$不共线），则共线的三点是 （    ）\n\nA. $A,B,C$\n\nB. $A,B,D$\n\nC. $B,C,D$\n\nD. $A,C,D$\n\n2. 在平行四边形$ABCD$中，$P$是线段$BD$上一点，$\\overrightarrow{AM}=\\frac{1}{3}\\overrightarrow{MB}$，$\\overrightarrow{BN}=2\\overrightarrow{NC}$，$\\overrightarrow{AP}=x\\overrightarrow{AB}+y\\overrightarrow{AD}$. 若$AP\\parallel MN$，则$x=$________.\n\n**温馨提示** 巩固提升→ 请做:第五章 第1讲",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        774,
+        94,
+        916,
+        166
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/115-fig1.svg",
+      "kind": "source-trace",
+      "width": 246,
+      "height": 176,
+      "sourceDetail": "book/typeset/innovation/figures/115-fig1.webp",
+      "cropPixels": [
+        1345,
+        231,
+        1591,
+        407
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-3.png",
+      "traceSourceSha256": "982a6b3b7ceaed2a4fe14ce372364c5c2efa3b05fcb8eb9f8755c1ce6213eed4",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-3.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/115.webp",
+    "sha256": "25f488e368a57afb92cade00a06644e4a261a9459c0140404b635d860abc045b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 7827,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6552
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 9178
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

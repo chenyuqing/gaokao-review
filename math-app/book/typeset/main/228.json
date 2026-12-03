@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 228,
+  "kind": "transcription",
+  "markdown": "**典例** (2026·东北名校联考)某班组织全班学生开展有关亚冬会知识的竞赛活动,已知该班男生 $35$ 人,女生 $25$ 人.根据统计分析,男生组成绩和女生组成绩的方差分别为 $s_1^2, s_2^2$,该班成绩的方差为 $s^2$,则下列结论中一定正确的是 ( )\nA. $s^2 = \\frac{s_1^2 + s_2^2}{2}$\nB. $s^2 \\geqslant \\frac{s_1^2 + s_2^2}{2}$\nC. $s^2 = \\frac{7s_1^2 + 5s_2^2}{12}$\nD. $s^2 \\geqslant \\frac{7s_1^2 + 5s_2^2}{12}$\n\n**训练** 1. (2025·贵阳七校联考)为了了解某班学生的数学成绩(单位:分),该班数学老师利用分层随机抽样抽取了一个 $10$ 人的样本,统计如下:\n\n| | 学生数 | 平均分 | 方差 |\n| :--- | :---: | :---: | :---: |\n| 男生 | 6 | 80 | 7 |\n| 女生 | 4 | 75 | 2 |\n\n则可估计全班学生数学成绩的平均分和方差分别为 ( )\nA. $77.5, 5$\nB. $77.5, 11$\nC. $78, 5$\nD. $78, 11$\n\n2. (2025·浙南名校联盟联考)已知某中学的 $3$ 个年级分别有学生 $300$ 人,$300$ 人,$400$ 人,现采用按比例分配的分层随机抽样的方法从 $3$ 个年级的学生中抽取 $10$ 人,对他们的体重进行统计.若 $3$ 个年级被抽到的学生体重的平均值分别为 $48\\text{ kg}, 52\\text{ kg}, 55\\text{ kg}$,方差分别为 $4, 10, 1$,将这 $10$ 名学生的体重 $W(\\text{kg})$ 作为样本,则样本的方差为 \\_\\_\\_\\_\\_\\_\\_.\n\n# 第 3 讲 成对数据的统计分析\n\n**课标要求** 1. 了解样本相关系数的统计含义. 2. 了解最小二乘原理,掌握一元线性回归模型参数的最小二乘估计方法. 3. 针对实际问题,会用一元线性回归模型进行预测. 4. 理解 $2 \\times 2$ 列联表的统计意义,了解 $2 \\times 2$ 列联表独立性检验及其应用.\n\n### 必备知识·自主排查\n\n#### 知识梳理\n\n1. 变量的相关关系\n(1)相关关系的分类:正相关和负相关.\n(2)线性相关:一般地,如果两个变量的取值呈现正相关或负相关,而且散点落在 $\\underline{\\quad\\text{①}\\quad}$ 附近,我们就称这两个变量线性相关.\n一般地,如果两个变量具有相关性,但不是线性相关,那么我们就称这两个变量非线性相关或曲线相关.\n2. 样本相关系数\n(1)样本相关系数 $r$ 的计算\n变量 $x$ 和变量 $y$ 的样本相关系数 $r$ 的计算公式如下: $r = \\frac{\\sum\\limits_{i=1}^{n}(x_i - \\bar{x})(y_i - \\bar{y})}{\\sqrt{\\sum\\limits_{i=1}^{n}(x_i - \\bar{x})^2} \\sqrt{\\sum\\limits_{i=1}^{n}(y_i - \\bar{y})^2}}$.\n(2)样本相关系数 $r$ 的性质\n①当 $r > 0$ 时,称成对样本数据 $\\underline{\\quad\\text{②}\\quad}$ 相关;当 $r < 0$ 时,称成对样本数据 $\\underline{\\quad\\text{③}\\quad}$ 相关;当 $r = 0$ 时,成对样本数据间没有线性相关关系.\n②样本相关系数 $r$ 的取值范围为 $\\underline{\\quad\\text{④}\\quad}$.\n当 $|r|$ 越接近 $1$ 时,成对样本数据的线性相关程度越 $\\underline{\\quad\\text{⑤}\\quad}$;\n当 $|r|$ 越接近 $0$ 时,成对样本数据的线性相关程度越 $\\underline{\\quad\\text{⑥}\\quad}$.\n3. 一元线性回归模型\n(1)我们将 $\\hat{y} = \\hat{b}x + \\hat{a}$ 称为 $Y$ 关于 $x$ 的经验回归方程,其中\n$$\n\\begin{cases}\n\\hat{b} = \\frac{\\sum\\limits_{i=1}^{n}(x_i - \\bar{x})(y_i - \\bar{y})}{\\sum\\limits_{i=1}^{n}(x_i - \\bar{x})^2} = \\underline{\\quad\\text{⑦}\\quad}, \\\\\n\\hat{a} = \\bar{y} - \\hat{b}\\bar{x}.\n\\end{cases}\n$$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/228.webp",
+    "sha256": "0ad07a62d539f9646b25b91feeccffd78bc977e4444627e018f268292ac78d75"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 1290,
+      "total_tokens": 2721,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

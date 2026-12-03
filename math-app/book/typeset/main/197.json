@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 197,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】 与圆有关的最值问题的三种几何转化\n\n|  |  |\n| :--- | :--- |\n| 斜率型 | 形如 $u=\\frac{y-b}{x-a}$ 形式的最值问题 |\n| 截距型 | 形如 $u=ax+by$ 形式的最值问题 |\n| 距离型 | 形如 $u=(x-a)^2+(y-b)^2$ 形式的最值问题 |\n\n提醒 圆 $(x-a)^2+(y-b)^2=r^2(r>0)$ 的参数方程\n为\n$$\n\\begin{cases}\nx=a+r\\cos\\theta,\\\\\ny=b+r\\sin\\theta,\n\\end{cases}\n$$\n其中 $\\theta$ 为参数。\n\n角度2 建立函数关系求最值\n例4 过圆 $C:(x-3)^2+y^2=4$ 外一动点 $P(t^2,2t)$ 作该圆的两条切线，切点分别为 $A,B$，则四边形 $PACB$ 面积的最小值为 ______。\n\n【感悟进阶】 建立函数关系式求最值，要根据题目条件列出关于所求目标式子的函数关系式，然后根据关系式的特征选用参数法、配方法、判别式法等，利用二次函数或基本不等式等方法求解。\n训练 1.已知动点 $M$ 到两个定点 $O(0,0),A(4,0)$ 的距离之比为 $1:3$，过点 $M$ 作圆 $C:\\left(x-\\frac{7}{2}\\right)^2+(y-3)^2=4$ 的切线，切点为 $P$，则 $\\lvert MP\\rvert$ 的最小值为 (    )\nA. $\\frac{\\sqrt{33}}{2}$ B. $\\sqrt{5}$\nC. $\\frac{3}{2}$ D. $\\frac{7}{2}$\n2.设点 $P(x,y)$ 是圆 $C:x^2+(y-3)^2=1$ 上的动点，定点 $A(2,0),B(-2,0)$，则 $\\overrightarrow{PA}\\cdot\\overrightarrow{PB}$ 的最大值为 ______。\n\n考点三 与圆有关的轨迹问题\n例5 已知定点 $M(1,0),N(2,0)$，动点 $P$ 满足 $\\lvert PN\\rvert=\\sqrt{2}\\lvert PM\\rvert$。\n(1)求动点 $P$ 的轨迹 $C$ 的方程；\n(2)已知点 $B(6,0)$，点 $A$ 在轨迹 $C$ 上运动，求线段 $AB$ 上靠近点 $B$ 的三等分点 $Q$ 的轨迹方程。\n\n【感悟进阶】 求与圆有关的轨迹问题的常用方法\n(1)直接法：直接根据题设条件列方程；(2)定义法：根据圆的定义列方程；(3)几何法：利用圆的几何性质列方程；(4)相关点代入法：找到要求点与已知点的关系，代入已知点满足的关系式求解。\n训练 1.由动点 $P$ 向圆 $M:(x+2)^2+(y+3)^2=1$ 引两条切线 $PA,PB$，切点分别为 $A,B$。若四边形 $APBM$ 为正方形，则动点 $P$ 的轨迹方程为 (    )\nA. $(x+2)^2+(y+3)^2=4$\nB. $(x+2)^2+(y+3)^2=2$\nC. $(x-2)^2+(y-3)^2=4$\nD. $(x-2)^2+(y-3)^2=2$\n2.已知正三角形 $OAB$ 的边长为1，动点 $C$ 满足 $\\overrightarrow{OC}=\\lambda\\overrightarrow{OA}+\\mu\\overrightarrow{OB}$，且 $\\lambda^2+\\lambda\\mu+\\mu^2=1$，则点 $C$ 的轨迹是 (    )\nA.线段\nB.直线\nC.射线\nD.圆\n\n温馨提示 巩固提升$\\to$请做：第八章 第4讲、周测十五",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/197.webp",
+    "sha256": "bca5d35bf2d330832679c80c4ced17db3e7c5678c25768b124ab58ac4f88fb48"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 10816,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9812
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 12167
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

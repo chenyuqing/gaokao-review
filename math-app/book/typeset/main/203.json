@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 203,
+  "kind": "transcription",
+  "markdown": "（2）已知双曲线的离心率 $e=\\frac{\\sqrt5}{2}$，且该双曲线经过点 $(2,2\\sqrt5)$，则该双曲线的标准方程为 $\\underline{\\qquad\\qquad}$.\n\n【感悟进阶】 求双曲线标准方程的常用方法\n（1）定义法：根据双曲线的定义确定 $a^2,b^2$ 的值，再结合焦点位置，求出双曲线方程.\n（2）待定系数法：先确定焦点在 $x$ 轴上还是 $y$ 轴上，设出标准方程，再由条件确定 $a^2,b^2$ 的值，即“先定型，再定量”.如果焦点的位置不好确定，可将双曲线的方程设为 $\\frac{x^2}{m^2}-\\frac{y^2}{n^2}=\\lambda(\\lambda\\ne0)$ 或 $mx^2-ny^2=1(mn>0)$，再根据条件求解.\n\n训练 1.中心在原点，实轴在 $x$ 轴上，一个焦点在直线 $x-4y+2\\sqrt2=0$ 上的等轴双曲线的方程是（ ）\nA. $x^2-y^2=8$ B. $x^2-y^2=4$\nC. $y^2-x^2=8$ D. $y^2-x^2=4$\n\n2.（2026·和平模拟）已知双曲线 $C$ 的上、下焦点分别为点 $F_1,F_2$，若 $C$ 的实轴长为 $1$，且 $C$ 上点 $P$ 满足 $PF_1\\perp PF_2$，$\\lvert PF_1\\rvert\\cdot\\lvert PF_2\\rvert=4$，则 $C$ 的方程为（ ）\nA. $y^2-\\frac{x^2}{4}=1$ B. $y^2-\\frac{x^2}{2}=1$\nC. $4y^2-\\frac{x^2}{4}=1$ D. $4y^2-\\frac{x^2}{2}=1$\n\n考点三 双曲线的几何性质\n角度1 渐近线\n例3 已知双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的左、右焦点分别为 $F_1,F_2$，点 $P$ 是 $C$ 的右支上一点，$PF_1\\perp PF_2$，$PF_1$ 与 $y$ 轴交于点 $M$.若 $\\lvert F_1O\\rvert=3\\lvert OM\\rvert$（$O$ 为坐标原点），则双曲线 $C$ 的渐近线方程为（ ）\nA. $y=\\pm\\frac{\\sqrt6}{2}x$ B. $y=\\pm\\sqrt6 x$\nC. $y=\\pm\\sqrt3 x$ D. $y=\\pm3x$\n\n【感悟进阶】 求双曲线的渐近线方程的方法\n方法一：已知双曲线 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$，可令 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=0$，得渐近线方程为 $\\frac{x}{a}\\pm\\frac{y}{b}=0$\n方法二：已知双曲线 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的离心率，根据 $e=\\frac{c}{a}$ 即 $e^2=1+\\frac{b^2}{a^2}$，可得渐近线方程为 $y=\\pm\\sqrt{e^2-1}x$\n注意 两条渐近线的倾斜角互补，斜率互为相反数，且两条渐近线关于 $x$ 轴、$y$ 轴对称.\n\n角度2 离心率\n例4 （1）（2026·河南洛阳许济【待核对】模拟）已知双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{4}=1(a>0)$ 的焦距为 $2\\sqrt5$，则 $C$ 的离心率为（ ）\nA. $\\frac{\\sqrt5}{2}$ B. $\\frac{2\\sqrt5}{3}$\nC. $\\sqrt5$ D. $2\\sqrt5$\n\n（2）已知双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的左、右焦点分别为 $F_1,F_2$，过 $F_2$ 的直线与双曲线的右支交于 $A,B$ 两点，若 $\\triangle ABF_1$ 的周长为 $10a$，则双曲线离心率的取值范围为（ ）\nA. $\\left[\\frac{\\sqrt6}{2},+\\infty\\right)$ B. $\\left[\\frac{\\sqrt{10}}{2},+\\infty\\right)$\nC. $\\left(1,\\frac{\\sqrt6}{2}\\right]$ D. $\\left(1,\\frac{\\sqrt{10}}{2}\\right]$\n\n【感悟进阶】 求双曲线离心率（或取值范围）的两种常用方法\n方法一：求 $a,c$ 的值，或由 $e=\\frac{c}{a}=\\sqrt{1+\\frac{b^2}{a^2}}$ 直接求 $e$\n方法二：列出含有 $a,b,c$ 的齐次方程（或不等式），借助 $b^2=c^2-a^2$ 消去 $b$，然后转化为关于 $e$ 的方程（或不等式）求解",
+  "figures": [],
+  "uncertain": [
+    "右栏例4(1)括号内“许济”二字模糊，位置约[620,350]。"
+  ],
+  "source": {
+    "asset": "book/pages/203.webp",
+    "sha256": "70231b2c3857bd63ce6017523f83bdaffcb27f17439b41eaefbc165fe1ce3182"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 9293,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7906
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 10644
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 40,
+  "kind": "transcription",
+  "markdown": "### 技法一 赋值法\n\n**例 1** (多选)(2023·新课标Ⅰ卷)已知函数 $f(x)$ 的定义域为 $\\mathbf{R}, f(xy)=y^2f(x)+x^2f(y)$，则 ( )\n\nA. $f(0)=0$\nB. $f(1)=0$\nC. $f(x)$ 是偶函数\nD. $x=0$ 为 $f(x)$ 的极小值点\n\n**【技法点拨】** 对已知等式中的变量赋值或代换，经过恰当的运算和推理，即可求得某些特定的函数值，或得出函数所满足的特定关系式，推出函数的相关性质，从而解决问题.\n\n**训练** 1. 已知函数 $f(x)$ 的定义域为 $\\mathbf{R}$，且 $f(x+y)=f(x)f(y), f(1)=2$，则 $f(0)+f(2)=$ ( )\n\nA. 4\nB. 5\nC. 6\nD. 7\n\n2. 设函数 $f(x)$ 满足 $f(0)=1$，且对任意 $x,y\\in\\mathbf{R}$，都有 $f(xy+1)=f(x)f(y)-f(y)-x+2$，则 $f(17)=$ ( )\n\nA. 0\nB. 18\nC. 17\nD. 1\n\n### 技法二 函数模型法\n\n**例 2** (1)已知函数 $f(x)$ 是定义域为 $(0,+\\infty)$ 的增函数，满足 $f(4)=1, f(xy)=f(x)+f(y)$，若 $f(x)+f(x-3)\\leqslant 1$，则 $x$ 的取值范围为_______.\n\n(2)已知函数 $f(x)$ 对任意实数 $x,y$ 都有 $f(xy)=f(x)f(y)$，且 $f(27)=9$，当 $0\\leqslant x<1$ 时，$f(x)\\in[0,1)$. 若 $a\\geqslant 0$ 且 $f(a+1)\\leqslant\\sqrt[3]{9}$，则 $a$ 的取值范围为_______.\n\n**【技法点拨】** 寻找函数模型：根据函数所满足的条件，结合学过的各类函数，找到符合已知条件的一个函数模型，利用这个函数模型对相关问题分析，获得函数的相关性质，从而解决问题.\n\n**训练** 1. 已知函数 $f(x)$ 满足 $\\forall x,y\\in\\mathbf{R}$，$f(x+y)=f(x)+f(y), f(1)=1$，则 $f(-2)=$ ( )\n\nA. 0\nB. 1\nC. $-2$\nD. 2\n\n2. 已知定义在 $\\mathbf{R}$ 上的函数 $f(x)$ 满足 $f(x+y)=f(x)+f(y)+2xy, f(1)=2$，则 $f(-3)=$ ( )\n\nA. 2\nB. 3\nC. 6\nD. 9\n\n3. 已知函数 $f(x)$ 的定义域为 $(-\\infty,0)\\cup(0,+\\infty)$，且 $xf(x)=(y+1)f(y+1)$，则 ( )\n\nA. $f(x)\\geqslant 0$\nB. $f(1)=1$\nC. $f(x)$ 是偶函数\nD. $f(x)$ 没有极值点\n\n4. 已知函数 $f(x)$ 对于一切实数 $x,y$ 满足 $f(0)\\ne 0$，$f(x+y)=f(x)f(y)$，且当 $x<0$ 时，$f(x)>1$. 则当 $x>0$ 时，$f(x)$ 的取值范围为_______.\n\n**温馨提示** 巩固提升 $\\rightarrow$ 请做: 周测三\n\n# 第6讲 幂函数与指、对数式的运算\n\n**课标要求** 1. 通过具体实例，了解幂函数及其图象的变化规律. 2. 理解有理数指数幂的含义，了解实数指数幂的意义，掌握幂的运算. 3. 理解对数的概念及其运算性质，会用换底公式将一般对数转化成自然对数或常用对数，了解对数在化简运算中的作用.\n\n## 必备知识·自主排查\n\n### 知识梳理\n\n1. 幂函数\n\n(1)幂函数的定义\n\n一般地，函数 ①_______ 叫做幂函数，其中 $x$ 是自变量，$\\alpha$ 是常数.\n\n(2)常见的五种幂函数的图象\n\n![常见的五种幂函数的图象](figure:fig1)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        636,
+        848,
+        806,
+        960
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/040-fig1.svg",
+      "kind": "source-trace",
+      "width": 306,
+      "height": 285,
+      "sourceDetail": "book/typeset/main/figures/040-fig1.webp",
+      "cropPixels": [
+        1099,
+        2078,
+        1405,
+        2363
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "31a04f68d5e1b7098ff282fed0068e84942411e86fc01e65e5a5b40340acaab3"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/040.webp",
+    "sha256": "4799bf0ed9219a51e90a788487743ebe6c3e50249c038b61f6b0309ead1558ba"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 4049,
+      "total_tokens": 5480,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2815
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

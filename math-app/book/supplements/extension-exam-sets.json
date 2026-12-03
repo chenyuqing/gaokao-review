@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-exam-sets",
+  "markdown": "# PDF 第24页：真题再练（第1—12题）\n\n## 1.（2024·全国甲卷）\n题干：$A=\\{1,2,3,4,5,9\\}$，$B=\\{x\\mid\\sqrt{x}\\in A\\}$，求 $\\complement_A(A\\cap B)$。\n\n解：$A$ 中满足 $\\sqrt{x}\\in A$ 的元素为 $1,4,9$，故 $A\\cap B=\\{1,4,9\\}$，所以 $\\complement_A(A\\cap B)=\\{2,3,5\\}$。\n\n答案：D。\n\n## 2.（2023·上海卷）\n题干：$P=\\{1,2\\}$，$Q=\\{2,3\\}$，$M=\\{x\\mid x\\in P\\text{ 且 }x\\notin Q\\}$，求 $M$。\n\n解：从 $P$ 中排除属于 $Q$ 的元素，$P\\cap\\complement Q=\\{1\\}$，所以 $M=\\{1\\}$。\n\n答案：A。\n\n## 3.（2024·天津卷）\n题干：$a,b\\in\\mathbf R$，判断“$a^3=b^3$”是“$3^a=3^b$”的什么条件。\n\n解：在实数范围内 $y=x^3$ 严格递增，故 $a^3=b^3\\iff a=b$；$y=3^x$ 也严格递增，故 $3^a=3^b\\iff a=b$。两条件等价。\n\n答案：C。\n\n## 4.（2023·新课标Ⅱ卷）\n题干：$A=\\{0,-a\\}$，$B=\\{1,a-2,2a-2\\}$，若 $A\\subseteq B$，求 $a$。\n\n解：由 $0\\in A\\subseteq B$，得 $0\\in B$。因 $1\\ne0$，故 $a-2=0$ 或 $2a-2=0$，即 $a=2$ 或 $a=1$。若 $a=2$，则 $A=\\{0,-2\\}$，$B=\\{1,0,2\\}$，$-2\\notin B$，不合；若 $a=1$，则 $A=\\{0,-1\\}$，$B=\\{1,-1,0\\}$，满足 $A\\subseteq B$。\n\n答案：B。\n\n## 5.（2024·天津卷）\n题干：$a\\in\\mathbf R$，判断“$a>6$”是“$a^2>36$”的什么条件。\n\n解：$a>6\\Rightarrow a^2>36$，故充分；但 $a^2>36\\iff a>6$ 或 $a<-6$，不能推出 $a>6$，故不必要。\n\n答案：A。\n\n## 6.（2025·上海卷）\n题干：$A=\\{x\\mid x^2-x-2\\ge0\\}$，$B=\\{x\\mid x>-1\\}$，判断选项。\n\n解：$x^2-x-2=(x-2)(x+1)\\ge0$，所以 $A=(-\\infty,-1]\\cup[2,+\\infty)$，$B=(-1,+\\infty)$。于是 $A\\cup B=\\mathbf R$。其余：$-1\\in A$ 但 $-1\\notin B$，故 A 错；$2\\in A$ 但 $2\\notin\\complement_{\\mathbf R}B$，故 B 错；$2\\in A\\cap B$，故 C 错。\n\n答案：D。\n\n## 7.（2025·北京卷）\n题干：$a>0,b>0$，判断恒成立的不等式。\n\n解：由均值不等式 $a+b\\ge2\\sqrt{ab}>\\sqrt{ab}$，因为 $ab>0$，故 C 恒成立。A 在 $a=b$ 时取等不恒大于；B 取 $a=b=\\frac14$ 得左边 $8$，右边 $16$，不成立；D 由 $\\frac1a+\\frac1b\\ge\\frac2{\\sqrt{ab}}$，一般方向相反，不恒成立。\n\n答案：C。\n\n## 8.（2024·北京卷）\n题干：$(x_1,y_1),(x_2,y_2)$ 是 $y=2^x$ 图象上两个不同点，判断选项。\n\n解：$y_i=2^{x_i}$，且 $x_1\\ne x_2$。由均值不等式\n$$\\frac{y_1+y_2}{2}=\\frac{2^{x_1}+2^{x_2}}2>2^{(x_1+x_2)/2}.$$\n两边取 $\\log_2$，得\n$$\\log_2\\frac{y_1+y_2}{2}>\\frac{x_1+x_2}{2}.$$\n故选 B。\n\n答案：B。\n\n## 9.（2023·新课标Ⅰ卷）\n题干：$S_n$ 为 $\\{a_n\\}$ 前 $n$ 项和。甲：$\\{a_n\\}$ 为等差数列；乙：$\\{\\frac{S_n}{n}\\}$ 为等差数列。判断条件关系。\n\n解：若甲成立，设 $a_n=a_1+(n-1)d$，则\n$$S_n=\\frac n2[2a_1+(n-1)d],\\quad \\frac{S_n}{n}=a_1+\\frac d2(n-1),$$\n故乙成立，甲是乙的充分条件。\n\n若乙成立，设 $\\frac{S_n}{n}=b_1+(n-1)c$，则 $S_n=n[b_1+(n-1)c]$。当 $n=1$ 时 $a_1=S_1=b_1$；当 $n\\ge2$ 时\n$$a_n=S_n-S_{n-1}=b_1+2c(n-1),$$\n也适合 $n=1$，故 $\\{a_n\\}$ 为等差数列。因此甲、乙等价。\n\n答案：C。\n\n## 10.（2025·上海卷）\n题干：解不等式 $\\frac{x-1}{x-3}<0$。\n\n解：临界点为 $1,3$，且 $x\\ne3$。符号分析：在 $(1,3)$ 内分子正、分母负，分式为负；端点 $x=1$ 时值为 $0$，不满足严格小于。故解集为 $(1,3)$。\n\n答案：$(1,3)$。\n\n## 11.（2025·上海卷）\n题干：$a,b>0$，$a+\\frac1b=1$，求 $b+\\frac1a$ 的最小值。\n\n解：令 $x=a>0$，$y=\\frac1b>0$，则 $x+y=1$，且\n$$b+\\frac1a=\\frac1y+\\frac1x=\\frac{x+y}{xy}=\\frac1{xy}.$$\n由 $xy\\le\\left(\\frac{x+y}{2}\\right)^2=\\frac14$，得 $\\frac1{xy}\\ge4$。当 $x=y=\\frac12$，即 $a=\\frac12,b=2$ 时取等。\n\n答案：$4$。\n\n## 12.（2025·天津卷）\n题干：$a,b\\in\\mathbf R$，对 $\\forall x\\in[-2,2]$，$(2a+b)x^2+bx-a-1\\le0$ 恒成立，求 $2a+b$ 的最小值。\n\n解：令 $c=2a+b$，则 $b=c-2a$。取 $x=-\\frac12\\in[-2,2]$，得\n$$c\\cdot\\frac14-\\frac12 b-a-1=\\frac c4-\\frac{c-2a}{2}-a-1=-\\frac c4-1\\le0,$$\n故 $c\\ge-4$。当 $a=0,b=-4$ 时，$c=-4$，原式化为\n$$-4x^2-4x-1=-(2x+1)^2\\le0,$$\n对任意 $x\\in[-2,2]$ 成立。故最小值为 $-4$。\n\n答案：$-4$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "24:1",
+    "24:2",
+    "24:3",
+    "24:4",
+    "24:5",
+    "24:6",
+    "24:7",
+    "24:8",
+    "24:9",
+    "24:10",
+    "24:11",
+    "24:12"
+  ],
+  "checks": [
+    "第1题：A中满足条件的元素为1,4,9，补集为2,3,5，选D。",
+    "第2题：P中不属于Q的只有1，选A。",
+    "第3题：两条件均等价于a=b，选C。",
+    "第4题：a=1时B含0,-1,1，满足包含；a=2时B不含-2，选B。",
+    "第5题：a>6可推出a^2>36；a=-7满足a^2>36但不满足a>6，选A。",
+    "第6题：A含-1而B不含-1；A∪B=R，选D。",
+    "第7题：C由a+b≥2√ab>√ab恒成立；B反例a=b=1/4，选C。",
+    "第8题：指数函数凸性给出log2((y1+y2)/2)>(x1+x2)/2，选B。",
+    "第9题：甲推乙；乙推得a_n=b1+2c(n-1)，也为等差数列，故等价，选C。",
+    "第10题：符号分析得解集(1,3)。",
+    "第11题：令x=a,y=1/b，则目标为1/(xy)，在x=y=1/2时取最小值4。",
+    "第12题：取x=-1/2得2a+b≥-4；a=0,b=-4可达，最小值为-4。"
+  ],
+  "source": {
+    "digest": "80db13051ff59252a03d02a87234c281fb1f6146484d3fc012be27879d663cae",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 24,
+        "sha256": "4ec0b29deb24c865b9cf4b7ec938c120863e27349a67c173a7503ed773f4f58b"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 18248,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 1346,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 19594
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 6380,
+        "completion_tokens_details": {
+          "reasoning_tokens": 3935
+        },
+        "prompt_tokens": 3976,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 10356
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [],
+    "unresolved": []
+  }
+}

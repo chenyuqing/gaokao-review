@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 162,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】 应用线面平行的性质定理的关键是确定交线的位置，有时需要经过已知直线作辅助平面确定交线。\n\n☑训练 如图，在四棱锥 $P$-$ABCD$ 中，底面 $ABCD$ 为平行四边形，$N$ 是 $PB$ 的中点，过 $A,N,D$ 三点的平面交 $PC$ 于点 $M$. 求证：\n\n![四棱锥 $P$-$ABCD$ 示意图](figure:fig1)\n\n(1)$PD\\parallel$ 平面 $ANC$；\n(2)$M$ 是 $PC$ 的中点.\n\n**考点二 平面与平面平行**\n\n**例3** 如图，在三棱柱 $ABC$-$A_1B_1C_1$ 中，$E,F,G$ 分别为 $B_1C_1,A_1B_1,AB$ 的中点.\n\n![三棱柱 $ABC$-$A_1B_1C_1$ 示意图](figure:fig2)\n\n(1)求证：平面 $A_1C_1G\\parallel$ 平面 $BEF$；\n(2)若平面 $A_1C_1G\\cap BC=H$，求证：$H$ 为 $BC$ 的中点.\n\n【感悟进阶】\n\n**判定平面平行的方法**\n- 利用定义，即证两个平面没有公共点（不常用）\n- 利用面面平行的判定定理（主要方法）\n- 利用垂直于同一条直线的两平面平行（客观题可用）\n- 利用平面平行的传递性，即两个平面同时平行于第三个平面，则这两个平面平行（客观题可用）\n\n注意 利用面面平行的判定定理证明两平面平行，需要说明在一个平面内的两条直线是相交直线。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        325,
+        80,
+        505,
+        240
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/162-fig1.webp",
+      "kind": "source-detail",
+      "width": 335,
+      "height": 403,
+      "sourceDetail": "book/typeset/main/figures/162-fig1.webp",
+      "cropPixels": [
+        547,
+        191,
+        882,
+        594
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        775,
+        80,
+        965,
+        230
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/162-fig2.webp",
+      "kind": "source-detail",
+      "width": 348,
+      "height": 379,
+      "sourceDetail": "book/typeset/main/figures/162-fig2.webp",
+      "cropPixels": [
+        1333,
+        191,
+        1681,
+        570
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/162.webp",
+    "sha256": "9bdb56dfdddd4acb20411b81369c267c8437ee344447fd157b1f4af853d38b2e"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 6508,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 7859
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

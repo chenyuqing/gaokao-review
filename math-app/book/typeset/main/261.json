@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 261,
+  "kind": "transcription",
+  "markdown": "# 融合问题（二）\n\n## 类型一 以立体几何为背景的融合问题\n\n**例1** 如图，在三棱柱 \\(ABC-A_1B_1C_1\\) 中，\\(AB=AC\\)，点 \\(A_1\\) 在平面 \\(ABC\\) 上的射影为 \\(BC\\) 的中点 \\(O\\)。\n\n![三棱柱示意图](figure:fig1)\n\n(1) 求证：四边形 \\(BCC_1B_1\\) 是矩形；\n\n(2) 记三棱柱 \\(ABC-A_1B_1C_1\\) 的体积为 \\(V\\)，线段 \\(CC_n(n\\in\\mathbf N^*)\\) 的中点为 \\(C_{n+1}\\)，三棱锥 \\(C_n-AB_1C\\) 的体积为 \\(V_n\\)，若 \\(T_n=\\frac{(n+2)V_n}{n(n+1)}\\)，求证：\\(T_1+T_2+\\cdots+T_n<\\frac{2V}{3}\\)。\n\n**训练** （多选）(2026·贵阳质量监测)如图，圆柱的上、下底面圆周与正方体 \\(ABCD-A_1B_1C_1D_1\\) 上、下底面的正方形相切，平面 \\(A_1BCD_1\\) 与圆柱侧面的交线为椭圆 \\(E\\)，\\(BD_1\\) 与椭圆 \\(E\\) 交于 \\(M,N\\) 两点，则（ ）\n\n![圆柱与正方体相交示意图](figure:fig2)\n\nA. 圆柱体积与正方体体积的比值为 \\(\\frac{\\pi}{4}\\)\n\nB. 圆柱的母线与 \\(BD_1\\) 所成的角为 \\(\\frac{\\pi}{4}\\)\n\nC. 椭圆 \\(E\\) 的离心率 \\(e=\\frac{\\sqrt{2}}{2}\\)\n\nD. \\(\\lvert MN\\rvert=\\frac{\\sqrt{2}}{2}\\lvert BD_1\\rvert\\)\n\n## 类型二 以解析几何为背景的融合问题\n\n**例2** 已知双曲线 \\(C:4x^2-y^2=m\\)，点 \\(P_1(1,1)\\) 在 \\(C\\) 上，按如下方式构造点 \\(P_n(n\\ge 2)\\)：过点 \\(P_{n-1}\\) 作斜率为 \\(1\\) 的直线与 \\(C\\) 的左支交于点 \\(Q_{n-1}\\)，点 \\(Q_{n-1}\\) 关于 \\(y\\) 轴的对称点为 \\(P_n\\)，记点 \\(P_n\\) 的坐标为 \\((x_n,y_n)\\)。\n\n(1) 求点 \\(P_2,P_3\\) 的坐标；\n\n(2) 记 \\(a_n=2x_n-y_n\\)，证明：数列 \\(\\{a_n\\}\\) 为等比数列。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        338,
+        185,
+        482,
+        385
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/261-fig1.webp",
+      "kind": "source-detail",
+      "width": 286,
+      "height": 507,
+      "sourceDetail": "book/typeset/main/figures/261-fig1.webp",
+      "cropPixels": [
+        559,
+        444,
+        845,
+        951
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        787,
+        163,
+        970,
+        290
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/261-fig2.webp",
+      "kind": "source-detail",
+      "width": 338,
+      "height": 359,
+      "sourceDetail": "book/typeset/main/figures/261-fig2.webp",
+      "cropPixels": [
+        1352,
+        358,
+        1690,
+        717
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/261.webp",
+    "sha256": "9afe45b541705c7c6b4755ef94ff3fe50472512074a5c007886875f8bb22ec90"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7466,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6597
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 8817
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

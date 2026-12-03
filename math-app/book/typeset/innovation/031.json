@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 31,
+  "kind": "transcription",
+  "markdown": "# 第 4 讲 函数的对称性\n\n**课标要求** 1. 能通过平移,分析得出一般的轴对称和中心对称公式与推论. 2. 会利用函数的对称公式解决问题.\n\n## 落实 $\\Rightarrow$ 必备知识\n\n### 【理 $\\Rightarrow$ 主干知识】\n\n1. 奇函数、偶函数的对称性\n(1) 奇函数的图象关于原点对称; 偶函数的图象关于 $y$ 轴对称;\n(2) 若函数 $y=f(x+a)$ 是偶函数, 则函数 $y=f(x)$ 的图象关于直线 $\\boxed{1}$ 对称; 若函数 $y=f(x+b)$ 是奇函数, 则函数 $y=f(x)$ 的图象的对称中心是点 $\\boxed{2}$.\n2. 函数的轴对称和中心对称\n(1) 若对于 $\\mathbf{R}$ 上的任意 $x$ 都有 $f(2a-x)=f(x)$, 则 $y=f(x)$ 的图象关于直线 $\\boxed{3}$ 对称;\n(2) 若对于 $\\mathbf{R}$ 上的任意 $x$ 都有 $f(2a-x)=-f(x)$, 则函数 $y=f(x)$ 的图象关于点 $\\boxed{4}$ 中心对称.\n3. 两个函数图形的对称\n(1) 函数 $y=f(x)$ 与 $y=f(-x)$ 的图象关于 $\\boxed{5}$ 对称;\n(2) 函数 $y=f(x)$ 与 $y=-f(x)$ 的图象关于 $\\boxed{6}$ 对称;\n(3) 函数 $y=f(x)$ 与 $y=-f(-x)$ 的图象关于 $\\boxed{7}$ 对称.\n\n### 【练 $\\Rightarrow$ 基本技能】\n\n1. 函数 $y=f(x)$ 与函数 $g(x)=2^{x+1}-1$ 的图象关于直线 $x=2$ 对称, 则 $f(4)$ 的值为 (   )\n   A. 1\n   B. $-1$\n   C. 2\n   D. $-2$\n2. 若曲线 $f(x)=\\frac{a}{3^{x-1}+1}$ 关于点 $(1,-2)$ 中心对称, 则 $a=$ (   )\n   A. 3\n   B. 4\n   C. $-3$\n   D. $-4$\n3. (多选)(必修第一册 $\\mathrm{P}_{84}$ 例 6 改编) 下列函数的图象关于原点对称的是 (   )\n   A. $y=x$\n   B. $y=-\\frac{1}{x}$\n   C. $y=\\sqrt{x}$\n   D. $y=x^2$\n4. 函数 $y=\\frac{4x-3}{x-2}$ 的图象的对称中心是 $\\underline{\\hspace{2cm}}$.\n5. 已知定义在 $\\mathbf{R}$ 上的函数 $f(x)$ 满足 $f(2-x)=f(4+x)$, 若方程 $f(x)=0$ 有 5 个根, 则这 5 个根的和为 $\\underline{\\hspace{2cm}}$.\n\n## 探究 $\\Rightarrow$ 核心题型\n\n### 题型一 一个函数的对称问题\n\n#### 考向 1 轴对称问题\n\n[例 1] (1) 已知函数 $f(x)(x\\in\\mathbf{R})$ 满足 $f(x)=f(4-x)$, 若函数 $y=\\lvert x^2-4x\\rvert$ 与 $y=f(x)$ 的图象有 6 个交点, 交点横坐标为 $x_i(i=1,2,3,4,5,6)$, 则 $\\sum_{i=1}^6 x_i=$ (   )\n   A. 4\n   B. 6\n   C. 8\n   D. 12\n\n(2) 若函数 $f(x)=a\\cdot 2^x+b\\cdot 2^{-x}$ 的图象关于直线 $x=1$ 对称, 则 $\\frac{b}{a}=$ $\\underline{\\hspace{2cm}}$.\n\n【素养小结】 轴对称的几种表述形式\n(1) 函数 $y=f(x)$ 的图象关于直线 $x=a$ 对称 $\\Leftrightarrow f(x)=f(2a-x)\\Leftrightarrow f(a-x)=f(a+x)$;\n(2) 若函数 $y=f(x)$ 满足 $f(a+x)=f(b-x)$, 则 $y=f(x)$ 的图象关于直线 $x=\\frac{a+b}{2}$ 对称.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/031.webp",
+    "sha256": "81adae9be1210eb75e22648ad41d7484067300eb9ae8a3165d1d56ca31312051"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 4154,
+      "total_tokens": 5585,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2982
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

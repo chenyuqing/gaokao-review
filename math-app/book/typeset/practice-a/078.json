@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 78,
+  "kind": "transcription",
+  "markdown": "### B 综合运用\n\n10. 已知直线 $l_1: mx - y = 0(m \\in \\mathbf{R})$ 过定点 $A$，直线 $l_2: x + my + 4 - 2m = 0$ 过定点 $B$，$l_1$ 与 $l_2$ 的交点为 $C$，则 $\\triangle ABC$ 面积的最大值为 ( )\n    A. $\\sqrt{10}$\n    B. $2\\sqrt{5}$\n    C. $5$\n    D. $10$\n\n11. (多选)已知平面上一点 $M(5,0)$，若直线上存在点 $P$ 使 $\\lvert PM \\rvert = 4$，则称该直线为“W 直线”. 下列直线是“W 直线”的是 ( )\n    A. $y = x + 1$\n    B. $y = 2$\n    C. $y = \\frac{4}{3}x$\n    D. $y = 2x + 10$\n\n12. 已知正方形 $ABCD$ 的两个顶点 $A, B$ 在直线 $x + y - 4 = 0$ 上，另两个顶点 $C, D$ 分别在直线 $2x - y - 1 = 0, 4x + y - 23 = 0$ 上，则正方形 $ABCD$ 的边长为________.\n\n13. (15 分)已知平行四边形 $ABCD$ 的两条边所在直线的方程分别是 $AB: x + y - 1 = 0, AD: 3x - y + 4 = 0$，且它的对角线的交点是 $M(3,3)$.\n    (1) 求顶点 $A, C$ 的坐标；(4 分)\n    (2) 求这个平行四边形另外两条边所在直线的斜截式方程；(5 分)\n    (3) 求平行四边形 $ABCD$ 的面积. (6 分)\n\n### C 素养提升\n\n14. 如图，已知直线 $l_1 // l_2$，点 $A$ 是 $l_1, l_2$ 之间的定点，点 $A$ 到直线 $l_1, l_2$ 的距离分别为 $3$ 和 $2$，点 $B$ 是 $l_2$ 上的动点，作 $AC \\perp AB$，且 $AC$ 与 $l_1$ 交于点 $C$，则 $\\triangle ABC$ 的面积的最小值为________.\n\n![几何图形](figure:fig1)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        774,
+        824,
+        931,
+        908
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-a/figures/078-fig1.svg",
+      "kind": "source-trace",
+      "width": 285,
+      "height": 218,
+      "sourceDetail": "book/typeset/practice-a/figures/078-fig1.webp",
+      "cropPixels": [
+        1337,
+        2017,
+        1622,
+        2235
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "b2fe0c615eecd0cacf6ebf6d871c2e56bfec23599efe7a029b73163de094a096"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/078.webp",
+    "sha256": "141cb4e5eaf3a05f03fbffcd60c3b6459a47f5568a448da473b5d85de327e61c"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 1939,
+      "total_tokens": 3370,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1291
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

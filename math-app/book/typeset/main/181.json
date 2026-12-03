@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 181,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】 利用空间向量求线面角的解题步骤\n\n- 建坐标系：根据图形与已知条件，构建适当的空间直角坐标系\n- 求法向量：设直线 $AB$ 与平面 $\\alpha$ 所成的角为 $\\theta$，求平面 $\\alpha$ 的法向量 $\\boldsymbol n$ 与直线的方向向量 $\\overrightarrow{AB}$\n- 用公式：$\\cos\\langle \\overrightarrow{AB},\\boldsymbol n\\rangle=\\frac{\\overrightarrow{AB}\\cdot \\boldsymbol n}{\\lvert\\overrightarrow{AB}\\rvert\\lvert\\boldsymbol n\\rvert}$\n- 得结论：利用 $\\sin\\theta=\\lvert\\cos\\langle\\overrightarrow{AB},\\boldsymbol n\\rangle\\rvert$ 及直线和平面所成角的范围是 $\\left[0,\\frac{\\pi}{2}\\right]$，即可得出直线和平面所成的角\n\n**注意** 线面角的正弦值对应向量夹角的余弦值的绝对值。\n\n**训练** （2026·湖北十一校联考） 如图，在直三棱柱 $ABC-A_1B_1C_1$ 中，$\\triangle ABC$ 是边长为 2 的正三角形，$AA_1=3$，$D$ 为 $AC$ 的中点，点 $E$ 在棱 $CC_1$ 上，且 $\\overrightarrow{CE}=\\lambda\\overrightarrow{CC_1}$，$0<\\lambda<1$。\n\n![直三棱柱示意图](figure:fig1)\n\n(1)当 $\\lambda=\\frac{2}{3}$ 时，求证：$A_1E\\perp$平面$BDE$；\n(2)当 $\\lambda=\\frac{1}{3}$ 时，求直线 $A_1B_1$ 与平面 $BDE$ 所成角的正弦值。\n\n**考点三 平面与平面的夹角（二面角）**\n\n**例3** （2025·天津卷节选） 如图，正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 4，$E$，$F$ 分别为 $A_1D_1$，$B_1C_1$ 的中点，$CG=3C_1G$。\n\n![正方体示意图](figure:fig2)\n\n(1)求证：$GF\\perp$平面$EBF$；\n(2)求平面 $EBF$ 与平面 $EBG$ 夹角的余弦值。\n\n【感悟进阶】 利用空间向量求二面角的两种常用方法\n\n- 找法向量：分别求出二面角的两个半平面的法向量 → 通过两个半平面的法向量的夹角得到\n- 找与棱垂直的方向向量：分别在二面角的两个半平面内找到与棱垂直且以垂足为起点的两个向量，则这两个向量夹角的大小就是二面角的大小",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        430,
+        295,
+        510,
+        455
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/181-fig1.webp",
+      "kind": "source-detail",
+      "width": 249,
+      "height": 402,
+      "sourceDetail": "book/typeset/main/figures/181-fig1.webp",
+      "cropPixels": [
+        642,
+        720,
+        891,
+        1122
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        655,
+        68,
+        822,
+        250
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/181-fig2.webp",
+      "kind": "source-detail",
+      "width": 474,
+      "height": 460,
+      "sourceDetail": "book/typeset/main/figures/181-fig2.webp",
+      "cropPixels": [
+        1108,
+        159,
+        1582,
+        619
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/181.webp",
+    "sha256": "fc21fba36d80bc0e9bb63542eefcc7180430303d22b87c1ab661e522c60e20d7"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 9009,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 10360
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

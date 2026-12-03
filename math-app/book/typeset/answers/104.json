@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 104,
+  "kind": "transcription",
+  "markdown": "因为 $y=\\ln x$ 在定义域 $(0,+\\infty)$ 上单调递增，\n所以 $\\ln 3<\\ln 4$，则 $\\left\\lvert f\\left(\\frac{1}{3}\\right)\\right\\rvert<\\left\\lvert f(4)\\right\\rvert$，故 D\n正确。\n\n7.解析：因为 $f(x)$ 为奇函数，\n所以 $f(-x)=-f(x)$，所以\n$f(a)<4+f(-a)$ 可转化为\n$f(a)<2$，作出 $f(x)$ 的图象，\n如图. 由图易知 $a<2$.\n答案：$(-\\infty,2)$\n\n![题7函数图象](figure:fig1)\n\n8.解析：因为 $f(x)=\\frac{x+1}{x}=\\frac{1}{x}+1$，所以\n$f(x)$ 的图象关于点 $(0,1)$ 对称，而直线 $y=kx+1$ 过点 $(0,1)$，故两图象的交点 $(x_1,y_1)$，$(x_2,y_2)$ 关于点 $(0,1)$ 对称，所以 $\\frac{y_1+y_2}{2}=1$，\n即 $y_1+y_2=2$.\n答案：2\n\n9.解：(1)由题意得\n$\\begin{cases} a^{\\frac{1}{2}}=\\frac{1}{2},\\\\ \\left(\\frac{1}{4}\\right)^b=\\frac{1}{2},\\end{cases}$ 解得 $\\begin{cases} a=\\frac{1}{16},\\\\ b=\\frac{1}{2}.\\end{cases}$\n所以 $F(x)=\\begin{cases}\\left(\\frac{1}{16}\\right)^x, x\\leqslant \\frac{1}{4},\\\\ x^{\\frac{1}{2}}, x>\\frac{1}{4}.\\end{cases}$\n\n(2)$F(x-2026)-t^2-\\frac{1}{2}t=0$ 存在实数解，\n即 $F(x-2026)=t^2+\\frac{1}{2}t$ 有解，即函数 $y=F(x-2026)$ 的图象与函数 $y=t^2+\\frac{1}{2}t$ 的图象有交点，所以 $t^2+\\frac{1}{2}t\\geqslant \\frac{1}{2}$，解得 $t\\leqslant -1$ 或 $t\\geqslant \\frac{1}{2}$. 故 $t$ 的取值范围为 $(-\\infty,-1]\\cup\\left[\\frac{1}{2},+\\infty\\right)$.\n\n10.解析：选C. 因为函数 $h(x)$ 的图象向左平移一个单位长度，再向上平移一个单位长度后得到函数 $y=-\\frac{4}{x}$ 的图象，所以 $h(x)=-\\frac{4}{x-1}-1$.\n所以当 $x<0$ 时，$f(x)$ 单调递增，\n又 $0<-\\frac{4}{x-1}<4$，所以 $-1<f(x)<3$；\n当 $x\\geqslant 0$ 时，$f(x)=-\\left(\\frac{1}{e}\\right)^x-1$ 单调递增，\n又 $-1\\leqslant -\\left(\\frac{1}{e}\\right)^x<0$，所以 $-2\\leqslant f(x)<-1$.\n作出 $f(x)$ 的大致图象，如图所示.\n\n![题10函数大致图象](figure:fig2)\n\n因为 $x^2\\geqslant 0$，所以若 $f(x+2)<f(x^2)$，则 $0\\leqslant x+2<x^2$，解得 $-2\\leqslant x<-1$ 或 $x>2$，所以实数 $x$ 的取值范围为 $[-2,-1)\\cup(2,+\\infty)$.\n\n11.解析：选ABC. 观察题图可知，图象具有对称性，对称轴是直线 $x=-\\frac{b}{2a}=1$，故A正确；\n令 $\\lvert x^2-2x-3\\rvert=0$ 可得 $x^2-2x-3=0$，\n\n所以 $(x+1)(x-3)=0$，所以 $x_1=-1,x_2=3$，\n所以 $(-1,0)$ 和 $(3,0)$ 是函数图象与 $x$ 轴的交点坐标.\n又因为对称轴是直线 $x=1$，所以当 $-1\\leqslant x\\leqslant 1$ 或 $x\\geqslant 3$ 时，函数值 $y$ 随 $x$ 值的增大而增大，故B正确；\n由题图可知点 $(-1,0)$ 和 $(3,0)$ 是函数图象的最低点，则当 $x=-1$ 或 $x=3$ 时，函数取最小值0，故C正确；\n由题图可知，当 $x<-1$ 时，函数值 $y$ 随 $x$ 值的减小而增大，当 $x>3$ 时，函数值 $y$ 随 $x$ 值的增大而增大，均存在大于 $x=1$ 时所对应的函数值，故当 $x=1$ 时，函数值4并非最大值，故D错误.\n\n12.解析：因为函数 $f(x)$ 的定义域为 $\\mathbf{R}$，满足 $f(x)=2f(x-2)$，且当 $x\\in(0,2]$ 时，$f(x)=x(2-x)$【待核对】，所以当 $x\\in(2,4]$ 时，$f(x)=2(x-2)\\cdot[2-(x-2)]=2(x-2)(4-x)$；\n当 $x\\in(4,6]$ 时，$f(x)=4[(x-2)-2]\\cdot[4-(x-2)]=4(x-4)(6-x)$.\n函数 $f(x)$ 的部分图象如图所示.\n\n![题12函数部分图象](figure:fig3)\n\n由 $4(x-4)(6-x)=3$，得 $4x^2-40x+99=0$，\n解得 $x=\\frac{9}{2}$ 或 $x=\\frac{11}{2}$.\n因为对任意 $x\\in(-\\infty,m]$，都有 $f(x)\\leqslant 3$，所以由图可知 $m\\leqslant \\frac{9}{2}$.\n答案：$\\left(-\\infty,\\frac{9}{2}\\right]$\n\n13.解：(1)由题意可知，$f(x)$ 是以2为周期的周期函数，$f\\left(\\frac{15}{2}\\right)=f\\left(\\frac{15}{2}-8\\right)=f\\left(-\\frac{1}{2}\\right)=-f\\left(\\frac{1}{2}\\right)=1$，\n$f(0)=0$，所以 $f\\left(\\frac{1}{2}\\right)=\\log_{\\frac{1}{2}}\\frac{1}{2}=-1$，\n解得 $a=2$，则当 $x\\in(0,1]$ 时，$f(x)=\\log_2 x$.\n令 $x\\in[-1,0)$，则 $-x\\in(0,1]$，\n$f(-x)=\\log_2(-x)=-f(x)$，\n则 $f(x)=-\\log_2(-x)$，\n综上，$f(x)=\\begin{cases}-\\log_2(-x),x\\in[-1,0),\\\\0,x=0,\\\\\\log_2 x,x\\in(0,1],\\end{cases}$\n当 $x\\in[-1,1]$ 时，函数 $f(x)$ 的图象如图所示，\n\n![题13函数图象](figure:fig4)\n\n由图可知 $f(x)$ 的单调递增区间为 $[-1,0),(0,1]$，无单调递减区间.\n(2)因为 $f(x+2)=f(x)$，则 $f(x-6)=f(x)$，当 $x\\in[5,6]$ 时，$x-6\\in[-1,0)$，$f(x)=f(x-6)=-\\log_2[-(x-6)]=-\\log_2(6-x)$，当 $x=6$ 时，$f(6)=f(0)=0$，当 $x\\in(6,7]$ 时，$x-6\\in(0,1]$，$f(x)=f(x-6)=\\log_2(x-6)$，\n则 $f(x)=\\begin{cases}-\\log_2(6-x),x\\in[5,6),\\\\0,x=6,\\\\\\log_2(x-6),x\\in(6,7].\\end{cases}$\n\n14.解析：因为函数 $f(x)$ 是定义在 $\\mathbf{R}$ 上的奇函数，且当 $x>0$ 时，$f(x)=\\lvert x-a\\rvert-a$，\n所以 $f(x)=\\begin{cases}\\lvert x-a\\rvert-a,x>0,\\\\0,x=0,\\\\-\\lvert x+a\\rvert+a,x<0.\\end{cases}$\n因为 $f(x)$ 为 $\\mathbf{R}$ 上的“20型增函数”，\n所以 $f(x+20)>f(x)$ 在 $\\mathbf{R}$ 上恒成立.\n\n①当 $a\\leqslant 0$ 时，由 $y=f(x)$ 的图象(如图1)向左平移20个单位长度得 $y=f(x+20)$ 的图象(图略)，显然 $f(x+20)$ 的图象在 $f(x)$ 图象的上方，满足 $f(x+20)>f(x)$.\n\n![题14图1](figure:fig5)\n\n![题14图2](figure:fig6)\n\n②当 $a>0$ 时，由 $y=f(x)$ 的图象(如图2)向左平移20个单位长度得到 $y=f(x+20)$ 的图象，要保证 $f(x+20)$ 的图象在 $f(x)$ 图象的上方，需满足 $2a-20<-2a$，可得 $0<a<5$. 综上可知实数 $a$ 的取值范围为 $(-\\infty,5)$.\n答案：$(-\\infty,5)$\n\n第10讲 函数与方程\n\n1.解析：选A. 若 $x<0$，则 $x^2-2x=8\\Rightarrow(x+2)\\cdot(x-4)=0$，所以 $x=-2$；若 $x\\geqslant 0$，则 $2^x-8=0\\Rightarrow x=3$. 因为 $-2+3=1$，所以方程 $f(x)=8$ 的所有根之和为1.\n\n2.解析：选C. 因为 $f(x)$ 的图象是一条连续不断的曲线，且 $f(0)f(1)>0$，$f(1)f(2)>0$，$f(2)f(3)<0$，$f(3)f(4)>0$，所以由函数零点存在定理可知，一定包含 $f(x)$ 零点的区间是 $(2,3)$.\n\n3.解析：选B. 因为当 $x\\geqslant 0$ 时，$f(x)=-x+2$ 有1个零点2，所以当 $x<0$ 时，$f(x)=2^x+a$ 有且只有1个零点，即方程 $2^x+a=0$ 在 $x<0$ 时有1个解，即方程 $2^x=-a$ 在 $x<0$ 时有1个解. 因为函数 $y=2^x$ 为增函数，且当 $x<0$ 时，$0<2^x<1$，则 $0<-a<1$，即 $-1<a<0$.\n\n4.解析：选A. 因为 $f(x)$ 是 $\\mathbf{R}$ 上的奇函数，所以 $f(0)=a-\\frac{2}{2^0+1}=0$，解得 $a=1$，则 $f(x)=1-\\frac{2}{2^x+1}$. 易知 $f(x)$ 在 $\\mathbf{R}$ 上是增函数，所以 $f(x)$ 有唯一零点. 因为函数 $y=f(x-2m)$ 的零点在区间 $(-1,1)$ 内，所以 $x-2m=0$ 在 $(-1,1)$ 上有解，$m=\\frac{x}{2}$，所以 $m\\in\\left(-\\frac{1}{2},\\frac{1}{2}\\right)$.\n\n5.解析：选ACD. 记 $g(x)=e^x-8+\\frac{x}{2}$，易知 $y=e^x-8$，$y=\\frac{x}{2}$ 都在 $\\mathbf{R}$ 上单调递增，所以 $g(x)$ 在 $\\mathbf{R}$ 上单调递增，又 $g(1)=e-\\frac{15}{2}<0$，$g(2)=e^2-7>0$，所以 $g(x)$ 存在唯一零点 $x_0$，且 $x_0\\in(1,2)$，即方程 $e^x=8-\\frac{x}{2}$ 的唯一解在区间 $(1,2)$ 内，故A正确；\n令 $h(x)=x^2-x-6=0$，解得 $x=-2$ 或 $x=3$，所以函数 $h(x)=x^2-x-6$ 的零点是 $-2$ 和 $3$，故B错误；\n作出 $y=2^x$，$y=x^2$ 的图象，如图，\n\n![题5函数图象](figure:fig7)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        270,
+        75,
+        365,
+        175
+      ],
+      "caption": "题7函数图象",
+      "src": "book/typeset/answers/figures/104-fig1.webp",
+      "kind": "source-detail",
+      "width": 165,
+      "height": 246
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        70,
+        700,
+        250,
+        835
+      ],
+      "caption": "题10函数大致图象",
+      "src": "book/typeset/answers/figures/104-fig2.webp",
+      "kind": "source-detail",
+      "width": 312,
+      "height": 332
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        430,
+        250,
+        575,
+        355
+      ],
+      "caption": "题12函数部分图象",
+      "src": "book/typeset/answers/figures/104-fig3.webp",
+      "kind": "source-detail",
+      "width": 252,
+      "height": 258
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        480,
+        780,
+        600,
+        875
+      ],
+      "caption": "题13函数图象",
+      "src": "book/typeset/answers/figures/104-fig4.webp",
+      "kind": "source-detail",
+      "width": 208,
+      "height": 233
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        715,
+        85,
+        835,
+        200
+      ],
+      "caption": "题14图1",
+      "src": "book/typeset/answers/figures/104-fig5.webp",
+      "kind": "source-detail",
+      "width": 208,
+      "height": 282
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        845,
+        85,
+        960,
+        200
+      ],
+      "caption": "题14图2",
+      "src": "book/typeset/answers/figures/104-fig6.webp",
+      "kind": "source-detail",
+      "width": 200,
+      "height": 282
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        790,
+        770,
+        940,
+        900
+      ],
+      "caption": "题5函数图象",
+      "src": "book/typeset/answers/figures/104-fig7.webp",
+      "kind": "source-detail",
+      "width": 261,
+      "height": 319
+    }
+  ],
+  "uncertain": [
+    "中栏12.解析中基础式 $f(x)=x(2-x)$ 及递推式 $2(x-2)(4-x)$ 印刷较模糊，已按图形与上下文转录，建议核对。",
+    "右栏题14图1、图2内部分刻度标签较小，图形说明仅概括。"
+  ],
+  "source": {
+    "asset": "book/answers/pages/104.webp",
+    "sha256": "2ad361308c0a794c96f4e030c6571ee30b10d4de8f3641f4cb97748e49ce569b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19414,
+      "completion_tokens_details": {
+        "reasoning_tokens": 15910
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1152
+      },
+      "total_tokens": 20765
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

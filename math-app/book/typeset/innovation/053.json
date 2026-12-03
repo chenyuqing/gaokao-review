@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 53,
+  "kind": "transcription",
+  "markdown": "**考向2 函数零点的和、积问题**\n\n[例4] 已知$f(x)$是定义在$\\mathbf R$上的奇函数，且当$x\\geqslant 0$时，$f(x)=\\begin{cases}\\log_2(x+1),0\\leqslant x<1,\\\\ \\lvert x-3\\rvert-1,x\\geqslant 1,\\end{cases}$ 则方程$f(x)=\\frac{1}{2}$的所有实根之和为（　　）\nA.$\\sqrt2-2$　　B.$\\sqrt2+1$\nC.$\\sqrt2-1$　　D.$\\sqrt2$\n\n【素养小结】 求函数零点和（积）问题的三个关键点\n(1)判断两零点是否“轴对称”，一旦满足了对称性，两零点之和为定值；\n(2)判断两零点之积是否为定值；\n(3)以数形结合的方法确定零点和（积）的取值范围。\n\n[对点训练] 1.(2026·岳阳模拟)若函数$f(x)$有唯一零点，且$f(x+1)=x^2-1+a(e^x+e^{-x})$，则$a=$（　　）\nA.$-\\frac12$　　B.$\\frac13$　　C.$\\frac12$　　D.$1$\n\n2.(2026·清远模拟)已知函数$f(x)=\\begin{cases}3x+6,x\\leqslant0,\\\\ \\lvert\\ln x\\rvert,x>0.\\end{cases}$若$g(x)=f(x)-m$恰有3个零点$x_1,x_2,x_3$，则$x_1x_2x_3$的取值范围是________。\n\n**拓展视野 嵌套函数的零点**\n\n我们把形如$y=f(f(x))$或$y=f(g(x))$的一类函数称为嵌套函数，把含有嵌套函数的函数问题称为嵌套函数问题。嵌套函数问题有两类基本形式：\n\n**类型1 “$f(f(x))$”型**\n\n这一类型是同一个函数$f(x)$自身嵌套问题，求解这一类型的策略是：首先将“内层函数”换元，即设$f(x)=t$，然后根据题设条件解出相应$t$的值或范围，最后利用函数$f(x)$或利用函数$y=f(x)$与$y=t$的图象关系解决问题。\n\n[典例1] 已知函数$f(x)=\\begin{cases}-x+1,x\\leqslant1,\\\\ \\ln(x-1),x>1,\\end{cases}$ 则函数$g(x)=f(f(x))-2$的零点个数为（　　）\nA.3　　B.4\nC.2　　D.1\n\n**类型2 “$f(g(x))$”型**\n\n这一类型是两个函数$f(x),g(x)$的互嵌问题，求解这一类型的策略是：首先将“内层函数”换元，即设$g(x)=t$，然后通过中间变量既是“内层函数”的函数值，又是$y=f(t)$的自变量，利用$y=f(t)$与$t=g(x)$两个函数的性质，或利用$y=f(t)$与$t=g(x)$两个函数的图象来解决问题。\n\n[典例2] 设函数$f(x)=\\begin{cases}1,x=1,\\\\ \\log_a\\lvert x-1\\rvert+1,x\\neq1,\\end{cases}a>1,$\n$g(x)=x^2+bx+c$，若$y=g(f(x))$有3个零点$x_1,x_2,x_3$，则$x_1+x_2+x_3=$________。\n\n[尝试训练] 1.已知函数$f(x)$的定义域为$(0,+\\infty)$，且$f(x)$在$(0,+\\infty)$上是单调函数，若$f\\left(f(x)+\\frac4x\\right)=3$，则$f(x)$的零点为（　　）\nA.2　　B.1\nC.4　　D.6\n\n2.已知函数$f(x)=\\lvert2^x-3\\rvert$，若关于$x$的方程$[f(x)]^2-2mf(x)+3=0$有4个不同的实数根，则实数$m$的取值范围是________。\n\n温馨提示 巩固提升→　请做：第二章 第11讲",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/053.webp",
+    "sha256": "23bca8ef87faf9042ea73288d9fb0fcfa1bdf88fd8c5577f907b63d3b195b6fc"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "prompt_tokens": 1367,
+      "completion_tokens": 5849,
+      "total_tokens": 7216,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4805
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 87,
+  "kind": "transcription",
+  "markdown": "**探究 → 核心题型**\n\n**题型一 三角函数公式的直接应用**\n\n[例1]（1）(2026·渭南期中)已知 $\\alpha,\\beta$ 均为锐角，且 $\\cos(\\alpha+\\beta)-\\sin(\\alpha-\\beta)$【待核对：此处“−”可能为“=”】，则 $\\frac{1}{2\\cos^2\\alpha-\\sin^2\\alpha}=$（　　）\n\nA.$\\frac{1}{2}$　B.$1$　C.$2$　D.$\\frac{\\sqrt{2}}{2}$\n\n（2）已知 $\\sin(\\alpha-\\beta)=\\frac{1}{3}$，且 $\\frac{\\tan\\alpha}{\\tan\\beta}=3$，则 $\\cos(2\\alpha+2\\beta)=$________.\n\n【素养小结】 利用三角函数公式解题时应注意的问题\n（1）首先要注意公式的结构特点和符号变化规律.例如两角差的余弦公式可简记为“同名相乘，符号相反”.\n（2）应注意同角三角函数的基本关系与诱导公式的综合应用.\n（3）应注意配方法、因式分解和整体代换思想的应用.\n\n易错点 三角函数公式中的函数名称与符号记混记错.\n\n[对点训练] 1. 已知 $\\sin(\\alpha+\\beta)=\\frac{1}{3}$，$\\tan\\alpha=\\frac{3\\sin\\beta}{\\cos\\beta}$，则 $\\sin(\\alpha-\\beta)=$（　　）\n\nA.$-\\frac{1}{6}$　B.$-\\frac{2}{3}$　C.$\\frac{1}{6}$　D.$\\frac{2}{3}$\n\n2. 已知 $\\sqrt{2}\\sin a=\\sin(a-\\frac{\\pi}{4})$，则 $\\cos2a+\\cos^2 a=$________.\n\n**题型二 三角函数公式的逆用与变形应用**\n\n[例2]（1）$\\tan10^\\circ+\\tan50^\\circ+\\sqrt{3}\\tan10^\\circ\\tan50^\\circ$ 的值为（　　）\n\nA.$-\\sqrt{3}$　B.$\\sqrt{3}$　C.$3$　D.$\\frac{\\sqrt{3}}{3}$\n\n（2）已知 $\\sin\\alpha-\\cos(\\alpha-\\frac{\\pi}{6})=\\frac{1}{3}$，则 $\\cos(2\\alpha-\\frac{2\\pi}{3})$ 的值为________.\n\n【素养小结】（1）三角函数公式活用技巧\n①逆用公式时应准确找出所给式子与公式的异同，创造条件逆用公式；\n②$\\tan\\alpha\\tan\\beta,\\tan\\alpha+\\tan\\beta$(或$\\tan\\alpha-\\tan\\beta$),$\\tan(\\alpha+\\beta)$(或$\\tan(\\alpha-\\beta)$)三者中可以知二求一，注意公式的正用、逆用和变形使用.\n（2）三角函数公式逆用和变形使用应注意的问题\n①公式逆用或变形使用时一定要注意公式成立的条件和角之间的关系；\n②注意特殊角的应用，当式子中出现$\\frac{1}{2},1,\\frac{\\sqrt{3}}{2},\\sqrt{3}$等数值时，一定要考虑引入特殊角，把“值”变“角”以便构造出适合公式的形式.\n\n[对点训练] 1. $\\sin(65^\\circ-x)\\cos(x-20^\\circ)+\\cos(65^\\circ-x)\\cos(110^\\circ-x)$的值为（　　）\n\nA.$\\sqrt{2}$　B.$\\frac{1}{2}$　C.$\\frac{\\sqrt{2}}{2}$　D.$\\frac{\\sqrt{3}}{2}$\n\n2. 计算：$(1+\\tan1^\\circ)(1+\\tan2^\\circ)\\cdot\\cdots\\cdot(1+\\tan44^\\circ)=$________.\n\n**题型三 角的变换问题**\n\n[例3]（1）若 $\\cos(\\alpha-\\beta)=\\frac{\\sqrt{5}}{5}$，$\\cos2\\alpha=\\frac{\\sqrt{10}}{10}$，并且 $\\alpha,\\beta$ 均为钝角，且 $\\alpha<\\beta$，则 $\\cos(\\alpha+\\beta)=$（　　）\n\nA.$-\\frac{\\sqrt{2}}{2}$　B.$\\frac{\\sqrt{2}}{2}$　C.$\\frac{7\\sqrt{2}}{10}$　D.$-\\frac{7\\sqrt{2}}{10}$\n\n（2）已知 $\\alpha,\\beta$ 为锐角，$\\tan\\alpha=\\frac{4}{3}$，$\\cos(\\alpha+\\beta)=-\\frac{\\sqrt{5}}{5}$，则 $\\tan(\\alpha-\\beta)=$________.",
+  "figures": [],
+  "uncertain": [
+    "左栏例1(1)中 $\\cos(\\alpha+\\beta)$ 与 $\\sin(\\alpha-\\beta)$ 之间的符号；正文按可见“−”转录，疑似应为“=”，需核对。"
+  ],
+  "source": {
+    "asset": "book/innovation/pages/087.webp",
+    "sha256": "80b0fcae952be0a3e5eecb43514b46b2a6db5c4d7018c4cc5ed201367a44a514"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 13010,
+      "completion_tokens_details": {
+        "reasoning_tokens": 11762
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 14361
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 82,
+  "kind": "transcription",
+  "markdown": "**B 综合运用**\n\n10. (2026·南宁模拟) 已知 $A,B$ 分别是椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的左、右顶点，直线 $x=\\frac{a^2}{c}$（$c$ 为椭圆 $E$ 的半焦距）上存在点 $C$，使得 $\\triangle ABC$ 是顶角为 $120^\\circ$ 的等腰三角形，且 $\\triangle ABC$ 的面积为 $4\\sqrt{3}$，则椭圆 $E$ 的方程为（    ）\n\nA. $\\frac{x^2}{3}+\\frac{y^2}{2}=1$\n\nB. $\\frac{x^2}{4}+\\frac{y^2}{3}=1$\n\nC. $\\frac{x^2}{4}+\\frac{y^2}{2}=1$\n\nD. $\\frac{x^2}{5}+\\frac{y^2}{4}=1$\n\n11. (2026·福建适应性练习) 已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的一个焦点为 $F(1,0)$，中心为 $O$。$C$ 是 $E$ 上的动点，$P$ 是以 $CF$ 为直径的圆上的动点，且 $\\lvert OP\\rvert$ 的最大值为 $4$，则 $E$ 的离心率为（    ）\n\nA. $\\frac{1}{8}$\n\nB. $\\frac{1}{4}$\n\nC. $\\frac{1}{2}$\n\nD. $\\frac{\\sqrt{3}}{2}$\n\n12. (多选)(2026·昆明质检) 已知 $O$ 为坐标原点，设椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的左焦点为 $F$，左顶点为 $A$，上顶点为 $B$，点 $P$ 在 $E$ 上，且 $PF\\perp OA$，当 $E$ 的离心率变化时，下列三角形可能为等腰三角形的是（    ）\n\nA. $\\triangle BFO$\n\nB. $\\triangle PAO$\n\nC. $\\triangle PBO$\n\nD. $\\triangle PAF$\n\n13. (13分) 已知圆 $M:(x+3)^2+y^2=64$ 的圆心为 $M$，定点 $N(3,0)$，动点 $A$ 在圆 $M$ 上，线段 $AN$ 的垂直平分线交线段 $MA$ 于点 $P$。\n\n(1) 求动点 $P$ 的轨迹 $C$ 的方程；(6分)\n\n(2) 若点 $Q$ 是曲线 $C$ 上一点，且 $\\angle QMN=60^\\circ$，求 $\\triangle QMN$ 的面积。(7分)\n\n**C 素养提升**\n\n14. (学科融合) 已知椭圆的光学性质：从椭圆的一个焦点射出的光线经椭圆反射后，其反射光线必经过椭圆的另一个焦点。设椭圆方程为 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$，$F_1$，$F_2$ 分别为其左、右焦点，若从右焦点 $F_2$ 发出的两条光线分别经椭圆上的点 $A,B$ 反射后，满足 $AB\\perp AD$，$\\cos\\angle ABC=\\frac{4}{5}$，则该椭圆的离心率为（    ）\n\n![椭圆光学性质示意图](figure:fig1)\n\nA. $\\frac{1}{3}$\n\nB. $\\frac{1}{2}$\n\nC. $\\frac{\\sqrt{2}}{2}$\n\nD. $\\frac{\\sqrt{3}}{2}$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        684,
+        654,
+        806,
+        734
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-a/figures/082-fig1.svg",
+      "kind": "source-trace",
+      "width": 279,
+      "height": 207,
+      "sourceDetail": "book/typeset/practice-a/figures/082-fig1.webp",
+      "cropPixels": [
+        1126,
+        1601,
+        1405,
+        1808
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "0743fa794b88c1f5c2ec6e323db140a1934147f455e4123da1de7b0379217873"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/082.webp",
+    "sha256": "42b9f598ff53e7e83cbcbcdc00e945812d3fe3dff6ccbf2a85ce5daa64ea90bc"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 12087,
+      "completion_tokens_details": {
+        "reasoning_tokens": 11106
+      },
+      "prompt_tokens": 1951,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 14038
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f7f9fd">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="面向广东高考的离线数学复习应用">
+  <link rel="icon" type="image/png" href="assets/icons/gaokao-math-1024.png">
+  <link rel="apple-touch-icon" href="assets/icons/gaokao-math-1024.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="vendor/katex-0.19.1/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+  <title>高考数学 · 广东复习</title>
+</head>
+<body>
+  <a class="skip-link" href="#screen">跳到学习内容</a>
+  <div class="app-shell">
+    <main id="screen" tabindex="-1" aria-live="polite"></main>
+    <nav id="tabbar" class="tabbar" aria-label="主要功能"></nav>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script defer src="vendor/katex-0.19.1/katex.min.js"></script>
+  <script defer src="vendor/markdown-it-15.0.3/markdown-it.umd.min.js"></script>
+  <script defer src="content.js"></script>
+  <script defer src="book.js"></script>
+  <script defer src="book-text-index.js"></script>
+  <script defer src="book-render.js"></script>
+  <script defer src="book-text.js"></script>
+  <script defer src="book-ui.js"></script>
+  <script defer src="tutor-transport.js"></script>
+  <script defer src="ios.js"></script>
+  <script defer src="tutor-personas.js"></script>
+  <script defer src="tutor-model.js"></script>
+  <script defer src="tutor-render.js"></script>
+  <script defer src="tutor-settings.js"></script>
+  <script defer src="tutor.js"></script>
+  <script defer src="progress.js"></script>
+  <script defer src="book-offline.js"></script>
+  <script defer src="app.js"></script>
+</body>
+</html>

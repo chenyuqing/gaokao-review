@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 67,
+  "kind": "transcription",
+  "markdown": "# 第 5 讲 空间直线、平面的垂直\n\n## A 基础达标\n\n1. 已知 $\\alpha,\\beta$ 是两个不同的平面，若直线 $l\\subset\\alpha$，则“$l\\perp\\beta$”是“$\\alpha\\perp\\beta$”的（　　）\nA. 充分不必要条件\nB. 必要不充分条件\nC. 充要条件\nD. 既不充分也不必要条件\n\n2. (2025·天津卷) 已知 $m,n$ 为两条直线，$\\alpha,\\beta$ 为两个平面，则下列结论中正确的是（　　）\nA. 若 $m\\parallel\\alpha,n\\subset\\alpha$，则 $m\\parallel n$\nB. 若 $m\\perp\\alpha,m\\perp\\beta$，则 $\\alpha\\perp\\beta$\nC. 若 $m\\parallel\\alpha,m\\perp\\beta$，则 $\\alpha\\perp\\beta$\nD. 若 $m\\subset\\alpha,\\alpha\\perp\\beta$，则 $m\\perp\\beta$\n\n3. 在空间四边形 $ABCD$ 中，若 $AD\\perp BC,AD\\perp BD$，那么有（　　）\nA. 平面 $ABC\\perp$ 平面 $ADC$\nB. 平面 $ABC\\perp$ 平面 $ADB$\nC. 平面 $ABC\\perp$ 平面 $DBC$\nD. 平面 $ADC\\perp$ 平面 $DBC$\n\n4. 如图，在四面体 $ABCD$ 中，已知 $AB\\perp AC,BD\\perp AC$，那么 $D$ 在平面 $ABC$ 内的射影 $H$ 必在（　　）\nA. 直线 $AB$ 上\nB. 直线 $BC$ 上\nC. 直线 $AC$ 上\nD. $\\triangle ABC$ 内部\n\n![四面体 $ABCD$ 示意图](figure:fig1)\n\n5. (多选) 在正方体 $ABCD-A_1B_1C_1D_1$ 中，下列说法正确的是（　　）\nA. $AC\\parallel$ 平面 $A_1BC_1$\nB. $AD\\perp$ 平面 $A_1BC_1$\nC. $A_1C_1\\perp AD_1$\nD. 平面 $A_1BC_1\\perp$ 平面 $BB_1D_1D$\n\n6. (多选) 如图，在三棱锥 $V-ABC$ 中，$VO\\perp$ 平面 $ABC$，$O\\in CD$，$VA=VB$，$AD=BD$，则下列结论中一定成立的是（　　）\nA. $AC=BC$\nB. $AB\\perp VC$\nC. $VC\\perp VD$\nD. $S_{\\triangle VCD}\\cdot AB=S_{\\triangle ABC}\\cdot VO$\n\n![三棱锥 $V-ABC$ 示意图](figure:fig2)\n\n7. 如图，在正方体 $ABCD-A_1B_1C_1D_1$ 中，与 $AD_1$ 垂直的平面是________。\n\n![正方体 $ABCD-A_1B_1C_1D_1$ 示意图](figure:fig3)\n\n8. 在四棱锥 $P-ABCD$ 中，$PA\\perp$ 平面 $ABCD$，底面各边都相等，$M$ 是 $PC$ 上的一个动点，当点 $M$ 满足________时，平面 $MBD\\perp$ 平面 $PCD$。\n\n9. (13分) 如图，在正三棱柱 $ABC-A_1B_1C_1$ 中，$D$ 为 $AB$ 的中点，$AA_1=AB=4$，$\\overrightarrow{B_1E}=3\\overrightarrow{EB}$。\n(1) 证明：$CD\\perp A_1E$；(6分)\n(2) 证明：$A_1D\\perp$ 平面 $CDE$。 (7分)\n\n![正三棱柱 $ABC-A_1B_1C_1$ 示意图](figure:fig4)\n\n## B 综合运用\n\n10. 如图，在四棱锥 $P-ABCD$ 中，$PC=3$，$\\angle BCD=120^\\circ$，$PA\\perp$ 平面 $ABCD$，$PD\\perp CD$，$PB\\perp CB$，$PB=PD=2\\sqrt{2}$，则 $PA=$（　　）\nA. $1$\nB. $\\sqrt{2}$\nC. $\\frac{2\\sqrt{3}}{3}$\nD. $\\sqrt{5}$\n\n![四棱锥 $P-ABCD$ 示意图](figure:fig5)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        310,
+        420,
+        490,
+        515
+      ],
+      "caption": "四面体 $ABCD$ 示意图",
+      "src": "book/typeset/practice-b/figures/067-fig1.webp",
+      "kind": "source-detail",
+      "width": 313,
+      "height": 233
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        260,
+        650,
+        485,
+        840
+      ],
+      "caption": "三棱锥 $V-ABC$ 示意图",
+      "src": "book/typeset/practice-b/figures/067-fig2.webp",
+      "kind": "source-detail",
+      "width": 390,
+      "height": 467
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        742,
+        48,
+        930,
+        207
+      ],
+      "caption": "正方体 $ABCD-A_1B_1C_1D_1$ 示意图",
+      "src": "book/typeset/practice-b/figures/067-fig3.webp",
+      "kind": "source-detail",
+      "width": 326,
+      "height": 390
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        745,
+        255,
+        930,
+        442
+      ],
+      "caption": "正三棱柱 $ABC-A_1B_1C_1$ 示意图",
+      "src": "book/typeset/practice-b/figures/067-fig4.webp",
+      "kind": "source-detail",
+      "width": 321,
+      "height": 460
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        750,
+        815,
+        925,
+        950
+      ],
+      "caption": "四棱锥 $P-ABCD$ 示意图",
+      "src": "book/typeset/practice-b/figures/067-fig5.webp",
+      "kind": "source-detail",
+      "width": 304,
+      "height": 331
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/067.webp",
+    "sha256": "b0066e920310c8f8ade4c25bf0ab432e5cb0fe61a2977819c039962038ff6ed7"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 16718,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 18069
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

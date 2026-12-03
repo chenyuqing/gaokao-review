@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 184,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】 与空间角有关的探索性问题的解题流程\n\n1. 建立空间直角坐标系。\n2. 把几何对象上动态点的坐标用参数表示。\n3. 根据题设要求，建立相应的方程（组）。\n4. 判断方程（组）是否有解：\n   - 是：通过参数的值反过来确定几何对象。\n   - 否：满足题设要求的几何对象不存在。\n\n训练 （2026·沧州期末）如图，在多面体 \\(ABCDEF\\) 中，底面 \\(ABCD\\) 为矩形，\\(DE\\perp\\) 底面 \\(ABCD\\)，\\(AF\\parallel DE\\)，且 \\(AD=AF=\\frac{1}{2}DC=1\\)，\\(DE=\\lambda AF\\)，\\(\\lambda>0\\)。\n\n![多面体 \\(ABCDEF\\) 示意图](figure:fig2)\n\n(1)当 \\(\\lambda=2\\) 时，求直线 \\(CF\\) 与平面 \\(BCE\\) 所成角的正弦值；\n\n(2)是否存在实数 \\(\\lambda\\)，使得 \\(D\\) 在平面 \\(EFC\\) 内的射影恰好为 \\(\\triangle EFC\\) 的重心？若存在，求出 \\(\\lambda\\)；若不存在，请说明理由。\n\n考点三 最值（范围）问题\n\n例3 （1）在直三棱柱 \\(ABC-A_1B_1C_1\\) 中，\\(AA_1=1\\)，\\(A_1C=2\\)，\\(\\angle BAC=\\frac{\\pi}{6}\\)，\\(E,F\\) 为线段 \\(A_1C\\) 的三等分点，点 \\(D\\) 在线段 \\(EF\\) 上（包括端点）运动，则二面角 \\(D-AB-C\\) 的正弦值的取值范围为（　　）\n\nA. \\(\\left[\\frac{1}{4},\\frac{2\\sqrt{19}}{19}\\right]\\)\n\nB. \\(\\left[\\frac{1}{4},\\frac{2}{3}\\right]\\)\n\nC. \\(\\left[\\frac{1}{2},\\frac{4\\sqrt{19}}{19}\\right]\\)\n\nD. \\(\\left[\\frac{1}{2},\\frac{2}{3}\\right]\\)\n\n（2）（2026·济南模拟）在三棱锥 \\(S-ABC\\) 中，\\(SA\\perp\\) 平面 \\(ABC\\)，\\(AB\\perp BC\\)。若该三棱锥的最长的棱长为 \\(9\\)，最短的棱长为 \\(3\\)，则该三棱锥的最大体积为（　　）\n\nA. \\(\\frac{9}{2}\\sqrt{7}\\)\n\nB. \\(\\frac{27}{2}\\sqrt{3}\\)\n\nC. \\(18\\)\n\nD. \\(36\\)\n\n【感悟进阶】 求最值（范围）问题的常用思路\n\n- **思路一：直观判断。** 在变化过程中判断点、线、面在何位置时，所求的量有相应最大值、最小值，即可求解。\n- **思路二：函数思想。** 通过建系或引入变量，把这类动态问题转化为对目标函数的研究，从而利用代数方法求目标函数的最值或范围。\n\n训练 如图所示，在等腰直角三角形 \\(ABC\\) 中，\\(C=\\frac{\\pi}{2}\\)，\\(BC=2\\)，\\(EF\\parallel BC\\)，沿 \\(EF\\) 把 \\(\\triangle AEF\\) 折起，使平面 \\(AEF\\perp\\) 平面 \\(EFBC\\)，则当四棱锥 \\(A-CBFE\\) 的体积最大时，\\(EF\\) 的长为______。\n\n![等腰直角三角形折叠示意图](figure:fig4)\n\n温馨提示 巩固提升→ 请做：第七章 第10讲",
+  "figures": [
+    {
+      "id": "fig2",
+      "bbox": [
+        340,
+        220,
+        494,
+        338
+      ],
+      "caption": "多面体 ABCDEF 示意图",
+      "src": "book/typeset/main/figures/184-fig2.svg",
+      "kind": "source-trace",
+      "width": 267,
+      "height": 290,
+      "cropPixels": [
+        591,
+        540,
+        858,
+        830
+      ],
+      "cropVersion": 3,
+      "sourceDetail": "book/typeset/main/figures/184-fig2.webp",
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "44b1c08caa61acbbc2d0bcdbb21ec638d1f74625c61715997609e12d3c710c4e",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        555,
+        812,
+        905,
+        914
+      ],
+      "caption": "等腰直角三角形折叠示意图",
+      "src": "book/typeset/main/figures/184-fig4.svg",
+      "kind": "source-trace",
+      "width": 608,
+      "height": 251,
+      "cropPixels": [
+        964,
+        1994,
+        1572,
+        2245
+      ],
+      "cropVersion": 3,
+      "sourceDetail": "book/typeset/main/figures/184-fig4.webp",
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "03970f563f5a3090143d86437aa808f1fe6c5995fc18dcb7dbfb946fb72ed1d6",
+      "traceVersion": 2
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/184.webp",
+    "sha256": "030034057d43355869b6f8dd538e323690949e590d3bfed036822d7892a82c91"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 8608,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7646
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 9959
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": {
+      "date": "2026-12-03",
+      "scope": [
+        "按原图完整转录空间角探索问题流程和最值问题的两种思路。",
+        "逐图对照原页修正图2与图4裁剪范围，完整保留顶点标签、线段和折叠前后图形。"
+      ],
+      "method": "visual-source-comparison"
+    }
+  },
+  "formatCorrections": [
+    "按原图完整转录空间角探索问题流程和最值问题的两种思路。",
+    "逐图对照原页修正图2与图4裁剪范围，完整保留顶点标签、线段和折叠前后图形。"
+  ]
+}

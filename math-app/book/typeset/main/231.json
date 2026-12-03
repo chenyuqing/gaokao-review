@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 231,
+  "kind": "transcription",
+  "markdown": "考点二　经验回归模型\n\n角度 1　一元线性回归模型\n\n例2　某蛋糕店对某新品种蛋糕进行试销，根据试销情况，得到销售单价 $x$（单位：元/个）与每天的销量 $y$（单位：个）的数据如表.\n\n| 单价 $x$/(元/个) | 5 | 6 | 7 | 8 | 9 |\n| --- | --- | --- | --- | --- | --- |\n| 销量 $y$/个 | 100 | 80 | 70 | 50 | 30 |\n\n求该新品种蛋糕的销量 $y$ 关于销售单价 $x$ 的经验回归方程.\n\n参考公式：经验回归方程 $\\hat y=\\hat b x+\\hat a$ 中斜率和截距的最小二乘估计分别为 $\\hat b = \\frac{\\sum_{i=1}^n (x_i-\\bar x)(y_i-\\bar y)}{\\sum_{i=1}^n (x_i-\\bar x)^2},\\hat a=\\bar y-\\hat b\\bar x.$\n\n【感悟进阶】　线性回归分析问题的解题策略\n\n(1)利用最小二乘法估计公式，求出回归系数 $\\hat b$；\n\n(2)利用经验回归直线过样本点的中心求系数 $\\hat a$；\n\n(3)写出经验回归方程，并利用经验回归方程进行预测.\n\n角度 2　非线性回归模型\n\n例3　近年来，我国云计算市场规模持续增长.某科技公司云计算市场规模 $y$ 与年份代码 $x$ 的关系可以用模型 $y=c10^{rx}$ 拟合，设 $z=\\lg y$，2021年至2025年的数据统计如表所示：\n\n| 年份 | 2021年 | 2022年 | 2023年 | 2024年 | 2025年 |\n| --- | --- | --- | --- | --- | --- |\n| 年份代码 $x$ | 1 | 2 | 3 | 4 | 5 |\n| 云计算市场规模 $y$ | 7 | 20 | 71 | 200 | 510 |\n| $z=\\lg y$ | 0.85 | 1.3 | 1.85 | 2.3 | 2.7 |\n\n若根据上表得到回归方程 $\\hat z=0.5x+\\lg c$，则该科技公司2028年云计算市场规模约为（ ）\n\nA. $10^{3.8}$　　　　B. $10^{4.3}$\n\nC. $10^{4.8}$　　　　D. $10^{5.3}$\n\n【感悟进阶】　非线性回归分析的解题步骤\n\n![非线性回归分析的解题步骤](figure:fig1)\n\n画散点图：根据原始数据 $(x,y)$ 画出散点图；选拟合函数：根据散点图，选择恰当的拟合函数；变换求解：进行恰当的变换，转化成线性函数，求经验回归方程；变换还原：通过相应的变换，即可得非线性回归方程。\n\n训练　1.（2026·烟台、东营模拟）已知变量 $x$，$y$ 线性相关，其一组样本数据 $(x_i,y_i)(i=1,2,\\cdots,9)$，满足 $\\sum_{i=1}^9 x_i=33$，用最小二乘法得到的经验回归方程为 $\\hat y=2x-1$. 若增加一个数据 $(-3,3)$ 后，得到修正后的回归直线的斜率为 $2.1$，则数据 $(4,8)$ 的残差的绝对值为（ ）\n\nA. 0.1　　　　B. 0.2\n\nC. 0.3　　　　D. 0.4",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        515,
+        320,
+        890,
+        450
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/231-fig1.webp",
+      "kind": "source-detail",
+      "width": 661,
+      "height": 335,
+      "sourceDetail": "book/typeset/main/figures/231-fig1.webp",
+      "cropPixels": [
+        890,
+        775,
+        1551,
+        1110
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/231.webp",
+    "sha256": "346e07b7066473c060dbbfb1a89de4c9829f97ff601f4de506f5f42b51456f7d"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7797,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6887
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 9148
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

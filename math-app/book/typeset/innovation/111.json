@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 111,
+  "kind": "transcription",
+  "markdown": "【素养小结】 三角形角平分线问题的处理策略\n\n如图，在 $\\triangle ABC$ 中，$AD$ 是 $\\angle BAC$ 的平分线，且交边 $BC$ 于点 $D$，则线段 $AD$ 是 $\\triangle ABC$ 的一条角平分线，在解三角形时，可以转化为以下等价结论应用：\n(1)定义：$\\angle BAD=\\angle CAD$，则 $\\sin\\angle BAD=\\sin\\angle CAD$，$\\cos\\angle BAD=\\cos\\angle CAD$；\n(2)定理1：角平分线上的点到角两边的距离相等；\n(3)定理2：如图，$\\frac{AB}{AC}=\\frac{BD}{CD}$；\n![角平分线示意图](figure:fig1)\n(4)在 $\\triangle ABC$ 中，$AD$ 平分 $\\angle BAC$，则两个小三角形面积的和等于大三角形面积。\n\n考向3 三角形的高线\n\n[例4] （2025·新余一模）在 $\\triangle ABC$ 中，已知角 $A,B,C$ 的对边分别是 $a,b,c$，且 $2a\\cos C=2b-c$.\n(1)求角 $A$ 的大小；\n(2)若 $b=4$，$BC$ 边上的高为 $\\frac{6\\sqrt{39}}{13}$，求 $\\triangle ABC$ 的周长.\n\n【素养小结】 三角形高线问题的处理策略\n\n![高线示意图](figure:fig2)\n\n(1)等面积法：$AD\\cdot BC=AB\\cdot AC\\sin\\angle BAC$.\n(2)$AD=AB\\sin B=AC\\sin C$.\n(3)$BC=AB\\cos B+AC\\cos C$.\n\n[对点训练] （2026·长春质量监测）在 $\\triangle ABC$ 中，内角 $A,B,C$ 的对边分别是 $a,b,c$，$\\triangle ABC$ 的面积记为 $S$，已知 $3c\\sin C=\\frac{S}{a\\cos A}$，$\\sin B=3\\sin C$.\n(1)求 $A$；\n(2)若 $BC$ 边上的中线长为 1，点 $D$ 在 $BC$ 上，且 $AD$ 为 $\\angle BAC$ 的平分线，求 $CD$ 的长.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        326,
+        230,
+        474,
+        300
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/111-fig1.svg",
+      "kind": "source-trace",
+      "width": 258,
+      "height": 171,
+      "sourceDetail": "book/typeset/innovation/figures/111-fig1.webp",
+      "cropPixels": [
+        566,
+        566,
+        824,
+        737
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-3.png",
+      "traceSourceSha256": "17ffab107ee636eead393d7ac596dd1c208f868c5f693f260c9a39e4023435d3",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-3.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        646,
+        87,
+        760,
+        147
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/111-fig2.svg",
+      "kind": "source-trace",
+      "width": 198,
+      "height": 149,
+      "sourceDetail": "book/typeset/innovation/figures/111-fig2.webp",
+      "cropPixels": [
+        1122,
+        213,
+        1320,
+        362
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-3.png",
+      "traceSourceSha256": "b486c817015c33b4832c63c9b83fae602ef548b37276cb6d6c3b6630a3e13798",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-3.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/111.webp",
+    "sha256": "56c739b27f4b68e331d77d05742afe7b443846974dc66f0c7460ff88b5ed4197"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 6713,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6046
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 8064
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

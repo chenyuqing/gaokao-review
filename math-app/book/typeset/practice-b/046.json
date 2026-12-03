@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 46,
+  "kind": "transcription",
+  "markdown": "**B 综合运用**\n\n8. 一场大雨过后，某市上空出现了圆弧形状的彩虹，某研究小组欲测量人们在地面可观察到的该彩虹(最外环)的弧长.已知彩虹所在圆面垂直于水平面，示意图如图所示，![题8彩虹圆弧示意图](figure:fig1)彩虹最高点为$A$，$EF$为彩虹所在圆面与水平面$BCD$的交线，点$B$为$EF$的中点，若在点$C$处测得点$A$的仰角为$45^\\circ$，在点$D$处测得点$A$的仰角为$30^\\circ$，并测得$\\angle BCD=120^\\circ$，$CD=600\\text{ m}$，$EF=1\\,200\\sqrt{3}\\text{ m}$，则彩虹$(EAF)$所在圆的半径为______m，彩虹$(EAF)$的长度为______m.\n\n9. (15分)(2026·稽阳模拟)在$\\triangle ABC$中，内角$A,B,C$的对边分别为$a,b,c$，$BC=1$ 且 $b\\cos C+\\sqrt{3}c\\sin B=1+2c$.\n(1)求角$B$的大小；(7分)\n(2)如图所示，![题9三角形示意图](figure:fig2)$D$为$\\triangle ABC$外一点，$\\angle DCB=\\angle B$，$CD=\\sqrt{3}$，$AC=AD$，求$\\sin\\angle BCA$的值.(8分)\n\n**C 素养提升**\n\n10. (15分)(2026·聊城期中)某市有一座重兴塔，它从北宋走来，历经宋、元、明、清，依旧屹立不倒.如今，它是全国重点文物保护单位，也是研究北方古建筑与佛教遗迹的实物标本，如图1，![题10图1测量塔高示意图](figure:fig3)测量重兴塔高度$AB$时，可以选取与塔底$B$在同一水平面内的两个测量基点$C,D$，且在$C,D$两点测得塔顶$A$的仰角分别为$45^\\circ,30^\\circ$.在水平面上测得$\\cos\\angle BCD=-\\frac{1}{12}$，$C,D$两地相距36米.\n(1)求重兴塔高$AB$；(7分)\n(2)如图2，![题10图2测角示意图](figure:fig4)塔顶为点$A$，距离塔顶$A$点竖直向下5米处有点$E$，若在离地面竖直高度为2米的点$F$处用测角仪器测得$\\angle AFE=\\theta$，求$\\tan\\theta$的最大值.(8分)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        236,
+        64,
+        478,
+        158
+      ],
+      "caption": "题8彩虹圆弧示意图",
+      "src": "book/typeset/practice-b/figures/046-fig1.webp",
+      "kind": "source-detail",
+      "width": 420,
+      "height": 231
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        236,
+        167,
+        484,
+        244
+      ],
+      "caption": "题9三角形示意图",
+      "src": "book/typeset/practice-b/figures/046-fig2.webp",
+      "kind": "source-detail",
+      "width": 431,
+      "height": 189
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        514,
+        184,
+        713,
+        269
+      ],
+      "caption": "题10图1测量塔高示意图",
+      "src": "book/typeset/practice-b/figures/046-fig3.webp",
+      "kind": "source-detail",
+      "width": 345,
+      "height": 209
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        738,
+        184,
+        943,
+        269
+      ],
+      "caption": "题10图2测角示意图",
+      "src": "book/typeset/practice-b/figures/046-fig4.webp",
+      "kind": "source-detail",
+      "width": 356,
+      "height": 209
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/046.webp",
+    "sha256": "5f5d4e0a889b51c79adab495a5553863ebe3f483145230229f28f897b1d7deb4"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 9567,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8813
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 10918
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

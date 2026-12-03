@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 171,
+  "kind": "transcription",
+  "markdown": "**核心考点　师生共研**\n\n**考点一　几何法求空间角**\n\n**角度1　异面直线所成的角**\n\n**例1** 已知轴截面为正方形 $ABCD$ 的圆柱，$AB$ 为下底面直径，$E$ 是弧 $AB$ 的中点，则直线 $AE$ 与 $BD$ 所成的角为（   ）\n\n![圆柱及异面直线示意图](figure:fig1)\n\nA. $\\frac{\\pi}{6}$　　B. $\\frac{\\pi}{4}$　　C. $\\frac{\\pi}{3}$　　D. $\\frac{\\pi}{2}$\n\n【感悟进阶】异面直线所成角的求法\n\n(1)平移法：将异面直线中的某一条平移，使其与另一条相交，一般采用图中已有的平行线或者作平行线，形成三角形求解.\n\n(2)补形法：在该几何体的某侧补接上一个几何体，在这两个几何体中找异面直线相应的位置，形成三角形求解.\n\n**角度2　直线与平面所成的角**\n\n**例2** 如图，已知在正三棱柱 $ABC-A_1B_1C_1$ 中，$D$ 为棱 $AC$ 的中点，$AB=AA_1$，则直线 $BC_1$ 与平面 $C_1BD$ 所成角的正弦值为______.\n\n![正三棱柱与直线、平面位置示意图](figure:fig2)\n\n【感悟进阶】求直线与平面所成的角的步骤\n\n作图\n\n作(或找)出斜线在平面上的射影，将空间角转化为平面角，过斜线上斜足以外的一点作平面的垂线，再过垂足和斜足作直线，注意斜线上点的选取以及垂足的位置要与问题中已知量有关，才能便于计算\n\n定角\n\n证明某平面角就是斜线与平面所成的角\n\n计算\n\n通常在垂线段、斜线和射影所组成的直角三角形中计算\n\n**角度3　平面与平面的夹角(二面角)**\n\n**例3** 若正三棱柱 $ABC-A_1B_1C_1$ 的底面边长为 $3$，侧棱 $AA_1=\\frac{3\\sqrt{3}}{2}$，$D$ 是 $CB$ 延长线上一点，且 $BD=BC$，则二面角 $B_1-AD-B$ 的大小为（   ）\n\nA. $\\frac{2\\pi}{3}$　　B. $\\frac{\\pi}{6}$\n\nC. $\\frac{5\\pi}{6}$　　D. $\\frac{\\pi}{3}$\n\n【感悟进阶】求二面角大小的步骤\n\n作\n\n作出平面角\n\n证\n\n证明所作的角满足定义，即为所求二面角的平面角\n\n求\n\n将作出的角放在三角形中，计算出平面角的大小\n\n简称为“一作二证三求”.\n\n**提醒** 作平面角时，要清楚二面角的平面角的大小与顶点在棱上的位置无关，通常可根据需要，选择特殊点做平面角的顶点.\n\n**训练** 1. 已知正四棱锥的底面边长为 $2$，侧棱与底面所成的角为 $60^\\circ$，则该正四棱锥的体积为（   ）\n\nA. $\\frac{4\\sqrt{6}}{3}$　　B. $\\frac{8\\sqrt{2}}{3}$\n\nC. $\\frac{5\\sqrt{15}}{3}$　　D. $\\frac{4\\sqrt{6}}{9}$\n\n2. 如图，在三棱锥 $M-ABC$ 中，$MA\\perp$ 平面 $ABC$，$\\triangle ABC$ 是边长为 $2$ 的正三角形，$MA=2\\sqrt{3}$，$F$ 是 $MC$ 的中点，则异面直线 $MB$ 与 $AF$ 所成角的余弦值是（   ）\n\n![三棱锥与异面直线示意图](figure:fig5)\n\nA. $\\frac{\\sqrt{3}}{3}$　　B. $\\frac{\\sqrt{3}}{4}$\n\nC. $\\frac{\\sqrt{13}}{8}$　　D. $\\frac{5}{8}$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        376,
+        188,
+        482,
+        288
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/171-fig1.webp",
+      "kind": "source-detail",
+      "width": 202,
+      "height": 287,
+      "sourceDetail": "book/typeset/main/figures/171-fig1.webp",
+      "cropPixels": [
+        644,
+        445,
+        846,
+        732
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        344,
+        572,
+        480,
+        717
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/171-fig2.webp",
+      "kind": "source-detail",
+      "width": 256,
+      "height": 366,
+      "sourceDetail": "book/typeset/main/figures/171-fig2.webp",
+      "cropPixels": [
+        585,
+        1400,
+        841,
+        1766
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        838,
+        768,
+        958,
+        893
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/171-fig5.webp",
+      "kind": "source-detail",
+      "width": 224,
+      "height": 332,
+      "sourceDetail": "book/typeset/main/figures/171-fig5.webp",
+      "cropPixels": [
+        1445,
+        1866,
+        1669,
+        2198
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/171.webp",
+    "sha256": "cc9582bf1b1d5cc85f2a36cb3277ee906c04b62267d08740d19fdef3e34b199a"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 12222,
+      "completion_tokens_details": {
+        "reasoning_tokens": 10975
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 16690
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      "对照原页流程图，保留并核对打印体文字，移除重复的扫描流程图：fig3,fig4"
+    ]
+  },
+  "formatCorrections": [
+    "对照原页流程图，保留并核对打印体文字，移除重复的扫描流程图：fig3,fig4"
+  ]
+}

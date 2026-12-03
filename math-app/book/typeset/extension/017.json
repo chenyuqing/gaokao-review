@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 17,
+  "kind": "transcription",
+  "markdown": "### 尝试练习\n\n1. 在平面直角坐标系中，设抛物线 $C$ 的方程为 $y=1-x^2\\ (-1\\leqslant x\\leqslant 1)$，将曲线 $C$ 围绕 $y$ 轴旋转，得到的旋转体称为抛物体. 利用祖暅原理可计算得该抛物体的体积为（    ）\n\nA. $\\frac{\\pi}{3}$    B. $\\frac{\\pi}{2}$\n\nC. $\\frac{2\\pi}{3}$    D. $\\frac{3\\pi}{4}$\n\n2. 如图1是一个椭圆球形瓷凳，其轴截面为图2中的实线图形，两段曲线是椭圆 $\\frac{x^2}{9}+\\frac{y^2}{a^2}=1(a>3)$ 的一部分，若瓷凳底面圆的直径为4，高为6，则 $a^2=$______；利用祖暅原理可求得该椭圆球形瓷凳的体积为______.\n\n![图1 椭圆球形瓷凳](figure:fig1)\n\n![图2 瓷凳轴截面示意图](figure:fig2)\n\n## 拓展 15  非坐标系下的法向量问题\n\n人教A版选择性必修第一册 $P_{13}$ 例2：\n\n众所周知，新高考的立体几何选择题、填空题主要考查几何元素之间的关系与度量，利用基础知识与基本方法便可解决. 解答题第一问多是与平行和垂直相关的问题，利用平行或垂直的定义、性质、定理等可达到论证的目的. 而第二问基本是距离与角度的度量问题，在教学中，教师讲解这类问题时，基本上是利用空间坐标进行求解，而且标准参考答案也如出一辙. 此方法适用于容易建立空间直角坐标系，易写相关点（或设置）的坐标的题目，这种按部就班的解题思路可利用学生对向量知识的了解与应用，但当坐标系不易建立时，会导致点的坐标无法写出（或设置），造成问题无法解决的情况，甚至有的“勉强”建立了坐标系，但相关点的坐标无法求出. 下面的基本原理是空间向量与立体几何的综合体现.\n\n[原理] 平面 $\\alpha$ 的法向量\n\n直线 $l\\perp$ 平面 $\\alpha$，直线 $l$ 的方向向量 $\\boldsymbol{a}$ 即为平面 $\\alpha$ 的法向量.\n\n给定一个定点 $A$ 和一个法向量 $\\boldsymbol{a}$，过点 $A$ 且以向量 $\\boldsymbol{a}$ 为法向量的平面 $\\alpha$ 完全确定了 $\\{P\\mid \\overrightarrow{AP}\\cdot \\boldsymbol{a}=0\\}$.\n\n取 $\\{P_i\\mid \\overrightarrow{AP_i}\\ne \\boldsymbol{0},i=1,2,\\overrightarrow{AP_1}\\ne \\lambda \\overrightarrow{AP_2}\\}$，则可由\n$$\n\\begin{cases}\n\\boldsymbol{a}\\cdot \\overrightarrow{AP_1}=0,\\\\\n\\boldsymbol{a}\\cdot \\overrightarrow{AP_2}=0,\n\\end{cases}\n$$\n求出平面 $\\alpha$ 的法向量.\n\n![原理示意图](figure:fig3)\n\n### 典例剖析\n\n【典例】如图，平行六面体 $ABCD-A_1B_1C_1D_1$ 的棱长均为 $2$，$M$，$N$ 分别为 $D_1C_1$，$B_1C_1$ 的中点，且 $\\angle A_1AB=\\angle A_1AD=\\angle BAD=60^\\circ$.\n\n![平行六面体示意图](figure:fig4)\n\n(1) 求证：$MN\\perp$ 平面 $ACC_1A_1$；\n\n(2) 求平面 $A_1BC_1$ 与平面 $ACC_1A_1$ 夹角的余弦值.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        754,
+        79,
+        827,
+        173
+      ],
+      "caption": "图1 椭圆球形瓷凳",
+      "src": "book/typeset/extension/figures/017-fig1.webp",
+      "kind": "source-photo",
+      "width": 127,
+      "height": 231,
+      "sourceDetail": "book/typeset/extension/figures/017-fig1.webp",
+      "cropPixels": [
+        1310,
+        195,
+        1437,
+        426
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-2.jpg"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        843,
+        59,
+        935,
+        174
+      ],
+      "caption": "图2 瓷凳轴截面示意图",
+      "src": "book/typeset/extension/figures/017-fig2.svg",
+      "kind": "source-trace",
+      "width": 160,
+      "height": 283,
+      "sourceDetail": "book/typeset/extension/figures/017-fig2.webp",
+      "cropPixels": [
+        1464,
+        144,
+        1624,
+        427
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-2.jpg",
+      "traceSourceSha256": "0d8dd52ff7481a87812d45050b87daf2b77aecd65cf9e75cbd353571211d6a05",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-2.png"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        374,
+        739,
+        494,
+        814
+      ],
+      "caption": "原理示意图",
+      "src": "book/typeset/extension/figures/017-fig3.svg",
+      "kind": "source-trace",
+      "width": 208,
+      "height": 185,
+      "sourceDetail": "book/typeset/extension/figures/017-fig3.webp",
+      "cropPixels": [
+        650,
+        1815,
+        858,
+        2000
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/edge-fixes.png",
+      "traceSourceSha256": "01a641a2dd336ba903832b4761621c2a8fb1ef70b2b207667cadb3420ee5cf98",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-2.png"
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        794,
+        387,
+        933,
+        488
+      ],
+      "caption": "平行六面体示意图",
+      "src": "book/typeset/extension/figures/017-fig4.svg",
+      "kind": "source-trace",
+      "width": 240,
+      "height": 248,
+      "sourceDetail": "book/typeset/extension/figures/017-fig4.webp",
+      "cropPixels": [
+        1380,
+        950,
+        1620,
+        1198
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-2.jpg",
+      "traceSourceSha256": "43d5fd3c9f303b674eb937ae882fe3b0c2cdef860374912cdc5c51c76bc2ff29",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-2.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/017.webp",
+    "sha256": "9970f1faa6dd2ab4f9df2da3861526c9e647de325563c1456cfb6243e7b9d165"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 10657,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 12008
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "逐幅按源页重新定位配图，核对标签、完整边界、连线和实虚线；裁剪证据在各图sourceReviewEvidence。照片保留源图，线稿按源笔画矢量化，输出另行核对。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-exam-statistics",
+  "markdown": "# 统计与成对数据的统计分析·真题再练（PDF第46—48页）\n\n说明：第46页顶部第19题为前一讲概率题，不纳入本节；本节题号为第1—8题。\n\n## 第46页 1.（2025·天津卷）\n**答案：B。**\n\nA：正态曲线关于 $\\mu$ 对称，故 $P(X\\le \\mu-\\sigma)=P(X\\ge \\mu+\\sigma)$，正确。\n\nB：$X\\sim N(1,2^2)$，$P(X<1)=0.5$；$Y\\sim N(2,2^2)$，$P(Y<2)=0.5$。二者相等，不是小于，故B错误。\n\nC、D：$|r|$ 越接近1线性相关性越强，越接近0越弱，正确。\n\n## 第46页 2.（2024·新课标Ⅱ卷）\n**答案：C。**\n\n累计频数：$6,18,36,66,90,100$。中位数第50、51个在 $[1050,1100)$，故中位数不小于1050，A错。\n\n低于1100的频数 $6+12+18+30=66$，比例66%，不超过80%，B错。\n\n最小值在 $[900,950)$，最大值在 $[1150,1200)$，故极差大于 $1150-950=200$ 且小于 $1200-900=300$，C正确。\n\n组中值平均：\n$$\\frac{925\\times6+975\\times12+1025\\times18+1075\\times30+1125\\times24+1175\\times10}{100}=1067>1000,$$\nD错。\n\n## 第46页 3.（2021·全国甲卷）\n**答案：C。**\n\n按直方图：低于4.5万元的频率为 $0.02+0.04=0.06=6\\%$，A正确。\n\n不低于10.5万元的频率为 $0.04+0.04+0.02=0.10=10\\%$，B正确。\n\n介于4.5万元至8.5万元的频率约为 $0.10+0.14+0.20+0.20=0.64>0.5$，D正确。\n\n按组中值估算平均值明显大于6.5万元（约7.5万元左右，按图读数略有差异），故“平均值不超过6.5万元”错误，选C。\n\n## 第46—47页 4.（2022·全国甲卷）\n**答案：B。**\n\n按图近似读取：讲座前正确率约为 $65,70,80,75,85,85,90,95,100,100$（单位：%）；讲座后约为 $85,90,85,80,90,85,90,95,100,100$。\n\n讲座前中位数为 $\\frac{85+85}{2}=85\\%>70\\%$，A错。\n\n讲座后平均数\n$$\\frac{85+90+85+80+90+85+90+95+100+100}{10}=90\\%>85\\%,$$\nB正确。\n\n讲座前数据更分散，标准差应大于讲座后，C错。\n\n讲座前极差约 $100-65=35$ 个百分点，讲座后极差约 $100-80=20$ 个百分点，D错。\n\n## 第47页 5.（多选，2023·新课标Ⅰ卷）\n**答案：BD。**\n\n设原数据按从小到大排列：$x_1\\le x_2\\le x_3\\le x_4\\le x_5\\le x_6$。\n\nA：去掉最小值、最大值后平均数一般改变，错误。\n\nB：原中位数为 $\\frac{x_3+x_4}{2}$，新数据 $x_2,x_3,x_4,x_5$ 的中位数仍为 $\\frac{x_3+x_4}{2}$，正确。\n\nC：去掉极端值后数据更集中，标准差通常减小，不会“不小于”原标准差，错误。\n\nD：新极差为 $x_5-x_2$，原极差为 $x_6-x_1$，有 $x_5-x_2\\le x_6-x_1$，正确。\n\n## 第47页 6.（2023·全国乙卷）\n(1) $z_i=x_i-y_i$ 为\n$$9,6,8,-8,15,11,19,18,20,12.$$\n$\\sum z_i=110$，$\\bar z=11$。离差为\n$$-2,-5,-3,-19,4,0,8,7,9,1,$$\n平方和 $=610$，故 $s^2=\\frac{610}{10}=61$。\n\n(2) $2\\sqrt{\\frac{61}{10}}=2\\sqrt{6.1}\\approx4.94$。因为 $11\\ge4.94$，所以认为甲工艺处理后的伸缩率较乙工艺有显著提高。\n\n## 第47—48页 7.（2022·新高考Ⅱ卷）\n按直方图读取各组频率/组距，组中值取 $5,15,\\dots,95$。\n\n(1)\n$$10(5\\times0.001+15\\times0.002+25\\times0.006+35\\times0.012+45\\times0.017+55\\times0.020+65\\times0.023+75\\times0.011+85\\times0.006+95\\times0.002)\\approx54.9.$$\n估计平均年龄约54.9岁。\n\n(2) $[20,70)$ 含 $[20,30),[30,40),[40,50),[50,60),[60,70)$，频率为\n$$10(0.006+0.012+0.017+0.020+0.023)=0.78,$$\n概率估计为0.78。\n\n(3) 设 $D$ 为患病，$C$ 为年龄在 $[40,50)$。$P(D)=0.001$，$P(C)=0.16$，$P(C\\mid D)=10\\times0.017=0.17$。于是\n$$P(D\\mid C)=\\frac{0.001\\times0.17}{0.16}=0.0010625\\approx0.0011.$$\n\n## 第48页 8.（2022·新高考Ⅰ卷）\n(1) $a=40,b=60,c=10,d=90,n=200$。\n$$K^2=\\frac{200(40\\times90-60\\times10)^2}{100\\times100\\times50\\times150}=24.$$\n因为 $24>6.635$，且 $P(K^2\\ge6.635)=0.010$，所以有99%的把握认为两群体卫生习惯有差异。\n\n(2)(ⅰ)\n$$\\frac{P(B\\mid A)}{P(B\\mid \\overline A)}=\\frac{P(A\\mid B)P(\\overline A)}{P(\\overline A\\mid B)P(A)},$$\n$$\\frac{P(\\overline B\\mid A)}{P(\\overline B\\mid \\overline A)}=\\frac{P(A\\mid \\overline B)P(\\overline A)}{P(\\overline A\\mid \\overline B)P(A)}.$$\n两式相除得\n$$R=\\frac{P(A\\mid B)}{P(A\\mid \\overline B)}\\cdot\\frac{P(\\overline A\\mid \\overline B)}{P(\\overline A\\mid B)}.$$\n\n(ⅱ) $P(A\\mid B)=\\frac{40}{100}=0.4$，$P(A\\mid \\overline B)=\\frac{10}{100}=0.1$，$P(\\overline A\\mid B)=0.6$，$P(\\overline A\\mid \\overline B)=0.9$。\n$$R=\\frac{0.4}{0.1}\\times\\frac{0.9}{0.6}=6.$$\n即 $R$ 的估计值为6。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "46:1",
+    "46:2",
+    "46:3",
+    "46-47:4",
+    "47:5",
+    "47:6",
+    "47-48:7",
+    "48:8"
+  ],
+  "checks": [
+    "第1题：$P(X<1)=0.5$，$P(Y<2)=0.5$，二者相等，B错误；选B。",
+    "第2题：低于1100 kg频数66；组中值平均1067 kg；极差介于200至300 kg；选C。",
+    "第3题：低于4.5万元频率6%；不低于10.5万元频率10%；4.5至8.5万元频率64%；平均值大于6.5万元，C错误。",
+    "第4题：按图讲座前中位数约85%>70%，讲座后平均数约90%>85%，讲座前标准差更大，讲座后极差更小；选B。",
+    "第5题：原中位数与新中位数均为$(x_3+x_4)/2$；新极差$x_5-x_2\\le x_6-x_1$；选BD。",
+    "第6题：$\\sum z_i=110$，$\\sum(z_i-11)^2=610$，$s^2=61$，$2\\sqrt{61/10}\\approx4.94<11$，认为有显著提高。",
+    "第7题：平均年龄约54.9岁；$[20,70)$概率0.78；$P(D\\mid C)=0.001\\times0.17/0.16=0.0010625\\approx0.0011$。",
+    "第8题：$K^2=24>6.635$；$P(A\\mid B)=0.4$，$P(A\\mid\\overline B)=0.1$，$P(\\overline A\\mid B)=0.6$，$P(\\overline A\\mid\\overline B)=0.9$，$R=6$。"
+  ],
+  "source": {
+    "digest": "c68aa7700b118cb821d19092d0604a45b26af5a5c5d3daaa1e6044861733f4e6",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 46,
+        "sha256": "ed3b1189339b80598e345edd45805ce17704abed355f79c1282070a5f5ec617f"
+      },
+      {
+        "volume": "extension",
+        "page": 47,
+        "sha256": "d8f752f323f16ff82b5498ce2c47646d0629c79fb5370c779450623fcb839f0e"
+      },
+      {
+        "volume": "extension",
+        "page": 48,
+        "sha256": "3deccff2369aa32b459f12777cb103178eaf28800ebd95193f09409092bd1307"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 25634,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 4501,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 30135
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 17138,
+        "completion_tokens_details": {
+          "reasoning_tokens": 14671
+        },
+        "prompt_tokens": 7092,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 24230
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "第3题候选给出的平均值约7.8万元，按图重新用组中值估算约为7.5万元左右；只需说明其大于6.5万元，故C仍错误。",
+      "第19题为前一讲概率残题，未纳入questionIds。"
+    ],
+    "unresolved": []
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 56,
+  "kind": "transcription",
+  "markdown": "所以四边形 $BCC_1B_1$ 为菱形，\\n所以 $B_1C\\perp BC_1$，又平面 $A_1BC_1\\perp$ 平面 $BCC_1B_1$，且平面 $A_1BC_1\\cap$ 平面 $BCC_1B_1=BC_1$，$B_1C\\subset$ 平面 $BCC_1B_1$，\\n所以 $B_1C\\perp$ 平面 $A_1BC_1$，\\n因为 $B_1C\\subset$ 平面 $AB_1C$，\\n所以平面 $AB_1C\\perp$ 平面 $A_1BC_1$。\\n\\n[考点三]\\n[例3][证明] （1）因为 $AB\\parallel CD$，$AB\\not\\subset$ 平面 $CDEF$，$CD\\subset$ 平面 $CDEF$，所以 $AB\\parallel$ 平面 $CDEF$，又因为 $AB\\subset$ 平面 $ABFE$，且平面 $ABFE\\cap$ 平面 $CDEF=EF$，所以 $AB\\parallel EF$。又 $EF\\subset$ 平面 $ABCD$，$AB\\subset$ 平面 $ABCD$，所以 $EF\\parallel$ 平面 $ABCD$。\\n\\n（2）因为 $AB=AD=2$，$\\angle BAD=\\frac{\\pi}{3}$，所以 $\\triangle ABD$ 为等边三角形，所以 $\\angle ABD=\\frac{\\pi}{3}$，又 $AB\\parallel CD$，所以 $\\angle BDC=\\frac{\\pi}{3}$，又 $BC=2\\sqrt3$，所以在 $\\triangle BCD$ 中，由余弦定理，得 $(2\\sqrt3)^2=2^2+CD^2-2\\cdot2\\cdot CD\\cdot\\cos\\frac{\\pi}{3}$，解得 $CD=4$ 或 $CD=-2$（舍去）。\\n因为 $BD^2+BC^2=CD^2$，所以 $BD\\perp BC$，又 $BD\\perp BF$，且 $BC\\cap BF=B$，$BC,BF\\subset$ 平面 $BCF$，所以 $BD\\perp$ 平面 $BCF$。因为 $FG\\subset$ 平面 $BCF$，所以 $BD\\perp FG$，因为 $AD=AE=2$，$\\angle DAE=\\frac{\\pi}{3}$，所以 $\\triangle ADE$ 为等边三角形，又 $O$ 为 $AD$ 中点，所以 $EO\\perp AD$。\\n由 $OG$ 为梯形 $ABCD$ 的中位线，可得 $OG=\\frac{AB+CD}{2}=3=EF$，且 $OG\\parallel AB\\parallel CD$，所以 $OG\\parallel EF$，所以四边形 $EOGF$ 为平行四边形，所以 $FG\\parallel EO$，所以 $BD\\perp EO$，又 $EO\\perp AD$，$AD\\cap BD=D$，$AD,BD\\subset$ 平面 $ABCD$，所以 $EO\\perp$ 平面 $ABCD$，又 $EO\\subset$ 平面 $EOGF$，所以平面 $EOGF\\perp$ 平面 $ABCD$。\\n\\n[训练1]解：（1）证明：因为 $CE\\perp$ 平面 $ABCD$，$AF\\perp$ 平面 $ABCD$，则 $CE\\parallel AF$，因为 $CE\\subset$ 平面 $ABF$，$AF\\subset$ 平面 $ABF$，所以 $CE\\parallel$ 平面 $ABF$，又因为四边形 $ABCD$ 为菱形，则 $DC\\parallel AB$，因为 $DC\\not\\subset$ 平面 $ABF$，$AB\\subset$ 平面 $ABF$，所以 $DC\\parallel$ 平面 $ABF$，又因为 $DC\\cap CE=C$，$DC,CE\\subset$ 平面 $DCE$，所以平面 $DCE\\parallel$ 平面 $ABF$，因为 $DE\\subset$ 平面 $DCE$，所以 $DE\\parallel$ 平面 $ABF$。\\n（2）因为 $CE\\perp$ 平面 $ABCD$，$AF\\perp$ 平面 $ABCD$，$CD,AD\\subset$ 平面 $ABCD$，所以 $CE\\perp CD$，$AF\\perp AD$，则 $CE^2+CD^2=DE^2$，$AF^2+AD^2=DF^2$，又因为 $AD=CD$，$CE=AF$，则 $DE=DF$，同理得 $BF=BE$，且易得 $DE=BE$，所以 $\\triangle DEF\\cong\\triangle BEF$。取 $EF$ 中点为 $M$，连接 $DM,BM$。\\n所以 $DM\\perp EF$，$DM=BM$，\\n因为平面 $DEF\\perp$ 平面 $BEF$，平面 $DEF\\cap$ 平面 $BEF=EF$，$DM\\subset$ 平面 $DEF$，\\n\\n![四面体示意图](figure:fig1)\\n\\n所以 $DM\\perp$ 平面 $BEF$，又因为 $BM\\subset$ 平面 $BEF$，所以 $DM\\perp BM$，所以 $\\triangle BDM$ 为等腰直角三角形，连接 $AC$，记 $AC\\cap BD=O$，则 $MO\\parallel AF$，又 $MO=AF$，$MO=\\frac12 BD$，\\n所以 $AF=\\frac12 BD$，即 $\\frac{BD}{AF}=2$。\\n\\n[微拓展] 三垂线定理\\n[典例][证明] （1）在正方体 $ABCD-A_1B_1C_1D_1$ 中，因为 $A_1B_1\\perp$ 平面 $BCC_1B_1$，$A_1C$ 是平面 $BCC_1B_1$ 的一条斜线，所以 $B_1C$ 是 $A_1C$ 在平面 $BCC_1B_1$ 上的射影，又 $B_1C\\perp BC_1$，由三垂线定理知 $A_1C\\perp BC_1$。\\n（2）连接 $AC$（图略），因为 $\\angle ABC=90^\\circ$，$AB=BC$，由勾股定理得 $AC=\\sqrt2 AB$，同理 $CD=\\sqrt2 AB$，即 $AC^2+CD^2=4AB^2=AD^2$，所以 $AC\\perp CD$。又 $PA\\perp$ 平面 $ABCD$，$PC$ 是平面 $ABCD$ 的一条斜线，$AC$ 是 $PC$ 在平面 $ABCD$ 上的射影，且 $AC\\perp CD$，由三垂线定理知 $PC\\perp CD$。\\n\\n[训练]\\n1.解析：由于 $PA\\perp$ 平面 $ABCD$，则 $PC$ 在平面 $ABCD$ 内的射影是 $AC$，又 $BD\\subset$ 平面 $ABCD$，且 $PC\\perp BD$，所以 $BD\\perp AC$，又四边形 $ABCD$ 是平行四边形，所以四边形 $ABCD$ 是菱形。\\n\\n![四棱锥示意图](figure:fig2)\\n\\n答案：菱形\\n2.证明：在直三棱柱 $ABC-A_1B_1C_1$ 中，$A_1A\\perp AB$，又 $AB\\perp AC$，$A_1A\\cap AC=A$，$A_1A,AC\\subset$ 平面 $ACC_1A_1$，所以 $AB\\perp$ 平面 $ACC_1A_1$，则斜线 $BC_1$ 在平面 $ACC_1A_1$ 内的射影为 $AC_1$，因为 $AC=AA_1$，所以四边形 $ACC_1A_1$ 为正方形，所以 $A_1C\\perp AC_1$，且 $A_1C\\subset$ 平面 $ACC_1A_1$，由三垂线定理可得，$A_1C\\perp BC_1$，又 $BC_1\\cap AC_1=C_1$，$BC_1,AC_1\\subset$ 平面 $ABC_1$，所以 $A_1C\\perp$ 平面 $ABC_1$。\\n\\n第6讲 几何法求空间角与距离\\n必备知识 自主排查\\n【知识梳理】\\n① 任一点 ② 锐角（或直角） ③ $\\left(0,\\frac{\\pi}{2}\\right]$ ④ $\\left[0,\\frac{\\pi}{2}\\right]$ ⑤ $\\left[0,\\pi\\right)$ ⑥ 距离 ⑦ 任意 ⑧ 任意 ⑨ 相等\\n【自我诊断】\\n1.解析：选B.设直线 $l$ 与 $\\alpha$ 所成的角为 $\\theta$，则 $\\cos\\theta=\\frac{2\\sqrt2}{4}=\\frac{\\sqrt2}{2}$，又因为 $\\theta\\in\\left(0,\\frac{\\pi}{2}\\right]$，所以 $\\theta=\\frac{\\pi}{4}$。\\n2.解析：选B.因为 $BC\\parallel A_1D_1$，所以异面直线 $A_1C$ 与 $BC$ 所成的角为 $\\angle DA_1C=45^\\circ$。\\n3.解析：选ABD.对于A，因为 $AD\\perp$ 平面 $BCD$，所以线段 $AD$ 的长是点 $A$ 到平面 $BCD$ 的距离，A正确；对于B，因为 $AD\\perp$ 平面 $BCD$，$BC\\subset$ 平面 $BCD$，所以 $BC\\perp AD$，又因为 $BC\\perp CD$，$AD\\cap CD=D$，$AD,CD\\subset$ 平面 $ACD$，所以 $BC\\perp$ 平面 $ACD$，因为 $AC\\subset$ 平面 $ACD$，所以 $BC\\perp AC$，所以线段 $AC$ 的长是点 $A$ 到直线 $BC$ 的距离，B正确；对于C，因为 $BC$ 与 $AB,BD$ 均不垂直，所以 $\\angle ABD$ 不是二面角 $A-BC-D$ 的平面角，C错误；对于D，因为 $AD\\perp$ 平面 $BCD$，所以 $\\angle ACD$ 是直线 $AC$ 与平面 $BCD$ 所成的角，D正确。\\n4.解析：在长方体 $ABCD-A_1B_1C_1D_1$ 中，$BC\\parallel$ 平面 $ADD_1A_1$，故 $BC$ 到平面 $ADD_1A_1$ 的距离即为点 $B$ 到平面 $ADD_1A_1$ 的距离，所以 $BC$ 到平面 $ADD_1A_1$ 的距离为4，因为平面 $AA_1B_1B\\parallel$ 平面 $DD_1C_1C$，$BC$ 均与平面 $AA_1B_1B$ 和平面 $DD_1C_1C$ 垂直，故 $BC$ 的长为平面 $AA_1B_1B$ 和平面 $DD_1C_1C$ 的距离，即为3。\\n答案：4 3\\n5.解析：取 $BC$ 的中点 $D$，连接 $AD,A_1D$，如图所示，由题知，$AD=AB\\cdot\\sin60^\\circ=\\frac32$，$A_1B=A_1C=AC$，又因为 $D$ 为 $BC$ 的中点，所以 $A_1D\\perp BC$，$AD\\perp BC$，所以 $\\angle ADA_1$ 为二面角 $A_1-BC-A$ 的平面角。在 $\\triangle AA_1D$ 中，$AA_1\\perp AD$，$AA_1=AD$，所以 $\\triangle AA_1D$ 为等腰直角三角形，$\\angle ADA_1=45^\\circ$。\\n\\n![直三棱柱示意图](figure:fig3)\\n\\n答案：$45^\\circ$\\n\\n核心考点 师生共研\\n[考点一]\\n【例1】【解析】 取 $\\overset{\\frown}{DC}$ 的中点 $F$，连接 $EF,BF,DF,FC$，则 $EF\\parallel AD$，且 $EF=AD$，故四边形 $ADFE$ 为平行四边形，所以 $DF\\parallel AE$，所以 $\\angle FDB$ 或其补角为直线 $AE$ 与 $BD$ 所成的角，设 $AB=1$，则 $AD=1$。\\n由勾股定理得 $BD=\\sqrt{1+1}=\\sqrt2$，$DF=\\frac{\\sqrt2}{2}$，$FB=\\sqrt{1+\\frac12}=\\frac{\\sqrt6}{2}$，\\n在 $\\triangle FDB$ 中，由余弦定理的推论得\\n$$\\cos\\angle FDB=\\frac{DF^2+BD^2-FB^2}{2DF\\cdot BD}=\\frac{\\frac12+2-\\frac32}{2\\times\\frac{\\sqrt2}{2}\\times\\sqrt2}=\\frac12$$\\n故 $\\angle FDB=\\frac{\\pi}{3}$，所以直线 $AE$ 与 $BD$ 所成的角为 $\\frac{\\pi}{3}$。\\n\\n![圆柱示意图](figure:fig4)\\n\\n【答案】 C\\n【例2】【解析】 过点 $C$ 作 $CE\\perp C_1D$ 于点 $E$，连接 $BE$，由正三棱柱 $ABC-A_1B_1C_1$，得 $BD\\perp AC$，$BD\\perp CC_1$。\\n因为 $AC\\cap CC_1=C$，$AC,CC_1\\subset$ 平面 $ACC_1A_1$，所以 $BD\\perp$ 平面 $ACC_1A_1$，\\n又 $CE\\subset$ 平面 $ACC_1A_1$，所以 $CE\\perp BD$。\\n又 $CE\\perp C_1D$，$C_1D\\cap BD=D$，$C_1D,BD\\subset$ 平面 $BC_1D$，所以 $CE\\perp$ 平面 $BC_1D$。\\n所以 $\\angle CBE$ 为直线 $BC$ 与平面 $BC_1D$ 所成的角，设 $BC=2$，则 $CC_1=2$，$CD=1$，根据勾股定理得 $C_1D=\\sqrt5$。\\n所以 $CE\\cdot C_1D=CD\\cdot CC_1$，解得 $CE=\\frac{2}{\\sqrt5}$。\\n\\n![正三棱柱示意图](figure:fig5)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        44,
+        730,
+        198,
+        910
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/056-fig1.webp",
+      "kind": "source-detail",
+      "width": 284,
+      "height": 455,
+      "sourceDetail": "book/typeset/answers/figures/056-fig1.webp",
+      "cropPixels": [
+        71,
+        1788,
+        355,
+        2243
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        518,
+        270,
+        662,
+        420
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/056-fig2.webp",
+      "kind": "source-detail",
+      "width": 263,
+      "height": 390,
+      "sourceDetail": "book/typeset/answers/figures/056-fig2.webp",
+      "cropPixels": [
+        892,
+        658,
+        1155,
+        1048
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        830,
+        185,
+        950,
+        292
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/056-fig3.webp",
+      "kind": "source-detail",
+      "width": 226,
+      "height": 322,
+      "sourceDetail": "book/typeset/answers/figures/056-fig3.webp",
+      "cropPixels": [
+        1429,
+        449,
+        1655,
+        771
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        835,
+        455,
+        965,
+        575
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/056-fig4.webp",
+      "kind": "source-detail",
+      "width": 237,
+      "height": 359,
+      "sourceDetail": "book/typeset/answers/figures/056-fig4.webp",
+      "cropPixels": [
+        1444,
+        1058,
+        1681,
+        1417
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        840,
+        625,
+        985,
+        770
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/056-fig5.webp",
+      "kind": "source-detail",
+      "width": 263,
+      "height": 414,
+      "sourceDetail": "book/typeset/answers/figures/056-fig5.webp",
+      "cropPixels": [
+        1453,
+        1526,
+        1716,
+        1940
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/056.webp",
+    "sha256": "95f470237fb550b88add103d06a4ae776716a5f4d2e98326a06beb2976f60fe4"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19633,
+      "completion_tokens_details": {
+        "reasoning_tokens": 15956
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1152
+      },
+      "total_tokens": 20984
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

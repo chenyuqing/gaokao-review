@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 189,
+  "kind": "transcription",
+  "markdown": "# 第 2 讲 两直线的位置关系\n\n**课标要求** 1. 能根据斜率判定两条直线平行或垂直. 2. 能用解方程组的方法求两条直线的交点坐标. 3. 探索并掌握平面上两点间的距离公式、点到直线的距离公式,会求两条平行直线间的距离.\n\n## 必备知识 · 自主排查\n\n### 知识梳理\n\n#### 1. 两条直线的位置关系\n\n(1)两条直线的位置关系\n\n| 类别 | 斜截式 | 一般式 |\n| :---: | :---: | :---: |\n| 方程 | $y=k_1 x+b_1$,<br>$y=k_2 x+b_2$ | $A_1 x+B_1 y+C_1=0(A_1^2+B_1^2 \\ne 0)$, $A_2 x+B_2 y+C_2=0(A_2^2+B_2^2 \\ne 0)$ |\n| 相交 | $k_1 \\ne k_2$ | $A_1 B_2-A_2 B_1 \\ne 0$ |\n| 垂直 | $k_1 k_2=\\fbox{1}$ | $\\fbox{2}$ |\n| 平行 | $k_1=k_2$,<br>且 $\\fbox{3}$ | $\\begin{cases} A_1 B_2-A_2 B_1=0, \\\\ B_1 C_2-B_2 C_1 \\ne 0 \\end{cases}$ 或 $\\begin{cases} A_1 B_2-A_2 B_1=0, \\\\ A_1 C_2-A_2 C_1 \\ne 0 \\end{cases}$ |\n| 重合 | $k_1=k_2$,<br>且 $\\fbox{4}$ | $A_1 B_2-A_2 B_1=B_1 C_2-B_2 C_1=A_1 C_2-A_2 C_1=0$ |\n\n**提醒** 在判定两条直线平行或垂直的情况时不要忽略了两条直线或一条直线斜率不存在的情形.\n\n(2)两条直线的交点坐标\n\n已知两条直线 $l_1: A_1 x+B_1 y+C_1=0, l_2: A_2 x+B_2 y+C_2=0$ 相交,则交点 $P$ 的坐标是方程组 $\\begin{cases} A_1 x+B_1 y+C_1=0, \\\\ A_2 x+B_2 y+C_2=0 \\end{cases}$ 的解.\n\n#### 2. 三种距离\n\n| 点点距 | 点 $P_1(x_1, y_1), P_2(x_2, y_2)$ 之间的距离 | $\\lvert P_1 P_2 \\rvert = \\fbox{5}$ |\n| :---: | :--- | :--- |\n| 点线距 | 点 $P_0(x_0, y_0)$ 到直线 $l: Ax+By+C=0$ 的距离 | $d=\\fbox{6}$ |\n| 线线距 | 两条平行线 $Ax+By+C_1=0$ 与 $Ax+By+C_2=0$ 间的距离 | $d=\\fbox{7}$ |\n\n### 自我诊断\n\n1. 判断正误(正确的打“$\\checkmark$”,错误的打“$\\times$”)\n\n (1)当直线 $l_1$ 和 $l_2$ 的斜率都存在时,一定有 $k_1=k_2 \\Rightarrow l_1 /\\!/ l_2$. ( )\n\n (2)若两直线的解析式组成的方程组有唯一解,则两直线相交. ( )\n\n (3)如果两条直线 $l_1$ 与 $l_2$ 垂直,则它们的斜率之积一定等于 $-1$. ( )\n\n (4)直线外一点与直线上一点的距离的最小值就是点到直线的距离. ( )\n\n2. (选择性必修第一册 $\\mathrm{P}_{77}\\mathrm{T}_2$ 改编)原点到直线 $y=-\\dfrac{1}{2}x+\\dfrac{5}{2}$ 的距离为 ( )\n\n A. $1$\n\n B. $\\sqrt{5}$\n\n C. $2$\n\n D. $3$\n\n3. 若直线 $l_1: ax-(a+1)y+1=0$ 与直线 $l_2: 2x-ay-1=0$ 垂直,则实数 $a$ 的值为 ( )\n\n A. $3$\n\n B. $0$\n\n C. $-3$\n\n D. $0$ 或 $-3$\n\n4. 若三条直线 $y=2x, x+y=3, mx+2y+5=0$ 相交于一点,则 $m$ 的值为 ________.\n\n5. 已知点 $P(2,-1)$, 直线 $l: x+y+2=0$, 则点 $P$ 关于直线 $l$ 的对称点 $Q$ 的坐标为 ________.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/189.webp",
+    "sha256": "8fdd356d9986d6e090b879a5eb088f9f2cfab1d4abae1bf93c984213270a7827"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 2696,
+      "total_tokens": 4127,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1412
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

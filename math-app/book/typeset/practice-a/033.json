@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 33,
+  "kind": "transcription",
+  "markdown": "班级：________ 姓名：________ 学号：________\n\n# 第 8 讲 培优课——利用导数证明不等式\n\n1. (13分)已知函数 $f(x)=\\frac{\\ln x}{x}$，求证：当 $x>0$ 时，$f(x)\\leqslant x-1$.\n\n2. (15分)已知函数 $f(x)=\\frac{ax+b}{e^x}$，当 $x=1$ 时，$f(x)$ 有极大值 $\\frac{1}{e}$.\n\n(1) 求实数 $a,b$ 的值；(6分)\n\n(2) 当 $x>0$ 时，证明：$f(x)<\\frac{x}{1+x}$.(9分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/033.webp",
+    "sha256": "33790c36fc6270f2a6506b192557f7c94d9771839c008e870d2167786e1159f8"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 3272,
+      "completion_tokens_details": {
+        "reasoning_tokens": 3080
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 4623
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

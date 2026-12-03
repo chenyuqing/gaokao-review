@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 110,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】　(1)求三角形面积，一般要先利用正弦定理、余弦定理以及两角和与差的三角函数公式等，求出角与边，再求面积；\n(2)已知三角形面积解三角形，常选用已知邻边求出其夹角，或利用已知角求出角的两边之间的关系；\n(3)已知与三角形面积有关的关系式，常选用关系式中的角作为面积公式中的角，化为三角形的边角关系，再解三角形.\n\n**训练**　（2026·济南模拟）在 $\\triangle ABC$ 中，内角 $A,B,C$ 所对的边分别为 $a,b,c$，已知 $b\\cos C+c\\cos B=\\sqrt{3}$，$b+c=3$.\n(1)求 $\\triangle ABC$ 的周长；\n(2)若 $a\\sin B=b\\sin 2A$，求 $\\triangle ABC$ 的面积.\n\n温馨提示　巩固提升　→　请做：第四章　第7讲\n\n### 微拓展 / 射影定理的应用\n\n射影定理：设 $\\triangle ABC$ 的三边是 $a,b,c$，它们所对的角分别是 $A,B,C$，则有 $a=b\\cos C+c\\cos B; b=c\\cos A+a\\cos C; c=a\\cos B+b\\cos A$.\n\n**典例**　(1)已知 $\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$，若 $2b\\cos B=a\\cos C+c\\cos A$，则 $B=$ ______.\n(2)在 $\\triangle ABC$ 中，内角 $A,B,C$ 所对应的边分别为 $a,b,c$，已知 $b\\cos C+c\\cos B=2b$，则 $\\frac{a}{b}=$ ______.\n\n**训练**　1. 设 $\\triangle ABC$ 的内角 $A,B,C$ 所对的边分别为 $a,b,c$，若 $b\\cos C+c\\cos B=a\\sin A$，则 $\\triangle ABC$ 的形状为　（　　）\nA. 锐角三角形　　B. 直角三角形　　C. 钝角三角形　　D. 不确定\n\n2. 已知 $\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$，若 $\\frac{\\cos A}{a}+\\frac{\\cos B}{b}=\\frac{\\sin C}{c}$，则　（　　）\nA. $\\cos A\\cos B=\\sin C$\nB. $\\sin A\\sin B=\\sin C$\nC. $\\sin A\\cos B=\\sin C$\nD. $\\cos A\\sin B=\\sin C$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/110.webp",
+    "sha256": "5881234fed729650737e1dc19a69bdb29fa2332269362909984fc8d207bdb4c8"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 4343,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 5694
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

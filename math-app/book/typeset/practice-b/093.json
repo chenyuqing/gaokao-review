@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 93,
+  "kind": "transcription",
+  "markdown": "第 3 讲　成对数据的统计分析\n\n**A 基础达标**\n\n1. 在线性回归模型中，能说明模型的拟合效果越好的是（　　）\nA. 残差图的水平带状区域越宽　　B. 残差平方和越小\nC. 决定系数 $R^2$ 越小　　D. 样本相关系数 $r$ 越大\n\n2. 为研究光照时长 $x$（单位：时）和种子发芽数量 $y$（单位：颗）之间的关系，某课题研究小组采集了 $9$ 组数据，绘制散点图如图所示，并对 $x,y$ 进行回归分析. 若在此图中加上点 $P$ 后，再次对 $x,y$ 进行回归分析，则下列说法正确的是（　　）\nA. $x,y$ 不具有线性相关性\nB. 决定系数 $R^2$ 变大\nC. 样本相关系数 $r$ 变小\nD. 残差平方和变小\n\n![光照时长与种子发芽数量的散点图及点P](figure:fig1)\n\n3.（2026·重庆调研）某校数学建模兴趣小组收集了一组恒温动物体重 $W$（单位：克）与心率 $f$（单位：次/分钟）的对应数据 $(W_i,f_i)(i=1,2,\\cdots,8)$．根据生物学常识和散点图得出 $f$ 与 $W$ 近似满足 $f=cW^k$（$c,k$ 为参数），令 $x_i=\\ln W_i,y_i=\\ln f_i$，计算得到 $\\bar{x}=7,\\bar{y}=4$．由最小二乘法得到经验回归方程为 $\\hat{y}=\\hat{b}x+6.8$，则 $k$ 的值为（　　）\nA. $-0.4$　　B. $0.4$\nC. $-0.2$　　D. $0.2$\n\n4.（多选）（2026·济南模拟）为了验证牛的毛色（黑色、红色）和角（有角、无角）这两对相对性状是否相关，某学院进行了一次数据统计，并根据形成的 $2\\times2$ 列联表，计算得到 $\\chi^2\\approx2.727$，根据小概率值为 $\\alpha$ 的独立性检验，下列说法正确的是（　　）\n附：\n\n| $\\alpha$ | 0.1 | 0.05 | 0.01 |\n| --- | --- | --- | --- |\n| $x_{\\alpha}$ | 2.706 | 3.841 | 6.635 |\n\nA. 若 $\\alpha=0.1$，则认为“毛色”和“角”无关\nB. 若 $\\alpha=0.1$，则认为“毛色”和“角”有关，此推断犯错误的概率不超过 $10\\%$\nC. 若 $\\alpha=0.01$，则认为“毛色”和“角”无关\nD. 若 $\\alpha=0.01$，则认为“毛色”和“角”有关，此推断犯错误的概率不超过 $1\\%$\n\n5.（多选）（2026·石家庄质检）下列结论正确的是（　　）\nA. 当研究两个变量之间的关联程度时，若样本相关系数的绝对值 $\\lvert r\\rvert$ 越接近 $1$，则两个变量的线性相关程度越弱\nB. 在评估模型拟合效果时，决定系数 $R^2$ 越接近 $1$，表示模型对数据的拟合效果越好\nC. 通过样本数据得到的经验回归直线 $\\hat{y}=\\hat{b}x+\\hat{a}$ 一定经过点 $(\\bar{x},\\bar{y})$\nD. 设关于分类变量 $X$ 与 $Y$ 的独立性检验的零假设为 $H_0:X$ 与 $Y$ 无关，根据分类变量 $X$ 与 $Y$ 的成对样本数据，计算得到 $\\chi^2=4.172$，依据 $\\alpha=0.05$ 的独立性检验（$x_{0.05}=3.841$），没有充分证据推断 $H_0$ 不成立，即认为 $X$ 与 $Y$ 无关",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        744,
+        175,
+        872,
+        264
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-b/figures/093-fig1.svg",
+      "kind": "source-trace",
+      "width": 243,
+      "height": 233,
+      "sourceDetail": "book/typeset/practice-b/figures/093-fig1.webp",
+      "cropPixels": [
+        1280,
+        425,
+        1523,
+        658
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "0edaffc9e5e560592372e7f8428ea32a46f80befcefd92a7309d22513b952fb5"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/093.webp",
+    "sha256": "f850d343498ab547f22aaea90bc2930d6de179d8d14d5a782f57f1faf3bf1ae5"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 5426,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4400
+      },
+      "prompt_tokens": 1926,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 7352
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

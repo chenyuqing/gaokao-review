@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "practice-a-analytic-39",
+  "markdown": "### practice-a PDF 第79页 第1题\n圆为 $(x-1)^2+(y-2)^2=5$，圆心 $C(1,2)$，半径 $r=\\sqrt{5}$。圆心到直线 $x+y-1=0$ 的距离 $d=\\frac{|1+2-1|}{\\sqrt{2}}=\\sqrt{2}$，弦长为 $2\\sqrt{r^2-d^2}=2\\sqrt{5-2}=2\\sqrt{3}$。结论：B。\n\n### practice-a PDF 第79页 第2题\n点 $P(3,1)$ 到圆心 $C(1,0)$ 的距离为 $\\sqrt{5}$。过一点只有一条切线，说明 $P$ 在圆上，所以 $r=\\sqrt{5}$。半径方向向量为 $(2,1)$，切线法向量可取 $(2,1)$，故 $2(x-3)+(y-1)=0$，即 $2x+y-7=0$。结论：B。\n\n### practice-a PDF 第79页 第3题\n圆为 $(x-3)^2+(y-1)^2=9$。直线 $l$ 为对称轴，必过圆心，所以 $3+a-1=0$，得 $a=-2$，即 $A(-1,-2)$。圆心到 $A$ 的距离为 $5$，切线长为 $|AB|=\\sqrt{5^2-3^2}=4$。结论：C。\n\n### practice-a PDF 第79页 第4题\n设圆心为 $S(2,2)$，半径 $R=2$。圆周角 $\\angle APB=120^\\circ$ 对应不含 $P$ 的弧为 $240^\\circ$，故弦 $AB$ 对应的较小圆心角为 $120^\\circ$，半弦长为 $R\\sin 60^\\circ=\\sqrt{3}$，圆心到弦 $AB$ 的距离为 $\\sqrt{R^2-(\\sqrt{3})^2}=1$。又 $|PA|=|PB|$ 使 $P$ 在 $AB$ 的垂直平分线上，圆心 $S$ 与弦中点 $D$ 也在该直线上，故 $SD=1$；任意方向取满足该距离的弦均可在相应小弧上取到 $P$，所以轨迹为 $(x-2)^2+(y-2)^2=1$。结论：D。\n\n### practice-a PDF 第79页 第5题\n$Q(4,2)$，$|PQ|=\\sqrt{3^2+4^2}=5$。以 $PQ$ 为直径的圆满足 $(x-1)(x-4)+(y+2)(y-2)=0$，即 $x^2+y^2-5x=0$。圆 $Q$ 展开为 $x^2+y^2-8x-4y+11=0$，相减得公共弦 $AB$：$3x+4y-11=0$。圆心 $Q$ 到该直线距离为 $\\frac{|12+8-11|}{5}=\\frac{9}{5}$，故 $|AB|=2\\sqrt{3^2-\\left(\\frac{9}{5}\\right)^2}=\\frac{24}{5}$。结论：B。\n\n### practice-a PDF 第79页 第6题\n圆心 $C(-1,0)$，半径 $r=\\sqrt{2}$。$PC$ 的最小值为圆心到直线 $x-y-3=0$ 的距离 $\\frac{|-1-0-3|}{\\sqrt{2}}=2\\sqrt{2}$，故 $|PA|_{\\min}=\\sqrt{(2\\sqrt{2})^2-(\\sqrt{2})^2}=\\sqrt{6}$，A 正确。最近点 $P_0=(1,-2)$。在以圆心为原点的坐标 $X=x+1,Y=y$ 中，$P_0$ 为 $(2,-2)$，切点弦为 $2X-2Y=2$，即 $x-y=0$，斜率为 $1$，B 错误。该弦到圆心距离为 $\\frac{1}{\\sqrt{2}}$，弦长为 $2\\sqrt{2-\\frac{1}{2}}=\\sqrt{6}$，C 正确。四边形 $PACB$ 面积为两个直角三角形面积之和，$S=r\\cdot |PA|$，最小值为 $\\sqrt{2}\\cdot\\sqrt{6}=2\\sqrt{3}$，D 错误。结论：A、C。\n\n### practice-a PDF 第79页 第7题\n圆心为 $(2,-3)$，圆心处 $x+y=-1$。沿 $(1,1)$ 方向的最大增量为 $1\\cdot\\sqrt{2}=\\sqrt{2}$，所以 $x+y$ 的最大值为 $-1+\\sqrt{2}$，最小值为 $-1-\\sqrt{2}$。\n\n### practice-a PDF 第79页 第8题\n设 $d=|OP|$，原点到直线 $x+y-2=0$ 的距离为 $\\sqrt{2}$，所以 $d\\ge\\sqrt{2}$。在直角三角形 $OAP$ 中，$\\cos\\angle AOP=\\frac{1}{d}$，劣弧对应的圆心角为 $2\\arccos\\frac{1}{d}$，它随 $d$ 增大而增大，故最小时 $d=\\sqrt{2}$，圆心角为 $2\\arccos\\frac{1}{\\sqrt{2}}=\\frac{\\pi}{2}$。单位圆劣弧长最小值为 $\\frac{\\pi}{2}$。\n\n### practice-a PDF 第79页 第9题\n（1）设中点 $P(x,y)$，则 $A(2x-2,2y-1)$。代入 $(x-4)^2+(y-3)^2=4$ 得 $(2x-6)^2+(2y-4)^2=4$，化简为 $(x-3)^2+(y-2)^2=1$。\n\n（2）$C_1$ 圆心为 $(4,3)$，半径为 $2$；$C_2$ 圆心为 $(3,2)$，半径为 $1$。两圆方程相减得公共弦 $MN$ 所在直线 $x+y=\\frac{9}{2}$。小圆圆心到该直线距离为 $\\frac{|3+2-\\frac{9}{2}|}{\\sqrt{2}}=\\frac{1}{2\\sqrt{2}}$，所以 $|MN|=2\\sqrt{1-\\frac{1}{8}}=\\frac{\\sqrt{14}}{2}$。\n\n### practice-a PDF 第80页 第10题\n两圆外切等价于圆心距为半径和 $3$，即 $(a-1)^2+b^2=9$。令 $k=\\frac{b-3}{a-5}$，则 $k$ 是点 $(5,3)$ 与圆 $(x-1)^2+y^2=9$ 上点 $(a,b)$ 连线的斜率。直线 $y-3=k(x-5)$ 与该圆有交点，当且仅当圆心 $(1,0)$ 到直线的距离满足 $\\frac{|3-4k|}{\\sqrt{k^2+1}}\\le 3$。平方得 $(3-4k)^2\\le 9(k^2+1)$，即 $7k^2-24k\\le 0$，所以 $k\\in\\left[0,\\frac{24}{7}\\right]$。结论：C。\n\n### practice-a PDF 第80页 第11题\n圆化为 $(x-a)^2+(y-2)^2=4$，圆心 $(a,2)$，半径为 $2$。\n\nA：当 $a=1,t=0$ 时，直线为 $x=0$，交点纵坐标为 $2\\pm\\sqrt{3}$，弦长为 $2\\sqrt{3}\\ne 2$，错误。\n\nB：点 $O$ 对圆的幂为 $a^2>0$，故切线长为 $|a|$，正确。\n\nC：当 $a=2$ 时，有效弦对应 $t>0$。弦中点是圆心 $(2,2)$ 到直线 $x=ty$ 的垂足，轨迹在圆 $(x-1)^2+(y-1)^2=2$ 上，为从 $(0,2)$ 经 $(2,2)$ 到 $(2,0)$ 的半圆弧；端点是否取得不影响弧长，长度为 $\\sqrt{2}\\pi$，正确。\n\nD：由点 $O$ 的幂定理，$|OA|\\cdot|OB|=a^2$，正确。结论：B、C、D。\n\n### practice-a PDF 第80页 第12题\n过顶点 $O$ 的直线平分三角形面积，必交对边 $AB$ 于其中点 $(3,1)$，故 $l:y=\\frac{x}{3}$。外接圆过 $O$，设为 $x^2+y^2+Dx+Ey=0$；代入 $A(4,0)$ 得 $D=-4$，代入 $B(2,2)$ 得 $E=0$，故圆为 $x^2+y^2-4x=0$。联立 $y=\\frac{x}{3}$，除 $O$ 外另一交点为 $\\left(\\frac{18}{5},\\frac{6}{5}\\right)$，弦长为 $\\sqrt{\\left(\\frac{18}{5}\\right)^2+\\left(\\frac{6}{5}\\right)^2}=\\frac{6\\sqrt{10}}{5}$。\n\n### practice-a PDF 第80页 第13题\n（1）圆关于 $y$ 轴对称，圆心在 $y$ 轴上；又在 $y=x+2$ 上，所以圆心为 $(0,2)$。圆与 $x$ 轴所截弦长为 $4$，半弦长为 $2$，圆心到 $x$ 轴距离为 $2$，故 $R^2=2^2+2^2=8$。圆 $C$ 为 $x^2+(y-2)^2=8$。\n\n（2）按题面顺序取 $|QA|:|QB|=2:1$。设 $Q(x,y)$，则 $(x-1)^2+(y+1)^2=4\\left[\\left(x-\\frac{5}{2}\\right)^2+(y+1)^2\\right]$，化简得 $(x-3)^2+(y+1)^2=1$，即 $Q$ 在圆心 $T(3,-1)$、半径 $1$ 的圆上。圆 $C$ 的圆心 $S(0,2)$，半径 $2\\sqrt{2}$，两圆心距 $|ST|=3\\sqrt{2}>2\\sqrt{2}+1$，两圆外离。因此 $|PQ|_{\\max}=3\\sqrt{2}+2\\sqrt{2}+1=5\\sqrt{2}+1$，$|PQ|_{\\min}=3\\sqrt{2}-2\\sqrt{2}-1=\\sqrt{2}-1$。\n\n### practice-a PDF 第80页 第14题\n除原点外，曲线可写为极坐标形式 $r=|\\cos\\theta|+|\\sin\\theta|$。\n\nA：面积 $S=\\frac{1}{2}\\int_0^{2\\pi}(|\\cos\\theta|+|\\sin\\theta|)^2\\,d\\theta=4\\cdot\\frac{1}{2}\\int_0^{\\frac{\\pi}{2}}(\\cos\\theta+\\sin\\theta)^2\\,d\\theta=\\pi+2$，正确。\n\nB：曲线上恒有 $m<2$，且 $m+n\\le 2$。当 $n\\ge 0$ 时，$\\frac{n}{m-2}+1=\\frac{m+n-2}{m-2}\\ge 0$，故 $\\frac{n}{m-2}\\ge -1$；当 $n<0$ 时该比值大于 $0$。点 $(1,1)$ 使比值为 $-1$，故最小值为 $-1$，正确。\n\nC：曲线上 $x+y\\in[-2,2]$，且 $x+y+3>0$，到直线 $x+y+3=0$ 的最大距离为 $\\frac{2+3}{\\sqrt{2}}=\\frac{5\\sqrt{2}}{2}$，正确。\n\nD：方程关于 $x$ 轴、$y$ 轴、直线 $y=x$、直线 $y=-x$ 都对称，至少有 $4$ 条对称轴，不是仅 $2$ 条，错误。结论：D。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "practice-a PDF 第79页:1",
+    "practice-a PDF 第79页:2",
+    "practice-a PDF 第79页:3",
+    "practice-a PDF 第79页:4",
+    "practice-a PDF 第79页:5",
+    "practice-a PDF 第79页:6",
+    "practice-a PDF 第79页:7",
+    "practice-a PDF 第79页:8",
+    "practice-a PDF 第79页:9",
+    "practice-a PDF 第80页:10",
+    "practice-a PDF 第80页:11",
+    "practice-a PDF 第80页:12",
+    "practice-a PDF 第80页:13",
+    "practice-a PDF 第80页:14"
+  ],
+  "checks": [
+    "第1题：圆心 $(1,2)$，半径平方 $5$，距离平方 $2$，弦长平方为 $4(5-2)=12$，得 $2\\sqrt{3}$，选 B。",
+    "第2题：点在圆上时切线唯一，半径向量 $(2,1)$ 与切线法向量一致，切线为 $2x+y-7=0$，选 B。",
+    "第3题：对称轴过圆心给出 $a=-2$，点到圆心距离 $5$，切线长 $4$，选 C。",
+    "第4题：弦半长 $\\sqrt{3}$，圆心到弦距离 $1$，中点轨迹为以原圆心为圆心、半径 $1$ 的圆，选 D。",
+    "第5题：公共弦为 $3x+4y-11=0$，圆心 $Q$ 到弦距离 $\\frac{9}{5}$，弦长 $\\frac{24}{5}$，选 B。",
+    "第6题：最近点 $P_0=(1,-2)$，切点弦 $x-y=0$，斜率 $1$，弦长 $\\sqrt{6}$，面积最小 $2\\sqrt{3}$，选 A、C。",
+    "第7题：中心值和为 $-1$，线性函数增量为 $\\sqrt{2}$，最大 $-1+\\sqrt{2}$，最小 $-1-\\sqrt{2}$。",
+    "第8题：$|OP|\\ge\\sqrt{2}$，劣弧圆心角 $2\\arccos\\frac{1}{|OP|}$ 单调增，最小弧长 $\\frac{\\pi}{2}$。",
+    "第9题：中点轨迹圆心 $(3,2)$、半径 $1$；公共弦 $x+y=\\frac{9}{2}$，弦长 $\\frac{\\sqrt{14}}{2}$。",
+    "第10题：斜率条件化为 $(3-4k)^2\\le 9(k^2+1)$，即 $k(7k-24)\\le 0$，范围 $\\left[0,\\frac{24}{7}\\right]$，选 C。",
+    "第11题：$a=1,t=0$ 时弦长 $2\\sqrt{3}$；点 $O$ 幂为 $a^2$；$a=2$ 时中点轨迹为半径 $\\sqrt{2}$ 的半圆弧，长度 $\\sqrt{2}\\pi$；乘积为 $a^2$，选 B、C、D。",
+    "第12题：面积平分线过 $AB$ 中点 $(3,1)$，外接圆 $x^2+y^2-4x=0$，弦长 $\\frac{6\\sqrt{10}}{5}$。",
+    "第13题：圆心 $(0,2)$、半径 $2\\sqrt{2}$；$Q$ 轨迹圆心 $(3,-1)$、半径 $1$；最大 $\\sqrt{2}-1$ 外的 $5\\sqrt{2}+1$，最小 $\\sqrt{2}-1$。",
+    "第14题：面积 $\\pi+2$；斜率最小 $-1$；到直线最大距离 $\\frac{5\\sqrt{2}}{2}$；对称轴至少四条，错误项为 D。"
+  ],
+  "source": {
+    "digest": "cf3819e5b771ffe34d126786d592a1aaf7e9afc9cce8dd9326f071ee1e5b5cfb",
+    "pages": [
+      {
+        "volume": "practice-a",
+        "page": 79,
+        "sha256": "cb1bd829ab2bbebdcccfbc2ba60d33bfdea9272d5560e4a6e09a17172c019be0"
+      },
+      {
+        "volume": "practice-a",
+        "page": 80,
+        "sha256": "15f9a502ccab91747c98ba2bcfebedb0decf92864ef71979a33b92d42d3c70b0"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 21799,
+        "completion_tokens_details": {
+          "reasoning_tokens": 17152
+        },
+        "prompt_tokens": 1902,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 23701
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 18170,
+        "completion_tokens_details": {
+          "reasoning_tokens": 14147
+        },
+        "prompt_tokens": 6499,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 24669
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "第4题候选未说明可实现性；修订中补全：任意满足 $SD=1$ 的方向均可取相应弦，并在对应小弧上取 $P$ 使圆周角为 $120^\\circ$。",
+      "第10题候选推导中的点到直线距离中间式书写有误；正确距离为 $\\frac{|3-4k|}{\\sqrt{k^2+1}}$，最终范围仍为 $\\left[0,\\frac{24}{7}\\right]$，答案仍为 C。",
+      "第11题修订中明确 $a=2$ 时有效参数 $t>0$，弦中点轨迹为半圆弧的开弧形式，端点是否取得不影响轨迹长度。",
+      "第14题候选对 B 的第二象限圆弧判定表述不严；修订中改用曲线上 $m+n\\le 2$ 直接证明 $\\frac{n}{m-2}\\ge -1$，答案仍为 D。"
+    ],
+    "unresolved": []
+  }
+}

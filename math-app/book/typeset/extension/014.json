@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 14,
+  "kind": "transcription",
+  "markdown": "尝试练习\n\n1. 在 $\\triangle ABC$ 中，$M$ 为边 $BC$ 上任意一点，$N$ 为 $AM$ 中点，且满足 $\\overrightarrow{AN}=\\lambda\\overrightarrow{AB}+\\mu\\overrightarrow{AC}$，则 $\\lambda^2+\\mu^2$ 的最小值为（　　）\n\nA. $\\frac{1}{16}$　　B. $\\frac{1}{4}$\n\nC. $\\frac{1}{8}$　　D. $1$\n\n拓展 12　分形几何与数列\n\n人教 $A$ 版选择性必修第二册 $P_{55}$ $T_{30}$：\n\n如图是瑞典数学家科赫在 $1904$ 年构造的能够描述雪花形状的图案。图形的作法是：从一个正三角形开始，把每条边分成三等份，然后以各边的中间一段为底边分别向外作正三角形，再去掉底边。反复进行这一过程，就得到一条“雪花”状的曲线。设原正三角形（图1）的边长为 $1$，把图1、图2、图3、图4中图形的周长依次记为 $C_1,C_2,C_3,C_4$，则 $C_4=$（　　）\n\n![科赫雪花从图1到图4的迭代图形](figure:fig1)\n\nA. $\\frac{128}{9}$　　B. $\\frac{64}{9}$　　C. $\\frac{64}{27}$　　D. $\\frac{128}{27}$\n\n该问题即是分形几何的代表，分形几何与数列的关系十分密切，可以通过相关的代数问题求解分形几何的问题。\n\n分形几何学是研究几何图形分解的数学科学，是数学与美相结合的典范，其中的一个分形参数——维数是其重要的特征。维数的定义是：一个图形 $F$ 分解成 $N$ 个与它相似的全等小图形 $F_1$，若 $F$ 与 $F_1$ 的相似比为 $r$，则称 $D=\\lvert\\log_r N\\rvert$ 为分形维数。例如，一个正方形 $F$ 可分解成与它相似且相似比为 $3$ 的 $9$ 个小正方形（即 $N=9$，$r=3$），则分形维数 $D=\\lvert\\log_3 9\\rvert=2$。\n\n2. 如图，四边形 $OABC$ 是边长为 $1$ 的正方形，点 $D$ 在 $OA$ 的延长线上，且 $AD=1$，点 $P$ 是 $\\triangle BCD$ 内（含边界）的动点，设 $\\overrightarrow{OP}=\\lambda\\overrightarrow{OC}+\\mu\\overrightarrow{OD}$，则 $\\lambda+\\mu$ 的最大值为 ________。\n\n![正方形OABC及三角形BCD的几何示意图](figure:fig2)\n\n典例剖析\n\n【典例】科赫曲线是一种无限迭代的分形曲线，其构造方法是通过将一条线段三等分（如图1）后，以中间的一段为底边作等边三角形，再去掉底边（如图2），然后每段都依次进行相同的过程即可得到一条优美的折线——科赫曲线。（$\\log_3 2\\approx0.63$）\n\n![线段AD三等分的图1示意图](figure:fig3)\n\n![以BC为底作等边三角形BEC的图2示意图](figure:fig4)\n\n（1）科赫曲线的分形维数约为 ________；\n\n（2）若图中 $AD=3$，操作 $5$ 次后，科赫曲线的长度为 ________。\n\n解题感悟\n\n分形几何中的数列问题通常通过观察迭代过程、寻找递推关系来求解，核心是理解分形的自相似性与数列的规律性。这类问题不仅体现了数学的美感，还揭示了自然界复杂现象背后的简单数学原理。\n\n尝试练习\n\n1. 如图，正方形 $ABCD$ 的边长为 $a$，取正方形 $ABCD$ 各边的中点 $E,F,G,H$，作第 $2$ 个正方形 $EFGH$，然后再取正方形 $EFGH$ 各边的中点 $I,J,K$，",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        112,
+        558,
+        469,
+        634
+      ],
+      "caption": "科赫雪花从图1到图4的迭代图形",
+      "src": "book/typeset/extension/figures/014-fig1.svg",
+      "kind": "source-trace",
+      "width": 620,
+      "height": 187,
+      "sourceDetail": "book/typeset/extension/figures/014-fig1.webp",
+      "cropPixels": [
+        195,
+        1371,
+        815,
+        1558
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-1.jpg",
+      "traceSourceSha256": "2a49a7cecb431d023a5f6f2ccdc9ddd46ae862504f5fd9e1d6c3634c6a034dae",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-1.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        656,
+        180,
+        797,
+        251
+      ],
+      "caption": "正方形OABC及三角形BCD的几何示意图",
+      "src": "book/typeset/extension/figures/014-fig2.svg",
+      "kind": "source-trace",
+      "width": 245,
+      "height": 174,
+      "sourceDetail": "book/typeset/extension/figures/014-fig2.webp",
+      "cropPixels": [
+        1140,
+        442,
+        1385,
+        616
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-1.jpg",
+      "traceSourceSha256": "65c2abd823479057d1019ff2ce521e776d12313701c4fffe2dd7570b5b6155e5",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": true,
+      "traceGrayVersion": 1,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-gray-final.png"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        572,
+        519,
+        710,
+        561
+      ],
+      "caption": "线段AD三等分的图1示意图",
+      "src": "book/typeset/extension/figures/014-fig3.svg",
+      "kind": "source-trace",
+      "width": 240,
+      "height": 103,
+      "sourceDetail": "book/typeset/extension/figures/014-fig3.webp",
+      "cropPixels": [
+        994,
+        1274,
+        1234,
+        1377
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-1.jpg",
+      "traceSourceSha256": "cf8ef37ef8f45f5ebbd946f1669d7ba38a3ebe118894d54c8e9a91618d0fa098",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-1.png"
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        744,
+        491,
+        881,
+        561
+      ],
+      "caption": "以BC为底作等边三角形BEC的图2示意图",
+      "src": "book/typeset/extension/figures/014-fig4.svg",
+      "kind": "source-trace",
+      "width": 237,
+      "height": 172,
+      "sourceDetail": "book/typeset/extension/figures/014-fig4.webp",
+      "cropPixels": [
+        1293,
+        1205,
+        1530,
+        1377
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-1.jpg",
+      "traceSourceSha256": "83e876b813dd10e5a7550a76e10549ffa4c8cc67d08a84decadaf70cfe796c50",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": true,
+      "traceGrayVersion": 1,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-gray-final.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/014.webp",
+    "sha256": "5c435bd6ee9d41af9ae55f342253e2da9e5b4bfae4d5debe17097171417ee518"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 11775,
+      "completion_tokens_details": {
+        "reasoning_tokens": 10669
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 16243
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "逐幅按源页重新定位配图，核对标签、完整边界、连线和实虚线；裁剪证据在各图sourceReviewEvidence。照片保留源图，线稿按源笔画矢量化，输出另行核对。"
+      }
+    ]
+  }
+}

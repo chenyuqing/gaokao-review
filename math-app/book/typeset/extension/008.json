@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 8,
+  "kind": "transcription",
+  "markdown": "尝试练习\n\n1.（2022·新高考Ⅰ卷）设 $a=0.1\\mathrm{e}^{0.1}$，$b=\\frac{1}{9}$，$c=-\\ln 0.9$，则（　　）\nA. $a<b<c$　　B. $c<b<a$\nC. $c<a<b$　　D. $a<c<b$\n\n2.（2026·咸阳模拟）英国数学家泰勒发现的泰勒公式有如下特殊形式：当 $f(x)$ 在 $x=0$ 处的 $n$（$n\\in\\mathbf{N}^{*}$）阶导数都存在时，\n\n$$f(x)=f(0)+f'(0)x+\\frac{f''(0)}{2!}x^2+\\frac{f^{(3)}(0)}{3!}x^3+\\cdots+\\frac{f^{(n)}(0)}{n!}x^n+\\cdots.$$\n\n该公式也称为麦克劳林公式。根据该公式估算 $\\sin 2$ 的值为（精确到小数点后两位）（　　）\n\n注：$f''(x)$ 表示 $f(x)$ 的 $2$ 阶导数，即为 $f'(x)$ 的导数，$f^{(n)}(x)(n\\ge3)$ 表示 $f(x)$ 的 $n$ 阶导数，即为 $f^{(n-1)}(x)(n\\ge3)$ 的导数。$n!$ 表示 $n$ 的阶乘，即 $n!=1\\times2\\times3\\times\\cdots\\times n$。\n\nA. $0.85$　　B. $0.88$\nC. $0.91$　　D. $0.95$\n\n拓展7　积化和差与和差化积\n\n人教 $A$ 版必修第一册 $\\mathrm{P}^{225}$ 例 $8$：\n\n求证：(1) $\\sin\\alpha\\cos\\beta=\\frac{1}{2}[\\sin(\\alpha+\\beta)+\\sin(\\alpha-\\beta)]$；\n(2) $\\sin\\theta+\\sin\\varphi=2\\sin\\frac{\\theta+\\varphi}{2}\\cos\\frac{\\theta-\\varphi}{2}$．\n\n上述两式可由两角和与差的正弦、余弦公式推证出来。\n\n(1) 连同人教 $A$ 版必修第一册 $\\mathrm{P}^{226}$ $\\mathrm{T}_4$：\n\n① $\\cos\\alpha\\sin\\beta=\\frac{1}{2}[\\sin(\\alpha+\\beta)-\\sin(\\alpha-\\beta)]$；\n② $\\cos\\alpha\\cos\\beta=\\frac{1}{2}[\\cos(\\alpha+\\beta)+\\cos(\\alpha-\\beta)]$；\n③ $\\sin\\alpha\\sin\\beta=-\\frac{1}{2}[\\cos(\\alpha+\\beta)-\\cos(\\alpha-\\beta)]$．\n\n称为积化和差公式。\n\n(2) 连同人教 $A$ 版必修第一册 $\\mathrm{P}^{226}$ $\\mathrm{T}_5$：\n\n① $\\sin\\theta-\\sin\\varphi=2\\cos\\frac{\\theta+\\varphi}{2}\\sin\\frac{\\theta-\\varphi}{2}$；\n② $\\cos\\theta+\\cos\\varphi=2\\cos\\frac{\\theta+\\varphi}{2}\\cos\\frac{\\theta-\\varphi}{2}$；\n③ $\\cos\\theta-\\cos\\varphi=-2\\sin\\frac{\\theta+\\varphi}{2}\\sin\\frac{\\theta-\\varphi}{2}$．\n\n称为和差化积公式。\n\n积化和差公式与和差化积公式是三角函数化简与求值的重要工具之一，恰当运用可使很多的三角问题简捷求解。\n\n典例剖析\n\n【典例】（人教 $A$ 版必修第一册 $\\mathrm{P}^{230}$ $\\mathrm{T}_{18}$）观察以下各式：\n\n$$\\sin^2 30^\\circ+\\cos^2 60^\\circ+\\sin 30^\\circ\\cos 60^\\circ=\\frac{3}{4},$$\n$$\\sin^2 20^\\circ+\\cos^2 50^\\circ+\\sin 20^\\circ\\cos 50^\\circ=\\frac{3}{4},$$\n$$\\sin^2 15^\\circ+\\cos^2 45^\\circ+\\sin 15^\\circ\\cos 45^\\circ=\\frac{3}{4}.$$\n\n分析上述各式的共同特点，写出能反映一般规律的等式，并对等式的正确性作出证明。",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/008.webp",
+    "sha256": "1e626bc0794066773deae4c231111bfc264c13fd2f843595e48390028926f29c"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 11327,
+      "completion_tokens_details": {
+        "reasoning_tokens": 10217
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 15795
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

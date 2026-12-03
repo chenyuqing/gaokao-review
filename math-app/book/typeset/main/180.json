@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 180,
+  "kind": "transcription",
+  "markdown": "# 核心考点 · 师生共研\n\n## 考点一 异面直线所成的角\n\n**例1** （2026·南昌摸底考试）如图，圆锥 $PO$ 的轴截面 $PAB$ 是边长为 $4$ 的等边三角形，$C$ 是 $OB$ 的中点，$D$ 是底面圆周上一点，$\\angle DOC=\\frac{2\\pi}{3}$．\n\n![圆锥示意图](figure:fig1)\n\n(1)求 $DC$ 的值；\n(2)求异面直线 $PA$ 与 $DC$ 所成角的余弦值．\n\n**【感悟进阶】** 用向量法求异面直线所成的角的步骤\n(1)选好基底或建立空间直角坐标系；\n(2)求出两直线的方向向量 $\\boldsymbol{v}_1,\\boldsymbol{v}_2$；\n(3)代入公式 $$\\cos\\theta=\\lvert\\cos\\langle \\boldsymbol{v}_1,\\boldsymbol{v}_2\\rangle\\rvert=\\frac{\\lvert \\boldsymbol{v}_1\\cdot\\boldsymbol{v}_2\\rvert}{\\lvert \\boldsymbol{v}_1\\rvert\\lvert \\boldsymbol{v}_2\\rvert}$$ 求解．\n\n**训练 1.**（2025·湖北部分高中协作体模拟）将正方形 $ABCD$ 沿对角线 $BD$ 折起，使得平面 $ABD\\perp$ 平面 $CBD$，则异面直线 $AB$ 与 $CD$ 所成角的余弦值为（    ）\nA. $\\frac{1}{2}$ \\quad B. $\\frac{\\sqrt{2}}{2}$ \\quad C. $-\\frac{1}{2}$ \\quad D. $-\\frac{\\sqrt{2}}{2}$\n\n**2.** 已知四棱锥 $S-ABCD$ 的底面 $ABCD$ 是边长为 $2$ 的正方形，$SD\\perp$ 平面 $ABCD$，棱 $AB,SC$ 的中点分别为 $E,F$．若直线 $EC$ 与 $BF$ 所成角的余弦值为 $\\frac{\\sqrt{5}}{5}$，则 $SD=$（    ）\nA. $2$ \\quad B. $\\frac{3}{2}$ \\quad C. $4$ \\quad D. $1$\n\n## 考点二 直线与平面所成的角\n\n**例2** （2025·北京卷）如图，在四棱锥 $P-ABCD$ 中，$\\triangle ACD$ 与 $\\triangle ABC$ 为等腰直角三角形，$\\angle ADC=90^\\circ$，$\\angle BAC=90^\\circ$，$E$ 为线段 $BC$ 的中点．\n\n![四棱锥示意图](figure:fig2)\n\n(1)若 $F,G$ 分别为线段 $PD,PE$ 的中点，证明：$FG\\parallel$ 平面 $PAB$；\n(2)若 $PA\\perp$ 平面 $ABCD$，$PA=AC$，求 $AB$ 与平面 $PCD$ 所成角的正弦值．",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        325,
+        90,
+        510,
+        200
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/180-fig1.webp",
+      "kind": "source-detail",
+      "width": 345,
+      "height": 289,
+      "sourceDetail": "book/typeset/main/figures/180-fig1.webp",
+      "cropPixels": [
+        550,
+        208,
+        895,
+        497
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        650,
+        225,
+        800,
+        320
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/180-fig2.webp",
+      "kind": "source-detail",
+      "width": 305,
+      "height": 259,
+      "sourceDetail": "book/typeset/main/figures/180-fig2.webp",
+      "cropPixels": [
+        1093,
+        548,
+        1398,
+        807
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/180.webp",
+    "sha256": "11753a0bd14093d39dd72495541fb683e006fb8be3e9f63b5e28a42b85f57708"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 10297,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9516
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 11648
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

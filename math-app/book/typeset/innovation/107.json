@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 107,
+  "kind": "transcription",
+  "markdown": "## 探究 $\\Rightarrow$ 核心题型\n\n### 题型一 平面图形中的计算问题\n\n[例 1] 如图，平面四边形 $ABCD$ 内接于一个圆，且 $AB=5$，$BD=3\\sqrt{5}$，$A$ 为钝角，$\\sin A=\\dfrac{3}{5}$.\n\n![平面四边形 ABCD 内接于圆的示意图](figure:fig1)\n\n(1) 求 $\\cos\\angle ADB$；\n\n(2) 若 $BC=5$，求 $\\triangle BCD$ 的面积.\n\n【素养小结】 求解平面图形中的计算问题，关键是梳理条件和所求问题的类型，然后将数据化归到三角形中，利用正弦定理或余弦定理建立已知和所求的关系.\n\n[对点训练] 在平面四边形 $ABCD$ 中，$A=60^{\\circ}$，$AB=3$，$AD=2$.\n\n(1) 求 $\\sin\\angle ABD$；\n\n(2) 若 $\\angle ABC=60^{\\circ}$，$BC=1$，求 $CD$.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        355,
+        160,
+        475,
+        247
+      ],
+      "caption": "圆内接四边形 ABCD（按原图描绘）",
+      "src": "book/typeset/innovation/figures/107-fig1.svg",
+      "kind": "manual-source-redraw",
+      "width": 211,
+      "height": 214,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/innovation107-source.png",
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/innovation107-rendered.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/107.webp",
+    "sha256": "05514eabcafe4d43e8c711b91df8100998b7a1987b95179a21e9ba4448c1234b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 1035,
+      "completion_tokens_details": {
+        "reasoning_tokens": 715
+      },
+      "prompt_tokens": 1953,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2988
+    }
+  },
+  "review": {
+    "status": "visually-checked",
+    "scope": "整页题干、公式与原图逐项核对；例1图形经用户确认",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "核对旧人工SVG与原页：圆、A/B/C/D相对位置、四边形及BD对角线一致；补齐显式源区域及输出核对字段，不改图形或题目。"
+      }
+    ]
+  }
+}

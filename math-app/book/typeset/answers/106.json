@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 106,
+  "kind": "transcription",
+  "markdown": "得 $a\\leqslant \\frac{2}{3}$，又 $a\\in(0,1)$，所以污水治理调节参数 $a$ 应控制在 $\\left(0,\\frac{2}{3}\\right]$ 内。\n\n9. 解析：根据题意，所给模型中 $y_0\\approx 20$，$N=1020$，$p=10\\%=0.1$，$x=6$，则2030年年底该地区光伏太阳能板的保有量约为\n$$y=\\frac{1020}{1+\\left(\\frac{1020}{20}-1\\right)e^{-0.1x}}\\approx \\frac{1020}{1+50e^{-0.6}}\\approx \\frac{1020}{1+50\\times0.55}\\approx36.$$\n所以2030年年底该地区光伏太阳能板的保有量约为36万块。\n答案：36\n\n10. 解：(1)由题意可得，$k\\lg\\frac{P}{2\\times10^{-5}}+60=k\\lg\\frac{1000P}{2\\times10^{-5}}$，\n则 $k\\lg\\frac{P}{2\\times10^{-5}}+60=k\\left(3+\\lg\\frac{P}{2\\times10^{-5}}\\right)$，\n所以 $3k=60$，解得 $k=20$，\n故声压级 $SPL$ 关于声压 $P$ 的函数解析式为\n$SPL=20\\lg\\frac{P}{2\\times10^{-5}}$。\n(2)不会干扰我们正常的学习，理由如下：\n当 $SPL=40$ 时，由 $20\\lg\\frac{P}{2\\times10^{-5}}=40$，\n即 $\\lg\\frac{P}{2\\times10^{-5}}=2$，可得 $P_1=P_2=2\\times10^{-3}$，\n所以总声压 $P=\\sqrt{P_1^2+P_2^2}=\\sqrt2P_1=2\\sqrt2\\times10^{-3}$，将其代入 $SPL=20\\lg\\frac{P}{2\\times10^{-5}}$ 可得\n$SPL=20\\lg\\frac{2\\sqrt2\\times10^{-3}}{2\\times10^{-5}}=20\\lg(\\sqrt2\\times10^2)=40+10\\lg2\\approx43<45$，\n故不会干扰我们正常的学习。\n\n周测四\n\n1. 解析：选A. 由题意知 $f(x)=\\log_a x(a>0,\\text{且 }a\\neq1,x>0)$. 因为 $f(2)=1$，所以 $\\log_a2=1$，所以 $a=2$，所以 $f(x)=\\log_2 x$.\n\n2. 解析：选D. 由函数 $f(x)=(3m^2-7m-5)x^{m-1}$ 是幂函数，得 $3m^2-7m-5=1$，解得 $m=3$ 或 $m=-\\frac{2}{3}$. 当 $m=3$ 时，$f(x)=x^2$ 是R上的偶函数，不符合题意；当 $m=-\\frac{2}{3}$ 时，$f(x)=x^{-\\frac{5}{3}}=\\frac{1}{\\sqrt[3]{x^5}}$ 是 $(-\\infty,0)\\cup(0,+\\infty)$ 上的奇函数，符合题意，所以 $m=-\\frac{2}{3}$.\n\n3. 解析：选A. 已知 $f(x)=e^x$，其定义域为R. 且 $f(-x)=e^{-x}=e^x=f(x)$，所以函数 $f(x)$ 是偶函数. 那么 $f(-3)=f(3)$.\n当 $x\\geqslant0$ 时，$f(x)=e^x$. 因为 $e>1$，所以 $f(x)=e^x$ 在 $[0,+\\infty)$ 上单调递增.\n因为 $3>2>2$【待核对】，且 $f(x)$ 在 $[0,+\\infty)$ 上单调递增，所以 $f(3)>f(2)>f(2)$【待核对】，即 $f(3)>f(-2)>f(2)$.\n\n4. 解析：选D. 令 $t=ax-x^2$，外层函数 $y=\\log_{\\frac{1}{2}}t$ 在定义域内为增函数【待核对】，且 $f(x)$ 的最大值为1，可知 $t=ax-x^2$ 的最大值为4，则 $\\frac{a^2}{4}=4$，解得 $a=\\pm4$. 经检验，$a=\\pm4$ 均满足题意.\n\n5. 解析：选B. 设原来的蓝藻数量为 $a$，则 $a(1+p\\%)^4=\\frac{5}{4}a$，可得 $1+p\\%=\\left(\\frac{5}{4}\\right)^{\\frac{1}{4}}$.\n设经过 $n$ 天后蓝藻增长为原来的2倍，则 $a(1+p\\%)^n=2a$，即 $\\left(\\frac{5}{4}\\right)^{\\frac{n}{4}}=2$，\n可得 $n=\\log_{\\frac{5}{4}}16=\\frac{\\lg16}{\\lg\\frac{5}{4}}=\\frac{4\\lg2}{\\lg5-\\lg4}=\\frac{4\\lg2}{1-3\\lg2}\\approx\\frac{4\\times0.3}{1-3\\times0.3}=12$.\n\n6. 解析：选A. 因为 $f(x)=\\begin{cases}|\\ln x|,&x>0,\\\\2^x,&x\\leqslant0.\\end{cases}$\n当 $x>0$ 时，$f(x)=|\\ln x|=\\begin{cases}\\ln x,&x\\geqslant1,\\\\-\\ln x,&0<x<1.\\end{cases}$\n所以 $f(x)$ 在 $(1,+\\infty)$ 上单调递增，在 $(0,1)$ 上单调递减，且 $f\\left(\\frac{1}{e}\\right)=f(e)=1$.\n当 $x\\leqslant0$ 时，$f(x)=2^x$，所以 $f(x)$ 在 $(-\\infty,0]$ 上单调递增，且 $f(0)=1$.\n所以 $f(x)$ 的图象如图.\n![函数 $f(x)$ 的图象](figure:fig1)\n又 $a<b<c$，且 $f(a)=f(b)=f(c)$，不妨令 $f(a)=f(b)=f(c)=t$，结合图象可知 $0<t\\leqslant1$，且 $a\\leqslant0<\\frac{1}{e}<b<1<c\\leqslant e$，即 $0<f(c)\\leqslant1$，所以 $0<cf(c)\\leqslant e$，即 $cf(c)$ 的取值范围为 $(0,e]$.\n\n7. 解析：选BC. 函数 $f(x)$ 的定义域为 $(-1,1)$，关于原点对称，由 $f(-x)=\\log_2(1-\\lvert -x\\rvert)=\\log_2(1-\\lvert x\\rvert)=f(x)$，得 $f(x)$ 为偶函数，所以 $f(x)$ 的图象关于 $y$ 轴对称，故A错误，B正确；当 $-1<x<0$ 时，$f(x)=\\log_2(1+x)$ 单调递增，所以 $f(x)$ 在 $(0,1)$ 上单调递减，故D错误；因为 $0<x<1$，所以 $f(x)\\leqslant\\log_21=0$，故C正确.\n\n8. 解析：选ABC. 对于A，令 $e^x-1=0$，可得 $x=0$. 令 $-x^2-4x-4=0$，得 $x^2+4x+4=0$，可得 $x=-2$，故当 $-2<m\\leqslant0$ 时，函数 $f(x)$ 有2个零点，所以函数 $f(x)$ 至多有2个零点，A正确；\n对于B，当 $m<-3$ 时，函数 $y=e^x-1$ 在 $(m,+\\infty)$ 上单调递增，函数 $y=-x^2-4x-4$ 在 $(-\\infty,m)$ 上单调递增，且 $-(m+2)^2<-1<e^m-1$，所以当 $m<-3$ 时，函数 $f(x)$ 在R上为增函数，故当 $m<-3$ 时，$\\forall x_1,x_2$，不妨设 $x_1<x_2$，则 $f(x_1)<f(x_2)$，则 $\\frac{f(x_1)-f(x_2)}{x_1-x_2}>0$，B正确；\n对于C，当 $m\\leqslant-2$ 时，函数 $f(x)$ 在 $(-\\infty,m)$ 上无零点，在 $[m,+\\infty)$ 上有唯一零点 $x=0$；\n当 $-2<m\\leqslant0$ 时，函数 $f(x)$ 有2个零点；\n当 $m>0$ 时，函数 $f(x)$ 在 $(-\\infty,m)$ 上有唯一零点 $x=-2$，在 $[m,+\\infty)$ 上无零点。综上所述，函数 $f(x)$ 至少有1个零点，C正确；\n对于D，当 $m=0$ 时，$f(x)=\\begin{cases}e^x-1,&x\\geqslant0,\\\\-x^2-4x-4,&x<0.\\end{cases}$ 令 $u=f(x)$，则方程 $f(f(x))=0$ 为 $f(u)=0$，当 $u<0$ 时，由 $f(u)=0$ 可得 $-(u+2)^2=0$，解得 $u=-2$；当 $u\\geqslant0$ 时，由 $f(u)=0$ 可得 $e^u-1=0$，解得 $u=0$.\n当 $x<0$ 时，由 $u=-2$ 可得 $-x^2-4x-4=-2$，即 $x^2+4x+2=0$，解得 $x=-2\\pm\\sqrt2$，由 $u=0$ 可得 $-x^2-4x-4=0$，即 $(x+2)^2=0$，解得 $x=-2$；当 $x\\geqslant0$ 时，由 $u=-2$ 可得 $e^x-1=-2$，即 $e^x=-1$，该方程无解.\n由 $u=0$ 可得 $e^x-1=0$，解得 $x=0$. 综上所述，方程 $f(f(x))=0$ 的解集为 $\\{-2-\\sqrt2,-2+\\sqrt2,-2,0\\}$，所以当 $m=0$ 时，方程 $f(f(x))=0$ 有4个不同实数根，D不正确.\n\n9. 解析：$\\left(\\frac{1}{2}\\right)^{-2}+4^{\\log_2\\sqrt2}+\\log_{\\frac{1}{4}}4=2^2+2^{2\\log_2\\sqrt2}+\\log_{\\frac{1}{4}}4=4+2+4=10$.\n答案：10\n\n10. 解析：由 $y=x+\\frac{4}{x}$ 在 $[1,2]$ 上单调递减，在 $(2,4]$ 上单调递增，且当 $x=1$ 或4时，$y_{\\max}=5$. 根据二次函数的性质知，$y=f(x)$ 的图象开口向上且对称轴为直线 $x=-\\frac{p}{2}$，又 $x\\in[1,4]$，$f(2)=4+2p+q$. 当 $-\\frac{p}{2}\\leqslant\\frac{5}{2}$，即 $p\\geqslant-5$ 时，$f(x)_{\\max}=f(4)=16+4p+q=5$，则 $4p+q=-11$，此时 $q=-11-4p$，所以 $f(2)=4+2p-11-4p=-7-2p\\leqslant3$，且仅当 $p=-5,q=9$ 时取等号；当 $-\\frac{p}{2}>\\frac{5}{2}$，即 $p<-5$ 时，$f(x)_{\\max}=f(1)=1+p+q=5$，则 $p+q=4$，此时 $q=4-p$，所以 $f(2)=4+2p+4-p=8+p<3$. 综上，当 $p=-5,q=9$ 时 $f(2)$ 最大，最大值为3.\n答案：3\n\n11. 解析：$x_1,x_2$ 分别是函数 $y=e^x,y=\\ln x$ 与函数 $y=\\frac{1}{x}$ 的图象的交点 $A,B$ 的横坐标，所以 $A\\left(x_1,\\frac{1}{x_1}\\right),B\\left(x_2,\\frac{1}{x_2}\\right)$ 两点关于直线 $y=x$ 对称，则 $x_1=\\frac{1}{x_2}$，因此 $x_1x_2=1$.\n答案：1\n\n12. 解：(1)由解析式知，\n| $x$ | -1 | 0 | 1 | 2 | 3 | 4 | 5 |\n| $f(x)$ | 0 | -1 | 0 | 0 | 0 | -1 | 0 |\n则 $f(x)$ 的图象如图所示.\n![函数 $f(x)$ 的图象](figure:fig2)\n由图知，$f(x)$ 的单调递增区间为 $(0,2),(3,5)$，单调递减区间为 $[-1,0],[2,3]$.\n(2)令 $x^2-1=1$，解得 $x=\\sqrt2$ 或 $x=-\\sqrt2$（舍去），结合(1)中 $f(x)$ 的图象知 $f(x)-1<0$ 的解集为 $[-1,\\sqrt2)\\cup[2,3+\\sqrt2)\\cup\\{5\\}$.\n\n13. 解：(1)因为 $P(5)=-0.4\\times5^2+5a+40=70$，所以 $a=8$. 因为 $t=10$ 处函数 $P(t)$ 的图象是连续不断的，所以 $-0.4\\times10^2+8\\times10+40=\\frac{720}{t}-1.8\\times10+b$，解得 $b=170$.\n所以 $P(t)=\\begin{cases}-0.4t^2+8t+40,&0\\leqslant t\\leqslant10,\\\\\\frac{720}{t}-1.8t+170,&10<t\\leqslant60.\\end{cases}$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        530,
+        385,
+        660,
+        465
+      ],
+      "caption": "函数 $f(x)$ 的图象",
+      "src": "book/typeset/answers/figures/106-fig1.webp",
+      "kind": "source-detail",
+      "width": 225,
+      "height": 196
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        765,
+        705,
+        960,
+        815
+      ],
+      "caption": "函数 $f(x)$ 的图象",
+      "src": "book/typeset/answers/figures/106-fig2.webp",
+      "kind": "source-detail",
+      "width": 339,
+      "height": 271
+    }
+  ],
+  "uncertain": [
+    "左栏第3题中“因为 $3>2>2$”及后面的 $f(3)>f(2)>f(2)$ 处符号模糊，已标【待核对】",
+    "左栏第4题“外层函数 $y=\\log_{\\frac12}t$ 在定义域内为增函数”处“增”字模糊，已标【待核对】",
+    "右栏第9题中 $\\log_{\\frac14}4$ 一项与等号后数值可能不一致，原式照录"
+  ],
+  "source": {
+    "asset": "book/answers/pages/106.webp",
+    "sha256": "fa0f105f2a4e0f941d939a25f6229842c1ee5ae2a94655d83a8d0089d3362a87"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 17092,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1024
+      },
+      "total_tokens": 18443
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

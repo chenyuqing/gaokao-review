@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 25,
+  "kind": "transcription",
+  "markdown": "# 第三章 第1讲 导数的概念及运算\n\n**A 基础达标**\n\n1. （2025·湖北高中协作体联考）下列求导运算正确的是（　　）\nA. $(\\sin a)'=\\cos a$（$a$ 为常数）\nB. $(\\sin 2x)'=2\\cos 2x$\nC. $(3^x)'=3^x\\log_3 e$\nD. $(\\sqrt{x+1})'=\\frac{2}{\\sqrt{x+1}}$\n\n2. （2026·内江模拟）已知函数 $f(x)=-\\frac{1}{2}x^2+\\ln x$，则 $\\lim_{\\Delta x\\to 0}\\frac{f(1+\\Delta x)-f(1)}{\\Delta x}$ 的值为（　　）\nA. $e$\nB. $-2$\nC. $-\\frac{1}{2}$\nD. $0$\n\n3. （2026·海口模拟）函数 $f(x)=f'(1)x^2+\\frac{\\ln(2x-1)}{x^2}$ 在 $x=1$ 时的瞬时变化率是（　　）\nA. $-2$\nB. $-1$\nC. $0$\nD. $1$\n\n4. 已知函数 $f(x)=\\ln x+x$，过原点作曲线 $y=f(x)$ 的切线 $l$，则切点 $P$ 的坐标为（　　）\nA. $(1,1)$\nB. $(e,e+1)$\nC. $\\left(\\frac{1}{e},\\frac{1}{e}-1\\right)$\nD. $\\left(e^2,e^2+2\\right)$\n\n5. （2026·北京模拟）已知过点 $A(a,0)$ 作曲线 $y=(1-x)e^x$ 的切线有且仅有 $1$ 条，则 $a=$（　　）\nA. $-3$\nB. $3$\nC. $-3$ 或 $1$\nD. $3$ 或 $1$\n\n6. （多选）设 $t$ 为实数，则直线 $y=\\frac{3}{2}x+t$ 能作为下列函数图象的切线有（　　）\nA. $f(x)=\\frac{1}{x}$\nB. $f(x)=x^4$\nC. $f(x)=e^x$\nD. $f(x)=\\cos x$\n\n7. 已知函数 $f(x)=\\frac{1}{ax-1}+e^x\\cos x$，若 $f'(0)=-1$，则 $a=\\underline{\\hspace{2cm}}$。\n\n8. 已知 $y=f(x)$ 是可导函数，如图，直线 $y=kx+2$ 是曲线 $y=f(x)$ 在 $x=3$ 处的切线。若 $g(x)=xf(x)$，$g'(x)$ 是 $g(x)$ 的导函数，则 $g'(3)=\\underline{\\hspace{2cm}}$。\n\n![函数曲线与切线示意图](figure:fig1)\n\n9. （13分）已知函数 $f(x)$ 的导函数为 $f'(x)$，且满足 $f(x)=2xf'(e)+\\ln x$。求：\n（1）$f'(e)$ 及 $f(e)$ 的值；（5分）\n（2）$f(x)$ 的图象在点 $\\left(e^2,f(e^2)\\right)$ 处的切线方程。（8分）",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        646,
+        473,
+        808,
+        698
+      ],
+      "caption": "函数 $y=f(x)$ 及其在 $x=3$ 处的切线 $y=kx+2$",
+      "src": "book/typeset/practice-a/figures/025-fig1.webp",
+      "kind": "source-detail",
+      "width": 281,
+      "height": 552
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/025.webp",
+    "sha256": "0d969540cd4da0f6bd737369a5a10746a785ad2dc3743a79976a12f17f3dc733"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6590,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5704
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11058
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

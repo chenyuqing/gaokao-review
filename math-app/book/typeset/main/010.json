@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 10,
+  "kind": "transcription",
+  "markdown": "# 第 2 讲 常用逻辑用语\n\n**课标要求** 1. 理解充分条件、必要条件、充要条件的意义。 2. 理解全称量词与存在量词的意义；能正确地对全称量词命题和存在量词命题进行否定。\n\n## 必备知识 自主排查\n\n### 知识梳理\n\n1. 充分条件、必要条件与充要条件\n\n| 命题真假 | “若 $p$，则 $q$”为真命题 | “若 $p$，则 $q$”为假命题 | “若 $p$，则 $q$”和“若 $q$，则 $p$”都是真命题 |\n| --- | --- | --- | --- |\n| 推出关系 | $p \\Rightarrow q$ | $p \\nRightarrow q$ | $p \\Leftrightarrow q$ |\n| 条件关系 | $p$ 是 $q$ 的 $\\boxed{1}$ 条件<br>$q$ 是 $p$ 的 $\\boxed{2}$ 条件 | $p$ 不是 $q$ 的 $\\boxed{3}$ 条件<br>$q$ 不是 $p$ 的 $\\boxed{4}$ 条件 | $p$ 是 $q$ 的 $\\boxed{5}$ 条件 |\n\n2. 全称量词与存在量词\n\n全称量词：短语“所有的”“任意一个”在逻辑中通常叫做全称量词，并用符号“$\\forall$”表示。\n\n存在量词：短语“存在一个”“至少有一个”在逻辑中通常叫做存在量词，并用符号“$\\exists$”表示。\n\n3. 全称量词命题和存在量词命题的否定\n\n| 名称 | 全称量词命题 | 存在量词命题 |\n| --- | --- | --- |\n| 结构 | 对 $M$ 中任意一个 $x$，$p(x)$ 成立 | 存在 $M$ 中的元素 $x$，$p(x)$ 成立 |\n| 简记 | $\\forall x \\in M, p(x)$ | $\\exists x \\in M, p(x)$ |\n| 否定 | $\\boxed{6}$ | $\\boxed{7}$ |\n\n**提醒** 含有一个量词的命题的否定规律是“改量词，否结论”，即两变一不变，量词与结论变，条件不变。\n\n**常用结论**\n\n1. 若条件 $p, q$ 以集合的形式出现，即 $A = \\{x \\mid p(x)\\}$，$B = \\{x \\mid q(x)\\}$，则：\n\n(1) 若 $A \\subseteq B$，则 $p$ 是 $q$ 的充分条件，$q$ 是 $p$ 的必要条件；\n\n(2) 若 $A \\subsetneq B$，则 $p$ 是 $q$ 的充分不必要条件，$q$ 是 $p$ 的必要不充分条件；\n\n(3) 若 $A = B$，则 $p$ 是 $q$ 的充要条件。\n\n2. $p$ 是 $q$ 的充分不必要条件，等价于 $\\neg q$ 是 $\\neg p$ 的充分不必要条件。\n\n3. 命题 $p$ 和 $\\neg p$ 的真假性相反，若判断一个命题的真假有困难，可判断此命题否定的真假。\n\n### 自我诊断\n\n1. 判断正误（正确的打“√”，错误的打“×”）\n\n(1) 全称量词命题一定含有全称量词。（ ）\n\n(2) “有些三角形中三个内角相等”是存在量词命题。（ ）\n\n(3) 当 $q$ 是 $p$ 的必要条件时，则 $p$ 是 $q$ 的充分条件。（ ）\n\n(4) 已知集合 $A, B$，$A \\cup B = A \\cap B$ 的充要条件是 $A = B$。（ ）\n\n2. 命题 $p: \\forall x \\in \\{x \\mid 0 \\leqslant x \\leqslant 2\\}, x^2 + 1 \\geqslant 1$，则 $p$ 的否定是（ ）\n\nA. $\\forall x \\notin \\{x \\mid 0 \\leqslant x \\leqslant 2\\}, x^2 + 1 < 1$\n\nB. $\\forall x \\in \\{x \\mid 0 \\leqslant x \\leqslant 2\\}, x^2 + 1 < 1$\n\nC. $\\exists x \\notin \\{x \\mid 0 \\leqslant x \\leqslant 2\\}, x^2 + 1 < 1$\n\nD. $\\exists x \\in \\{x \\mid 0 \\leqslant x \\leqslant 2\\}, x^2 + 1 < 1$\n\n3. (2025·天津卷) 设 $x \\in \\mathbf{R}$，“$x = 0$”是“$\\sin 2x = 0$”的（ ）\n\nA. 充分不必要条件\n\nB. 必要不充分条件\n\nC. 充要条件\n\nD. 既不充分也不必要条件",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/010.webp",
+    "sha256": "9a4283548606a0b4b136786666be1b450e6f9dc3b180832acb58b9cf9c15348c"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-qwen3-8-max",
+    "usage": {
+      "completion_tokens": 6592,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5329,
+        "text_tokens": 1262
+      },
+      "prompt_tokens": 2861,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "image_tokens": 2522,
+        "text_tokens": 339
+      },
+      "total_tokens": 9453
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

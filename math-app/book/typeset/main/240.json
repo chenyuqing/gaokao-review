@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 240,
+  "kind": "transcription",
+  "markdown": "(2)(2025·北京卷)已知$(1-2x)^4=a_0-2a_1x+4a_2x^2-8a_3x^3+16a_4x^4$，则$a_0=\\underline{\\qquad}$；$a_1+a_2+a_3+a_4=\\underline{\\qquad}$。\n\n【感悟进阶】　在使用赋值法求展开式中各项系数的和时，令$x,y$等于多少，应视具体情况而定，一般取$1,-1,0$。如：\n(1)形如$(ax+b)^n(a,b\\in\\mathbf R)$的式子，求其展开式的各项系数之和，只需令$x=1$即可；\n(2)形如$(ax+by)^n(a,b\\in\\mathbf R)$的式子，求其展开式的各项系数之和，只需令$x=y=1$即可。\n\n**训练**　（2025·河北“五个一”名校联盟联考）关于$(x-y-z)^6$的展开式，下列判断正确的是（　　）\nA. 该展开式各项的系数之和为$-1$\nB. 该展开式各项系数的绝对值之和为720\nC. 该展开式中含$x^3$的各项系数之和为$-160$\nD. 该展开式中不含字母$y$的各项系数之和为64\n\n### 考点三　二项式系数的最值问题\n\n**例5**　（2024·全国甲卷）$(\\frac{1}{3}+x)^{10}$的展开式中，各项系数中的最大值为$\\underline{\\qquad}$。\n\n【感悟进阶】　二项展开式系数最大项的求法\n如求$(a+bx)^n(a,b\\in\\mathbf R)$的展开式中系数最大的项，一般是采用待定系数法，设展开式各项系数分别为$A_1,A_2,\\cdots,A_{n+1}$，若第$k$项系数最大，则\n$$\n\\begin{cases}\nA_k\\ge A_{k-1},\\\\\nA_k\\ge A_{k+1},\n\\end{cases}\n$$\n从而解得$k$。\n\n**训练**　已知$(x^3+\\frac{a}{x})^6(a>0)$的展开式中唯有第5项的系数最大，则$a$的取值范围是$\\underline{\\qquad}$。\n\n**温馨提示**　巩固提升　请做：第十章 第3讲\n\n## 微拓展 / 杨辉三角\n\n杨辉三角在我国南宋数学家杨辉1261年所著的《详解九章算法》一书中被记载。\n\n![杨辉三角数阵示意图](figure:fig1)\n\n| 行 | 数阵 |\n| --- | --- |\n| 第0行 | $1$ |\n| 第1行 | $1\\quad 1$ |\n| 第2行 | $1\\quad 2\\quad 1$ |\n| 第3行 | $1\\quad 3\\quad 3\\quad 1$ |\n| 第4行 | $1\\quad 4\\quad 6\\quad 4\\quad 1$ |\n| 第5行 | $1\\quad 5\\quad 10\\quad 10\\quad 5\\quad 1$ |\n| 第6行 | $1\\quad 6\\quad 15\\quad 20\\quad 15\\quad 6\\quad 1$ |\n| $\\vdots$ | $\\vdots$ |\n| 第$n-1$行 | $1\\quad C_{n-1}^{1}\\quad C_{n-1}^{2}\\quad \\cdots\\quad C_{n-1}^{r-1}\\quad C_{n-1}^{r}\\quad \\cdots\\quad C_{n-1}^{n-2}\\quad 1$ |\n| 第$n$行 | $1\\quad C_n^1\\quad C_n^2\\quad \\cdots\\quad C_n^{r-1}\\quad C_n^r\\quad \\cdots\\quad C_n^{n-1}\\quad 1$ |\n| $\\vdots$ | $\\vdots$ |\n\n杨辉三角的常见性质：\n(1)每一行都是对称的，且两端的数都是1。\n(2)从第2行起，不在两端的任意一个数，都等于它肩上的两个数相加，即$C_n^r=C_{n-1}^{r-1}+C_{n-1}^r$。\n(3)当$r<\\frac{n+1}{2}$时，数是逐渐变大的；\n当$r>\\frac{n+1}{2}$时，数是逐渐变小的。\n(4)当$n$是偶数时，中间一项最大，当$n$是奇数时，中间两项相等且最大。\n(5)第$n$行数的和为$2^n$，即$C_n^0+C_n^1+C_n^2+\\cdots+C_n^n=2^n$。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        310,
+        490,
+        665,
+        690
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/240-fig1.webp",
+      "kind": "source-detail",
+      "width": 627,
+      "height": 524,
+      "sourceDetail": "book/typeset/main/figures/240-fig1.webp",
+      "cropPixels": [
+        533,
+        1183,
+        1160,
+        1707
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/240.webp",
+    "sha256": "b0935ee585ab78d0dcd9faf042ef93951f15209d392e2aafcab3f506a0113959"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19526,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 20877
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

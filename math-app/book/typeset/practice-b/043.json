@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 43,
+  "kind": "transcription",
+  "markdown": "# 周测八\n（满分：100分 时间：80分钟）\n\n一、单项选择题（本题共6小题，每小题5分，共30分。在每小题给出的四个选项中，只有一项是符合题目要求的。）\n1. 下列函数中，定义域为 $\\mathbf{R}$ 且最小正周期为 $\\pi$ 的偶函数是 （ ）\nA. $f(x)=\\sin x\\cos x$    B. $f(x)=\\tan x$\nC. $f(x)=\\cos^2 x-\\sin^2 x$    D. $f(x)=\\lvert\\sin 2x\\rvert$\n2. 已知某简谐振动的振动方程是 $f(x)=A\\sin(\\omega x+\\varphi)+B(A>0,\\omega>0)$，该方程的部分图象如图. 经测量，振幅为$\\sqrt{3}$. 若图中的最高点 $D$ 与最低点 $E,F$ 为某等腰三角形的顶点，则振动的频率是 （ ）\n![第2题简谐振动图象](figure:fig1)\nA. 0.125    B. 0.25\nC. 0.4    D. 0.5\n3. 已知 $a=\\sin\\frac{6\\pi}{7},b=\\sin\\frac{4\\pi}{7},c=\\cos\\frac{3\\pi}{14}$，则 $a,b,c$ 的大小关系为 （ ）\nA. $a>b>c$    B. $c>b>a$\nC. $c>a>b$    D. $b>c>a$\n4. 已知函数 $f(x)=A\\sin(\\omega x+\\varphi)\\left(A>0,\\omega>0,\\lvert\\varphi\\rvert<\\frac{\\pi}{2}\\right)$ 的部分图象如图所示，则 $f(x)$ 的解析式是 （ ）\n![第4题三角函数图象](figure:fig2)\nA. $f(x)=2\\sin\\left(\\pi x+\\frac{\\pi}{6}\\right)$\nB. $f(x)=2\\sin\\left(2\\pi x+\\frac{\\pi}{6}\\right)$\nC. $f(x)=2\\sin\\left(\\pi x+\\frac{\\pi}{3}\\right)$\nD. $f(x)=2\\sin\\left(2\\pi x+\\frac{\\pi}{3}\\right)$\n5. 已知函数 $f(x)=\\sin(\\omega x+\\varphi)(\\omega>0,0<\\varphi<\\pi)$ 图象上相邻的两条对称轴之间的距离为3，且对 $\\forall x\\in\\mathbf{R},f(1-x)=f(x+3)$ 恒成立，则 $\\varphi=$ （ ）\nA. $\\frac{\\pi}{6}$    B. $\\frac{\\pi}{3}$    C. $\\frac{2\\pi}{3}$    D. $\\frac{5\\pi}{6}$\n6. 已知函数 $f(x)=2\\sin(\\omega x+\\varphi)\\left(\\omega>0,\\lvert\\varphi\\rvert<\\frac{\\pi}{2}\\right)$ 的图象过点 $B(0,-1)$，且在区间 $\\left(\\frac{\\pi}{18},\\frac{\\pi}{3}\\right)$ 上单调，$f(x)$ 的图象向左平移 $\\pi$ 个单位长度后和原来的图象重合. 当 $x_1,x_2\\in\\left(-\\frac{17\\pi}{12},-\\frac{2\\pi}{3}\\right)$，且 $x_1\\ne x_2$ 时，$f(x_1)=f(x_2)$，则 $f(x_1+x_2)=$ （ ）\nA. $\\sqrt{3}$    B. $-\\sqrt{2}$    C. 1    D. -1\n\n二、多项选择题（本题共2小题，每小题6分，共12分。在每小题给出的选项中，有多项符合题目要求。全部选对的得6分，部分选对的得部分分，有选错的得0分。）\n7. （2026·深圳模拟）已知函数 $f(x)=2\\sin\\left(x+\\frac{\\pi}{4}\\right)\\cdot\\cos\\left(x+\\frac{\\pi}{4}\\right)$，则 （ ）\nA. $f(x)$ 的最大值为1\nB. $f(x)$ 的最小正周期为 $\\pi$\nC. $f(x)$ 在 $\\left(0,\\frac{\\pi}{2}\\right)$ 上单调递增\nD. $f(x)$ 的图象关于直线 $x=\\frac{\\pi}{4}$ 对称\n8. （2025·河南九师联盟模拟）已知函数 $f(x)=\\sin\\lvert x\\rvert+\\cos x$，$g(x)=\\sin x+\\sin 2x$，则 （ ）\nA. $f(x)$ 是一个周期函数\nB. $\\exists x_1,x_2\\in\\mathbf{R}$，$\\lvert f(x_1)-f(x_2)\\rvert>2$\nC. 方程 $f(x)=g(x)$ 在区间 $[0,2\\pi]$ 上有4个不同的解\nD. $\\exists x_0\\in\\mathbf{R}$，使得 $g(x_0)=2$\n\n三、填空题（本题共3小题，每小题5分，共15分。请把正确答案填在题中横线上。）\n9. 若 $\\tan x>\\tan\\frac{\\pi}{5}$ 且 $x$ 是第三象限角，则 $x$ 的取值范围是__________.\n10. 定义运算 $a*b$ 为：$a*b=\\begin{cases} a & (a\\le b),\\\\ b & (a>b),\\end{cases}$ 例如，$1*2=1$，则函数 $f(x)=\\sin x*\\cos x$ 的值域为__________.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        280,
+        165,
+        380,
+        230
+      ],
+      "caption": "第2题简谐振动图象",
+      "src": "book/typeset/practice-b/figures/043-fig1.webp",
+      "kind": "source-detail",
+      "width": 174,
+      "height": 160
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        285,
+        380,
+        390,
+        450
+      ],
+      "caption": "第4题三角函数图象",
+      "src": "book/typeset/practice-b/figures/043-fig2.webp",
+      "kind": "source-detail",
+      "width": 182,
+      "height": 172
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/043.webp",
+    "sha256": "388e9aaed7ebfebf604110e05aeb34cd1172595ac00d5ee1e5ca1754f083c4c6"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 10710,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9209
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 12061
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

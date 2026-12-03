@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 2,
+  "kind": "transcription",
+  "markdown": "第六章 数 列 425\n　　第1讲 数列的概念及简单表示法 425\n　　第3讲 等比数列 427\n　　第4讲 数列求和 429\n　　第6讲 培优课——数列中的综合问题 431\n\n第七章 立体几何与空间向量 433\n　　第1讲 基本立体图形及其表面积与体积 433\n　　第3讲 空间点、直线、平面之间的位置关系 435\n　　第5讲 空间直线、平面的垂直 437\n　　第6讲 几何法求空间角与距离 439\n　　第8讲 空间向量的应用(一) 441\n　　第10讲 培优课——翻折、探索、最值(范围) 443\n\n第八章 平面解析几何 445\n　　第1讲 直线的方程 445\n　　第3讲 圆的方程及位置关系 447\n　　周测十五 449\n　　第6讲 双曲线 453\n　　周测十六 455\n　　第9讲 培优课——求值、证明问题 457\n　　第11讲 培优课——最值(范围)问题 459\n\n第九章 统计与成对数据的统计分析 461\n　　第1讲 随机抽样、统计图表 461\n　　第3讲 成对数据的统计分析 463\n\n第十章 计数原理、概率、随机变量及其分布 467\n　　第1讲 两个计数原理、排列与组合 467\n　　第3讲 二项式定理 469\n　　第5讲 事件的相互独立性与条件概率、全概率公式 471\n　　第6讲 离散型随机变量的分布列及数字特征 473\n　　第8讲 培优课——统计与概率中的综合问题 475\n\n融合创新问题 479\n　　融合问题(一) 479\n　　新定义问题 481",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/002.webp",
+    "sha256": "a45445b761418ee605e9724bb08ecfbf5be8a4ab77008c47bbbf5c4ac4dc6f13"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 2946,
+      "completion_tokens_details": {
+        "reasoning_tokens": 2519
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 4297
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

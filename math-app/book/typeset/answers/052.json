@@ -1,0 +1,293 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 52,
+  "kind": "transcription",
+  "markdown": "$h=4$，则 $V_{\\text{圆台}}=V_{\\text{大圆锥}}-V_{\\text{小圆锥}}=\\frac{1}{3}\\pi(2r)^2h-\\frac{1}{3}\\pi r^2(h-2)=14\\pi$，解得 $r=\\sqrt{3}$.\n答案：$\\sqrt{3}$.\n2. 解析：如图，因为 $\\overrightarrow{PE}=\\frac{1}{3}\\overrightarrow{PD}$，所以 $V_{\\text{三棱锥}E-PAC}=\\frac{1}{3}V_{\\text{三棱锥}D-PAC}$.\n因为底面 $ABCD$ 是平行四边形，所以 $S_{\\triangle ABC}=S_{\\triangle ACD}$，所以 $V_{\\text{三棱锥}D-PAC}=V_{\\text{三棱锥}P-ACD}=\\frac{1}{2}V_2$，所以 $V_1=V_{\\text{三棱锥}E-PAC}=\\frac{1}{6}V_2$，所以 $\\frac{V_1}{V_2}=\\frac{1}{6}$.\n答案：$\\frac{1}{6}$.\n![页首三棱锥体积关系图](figure:fig0)\n\n第2讲 培优课——球的切、接\n[题型一]\n[例1]【解析】 连接 CE，PE.因为点D为线段PC的中点，PC⊥DE，则 CE=PE.又E为线段AB的中点，AC⊥BC，AB=2，则CE=AE=BE=PE=1，则该四面体的外接球球心为E，半径为1，体积为$\\frac{4\\pi}{3}$.\n![三棱锥外接球示意图](figure:fig1)\n【答案】 C\n[例2]【解析】 根据题意可得 $A'D\\perp A'E$，$A'D\\perp A'F$，$A'E\\perp A'F$，且 $A'E=A'F=1$，$A'D=2$，所以三棱锥 $A'-EFD$ 可补成一个长方体，如图所示，则三棱锥 $A'-EFD$ 的外接球即该长方体的外接球.设长方体外接球的半径为 $R$，可得 $2R=\\sqrt{1^2+1^2+2^2}=\\sqrt{6}$，所以 $R=\\frac{\\sqrt{6}}{2}$，所以球 $O$ 的体积 $V=\\frac{4}{3}\\pi R^3=\\frac{4}{3}\\pi\\cdot\\left(\\frac{\\sqrt{6}}{2}\\right)^3=\\sqrt{6}\\pi$.\n![长方体补形示意图](figure:fig2)\n【答案】 A\n[例3]【解析】 由题意作出圆台与球 $O$ 的轴截面如图，其中四边形 $ABCD$ 为圆台的轴截面.记圆台上底面圆的圆心为 $O_1$，半径为 $r$，圆台的高为 $h$，球 $O$ 的半径为 $R$，则 $4\\pi R^2=4\\pi$，得 $R=1$.连接 $OO_1$，$OC$，则 $OO_1^2+O_1C^2=OC^2$，即 $h^2+r^2=1$.①\n过点 $C$ 作 $CF\\perp AB$，交 $AB$ 于点 $F$，在 $Rt\\triangle BCF$ 中，$\\angle CBF=\\frac{\\pi}{3}$，$BF=1-r$，所以 $\\tan\\angle CBF=\\frac{CF}{BF}=\\frac{h}{1-r}=\\sqrt{3}$.②\n由①②及 $r<1$ 得 $r=\\frac{1}{2}$，$h=\\frac{\\sqrt{3}}{2}$，所以 $BC=1$，则圆台的侧面积 $S=\\pi\\left(1+\\frac{1}{2}\\right)\\times1=\\frac{3\\pi}{2}$.\n![圆台轴截面示意图](figure:fig3)\n【答案】 B\n[训练]\n1. 解析：选A.设圆锥的底面半径为 $r$，由于圆锥轴截面为正三角形，则外接球半径即为轴截面正三角形的外接圆半径，由正弦定理可得 $2=\\frac{2r}{\\sin60^\\circ}$，则 $r=\\frac{\\sqrt{3}}{2}$，易知该圆锥的高为 $h=\\sqrt{3}r=\\frac{3}{2}$，故该圆锥的体积 $V=\\frac{1}{3}\\pi r^2h=\\frac{1}{3}\\pi\\times\\frac{3}{4}\\times\\frac{3}{2}=\\frac{3\\pi}{8}$.\n2. 解析：选B.如图所示，$O_1$，$O_2$ 分别为上、下底面的外心，则外接球球心 $O$ 在线段 $O_1O_2$ 上，连接 $C'O_1$ 并延长交 $A'B'$ 于 $D_1$，连接 $CO$，并延长交 $AB$ 于 $D$.设等边三角形 $A'B'C'$ 的边长为 $a_1$，根据等边三角形面积公式 $S=\\frac{\\sqrt{3}}{4}a_1^2=3\\sqrt{3}$，得 $a_1=2\\sqrt{3}$，$O_1C'=\\frac{2}{3}C'D_1=\\frac{2}{3}\\times3=2$.设等边三角形 $ABC$ 的边长为 $a_2$，同理得 $a_2=4\\sqrt{3}$，$O_2C=\\frac{2}{3}CD=\\frac{2}{3}\\times6=4$，则 $OO_1+OO_2=O_1O_2=6$.设正三棱台的外接球的半径 $R$，得 $\\sqrt{R^2-O_1C'^2}+\\sqrt{R^2-O_2C^2}=6$，解得 $R^2=20$，即 $R=2\\sqrt{5}$.\n![正三棱台外接球示意图](figure:fig4)\n3. 解析：如图所示，可以将四棱锥 $E-ABCD$ 补形成一个长方体 $ADFG-BCEH$，故长方体的外接球即为四棱锥的外接球，$AE$ 的中点 $O$ 即为外接球球心，设四棱锥的外接球半径为 $R$，所以半径 $R=\\frac{1}{2}AE=\\frac{1}{2}\\sqrt{AB^2+BC^2+CE^2}=\\frac{1}{2}\\sqrt{6^2+4^2+4^2}=\\sqrt{17}$，所以该四棱锥的外接球的表面积 $S=4\\pi R^2=68\\pi$.\n答案：$68\\pi$.\n![四棱锥补形长方体示意图](figure:fig5)\n[题型二]\n[例4]【解析】 方法一（等体积法）：如图1，设 $O$ 为正四棱锥 $P-ABCD$ 的底面中心，$E$ 为 $BC$ 的中点，连接 $PO$，$OE$，$PE$，则 $PO$ 为正四棱锥的高，$PE$ 为侧面三角形 $PBC$ 的高，因为 $BC=2$，$PB=\\sqrt{5}$，所以 $PE=\\sqrt{(\\sqrt{5})^2-1^2}=2$，则 $PO=\\sqrt{2^2-1^2}=\\sqrt{3}$，设该正四棱锥的内切球的半径为 $r$，则 $\\frac{1}{3}\\cdot S_{\\text{正四棱锥}ABCD}\\cdot PO=\\frac{1}{3}(S_{\\text{正四棱锥}ABCD}+4S_{\\triangle PBC})r$，即 $\\frac{1}{3}\\times4\\times\\sqrt{3}=\\frac{1}{3}\\times\\left(4+4\\times\\frac{1}{2}\\times2\\times2\\right)r$，解得 $r=\\frac{\\sqrt{3}}{3}$，故该正四棱锥的内切球的体积 $V=\\frac{4}{3}\\pi\\times\\left(\\frac{\\sqrt{3}}{3}\\right)^3=\\frac{4\\sqrt{3}\\pi}{27}$.\n![正四棱锥内切球图1](figure:fig6)\n方法二（几何法）：如图2，连接 $AC$，$BD$，交于点 $H$，取 $BC$ 的中点 $G$，连接 $HG$，$PH$，$PG$，则 $PH\\perp$ 平面 $ABCD$，$PG\\perp BC$，因为正四棱锥的\n![正四棱锥内切球图2](figure:fig7)\n侧棱长为 $\\sqrt{5}$，底面边长为 $2$，所以 $PG=\\sqrt{(\\sqrt{5})^2-1^2}=2$，$PH=\\sqrt{2^2-1^2}=\\sqrt{3}$，所以在 $Rt\\triangle PHG$ 中，$\\sin\\angle HPG=\\frac{HG}{PG}=\\frac{1}{2}$，所以 $\\angle HPG=\\frac{\\pi}{6}$.\n设该正四棱锥的内切球的半径为 $r$，内切球的球心为 $O$，过点 $O$ 作 $OQ\\perp PG$ 于点 $Q$，则 $OH=OQ=r$，$PO=2r$，所以 $PO+OH=3r=\\sqrt{3}$，解得 $r=\\frac{\\sqrt{3}}{3}$，故该正四棱锥的内切球的体积 $V=\\frac{4}{3}\\pi\\times\\left(\\frac{\\sqrt{3}}{3}\\right)^3=\\frac{4\\sqrt{3}\\pi}{27}$.\n【答案】 B\n[训练]\n1. 解析：选D.如图，四边形 $PAP'B$ 为该几何体的轴截面，则四边形 $PAP'B$ 的内切圆的半径即为该几何体内切球的半径，设内切球的半径为 $r$，由 $OP=OA=1$，得 $r=\\frac{\\sqrt{2}}{2}$，则 $V_2=\\frac{4}{3}\\pi r^3=\\frac{\\sqrt{2}\\pi}{3}$，$V_1=2\\times\\frac{1}{3}\\pi\\times1^2\\times1=\\frac{2\\pi}{3}$，所以 $V_1:V_2=\\sqrt{2}:1$.\n\n2. 解析：选C.设球的半径为 $R$，由 $\\frac{4}{3}\\pi R^3=\\frac{4\\pi}{3}$，得 $R=1$.因为球与正三棱柱的三个侧面和两个底面都相切，所以正三棱柱的高等于球的直径 $2$，正三棱柱的底面三角形的内切圆的半径等于球的半径 $1$.设正三棱柱的底面正三角形的边长为 $a$，则 $a\\times\\sin\\frac{\\pi}{3}\\times\\frac{1}{3}=1$，所以 $a=2\\sqrt{3}$，所以这个正三棱柱的体积 $V=\\frac{\\sqrt{3}}{4}\\times(2\\sqrt{3})^2\\times2=6\\sqrt{3}$.\n一题一课 深析球的切、接\n[探究一]\n[例1]【解析】 设底面 $ABC$ 的外接圆的圆心为 $O_1$，连接 $PO$，$AO$，延长 $AO$ 交 $BC$ 于点 $N$，球 $H$ 与棱 $PA$，$BC$ 分别切于点 $M$，$N$，连接 $HM$，$HN$，设球 $H$ 的半径为 $r$，则 $AO=\\frac{2}{3}\\times\\frac{\\sqrt{3}}{2}\\times2\\sqrt{3}=2$，$ON=\\frac{\\sqrt{3}}{2}\\times2\\sqrt{3}-2=1$，而 $PO\\perp$ 底面 $ABC$，所以 $PO\\perp AO$，可得 $PO=\\sqrt{8-4}=2$，在 $Rt\\triangle ONH$ 中，$OH=\\sqrt{r^2-1},1<r<2$，在 $Rt\\triangle PMH$ 中，$PM=MH=r$，$PH=\\sqrt{2}r$，所以 $PO=PH+OH$，即有 $2=\\sqrt{2}r+\\sqrt{r^2-1}$，解得 $r=2\\sqrt{2}-\\sqrt{3}$.\n![球与棱相切示意图](figure:fig9)\n【答案】 $2\\sqrt{2}-\\sqrt{3}$\n[探究二]\n[例2]【解析】 （1）当两个铁球如图放置时，铁球半径最大.圆柱的底面半径为 $4\\mathrm{cm}$，设铁球的半径为 $r$，且 $r<4$，由圆柱与球的性质知 $AB^2=(2r)^2=(8-2r)^2+(9-2r)^2$，即 $4r^2-68r+145=$\n![圆柱内两球示意图](figure:fig10)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        247.553,
+        340.391,
+        351.18,
+        400.651
+      ],
+      "caption": "三棱锥外接球示意图",
+      "src": "book/typeset/answers/figures/052-fig1.svg",
+      "kind": "source-trace",
+      "width": 180,
+      "height": 148,
+      "sourceDetail": "book/typeset/answers/figures/052-fig1.webp",
+      "cropPixels": [
+        430,
+        836,
+        610,
+        984
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "8df55cf23811939d9cc38cc9317841c130be011be0ef93f0cbc5ff547d0dcb4e",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        260.219,
+        467.427,
+        351.18,
+        561.889
+      ],
+      "caption": "长方体补形示意图",
+      "src": "book/typeset/answers/figures/052-fig2.svg",
+      "kind": "source-trace",
+      "width": 158,
+      "height": 232,
+      "sourceDetail": "book/typeset/answers/figures/052-fig2.webp",
+      "cropPixels": [
+        452,
+        1148,
+        610,
+        1380
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "06c271ef6f96df270b10b2a67c6a7f957e25620c070a06fefddb5ca56548f8a3",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        237.191,
+        655.537,
+        351.18,
+        730.863
+      ],
+      "caption": "圆台轴截面示意图",
+      "src": "book/typeset/answers/figures/052-fig3.svg",
+      "kind": "source-trace",
+      "width": 198,
+      "height": 185,
+      "sourceDetail": "book/typeset/answers/figures/052-fig3.webp",
+      "cropPixels": [
+        412,
+        1610,
+        610,
+        1795
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "d20622fa86161736cf25a19a41e296e798b832c7c7e216f884dd8255dc3a5b97",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        519.286,
+        123.371,
+        648.82,
+        207.248
+      ],
+      "caption": "正三棱台外接球示意图",
+      "src": "book/typeset/answers/figures/052-fig4.svg",
+      "kind": "source-trace",
+      "width": 225,
+      "height": 206,
+      "sourceDetail": "book/typeset/answers/figures/052-fig4.webp",
+      "cropPixels": [
+        902,
+        303,
+        1127,
+        509
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "5e4999894109e9901b6c9c5f4cce5ce414a2b872f296a33065ddaf8d3eb98dfd",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        553.253,
+        394.544,
+        649.396,
+        477.606
+      ],
+      "caption": "四棱锥补形长方体示意图",
+      "src": "book/typeset/answers/figures/052-fig5.svg",
+      "kind": "source-trace",
+      "width": 167,
+      "height": 204,
+      "sourceDetail": "book/typeset/answers/figures/052-fig5.webp",
+      "cropPixels": [
+        961,
+        969,
+        1128,
+        1173
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "6a32aecb6e521f0b36512343d2e1f44b44995f801f46c7aadc00b0379b480509",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        551.526,
+        667.752,
+        648.82,
+        751.221
+      ],
+      "caption": "正四棱锥内切球图1",
+      "src": "book/typeset/answers/figures/052-fig6.svg",
+      "kind": "source-trace",
+      "width": 169,
+      "height": 205,
+      "sourceDetail": "book/typeset/answers/figures/052-fig6.webp",
+      "cropPixels": [
+        958,
+        1640,
+        1127,
+        1845
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "22ec54ee9c2dd7cf685b2d0bb4b94dfaeae0ea07c323052304cd0e95451fb2ca",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        553.828,
+        869.707,
+        648.82,
+        954.805
+      ],
+      "caption": "正四棱锥内切球图2",
+      "src": "book/typeset/answers/figures/052-fig7.svg",
+      "kind": "source-trace",
+      "width": 165,
+      "height": 209,
+      "sourceDetail": "book/typeset/answers/figures/052-fig7.webp",
+      "cropPixels": [
+        962,
+        2136,
+        1127,
+        2345
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "c9c3978a64db9978015733ce877a7d31fb991bf3bf309b3aef7281e398772214",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig9",
+      "bbox": [
+        833.045,
+        564.739,
+        956.822,
+        659.202
+      ],
+      "caption": "球与棱相切示意图",
+      "src": "book/typeset/answers/figures/052-fig9.svg",
+      "kind": "source-trace",
+      "width": 215,
+      "height": 232,
+      "sourceDetail": "book/typeset/answers/figures/052-fig9.webp",
+      "cropPixels": [
+        1447,
+        1387,
+        1662,
+        1619
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "51013cfcf1a5f2a96430df8cc92defdf3b5195cbbe1c33571ff53685945946b4",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig10",
+      "bbox": [
+        860.104,
+        867.264,
+        956.822,
+        940.554
+      ],
+      "caption": "圆柱内两球示意图",
+      "src": "book/typeset/answers/figures/052-fig10.svg",
+      "kind": "source-trace",
+      "width": 168,
+      "height": 180,
+      "sourceDetail": "book/typeset/answers/figures/052-fig10.webp",
+      "cropPixels": [
+        1494,
+        2130,
+        1662,
+        2310
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "3013cb454719e4485e5ae6c934cfd26688bfa4a51afffa6a3200e1fa0aab4232",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig0",
+      "src": "book/typeset/answers/figures/052-fig0.svg",
+      "sourceDetail": "book/typeset/answers/figures/052-fig0.webp",
+      "kind": "source-trace",
+      "width": 235,
+      "height": 250,
+      "cropPixels": [
+        374,
+        240,
+        609,
+        490
+      ],
+      "bbox": [
+        215.314,
+        97.72,
+        350.604,
+        199.511
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "caption": "页首三棱锥体积关系图",
+      "traceSourceSha256": "ba7ae1ca78d3d320cf10466d441c15683e6a1d62c48e2d1e6afefad48f4691ec",
+      "traceVersion": 2
+    }
+  ],
+  "uncertain": [
+    "中栏第2题 OO1+OO2=O1O2=6 处字迹较模糊",
+    "右栏[例2]末尾 4r^2-68r+145= 处疑似被裁切或模糊"
+  ],
+  "source": {
+    "asset": "book/answers/pages/052.webp",
+    "sha256": "316a2727e73b520680c05ccbc4a8ea0e9f3637f3491b1dea1d0381edec22df20"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 14959,
+      "completion_tokens_details": {
+        "reasoning_tokens": 11466
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 16310
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      "按原页重配十幅图：补回页首体积关系图，移除原页没有的fig8，纠正其余错位裁剪；核正页首比例与体积符号。页尾等式接下一页，未补写。"
+    ]
+  },
+  "formatCorrections": [
+    "按原页重配十幅图：补回页首体积关系图，移除原页没有的fig8，纠正其余错位裁剪；核正页首比例与体积符号。页尾等式接下一页，未补写。"
+  ]
+}

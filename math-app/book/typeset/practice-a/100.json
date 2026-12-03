@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 100,
+  "kind": "transcription",
+  "markdown": "### B 综合运用\n\n10. (2026·焦作模拟)为了抒写乡村发展故事、展望乡村振兴图景、演绎民众身边日常、唱出百姓幸福心声，某地组织了2025年“美丽乡村”节目汇演，共有舞蹈、歌曲、戏曲、小品、器乐、非遗展演六个节目，则歌曲和戏曲节目相邻，且歌曲和戏曲都在器乐节目前面演出的概率为（ ）\n\nA. $\\frac{1}{6}$ \\quad B. $\\frac{3}{20}$\n\nC. $\\frac{1}{10}$ \\quad D. $\\frac{7}{60}$\n\n11. (多选)将一枚质地均匀的硬币连续抛掷两次，分别记录下每次抛掷的结果，记事件 $A=$ “正面向上的次数大于反面向上的次数”，事件 $B_i=$ “第 $i$ 次抛掷的结果为正面向上”（其中 $i=1,2$），则有（ ）\n\nA. 事件 $B_1$ 与事件 $B_2$ 不是对立事件\n\nB. 事件 $A$ 与事件 $B_1$ 是互斥事件\n\nC. $P(A\\cup B_1)<P(B_1\\cup B_2)$\n\nD. $P(A\\cap B_1)=P(B_1\\cap B_2)$\n\n12. (2025·湖北华大新高考联盟)某站台经过统计发现，一号列车准点到站的概率为 $\\frac{1}{3}$，二号列车准点到站的概率为 $\\frac{3}{4}$，一号列车准点到站或者二号列车不准点到站的概率为 $\\frac{1}{2}$，记“一号列车准点到站且二号列车不准点到站”为事件 $A$，“一号列车不准点到站且二号列车准点到站”为事件 $B$，则 $P(A+B)=$ ______.\n\n13. (13分)(2026·青岛模拟)某工厂的某种产品成箱包装，每箱20件，每箱产品在交付用户之前都要从中随机抽出 $m(2\\le m\\le 19,m\\in\\mathbf{Z})$ 件进行检验，假设每箱产品中均恰有2件不合格品.\n\n(1)若 $m=2$，求检验一箱产品时恰好抽到1件不合格品的概率；(4分)\n\n(2)若检验一箱产品时至少抽到1件不合格品的概率大于0.5，求 $m$ 的最小值.(9分)\n\n### C 素养提升\n\n14. (文化情境)著名数学家欧几里得的《几何原本》中曾谈到：任何一个大于1的整数要么是质数，要么可以写成一系列质数的积，例如 $60=2\\times2\\times3\\times5$. 已知 $315=a_1\\times a_2\\times\\cdots\\times a_n$，且 $a_1,a_2,a_3,\\cdots,a_n$ 均为质数，若从 $a_1,a_2,a_3,\\cdots,a_n$ 中任选2个构成两位数 $\\overline{a_i a_j}(1\\le i<j\\le n)$，则 $\\overline{a_i a_j}$ 的十位数字 $a_i$ 与个位数字 $a_j$ 不相等的概率为 ______.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/100.webp",
+    "sha256": "821b455a758717d58af86c8495fa50ce5eb8d3d802630d21ae468f60eb74348a"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 5038,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4264
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 6389
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

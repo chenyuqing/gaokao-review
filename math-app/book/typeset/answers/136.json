@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 136,
+  "kind": "transcription",
+  "markdown": "9. 解:(1)因为 $A(1,1),B(2,1),D(4,5)$,所以\n$\\overrightarrow{AB}=(1,0),\\overrightarrow{AD}=(3,4),\\overrightarrow{BD}=(2,4)$,又易\n知 $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{AD}=(1,0)+(3,4)=(4,4)$,\n所以 $AC=\\lvert\\overrightarrow{AC}\\rvert=\\sqrt{4^2+4^2}=4\\sqrt{2},BD=\\lvert\\overrightarrow{BD}\\rvert=\\sqrt{2^2+4^2}=2\\sqrt{5}$.\n(2)点 $P$ 在 $\\triangle ABD$ 的外部.理由如下:设 $BD$\n的中点为 $E$,则 $E(3,3)$,又 $A(1,1)$,所以 $\\overrightarrow{AE}=(2,2)$,又 $\\overrightarrow{AP}=(3,3)$,所以 $\\overrightarrow{AP}=\\frac32\\overrightarrow{AE}$.\n由 $\\frac32>1$ 知点 $P$ 在 $AE$ 的延长线上,所以点\n$P$ 在 $\\triangle ABD$ 的外部.\n\n10. 解析:选 B. 由题意知,$\\overrightarrow{OC}\\cdot\\overrightarrow{AC}-\\overrightarrow{OA}\\cdot\\overrightarrow{AC}=(\\overrightarrow{OC}-\\overrightarrow{OA})\\cdot\\overrightarrow{AC}=\\overrightarrow{AC}\\cdot\\overrightarrow{AC}=\\overrightarrow{AC}^2=2$,则\n$\\lvert\\overrightarrow{AC}\\rvert=\\sqrt2$.易知点 $C$ 的轨迹是以 $A$ 为圆心,\n$\\sqrt2$ 为半径的圆(除去圆与直线 $AB$ 的交点),\n如图,![第10题示意图](figure:col1-fig1)当直线 $BC$ 与圆 $A$ 相切时,$\\angle ABC$ 取得\n最大值,此时 $AC\\perp BC$,根据勾股定理得 $\\lvert\\overrightarrow{BC}\\rvert=\\sqrt{\\lvert\\overrightarrow{AB}\\rvert^2-\\lvert\\overrightarrow{AC}\\rvert^2}=\\sqrt2$,则 $\\triangle ABC$ 为等腰\n直角三角形,$\\angle ABC=\\frac{\\pi}{4}$.\n\n11. 解析:选 B. 过点 $M$ 作\n$MP\\parallel BC$,分别交直线\n$AB,AC$ 于点 $P,Q$,连接\n$AM$,如图所示,![第11题几何示意图](figure:col1-fig2)设 $\\overrightarrow{AM}=x\\overrightarrow{AP}+y\\overrightarrow{AQ}$,可得 $x+y=1$.\n设 $\\overrightarrow{AP}=k\\overrightarrow{AB},\\overrightarrow{AQ}=k\\overrightarrow{AC}$,则 $\\overrightarrow{BM}=\\overrightarrow{AM}-\\overrightarrow{AB}=(kx-1)\\overrightarrow{AB}+ky\\overrightarrow{AC}$,因为 $\\overrightarrow{BM}=\\lambda\\overrightarrow{AB}+\\mu\\overrightarrow{AC}$,所以 $\\lambda+\\mu=kx-1+ky=k-1$,由图可知,当 $PM$ 与半圆 $BC$ 相切时,$k$ 取得最大值,\n由 $AB=2,BE=\\frac{1}{\\sin\\frac{\\pi}{3}}=\\frac{2\\sqrt3}{3}$,可得 $AE=2+\\frac{2\\sqrt3}{3}=\\frac{6+2\\sqrt3}{3}$,此时 $k=\\frac{AE}{AB}=\\frac{3+\\sqrt3}{3}$,即 $k$ 的最大值为 $\\frac{3+\\sqrt3}{3}$,所以 $\\lambda+\\mu$ 的最大值为 $\\frac{\\sqrt3}{3}$.\n\n12. 解析:由 $\\overrightarrow{BP}=\\overrightarrow{PC},\\overrightarrow{CQ}=2\\overrightarrow{QD}$,\n得 $\\overrightarrow{BP}=\\frac12\\overrightarrow{BC}=\\frac12\\overrightarrow{AD},\\overrightarrow{DQ}=\\frac13\\overrightarrow{DC}=\\frac13\\overrightarrow{AB}$,\n则 $\\overrightarrow{PQ}=\\overrightarrow{AQ}-\\overrightarrow{AP}=(\\overrightarrow{AD}+\\overrightarrow{DQ})-(\\overrightarrow{AB}+\\overrightarrow{BP})$\n$=\\overrightarrow{AD}+\\frac13\\overrightarrow{AB}-\\overrightarrow{AB}-\\frac12\\overrightarrow{AD}$\n$=-\\frac23\\overrightarrow{AB}+\\frac12\\overrightarrow{AD}$;\n连接 $AC$(图略),设 $\\angle BAC=\\varphi,\\angle BAP=\\theta\\in(0,\\varphi)$ 且 $\\tan\\varphi=\\frac23\\in(\\frac{\\sqrt3}{3},1)$,即 $\\varphi\\in(\\frac{\\pi}{6},\\frac{\\pi}{4})$,因为 $\\angle PAQ=\\frac{\\pi}{4}$,则 $\\angle DAQ=\\frac{\\pi}{4}-\\theta$,\n所以 $\\lvert\\overrightarrow{AP}\\rvert=\\frac{3}{\\cos\\theta},\\lvert\\overrightarrow{AQ}\\rvert=\\frac{2}{\\cos(\\frac{\\pi}{4}-\\theta)}$,所\n以 $\\overrightarrow{AP}\\cdot\\overrightarrow{AQ}=\\lvert\\overrightarrow{AP}\\rvert\\lvert\\overrightarrow{AQ}\\rvert\\cos\\angle PAQ=\\frac{3}{\\cos\\theta}\\times\\frac{2}{\\cos(\\frac{\\pi}{4}-\\theta)}\\times\\frac{\\sqrt2}{2}=\\frac{6}{\\cos^2\\theta+\\sin\\theta\\cos\\theta}=$\n\n$$\n\\frac{6}{\\frac{\\cos2\\theta+1}{2}+\\frac{\\sin2\\theta}{2}}=\\frac{12}{\\sqrt2\\sin\\left(2\\theta+\\frac{\\pi}{4}\\right)+1},\n$$\n而\n$$\n2\\theta+\\frac{\\pi}{4}\\in\\left(\\frac{\\pi}{4},2\\varphi+\\frac{\\pi}{4}\\right),\\quad 2\\varphi+\\frac{\\pi}{4}\\in\\left(\\frac{7\\pi}{12},\\frac{3\\pi}{4}\\right),\n$$\n所以当 $2\\theta+\\frac{\\pi}{4}=\\frac{\\pi}{2},\\theta=\\frac{\\pi}{8}$ 时，$\\sin\\left(2\\theta+\\frac{\\pi}{4}\\right)$ 取得最大值 $1$，此时 $\\overrightarrow{AP}\\cdot\\overrightarrow{AQ}$ 取得最小值为\n$$\n\\frac{12}{\\sqrt2+1}=12(\\sqrt2-1).\n$$\n答案：$-\\frac{2}{3}\\overrightarrow{AB}+\\frac{1}{2}\\overrightarrow{AD}\\quad 12(\\sqrt2-1)$\n\n13. 解：(1)证明：建立如图所示的平面直角坐标系.\n由题意可知 $\\lvert OB\\rvert=1$. 设 $\\angle COB=\\alpha$，则 $\\alpha\\in(0,\\pi)$，$A(-1,0)$，$B(1,0)$，$C(\\cos\\alpha,\\sin\\alpha)$，则\n$$\n\\overrightarrow{AC}=(\\cos\\alpha+1,\\sin\\alpha),\\quad\n\\overrightarrow{BC}=(\\cos\\alpha-1,\\sin\\alpha),\n$$\n所以\n$$\n\\overrightarrow{AC}\\cdot\\overrightarrow{BC}=\\cos^2\\alpha-1+\\sin^2\\alpha=1-1=0,\n$$\n故 $\\overrightarrow{AC}\\perp\\overrightarrow{BC}$，即 $AC\\perp BC$.\n\n![13题(2)平面直角坐标系示意图](figure:col2-fig1)\n\n(2)由题意得 $\\angle COB=\\frac{\\pi}{3}$，\n则 $C\\left(\\frac{1}{2},\\frac{\\sqrt3}{2}\\right)$，连接 $QO$，\n设 $\\angle QOB=\\beta$，则 $\\beta\\in\\left(\\frac{\\pi}{3},\\pi\\right)$，$Q(\\cos\\beta,\\sin\\beta)$.\n故 $\\overrightarrow{CB}=\\left(\\frac{1}{2},-\\frac{\\sqrt3}{2}\\right)$，$\\overrightarrow{QA}=(-1-\\cos\\beta,-\\sin\\beta)$，\n所以\n$$\n\\overrightarrow{QA}\\cdot\\overrightarrow{CB}\n=-\\frac{1}{2}-\\frac{1}{2}\\cos\\beta+\\frac{\\sqrt3}{2}\\sin\\beta\n=\\sin\\left(\\beta-\\frac{\\pi}{6}\\right)-\\frac{1}{2},\n$$\n由 $\\beta\\in\\left(\\frac{\\pi}{3},\\pi\\right)$，得 $\\beta-\\frac{\\pi}{6}\\in\\left(\\frac{\\pi}{6},\\frac{5\\pi}{6}\\right)$，当 $\\beta-\\frac{\\pi}{6}=\\frac{\\pi}{2}$，即 $\\beta=\\frac{2\\pi}{3}$ 时，\n$$\n(\\overrightarrow{QA}\\cdot\\overrightarrow{CB})_{\\max}=\\frac{1}{2},\n$$\n所以 $\\overrightarrow{QA}\\cdot\\overrightarrow{CB}$ 的最大值为 $\\frac{1}{2}$.\n\n14. 解析：因为 $f(\\boldsymbol{a}\\cdot\\boldsymbol{b})+f(\\boldsymbol{b}\\cdot\\boldsymbol{c})+f(\\boldsymbol{c}\\cdot\\boldsymbol{a})=0$，所以 $f(\\boldsymbol{a}\\cdot\\boldsymbol{b}),f(\\boldsymbol{b}\\cdot\\boldsymbol{c}),f(\\boldsymbol{c}\\cdot\\boldsymbol{a})$ 有1个为0，1个为1，1个为-1 或都为0.\n当 $f(\\boldsymbol{a}\\cdot\\boldsymbol{b})=f(\\boldsymbol{b}\\cdot\\boldsymbol{c})=f(\\boldsymbol{c}\\cdot\\boldsymbol{a})=0$ 时，$\\boldsymbol{a}\\cdot\\boldsymbol{b}=\\boldsymbol{b}\\cdot\\boldsymbol{c}=\\boldsymbol{c}\\cdot\\boldsymbol{a}=0$，即三个单位向量两两垂直，又 $\\boldsymbol{a},\\boldsymbol{b},\\boldsymbol{c}$ 是平面内的单位向量，故不满足题意；\n令 $f(\\boldsymbol{a}\\cdot\\boldsymbol{b})=1,f(\\boldsymbol{b}\\cdot\\boldsymbol{c})=0,f(\\boldsymbol{c}\\cdot\\boldsymbol{a})=-1$，即 $\\boldsymbol{a}\\cdot\\boldsymbol{b}>0,\\boldsymbol{b}\\cdot\\boldsymbol{c}=0,\\boldsymbol{c}\\cdot\\boldsymbol{a}<0$.\n方法一：设 $\\boldsymbol{b}=(1,0),\\boldsymbol{c}=(0,1),\\boldsymbol{a}=(\\cos\\theta,\\sin\\theta)\\left(\\theta\\in\\left(-\\frac{\\pi}{2},0\\right)\\right)$，\n则 $\\boldsymbol{a}+\\boldsymbol{b}+\\boldsymbol{c}=(1+\\cos\\theta,1+\\sin\\theta)$，\n故\n$$\n\\lvert \\boldsymbol{a}+\\boldsymbol{b}+\\boldsymbol{c}\\rvert^2\n=(1+\\cos\\theta)^2+(1+\\sin\\theta)^2\n=3+2\\cos\\theta+2\\sin\\theta\n=3+2\\sqrt2\\sin\\left(\\theta+\\frac{\\pi}{4}\\right),\n$$\n因为 $\\theta\\in\\left(-\\frac{\\pi}{2},0\\right)$，所以 $\\theta+\\frac{\\pi}{4}\\in\\left(-\\frac{\\pi}{4},\\frac{\\pi}{4}\\right)$，所以 $\\sin\\left(\\theta+\\frac{\\pi}{4}\\right)\\in\\left(-\\frac{\\sqrt2}{2},\\frac{\\sqrt2}{2}\\right)$，所以\n$3+2\\sqrt2\\sin\\left(\\theta+\\frac{\\pi}{4}\\right)\\in(1,5)$，故 $\\lvert \\boldsymbol{a}+\\boldsymbol{b}+\\boldsymbol{c}\\rvert$ 的取值范围是 $(1,\\sqrt5)$.\n方法二：设 $\\boldsymbol{b}=(1,0)$，$\\boldsymbol{c}=(0,1)$，在单位圆中作图如图所示，将 $\\boldsymbol{a}$ 的起点放在圆心 $O$ 处，则 $\\boldsymbol{a}$ 的终点在 $PQ$ 上（不包含 $P,Q$ 两【待核对：本页截断】\n\n![14题方法二单位圆示意图](figure:col2-fig2)\n\n点),计算可得 $\\lvert OQ\\rvert=1,\\lvert OM\\rvert=\\sqrt{5}$,假设 $\\boldsymbol{a}$ 的终点分别与 $P,Q$ 重合,则 $\\lvert \\boldsymbol{a}+\\boldsymbol{b}+\\boldsymbol{c}\\rvert$ 可取到临界值 $1,\\sqrt{5}$,故 $\\lvert \\boldsymbol{a}+\\boldsymbol{b}+\\boldsymbol{c}\\rvert$ 的取值范围是 $(1,\\sqrt{5})$.\n\n方法三: $\\lvert \\boldsymbol{a}+\\boldsymbol{b}+\\boldsymbol{c}\\rvert^2=\\lvert \\boldsymbol{a}\\rvert^2+\\lvert \\boldsymbol{b}\\rvert^2+\\lvert \\boldsymbol{c}\\rvert^2+2\\boldsymbol{a}\\cdot \\boldsymbol{b}+2\\boldsymbol{a}\\cdot \\boldsymbol{c}+2\\boldsymbol{b}\\cdot \\boldsymbol{c}=3+2\\boldsymbol{a}\\cdot(\\boldsymbol{b}+\\boldsymbol{c})=3+2\\lvert \\boldsymbol{a}\\rvert\\cdot\\lvert \\boldsymbol{b}+\\boldsymbol{c}\\rvert\\cdot\\cos\\langle \\boldsymbol{a},\\boldsymbol{b}+\\boldsymbol{c}\\rangle.$\n\n因为 $\\boldsymbol{a}\\cdot\\boldsymbol{b}>0$,所以 $0<\\langle \\boldsymbol{a},\\boldsymbol{b}\\rangle<\\frac{\\pi}{2}$,则 $\\frac{\\pi}{4}<\\langle \\boldsymbol{a},\\boldsymbol{b}+\\boldsymbol{c}\\rangle<\\frac{3\\pi}{4}$,故 $-\\frac{\\sqrt{2}}{2}<\\cos\\langle \\boldsymbol{a},\\boldsymbol{b}+\\boldsymbol{c}\\rangle<\\frac{\\sqrt{2}}{2}$,\n又 $\\boldsymbol{b}\\cdot \\boldsymbol{c}=0$,所以 $\\boldsymbol{b}\\perp \\boldsymbol{c}$,则 $\\lvert \\boldsymbol{b}+\\boldsymbol{c}\\rvert=\\sqrt{2}$,所以 $\\lvert \\boldsymbol{a}+\\boldsymbol{b}+\\boldsymbol{c}\\rvert^2=3+2\\sqrt{2}\\cos\\langle \\boldsymbol{a},\\boldsymbol{b}+\\boldsymbol{c}\\rangle\\in(1,5)$,\n故 $\\lvert \\boldsymbol{a}+\\boldsymbol{b}+\\boldsymbol{c}\\rvert$ 的取值范围是 $(1,\\sqrt{5})$.\n\n答案:$(1,\\sqrt{5})$\n\n## 第 5 讲 复 数\n\n1. 解析:选 D. 由题意得 $m=1$,则 $z_2=1+i$,因此 $z_1z_2=(-2+i)(1+i)=-3-i$.\n\n2. 解析:选 A. 由题意得 $z=-1+2i$,所以 $\\frac{5i}{z}=\\frac{5i}{-1+2i}=\\frac{5i(-1-2i)}{(-1+2i)(-1-2i)}=\\frac{10-5i}{5}=2-i$,\n则 $\\frac{5i}{z}$ 的虚部为 $-1$.\n\n3. 解析:选 C. 由 $z=1+i$,得 $\\bar{z}=1-i$,所以 $\\frac{2-2\\bar{z}}{z}=\\frac{2-2(1-i)}{1+i}=\\frac{2i}{1+i}=\\frac{2i(1-i)}{(1+i)(1-i)}=1+i$.\n\n4. 解析:选 C. 因为 $(m-i)^2=3+4i(m\\in \\mathbf{R})$,即 $m^2-2mi+i^2=m^2-1-2mi=3+4i$,所以 $m^2-1=3$ 且 $-2m=4$,解得 $m=-2$. 所以 $\\lvert 2+mi\\rvert=\\lvert 2-2i\\rvert=\\sqrt{2^2+(-2)^2}=2\\sqrt{2}$.\n\n5. 解析:选 D. 设 $z=x+yi(x,y\\in \\mathbf{R})$,因为 $\\lvert z-1\\rvert=2$,所以 $\\sqrt{(x-1)^2+y^2}=2$,则 $(x-1)^2+y^2=4$,表示以 $(1,0)$ 为圆心,2 为半径的圆,故复数 $z$ 所对应的点组成的图形的周长为 $2\\pi\\times2=4\\pi$.\n\n6. 解析:选 B. 将 $3+i$ 代入方程 $x^2-ax+b=0$,得 $8-3a+b+(6-a)i=0$,\n则 $\\begin{cases}8-3a+b=0,\\\\6-a=0,\\end{cases}$ 解得 $\\begin{cases}a=6,\\\\b=10.\\end{cases}$\n所以 $a+b=16$.\n\n7. 解析:选 D. 设 $z=x+yi(x,y\\in \\mathbf{R})$,\n则 $x^2+y^2=\\frac{1}{4}$,\n$z-e^{\\pi i}=x+yi-\\cos\\pi-i\\sin\\pi=x+1+yi$,\n所以 $\\lvert z-e^{\\pi i}\\rvert=\\lvert x+1+yi\\rvert$\n$=\\sqrt{(x+1)^2+y^2}=\\sqrt{(x+1)^2+\\frac{1}{4}-x^2}$\n$=\\sqrt{2x+\\frac{5}{4}}$.\n因为 $x^2+y^2=\\frac{1}{4}$,所以 $-\\frac{1}{2}\\le x\\le\\frac{1}{2}$,所以 $\\lvert z-e^{\\pi i}\\rvert$ 的最大值为 $\\sqrt{2\\times\\frac{1}{2}+\\frac{5}{4}}=\\frac{3}{2}$.\n\n8. 解析:选 AC. 设 $z=a+bi(a,b\\in \\mathbf{R},b\\ne0)$,\n由 $z^2=\\bar{z}$,可得 $a^2-b^2+2abi=a-bi$,\n所以 $\\begin{cases}a^2-b^2=a,\\\\2ab=-b,\\end{cases}$ 解得 $\\begin{cases}a=-\\frac{1}{2},\\\\b=\\pm\\frac{\\sqrt{3}}{2},\\end{cases}$",
+  "figures": [
+    {
+      "id": "col1-fig1",
+      "src": "book/typeset/answers/figures/136-col1-fig1.webp",
+      "bbox": [
+        237.76626367299943,
+        186.88925081433226,
+        335.636154289004,
+        307.4104234527687
+      ],
+      "caption": "第10题示意图",
+      "kind": "source-detail",
+      "width": 170,
+      "height": 296
+    },
+    {
+      "id": "col1-fig2",
+      "src": "book/typeset/answers/figures/136-col1-fig2.webp",
+      "bbox": [
+        255.03742084052965,
+        341.2052117263844,
+        347.1502590673575,
+        539.0879478827361
+      ],
+      "caption": "第11题几何示意图",
+      "kind": "source-detail",
+      "width": 160,
+      "height": 486
+    },
+    {
+      "id": "col2-fig1",
+      "src": "book/typeset/answers/figures/136-col2-fig1.webp",
+      "bbox": [
+        550.3742084052965,
+        461.31921824104234,
+        655.7282671272309,
+        585.9120521172639
+      ],
+      "caption": "13题(2)平面直角坐标系示意图",
+      "kind": "source-detail",
+      "width": 183,
+      "height": 306
+    },
+    {
+      "id": "col2-fig2",
+      "src": "book/typeset/answers/figures/136-col2-fig2.webp",
+      "bbox": [
+        542.314335060449,
+        778.9087947882737,
+        655.7282671272309,
+        956.8403908794788
+      ],
+      "caption": "14题方法二单位圆示意图",
+      "kind": "source-detail",
+      "width": 197,
+      "height": 437
+    }
+  ],
+  "uncertain": [
+    "第2栏：页面底部方法二末句在“两”后截断，后续不可见"
+  ],
+  "source": {
+    "asset": "book/answers/pages/136.webp",
+    "sha256": "583d97d8473be0c91741da1f40814c496c6c7410d8c278e78da96dfe27be5e0c"
+  },
+  "provenance": {
+    "method": "vision-transcription-regions",
+    "requestedModel": "group/steady-1",
+    "regions": [
+      {
+        "pixels": [
+          52,
+          49,
+          623,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 9741,
+          "completion_tokens_details": {
+            "reasoning_tokens": 8372
+          },
+          "prompt_tokens": 1222,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 256
+          },
+          "total_tokens": 10963
+        }
+      },
+      {
+        "pixels": [
+          623,
+          49,
+          1140,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 13193,
+          "completion_tokens_details": {
+            "reasoning_tokens": 11477
+          },
+          "prompt_tokens": 1167,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 256
+          },
+          "total_tokens": 14360
+        }
+      },
+      {
+        "pixels": [
+          1140,
+          49,
+          1711,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 10819,
+          "completion_tokens_details": {
+            "reasoning_tokens": 9334
+          },
+          "prompt_tokens": 1222,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 256
+          },
+          "total_tokens": 12041
+        }
+      }
+    ]
+  },
+  "review": {
+    "status": "machine-transcribed"
+  },
+  "formatCorrections": [
+    {
+      "date": "2026-12-03",
+      "note": "修复公式内被写成字面\\n的换行；aligned中恢复行分隔符。"
+    }
+  ]
+}

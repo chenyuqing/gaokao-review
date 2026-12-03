@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 49,
+  "kind": "transcription",
+  "markdown": "周测九\n（满分：100分 时间：80分钟）\n\n一、单项选择题（本题共6小题，每小题5分，共30分。在每小题给出的四个选项中，只有一项是符合题目要求的。）\n\n1. 在$\\triangle ABC$中，内角$A,B,C$的对边分别是$a,b,c$。若$a=2,b=3,c=\\sqrt{7}$，则$C=$（ ）\nA. $\\frac{\\pi}{6}$　B. $\\frac{\\pi}{4}$　C. $\\frac{\\pi}{3}$　D. $\\frac{\\pi}{2}$\n\n2. 在$\\triangle ABC$中，内角$A,B,C$的对边分别为$a,b,c$。若$a=2,A=45^\\circ,B=30^\\circ$，则$b$的值及$\\triangle ABC$外接圆的半径分别为（ ）\nA. $\\sqrt{2},2\\sqrt{2}$　B. $\\sqrt{2},\\sqrt{2}$　C. $2\\sqrt{2},\\sqrt{2}$　D. $2\\sqrt{2},2\\sqrt{2}$\n\n3. 在$\\triangle ABC$中，内角$A,B,C$的对边分别为$a,b,c$，$\\sin A-\\sin B+\\frac{2a-2b}{c}=0$，则$\\triangle ABC$的形状一定为（ ）\nA. 直角三角形　B. 等腰三角形　C. 等边三角形　D. 钝角三角形\n\n4. (2025·南京、盐城模拟)在锐角三角形$ABC$中，内角$A,B,C$所对的边分别为$a,b,c$。若$b-2c=a\\cos C-2a\\cos B$，则$\\frac{c}{b}=$（ ）\nA. $\\frac{1}{3}$　B. $\\frac{1}{2}$　C. $1$　D. $2$\n\n5. (2026·秦皇岛模拟)已知$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c$，且满足$a=2\\sqrt{2},B=\\frac{\\pi}{4}$的三角形有两个，则$b$的取值范围为（ ）\nA. $(0,2\\sqrt{2})$　B. $(2\\sqrt{2},4)$　C. $(2,4)$　D. $(2,2\\sqrt{2})$\n\n6. (2026·武汉调研)在$\\triangle ABC$中，内角$A,B,C$的对边分别是$a,b,c$，且$C=\\frac{\\pi}{3},c=6$，$\\triangle ABC$面积为$\\sqrt{3}$，$D$为边$AB$上一点，$CD$是$\\angle ACB$的平分线，则$CD=$（ ）\nA. $\\sqrt{3}$　B. $1$　C. $\\frac{\\sqrt{3}}{2}$　D. $\\frac{1}{2}$\n\n二、多项选择题（本题共2小题，每小题6分，共12分。在每小题给出的选项中，有多项符合题目要求。全部选对的得6分，部分选对的得部分分，有选错的得0分。）\n\n7. (2026·菏泽月考)已知$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c$，且$(2b-c)\\cos A=a\\cos C$，$b=2\\sqrt{3}$。若边$BC$的中线$AD=3$，则下列结论正确的有（ ）\nA. $A=\\frac{\\pi}{3}$\nB. $A=\\frac{\\pi}{6}$\nC. $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=6$\nD. $\\triangle ABC$的面积为$3\\sqrt{3}$\n\n8. 在$\\triangle ABC$中，内角$A,B,C$所对的边分别为$a,b,c$，已知$\\sin A:\\sin B:\\sin C=2:3:4$，则下列结论中正确的是（ ）\nA. $(a+b):(b+c):(c+a)=5:6:7$\nB. $\\triangle ABC$为钝角三角形\nC. 若$a+b+c=18$，则$\\triangle ABC$的面积是$6\\sqrt{15}$\nD. 若$\\triangle ABC$的外接圆半径是$R$，内切圆半径为$r$，则$5R=16r$\n\n三、填空题（本题共3小题，每小题5分，共15分。请把正确答案填在题中横线上。）\n\n9. 在$\\triangle ABC$中，内角$A,B,C$的对边分别为$a,b,c$，若$a=\\sqrt{2},A=\\frac{\\pi}{6},\\cos C=\\frac{1}{3}$，则$c=$______。\n\n10. 如图，两座建筑物$AB,CD$的高度分别是$12\\ \\mathrm{m}$和$20\\ \\mathrm{m}$，从建筑物$AB$的顶部$A$看建筑物$CD$的张角$\\angle CAD=45^\\circ$，则这两座建筑物$AB$和$CD$的底部之间的距离$BD=$______$\\mathrm{m}$。![第10题建筑物AB、CD高度与张角示意图](figure:fig1)\n\n11. 已知在平面四边形$ABCD$中，$AB=1,BC=2,CD=3,DA=4$，则该平面四边形$ABCD$面积的最大值为______。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        785,
+        478,
+        934,
+        568
+      ],
+      "caption": "第10题建筑物AB、CD高度与张角示意图",
+      "src": "book/typeset/practice-a/figures/049-fig1.webp",
+      "kind": "source-detail",
+      "width": 258,
+      "height": 221
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/049.webp",
+    "sha256": "00ac54bb9abfd6a4fd84dad2b9d795505c5dd3e2241bf196563f320a213c9ee4"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 9824,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8474
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 11175
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 26,
+  "kind": "transcription",
+  "markdown": "### 常用结论\n\n1. 函数单调性的两个等价结论：设 $\\forall x_1,x_2\\in D(x_1\\neq x_2)$，则\n   (1) $\\frac{f(x_1)-f(x_2)}{x_1-x_2}>0(\\text{或}(x_1-x_2)[f(x_1)-f(x_2)]>0)\\Leftrightarrow f(x)$ 在 $D$ 上单调递增；\n   (2) $\\frac{f(x_1)-f(x_2)}{x_1-x_2}<0(\\text{或}(x_1-x_2)[f(x_1)-f(x_2)]<0)\\Leftrightarrow f(x)$ 在 $D$ 上单调递减.\n2. 若函数 $f(x),g(x)$ 在区间 $I$ 上具有单调性，则在区间 $I$ 上具有以下性质：\n   (1) 当 $f(x),g(x)$ 都是增(减)函数时，$f(x)+g(x)$ 是增(减)函数；\n   (2) 若 $k>0$，则 $kf(x)$ 与 $f(x)$ 的单调性相同；若 $k<0$，则 $kf(x)$ 与 $f(x)$ 的单调性相反；\n   (3) 函数 $y=f(x)(f(x)>0)$ 在公共定义域内与 $y=-f(x),y=\\frac{1}{f(x)}$ 的单调性相反；\n   (4) 复合函数 $y=f(g(x))$ 的单调性与 $y=f(u)$ 和 $u=g(x)$ 的单调性有关，简记为“同增异减”.\n\n---\n\n## 探究 $\\Rightarrow$ 核心题型\n\n### 题型一 函数的单调性\n\n1. 下列函数在区间 $(0,1)$ 上单调递增的是 ( )\n   A. $y=1-x$\n   B. $y=x^2-2x$\n   C. $y=x$\n   D. $y=\\frac{2}{x}$\n\n2. 函数 $y=\\ln(x^2-2x)$ 的单调递减区间是 ( )\n   A. $(-\\infty,1)$\n   B. $(1,+\\infty)$\n   C. $(-\\infty,0)$\n   D. $(2,+\\infty)$\n\n3. $\\forall x\\in\\mathbf{R}$，用 $M(x)$ 表示 $f(x),g(x)$ 的较小者，记为 $M(x)=\\min\\{f(x),g(x)\\}$，若 $f(x)=x+1,g(x)=x^2-2x-3$，则 $M(x)$ 的单调递增区间为 $\\underline{\\qquad\\qquad}$.\n\n4. 已知定义在 $\\mathbf{R}_+$ 上的函数 $F(x)$ 满足条件：①对定义域上任意 $x,y$，都有 $F(x)+F(y)=F(xy)$；②当 $x>1$ 时，$F(x)>0$. 求证：\n   (1) $F\\left(\\frac{1}{x}\\right)=-F(x)$；\n   (2) $F(x)$ 在 $\\mathbf{R}_+$ 上单调递增.\n\n【素养小结】 (1)求函数单调区间的方法：定义法，图象法，利用已知函数的单调性，导数法.\n(2)复合函数应根据“同增异减”确定函数的单调区间.\n(3)利用定义法证明或判断函数的单调性的步骤\n\n1. **取值**：设 $x_1,x_2$ 是区间内的任意两个值，且 $x_1<x_2$。\n2. **作差变形**：作差 $f(x_1)-f(x_2)$，并通过因式分解、通分、配方等手段，转化为易判断正负的式子。\n3. **定号**：确定 $f(x_1)-f(x_2)$ 的符号。\n4. **结论**：根据 $f(x_1)-f(x_2)$ 的符号及单调性的定义判断单调性。\n\n**注意** (1)单调区间只能用区间表示，不能用不等式表示.\n(2)当函数有多个单调区间时应分开写，不能用“$\\cup$”、“或”连接，只能用“，”或“和”连接.\n\n### 题型二 函数的最值(值域)\n\n[例 1] (多选)下列函数中，值域正确的是 ( )\n\nA. 当 $x\\in[0,3)$ 时，函数 $y=x^2-2x+3$ 的值域为 $[2,6)$\n\nB. 函数 $y=\\frac{2x+1}{x-3}$ 的值域为 $\\mathbf{R}$\n\nC. 函数 $y=2x-\\sqrt{x-1}$ 的值域为 $\\left[\\frac{15}{8},+\\infty\\right)$\n\nD. 函数 $y=\\sqrt{x+1}+\\sqrt{x-1}$ 的值域为 $[\\sqrt{2},+\\infty)$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/026.webp",
+    "sha256": "7f85f7d8ee26ee16e001beaf9e87779c232f160ac5b5073f7ea31acd64a61735"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 2717,
+      "total_tokens": 4148,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1506
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "按原页将定义法的取值、作差变形、定号、结论四步转正文；恢复注意句的原文标点，题目条件不变。"
+      }
+    ]
+  }
+}

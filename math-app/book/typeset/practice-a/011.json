@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 11,
+  "kind": "transcription",
+  "markdown": "班级：__________　姓名：__________　学号：__________\n\n周测二\n\n（满分：100 分　时间：80 分钟）\n\n一、单项选择题（本题共 6 小题，每小题 5 分，共 30 分. 在每小题给出的四个选项中，只有一项是符合题目要求的.）\n\n1. （2026·安徽联考）已知集合 $A=\\{x\\mid -x^2+x+2>0\\}$，$B=\\{x\\in\\mathbf{N}\\mid \\lvert x-1\\rvert\\le1\\}$，则 $A\\cap B=$ （　　）\n\nA. $\\{1\\}$　　B. $\\{0,1\\}$\nC. $\\{0,1,2\\}$　　D. $\\{-1,0,1,2\\}$\n\n2. （2025·全国二卷）不等式 $\\dfrac{x-4}{x-1}\\ge2$ 的解集是 （　　）\n\nA. $\\{x\\mid -2\\le x\\le1\\}$　　B. $\\{x\\mid x\\le-2\\}$\nC. $\\{x\\mid -2\\le x<1\\}$　　D. $\\{x\\mid x>1\\}$\n\n3. 已知二次函数 $y=ax^2+bx+c$，且 $a<0$，$a-b+c>0$，则一定有 （　　）\n\nA. $b^2-4ac>0$　　B. $b^2-4ac=0$\nC. $b^2-4ac<0$　　D. $b^2-4ac\\le0$\n\n4. （2025·河南九师联盟模拟）已知集合 $A=\\{x\\mid -1<x<3\\}$，$B=\\{x\\mid ax^2-5x+4<0\\}$，若 $A\\cap B=(1,3)$，则 $A\\cup B=$ （　　）\n\nA. $(-1,+\\infty)$　　B. $(-\\infty,3)$\nC. $(-1,4)$　　D. $(-4,3)$\n\n5. 当 $-2\\le x\\le2$ 时，不等式 $x^2-mx+1>0$ 恒成立，则实数 $m$ 的取值范围为 （　　）\n\nA. $(-2,2)$　　B. $(-\\infty,-2)$\nC. $[-2,2]$　　D. $(2,+\\infty)$\n\n6. 关于 $x$ 的不等式 $x[x-(a+1)]<0$ 的解集是 $\\{x\\mid -1\\le x\\le1\\}$ 的子集，则实数 $a$ 的取值范围是 （　　）\n\nA. $\\{a\\mid 0\\le a\\le2\\}$\nB. $\\{a\\mid -2\\le a<-1\\text{ 或 }-1<a\\le0\\}$\nC. $\\{a\\mid 0\\le a<1\\text{ 或 }1<a\\le2\\}$\nD. $\\{a\\mid -2\\le a\\le0\\}$\n\n二、多项选择题（本题共 2 小题，每小题 6 分，共 12 分. 在每小题给出的选项中，有多项符合题目要求. 全部选对的得 6 分，部分选对的得部分分，有选错的得 0 分.）\n\n7. （2026·西安期中）若关于 $x$ 的一元二次不等式 $ax^2+bx+c>0(a,b,c\\in\\mathbf{R})$ 的解集为 $\\{x\\mid -1<x<2\\}$，则 （　　）\n\nA. $a<0$　　B. $b=-a$\nC. $c=-2a$　　D. $bc<0$\n\n8. 已知关于 $x$ 的一元二次不等式 $ax^2+bx+c>0$ 的解集为 $M$，则下列说法正确的是 （　　）\n\nA. 若 $M=\\varnothing$，则 $a<0$ 且 $b^2-4ac\\le0$\n\nB. 若 $\\dfrac{a}{a'}=\\dfrac{b}{b'}=\\dfrac{c}{c'}$，则关于 $x$ 的不等式 $a'x^2+b'x+c'>0$ 的解集也为 $M$\n\nC. 若 $M=\\{x\\mid -1<x<2\\}$，则关于 $x$ 的不等式 $a(x^2+1)+b(x-1)+c<2ax$ 的解集为 $N=\\{x\\mid x<0\\text{ 或 }x>3\\}$\n\nD. 若 $M=\\{x\\mid x\\ne x_0,\\ x_0\\text{为常数}\\}$，且 $a<b$，则 $\\dfrac{a+3b+4c}{b-a}$ 的最小值为 $5+2\\sqrt{5}$\n\n三、填空题（本题共 3 小题，每小题 5 分，共 15 分. 请把正确答案填在题中横线上.）\n\n9. 已知二次函数 $y=ax^2+bx+c(a\\ne0)$ 的图象如图所示，\n\n![二次函数图象](figure:fig1)\n\n则不等式 $ax^2+bx+c>0$ 的解集是 ______.\n\n10. 已知关于 $x$ 的不等式 $\\dfrac{(x-2)(ax+b)}{x-c}\\ge0$ 的解集为 $(-\\infty,-2]\\cup(1,2]$，则 $c=$ ______.\n\n11. 若关于 $x$ 的不等式 $x^2-2ax-8a^2<0(a>0)$ 的解集为 $\\{x\\mid x_1<x<x_2\\}$，且 $x_2-x_1=15$，则 $a$ 的值为 ______.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        651,
+        754,
+        804,
+        818
+      ],
+      "caption": "开口向下的二次函数图象，与 x 轴交于 -1 和 2",
+      "src": "book/typeset/practice-a/figures/011-fig1.webp",
+      "kind": "source-detail",
+      "width": 266,
+      "height": 157
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/011.webp",
+    "sha256": "d868c5bcfb7f81d2a7d5d5a681ea2355884a7899b0845d20a3aa6b80c69e09e4"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 9899,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8459
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 14367
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

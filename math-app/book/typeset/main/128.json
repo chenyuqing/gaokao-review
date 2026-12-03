@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 128,
+  "kind": "transcription",
+  "markdown": "**典例**　(1)已知正方形 $ABCD$ 的面积为 $2$，点 $P$ 在边 $AB$ 上，则 $\\overrightarrow{PD}\\cdot\\overrightarrow{PC}$ 的最大值是（　　）\nA. $\\frac{9}{2}$　B. $2$　C. $\\frac{3}{2}$　D. $\\frac{3}{4}$\n\n(2)如图，在四边形 $ABCD$ 中，$\\lvert\\overrightarrow{AC}\\rvert=4$，$\\overrightarrow{BA}\\cdot\\overrightarrow{BC}=12$，$E$ 为 $AC$ 的中点，$\\overrightarrow{BE}=2\\overrightarrow{ED}$，则 $\\overrightarrow{DA}\\cdot\\overrightarrow{DC}$ 的值为（　　）\nA. $0$　B. $12$　C. $2$　D. $6$\n\n![四边形 ABCD 与点 E 示意图](figure:fig1)\n\n**训练**\n1. 设向量 $\\boldsymbol{a},\\boldsymbol{b}$ 满足 $\\lvert\\boldsymbol{a}+\\boldsymbol{b}\\rvert=\\sqrt{10}$，$\\lvert\\boldsymbol{a}-\\boldsymbol{b}\\rvert=\\sqrt{6}$，则 $\\boldsymbol{a}\\cdot\\boldsymbol{b}=$（　　）\nA. $1$　B. $2$　C. $3$　D. $5$\n\n2. 如图，$BC,DE$ 是半径为 $1$ 的圆 $O$ 的两条直径，$\\overrightarrow{BF}=2\\overrightarrow{FO}$，则 $\\overrightarrow{FD}\\cdot\\overrightarrow{FE}=$（　　）\nA. $-\\frac{3}{4}$　B. $-\\frac{8}{9}$　C. $-\\frac{1}{4}$　D. $-\\frac{4}{9}$\n\n![圆 O 与点 B、C、D、E、F 示意图](figure:fig2)\n\n3. 已知边长为 $1$ 的正方形 $ABCD$ 有一内切圆，$MN$ 是内切圆的一条弦，点 $P$ 为正方形四条边上的动点，当弦 $MN$ 的长度最大时，$\\overrightarrow{PM}\\cdot\\overrightarrow{PN}$ 的取值范围是______。\n\n## 一题一课\n### 平面向量与三角形的“四心”\n\n三角形的重心、内心、外心与垂心问题，尤其与平面向量结合后，同学们感觉比较棘手，错误率较高，甚至无从下手。本节课旨在对“四心”有关的知识进行总结归纳，借助典型例题说明解题要领。\n(1)重心：三条中线的交点，重心将中线长度分成 $2:1$。\n(2)内心：三条角平分线的交点(内切圆的圆心)，角平分线上的任意点到角两边的距离相等。\n(3)外心：三条中垂线的交点(外接圆的圆心)，外心到三角形各顶点的距离相等，都为外接圆的半径 $R$。\n(4)垂心：三条高线的交点，高线与对应边垂直。\n\n**母题**　人教 A 版必修第二册 $P_{52}T_1$、$T_2$\n\n若非零向量 $\\overrightarrow{AB}$ 与 $\\overrightarrow{AC}$ 满足 $\\left(\\frac{\\overrightarrow{AB}}{\\lvert\\overrightarrow{AB}\\rvert}+\\frac{\\overrightarrow{AC}}{\\lvert\\overrightarrow{AC}\\rvert}\\right)\\cdot\\overrightarrow{BC}=0$，且 $\\frac{\\overrightarrow{AB}}{\\lvert\\overrightarrow{AB}\\rvert}\\cdot\\frac{\\overrightarrow{AC}}{\\lvert\\overrightarrow{AC}\\rvert}=\\frac{1}{2}$，则 $\\triangle ABC$ 为（　　）\nA. 三边均不相等的三角形\nB. 直角三角形\nC. 底边和腰不相等的等腰三角形\nD. 等边三角形\n\n已知 $O,N,P$ 在 $\\triangle ABC$ 所在平面内，满足 $\\lvert\\overrightarrow{OA}\\rvert=\\lvert\\overrightarrow{OB}\\rvert=\\lvert\\overrightarrow{OC}\\rvert$，$\\overrightarrow{NA}+\\overrightarrow{NB}+\\overrightarrow{NC}=0$，且 $\\overrightarrow{PA}\\cdot\\overrightarrow{PB}=\\overrightarrow{PB}\\cdot\\overrightarrow{PC}=\\overrightarrow{PC}\\cdot\\overrightarrow{PA}$，则点 $O,N,P$ 依次是 $\\triangle ABC$ 的（　　）\nA. 重心，外心，垂心\nB. 重心，外心，内心\nC. 外心，重心，垂心\nD. 外心，重心，内心\n\n**感悟**　两道母题通过向量条件，分别体现了三角形内心的隐含特征，以及外心、重心、垂心的直接判定，覆盖三角形四心的向量关联逻辑。\n下面让我们通过典型例题逐一探究三角形的“四心”与平面向量间的关系。\n\n### 探究一　重心向量表达式\n**例1**　已知 $O$ 是平面上一定点，$A,B,C$ 是该平面上不共线的 $3$ 个点，一动点 $P$ 满足：$\\overrightarrow{OP}=\\overrightarrow{OA}+\\lambda(\\overrightarrow{AB}+\\overrightarrow{AC})$，$\\lambda>0$，则直线 $AP$ 一定经过 $\\triangle ABC$ 的（　　）\nA. 外心\nB. 内心\nC. 重心\nD. 垂心",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        240,
+        155,
+        335,
+        235
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/128-fig1.webp",
+      "kind": "source-detail",
+      "width": 185,
+      "height": 222,
+      "sourceDetail": "book/typeset/main/figures/128-fig1.webp",
+      "cropPixels": [
+        412,
+        360,
+        597,
+        582
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        790,
+        150,
+        915,
+        245
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/128-fig2.webp",
+      "kind": "source-detail",
+      "width": 241,
+      "height": 266,
+      "sourceDetail": "book/typeset/main/figures/128-fig2.webp",
+      "cropPixels": [
+        1367,
+        341,
+        1608,
+        607
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/128.webp",
+    "sha256": "a3925b4a0c32a5fa613cd7c33e155f2d60aa3a0f773cea463469741d5e3e919b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 13432,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 14783
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

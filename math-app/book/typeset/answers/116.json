@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 116,
+  "kind": "transcription",
+  "markdown": "![函数 $y=g(x)$ 与直线 $y=k$ 的图象](figure:fig1)\n所以当 $a>e-1,\\frac{\\ln(a+1)}{a+1}<k<\\frac1e$ 时，函数 $y=f(x)$ 的图象与直线 $y=k$ 恰有三个交点.\n所以 $a$ 的取值范围为 $(e-1,+\\infty)$.\n答案：$(e-1,+\\infty)$\n\n5. 解：(1)由题意可得，$f'(x)=xe^x-2x=x(e^x-2)$，\n令 $f'(x)=0$，解得 $x=0$ 或 $x=\\ln 2$；\n令 $f'(x)<0$，解得 $0<x<\\ln 2$；\n令 $f'(x)>0$，解得 $x<0$ 或 $x>\\ln 2$，\n所以 $f(x)$ 的单调递减区间为 $(0,\\ln 2)$，单调递增区间为 $(-\\infty,0),(\\ln 2,+\\infty)$.\n(2)由(1)知 $f(x)$ 的单调递减区间为 $(0,\\ln 2)$，单调递增区间为 $(-\\infty,0),(\\ln 2,+\\infty)$，作出函数 $f(x)$ 的大致图象如图所示，\n\n![函数 $f(x)$ 的大致图象](figure:fig2)\n\n由于 $f(0)=-1<0,f(\\ln 2)=2(\\ln 2-1)-(\\ln 2)^2<0,f(2)=e^2-4>0$，所以 $f(x)$ 在 $(-\\infty,\\ln 2)$ 上无零点，$f(x)$ 在 $(\\ln 2,2)$ 上存在唯一零点.\n综上，函数 $f(x)$ 在 $\\mathbb{R}$ 上的零点个数为 $1$.\n\n6. 解：(1)因为 $f(x)=\\ln(x+1)+\\frac{ax}{x+1}(x>-1)$，所以 $f'(x)=\\frac{1}{x+1}+\\frac{a}{(x+1)^2}=\\frac{x+1+a}{(x+1)^2}(x>-1)$，当 $a\\ge 0$ 时，因为 $x>-1$，所以 $x+1+a\\ge x+1>0$，即 $f'(x)>0$，则 $f(x)$ 在定义域 $(-1,+\\infty)$ 上单调递增；\n当 $a<0$ 时，由 $f'(x)<0$，得 $-1<x<-1-a$；由 $f'(x)>0$，得 $x>-1-a$，所以 $f(x)$ 在 $(-1,-1-a)$ 上单调递减，在 $(-1-a,+\\infty)$ 上单调递增.\n综上，当 $a\\ge 0$ 时，$f(x)$ 在 $(-1,+\\infty)$ 上单调递增；当 $a<0$ 时，$f(x)$ 在 $(-1,-1-a)$ 上单调递减，在 $(-1-a,+\\infty)$ 上单调递增.\n(2)由(1)知，当 $a\\ge 0$ 时，$f(x)$ 在 $(-1,+\\infty)$ 上单调递增，且注意到 $f(0)=0$，因此 $f(x)$ 在区间 $(-1,0)$ 上无零点；\n当 $a<0$ 时，考虑到 $f(0)=0$，$x\\to-1$ 时，$f(x)\\to+\\infty$，为使 $f(x)$ 在 $(-1,0)$ 内有零点，则极小值点小于零，即 $-1-a<0\\Rightarrow a>-1$.\n结合 $a<0$，得 $a$ 的取值范围为 $(-1,0)$.\n\n7. 解：(1)$f'(x)=xe^x-a$，由题意得 $\\begin{cases} f'(0)=-1,\\\\ f(0)=-2,\\end{cases}$ 即 $\\begin{cases} -a=-1,\\\\ -1-b=-2,\\end{cases}$ 所以 $\\begin{cases} a=1,\\\\ b=1.\\end{cases}$\n(2)由(1)知 $f(x)=(x-1)e^x-x-1$，所以 $f'(x)=xe^x-1$.\n令 $g(x)=f'(x)$，则 $g'(x)=(x+1)e^x$，\n当 $x\\in(-\\infty,-1)$ 时，$g'(x)<0,g(x)$ 单调递减；\n当 $x\\in(-1,+\\infty)$ 时，$g'(x)>0,g(x)$ 单调递增.\n又 $g(1)=e-1>0,g(0)=-1<0$，且当 $x<0$ 时，$g(x)<0$，所以存在唯一的 $x_0\\in(0,1)$，使得 $g(x_0)=0$. 当 $x\\in(-\\infty,x_0)$ 时，$g(x)<0$，即 $f'(x)<0$，所以 $f(x)$ 在 $(-\\infty,x_0)$ 上单调递减，当 $x\\in(x_0,+\\infty)$ 时，$g(x)>0$，即 $f'(x)>0$，所以 $f(x)$ 在 $(x_0,+\\infty)$ 上单调递增，所以 $f(x)\\ge f(x_0)$，\n因为 $g(x_0)=0$，即 $x_0e^{x_0}=1$，也即 $e^{x_0}=\\frac{1}{x_0}$，\n所以 $f(x_0)=-x_0-\\frac{1}{x_0}<0$.\n$f(-2)=1-\\frac{3}{e^2}>0,f(2)=e^2-3>0$，\n根据函数零点存在定理，可得 $f(x)$ 在区间 $(-2,x_0)$ 和 $(x_0,2)$ 上各仅有一个零点，所以 $f(x)$ 有两个零点.\n设 $x_1$ 是函数 $f(x)$ 的其中一个零点，\n则 $f(x_1)=(x_1-1)e^{x_1}-x_1-1=0$，\n所以 $f(-x_1)=(-x_1-1)e^{-x_1}+x_1-1=e^{-x_1}[(x_1-1)e^{x_1}-x_1-1]=0$，\n所以 $-x_1$ 是函数 $f(x)$ 的另外一个零点，\n因为 $x_1+(-x_1)=0$，\n所以 $f(x)$ 的所有零点之和为 $0$.\n\n周测六\n\n1. 解析：选 B. $x+\\frac{1}{x+1}-a\\ge0$ 等价于 $a\\le x+\\frac{1}{x+1}$. 设 $y=x+\\frac{1}{x+1},x\\in[1,4]$，则 $y'=1-\\frac{1}{(x+1)^2}>0$，所以 $y=x+\\frac{1}{x+1}$ 在 $[1,4]$ 上单调递增，所以 $y_{\\min}=\\frac32$，即 $a\\le\\frac32$，所以“$a\\le\\frac52$”是“$x+\\frac{1}{x+1}-a\\ge0$ 恒成立”的必要不充分条件.\n\n2. 解析：选 C. $f'(x)=(x-1)\\left(\\frac{e^x}{x^2}+2\\right),x>0$，当 $0<x<1$ 时，$f'(x)<0$，$f(x)$ 单调递减；当 $x>1$ 时，$f'(x)>0$，$f(x)$ 单调递增，所以 $f(x)_{\\min}=f(1)=e-1-a\\ge0$，所以 $a\\le e-1$.\n\n3. 解析：选 A. 由 $f(x)=2x^3-6x+m$，得 $f'(x)=6x^2-6=6(x-1)(x+1)$. 当 $x<-1$ 时，$f'(x)>0$，$f(x)$ 单调递增；当 $-1<x<1$ 时，$f'(x)<0$，$f(x)$ 单调递减；当 $x>1$ 时，$f'(x)>0$，$f(x)$ 单调递增，所以函数 $f(x)$ 在 $x=-1$ 处取得极大值，在 $x=1$ 处取得极小值. 要使得函数 $f(x)$ 有三个零点，则满足 $\\begin{cases} f(-1)=-2+6+m>0,\\\\ f(1)=2-6+m<0,\\end{cases}$ 解得 $-4<m<4$，即实数 $m$ 的取值范围是 $(-4,4)$.\n\n4. 解析：选 B. 不妨设 $x_1>x_2$，因为 $\\frac{f(x_1)-f(x_2)}{x_1-x_2}>-1$，所以 $f(x_1)+x_1>f(x_2)+x_2$，则构造函数 $g(x)=f(x)+x=e^x-\\frac12x^2-ax$，由 $x_1>x_2,g(x_1)>g(x_2)$，得 $g(x)$ 为增函数，即 $g'(x)=e^x-x-a\\ge0$ 恒成立，即 $a\\le e^x-x$ 恒成立. 令 $h(x)=e^x-x$，则 $h'(x)=e^x-1$，当 $x>0$ 时，$h'(x)>0$，当 $x<0,h'(x)<0$，所以 $h(x)$ 在 $(-\\infty,0)$ 上单调递减，在 $(0,+\\infty)$ 上单调递增，则 $h(x)\\ge h(0)=1$，故 $a\\le1$，即 $a$ 的最大值为 $1$.\n\n5. 解析：选 C. 由题知，方程 $(x+1)e^x=a$ 有两个不相等的实数解，即函数 $g(x)=(x+1)e^x$ 与 $y=a$ 的图象有两个交点. 易知 $g'(x)=e^x+(x+1)e^x=(x+2)e^x$，令 $g'(x)=0$，解得 $x=-2$，所以当 $x\\in(-\\infty,-2)$ 时，$g'(x)<0$，函数 $g(x)$ 在 $(-\\infty,-2)$ 上单调递减，当 $x\\in(-2,+\\infty)$ 时，$g'(x)>0$，函数 $g(x)$ 在 $(-2,+\\infty)$ 上单调递增，所以 $g(x)$ 在 $x=-2$\n处取得最小值 $g(-2)=-\\frac{1}{e^2}$，易知当 $x=-1$ 时，$g(x)=0$，当 $x<-1$ 时，$g(x)<0$，当 $x\\to-\\infty$ 时，$g(x)\\to0$；\n当 $x\\to+\\infty$ 时，$g(x)\\to+\\infty$，在同一平面直角坐标系下画出函数 $y=g(x)=(x+1)e^x$ 与 $y=a$ 的大致图象，如图所示.\n\n![函数 $y=g(x)=(x+1)e^x$ 与直线 $y=a$ 的大致图象](figure:fig3)\n\n由图可知当 $-\\frac{1}{e^2}<a<0$ 时，函数 $g(x)=(x+1)e^x$ 与 $y=a$ 的图象有两个交点.\n\n6. 解析：选 A. $f(x)>x^3-ax$ 等价于 $e^{ax}+ax>x^3+3\\ln x=e^{3\\ln x}+3\\ln x$. 令函数 $g(x)=e^x+x$，则 $g'(x)=e^x+1>0$. 故 $g(x)$ 是增函数. 所以 $e^{ax}+ax>e^{3\\ln x}+3\\ln x$ 等价于 $g(ax)>g(3\\ln x)$，故 $ax>3\\ln x(x>0)$，即 $a>\\frac{3\\ln x}{x}$. 令函数 $h(x)=\\frac{3\\ln x}{x},x>0$，则 $h'(x)=\\frac{3-3\\ln x}{x^2}$. 当 $x\\in(0,e)$ 时，$h'(x)>0$，$h(x)$ 单调递增；当 $x\\in(e,+\\infty)$ 时，$h'(x)<0$，$h(x)$ 单调递减，所以 $h(x)_{\\max}=h(e)=\\frac3e$，故 $a>\\frac3e$. 即实数 $a$ 的取值范围为 $\\left(\\frac3e,+\\infty\\right)$.\n\n7. 解析：选 ACD. 对于 A，令 $f(x)=\\frac{x}{1+e^{-x}}=0$，解得 $x=0$，所以 $f(x)$ 有且仅有一个零点，故 A 正确；\n对于 B，$f(x)$ 的定义域为 $\\mathbb{R}$，$f(-x)=\\frac{-x}{1+e^x}\\ne -f(x)$，所以 $f(x)$ 不是奇函数，所以 $y=f(x)$ 的图象不关于原点对称，故 B 错误；\n对于 C，$f'(x)=\\frac{1+e^{-x}+xe^{-x}}{(1+e^{-x})^2}=\\frac{1+(x+1)e^{-x}}{(1+e^{-x})^2}$，当 $x\\in(0,+\\infty)$ 时，$f'(x)>0$，所以 $f(x)$ 在 $(0,+\\infty)$ 上单调递增，故 C 正确；\n对于 D，令 $g(x)=1+(x+1)e^{-x}$，$g'(x)=-xe^{-x}$，当 $x\\in(-\\infty,0)$ 时，$g'(x)>0$，故 $g(x)$ 在 $(-\\infty,0)$ 上单调递增，当 $x\\in(0,+\\infty)$ 时，$g'(x)<0$，故 $g(x)$ 在 $(0,+\\infty)$ 上单调递减，又当 $x=-2$ 时，$g(-2)=1-e^2<0$，当 $x=0$ 时，$g(0)=2$，则 $\\exists x_0\\in(-2,0)$，使得当 $x\\in(-2,x_0)$ 时，$g(x)<0$，即 $f'(x)<0$，当 $x\\in(x_0,0)$ 时，$g(x)>0$，即 $f'(x)>0$，所以 $f(x)$ 在 $(-2,x_0)$ 上单调递减，在 $(x_0,0)$ 上单调递增，故 $f(x)$ 有极小值点，故 D 正确.\n\n8. 解析：选 ABC. 因为 $f(x)=\\frac12x^3-2x^2+2x$，则 $f'(x)=\\frac32x^2-4x+2$. 由 $\\frac12x^3-2x^2+2x-\\frac32x^2+4x-2=0$，即 $x^3-7x^2+12x-4=0$，设 $h(x)=x^3-7x^2+12x-4$，因为函数 $h(x)$ 的定义域为 $\\mathbb{R}$，图象连续不断，且 $h(0)=-4<0,h(7)=80>0$，可知方程 $h(x)=0$ 一定有实数根，故 A 正确；由 $f'(x)>0$，得 $x<\\frac23$ 或 $x>2$，由 $f'(x)<0$，得 $\\frac23<x<2$，所以函数 $f(x)$ 在 $(-\\infty,\\frac23),(2,+\\infty)$ 上单",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        157,
+        35,
+        271,
+        90
+      ],
+      "caption": "函数 $y=g(x)$ 与直线 $y=k$ 的图象",
+      "src": "book/typeset/answers/figures/116-fig1.webp",
+      "kind": "source-detail",
+      "width": 198,
+      "height": 135
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        163,
+        289,
+        264,
+        379
+      ],
+      "caption": "函数 $f(x)$ 的大致图象",
+      "src": "book/typeset/answers/figures/116-fig2.webp",
+      "kind": "source-detail",
+      "width": 176,
+      "height": 221
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        830,
+        133,
+        956,
+        250
+      ],
+      "caption": "函数 $y=g(x)=(x+1)e^x$ 与直线 $y=a$ 的大致图象",
+      "src": "book/typeset/answers/figures/116-fig3.webp",
+      "kind": "source-detail",
+      "width": 219,
+      "height": 287
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/116.webp",
+    "sha256": "ea4184d5f936bbecd4dd88b20c96fbc999d1548081a2a3e6d16739330050aba0"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 16101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 12504
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4352
+      },
+      "total_tokens": 20569
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

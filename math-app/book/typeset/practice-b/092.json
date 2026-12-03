@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 92,
+  "kind": "transcription",
+  "markdown": "![平均气温雷达图](figure:fig1)\n\nA. 各月的平均最低气温都在 $0\\,^{\\circ}\\mathrm{C}$ 以上\nB. 七月的平均温差比一月的平均温差大\nC. 三月和十一月的平均最高气温基本相同\nD. 平均最高气温高于 $20\\,^{\\circ}\\mathrm{C}$ 的月份有 5 个\n\n9. （多选）为了关注学生的健康成长，某学校开展了一次高一年级学生身高的抽样调查，随机抽取了 100 名学生，将他们的身高划分成了 $A,B,C,D,E$ 五个层次，根据抽样结果得到如下统计图，则从图中能得出的信息是（    ）\n\n![女生身高情况条形图](figure:fig2)\n![男生身高情况扇形图](figure:fig3)\n\nA. 样本中 A 层次身高的女生少于男生\nB. 样本中 B 层次身高的学生人数最多\nC. 样本中 D 层次身高的学生人数占总人数的 $17\\%$\nD. 样本中 E 层次身高的男生有 6 人\n\n10. 某工厂生产甲、乙、丙、丁四种不同型号的产品，产量分别为 200 件、400 件、300 件、100 件. 为检验产品的质量，现用分层随机抽样的方法从以上所有的产品中抽取 60 件进行检验，则应从丙种型号的产品中抽取______件.\n\n11. 在样本频率分布直方图中，共有 9 个小长方形，若中间一个小长方形的面积等于其他 8 个小长方形面积和的 $\\frac{2}{5}$，且样本容量为 140，则中间一组的频数为______.\n\n12. 某学校组建了演讲、舞蹈、航模、合唱、机器人五个社团，全校所有学生每人都参加且只参加其中一个社团，校团委将统计结果绘制成如下两个不完整的统计图，则合唱社团的人数占全体学生人数的百分比为______.\n\n![第12题社团人数柱状图](figure:fig4)\n![第12题社团人数占比饼图](figure:fig5)\n\n**B 综合运用**\n\n13. 为了解民众对某政策的了解程度，随机抽取 20 人进行问卷调查（满分为 100 分），按照每个人的得分情况得到如下频数分布表：\n\n| 得分/分 | $[40,55)$ | $[55,70)$ | $[70,85)$ | $[85,100]$ |\n| --- | --- | --- | --- | --- |\n| 频数 | 3 | 3 | 6 | 8 |\n\n则下列说法错误的是 （    ）\nA. 抽取的民众中，问卷得分低于 55 分的人数占总人数的 $15\\%$\nB. 抽取的民众中，问卷得分为 80 分的共有 6 人\nC. 从得分在 $[70,85)$ 和 $[85,100]$ 这两个区间内的人中按照分层随机抽样的方法抽取 7 人，则有 4 人的得分在 $[85,100]$ 这个区间内\nD. 此 20 人的平均得分的估计值为 76.75 分\n\n14. （多选）某电商平台的直播间经营化妆品和服装两大类商品. 2025 年前三个月这两类商品的收入占比情况如图所示，已知直播间每个月的总收入都比上个月的总收入翻一番，则下列说法正确的是（    ）\n\n![第14题收入占比柱状图](figure:fig6)\n\nA. 三月的总收入是一月总收入的 4 倍\nB. 三月的服装收入低于前两个月的服装收入之和\nC. 一月的化妆品收入是三月化妆品收入的 $\\frac{1}{6}$\nD. 二月的化妆品收入是三月化妆品收入的 $\\frac{1}{3}$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        150,
+        25,
+        480,
+        210
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-b/figures/092-fig1.svg",
+      "kind": "source-trace",
+      "width": 584,
+      "height": 479,
+      "sourceDetail": "book/typeset/practice-b/figures/092-fig1.webp",
+      "cropPixels": [
+        255,
+        56,
+        839,
+        535
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "4519ff2e20d3782eb83a2bb749df55434e27157870dc408d96c183e926ddc027"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        45,
+        445,
+        255,
+        555
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-b/figures/092-fig2.svg",
+      "kind": "source-trace",
+      "width": 405,
+      "height": 329,
+      "sourceDetail": "book/typeset/practice-b/figures/092-fig2.webp",
+      "cropPixels": [
+        73,
+        1039,
+        478,
+        1368
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "708266012a62b6231a30662f36ef9003162eccac59bd355a126d968fc08af326"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        260,
+        445,
+        445,
+        555
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-b/figures/092-fig3.svg",
+      "kind": "source-trace",
+      "width": 433,
+      "height": 353,
+      "sourceDetail": "book/typeset/practice-b/figures/092-fig3.webp",
+      "cropPixels": [
+        433,
+        1015,
+        866,
+        1368
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "acb617058b98d8b3acc141d413fa30ef0d6b4a4bfd96061a05a8668b6e05f6ae"
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        530,
+        30,
+        765,
+        190
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-b/figures/092-fig4.svg",
+      "kind": "source-trace",
+      "width": 418,
+      "height": 403,
+      "sourceDetail": "book/typeset/practice-b/figures/092-fig4.webp",
+      "cropPixels": [
+        916,
+        69,
+        1334,
+        472
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "4c8f328dcf7c4afc1ea016f65439dd20c407bb6ce7209e26c124bdd55b248449"
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        765,
+        30,
+        945,
+        190
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-b/figures/092-fig5.svg",
+      "kind": "source-trace",
+      "width": 322,
+      "height": 403,
+      "sourceDetail": "book/typeset/practice-b/figures/092-fig5.webp",
+      "cropPixels": [
+        1324,
+        69,
+        1646,
+        472
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "8325d81348abf25c7c51f17b739fe466181f8ccb4018677732ff689a244d65e0"
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        520,
+        550,
+        940,
+        715
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-b/figures/092-fig6.svg",
+      "kind": "source-trace",
+      "width": 740,
+      "height": 585,
+      "sourceDetail": "book/typeset/practice-b/figures/092-fig6.webp",
+      "cropPixels": [
+        898,
+        1346,
+        1638,
+        1931
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "095a61e26894d479e9cb4cfd4481da830f264c0ca0fed9327df8624a5035e656"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/092.webp",
+    "sha256": "c8ab41a8de6d8d51c1e084bf81793e9d7fadb85d637cff0bcbb5d3f3aad610f8"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 10682,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9646
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 12033
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

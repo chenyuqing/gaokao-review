@@ -1,0 +1,344 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 17,
+  "kind": "transcription",
+  "markdown": "![左栏顶部图1：坐标轴、刻度-1、0、1，曲线，图1](figure:fig1)\n![左栏顶部图2：坐标轴、刻度-1、0、1、2，曲线，图2](figure:fig2)\n(2) $f(x)=\\frac{2x-1}{x-1}=2+\\frac{1}{x-1}$，故函数 $f(x)$ 的图象可由 $g(x)=\\frac{1}{x}$ 的图象向右平移1个单位长度，再向上平移2个单位长度得到，如图2所示。\n[训练]解：(1)先作出 $y=(\\frac{1}{2})^x$ 的图象，保留 $y=(\\frac{1}{2})^x$ 图象中 $x\\ge 0$ 的部分，再作出 $y=(\\frac{1}{2})^x$ 的图象中 $x>0$ 部分关于 $y$ 轴的对称部分，\n即得 $y=(\\frac{1}{2})^{|x|}$ 的图象，如图1实线部分。\n(2) $y=|x^2-4x-5|$ 的图象可由函数 $y=x^2-4x-5$ 的图象保留 $x$ 轴上及上方的部分不变，将 $x$ 轴下方的部分翻折到 $x$ 轴上方得到，如图2所示。\n![左栏中部图1：坐标轴、刻度-1、0、1，曲线，图1](figure:fig3)\n![左栏中部图2：坐标轴、刻度-1、0、2、5，曲线，图2](figure:fig4)\n[类型二]\n[例2][解析] (1)$f(x)$ 的定义域为 $\\mathbf{R}$，\n又 $f(-x)=\\frac{\\sin(-x)}{\\lg[(-x)^2+e]}=\\frac{-\\sin x}{\\lg(x^2+e)}=-f(x)$，所以 $f(x)$ 为 $\\mathbf{R}$ 上的奇函数，所以其图象关于原点对称，所以排除B,C选项；\n当 $0<x<\\pi$ 时，$\\sin x>0$，$\\lg(x^2+e)>0$，则 $f(x)>0$，所以排除D选项。\n(2)由 $f(x)=\\frac{ax+b}{(x+c)^2}$ 及题图可知，$x\\ne -c$，$-c>0$，则 $c<0$；当 $x=0$ 时，$f(0)=\\frac{b}{c^2}>0$，所以 $b>0$；当 $f(x)=0$ 时，$ax+b=0$，所以 $x=-\\frac{b}{a}>0$，所以 $a<0$，故 $a<0,b>0,c<0$。\n[答案] (1)A (2)C\n[训练]\n1.解析：选A。$y=\\sqrt{|x|}$ 和 $y=x^{-2}$ 都是偶函数，当 $x>0$ 时，$y=\\sqrt{|x|}=x^{\\frac{1}{2}}$ 单调递增，$y=x^{-2}$ 单调递减，当 $x=1$ 时，$\\sqrt{|x|}=x^{-2}$，在同一平面直角坐标系中作出 $y=\\sqrt{|x|}$ 和 $y=x^{-2}$ 的图象，如图1。\n![左栏底部图1：坐标轴、刻度-1、0、1，曲线，图1](figure:fig5)\n$f(x)=\\max\\{\\sqrt{|x|},x^{-2}\\}$ 表示 $\\sqrt{|x|}$ 与 $x^{-2}$ 中的较大者，所以 $f(x)$ 的图象如图2所示。\n![中栏顶部图2：坐标轴、曲线，图2](figure:fig6)\n2.解析：选A。由 $y=f(x)$ 的定义域为 $(-1,+\\infty)$ 知，$1-\\frac{2}{x}>-1$，$x<4$，不符合题图2，故排除B,D；对于C，当 $x=\\frac{1}{2}$ 时，$y=-f(0)>0$，不满足题图2，故排除C；将函数 $y=f(x)$ 的图象关于 $y$ 轴对称变换，得到 $y=f(-x)$ 的图象，向右平移1个单位长度得到 $y=f(1-x)$ 的图象，最后纵坐标不变，横坐标变为原来的一半，得到函数 $y=f(1-2x)$ 的图象可能为题图2。\n[类型三]\n[例3][解析] 由已知条件得 $f(x+2)=f(x)$，则 $f(x)$ 是以2为周期的周期函数，A正确；当 $-1\\le x\\le 0$ 时，$0\\le -x\\le 1$，$f(x)=f(-x)=(\\frac{1}{2})^{-x}$，画出函数 $y=f(x)$ 的部分图象如图所示。由图象知B正确，C不正确；当 $3<x<4$ 时，$-1<x-4<0$，$f(x)=f(x-4)=(\\frac{1}{2})^{x-4}$，D正确。\n![例3解析图：坐标轴、刻度-1、0、1、2、3、4、5，分段曲线](figure:fig7)\n[答案] ABD\n[例4][解析] 作出函数 $y=\\log_2(x+1)$ 和函数 $y=|x|$ 的图象如图所示，两个函数的图象相交于点 $(0,0)$ 和 $(1,1)$，当且仅当 $x\\in(0,1)$ 时，$y=\\log_2(x+1)$ 的图象在 $y=|x|$ 的图象的上方，即不等式 $f(x)>|x|$ 的解集为 $(0,1)$。\n![例4解析图：坐标轴、刻度-2、-1、0、1、2、3，曲线 $y=x$、$y=\\log_2(x+1)$](figure:fig8)\n[答案] (0,1)\n[例5][解析] 令 $g(x)=0$，则 $f(x)-a=0$，则问题转化为函数 $y=f(x)$ 的图象与直线 $y=a$ 恰有2个交点的问题。当 $a\\le 0$ 时，$y=f(x)$ 的图象与直线 $y=a$ 没有交点；\n当 $a>0$ 时，$y=x-\\frac{a}{x}$ 在 $(0,+\\infty)$ 上单调递增，$y=f(x)$ 的图象如图，由图可知 $0<a\\le1$。\n![例5解析图：坐标轴、曲线、直线 $y=a$](figure:fig9)\n[答案] B\n[训练]\n1.解析：选C。作出函数 $f(x)$ 的图象如图所示，\n![中栏训练1解析图：坐标轴、刻度-3、-2、-1、0、1、2、3、4、5，曲线](figure:fig10)\n当 $x\\in(-1,0)$ 时，由 $xf(x)>0$ 得 $x\\in(-1,0)$；当 $x\\in[0,3)$ 时，由 $xf(x)>0$ 得 $x\\in(1,3)$，所以 $x\\in(-1,0)\\cup(1,3)$。\n2.解析：选ACD。由题意，$f(x)=(5+2x-x^2)\\otimes |x-1|=\\begin{cases}5+2x-x^2,-1\\le x\\le3,\\\\x-1,x<-1或x>3,\\end{cases}$ 作出函数 $f(x)$ 的图象如图所示。\n![第2题解析图：坐标轴、刻度-5至7、纵轴刻度、水平线 $y=5$、曲线](figure:fig11)\n由图象可知，函数 $f(x)$ 的图象关于直线 $x=1$ 对称，故A正确；函数 $f(x)$ 的图象与直线 $y=5$ 有四个公共点，故B错误；函数 $f(x)$ 的单调递减区间是 $(-\\infty,-1]$ 和 $[1,3]$，故C正确；函数 $f(x)$ 的最小值是2，故D正确。\n第10讲 函数与方程\n必备知识 自主排查\n[知识梳理]\n① $f(a)f(b)$ ② $(a,b)$ ③ $f(c)=0$\n④ 连续不断 ⑤ $f(a)f(b)<0$ ⑥ 一分为二\n⑦ 逼近零点\n[自我诊断]\n1. (1)$\\surd$ (2)$\\times$ (3)$\\times$ (4)$\\times$\n2.解析：选B。由 $\\begin{cases}x+1=0,\\\\x\\le0,\\end{cases}$ 解得 $x=-1$；\n由 $\\begin{cases}\\lg x=0,\\\\x>0,\\end{cases}$ 解得 $x=1$。综上，$x=\\pm1$。\n3.解析：选B。由题表可知，$f(2)f(3)<0$，$f(3)f(4)<0$，$f(4)f(5)<0$，所以函数 $f(x)$ 在区间 $[1,6]$ 上至少有3个零点。\n4.解析：选C。因为函数 $f(x)=\\ln x-\\frac{2}{x}$ 的图象在定义域 $(0,+\\infty)$ 内是一条连续不断的曲线，且 $f(x)$ 是增函数，又 $f(2)=\\ln2-1<0$，$f(e)=\\ln e-\\frac{2}{e}=1-\\frac{2}{e}>0$，所以必存在 $x_0\\in(2,e)$，使得 $f(x_0)=0$，所以函数 $f(x)=\\ln x-\\frac{2}{x}$ 的零点所在的区间是 $(2,e)$。\n5.解析：由题意得 $f(-1)f(1)=(-2+a)\\cdot(2+a)<0$，解得 $-2<a<2$。\n答案：$(-2,2)$\n核心考点 师生共研\n[考点一]\n[例1][解析] 方法一：函数 $f(x)=\\log_2 x+x-2$ 的定义域为 $(0,+\\infty)$，并且 $f(x)$ 在 $(0,+\\infty)$ 上单调递增，图象是一条连续曲线。由题意知 $f(1)=-1<0$，$f(2)=\\log_2 2>0$，根据函数零点存在定理可知，函数 $f(x)=\\log_2 x+x-2$ 在区间 $(0,+\\infty)$ 上有唯一零点，且零点所在区间为 $(1,2)$。\n方法二：将函数 $f(x)$ 的零点所在的区间转化为函数 $g(x)=\\log_2 x$ 与 $h(x)=-x+2$ 图象的交点的横坐标所在的范围。作出两函数图象如图所示，可知 $f(x)$ 的零点所在的区间为 $(1,2)$。\n![例1方法二图：坐标轴、刻度0、1、2，曲线 $g(x)=\\log_2 x$、直线 $h(x)=-x+2$](figure:fig12)\n[答案] B",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        83.477,
+        37.459,
+        191.134,
+        114.007
+      ],
+      "caption": "左栏顶部图1：坐标轴、刻度-1、0、1，曲线，图1",
+      "src": "book/typeset/answers/figures/017-fig1.svg",
+      "kind": "source-trace",
+      "width": 187,
+      "height": 188,
+      "sourceDetail": "book/typeset/answers/figures/017-fig1.webp",
+      "cropPixels": [
+        145,
+        92,
+        332,
+        280
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "e560f16168121e023da666a929da5dacde19404642cf945c09776bf2a4e9e896",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        181.347,
+        17.915,
+        320.092,
+        114.007
+      ],
+      "caption": "左栏顶部图2：坐标轴、刻度-1、0、1、2，曲线，图2",
+      "src": "book/typeset/answers/figures/017-fig2.svg",
+      "kind": "source-trace",
+      "width": 241,
+      "height": 236,
+      "sourceDetail": "book/typeset/answers/figures/017-fig2.webp",
+      "cropPixels": [
+        315,
+        44,
+        556,
+        280
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "42f1b398650f1623736e1312dc387583ffcd39fd4c11a28045c0d7dd3a8cf4ef",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        70.812,
+        393.73,
+        202.073,
+        484.528
+      ],
+      "caption": "左栏中部图1：坐标轴、刻度-1、0、1，曲线，图1",
+      "src": "book/typeset/answers/figures/017-fig3.svg",
+      "kind": "source-trace",
+      "width": 228,
+      "height": 223,
+      "sourceDetail": "book/typeset/answers/figures/017-fig3.webp",
+      "cropPixels": [
+        123,
+        967,
+        351,
+        1190
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "5e51281a931987fd4131a25dbd287250872785713aac36bf5b04d6468cc322ba",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        197.467,
+        380.7,
+        337.363,
+        484.528
+      ],
+      "caption": "左栏中部图2：坐标轴、刻度-1、0、2、5，曲线，图2",
+      "src": "book/typeset/answers/figures/017-fig4.svg",
+      "kind": "source-trace",
+      "width": 243,
+      "height": 255,
+      "sourceDetail": "book/typeset/answers/figures/017-fig4.webp",
+      "cropPixels": [
+        343,
+        935,
+        586,
+        1190
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "cf3e8c07ad7326932569d509437efc8207f49b8f1b9ef09b49f3ce20f13883cc",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        130.685,
+        834.691,
+        287.277,
+        916.531
+      ],
+      "caption": "左栏底部图1：坐标轴、刻度-1、0、1，曲线，图1",
+      "src": "book/typeset/answers/figures/017-fig5.svg",
+      "kind": "source-trace",
+      "width": 272,
+      "height": 201,
+      "sourceDetail": "book/typeset/answers/figures/017-fig5.webp",
+      "cropPixels": [
+        227,
+        2050,
+        499,
+        2251
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "8fc3ee44bc6244ff6b43e64a7bb4e4437d43f6d756e3fe4a71822fcc4738f941",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        420.265,
+        17.101,
+        576.857,
+        109.121
+      ],
+      "caption": "中栏顶部图2：坐标轴、曲线，图2",
+      "src": "book/typeset/answers/figures/017-fig6.svg",
+      "kind": "source-trace",
+      "width": 272,
+      "height": 226,
+      "sourceDetail": "book/typeset/answers/figures/017-fig6.webp",
+      "cropPixels": [
+        730,
+        42,
+        1002,
+        268
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "ae13c7cc31b158463952450d5468ca61bede1a12477ca37f88254be093e64756",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        377.663,
+        423.453,
+        629.246,
+        474.349
+      ],
+      "caption": "例3解析图：坐标轴、刻度-1、0、1、2、3、4、5，分段曲线",
+      "src": "book/typeset/answers/figures/017-fig7.svg",
+      "kind": "source-trace",
+      "width": 437,
+      "height": 125,
+      "sourceDetail": "book/typeset/answers/figures/017-fig7.webp",
+      "cropPixels": [
+        656,
+        1040,
+        1093,
+        1165
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "6643f1248f1c5dbb57c7991073f6e4b74d3df8493ccee6f9fa4a854b1abd2e61",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig8",
+      "bbox": [
+        411.629,
+        565.147,
+        593.552,
+        646.173
+      ],
+      "caption": "例4解析图：坐标轴、刻度-2、-1、0、1、2、3，曲线 y=x、y=log2(x+1)",
+      "src": "book/typeset/answers/figures/017-fig8.svg",
+      "kind": "source-trace",
+      "width": 316,
+      "height": 199,
+      "sourceDetail": "book/typeset/answers/figures/017-fig8.webp",
+      "cropPixels": [
+        715,
+        1388,
+        1031,
+        1587
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "3789c982f06483dea702720be6f899ac2771895f561097bfd7a4e6a2e2da2a97",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig9",
+      "bbox": [
+        423.143,
+        765.879,
+        584.341,
+        855.049
+      ],
+      "caption": "例5解析图：坐标轴、曲线、直线 y=a",
+      "src": "book/typeset/answers/figures/017-fig9.svg",
+      "kind": "source-trace",
+      "width": 280,
+      "height": 219,
+      "sourceDetail": "book/typeset/answers/figures/017-fig9.webp",
+      "cropPixels": [
+        735,
+        1881,
+        1015,
+        2100
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "e1e794216c9a61c612241a874ba87f6594c88c98c3a162fbf20f39ca748ae2ec",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig10",
+      "bbox": [
+        417.962,
+        899.837,
+        596.431,
+        955.212
+      ],
+      "caption": "中栏训练1解析图：坐标轴、刻度-3、-2、-1、0、1、2、3、4、5，曲线",
+      "src": "book/typeset/answers/figures/017-fig10.svg",
+      "kind": "source-trace",
+      "width": 310,
+      "height": 136,
+      "sourceDetail": "book/typeset/answers/figures/017-fig10.webp",
+      "cropPixels": [
+        726,
+        2210,
+        1036,
+        2346
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "92f7b7c59b8f49f3bec6885b33714e524505ff4c762d703f91a4b451d606b601",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig11",
+      "bbox": [
+        683.362,
+        126.221,
+        912.493,
+        228.013
+      ],
+      "caption": "第2题解析图：坐标轴、刻度-5至7、纵轴刻度、水平线 y=5、曲线",
+      "src": "book/typeset/answers/figures/017-fig11.svg",
+      "kind": "source-trace",
+      "width": 398,
+      "height": 250,
+      "sourceDetail": "book/typeset/answers/figures/017-fig11.webp",
+      "cropPixels": [
+        1187,
+        310,
+        1585,
+        560
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "6e1fc00759657cc480cc4c84e4c292b58c6d885b0740926fa64469b5bc23953d",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig12",
+      "bbox": [
+        830.743,
+        840.798,
+        945.308,
+        912.052
+      ],
+      "caption": "例1方法二图：坐标轴、刻度0、1、2，曲线 g(x)=log2 x、直线 h(x)=-x+2",
+      "src": "book/typeset/answers/figures/017-fig12.svg",
+      "kind": "source-trace",
+      "width": 199,
+      "height": 175,
+      "sourceDetail": "book/typeset/answers/figures/017-fig12.webp",
+      "cropPixels": [
+        1443,
+        2065,
+        1642,
+        2240
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "048e48c0bf69014f2cbde9b7ecee01e18f1395733df2fecfd44e3b1a46c1765e",
+      "traceVersion": 2
+    }
+  ],
+  "uncertain": [
+    "中栏[例3]解析末式 f(x-4) 的指数较模糊，暂按可见写作 x-4。",
+    "右栏例1方法二图中曲线与直线标签的上下位置较模糊。",
+    "左栏中部图2横轴刻度 2、5 的识别需核对。"
+  ],
+  "source": {
+    "asset": "book/answers/pages/017.webp",
+    "sha256": "327c2a658b44787ffad7bd58bdb689c5f1f70ee1669303688e9ade0efebd53c1"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 18594,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1024
+      },
+      "total_tokens": 19945
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      "逐一核对原页十二幅函数图与题文的对应关系，重裁完整图形及坐标标签。"
+    ]
+  },
+  "formatCorrections": [
+    "逐一核对原页十二幅函数图与题文的对应关系，重裁完整图形及坐标标签。"
+  ]
+}

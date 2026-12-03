@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 123,
+  "kind": "transcription",
+  "markdown": "对于 B，因为函数 $y=\\cos x$ 在 $(0,\\pi)$ 上单调递减，$\\cos\\left(-\\frac{21\\pi}{5}\\right)=\\cos\\frac{21\\pi}{5}=\\cos\\frac{\\pi}{5}$，$\\cos\\frac{17\\pi}{4}=\\cos\\frac{\\pi}{4}$，又因为 $0<\\frac{\\pi}{5}<\\frac{\\pi}{4}<\\pi$，所以 $\\cos\\frac{\\pi}{5}>\\cos\\frac{\\pi}{4}$，即 $\\cos\\left(-\\frac{21\\pi}{5}\\right)>\\cos\\frac{17\\pi}{4}$，故 B 错误；\n\n对于 C，当 $-90^\\circ<x<0^\\circ$ 时，函数 $y=\\tan x$ 单调递增，因为 $-90^\\circ<-52^\\circ<-47^\\circ<0^\\circ$，所以 $\\tan(-52^\\circ)<\\tan(-47^\\circ)$，故 C 错误；\n\n对于 D，因为函数 $y=\\sin x$ 在 $\\left(-\\frac{\\pi}{2},0\\right)$ 上单调递增，又因为 $-\\frac{\\pi}{2}<-\\frac{\\pi}{10}<-\\frac{\\pi}{12}<0$，所以 $\\sin\\left(-\\frac{\\pi}{12}\\right)>\\sin\\left(-\\frac{\\pi}{10}\\right)$，故 D 正确。\n\n6. 解析：选 AC。对于 $y=\\sin\\left(x+\\frac{\\pi}{4}\\right)$，由 $\\frac{\\pi}{4}<x<\\frac{\\pi}{2}$，得 $\\frac{\\pi}{2}<x+\\frac{\\pi}{4}<\\frac{3\\pi}{4}$，\n\n所以 $y=\\sin\\left(x+\\frac{\\pi}{4}\\right)$ 在区间 $\\left(\\frac{\\pi}{4},\\frac{\\pi}{2}\\right)$ 上单调递减，故 A 正确；\n\n对于 $y=\\sqrt3\\sin x-\\cos x=2\\sin\\left(x-\\frac{\\pi}{6}\\right)$，由 $\\frac{\\pi}{4}<x<\\frac{\\pi}{2}$，得 $\\frac{\\pi}{12}<x-\\frac{\\pi}{6}<\\frac{\\pi}{3}$，所以 $y=\\sqrt3\\sin x-\\cos x$ 在区间 $\\left(\\frac{\\pi}{4},\\frac{\\pi}{2}\\right)$ 上单调递增，故 B 错误；\n\n对于 $y=\\lvert\\sin 2x\\rvert$，由 $\\frac{\\pi}{4}<x<\\frac{\\pi}{2}$，得 $\\frac{\\pi}{2}<2x<\\pi$，且此时 $y=\\lvert\\sin 2x\\rvert=\\sin 2x$，所以 $y=\\lvert\\sin 2x\\rvert$ 在区间 $\\left(\\frac{\\pi}{4},\\frac{\\pi}{2}\\right)$ 上单调递减，故 C 正确；\n\n对于 $y=\\cos\\left(x-\\frac{\\pi}{3}\\right)$，由 $\\frac{\\pi}{4}<x<\\frac{\\pi}{2}$，得 $-\\frac{\\pi}{12}<x-\\frac{\\pi}{3}<\\frac{\\pi}{6}$，所以 $y=\\cos\\left(x-\\frac{\\pi}{3}\\right)$ 在区间 $\\left(\\frac{\\pi}{4},\\frac{\\pi}{2}\\right)$ 上不单调，故 D 错误。\n\n7. 解析：由题意知，$f(x)=\\cos\\left(\\frac{2\\pi}{3}-2x\\right)=\\cos\\left(2x-\\frac{2\\pi}{3}\\right)$，\n\n由 $2k\\pi\\le 2x-\\frac{2\\pi}{3}\\le 2k\\pi+\\pi$，$k\\in\\mathbb{Z}$，\n\n得 $k\\pi+\\frac{\\pi}{3}\\le x\\le k\\pi+\\frac{5\\pi}{6}$，$k\\in\\mathbb{Z}$。\n\n因为 $x\\in\\left[-\\frac{2\\pi}{3},\\frac{\\pi}{3}\\right]$，令 $k=-1$，\n\n得 $-\\frac{2\\pi}{3}\\le x\\le-\\frac{\\pi}{6}$，令 $k=0$，则 $\\frac{\\pi}{3}\\le x\\le\\frac{5\\pi}{6}$，\n\n即函数 $f(x)$ 的单调递减区间为 $\\left[-\\frac{2\\pi}{3},-\\frac{\\pi}{6}\\right]$。\n\n答案：$\\left[-\\frac{2\\pi}{3},-\\frac{\\pi}{6}\\right]$\n\n8. 解析：由题知 $g(x)=\\sin x\\cos x-\\sqrt2\\left(\\frac{\\sqrt2}{2}\\sin x+\\frac{\\sqrt2}{2}\\cos x\\right)=\\sin x\\cos x-(\\sin x+\\cos x)$。\n\n令 $t=\\sin x+\\cos x=\\sqrt2\\sin\\left(x+\\frac{\\pi}{4}\\right)\\in[-\\sqrt2,\\sqrt2]$，\n\n则 $g(x)=h(t)=\\frac{t^2-1}{2}-t=\\frac12(t-1)^2-1\\in\\left[-1,\\sqrt2+\\frac12\\right]$。\n\n即 $g(x)\\in\\left[-1,\\sqrt2+\\frac12\\right]$。\n\n答案：$\\left[-1,\\sqrt2+\\frac12\\right]$\n\n9. 解析：(1)令 $2k\\pi-\\frac{\\pi}{2}\\le 2x+\\frac{\\pi}{4}\\le 2k\\pi+\\frac{\\pi}{2}$，$k\\in\\mathbb{Z}$，得 $k\\pi-\\frac{3\\pi}{8}\\le x\\le k\\pi+\\frac{\\pi}{8}$，$k\\in\\mathbb{Z}$。\n\n故函数 $f(x)$ 的单调递增区间为 $\\left[k\\pi-\\frac{3\\pi}{8},k\\pi+\\frac{\\pi}{8}\\right]$，$k\\in\\mathbb{Z}$。\n\n(2)当 $x\\in\\left[\\frac{\\pi}{4},\\frac{3\\pi}{4}\\right]$ 时，$\\frac{3\\pi}{4}\\le 2x+\\frac{\\pi}{4}\\le\\frac{7\\pi}{4}$，\n\n所以 $-1\\le\\sin\\left(2x+\\frac{\\pi}{4}\\right)\\le\\frac{\\sqrt2}{2}$，所以 $-\\sqrt2\\le f(x)\\le 1$，所以当 $x\\in\\left[\\frac{\\pi}{4},\\frac{3\\pi}{4}\\right]$ 时，函数 $f(x)$ 的最大值为 $1$，最小值为 $-\\sqrt2$。\n\n10. 解析：选 D。因为 $A,B$ 是锐角三角形的两个内角，所以 $A+B>\\frac{\\pi}{2}$，所以 $0<\\frac{\\pi}{2}-B<A<\\frac{\\pi}{2}$，因为 $y=\\sin x$ 在 $\\left(0,\\frac{\\pi}{2}\\right)$ 上单调递增，所以 $0<\\sin\\left(\\frac{\\pi}{2}-B\\right)=\\cos B<\\sin A<1$，\n\n又函数 $f(x)=\\cos x$ 在 $[0,1]$ 上单调递减，所以 $f(\\cos B)>f(\\sin A)$，同理，$f(\\cos A)>f(\\sin B)$，故 C 错误，D 正确；因为角 $A,B$ 的大小关系不确定，故 A,B 错误。\n\n11. 解析：选 C。$f(x)=\\sin x\\cos x-\\sqrt3\\cos^2x=\\frac12\\sin 2x-\\sqrt3\\cdot\\frac{1+\\cos 2x}{2}=\\frac12\\sin 2x-\\frac{\\sqrt3}{2}\\cos 2x-\\frac{\\sqrt3}{2}=\\sin\\left(2x-\\frac{\\pi}{3}\\right)-\\frac{\\sqrt3}{2}$。\n\n因为 $x\\in\\left[-\\frac{\\pi}{3},0\\right]$，\n\n所以 $2x-\\frac{\\pi}{3}\\in\\left[-\\pi,2\\theta-\\frac{\\pi}{3}\\right]$。\n\n又因为 $f(x)$ 在区间 $\\left[-\\frac{\\pi}{3},\\theta\\right]$ 上是单调函数，\n\n所以 $-\\pi<2\\theta-\\frac{\\pi}{3}\\le-\\frac{\\pi}{2}$，\n\n所以 $-\\frac{\\pi}{3}<\\theta\\le-\\frac{\\pi}{12}$。\n\n12. 解析：选 ABC。$f(x)=\\frac12\\sin\\left(2x-\\frac{\\pi}{6}\\right)$，作出函数 $f(x)$ 的图象，如图所示。\n\n![函数图象](figure:fig1)\n\n在一个周期内考虑问题，若要使当 $x\\in[m,n]$ 时，\n\n$f(x)\\in\\left[-\\frac12,\\frac14\\right]$，\n\n则需满足\n\n$$\n\\begin{cases}\nm=\\frac{\\pi}{2},\\\\\n\\frac{5\\pi}{6}\\le n\\le\\frac{7\\pi}{6}\n\\end{cases}\n$$\n\n或\n\n$$\n\\begin{cases}\n\\frac{\\pi}{2}\\le m\\le\\frac{5\\pi}{6},\\\\\nn=\\frac{7\\pi}{6}\n\\end{cases}\n$$\n\n所以 $n-m$ 的值可以为区间 $\\left[\\frac{\\pi}{3},\\frac{2\\pi}{3}\\right]$ 内的任意实数。\n\n13. 解：(1)因为函数 $f(x)=\\frac12\\sin 2x-\\frac{\\sqrt3}{2}\\cos 2x-\\frac{\\sqrt3}{2}=\\sin\\left(2x-\\frac{\\pi}{3}\\right)-\\frac{\\sqrt3}{2}$，所以函数 $f(x)$ 的最小正周期为 $\\pi$，最大值为 $\\frac{2-\\sqrt3}{2}$。\n\n(2)当 $x\\in\\left[\\frac{\\pi}{6},\\frac{2\\pi}{3}\\right]$ 时，$0\\le 2x-\\frac{\\pi}{3}\\le\\pi$。\n\n当 $0\\le 2x-\\frac{\\pi}{3}\\le\\frac{\\pi}{2}$，即 $\\frac{\\pi}{6}\\le x\\le\\frac{5\\pi}{12}$ 时，$f(x)$ 单调递增；当 $\\frac{\\pi}{2}\\le 2x-\\frac{\\pi}{3}\\le\\pi$，即 $\\frac{5\\pi}{12}\\le x\\le\\frac{2\\pi}{3}$ 时，$f(x)$ 单调递减。综上可知，$f(x)$ 在 $\\left[\\frac{\\pi}{6},\\frac{5\\pi}{12}\\right]$ 上单调递增，在 $\\left[\\frac{5\\pi}{12},\\frac{2\\pi}{3}\\right]$ 上单调递减。\n\n14. 解：(1)$f(x)=\\sqrt3\\cos^2\\omega x+\\sin\\omega x\\cos\\omega x-\\frac{\\sqrt3}{2}=\\frac{\\sqrt3}{2}(1+\\cos 2\\omega x)+\\frac{\\sin 2\\omega x}{2}-\\frac{\\sqrt3}{2}=\\frac{\\sqrt3}{2}\\cos 2\\omega x+\\frac12\\sin 2\\omega x=\\sin\\left(2\\omega x+\\frac{\\pi}{3}\\right)$，\n\n又 $\\omega>0$，$T=\\frac{2\\pi}{2\\omega}=\\pi$，解得 $\\omega=1$，\n\n所以 $f(x)=\\sin\\left(2x+\\frac{\\pi}{3}\\right)$。\n\n(2)由题意可得 $g(x)=\\sin\\left[2\\left(x+\\frac{\\pi}{4}\\right)+\\frac{\\pi}{3}\\right]=\\cos\\left(2x+\\frac{\\pi}{3}\\right)$。\n\n设 $h(x)=f(x)-g(x)=\\sin\\left(2x+\\frac{\\pi}{3}\\right)-\\cos\\left(2x+\\frac{\\pi}{3}\\right)=\\sqrt2\\sin\\left(2x+\\frac{\\pi}{3}-\\frac{\\pi}{4}\\right)=\\sqrt2\\sin\\left(2x+\\frac{\\pi}{12}\\right)$，\n\n$x_1,x_2\\in\\left(-\\frac{\\pi}{6}-\\varphi,-\\frac{\\pi}{6}+\\varphi\\right)$，\n\n当 $x_1>x_2$ 时，$f(x_1)-f(x_2)>g(x_1)-g(x_2)$ 恒成立，即 $f(x_1)-g(x_1)>f(x_2)-g(x_2)$ 恒成立，即 $h(x_1)>h(x_2)$ 恒成立，所以 $h(x)$ 在区间 $\\left(-\\frac{\\pi}{6}-\\varphi,-\\frac{\\pi}{6}+\\varphi\\right)$ 上单调递增，\n\n因为 $x\\in\\left(-\\frac{\\pi}{6}-\\varphi,-\\frac{\\pi}{6}+\\varphi\\right)$，则 $2x+\\frac{\\pi}{12}\\in\\left(-\\frac{\\pi}{4}-2\\varphi,-\\frac{\\pi}{4}+2\\varphi\\right)\\subseteq\\left[-\\frac{\\pi}{2}+2k\\pi,\\frac{\\pi}{2}+2k\\pi\\right]$，$k\\in\\mathbb{Z}$，\n\n所以\n\n$$\n\\begin{cases}\n-\\frac{\\pi}{4}-2\\varphi\\ge-\\frac{\\pi}{2}+2k\\pi,\\\\\n-\\frac{\\pi}{4}+2\\varphi\\le\\frac{\\pi}{2}+2k\\pi,\\\\\n-\\frac{\\pi}{4}-2\\varphi<-\\frac{\\pi}{4}+2\\varphi,\n\\end{cases}\n$$\n\n$k\\in\\mathbb{Z}$，\n\n所以\n\n$$\n\\begin{cases}\n\\varphi\\le\\frac{\\pi}{8}-k\\pi,\\\\\n\\varphi\\le\\frac{3\\pi}{8}+k\\pi,\\\\\n\\varphi>0,\n\\end{cases}\n$$\n\n$k\\in\\mathbb{Z}$，所以 $0<\\varphi\\le\\frac{\\pi}{8}$。\n\n第 2 课时　三角函数的图象与性质（二）\n\n1. 解析：选 D。令 $2x-\\frac{\\pi}{3}=\\frac{k\\pi}{2}(k\\in\\mathbb{Z})$，解得\n\n$x=\\frac{\\pi}{6}+\\frac{k\\pi}{4}(k\\in\\mathbb{Z})$，故函数 $f(x)$ 图象的对称中心为 $\\left(\\frac{k\\pi}{4}+\\frac{\\pi}{6},0\\right)$，$k\\in\\mathbb{Z}$。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        407,
+        777,
+        575,
+        817
+      ],
+      "caption": "函数 $f(x)=\\frac12\\sin\\left(2x-\\frac{\\pi}{6}\\right)$ 的图象，含坐标轴及 $y=\\frac14$、$y=-\\frac12$ 等标注",
+      "src": "book/typeset/answers/figures/123-fig1.webp",
+      "kind": "source-detail",
+      "width": 292,
+      "height": 99
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/123.webp",
+    "sha256": "042d138c6293a83c92ad79e074515c919b17ecef97e33642954f1d282d616e30"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19142,
+      "completion_tokens_details": {
+        "reasoning_tokens": 15323
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4352
+      },
+      "total_tokens": 23610
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

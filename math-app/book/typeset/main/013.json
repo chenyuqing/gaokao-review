@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 13,
+  "kind": "transcription",
+  "markdown": "# 第3讲 等式性质与不等式性质\n\n**课标要求** 1. 掌握等式的性质，会比较两个数的大小. 2. 理解不等式的概念，掌握不等式的性质，掌握不等式性质的简单应用.\n\n### 必备知识 自主排查\n\n#### 知识梳理\n\n**1. 等式的基本性质**\n\n性质1 如果 $a=b$，那么 $b=a$；\n\n性质2 如果 $a=b, b=c$，那么 $a=c$；\n\n性质3 如果 $a=b$，那么 $a\\pm c=b\\pm c$；\n\n性质4 如果 $a=b$，则 $ac=bc$；\n\n性质5 如果 $a=b, c\\neq 0$，那么 $\\frac{a}{c}=\\frac{b}{c}$.\n\n**2. 两个实数比较大小的方法**\n\n作差法 $\\begin{cases} a-b>0 \\Leftrightarrow a\\,\\fbox{1}\\quad b, \\\\ a-b=0 \\Leftrightarrow a\\,\\fbox{2}\\quad b, (a, b\\in \\mathbf{R}) \\\\ a-b<0 \\Leftrightarrow a\\,\\fbox{3}\\quad b. \\end{cases}$\n\n**3. 不等式的基本性质**\n\n(1) 对称性: $a>b \\Leftrightarrow b<a$；\n\n(2) 传递性: $a>b, b>c \\Rightarrow a>c$；\n\n(3) 可加性: $a>b \\Leftrightarrow a+c>b+c$；\n\n$a>b, c>d \\Rightarrow a+c\\,\\fbox{4}\\quad b+d$；\n\n(4) 可乘性: $a>b, c>0 \\Rightarrow ac\\,\\fbox{5}\\quad bc$；\n\n$a>b, c<0 \\Rightarrow ac\\,\\fbox{6}\\quad bc$；\n\n$a>b>0, c>d>0 \\Rightarrow ac>bd$；\n\n(5) 可乘方性: $a>b>0 \\Rightarrow a^n\\,\\fbox{7}\\quad b^n\\,(n\\in \\mathbf{N}, n\\geqslant 2)$；\n\n(6) 可开方性: $a>b>0 \\Rightarrow \\sqrt[n]{a}>\\sqrt[n]{b}\\,(n\\in \\mathbf{N}, n\\geqslant 2)$.\n\n**常用结论**\n\n**1. 倒数性质**\n\n若 $ab>0$，且 $a>b \\Rightarrow \\frac{1}{a}<\\frac{1}{b}$；\n\n若 $ab<0$，且 $a>b \\Rightarrow \\frac{1}{a}>\\frac{1}{b}$.\n\n**2. 分数性质**\n\n若 $a>b>0, m>0$，则\n\n(1) 真分数性质: $\\frac{b}{a}<\\frac{b+m}{a+m}$；$\\frac{b}{a}>\\frac{b-m}{a-m}\\,(b-m>0)$；\n\n(2) 假分数性质: $\\frac{a}{b}>\\frac{a+m}{b+m}$；$\\frac{a}{b}<\\frac{a-m}{b-m}\\,(b-m>0)$.\n\n### 自我诊断\n\n1. 判断正误(正确的打“$\\checkmark$”，错误的打“$\\times$”)\n\n(1) 若 $a>b$，则 $\\frac{a}{m^2}>\\frac{b}{m^2}\\,(m\\neq 0)$. $(\\qquad)$\n\n(2) 若 $a<2$，则 $\\frac{1}{a}>\\frac{1}{2}$. $(\\qquad)$\n\n(3) 若 $a>b>0$，则 $a^2+\\frac{1}{b^2}>b^2+\\frac{1}{a^2}$. $(\\qquad)$\n\n(4) 若 $ac^2>bc^2$，则 $a>b$. $(\\qquad)$\n\n2. (必修第一册 $\\mathrm{P}_{43}\\,\\mathrm{T}_{3(2)}$ 改编) 设 $A=m(m+2)$，$B=(m+1)^2$，则下列不等式一定成立的是 $(\\qquad)$\n\nA. $A \\geqslant B$\n\nB. $A > B$\n\nC. $A \\leqslant B$\n\nD. $A < B$\n\n3. (用结论)(多选)下列命题中正确的是 $(\\qquad)$\n\nA. 若 $a<b$，则 $ac^2<bc^2$\n\nB. 若 $b>a>0$，则 $\\frac{a+2}{b+2}>\\frac{a}{b}$\n\nC. 若 $a>b, c>d$，则 $a-c>b-d$\n\nD. 若 $ab<0, a>b$，则 $\\frac{1}{a}>\\frac{1}{b}$\n\n4. (必修第一册 $\\mathrm{P}_{43}\\,\\mathrm{T}_5$ 改编) 已知 $2<a<3, 1<b<2$，则 $2a-b$ 的取值范围是 $\\underline{\\qquad\\qquad}$.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/013.webp",
+    "sha256": "f09e7d7c63ca7f9ba9365be25b5c6dc631b05592fed02b23d2c47164c1466fc9"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 2672,
+      "total_tokens": 4103,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1352
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

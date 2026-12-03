@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 40,
+  "kind": "transcription",
+  "markdown": "12.（2021·全国乙卷）设$B$是椭圆$C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ $(a>b>0)$的上顶点，若$C$上的任意一点$P$都满足$\\lvert PB\\rvert\\le 2b$，则$C$的离心率的取值范围是（ ）\nA. $\\left[\\frac{\\sqrt{2}}{2},1\\right)$\nB. $\\left[\\frac{1}{2},1\\right)$\nC. $\\left(0,\\frac{\\sqrt{2}}{2}\\right]$\nD. $\\left(0,\\frac{1}{2}\\right]$\n\n13.（多选）（2021·新高考Ⅱ卷）已知直线$l:ax+by-r^2=0\\,(r>0)$与圆$C:x^2+y^2=r^2$，点$A(a,b)$，则下列说法正确的是（ ）\nA.若点$A$在圆$C$上，则直线$l$与圆$C$相切\nB.若点$A$在圆$C$内，则直线$l$与圆$C$相离\nC.若点$A$在圆$C$外，则直线$l$与圆$C$相离\nD.若点$A$在直线$l$上，则直线$l$与圆$C$相切\n\n14.（多选）（2021·新高考Ⅰ卷）已知点$P$在圆$(x-5)^2+(y-5)^2=16$上，点$A(4,0)$，$B(0,2)$，则（ ）\nA.点$P$到直线$AB$的距离小于10\nB.点$P$到直线$AB$的距离大于2\nC.当$\\angle PBA$最小时，$\\lvert PB\\rvert=3\\sqrt{2}$\nD.当$\\angle PBA$最大时，$\\lvert PB\\rvert=3\\sqrt{2}$\n\n15.（多选）（2023·新课标Ⅱ卷）设$O$为坐标原点，直线$y=-\\sqrt{3}(x-1)$过抛物线$C:y^2=2px\\,(p>0)$的焦点，且与$C$交于$M,N$两点，$l$为$C$的准线，则（ ）\nA. $p=2$\nB. $\\lvert MN\\rvert=\\frac{8}{3}$\nC.以$MN$为直径的圆与$l$相切\nD. $\\triangle OMN$为等腰三角形\n\n16.（多选）（2022·新高考Ⅰ卷）已知$O$为坐标原点，点$A(1,1)$在抛物线$C:x^2=2py\\,(p>0)$上，过点$B(0,-1)$的直线交$C$于$P,Q$两点，则（ ）\nA. $C$的准线为$y=-1$\nB.直线$AB$与$C$相切\nC. $\\lvert OP\\rvert\\cdot\\lvert OQ\\rvert>\\lvert OA\\rvert^2$\nD. $\\lvert BP\\rvert\\cdot\\lvert BQ\\rvert>\\lvert BA\\rvert^2$\n\n17.（2023·全国乙卷）已知点$A(1,\\sqrt{5})$在抛物线$C:y^2=2px$上，则$A$到$C$的准线的距离为______.\n\n18.（2022·全国甲卷）若双曲线$y^2-\\frac{x^2}{m^2}=1$ $(m>0)$的渐近线与圆$x^2+y^2-4y+3=0$相切，则$m=$______.\n\n19.（2022·全国甲卷）设点$M$在直线$2x+y-1=0$上，点$(3,0)$和$(0,1)$均在$\\odot M$上，则$\\odot M$的方程为______.\n\n20.（2024·天津卷）已知圆$(x-1)^2+y^2=25$的圆心与抛物线$y^2=2px$的焦点$F$重合，且两曲线在第一象限的交点为$A$，则原点到直线$AF$的距离为______.\n\n21.（2022·新高考Ⅱ卷）已知直线$l$与椭圆$\\frac{x^2}{6}+\\frac{y^2}{3}=1$在第一象限交于$A,B$两点，$l$与$x$轴、$y$轴分别交于$M,N$两点，且$\\lvert MA\\rvert=\\lvert NB\\rvert$，$\\lvert MN\\rvert=2\\sqrt{3}$，则$l$的方程为______.\n\n22.（2024·新课标Ⅰ卷）设双曲线$C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$ $(a>0,b>0)$的左、右焦点分别为$F_1,F_2$。过$F_2$作平行于$y$轴的直线交$C$于$A,B$两点。若$\\lvert F_1A\\rvert=13$，$\\lvert AB\\rvert=10$，则$C$的离心率为______.\n\n23.（2022·新高考Ⅰ卷）写出与圆$x^2+y^2=1$和$(x-3)^2+(y-4)^2=16$都相切的一条直线的方程______.\n\n24.（2023·新课标Ⅰ卷）已知双曲线$C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$ $(a>0,b>0)$的左、右焦点分别为$F_1,F_2$。点$A$在$C$上，点$B$在$y$轴上，$\\overrightarrow{F_1A}\\perp\\overrightarrow{F_1B}$，$\\overrightarrow{F_2A}=-\\frac{2}{3}\\overrightarrow{F_2B}$，则$C$的离心率为______.\n\n25.（2024·新课标Ⅰ卷）已知$A(0,3)$和$P\\left(3,\\frac{3}{2}\\right)$为椭圆$C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ $(a>b>0)$上两点.\n（1）求$C$的离心率；\n（2）若过$P$的直线$l$交$C$于另一点$B$，且$\\triangle ABP$的面积为9，求$l$的方程.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/040.webp",
+    "sha256": "6ac7f0fbe80480213d1537c45cb6b54e9985a3220cb7a9a3288824d93fbaa493"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 10532,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8941
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 11883
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

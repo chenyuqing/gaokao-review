@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 132,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】 解决复数概念问题的两个注意事项\n\n**注意事项一**\n\n求一个复数的实部与虚部，只需将已知的复数化为代数形式 \\(z=a+bi(a,b\\in\\mathbf R)\\)。\n\n**注意事项二**\n\n求一个复数的共轭复数，只需将已知复数化为代数形式，实部不变，虚部变为相反数。\n\n训练\n\n1.（2026·南昌模拟）已知复数 \\(z\\) 满足 \\(\\bar z+2z=6+i\\)，则 \\(z=\\)（  ）\n\nA. \\(2+i\\)　　B. \\(2-i\\)\n\nC. \\(1-2i\\)　　D. \\(1+2i\\)\n\n2.（多选）（2026·南京调研）已知复数 \\(z\\)，下列命题正确的是（  ）\n\nA. 若 \\(z+1\\in \\mathbf R\\)，则 \\(z\\in \\mathbf R\\)\n\nB. 若 \\(z+i\\in \\mathbf R\\)，则 \\(z\\) 的虚部为 \\(-1\\)\n\nC. 若 \\(\\lvert z\\rvert=1\\)，则 \\(z=\\pm1\\)\n\nD. 若 \\(z^2\\in \\mathbf R\\)，则 \\(z\\in \\mathbf R\\)\n\n考点二 复数的运算\n\n例2 （1）若复数 \\(z=\\frac{1-i}{1+i}+i^3+i^4\\)，则 \\(z=\\)（  ）\n\nA. \\(1-2i\\)　　B. \\(1+2i\\)\n\nC. \\(1\\)　　D. \\(-1\\)\n\n（2）（2025·湖北十一校联考）若复数 \\(z\\) 满足 \\(\\frac{z+1-i}{z}=1+2i\\)，则 \\(z=\\)（  ）\n\nA. \\(-\\frac{1}{2}-\\frac{1}{2}i\\)　　B. \\(-\\frac{1}{2}+\\frac{1}{2}i\\)\n\nC. \\(-1+i\\)　　D. \\(-1-i\\)\n\n【感悟进阶】 复数代数形式运算的策略\n\n![复数代数形式运算策略示意图](figure:fig1)\n\n**复数的乘法**：类似于多项式的乘法，只要在所得的结果中把 \\(i^2\\) 换成 \\(-1\\)，且把实部与虚部分别合并。\n\n**复数的除法**：分子、分母同乘分母的共轭复数，注意把 \\(i\\) 的幂写成最简形式。\n\n训练\n\n1. 已知 \\(i\\) 为虚数单位，则 \\(\\frac{(2+i)(3-4i)}{2-i}=\\)（  ）\n\nA. \\(5\\)　　B. \\(5i\\)\n\nC. \\(-\\frac{7}{5}-\\frac{12}{5}i\\)　　D. \\(-\\frac{7}{5}+\\frac{12}{5}i\\)\n\n2.（2026·武汉调研）若复数 \\(z\\) 满足 \\((z+i)(1-2i)=5\\)，则 \\(\\lvert z\\rvert=\\)（  ）\n\nA. \\(1\\)　　B. \\(\\sqrt{2}\\)\n\nC. \\(2\\)　　D. \\(\\sqrt{5}\\)\n\n考点三 复数的几何意义\n\n例3 （1）（2025·南京六校调研）设复数 \\(z_1,z_2\\) 在复平面内的对应点关于实轴对称，\\(z_1=4+3i\\)，则 \\(\\frac{5}{z_2}\\) 的虚部为（  ）\n\nA. \\(-3\\)　　B. \\(3\\)\n\nC. \\(-\\frac{3}{5}\\)　　D. \\(\\frac{3}{5}\\)\n\n（2）（2025·宁波十校联考）已知复数 \\(z\\) 满足 \\(\\lvert z-1+2i\\rvert=3\\)，则 \\(\\lvert z\\rvert\\) 的最小值为 \\(\\underline{\\qquad\\qquad}\\)。\n\n【感悟进阶】 复数的几何意义及应用\n\n（1）复数 \\(z\\)、复平面上的点 \\(Z\\) 及向量 \\(\\overrightarrow{OZ}\\) 一一对应，即 \\(z=a+bi(a,b\\in\\mathbf R)\\leftrightarrow Z(a,b)\\leftrightarrow\\overrightarrow{OZ}\\)。\n\n（2）研究复数模的问题，可利用数形结合法，考虑模的几何意义求解：\\(\\lvert z-z_0\\rvert\\) 表示复数 \\(z\\) 对应的点与复数 \\(z_0\\) 对应的点之间的距离。\n\n训练\n\n（2026·菏泽模拟）在复平面内，向量 \\(\\overrightarrow{AB}\\) 对应的复数为 \\(-1+3i\\)，向量 \\(\\overrightarrow{AC}\\) 对应的复数为 \\(-2+i\\)，则向量 \\(\\overrightarrow{BC}\\) 对应的复数为（  ）\n\nA. \\(-3-4i\\)　　B. \\(-3+4i\\)\n\nC. \\(1+2i\\)　　D. \\(-1-2i\\)\n\n> **温馨提示** 巩固提升→ 请做：第五章 第5讲、周测十",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        80,
+        735,
+        460,
+        835
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/132-fig1.webp",
+      "kind": "source-detail",
+      "width": 670,
+      "height": 256,
+      "sourceDetail": "book/typeset/main/figures/132-fig1.webp",
+      "cropPixels": [
+        134,
+        1800,
+        804,
+        2056
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/132.webp",
+    "sha256": "44c00c3742ba596f248095d50d4a33235c1268f2f227d27942210bf2371d5658"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 16016,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 17367
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

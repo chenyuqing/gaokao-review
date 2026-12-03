@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 25,
+  "kind": "transcription",
+  "markdown": "班级：____________　姓名：____________　学号：____________\n\n第三章 第 2 讲 导数与函数的单调性\n\nA 基础达标\n\n1. 已知定义在 $(-1,3)$ 上的函数 $y=f(x)$，其导函数 $y=f'(x)$ 的图象如图所示，则 $y=f(x)$ 的单调递减区间是 （ ）\n![导函数图象](figure:fig1)\n\nA. $(-1,0)$\nB. $(-1,1)$\nC. $(0,2)$\nD. $(2,3)$\n\n2. 若函数 $f(x)=\\frac{1}{3}x^3-\\frac{3}{2}x^2+ax+4$ 的单调递减区间是 $[-1,4]$，则 $a=$ （ ）\nA. $-4$　　B. $-1$　　C. $1$　　D. $4$\n\n3. (2026·亳州期末)下列函数在区间 $(0,\\pi)$ 上单调递减的是 （ ）\nA. $y=x-\\sin x$　　B. $y=x+\\cos x$\nC. $y=x\\sin x+\\cos x$　　D. $y=x\\cos x-\\sin x$\n\n4. 已知函数 $f(x)$ 满足 $f(x)=f'(2)e^{x-2}-f(0)x+\\frac{1}{2}x^2$，则 $f(x)$ 的单调递减区间为 （ ）\nA. $(-\\infty,0)$　　B. $(1,+\\infty)$\nC. $(-\\infty,1)$　　D. $(0,+\\infty)$\n\n5. （多选）如图为 $y=f(x)$ 的导函数 $y=f'(x)$ 的图象，给出下列四个说法，其中正确的是 （ ）\n![导函数图象](figure:fig2)\n\nA. $f(x)$ 有三个单调区间\nB. $f(-2)<f(-1)$\nC. $f(-1)<f(1)$\nD. $f(x)$ 在 $[-1,2]$ 上单调递增，在 $(2,4]$ 上单调递减\n\n6. （多选）下列函数在定义域上是增函数的是 （ ）\nA. $f(x)=\\frac{\\ln x}{x}$　　B. $f(x)=\\ln x-\\frac{1}{x^2}$\nC. $f(x)=e^x\\cdot 2^{-x}$　　D. $f(x)=e^x(x^2+1)$\n\n7. 函数 $f(x)=\\ln x-\\frac{x}{1+2x}$ 为 ______ 函数。\n（填“增”或“减”）\n\n8. 已知函数 $f(x)=\\begin{cases}(x-2)e^x,&x\\geq 0,\\\\-x-2,&x<0\\end{cases}$，则 $f(x)$ 的单调递减区间为 ______。\n\n9. (13分)已知函数 $f(x)=\\frac{e^x}{a}-2x+2\\ln a\\ (a>0)$，判断函数 $f(x)$ 在 $(1,+\\infty)$ 上的单调性。\n\nB 综合运用\n\n10. 函数 $f(x)=\\frac{1}{2}x^2+\\cos x$ 在 $[-\\pi,\\pi]$ 上的图象大致为 （ ）\n\nA. ![选项A的函数图象](figure:fig3)\n\nB. ![选项B的函数图象](figure:fig4)\n\nC. ![选项C的函数图象](figure:fig5)\n\nD. ![选项D的函数图象](figure:fig6)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        300,
+        184,
+        469,
+        273
+      ],
+      "caption": "题1的导函数图象",
+      "src": "book/typeset/practice-b/figures/025-fig1.webp",
+      "kind": "source-detail",
+      "width": 294,
+      "height": 218
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        333,
+        624,
+        470,
+        686
+      ],
+      "caption": "题5的导函数图象",
+      "src": "book/typeset/practice-b/figures/025-fig2.webp",
+      "kind": "source-detail",
+      "width": 238,
+      "height": 152
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        573,
+        798,
+        707,
+        890
+      ],
+      "caption": "题10选项A的函数图象",
+      "src": "book/typeset/practice-b/figures/025-fig3.webp",
+      "kind": "source-detail",
+      "width": 233,
+      "height": 226
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        742,
+        798,
+        875,
+        890
+      ],
+      "caption": "题10选项B的函数图象",
+      "src": "book/typeset/practice-b/figures/025-fig4.webp",
+      "kind": "source-detail",
+      "width": 231,
+      "height": 226
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        573,
+        886,
+        707,
+        979
+      ],
+      "caption": "题10选项C的函数图象",
+      "src": "book/typeset/practice-b/figures/025-fig5.webp",
+      "kind": "source-detail",
+      "width": 233,
+      "height": 228
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        742,
+        886,
+        875,
+        979
+      ],
+      "caption": "题10选项D的函数图象",
+      "src": "book/typeset/practice-b/figures/025-fig6.webp",
+      "kind": "source-detail",
+      "width": 231,
+      "height": 228
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/025.webp",
+    "sha256": "3cf8cc64b6f8c446345f73aeb0cfa45d9985a00a1ba053661630f95f470d7533"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 10063,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9044
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 14531
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

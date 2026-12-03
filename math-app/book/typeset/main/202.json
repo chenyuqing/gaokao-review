@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 202,
+  "kind": "transcription",
+  "markdown": "**自我诊断**\n\n**1.** 判断正误(正确的打“√”,错误的打“×”)\n(1) 平面内到点 \\(F_1(0,4),F_2(0,-4)\\) 距离之差等于 \\(6\\) 的点的轨迹是双曲线。 ( )\n(2) 方程 \\(\\frac{x^2}{m}-\\frac{y^2}{n}=1(mn>0)\\) 表示焦点在 \\(x\\) 轴上的双曲线。 ( )\n(3) 双曲线 \\(\\frac{x^2}{m^2}-\\frac{y^2}{n^2}=1(m>0,n>0)\\) 的渐近线方程是 \\(\\frac{x}{m}\\pm\\frac{y}{n}=0\\)。 ( )\n(4) 若双曲线的离心率 \\(e=\\sqrt{2}\\)，则该双曲线一定为等轴双曲线。 ( )\n\n**2.** (选择性必修第一册 \\(P_{120}\\) 例1改编) 已知平面内两定点 \\(A(-5,0),B(5,0)\\)，动点 \\(M\\) 满足 \\(|MA|-|MB|=6\\)，则点 \\(M\\) 的轨迹方程是 ( )\nA. \\(\\frac{x^2}{16}-\\frac{y^2}{9}=1\\)\nB. \\(\\frac{x^2}{16}-\\frac{y^2}{9}=1(x\\ge4)\\)\nC. \\(\\frac{x^2}{9}-\\frac{y^2}{16}=1\\)\nD. \\(\\frac{x^2}{9}-\\frac{y^2}{16}=1(x\\ge3)\\)\n\n**3.** (2025·全国一卷) 已知双曲线 \\(C\\) 的虚轴长是实轴长的 \\(\\sqrt{7}\\) 倍，则 \\(C\\) 的离心率为 ( )\nA. \\(\\sqrt{2}\\) \\quad B. \\(2\\) \\quad C. \\(\\sqrt{7}\\) \\quad D. \\(2\\sqrt{2}\\)\n\n**4.** (多选) 已知双曲线方程 \\(\\frac{x^2}{16}-\\frac{y^2}{9}=1\\)，下列关于双曲线的说法中正确的有 ( )\nA. 焦点坐标为 \\((0,\\pm5)\\)\nB. 虚轴长为 \\(6\\)\nC. 焦距为 \\(10\\)\nD. 渐近线方程为 \\(y=\\pm\\frac{5}{4}x\\)\n\n**5.** (用结论) 与双曲线 \\(\\frac{x^2}{9}-\\frac{y^2}{16}=1\\) 有共同渐近线，且经过点 \\((-3,2\\sqrt{3})\\) 的双曲线方程为 ______.\n\n**核心考点 · 师生共研**\n\n**考点一 双曲线的定义及应用**\n\n**例1** (2026·安顺模拟) 已知 \\(F_1,F_2\\) 是双曲线 \\(x^2-y^2=1\\) 的左、右焦点，点 \\(P\\) 在双曲线上，\\(|PF_1|=2|PF_2|\\)，则 \\(\\cos\\angle F_1PF_2=\\) ( )\nA. \\(\\frac{1}{4}\\) \\quad B. \\(\\frac{3}{5}\\)\nC. \\(\\frac{3}{4}\\) \\quad D. \\(\\frac{4}{5}\\)\n\n**【感悟进阶】** 双曲线定义应用的两个方面\n\n| 方面 | 内容 |\n| --- | --- |\n| 方面一 | 判断平面内动点的轨迹是否为双曲线，进而求出轨迹方程 |\n| 方面二 | 在焦点三角形中，常利用正弦定理、余弦定理，结合 \\(\\bigl\\lvert \\lvert PF_1\\rvert-\\lvert PF_2\\rvert\\bigr\\rvert=2a\\)，建立关于 \\(\\lvert PF_1\\rvert\\lvert PF_2\\rvert\\) 的方程 |\n\n**训练**\n\n**1.** 如图，双曲线 \\(C:\\frac{x^2}{9}-\\frac{y^2}{10}=1\\) 的左焦点为 \\(F_1\\)，双曲线上的点 \\(P_1,P_2\\) 关于 \\(y\\) 轴对称，则 \\(|P_2F_1|-|P_1F_1|=\\) ( )\n\n![双曲线与点P1、P2、F1示意图](figure:fig1)\n\nA. \\(3\\) \\quad B. \\(4\\) \\quad C. \\(6\\) \\quad D. \\(8\\)\n\n**2.** 已知动圆 \\(M\\) 与两圆 \\(x^2+y^2=1\\) 和 \\(x^2+y^2-6x+7=0\\) 都外切，则动圆 \\(M\\) 的圆心轨迹是 ( )\nA. 双曲线 \\quad B. 双曲线的一支 \\quad C. 抛物线 \\quad D. 以上都不对\n\n**考点二 双曲线的标准方程**\n\n**例2** (1)(2026·北京西城区月考) 已知双曲线 \\(C\\) 的一个焦点是 \\(F(0,2)\\)，渐近线方程为 \\(y=\\pm\\sqrt{3}x\\)，则 \\(C\\) 的方程是 ( )\nA. \\(x^2-\\frac{y^2}{3}=1\\) \\quad B. \\(\\frac{x^2}{3}-y^2=1\\)\nC. \\(y^2-\\frac{x^2}{3}=1\\) \\quad D. \\(\\frac{y^2}{3}-x^2=1\\)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        740,
+        265,
+        930,
+        370
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/202-fig1.webp",
+      "kind": "source-detail",
+      "width": 355,
+      "height": 268,
+      "sourceDetail": "book/typeset/main/figures/202-fig1.webp",
+      "cropPixels": [
+        1265,
+        646,
+        1620,
+        914
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/202.webp",
+    "sha256": "c8de77ffc57ac7a8f40231957762d46b3206c7aff0ba6dd4394b798016581df9"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 11549,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 12900
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

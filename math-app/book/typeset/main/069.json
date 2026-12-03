@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 69,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】 (1)函数在区间 $(a,b)$ 上单调，实际上就是在该区间上 $f'(x)\\geqslant 0$(或 $f'(x)\\leqslant 0$)恒成立.\n(2)函数在区间 $(a,b)$ 上存在单调区间，实际上就是 $f'(x)>0$(或 $f'(x)<0$)在该区间上存在解集.\n\n训练 已知函数 $f(x)=-\\dfrac{1}{2}x^2-3x+4\\ln x$ 在 $(t,t+2)$ 上不单调，则实数 $t$ 的取值范围是________.\n\n### 考点二 利用单调性比较大小\n\n例2 (1)已知函数 $f(x)=x\\sin x, x\\in \\mathbf{R}$，则 $f\\left(\\dfrac{\\pi}{5}\right), f(1), f\\left(-\\dfrac{\\pi}{3}\right)$ 的大小关系为 ( )\n\nA. $f\\left(-\\dfrac{\\pi}{3}\right)>f(1)>f\\left(\\dfrac{\\pi}{5}\right)$\n\nB. $f(1)>f\\left(-\\dfrac{\\pi}{3}\right)>f\\left(\\dfrac{\\pi}{5}\right)$\n\nC. $f\\left(\\dfrac{\\pi}{5}\right)>f(1)>f\\left(-\\dfrac{\\pi}{3}\right)$\n\nD. $f\\left(-\\dfrac{\\pi}{3}\right)>f\\left(\\dfrac{\\pi}{5}\right)>f(1)$\n\n(2)若 $a=\\dfrac{1}{4}\\ln\\dfrac{1}{4}, b=\\dfrac{2}{3}\\ln\\dfrac{2}{3}, c=-\\dfrac{1}{\text{e}}$，则 ( )\n\nA. $c<b<a$\nB. $b<c<a$\nC. $c<a<b$\nD. $b<a<c$\n\n【感悟进阶】 利用导数比较大小，其关键在于利用题目条件构造辅助函数，把比较大小的问题转化为先利用导数研究函数的单调性，进而根据单调性比较大小.\n\n训练 已知函数 $f(x)=3x+2\\cos x$. 若 $a=f(3\\sqrt{2}), b=f(2), c=f(\\log_2 7)$，则 $a,b,c$ 的大小关系是 ( )\n\nA. $a<b<c$\nB. $c<b<a$\nC. $b<a<c$\nD. $b<c<a$\n\n### 考点三 利用单调性解不等式\n\n例3 (1)已知函数 $f(x)=2\\ln x+\\dfrac{1}{x}-x$，则不等式 $f(2x-1)<f(1-x)$ 的解集为 ( )\n\nA. $\\left(0,\\dfrac{2}{3}\right)$\nB. $\\left(\\dfrac{2}{3},1\right)$\nC. $\\left(\\dfrac{1}{2},1\right)$\nD. $\\left(\\dfrac{1}{2},\\dfrac{2}{3}\right)$\n\n(2)(2026·齐鲁名校联考)已知 $y=\text{e}^x f(x)$ 是定义在 $\\mathbf{R}$ 上的偶函数，且当 $x>0$ 时，$f(x)+f'(x)>0$，则满足 $\text{e}^{x-2}f(2x-3)>f(x-1)$ 的 $x$ 的取值范围是________.\n\n【感悟进阶】 解不等式时，一方面要借助导数确定单调性，另一方面还要巧妙地将常数转化为函数值，同时注意函数定义域对变量的限制.\n\n训练 已知函数 $f(x)=\\dfrac{1}{\text{e}^x}-\text{e}^x+2x-\\dfrac{1}{3}x^3$，若 $f(3a^2)+f(2a-1)\\geqslant 0$，则实数 $a$ 的取值范围是________.\n\n温馨提示 巩固提升 $\\Rightarrow$ 请做：第三章 第3讲\n\n# 第4讲 培优课——导数中的函数构造\n\n## 类型一 通过导数的运算法则构造函数\n\n### 角度1 利用 $f(x)$ 与 $x^n$ 构造函数\n\n例1 (2026·衡水模拟)若函数 $f(x)$ 满足 $x^2 f'(x)+2xf(x)=1+\\ln x$，且 $f(\\sqrt{\text{e}})=\\dfrac{1}{2\\sqrt{\text{e}}}$，则 $f(x)$ 的极大值是 ( )\n\nA. $\\dfrac{\\sqrt{\text{e}}}{2}$\nB. $\\dfrac{1}{\text{e}}$\nC. $\\dfrac{2}{\\sqrt{\text{e}}}$\nD. $\text{e}$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/069.webp",
+    "sha256": "32326d4966b70c16b689d85fcf7004e54e457013e5fb2e014e7fcdb7c8381cf3"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 4899,
+      "total_tokens": 6330,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3727
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

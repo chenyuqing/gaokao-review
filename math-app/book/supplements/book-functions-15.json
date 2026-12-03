@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "book-functions-15",
+  "markdown": "说明：本讲实际页面未出现独立“自我诊断”板块；以下覆盖知识梳理填空、基本技能、例题、对点训练等实际题目。\n\n## PDF第54页\n\n### 知识梳理2：三种函数模型性质比较\n① 增函数；② 增函数；③ 增函数；④ 越来越快；⑤ 越来越慢；⑥ $y$轴；⑦ $x$轴。\n\n### 基本技能1\n当 $x$ 足够大时，指数函数 $y=1.1^x$ 的增长速度最终超过幂函数、二次函数和对数函数，故选 A。\n\n### 基本技能2\n设年产量为 $u(t)$，则总产量 $c(t)$ 的导数 $c'(t)=u(t)$。前3年产量增长越来越快，故 $c(t)$ 的斜率递增；后3年产量保持不变且为正，故 $c(t)$ 以正的常数斜率线性增加。图象应前段斜率递增、后段为上升直线，选 A。C表示总产量停止增加，D表示后段产量下降，均不符。\n\n### 基本技能3\n平均每件产品的生产准备费用与仓储费用之和为\n$$\n\\frac{800}{x}+2\\cdot\\frac{x}{4}=\\frac{800}{x}+\\frac{x}{2}\\ge 2\\sqrt{\\frac{800}{x}\\cdot\\frac{x}{2}}=40,\n$$\n当且仅当 $\\frac{800}{x}=\\frac{x}{2}$，即 $x^2=1600$，$x=40$ 时取等号。故填 $40$ 件。\n\n### 基本技能4\n由 $x=0$ 时 $y=192$，得 $e^b=192$。由 $x=22$ 时 $y=48$，得\n$$\\ne^{22k+b}=48\\Rightarrow e^{22k}=\\frac{48}{192}=\\frac14\\Rightarrow e^{11k}=\\frac12.\n$$\n于是 $x=33$ 时\n$$\ny=e^{33k+b}=e^b(e^{11k})^3=192\\cdot\\left(\\frac12\\right)^3=24.\n$$\n故填 $24$ 小时。\n\n### 例1（题干在54页，选项在55页）\n由左段过原点且过 $M(1,4)$，得 $y=kt$，所以 $k=4$。右段为 $y=\\left(\\frac12\\right)^{t-a}$，在 $t=1$ 处连续，故\n$$\n4=\\left(\\frac12\\right)^{1-a}=2^{a-1}\\Rightarrow a-1=2\\Rightarrow a=3.\n$$\n当 $0\\le t\\le1$ 时，有效条件为 $4t\\ge\\frac18$，得 $t\\ge\\frac1{32}$；当 $t\\ge1$ 时，有效条件为\n$$\n2^{3-t}\\ge\\frac18=2^{-3}\\Rightarrow 3-t\\ge-3\\Rightarrow t\\le6.\n$$\n所以有效时长为 $6-\\frac1{32}=\\frac{191}{32}$ 小时。又 $t=\\frac18$ 时 $y=4\\cdot\\frac18=0.5$。故 A、C、D 正确，B 错误。选 ACD。\n\n## PDF第55页\n\n### 对点训练（题型一：鱼缸水位）\n水匀速流出，鱼缸中部横截面积最大、上下较小，因此水位下降速度先快、到中部变慢、再到底部变快；$h$ 随 $t$ 递减，图象应呈先陡、中缓、后陡的下降趋势。选 B。\n\n### 例2（2023新课标Ⅰ卷）\n由 $L_p=20\\lg\\frac{p}{p_0}$ 得 $p=p_0\\cdot10^{L_p/20}$。\n对电动汽车：$L_3=40$，故\n$$\np_3=p_0\\cdot10^2=100p_0,\n$$\nC正确。\n混合动力汽车：$50\\le L_2\\le60$，故\n$$\np_2\\in[10^{5/2}p_0,10^3p_0]=[100\\sqrt{10}p_0,1000p_0].\n$$\n燃油汽车：$60\\le L_1\\le90$，故\n$$\np_1\\in[10^3p_0,10^{9/2}p_0].\n$$\n因此 $p_1\\ge p_2$，A正确。$p_2>10p_3=1000p_0$ 不一定成立，当 $L_2=60$ 时取等号，B错误。又\n$$\np_1\\le10^{9/2}p_0=100\\cdot10^{5/2}p_0\\le100p_2,\n$$\nD正确。选 ACD。\n\n### 细研真题（教材人教A版必修第一册 $P_{141}T_{10}$）\n(1) 声强级 $L_I=10\\lg\\frac{I}{10^{-12}}$。\n最低声强 $I=10^{-12}\\,\\mathrm{W/m^2}$ 时，$L_I=10\\lg1=0\\,\\mathrm{dB}$；\n最高声强 $I=1\\,\\mathrm{W/m^2}$ 时，$L_I=10\\lg\\frac{1}{10^{-12}}=10\\lg10^{12}=120\\,\\mathrm{dB}$。\n所以人听觉的声强级范围为 $[0,120]\\,\\mathrm{dB}$。\n(2) $I=10^{-6}\\,\\mathrm{W/m^2}$ 时，\n$$\nL_I=10\\lg\\frac{10^{-6}}{10^{-12}}=10\\lg10^6=60\\,\\mathrm{dB}.\n$$\n\n### 变式\n由 $W(T_R)=W_0e^{-T_R/\\tau}=W_0\\cdot10^{-6}$，得\n$$\\ne^{-T_R/\\tau}=10^{-6}\\Rightarrow T_R=6\\tau\\ln10.\n$$\n又 $\\ln10=\\ln2+\\ln5\\approx0.7+1.6=2.3$，故\n$$\nT_R\\approx6\\tau\\cdot2.3=13.8\\tau.\n$$\n选 C。\n\n### 对点训练（2025北京卷）\n由\n$$\n\\Delta T=k\\log_2\\frac{1.024\\times10^9}{10^6}=k\\log_2(1024)=10k=20,\n$$\n得 $k=2$。第二次增加量为\n$$\n2\\log_2\\frac{4.096\\times10^9}{1.024\\times10^9}=2\\log_2 4=4.\n$$\n选 B。\n\n## PDF第56页\n\n### 例3\n销售收入为 $6x$ 万元。\n(1) 当 $0<x<6$ 时，\n$$\nL(x)=6x-3-\\left(\\frac12x^2+x\\right)=-\\frac12x^2+5x-3.\n$$\n当 $x\\ge6$ 时，\n$$\nL(x)=6x-3-\\left(7x+\\frac{81}{x}-37\\right)=34-x-\\frac{81}{x}.\n$$\n故\n$$\nL(x)=\\begin{cases}\n-\\frac12x^2+5x-3,&0<x<6,\\\\\n34-x-\\frac{81}{x},&x\\ge6.\n\\end{cases}\n$$\n(2) 当 $0<x<6$ 时，二次函数顶点为 $x=5$，且 $5\\in(0,6)$，\n$$\nL(5)=-\\frac12\\cdot25+25-3=\\frac{19}{2}\\text{ 万元}.\n$$\n当 $x\\ge6$ 时，\n$$\nL(x)=34-\\left(x+\\frac{81}{x}\\right)\\le34-2\\sqrt{81}=34-18=16,\n$$\n当且仅当 $x=\\frac{81}{x}$，即 $x=9$ 时取等号。比较得 $16>\\frac{19}{2}$。所以年产量为 $9$ 万件时年利润最大，最大年利润为 $16$ 万元。\n\n### 例4\n倍增期为2年，故若 $t$ 以年为单位，则\n$$\nf(t)=1000\\cdot2^{t/2}=1000(\\sqrt2)^t,\n$$\nB正确。若 $t$ 以月为单位，则2年等于24个月，\n$$\nf(t)=1000\\cdot2^{t/24},\\qquad \\lg f(t)=3+\\frac{\\lg2}{24}t,\n$$\nC正确。A为线性增长，不符合倍增；D在 $t=4$ 时给出 $f(4)=1000\\sqrt7\\ne4000$，不符合。选 BC。\n\n### 对点训练1\n由题意，$0\\le x\\le20$ 时 $v=90$；$20\\le x\\le200$ 时为一次函数，且过 $(20,90)$、$(200,0)$，故\n$$\nv(x)=100-\\frac{x}{2}\\quad(20\\le x\\le200).\n$$\n当 $0\\le x\\le20$ 时，$f(x)=90x$，最大为 $f(20)=1800$。\n当 $20<x<200$ 时，\n$$\nf(x)=x\\left(100-\\frac{x}{2}\\right)=-\\frac12x^2+100x.\n$$\n其最大值在 $x=100$ 处取得，且\n$$\nf(100)=100(100-50)=5000.\n$$\n故 $x_0=100$，最大车流量为 $5000$ 辆/时。页面选项中选 A；B错误，C、D所给数值均不等于 $5000$。\n\n### 对点训练2\n停止喝酒后血液酒精含量为\n$$\nC(t)=0.6\\times0.7^t\\ \\mathrm{mg/mL}.\n$$\n安全驾驶需小于 $20\\,\\mathrm{mg/100mL}=0.2\\,\\mathrm{mg/mL}$，故\n$$\n0.6\\times0.7^t<0.2\\Rightarrow0.7^t<\\frac13.\n$$\n两边取常用对数：\n$$\nt>\\frac{\\lg(1/3)}{\\lg0.7}=\\frac{-\\lg3}{\\lg7-1}\\approx\\frac{-0.48}{0.85-1}=3.2.\n$$\n故至少经过整数 $4$ 小时。检验：$t=3$ 时 $C=0.6\\times0.343=0.2058>0.2$，仍属饮酒驾车；$t=4$ 时 $C=0.6\\times0.2401=0.14406<0.2$。填 $4$ 小时。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "54:知识梳理2（三种函数模型性质比较）",
+    "54:基本技能1",
+    "54:基本技能2",
+    "54:基本技能3",
+    "54:基本技能4",
+    "54-55:例1",
+    "55:对点训练（题型一鱼缸）",
+    "55:例2",
+    "55:细研真题（教材P141T10）",
+    "55:变式",
+    "55:对点训练（2025北京卷）",
+    "56:例3",
+    "56:例4",
+    "56:对点训练1",
+    "56:对点训练2"
+  ],
+  "checks": [
+    "知识梳理：三种函数在(0,+∞)上均单调递增；指数增长越来越快、对数增长越来越慢；指数图象趋近平行于y轴，对数图象趋近平行于x轴。",
+    "基本技能1：x足够大时1.1^x最终快于x^2026，选A。",
+    "基本技能2：总产量导数等于年产量，前3年斜率递增，后3年正斜率直线，选A。",
+    "基本技能3：800/x+x/2最小值为40，x=40。",
+    "基本技能4：e^b=192，e^{11k}=1/2，x=33时y=24。",
+    "例1：a=3；有效区间[1/32,6]，时长191/32；t=1/8时y=0.5，选ACD。",
+    "鱼缸：中部截面积最大，h(t)先陡降、中缓、后陡，选B。",
+    "例2：p3=100p0；p1≥p2；p1≤100p2，B不成立，选ACD。",
+    "细研真题：声强级范围[0,120]dB；10^{-6} W/m^2对应60dB。",
+    "变式：T_R=6τln10≈13.8τ，选C。",
+    "2025北京：10k=20，k=2；第二次增加2log2 4=4，选B。",
+    "例3：L(x)分段正确；x=5时19/2，x=9时16，最大16万元。",
+    "例4：年单位f=1000(√2)^t，月单位lg f=3+(lg2/24)t，选BC。",
+    "对点训练1：v=100-x/2，f最大在x=100，最大5000，选A。",
+    "对点训练2：0.6·0.7^t<0.2，t>3.2，至少4小时。"
+  ],
+  "source": {
+    "digest": "c19d57c34157808e3c54af94d688506dfff37a78207410d8187987c70b37ffd9",
+    "pages": [
+      {
+        "volume": "innovation",
+        "page": 54,
+        "sha256": "44504ce2d2bf3f63309334432132e9e10af7d642db5541d13be9e32c6bd546b0"
+      },
+      {
+        "volume": "innovation",
+        "page": 55,
+        "sha256": "c312c55af3a180fffce516e75a9f1cacc5538631e5bd7190d1f7e0817c604da3"
+      },
+      {
+        "volume": "innovation",
+        "page": 56,
+        "sha256": "7b263f8f328b0a7c68538caca1aace0d122162091f9ca38c398652b16921fe23"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 17553,
+        "completion_tokens_details": {
+          "reasoning_tokens": 14488
+        },
+        "prompt_tokens": 5530,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 128
+        },
+        "total_tokens": 23083
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 23142,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 8545,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 31687
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [],
+    "unresolved": []
+  }
+}

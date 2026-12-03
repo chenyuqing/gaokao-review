@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 59,
+  "kind": "transcription",
+  "markdown": "=-\\frac{a}{2},z=-a，则平面 $B_1AE$ 的一个法向量为 $\\boldsymbol n=(1,-\\frac{a}{2},-a)$。要使 $DP\\parallel$ 平面 $B_1AE$，需满足 $\\boldsymbol n\\perp\\overrightarrow{DP}$，则 $\\frac{a}{2}-az_0=0$，解得 $z_0=\\frac{1}{2}$。所以在棱 $AA_1$ 上存在点 $P$，满足 $DP\\parallel$ 平面 $B_1AE$，此时 $AP=\\frac{1}{2}$。\n\n[考点二]\n\n[例2][解析] 以点 $S$ 为坐标原点建立如图所示的空间直角坐标系，\n\n![以点S为原点的空间直角坐标系及四面体示意图](figure:fig1)\n\n则 $B(2,0,0),D(0,2,0),A(0,0,1),C(0,3,0)$，则 $\\overrightarrow{DB}=(2,-2,0)$。\n\n因为点 $E$ 为 $\\triangle ABC$ 的重心，\n\n所以 $E\\left(\\frac{2}{3},1,\\frac{1}{3}\\right)$。\n\n则 $\\overrightarrow{EB}=\\left(\\frac{4}{3},-1,-\\frac{1}{3}\\right)$，\n\n所以\n\n$$\n\\left|\\cos\\langle\\overrightarrow{EB},\\overrightarrow{DB}\\rangle\\right|=\\frac{\\left|\\overrightarrow{EB}\\cdot\\overrightarrow{DB}\\right|}{\\left|\\overrightarrow{EB}\\right|\\left|\\overrightarrow{DB}\\right|}\n$$\n\n$$\n=\\frac{\\frac{8}{3}+2}{\\sqrt{\\frac{16}{9}+1+\\frac{1}{9}}\\times2\\sqrt2}\n=\\frac{7}{\\sqrt{52}},\n$$\n\n所以 $\\sin\\langle\\overrightarrow{EB},\\overrightarrow{DB}\\rangle=\\sqrt{1-\\cos^2\\langle\\overrightarrow{EB},\\overrightarrow{DB}\\rangle}$\n\n$$\n=\\frac{\\sqrt3}{\\sqrt{52}},\n$$\n\n所以点 $E$ 到直线 $BD$ 的距离为 $\\left|\\overrightarrow{EB}\\right|\\cdot\\sin\\langle\\overrightarrow{EB},\\overrightarrow{DB}\\rangle$\n\n$$\n=\\sqrt{\\frac{16}{9}+1+\\frac{1}{9}}\\times\\frac{\\sqrt3}{\\sqrt{52}}\n=\\frac{\\sqrt6}{6}.\n$$\n\n[答案] B\n\n[例3][解] (1)以 $D_1$ 为坐标原点，$D_1A_1,D_1C_1,D_1D$ 所在的直线分别为 $x$ 轴、$y$ 轴、$z$ 轴建立如图所示的空间直角坐标系，\n\n![以D1为原点的长方体空间直角坐标系示意图](figure:fig2)\n\n则 $A(1,0,1),B(1,1,1),A_1(1,0,0),C_1(0,1,0)$,\n\n$E\\left(1,\\frac{1}{2},0\\right)$，所以 $\\overrightarrow{AE}=\\left(0,\\frac{1}{2},-1\\right)$，$\\overrightarrow{EC_1}=\\left(-1,\\frac{1}{2},0\\right)$。\n\n设点 $A_1$ 到平面 $AEC_1$ 的距离为 $d$，平面 $AEC_1$ 的法向量为 $\\boldsymbol n=(x,y,z)$，则\n\n$$\n\\left\\{\n\\begin{aligned}\n\\boldsymbol n\\cdot\\overrightarrow{AE}&=\\frac{1}{2}y-z=0,\\\\\n\\boldsymbol n\\cdot\\overrightarrow{EC_1}&=-x+\\frac{1}{2}y=0.\n\\end{aligned}\n\\right.\n$$\n\n取 $z=1$，则 $x=1,y=2$，所以 $\\boldsymbol n=(1,2,1)$。\n\n又 $\\overrightarrow{A_1E}=(0,1,0)$，\n\n故 $d=\\frac{\\left|\\overrightarrow{A_1E}\\cdot\\boldsymbol n\\right|}{\\left|\\boldsymbol n\\right|}=\\frac{1}{\\sqrt6}=\\frac{\\sqrt6}{6}$。\n\n(2)由(1)可知，平面 $AEC_1$ 的一个法向量为 $\\boldsymbol n=(1,2,1)$，$\\overrightarrow{AB}=(0,1,0)$，故点 $B$ 到平面 $AEC_1$ 的距离为 $\\frac{\\left|\\overrightarrow{AB}\\cdot\\boldsymbol n\\right|}{\\left|\\boldsymbol n\\right|}=\\frac{2}{\\sqrt6}=\\frac{\\sqrt6}{3}$。\n\n[训练]\n\n1.解析:选A.以 $D$ 为坐标原点，$DA,DC,DD_1$ 所在直线分别为 $x$ 轴、$y$ 轴、$z$ 轴，建立如图所示的空间直角坐标系，\n\n![以D为原点的长方体空间直角坐标系示意图](figure:fig3)\n\n由题意可知，$O\\left(1,\\frac{1}{2},\\frac{1}{2}\\right)$，$A_1(1,0,1)$，$E\\left(\\frac{1}{2},1,0\\right)$，\n\n所以 $\\overrightarrow{OA_1}=\\left(0,-\\frac{1}{2},-\\frac{1}{2}\\right)$，$\\overrightarrow{A_1E}=\\left(-\\frac{1}{2},1,-1\\right)$，所以点 $O$ 到直线 $A_1E$ 的距离为\n\n$$\n\\sqrt{\\overrightarrow{OA_1}^{\\,2}-\\left(\\frac{\\overrightarrow{OA_1}\\cdot\\overrightarrow{A_1E}}{\\left|\\overrightarrow{A_1E}\\right|}\\right)^2}\n=\\sqrt{\\frac{1}{2}-\\frac{4}{9}}\n=\\frac{\\sqrt2}{6}.\n$$\n\n2.解析:以 $B$ 为坐标原点，$BC,BA,BB_1$ 所在直线分别为 $x$ 轴、$y$ 轴、$z$ 轴，建立如图所示的空间直角坐标系，\n\n![以B为原点的空间直角坐标系及截面示意图](figure:fig4)\n\n则 $B(0,0,0),C_1(1,0,1),D\\left(\\frac{1}{2},\\frac{1}{2},0\\right),A(0,1,0),B_1(0,0,1)$，所以 $\\overrightarrow{BC_1}=(1,0,1)$，$\\overrightarrow{BD}=\\left(\\frac{1}{2},\\frac{1}{2},0\\right)$，$\\overrightarrow{AB_1}=(0,-1,1)$。设平面 $BC_1D$ 的法向量为 $\\boldsymbol n=(x,y,z)$，则\n\n$$\n\\left\\{\n\\begin{aligned}\n\\overrightarrow{BC_1}\\cdot\\boldsymbol n&=0,\\\\\n\\overrightarrow{BD}\\cdot\\boldsymbol n&=0,\n\\end{aligned}\n\\right.\n$$\n\n即\n\n$$\n\\left\\{\n\\begin{aligned}\nx+z&=0,\\\\\n\\frac{1}{2}x+\\frac{1}{2}y&=0,\n\\end{aligned}\n\\right.\n$$\n\n令 $x=1$，则 $\\boldsymbol n=(1,-1,-1)$。因为 $\\overrightarrow{AB_1}\\cdot\\boldsymbol n=0\\times1+(-1)\\times(-1)+1\\times(-1)=0$，所以 $\\overrightarrow{AB_1}\\perp\\boldsymbol n$。又 $\\overrightarrow{AB_1}\\not\\subset$ 平面 $BC_1D$，所以 $\\overrightarrow{AB_1}\\parallel$ 平面 $BC_1D$。设直线 $AB_1$ 到平面 $BC_1D$ 的距离为 $d$，因为 $\\overrightarrow{BA}=(0,1,0)$，所以 $d=\\frac{\\left|\\overrightarrow{BA}\\cdot\\boldsymbol n\\right|}{\\left|\\boldsymbol n\\right|}=\\frac{\\sqrt3}{3}$，所以直线 $AB_1$ 到平面 $BC_1D$ 的距离为 $\\frac{\\sqrt3}{3}$。\n\n答案：$\\frac{\\sqrt3}{3}$。\n\n第9讲 空间向量的应用(二)\n\n必备知识 自主排查\n\n【自我诊断】\n\n1.(1)× (2)× (3)×\n\n2.解析:选A.因为直线 $l$ 的方向向量与平面 $\\alpha$ 的法向量的夹角等于 $130^\\circ$，所以直线 $l$ 与平面 $\\alpha$ 所成的角等于 $130^\\circ-90^\\circ=40^\\circ$。\n\n3.解析:选B.$\\cos\\langle\\boldsymbol n_1,\\boldsymbol n_2\\rangle=\\frac{\\boldsymbol n_1\\cdot\\boldsymbol n_2}{\\left|\\boldsymbol n_1\\right|\\left|\\boldsymbol n_2\\right|}=\\frac{\\sqrt3}{2}$。\n\n设平面 $\\alpha$ 与平面 $\\beta$ 的夹角为 $\\theta$，$0^\\circ\\leqslant\\theta\\leqslant90^\\circ$，则\n\n$$\n\\cos\\theta=\\left|\\cos\\langle\\boldsymbol n_1,\\boldsymbol n_2\\rangle\\right|=\\frac{\\sqrt3}{2},\n$$\n\n所以 $\\theta=30^\\circ$。\n\n4.解析:选B.建立如图所示的空间直角坐标系，设 $BC=CA=CC_1=1$，则\n\n![空间直角坐标系中的三棱柱示意图](figure:fig5)\n\n$A(1,0,0),C_1(0,0,1)$，\n\n$C(0,0,0),B_1(0,1,1)$，所以 $\\overrightarrow{AC_1}=(-1,0,1)$，$\\overrightarrow{CB_1}=(0,1,1)$，\n\n则 $\\cos\\langle\\overrightarrow{AC_1},\\overrightarrow{CB_1}\\rangle=\\frac{\\overrightarrow{AC_1}\\cdot\\overrightarrow{CB_1}}{\\left|\\overrightarrow{AC_1}\\right|\\left|\\overrightarrow{CB_1}\\right|}=\\frac{1}{2}$，\n\n故 $AC_1$ 与 $CB_1$ 所成角的余弦值为 $\\frac{1}{2}$。\n\n核心考点 师生共研\n\n【考点一】\n\n[例1][解] (1)在 $\\triangle OCD$ 中，$OD=2,OC=1,\\angle DOC=\\frac{2\\pi}{3}$，由余弦定理得 $DC^2=OD^2+OC^2-2OD\\cdot OC\\cos\\angle DOC$，解得 $DC=\\sqrt7$。\n\n(2)以 $O$ 为坐标原点，过点 $O$ 且垂直于平面 $PAB$ 的直线为 $x$ 轴，$OB,OP$ 所在直线分别为 $y$ 轴、$z$ 轴，建立如图所示的空间直角坐标系，\n\n![以O为原点的锥形空间直角坐标系示意图](figure:fig6)\n\n则 $A(0,-2,0),P(0,0,2\\sqrt3),C(0,1,0),D(\\sqrt3,-1,0)$，\n\n所以 $\\overrightarrow{AP}=(0,2,2\\sqrt3)$，$\\overrightarrow{DC}=(-\\sqrt3,2,0)$。\n\n设异面直线 $PA$ 与 $DC$ 所成的角为 $\\theta$，\n\n则 $\\cos\\theta=\\left|\\cos\\langle\\overrightarrow{AP},\\overrightarrow{DC}\\rangle\\right|=\\frac{\\left|\\overrightarrow{AP}\\cdot\\overrightarrow{DC}\\right|}{\\left|\\overrightarrow{AP}\\right|\\left|\\overrightarrow{DC}\\right|}$\n\n$$\n=\\frac{4}{4\\times\\sqrt7}\n=\\frac{\\sqrt7}{7}.\n$$\n\n[训练]\n\n1.解析:选A.取 $BD$ 的中点 $O$，连接 $OA,OC$，由题意得 $OB,OA,OC$ 两两垂直，建立如图所示的空间直角坐标系.不妨设 $AB=\\sqrt2$，\n\n![以O为原点的四面体空间直角坐标系示意图](figure:fig7)\n\n则 $A(0,0,1),D(-1,0,0),B(1,0,0),C(0,1,0)$，则 $\\overrightarrow{AB}=(1,0,-1)$，$\\overrightarrow{CD}=(-1,-1,0)$，所以 $\\cos\\langle\\overrightarrow{AB},\\overrightarrow{CD}\\rangle=\\frac{\\overrightarrow{AB}\\cdot\\overrightarrow{CD}}{\\left|\\overrightarrow{AB}\\right|\\left|\\overrightarrow{CD}\\right|}=\\frac{-1}{\\sqrt2\\times\\sqrt2}=-\\frac{1}{2}$。所以异面直线 $AB$ 与 $CD$ 所成角的余弦值为 $\\frac{1}{2}$。\n\n2.解析:选C.以 $D$ 为坐标原点，建立如图所示的空间直角坐标系.设 $SD=t(t>0)$，则 $B(2,2,0),C(0,2,0),S(0,0,t),E(2,1,0),F\\left(0,1,\\frac{t}{2}\\right)$，\n\n![以D为原点的棱锥空间直角坐标系示意图](figure:fig8)\n\n所以 $\\overrightarrow{EC}=(-2,1,0)$，$\\overrightarrow{BF}=\\left(-2,-1,\\frac{t}{2}\\right)$。\n\n因为直线 $EC$ 与 $BF$ 所成角的余弦值为 $\\frac{\\sqrt5}{5}$，\n\n所以 $\\left|\\cos\\langle\\overrightarrow{EC},\\overrightarrow{BF}\\rangle\\right|=\\frac{\\left|\\overrightarrow{EC}\\cdot\\overrightarrow{BF}\\right|}{\\left|\\overrightarrow{EC}\\right|\\left|\\overrightarrow{BF}\\right|}$\n\n$$\n=\\frac{|4-1+0|}{\\sqrt5\\times\\sqrt{4+1+\\frac{t^2}{4}}}\n=\\frac{\\sqrt5}{5},\n$$\n\n解得 $t=4$(负值已舍去)，即 $SD=4$。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        133,
+        206,
+        306,
+        300
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/059-fig1.webp",
+      "kind": "source-detail",
+      "width": 315,
+      "height": 254,
+      "sourceDetail": "book/typeset/answers/figures/059-fig1.webp",
+      "cropPixels": [
+        222,
+        488,
+        537,
+        742
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        218,
+        619,
+        317,
+        728
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/059-fig2.webp",
+      "kind": "source-detail",
+      "width": 220,
+      "height": 278,
+      "sourceDetail": "book/typeset/answers/figures/059-fig2.webp",
+      "cropPixels": [
+        374,
+        1515,
+        594,
+        1793
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        538,
+        214,
+        630,
+        307
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/059-fig3.webp",
+      "kind": "source-detail",
+      "width": 178,
+      "height": 255,
+      "sourceDetail": "book/typeset/answers/figures/059-fig3.webp",
+      "cropPixels": [
+        927,
+        517,
+        1105,
+        772
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        436,
+        368,
+        551,
+        482
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/059-fig4.webp",
+      "kind": "source-detail",
+      "width": 210,
+      "height": 290,
+      "sourceDetail": "book/typeset/answers/figures/059-fig4.webp",
+      "cropPixels": [
+        752,
+        899,
+        962,
+        1189
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        844,
+        20,
+        975,
+        115
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/059-fig5.webp",
+      "kind": "source-detail",
+      "width": 249,
+      "height": 243,
+      "sourceDetail": "book/typeset/answers/figures/059-fig5.webp",
+      "cropPixels": [
+        1450,
+        44,
+        1699,
+        287
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        834,
+        276,
+        969,
+        362
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/059-fig6.webp",
+      "kind": "source-detail",
+      "width": 247,
+      "height": 240,
+      "sourceDetail": "book/typeset/answers/figures/059-fig6.webp",
+      "cropPixels": [
+        1441,
+        666,
+        1688,
+        906
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        859,
+        488,
+        964,
+        572
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/059-fig7.webp",
+      "kind": "source-detail",
+      "width": 192,
+      "height": 216,
+      "sourceDetail": "book/typeset/answers/figures/059-fig7.webp",
+      "cropPixels": [
+        1487,
+        1194,
+        1679,
+        1410
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig8",
+      "bbox": [
+        870,
+        703,
+        969,
+        803
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/059-fig8.webp",
+      "kind": "source-detail",
+      "width": 183,
+      "height": 255,
+      "sourceDetail": "book/typeset/answers/figures/059-fig8.webp",
+      "cropPixels": [
+        1505,
+        1722,
+        1688,
+        1977
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/059.webp",
+    "sha256": "253152d84898a8d77ec7d185489ed32e7b3a28b744d13be15184d14ad45b3fcf"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 17587,
+      "completion_tokens_details": {
+        "reasoning_tokens": 13923
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4352
+      },
+      "total_tokens": 22055
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

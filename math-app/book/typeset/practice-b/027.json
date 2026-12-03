@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 27,
+  "kind": "transcription",
+  "markdown": "班级：______ 姓名：______ 学号：______\n\n## 第 4 讲 培优课——导数中的函数构造\n\n**A 基础达标**\n\n1. 已知 $f(x)$ 是定义在 $\\mathbf{R}$ 上的偶函数，当 $x>0$ 时，$x f'(x)-f(x)>0$，且 $f(-2)=0$，则不等式 $\\frac{f(x)}{x}>0$ 的解集是 (    )\n\nA. $(-2,0)\\cup(0,2)$\n\nB. $(-\\infty,-2)\\cup(2,+\\infty)$\n\nC. $(-2,0)\\cup(2,+\\infty)$\n\nD. $(-\\infty,-2)\\cup(0,2)$\n\n2. 已知 $\\alpha,\\beta\\in\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]$，且 $\\alpha\\sin\\alpha-\\beta\\sin\\beta>0$，则下列结论一定正确的是 (    )\n\nA. $\\alpha>\\beta$\n\nB. $\\alpha^2>\\beta^2$\n\nC. $\\alpha<\\beta$\n\nD. $\\alpha+\\beta>0$\n\n3. 已知 $f(x)$ 为定义在 $\\mathbf{R}$ 上的可导函数，且 $f'(x)>f(x)$，对任意正实数 $a$，下列式子一定成立的是 (    )\n\nA. $f(a)<e^a f(0)$\n\nB. $f(a)>e^a f(0)$\n\nC. $f(a)<\\frac{f(0)}{e^a}$\n\nD. $f(a)>\\frac{f(0)}{e^a}$\n\n4. 已知 $9^m=10$，$a=10^m-11$，$b=8^m-9$，则 (    )\n\nA. $a>0>b$\n\nB. $a>b>0$\n\nC. $b>a>0$\n\nD. $b>0>a$\n\n5. 已知定义在 $\\left(0,\\frac{\\pi}{2}\\right)$ 内的函数 $f(x)$ 的导函数为 $f'(x)$，$f'(x)\\cos x-f(x)\\sin x>0$，则下列结论正确的是 (    )\n\nA. $f\\left(\\frac{\\pi}{6}\\right)<\\frac{\\sqrt{6}}{3}f\\left(\\frac{\\pi}{4}\\right)$\n\nB. $f\\left(\\frac{\\pi}{6}\\right)>\\frac{\\sqrt{3}}{3}f\\left(\\frac{\\pi}{3}\\right)$\n\nC. $f\\left(\\frac{\\pi}{6}\\right)>\\frac{\\sqrt{6}}{3}f\\left(\\frac{\\pi}{4}\\right)$\n\nD. $f\\left(\\frac{\\pi}{3}\\right)<\\sqrt{2}f\\left(\\frac{\\pi}{4}\\right)$\n\n6. (2026·长春质量监测) 已知定义在 $(0,+\\infty)$ 上的函数 $f(x)$，$f'(x)$ 是 $f(x)$ 的导函数，满足 $x f'(x)-2f(x)<0$，且 $f(2)=4$，则不等式 $f(2^x)-4^x>0$ 的解集是 (    )\n\nA. $(0,1)$\n\nB. $(0,2)$\n\nC. $(1,+\\infty)$\n\nD. $(-\\infty,1)$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/027.webp",
+    "sha256": "6e594adda6adc3a1e5af1334d8ffcfc1e0ed0ded5d6426a6526b5b615fa504f2"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7118,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6234
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 8469
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

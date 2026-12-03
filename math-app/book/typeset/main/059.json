@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 59,
+  "kind": "transcription",
+  "markdown": "4.生产一定数量的商品的全部费用称为生产成本，某企业一个月生产某种产品 $x$ 万件时的生产成本（单位：万元）为 $C(x)=\\frac{1}{2}x^2+2x+20$，1万件售价是20万元，为获取最大利润，该企业一个月应生产该产品的数量为______万件.\n\n5.一个容器装有细砂 $a\\ \\mathrm{cm}^3$，细砂从容器底部一个细微的小孔慢慢地漏出，$t\\ \\mathrm{min}$ 后剩余的细砂量为 $y=ae^{-bt}\\ \\mathrm{cm}^3$，经过8 min 后发现容器内还有一半的细砂，则再经过______$\\mathrm{min}$，容器中的细砂只有开始时的八分之一.\n\n## 核心考点·师生共研\n\n### 考点一 借助函数图象刻画变化过程\n\n**例1**　（2026·重庆质量检测）某餐厅一厨师对餐饮门店中不同油炸批次的薯条进行了整体品质的感官评价，并提出了“油炸质量曲线”，如图1所示，将油炸过程划分为五个阶段：初始、新鲜、最佳、降解和废弃阶段，以解释食物品质与油炸时间之间的关系.\n\n![图1 油炸质量曲线及阶段说明](figure:fig1)\n\n![图2 三次试验数据示意图](figure:fig2)\n\n在特定条件下，薯条品质得分 $p$ 与油炸时间 $t$（单位：$\\mathrm{min}$）满足函数关系 $p=at^2+bt+c$（$a,b,c$是常数），图2记录了三次试验的数据.根据上述函数模型和实验数据，可以得到最佳油炸时间为（    ）\nA. $2.25\\ \\mathrm{min}$　　B. $2.75\\ \\mathrm{min}$\nC. $3.25\\ \\mathrm{min}$　　D. $3.75\\ \\mathrm{min}$\n\n**【感悟进阶】**　判断函数图象与实际问题变化过程相吻合的方法\n(1)构建函数模型法：当根据题意易构建函数模型时，先建立函数模型，再结合模型选图象.\n(2)验证法：根据实际问题中两变量的变化快慢等特点，结合图象的变化趋势，验证是否吻合，从中排除不符合实际的情况，选出符合实际情况的答案.\n\n**训练**　如图，一高为 $H$ 且装满水的鱼缸，其底部装有一排水小孔，当小孔打开时，水从孔中匀速流出，水流完所用时间为 $T$.若鱼缸水深为 $h$ 时，水流出所用时间为 $t$，则函数 $h=f(t)$ 的图象大致是（    ）\n\n![训练题鱼缸示意图](figure:fig3)\n\nA. ![训练题选项A函数图象](figure:fig4)\nB. ![训练题选项B函数图象](figure:fig5)\nC. ![训练题选项C函数图象](figure:fig6)\nD. ![训练题选项D函数图象](figure:fig7)\n\n### 考点二 已知函数模型解决实际问题\n\n**考教衔接**\n\n**例2**　（多选）（2023·新课标Ⅰ卷）噪声污染问题越来越受到重视.用声压级来度量声音的强弱，定义声压级 $L_p=20\\times \\lg \\frac{p}{p_0}$，其中常数 $p_0$（$p_0>0$）是听觉下限阈值，$p$ 是实际声压.下表为不同声源的声压级：\n\n| 声源 | 与声源的距离/m | 声压级/dB |\n| --- | --- | --- |\n| 燃油汽车 | 10 | 60～90 |\n| 混合动力汽车 | 10 | 50～60 |\n| 电动汽车 | 10 | 40 |\n\n已知在距离燃油汽车、混合动力汽车、电动汽车 $10\\ \\mathrm{m}$ 处测得实际声压分别为 $p_1,p_2,p_3$，则（    ）\nA. $p_1\\geqslant p_2$　　B. $p_2>10p_3$\nC. $p_3=100p_0$　　D. $p_1\\leqslant100p_2$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        48,
+        393,
+        343,
+        530
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/059-fig1.webp",
+      "kind": "source-detail",
+      "width": 532,
+      "height": 362,
+      "sourceDetail": "book/typeset/main/figures/059-fig1.webp",
+      "cropPixels": [
+        78,
+        945,
+        610,
+        1307
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        343,
+        393,
+        452,
+        530
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/059-fig2.webp",
+      "kind": "source-detail",
+      "width": 276,
+      "height": 388,
+      "sourceDetail": "book/typeset/main/figures/059-fig2.webp",
+      "cropPixels": [
+        573,
+        943,
+        849,
+        1331
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        782,
+        239,
+        935,
+        336
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/059-fig3.webp",
+      "kind": "source-detail",
+      "width": 297,
+      "height": 269,
+      "sourceDetail": "book/typeset/main/figures/059-fig3.webp",
+      "cropPixels": [
+        1332,
+        582,
+        1629,
+        851
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        476,
+        365,
+        556,
+        442
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/059-fig4.webp",
+      "kind": "source-detail",
+      "width": 270,
+      "height": 294,
+      "sourceDetail": "book/typeset/main/figures/059-fig4.webp",
+      "cropPixels": [
+        814,
+        873,
+        1084,
+        1167
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        573,
+        365,
+        653,
+        442
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/059-fig5.webp",
+      "kind": "source-detail",
+      "width": 245,
+      "height": 294,
+      "sourceDetail": "book/typeset/main/figures/059-fig5.webp",
+      "cropPixels": [
+        905,
+        873,
+        1150,
+        1167
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        669,
+        365,
+        750,
+        442
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/059-fig6.webp",
+      "kind": "source-detail",
+      "width": 252,
+      "height": 294,
+      "sourceDetail": "book/typeset/main/figures/059-fig6.webp",
+      "cropPixels": [
+        1080,
+        872,
+        1332,
+        1166
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        766,
+        365,
+        847,
+        442
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/059-fig7.webp",
+      "kind": "source-detail",
+      "width": 213,
+      "height": 292,
+      "sourceDetail": "book/typeset/main/figures/059-fig7.webp",
+      "cropPixels": [
+        1263,
+        872,
+        1476,
+        1164
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/059.webp",
+    "sha256": "7b013dac3651335f8bfd2c396d509b5f6bf37a699fde516d11b0b18dbfc6b771"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 19208,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 20559
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

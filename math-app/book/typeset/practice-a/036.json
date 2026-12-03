@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 36,
+  "kind": "transcription",
+  "markdown": "四、解答题（本题共 3 小题，共 43 分. 解答应写出必要的文字说明，证明过程或演算步骤.）\n\n12.（本小题满分 13 分）已知函数 \\(f(x)=\\frac{1}{2}x^2-\\ln x\\).\n\n(1)求 \\(f(x)\\) 的单调区间；(5 分)\n\n(2)若 \\(g(x)=-\\frac{2}{3}x^3+x^2\\)，证明当 \\(x>1\\) 时，函数 \\(f(x)\\) 的图象恒在函数 \\(g(x)\\) 的图象的上方.(8 分)\n\n13.（本小题满分 15 分）(2026·烟台模拟)已知函数 \\(f(x)=x(x+c)^2\\) 在 \\(x=1\\) 处有极大值.\n\n(1)求实数 \\(c\\) 的值；(7 分)\n\n(2)若函数 \\(g(x)=f(x)+a\\) 有三个不同的零点，求实数 \\(a\\) 的取值范围.(8 分)\n\n14.（本小题满分 15 分）(2025·江西三新教研共同体联考)已知函数 \\(f(x)=xe^x-\\ln x-x-1\\).\n\n(1)已知 \\(f(x)\\) 的导函数为 \\(f'(x)\\)，证明：\\(f'(x)=0\\) 有唯一实数解；(6 分)\n\n(2)若函数 \\(g(x)=\\frac{m-x}{e^x}\\)，\\(\\forall x_1\\in(0,+\\infty)\\)，\\(\\exists x_2\\in\\mathbf{R}\\)，\\(f(x_1)-1\\geqslant g(x_2)\\)，求 \\(m\\) 的取值范围.(9 分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/036.webp",
+    "sha256": "2121b900efb0c8308ce5baf9f76ad1d303f641952177cc90bfdc0dc2fc97c885"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 2423,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1971
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 3774
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

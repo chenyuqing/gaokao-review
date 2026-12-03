@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 49,
+  "kind": "transcription",
+  "markdown": "所以 $\\frac{2+2d}{(1+d)(1+2d)}=\\frac{2}{1+2d}=\\frac{2}{5}$，\n所以 $d=2$，所以 $a_n=2n-1$.\n\n方法二（裂项求和法）：因为 $\\frac{1}{a_1a_2}+\\frac{1}{a_2a_3}$\n$$\n=\\frac{1}{d}\\left[\\left(\\frac{1}{a_1}-\\frac{1}{a_2}\\right)+\\left(\\frac{1}{a_2}-\\frac{1}{a_3}\\right)\\right]\n$$\n$$\n=\\frac{1}{d}\\left(\\frac{1}{a_1}-\\frac{1}{a_3}\\right)=\\frac{1}{d}\\cdot\\frac{2d}{a_1a_3}=\\frac{2}{1+2d}\n$$，\n所以 $\\frac{2}{1+2d}=\\frac{2}{5}$，所以 $d=2$，\n所以 $a_n=2n-1$.\n\n(2)由(1)知 $a_n=2n-1$.\n\n所以 $b_n=\\frac{1}{\\sqrt{2n-1}+\\sqrt{2n+1}}=\\frac{1}{2}\\left(\\sqrt{2n+1}-\\sqrt{2n-1}\\right)$，所以 $T_n=\\frac{1}{2}\\left[(\\sqrt{3}-1)+(\\sqrt{5}-\\sqrt{3})+\\cdots+(\\sqrt{2n+1}-\\sqrt{2n-1})\\right]$\n$$\n=\\frac{1}{2}(\\sqrt{2n+1}-1)\n$$，\n\n因为 $T_n\\ge4$，所以 $\\frac{1}{2}(\\sqrt{2n+1}-1)\\ge4$，即\n$\\sqrt{2n+1}\\ge9$，所以 $n\\ge40$，所以满足 $T_n\\ge4$ 的\n最小整数 $n$ 为 $40$.\n\n[训练]解：(1)因为 $2S_n=2a_n+n^2-1$，①\n所以当 $n\\ge2$ 时，$2S_{n-1}=2a_{n-1}+(n-1)^2-1$，②\n①－②得 $2a_n=2a_n-2a_{n-1}+2n-1$，整理得\n$a_{n-1}=n-\\frac{1}{2}$，$n\\ge2$，\n所以 $a_n=n+\\frac{1}{2}$，$n\\in\\mathbf{N}^*$.\n\n(2)由(1)知 $a_n=n+\\frac{1}{2}$，\n所以\n$$\n\\frac{1}{a_na_{n+1}}=\\frac{1}{\\left(n+\\frac{1}{2}\\right)\\left(n+\\frac{3}{2}\\right)}=\\frac{1}{n+\\frac{1}{2}}-\\frac{1}{n+\\frac{3}{2}}=\\frac{2}{2n+1}-\\frac{2}{2n+3}\n$$，\n所以 $T_n=\\frac{1}{a_1a_2}+\\frac{1}{a_2a_3}+\\cdots+\\frac{1}{a_na_{n+1}}$\n$$\n=\\frac{2}{3}-\\frac{2}{5}+\\frac{2}{5}-\\frac{2}{7}+\\cdots+\\frac{2}{2n+1}-\\frac{2}{2n+3}\n$$\n$$\n=\\frac{2}{3}-\\frac{2}{2n+3}=\\frac{4n}{6n+9}.\n$$\n\n[考点三]\n\n[例3][解] (1)因为数列 $\\{a_n\\}$ 满足 $a_1=2$，\n$a_{n+1}=2a_n-n+1$，则 $a_{n+1}-(n+1)=2(a_n-n)$，而 $a_1-1=1$，于是数列 $\\{a_n-n\\}$ 是首项为\n$1$，公比为 $2$ 的等比数列，$a_n-n=1\\cdot2^{n-1}$，即\n$a_n=2^{n-1}+n$，所以数列 $\\{a_n-n\\}$ 是等比数列，\n$a_n=2^{n-1}+n$，$n\\in\\mathbf{N}^*$.\n\n(2)由(1)知 $b_n=\\frac{n}{2(2^{n-1}+n)-2n}=\\frac{n}{2^n}$，$S_n=\\frac{1}{2}+\\frac{2}{2^2}+\\frac{3}{2^3}+\\cdots+\\frac{n}{2^n}$，则 $\\frac{1}{2}S_n=\\frac{1}{2^2}+\\frac{2}{2^3}+\\frac{3}{2^4}+\\cdots+\\frac{n-1}{2^n}+\\frac{n}{2^{n+1}}$，\n\n两式相减得 $\\frac{1}{2}S_n=\\frac{1}{2}+\\frac{1}{2^2}+\\frac{1}{2^3}+\\cdots+\\frac{1}{2^n}-\\frac{n}{2^{n+1}}$\n$$\n=\\frac{\\frac{1}{2}\\left[1-\\left(\\frac{1}{2}\\right)^n\\right]}{1-\\frac{1}{2}}-\\frac{n}{2^{n+1}}=1-\\frac{1}{2^n}-\\frac{n}{2^{n+1}}=1-\\frac{n+2}{2^{n+1}}$$，\n$S_n=2-\\frac{n+2}{2^n}$，\n\n所以数列 $\\{b_n\\}$ 的前 $n$ 项和 $S_n=2-\\frac{n+2}{2^n}$.\n\n[训练]解析：设数列 $\\{a_n\\}$ 的公差为 $d$，因为 $a_1=1$，$a_3=5$，所以 $d=\\frac{a_3-a_1}{3-1}=2$，所以 $a_n=1+2(n-1)=2n-1$。因为 $S_n=2b_n-1(n\\in\\mathbf{N}^{*})$，所以 $S_{n-1}=2b_{n-1}-1(n\\ge2,n\\in\\mathbf{N}^{*})$，两式相减可得，$b_n=2b_n-2b_{n-1}(n\\ge2,n\\in\\mathbf{N}^{*})$，即 $b_n=2b_{n-1}(n\\ge2,n\\in\\mathbf{N}^{*})$，由 $b_1=S_1=2b_1-1$，可得 $b_1=1$，所以数列 $\\{b_n\\}$ 是以 $1$ 为首项，$2$ 为公比的等比数列，故 $b_n=2^{n-1}$。令\n\n$$c_n=(-1)^n a_n b_n=(-1)^n\\cdot(2n-1)\\cdot2^{n-1}=(-2)^n\\cdot\\frac{2n-1}{2},$$\n\n则\n\n$$T_n=\\frac{1}{2}\\times(-2)^1+\\frac{3}{2}\\times(-2)^2+\\frac{5}{2}\\times(-2)^3+\\cdots+\\frac{2n-3}{2}\\times(-2)^{n-1}+\\frac{2n-1}{2}\\times(-2)^n,$$\n\n$$-2T_n=\\frac{1}{2}\\times(-2)^2+\\frac{3}{2}\\times(-2)^3+\\frac{5}{2}\\times(-2)^4+\\cdots+\\frac{2n-3}{2}\\times(-2)^n+\\frac{2n-1}{2}\\times(-2)^{n+1},$$\n\n两式相减得\n\n$$3T_n=\\frac{1}{2}\\times(-2)^1+(-2)^2+(-2)^3+(-2)^4+\\cdots+(-2)^n-\\frac{2n-1}{2}\\times(-2)^{n+1},$$\n\n$$=-1+\\frac{4-(-2)^n\\times(-2)}{1-(-2)}-\\frac{2n-1}{2}\\times(-2)^{n+1},$$\n\n$$=\\frac{1}{3}-\\frac{6n-1}{6}\\times(-2)^{n+1},$$\n\n所以\n\n$$T_n=\\frac{2-(6n-1)\\times(-2)^{n+1}}{18}=\\frac{1+(6n-1)\\times(-2)^n}{9}.$$\n\n答案：$\\frac{1+(6n-1)\\times(-2)^n}{9}$。\n\n第5讲　子数列问题\n\n[类型一]\n\n[例1][解]（1）因为 $\\lg a_{n+1}=2\\lg a_n+1$，所以 $\\lg a_{n+1}+1=2\\lg a_n+2=2(\\lg a_n+1)$。因为 $a_1=10$，所以 $\\lg a_1+1=2$，所以 $\\{\\lg a_n+1\\}$ 是以 $2$ 为首项，$2$ 为公比的等比数列，所以 $\\lg a_n+1=2\\times2^{n-1}=2^n$，$\\lg a_n=2^n-1$，故 $a_n=10^{2^n-1}$。（2）由（1）可得 $b_n=(-1)^n\\lg a_n=(-1)^n\\cdot(2^n-1)$，所以 $T_n=(-1)^1\\cdot(2^1-1)+(-1)^2\\cdot(2^2-1)+\\cdots+(-1)^n\\cdot(2^n-1)$，当 $n$ 为偶数时，\n\n$$T_n=(-2^1+2^2-2^3+2^4-\\cdots+2^n)+(1-1+1-1+\\cdots-1),$$\n\n$$=-(2^1+2^3+\\cdots+2^{n-1})+(2^2+2^4+\\cdots+2^n)+\\frac{n}{2}\\times0,$$\n\n$$=-\\frac{2\\times(1-4^{\\frac{n}{2}})}{1-4}+\\frac{2^2\\times(1-4^{\\frac{n}{2}})}{1-4}=\\frac{2^{n+1}-2}{3};$$\n\n当 $n$ 为奇数且 $n\\ge3$ 时，\n\n$$T_n=T_{n-1}+b_n=\\frac{2^n-2}{3}+(-2^n+1),$$\n\n$$=\\frac{2^n-2}{3}-2^n+1=\\frac{1-2^{n+1}}{3}.$$\n\n当 $n=1$ 时，$T_1=b_1=-1$，满足该前 $n$ 项和公式，所以\n\n$$T_n=\\begin{cases}\\frac{2^{n+1}-2}{3},& n\\text{为偶数},\\\\\\frac{1-2^{n+1}}{3},& n\\text{为奇数}.\\end{cases}$$\n\n[训练]解析：选 BCD。由\n\n$$a_n=\\begin{cases}a_{n-1}+1,&n=2k,\\\\2a_{n-1}+1,&n=2k+1,\\end{cases}\\quad k\\in\\mathbf{N}^{*},$$\n\n得 $a_2=a_1+1$\n\n$=2,a_3=2a_2+1=5,a_4=a_3+1=6,a_5=2a_4$\n$+1=13,a_6=a_5+1=14$，$A$错误；当$n$为偶数时，\n$a_{n+2}=a_{n+1}+1=2a_n+1+1=2a_n+2$，\n则$a_{n+2}+2=2(a_n+2)$，又$a_2+2=4$，此时\n$\\{a_n+2\\}$是首项为$4$，公比为$2$的等比数列，则\n$a_n+2=4\\times2^{\\frac{n-2}{2}}=2^{\\frac{n}{2}},a_n=2^{\\frac{n}{2}}-2$；当$n$为奇数时，\n$a_{n+2}=2a_{n+1}+1=2(a_n+1)+1=2a_n+3$，则$a_{n+2}+3=2(a_n+3)$，又$a_1+3=4$，此时$\\{a_n+3\\}$是首项为$4$，公比为$2$的等比数列，则\n$a_n+3=4\\times2^{\\frac{n-1}{2}}=2^{\\frac{n+3}{2}},a_n=2^{\\frac{n+3}{2}}-3$，$B$正确；综上，$a_{2k-1}=2^{k+1}-3,a_{2k}=2^{k+1}-2$且$k\\in\\mathbf{N}^{*}$，则\n$a_{2k}-a_{2k-1}=2^{k+1}-2-2^{k+1}+3=1>0$，且$a_{2k+1}-a_{2k}=2^{k+2}-3-2^{k+1}+2=2^{k+1}-1>0$，所以$\\{a_n\\}$是递增数列且各项均为正数，$C$正确；数列$\\{S_m\\}$单调递增，当$m$为奇数时，\n$S_m=(2^2-3)+(2^2-2)+(2^3-3)+(2^3-2)+\\cdots+(2^{\\frac{m+3}{2}}-3)$\n$=2\\times4\\frac{1-2^{\\frac{m-1}{2}}}{1-2}-5\\times\\frac{m-1}{2}+2^{\\frac{m+3}{2}}-3=3\\cdot2^{\\frac{m+3}{2}}-\\frac{5m-5}{2}-11$，\n又$3\\times2^{\\frac{19+3}{2}}-\\frac{5\\times19-5}{2}-11=6\\,088>4\\,045$，当$m$为偶数时，\n$S_m=(2^2-3)+(2^2-2)+(2^3-3)+(2^3-2)+\\cdots+(2^{\\frac{m}{2}}-3)+(2^{\\frac{m}{2}}-2)$\n$=2\\times4\\frac{1-2^{\\frac{m}{2}}}{1-2}-5\\times\\frac{m}{2}=8\\left(2^{\\frac{m}{2}}-1\\right)-5\\times\\frac{m}{2}=2^{\\frac{m}{2}+3}-8-5\\times\\frac{m}{2}$，\n又$2^{\\frac{18}{2}+3}-8-5\\times\\frac{18}{2}=4\\,043<4\\,045$，所以正整数$m$的最小值是$19$，$D$正确。\n\n[类型二]\n\n[例2][解] （1）因为数列$\\{a_n\\}$是等差数列，设公差为$d$，依题意，$a_2=4,2a_4-a_5=7$，\n即 $\\left\\{\\begin{array}{l}a_1+d=4,\\\\a_1+2d=7,\\end{array}\\right.$，解得 $\\left\\{\\begin{array}{l}a_1=1,\\\\d=3,\\end{array}\\right.$，\n所以等差数列$\\{a_n\\}$的通项公式为$a_n=1+3(n-1)=3n-2$。\n\n（2）设$a_k$和插入的$k$个数$(-1)^{k+1}\\cdot k$构成一组数，则前$k$组共有$k+(1+2+\\cdots+k)=k+\\frac{k(k+1)}{2}=\\frac{k^2+3k}{2}$个数，\n\n令$\\frac{k^2+3k}{2}\\le100$，又$k\\in\\mathbf{N}^{*}$，解得$k\\le12$；\n\n当$k=12$时，$\\frac{k^2+3k}{2}=90<100$，\n\n所以$\\{b_n\\}$的前$100$项中包含前$12$组数和第$13$组数的前$10$个，\n\n所以$T_{100}=(a_1+1)+(a_2-2^2)+(a_3+3^2)+\\cdots+(a_{11}+11^2)+(a_{12}-12^2)+(a_{13}+13\\times9)=(a_1+a_2+\\cdots+a_{13})+(1-2^2+3^2-4^2+\\cdots+11^2-12^2)+117=\\frac{13\\times(1+3\\times13-2)}{2}-(1+2+3+\\cdots+12)+117=247-\\frac{12\\times(1+12)}{2}+117=247-78+117=286$。\n\n[训练]解：（1）设等差数列$\\{a_n\\}$的公差为$d(d\\ne0)$，等比数列$\\{b_n\\}$的公比为$q(q\\ne0)$，由题意得\n$\\left\\{\\begin{array}{l}a_2^2=a_1a_4,\\\\4b_3=4b_2+b_4,\\end{array}\\right.$\n即\n$\\left\\{\\begin{array}{l}(a_1+d)^2=a_1(a_1+3d),\\\\4b_1q^2=4b_1q+b_1q^3,\\end{array}\\right.$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/049.webp",
+    "sha256": "1ba1b29d94ad3f92269f10f802476cffb0306be5f699a9b009616a06644007b4"
+  },
+  "provenance": {
+    "method": "vision-transcription-regions",
+    "requestedModel": "group/steady-1",
+    "regions": [
+      {
+        "pixels": [
+          78,
+          49,
+          603,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 15471,
+          "completion_tokens_details": {
+            "reasoning_tokens": 14055
+          },
+          "prompt_tokens": 1633,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 17104
+        }
+      },
+      {
+        "pixels": [
+          603,
+          49,
+          1124,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 15387,
+          "completion_tokens_details": {
+            "reasoning_tokens": 14040
+          },
+          "prompt_tokens": 1633,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 17020
+        }
+      },
+      {
+        "pixels": [
+          1124,
+          49,
+          1650,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 13620,
+          "completion_tokens_details": {
+            "reasoning_tokens": 12181
+          },
+          "prompt_tokens": 1633,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 15253
+        }
+      }
+    ]
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      "修正1处方程组换行后分式命令缺失的反斜线。"
+    ]
+  },
+  "formatCorrections": [
+    "修正1处方程组换行后分式命令缺失的反斜线。"
+  ]
+}

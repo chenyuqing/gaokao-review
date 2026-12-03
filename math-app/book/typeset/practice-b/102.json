@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 102,
+  "kind": "transcription",
+  "markdown": "**B 综合运用**\n\n10. 甲、乙、丙三人分别从 \\(2\\) 个不同的数中随机选择若干个数（可以不选），分别构成集合 \\(A,B,C\\)，记 \\(A\\cap B\\cap C\\) 中元素的个数为 \\(m\\)，则 \\(m\\ge1\\) 的概率为（ ）\n\nA. \\(\\frac{1}{8}\\) \\qquad B. \\(\\frac{3}{8}\\) \\qquad C. \\(\\frac{15}{64}\\) \\qquad D. \\(\\frac{7}{64}\\)\n\n11. (2026·普陀模拟)在一个不透明的盒中装着标有数字 \\(1,2,3,4\\) 的大小与质地都相同的小球各 \\(2\\) 个，现从该盒中一次取出 \\(2\\) 个球，设事件 \\(A=\\)“取出 \\(2\\) 个球的数字之和大于 \\(5\\)”，事件 \\(B=\\)“取出的 \\(2\\) 个球中最小数字是 \\(2\\)”，则 \\(P(B\\mid A)=\\) \\underline{\\qquad}.\n\n12. (13分) 某校高三年级拟派出甲、乙、丙三人去参加校运动会 \\(100\\ \\mathrm{m}\\) 跑步项目. 比赛分为初赛和决赛，其中初赛有两轮，只有两轮都获胜才能进入决赛，已知甲在每轮比赛中获胜的概率均为 \\(\\frac{3}{4}\\)；乙在第一轮和第二轮比赛中获胜的概率分别为 \\(\\frac{2}{3}\\) 和 \\(\\frac{3}{4}\\)；丙在第一轮和第二轮比赛中获胜的概率分别为 \\(p\\) 和 \\(\\frac{3}{2}-p\\)，其中 \\(\\frac{1}{2}<p<\\frac{3}{4}\\).\n\n(1) 若甲、乙、丙三人中恰有两人进入决赛的概率为 \\(\\frac{29}{72}\\)，求 \\(p\\) 的值；(6分)\n\n(2) 甲、乙、丙三人中，谁进入决赛的可能性最大.(7分)\n\n**C 素养提升**\n\n13. (15分)(2025·武汉二调)有 \\(A,B,C,D,E,F,G,H\\) 八名运动员参加乒乓球赛事，该赛事采用预赛、半决赛和决赛三轮淘汰制决定最后的冠军. 八名运动员在比赛开始前抽签随机决定各自的位置编号，已知 \\(B\\sim H\\) 这七名运动员互相对决时彼此间的获胜概率均为 \\(\\frac{1}{2}\\)，\\(A\\) 运动员与其他运动员对决时，\\(A\\) 获胜的概率为 \\(\\frac{2}{3}\\)，每场对决没有平局，且结果相互独立.\n\n![淘汰赛赛程树状图](figure:fig1)\n\n(1) 求这八名运动员各自获得冠军的概率；(4分)\n\n(2) 求 \\(B\\) 与 \\(A\\) 对决过且最后获得冠军的概率；(5分)\n\n(3) 求 \\(B\\) 与 \\(C\\) 对决过且最后获得冠军的概率.(6分)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        570,
+        200,
+        955,
+        330
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-b/figures/102-fig1.svg",
+      "kind": "source-trace",
+      "width": 682,
+      "height": 339,
+      "sourceDetail": "book/typeset/practice-b/figures/102-fig1.webp",
+      "cropPixels": [
+        982,
+        486,
+        1664,
+        825
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "574cf46b781aacc5be5c7888b9b89a174cd1dc3e1452ee0bb4fc4b362eb49994"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/102.webp",
+    "sha256": "1be143c266b07d2b236fdc5ceebb48e4779507bcc6fa0939fc35b79495809899"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 8701,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 10052
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

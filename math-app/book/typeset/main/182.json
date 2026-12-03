@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 182,
+  "kind": "transcription",
+  "markdown": "**训练** (2026·上海模拟)如图,已知一个由半圆柱与多面体 $ABB_1A_1C$ 构成的几何体,平面 $ABC$ 与半圆柱的下底面共面,且 $AC \\perp BC$,$P$ 为半圆弧 $A_1B_1$ 上的动点($P$ 与 $A_1$,$B_1$ 不重合).\n\n![几何体示意图](figure:fig1)\n\n(1)证明:平面 $PA_1B_1 \\perp$ 平面 $PBB_1$;\n(2)若四边形 $ABB_1A_1$ 为正方形,且 $AC=BC=1$,$\\angle PB_1A_1 = \\dfrac{\\pi}{4}$,求二面角 $P\\text{-}A_1B_1\\text{-}C$ 的余弦值.\n\n**温馨提示** 巩固提升 $\\Rightarrow$ 请做:第七章 第 9 讲\n\n# 第 10 讲 培优课——翻折、探索、最值(范围)\n\n## 考点一 翻折问题\n\n**例 1** (2025·全国二卷)如图,在四边形 $ABCD$ 中,$AB // CD$,$\\angle DAB = 90^\\circ$,$F$ 为 $CD$ 的中点,点 $E$ 在 $AB$ 上,$EF // AD$,$AB = 3AD$,$CD = 2AD$.将四边形 $EFDA$ 沿 $EF$ 翻折至四边形 $EFD'A'$,使得面 $EFD'A'$ 与面 $EFCB$ 所成的二面角为 $60^\\circ$.\n\n![几何翻折示意图](figure:fig2)\n\n(1)证明:$A'B // $平面 $CD'F$;\n(2)求面 $BCD'$ 与面 $EFD'A'$ 所成的二面角的正弦值.\n\n【感悟进阶】 解决平面图形翻折问题的步骤\n\n第一步 $\\rightarrow$ 确定折叠前后各量之间的关系,搞清折叠前后的变量和不变量  \n$\\downarrow$  \n第二步 $\\rightarrow$ 在折叠后的图形中确定线和面的位置关系,明确需要用到的线、面  \n$\\downarrow$  \n第三步 $\\rightarrow$ 利用判定定理或性质定理进行证明",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        353,
+        62,
+        489,
+        188
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/182-fig1.svg",
+      "kind": "source-trace",
+      "width": 246,
+      "height": 320,
+      "sourceDetail": "book/typeset/main/figures/182-fig1.webp",
+      "cropPixels": [
+        608,
+        147,
+        854,
+        467
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "ab8598903817fd48989ee66d73e1d40758d82d5dda35593a14da469b0298cfe3"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        188,
+        673,
+        404,
+        752
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/182-fig2.svg",
+      "kind": "source-trace",
+      "width": 385,
+      "height": 204,
+      "sourceDetail": "book/typeset/main/figures/182-fig2.webp",
+      "cropPixels": [
+        322,
+        1648,
+        707,
+        1852
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "5786ce0a239a122a53e9edb4d274416a45e5ad70602b1ee9959fdbcc220b0aee"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/182.webp",
+    "sha256": "d80a4a27eeb708e6063ec6cf088e5c3cf0ff1269178e97e938085bb0e76c548b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 4673,
+      "total_tokens": 6104,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4024
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

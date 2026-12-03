@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 150,
+  "kind": "transcription",
+  "markdown": "若 $CD\\parallel$ 平面 $PAB$，又因为 $CD\\not\\subset$ 平面 $ABCD$，\n平面 $ABCD\\cap$ 平面 $PAB=AB$，所以 $CD\\parallel AB$，由上述分析知 D 正确；\n假设 $EF\\parallel$ 平面 $PCD$，设平面 $EFP\\cap CD=H$，则 $EF\\parallel PH$，若 $BC\\parallel$ 平面 $PAD$，$BC\\subset$ 平面 $ABCD$，平面 $ABCD\\cap$ 平面 $PAD=AD$，所以 $BC\\parallel AD$，反之若 $BC\\parallel AD$，易知 $BC\\parallel$ 平面 $PAD$，即 A,C 同时正确或错误；若 $BC\\parallel AD$，可能 $AB\\parallel CD$，也可能 AB 与 CD 相交。\n若 AB 与 CD 相交，由 $\\frac{AG}{GD}=\\frac{BE}{FC}$ 知延长 FG 必与 AB,CD 延长线交于同一点 O,如图2,由几何关系知 EF 与 PH 不平行,故 A,C 错误.\n13. 证明:(1)因为四边形 ABCD 是平行四边形,所以 $BC\\parallel AD$,而 $AD\\subset$ 平面 ADE,$BC\\not\\subset$ 平面 ADE,则 $BC\\parallel$ 平面 ADE.\n由 $DE\\parallel CF$,$CF\\not\\subset$ 平面 ADE,$DE\\subset$ 平面 ADE,得 $CF\\parallel$ 平面 ADE.\n又 $BC\\cap CF=C$,$BC,CF\\subset$ 平面 BCF,所以平面 $ADE\\parallel$ 平面 $BCF$.\n(2)如图 ![图形说明](figure:fig1) 延长 EF 与 DC 的延长线交于点 O,连接 AG 并延长与 DC 的延长线交于点 $O_1$,\n由 $DE\\parallel CF,DE=2CF$,得 $CO_1=CD$,由 $BC\\parallel AD,G$ 是棱 BC 的中点,得 $CO_2=CD$,\n因此点 $O_1,O_2$ 重合,记为 O,显然平面 $AOE\\cap$ 平面 $ADE=AE$,平面 $AOE\\cap$ 平面 $BCF=FG$,由(1)知,平面 $ADE\\parallel$ 平面 $BCF$,所以 $AE\\parallel FG$.\n14. 解:(1)证明:因为 M,N 分别是 OB,OC 的中点,所以 $MN\\parallel BC$.\n又 $MN\\not\\subset$ 平面 ABC,$BC\\subset$ 平面 ABC,\n所以 $MN\\parallel$ 平面 ABC,同理得 $PN\\parallel$ 平面 ABC.\n又 $MN\\subset$ 平面 PMN,$PN\\subset$ 平面 PMN,$MN\\cap PN=N$,\n所以平面 $PMN\\parallel$ 平面 ABC.\n(2)如图所示. ![图形说明](figure:fig2)\n在线段 OB 上存在点 E,且 $\\frac{OE}{EB}=3$,使得 $DE\\parallel$ 平面 ABC.\n理由如下:\n取 AC 的中点 F,连接 DF,又 D 是 AN 的中点,所以 $DF\\parallel CN,2DF=CN$.取 CB 的四等分点 G,使 CG=3BG,连接 GE,FG,\n因为 OE=3EB,所以 $EG\\parallel OC,4EG=OC$,\n所以 2EG=CN=2DF,EG//DF,所以四边形 DFGE 是平行四边形,\n所以 $DE\\parallel FG$,又 $DE\\not\\subset$ 平面 ABC,$FG\\subset$ 平面 ABC,所以 $DE\\parallel$ 平面 ABC.\n第 5 讲 空间直线、平面的垂直\n1. 解析:选 A. 根据面面垂直的判定定理,可知若 $l\\subset\\alpha,l\\perp\\beta$,则 $\\alpha\\perp\\beta$,充分性成立;若 $\\alpha\\perp\\beta$,$l\\subset\\alpha$,则 $l$ 与 $\\beta$ 的位置关系不确定,必要性不成立.\n成立.所以若直线 $l\\subset\\alpha$,则“$l\\perp\\beta$”是“$\\alpha\\perp\\beta$”的充分不必要条件.\n2. 解析:选 C. $m$ 与 $n$ 也可能垂直,如图 ![图形说明](figure:fig3) , $m\\parallel m',m'\\subset\\alpha,n\\subset\\alpha,m'\\perp n$,可知 $m\\perp n$,故 A 错误;垂直于同一条直线的两平面平行,故 B 错误;因为 $m\\parallel\\alpha$,所以存在直线 $m'\\subset\\alpha$,且 $m\\parallel m'$,又 $m\\perp\\beta$,所以 $m'\\perp\\beta$,所以 $\\alpha\\perp\\beta$,故 C 正确;若 $\\alpha\\cap\\beta=n$,则当 $m$ 与 $n$ 重合时,$m\\subset\\beta$,故 D 错误.\n3. 解析:选 D.因为 $AD\\perp BC,AD\\perp BD,BC\\cap BD=B,BC,BD\\subset$ 平面 $DBC$,所以 $AD\\perp$ 平面 $DBC$.又因为 $AD\\subset$ 平面 $ADC$,所以平面 $ADC\\perp$ 平面 $DBC$.\n4. 解析:选 A. 由 $AB\\perp AC,BD\\perp AC,AB\\cap BD=B,AB,BD\\subset$ 平面 $ABD$,得 $AC\\perp$ 平面 $ABD$,而 $AC\\subset$ 平面 $ABC$,则平面 $ABC\\perp$ 平面 $ABD$,因此 D 在平面 ABC 内的射影 H 必在平面 ABC 与平面 ABD 的交线 AB 上.\n5. 解析:选 AD. 如图所示. ![图形说明](figure:fig4)\n对于 A,因为 $AC\\parallel A_1C_1$,$A_1C_1\\subset$ 平面 $A_1BC_1$,$AC\\not\\subset$ 平面 $A_1BC_1$,所以 $AC\\parallel$ 平面 $A_1BC_1$,A 正确;\n对于 B,因为 $AD\\parallel A_1D_1$,而 $A_1D_1$ 与 $A_1C_1$ 不垂直,所以 AD 与 $A_1C_1$ 不垂直,所以 AD 与平面 $A_1BC_1$ 不垂直,B 错误;对于 C,因为 $AD_1\\parallel BC_1$,而 $BC_1$ 与 $A_1C_1$ 不垂直,所以 $AD_1$ 与 $A_1C_1$ 不垂直,C 错误;\n对于 D,易知 $BB_1\\perp$ 平面 $A_1B_1C_1D_1$,$A_1C_1\\subset$ 平面 $A_1B_1C_1D_1$,所以 $BB_1\\perp A_1C_1$,而 $A_1C_1\\perp B_1D_1,BB_1\\cap B_1D_1=B_1,BB_1,B_1D_1\\subset$ 平面 $BB_1D_1D$,所以 $A_1C_1\\perp$ 平面 $BB_1D_1D$,而 $A_1C_1\\subset$ 平面 $A_1BC_1$,所以平面 $A_1BC_1\\perp$ 平面 $BB_1D_1D$,D 正确.\n6. 解析:选 ABD.因为 $VO\\perp$ 平面 ABC,$AB\\subset$ 平面 ABC,所以 $VO\\perp AB$.因为 $VA=VB,AD=BD$,所以 $VD\\perp AB$.\n又因为 $VO\\cap VD=V,VO,VD\\subset$ 平面 VCD,所以 $AB\\perp$ 平面 VCD.又因为 $CD\\subset$ 平面 VCD,所以 $AB\\perp CD$.又因为 $AD=BD$,所以 $AC=BC$,故 A 正确;因为 $VC\\subset$ 平面 VCD,所以 $AB\\perp VC$,故 B 正确;因为 $S_{\\triangle VCD}=\\frac12 VO\\cdot CD$, $S_{\\triangle ABC}=\\frac12 AB\\cdot CD$,所以 $S_{\\triangle VCD}\\cdot AB=S_{\\triangle ABC}\\cdot VO$,故 D 正确,由题中条件无法判断 $VC\\perp VD$,故 C 错误.\n7. 解析:连接 $A_1D,B,C$【待核对】(图略),因为 $AD\\perp A_1D,AD\\perp A_1B,A_1D\\cap A_1B=A_1,A_1D,A_1B\\subset$ 平面 $A_1BCD$,所以 $AD\\perp$ 平面 $A_1BCD$.\n答案:平面 $A_1B,BCD$【待核对】\n8. 解析:易知 $\\triangle PAB\\cong\\triangle PAD$,所以 $PB=PD$,又 $BC=DC,PC=PC$,所以 $\\triangle PBC\\cong\\triangle PDC$,当 $BM\\perp PC$ 时,有 $DM\\perp PC$,此时 $PC\\perp$ 平面 $MBD$,所以平面 $MBD\\perp$ 平面 $PCD$.\n答案:$BM\\perp PC$(或 $DM\\perp PC$)\n9. 证明:(1)因为 $\\triangle ABC$ 为正三角形,D 为 AB 的中点,\n所以 $CD\\perp AB$,因为 $BB_1\\perp$ 平面 ABC,$CD\\subset$ 平面 ABC,\n所以 $BB_1\\perp CD$.因为 $AB\\subset$ 平面 $ABB_1A_1$,$BB_1\\subset$ 平面 $ABB_1A_1$,$AB\\cap BB_1=B$,所以 $CD\\perp$ 平面 $ABB_1A_1$.因为 $A_1E\\subset$ 平面 $ABB_1A_1$,所以 $CD\\perp A_1E$.\n(2)易得 $A_1D=2\\sqrt5,DE=\\sqrt5,A_1E=5$.则 $A_1D^2+DE^2=A_1E^2$,所以 $A_1D\\perp DE$.\n由(1)可知 $CD\\perp$ 平面 $ABB_1A_1$,$A_1D\\subset$ 平面 $ABB_1A_1$,所以 $A_1D\\perp CD$.因为 $CD,DE\\subset$ 平面 CDE,$CD\\cap DE=D$,所以 $A_1D\\perp$ 平面 CDE.\n10. 解析:选 D.如图,连接 AC. ![图形说明](figure:fig5)\n由 $PB-PD=2\\sqrt2,PC=3$,$PD\\perp CD,PB\\perp BC$.得 $CD=CB=\\sqrt{PC^2-PB^2}=1$.\n因为 $PA\\perp$ 平面 ABCD,$CD\\subset$ 平面 ABCD,所以 $PA\\perp CD$,又 $CD\\perp PD$,且 $PA,PD\\subset$ 平面 PAD,$PA\\cap PD=P$,所以 $CD\\perp$ 平面 PAD.\n因为 $AD\\subset$ 平面 PAD,所以 $CD\\perp AD$.同理可得 $CB\\perp AB$.\n又 $CD=CB$,则 $\\mathrm{Rt}\\triangle ABC\\cong\\mathrm{Rt}\\triangle ADC$,所以 $\\angle ACB=\\angle ACD=\\frac{\\angle BCD}{2}=60^\\circ$.\n在 $\\mathrm{Rt}\\triangle ABC$ 中,$CB=1,\\angle ACB=60^\\circ$,所以 $AB=\\sqrt3$.\n因为 $PA\\perp$ 平面 ABCD,$AB\\subset$ 平面 ABCD,所以 $PA\\perp AB$,则 $PA=\\sqrt{PB^2-AB^2}=\\sqrt{8-3}=\\sqrt5$.\n11. 解析:选 C. 对于 A,易知 $BC\\parallel$ 平面 PAD,因为 $BE\\cap BC=B$,且两条直线都在平面 PBC 内,所以 $BE$ 不可能平行于平面 PAD,故 A 错误;对于 B,因为平面 $PAD\\perp$ 平面 $ABCD$,平面 $PAD\\cap$ 平面 $ABCD=AD$,若 $PD\\perp$ 平面 ABCD,则 $PD\\perp AD$,由题设条件知不一定成立,故 B 错误;对于 C,因为四边形 ABCD 是正方形,所以 $AB\\perp AD$.由以上分析知 $AB\\perp$ 平面 PAD.又 $AB\\subset$ 平面 PAB,所以平面 $PAB\\perp$ 平面 PAD,故 C 正确;对于 D,没有任何条件可以证明 $DE=EB$,故 D 错误.\n12. 解析:选 D.对于 B,四边形 ABCD 如图1, ![图形说明](figure:fig6) ![图形说明](figure:fig7)\n因为 $AD\\parallel BC,AD=AB,\\angle BAD=90^\\circ$,所以 $\\angle ABD=\\angle ADB=45^\\circ$.\n因为 $\\angle BCD=45^\\circ,AD\\parallel BC$,所以 $\\angle ADC=135^\\circ$,所以 $\\angle BDC=\\angle ADC-\\angle ADB=135^\\circ-45^\\circ=90^\\circ$,所以 $CD\\perp BD$,所以 B 中结论正确;\n对于 A,由 B 选项知 $CD\\perp BD$,又因为平面 $ABD\\perp$ 平面 BCD,$CD\\subset$ 平面 BCD,平面 $ABD\\cap$ 平面 $BCD=BD$,所以 $CD\\perp$ 平面 ABD,因为 $AB\\subset$ 平面 ABD,所以 $CD\\perp AB$,所以 A 中结论正确;\n对于 C,由 A 知,$CD\\perp$ 平面 ABD,因为 $CD\\subset$ 平面 ADC,所以平面 $ADC\\perp$ 平面 ABD,所以 C 中结论正确;",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        190,
+        190,
+        330,
+        300
+      ],
+      "caption": "13题（2）几何示意图",
+      "src": "book/typeset/answers/figures/150-fig1.webp",
+      "kind": "source-detail",
+      "width": 243,
+      "height": 270
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        70,
+        450,
+        230,
+        580
+      ],
+      "caption": "14题四棱锥示意图",
+      "src": "book/typeset/answers/figures/150-fig2.webp",
+      "kind": "source-detail",
+      "width": 278,
+      "height": 319
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        400,
+        25,
+        520,
+        75
+      ],
+      "caption": "线面位置关系示意图",
+      "src": "book/typeset/answers/figures/150-fig3.webp",
+      "kind": "source-detail",
+      "width": 208,
+      "height": 123
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        390,
+        180,
+        560,
+        290
+      ],
+      "caption": "正方体示意图",
+      "src": "book/typeset/answers/figures/150-fig4.webp",
+      "kind": "source-detail",
+      "width": 296,
+      "height": 270
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        820,
+        110,
+        950,
+        200
+      ],
+      "caption": "四棱锥示意图",
+      "src": "book/typeset/answers/figures/150-fig5.webp",
+      "kind": "source-detail",
+      "width": 226,
+      "height": 221
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        690,
+        520,
+        800,
+        600
+      ],
+      "caption": "图1 四边形示意图",
+      "src": "book/typeset/answers/figures/150-fig6.webp",
+      "kind": "source-detail",
+      "width": 191,
+      "height": 197
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        800,
+        520,
+        920,
+        600
+      ],
+      "caption": "图2 四边形示意图",
+      "src": "book/typeset/answers/figures/150-fig7.webp",
+      "kind": "source-detail",
+      "width": 208,
+      "height": 197
+    }
+  ],
+  "uncertain": [
+    "第7题“连接 A_1D,B,C(图略)”处字迹模糊，待核对",
+    "第7题答案“平面 A_1B,BCD”处字迹模糊，待核对"
+  ],
+  "source": {
+    "asset": "book/answers/pages/150.webp",
+    "sha256": "8cb0508638462b43c4c3ccb40b520fd09f06c2c2bdc109941c759fecac527ba7"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19927,
+      "completion_tokens_details": {
+        "reasoning_tokens": 16432
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1152
+      },
+      "total_tokens": 21278
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

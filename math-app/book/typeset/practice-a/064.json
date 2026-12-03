@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 64,
+  "kind": "transcription",
+  "markdown": "四、解答题（本题共3小题，共43分. 解答应写出必要的文字说明，证明过程或演算步骤.）\n\n12.（本小题满分13分）设等比数列$\\{a_n\\}$的首项为$a_1=2$，公比为$q$（$q$为正整数），且满足$3a_3$是$8a_1$与$a_5$的等差中项，数列$\\{b_n\\}$满足$2n^2-(3+b_n)n+\\frac{3}{2}b_n=0(n\\in\\mathbf{N}^{*})$.\n\n(1)求数列$\\{a_n\\},\\{b_n\\}$的通项公式；(5分)\n\n(2)对每个正整数$k$，在$a_k$与$a_{k+1}$之间插入$b_k$个2，得到一个新数列$\\{c_n\\}$. 设$T_n$是数列$\\{c_n\\}$的前$n$项和，求$T_{100}$.(8分)\n\n13.（本小题满分15分）已知函数$f(x)=2\\sin\\frac{\\pi}{2}x$，把方程$\\lvert f(x)\\rvert=2$的正数解从小到大依次排成一列，得到数列$\\{a_n\\},n\\in\\mathbf{N}^{*}$.\n\n(1)求数列$\\{a_n\\}$的通项公式；(7分)\n\n(2)记$b_n=\\frac{1}{a_n+1}$，设数列$\\{b_n\\}$的前$n$项和为$T_n$，求证：$T_n<\\frac{1}{4}$.(8分)\n\n14.（本小题满分15分）(2025·天津卷)已知$\\{a_n\\}$为等差数列，$\\{b_n\\}$为等比数列，$a_1=b_1=2$，$a_2=b_2+1$，$a_3=b_3$.\n\n(1)求$\\{a_n\\},\\{b_n\\}$的通项公式；(6分)\n\n(2)$\\forall n\\in\\mathbf{N}^{*}$，$T_n=\\{p_1a_1b_1+p_2a_2b_2+\\cdots+p_na_nb_n\\mid p_1,p_2,\\cdots,p_n\\in I\\},I=\\{0,1\\}$.\n\n①求证：$\\forall t\\in T_n$，均有$t<a_{n+1}b_{n+1}$；(5分)\n\n②求$T_n$中所有元素之和.(4分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/064.webp",
+    "sha256": "d985ddb8ed21cadb5cc474f1267d23dcce0cc7f0deb7dc83cc92ae297beee7a5"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6175,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 7526
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

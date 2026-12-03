@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 44,
+  "kind": "transcription",
+  "markdown": "所以 $\\overrightarrow{AO}=\\frac{5}{9}\\overrightarrow{AD}=\\frac{5}{9}\\overrightarrow{AB}+\\frac{5}{18}\\overrightarrow{BC}$，所以 $m=\\frac{5}{9}$，$n=\\frac{5}{18}$，所以 $m+n=\\frac{5}{9}+\\frac{5}{18}=\\frac{5}{6}$。\n\n【答案】$\\frac{5}{6}$\n\n[探究三]\n\n[例3]【解析】取边 $AB,AC$ 的中点分别为 $D,E$，连接 $DO,EO$，由点 $O$ 为 $\\triangle ABC$ 的外心，得 $DO\\perp AB$，$EO\\perp AC$，$\\overrightarrow{AC}\\cdot\\overrightarrow{AB}=|\\overrightarrow{AC}||\\overrightarrow{AB}|\\cos\\angle BAC=6$，因为 $\\overrightarrow{AO}=\\overrightarrow{AD}+\\overrightarrow{DO}=\\frac{1}{2}\\overrightarrow{AB}+\\overrightarrow{DO}$，所以 $\\overrightarrow{AO}\\cdot\\overrightarrow{AB}=\\left(\\frac{1}{2}\\overrightarrow{AB}+\\overrightarrow{DO}\\right)\\cdot\\overrightarrow{AB}=\\frac{1}{2}\\overrightarrow{AB}^2=8$，因为 $\\overrightarrow{AO}=\\overrightarrow{AE}+\\overrightarrow{EO}=\\frac{1}{2}\\overrightarrow{AC}+\\overrightarrow{EO}$，所以 $\\overrightarrow{AO}\\cdot\\overrightarrow{AC}=\\left(\\frac{1}{2}\\overrightarrow{AC}+\\overrightarrow{EO}\\right)\\cdot\\overrightarrow{AC}=\\frac{1}{2}\\overrightarrow{AC}^2=\\frac{9}{2}$。\n\n![例3几何示意图](figure:fig1)\n\n依题意，$\\overrightarrow{AO}\\cdot\\overrightarrow{AB}=(\\lambda\\overrightarrow{AB}+\\mu\\overrightarrow{AC})\\cdot\\overrightarrow{AB}=\\lambda\\overrightarrow{AB}^2+\\mu\\overrightarrow{AC}\\cdot\\overrightarrow{AB}=16\\lambda+6\\mu=8$，$\\overrightarrow{AO}\\cdot\\overrightarrow{AC}=(\\lambda\\overrightarrow{AB}+\\mu\\overrightarrow{AC})\\cdot\\overrightarrow{AC}=\\lambda\\overrightarrow{AB}\\cdot\\overrightarrow{AC}+\\mu\\overrightarrow{AC}^2=6\\lambda+9\\mu=\\frac{9}{2}$，解得 $\\lambda=\\frac{5}{12}$，$\\mu=\\frac{2}{9}$。\n\n【答案】$\\frac{5}{12}$\n\n[探究四]\n\n[例4]【解析】如图，取 $D,F$ 分别为 $AB,PC$ 的中点，连接 $PD,DM,FM$，则有 $\\overrightarrow{PA}+\\overrightarrow{PB}=2\\overrightarrow{PD}$，而 $\\overrightarrow{PA}+\\overrightarrow{PB}+\\overrightarrow{PC}=2\\overrightarrow{PM}$。所以 $\\overrightarrow{PC}=2(\\overrightarrow{PM}-\\overrightarrow{PD})=2\\overrightarrow{DM}$，即 $\\overrightarrow{DM}=\\overrightarrow{PF}=\\frac{\\overrightarrow{PC}}{2}$，即 $DM$ 与 $PF$ 共线，因为 $\\triangle ABC$ 的外接圆的圆心是 $M$，有 $MD\\perp AB$，则 $PC\\perp AB$，同理有 $PB\\perp AC$，$PA\\perp BC$，所以 $P$ 是 $\\triangle ABC$ 的垂心。\n\n![例4几何示意图](figure:fig2)\n\n【答案】D\n\n[尝试训练]\n\n1. 解析：选 A。$\\frac{\\overrightarrow{AB}}{|\\overrightarrow{AB}|}$，$\\frac{\\overrightarrow{AC}}{|\\overrightarrow{AC}|}$ 分别表示的是 $\\overrightarrow{AB}$，$\\overrightarrow{AC}$ 方向上的单位向量，由向量加法运算法则可知：射线 $AP$ 在 $\\triangle ABC$ 中 $\\angle BAC$ 的平分线所在射线上，故射线 $AP$ 经过 $\\triangle ABC$ 的内心。\n\n2. 解析：选 C。由 $\\overrightarrow{AB}+\\overrightarrow{AC}=2\\overrightarrow{AO}$，可知点 $O$ 为 $DC$ 的中点，且 $O$ 是 $\\triangle ABC$ 的外心，所以 $AB\\perp AC$，$OA=\\frac{1}{2}BC=OB$，又因为 $|\\overrightarrow{OA}|=|\\overrightarrow{AB}|$，则 $\\angle B=60^{\\circ}$，则 $\\cos\\langle\\overrightarrow{AB},\\overrightarrow{BC}\\rangle=120^{\\circ}$，所以向量 $\\overrightarrow{AB}$ 在向量 $\\overrightarrow{BC}$ 上的投影向量为 $|\\overrightarrow{AB}|\\cos120^{\\circ}\\times\\frac{\\overrightarrow{BC}}{|\\overrightarrow{BC}|}=\\frac{1}{2}\\times\\left(-\\frac{1}{2}\\right)\\frac{\\overrightarrow{BC}}{|\\overrightarrow{BC}|}=-\\frac{1}{4}\\overrightarrow{BC}$。\n\n3. 解析：选 C。对于 A，由题意知，$\\overrightarrow{AB}+\\overrightarrow{AC}=2\\overrightarrow{AD}=2\\times\\frac{3}{2}\\overrightarrow{AG}=3\\overrightarrow{AG}$，故 A 错误；\n\n![第3题三角形重心示意图](figure:fig3)\n\n对于 B，由题意知，$\\overrightarrow{AD}=\\frac{3}{2}\\overrightarrow{AG}$，故 B 错误；\n\n对于 C，因为在 $\\triangle ABC$ 中，$D$ 为边 $BC$ 中点，则 $\\overrightarrow{AB}=\\overrightarrow{AD}+\\overrightarrow{DB}=\\overrightarrow{AD}-\\overrightarrow{BD}$，$\\overrightarrow{AC}=\\overrightarrow{AD}+\\overrightarrow{DC}=\\overrightarrow{AD}+\\overrightarrow{BD}$，所以 $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=(\\overrightarrow{AD}-\\overrightarrow{BD})\\cdot(\\overrightarrow{AD}+\\overrightarrow{BD})=\\overrightarrow{AD}^2-\\overrightarrow{BD}^2$，故 C 正确；\n\n对于 D，若 $\\overrightarrow{AB}\\cdot\\overrightarrow{AD}=\\overrightarrow{AC}\\cdot\\overrightarrow{AD}$ 成立，则 $(\\overrightarrow{AB}-\\overrightarrow{AC})\\cdot\\overrightarrow{AD}=0$，即 $\\overrightarrow{CB}\\cdot\\overrightarrow{AD}=0$，则 $\\overrightarrow{CB}\\perp\\overrightarrow{AD}$，又 $D$ 为边 $BC$ 中点，则 $AB=AC$，这不一定成立，故 D 错误。\n\n4. 解析：选 ACD。对于 A，由 $\\triangle ABC$ 的重心为 $G$，得 $\\overrightarrow{AG}=\\frac{1}{3}(\\overrightarrow{AB}+\\overrightarrow{AC})$，则 $\\overrightarrow{AG}\\cdot\\overrightarrow{BC}=\\frac{1}{3}(\\overrightarrow{AB}+\\overrightarrow{AC})\\cdot(\\overrightarrow{AC}-\\overrightarrow{AB})=\\frac{1}{3}(\\overrightarrow{AC}^2-\\overrightarrow{AB}^2)=-\\frac{16}{3}$，A 正确；\n\n对于 B，因为 $\\triangle ABC$ 的外心为 $O$，则有 $\\overrightarrow{AO}\\cdot\\overrightarrow{AB}=\\frac{1}{2}\\overrightarrow{AB}^2=\\frac{25}{2}$，$\\overrightarrow{AO}\\cdot\\overrightarrow{AC}=\\frac{1}{2}\\overrightarrow{AC}^2=\\frac{9}{2}$，$\\overrightarrow{AO}\\cdot\\overrightarrow{BC}=\\overrightarrow{AO}\\cdot(\\overrightarrow{AC}-\\overrightarrow{AB})=\\overrightarrow{AO}\\cdot\\overrightarrow{AC}-\\overrightarrow{AO}\\cdot\\overrightarrow{AB}=-8$，B 错误；\n\n对于 C，由 $\\triangle ABC$ 的重心为 $G$，得 $\\overrightarrow{OG}=\\frac{\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OC}}{3}$，由题意知 $2\\overrightarrow{OG}=\\overrightarrow{GH}$，因此 $\\overrightarrow{OH}=3\\overrightarrow{OG}=\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OC}$，C 正确；\n\n对于 D，由 $\\overrightarrow{OH}=3\\overrightarrow{OG}$，得 $\\overrightarrow{MH}-\\overrightarrow{MO}=3(\\overrightarrow{MG}-\\overrightarrow{MO})$，则 $\\overrightarrow{MG}=\\frac{2}{3}\\overrightarrow{MO}+\\frac{1}{3}\\overrightarrow{MH}$，$\\overrightarrow{AB}+\\overrightarrow{AC}=2\\overrightarrow{AM}=6\\overrightarrow{GM}=4\\overrightarrow{OM}+2\\overrightarrow{HM}$，D 正确。\n\n5. 解析：由于 $\\overrightarrow{BD}=\\frac{1}{2}\\overrightarrow{BC}$，故 $D$ 为 $BC$ 的中点，所以直线 $AD$ 一定经过 $\\triangle ABC$ 的重心。因为 $A,N,D$ 三点共线，则 $\\overrightarrow{AN}=x\\overrightarrow{AD}=\\frac{1}{2}x(\\overrightarrow{AB}+\\overrightarrow{AC})$，又 $\\overrightarrow{BN}=-\\overrightarrow{AB}+\\overrightarrow{AN}=\\left(\\frac{1}{2}x-1\\right)\\overrightarrow{AB}+\\frac{1}{2}x\\overrightarrow{AC}$，$\\overrightarrow{BE}=-\\overrightarrow{AB}+\\frac{2}{3}\\overrightarrow{AC}$，且 $\\overrightarrow{BE},\\overrightarrow{BN}$ 共线，所以 $\\frac{\\frac{1}{2}x-1}{1}=\\frac{\\frac{1}{2}x}{\\frac{2}{3}}$，解得 $x=\\frac{4}{5}$。故 $\\overrightarrow{AN}=\\frac{4}{5}\\overrightarrow{AD}$，所以 $\\overrightarrow{ND}=\\frac{1}{5}\\overrightarrow{AD}$，故 $AN:ND$ 的值为 $4$。\n\n答案：重心 4\n\n## 第5讲 复 数\n\n### 必备知识 自主排查\n\n【知识梳理】\n\n1. $a$；2. $b$；3. $b=0$；4. $b\\ne0$；5. $a=0$ 且 $b\\ne0$；6. $a=c$ 且 $b=d$；7. $a=c$ 且 $b=-d$；8. $|a+bi|$；9. $z$；10. $\\sqrt{a^2+b^2}$；11. $(a\\pm c)+(b\\pm d)i$；12. $(ac-bd)+(ad+bc)i$；13. $\\frac{ac+bd}{c^2+d^2}+\\frac{bc-ad}{c^2+d^2}i$；14. $z_2+z_1$；15. $z_1+(z_2+z_3)$；16. $z_1z_2$；17. $z_1(z_2z_3)$；18. $z_1z_2+z_1z_3$\n\n【自我诊断】\n\n1. (1)$\\times$ (2)$\\times$ (3)$\\times$ (4)$\\times$\n\n2. 解析：选 A。由 $z=1+i$，得 $\\frac{1}{z-1}=\\frac{1}{i}=-i$。\n\n3. 解析：选 C。因为复数 $z=(m^2-4)+(m+2)i$ $(m\\in\\mathbf R)$ 为纯虚数，所以 $\\begin{cases}m^2-4=0,\\\\m+2\\ne0,\\end{cases}$ 解得 $m=2$，即 $z=4i$，所以复数 $z$ 的虚部为 $4$。\n\n4. 解析：$\\left|\\frac{3+i}{1+i}\\right|=\\frac{|3+i|}{|1+i|}=\\frac{\\sqrt{10}}{\\sqrt{2}}=\\sqrt{5}$。\n\n答案：$\\sqrt{5}$。\n\n5. 解析：因为 $\\overrightarrow{CA}=\\overrightarrow{CB}+\\overrightarrow{BA}$，所以 $\\overrightarrow{CA}$ 对应的复数是 $(-1-3i)+(-2-i)=-3-4i$。\n\n答案：$-3-4i$。\n\n## 核心考点 师生共研\n\n[考点一]\n\n【例1】【解析】(1)因为 $i^{2023}=i$，所以 $z\\cdot i^{2023}=zi=2-i$，则 $z=\\frac{2-i}{i}=-1-2i$，所以 $z$ 的实部为 $-1$，虚部为 $-2$，则 $z$ 的实部与虚部之和为 $-3$。\n\n(2)由 $\\frac{1+i}{z}=i$，可得 $z=\\frac{1+i}{i}=\\frac{(1+i)i}{i^2}=1-i$，所以复数 $z$ 的共轭复数 $\\bar z=1+i$。\n\n【答案】(1)D (2)C\n\n训练\n\n1. 解析：选 B。设复数 $z=a+bi(a,b\\in\\mathbf R)$，则 $z+2\\bar z=a+bi+2(a-bi)=3a-bi=6+i$，所以 $\\begin{cases}3a=6,\\\\-b=1,\\end{cases}$ 解得 $\\begin{cases}a=2,\\\\b=-1,\\end{cases}$ 则 $z=2-i$。\n\n2. 解析：选 AB。当 $z+1\\in\\mathbf R$ 时，$z\\in\\mathbf R$，A 正确；当 $z+i\\in\\mathbf R$ 时，设 $z+i=a,a\\in\\mathbf R$，则 $z=a-i$，故 $z$ 的虚部为 $-1$，B 正确；当 $|z|=1$ 时，$z=\\cos\\varphi+i\\sin\\varphi,\\varphi\\in\\mathbf R$，如 $z=\\frac{1}{2}+\\frac{\\sqrt3}{2}i$，满足 $|z|=1$，但 $z\\ne\\pm1$，C 错误；当 $z^2\\in\\mathbf R$ 时，$z=a$ 或 $z=bi,a,b\\in\\mathbf R$，如 $z=i$，满足 $z^2=-1\\in\\mathbf R$，但 $z\\notin\\mathbf R$，D 错误。\n\n[考点二]\n\n【例2】【解析】(1)$z=\\frac{1-i}{1+i}+i^3+i^4=\\frac{(1-i)^2}{(1+i)(1-i)}-i+1=\\frac{-2i}{2}-i+1=1-2i$。\n\n(2)由 $\\frac{z+1-i}{1+i}=1+2i$【待核对】，得 $z=\\frac{1-i}{2i}=\\frac{(1-i)\\cdot i}{2i\\cdot i}=-\\frac{1}{2}-\\frac{1}{2}i$。\n\n【答案】(1)A (2)A\n\n训练\n\n1. 解析：选 A。方法一：$\\frac{(2+i)(3-4i)}{2-i}=\\frac{10-5i}{2-i}=5$。\n\n方法二：$\\frac{(2+i)(3-4i)}{2-i}=\\frac{(2+i)^2(3-4i)}{(2+i)(2-i)}=\\frac{(3+4i)(3-4i)}{5}=5$。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        208,
+        140,
+        305,
+        218
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/044-fig1.webp",
+      "kind": "source-detail",
+      "width": 188,
+      "height": 217,
+      "sourceDetail": "book/typeset/answers/figures/044-fig1.webp",
+      "cropPixels": [
+        356,
+        323,
+        544,
+        540
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        205,
+        285,
+        310,
+        370
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/044-fig2.webp",
+      "kind": "source-detail",
+      "width": 194,
+      "height": 224,
+      "sourceDetail": "book/typeset/answers/figures/044-fig2.webp",
+      "cropPixels": [
+        349,
+        695,
+        543,
+        919
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        555,
+        75,
+        660,
+        155
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/044-fig3.webp",
+      "kind": "source-detail",
+      "width": 195,
+      "height": 215,
+      "sourceDetail": "book/typeset/answers/figures/044-fig3.webp",
+      "cropPixels": [
+        956,
+        177,
+        1151,
+        392
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [
+    "右栏【例2】(2)中等式右侧及后续推导处局部模糊，已按可见字形转录并标注【待核对】"
+  ],
+  "source": {
+    "asset": "book/answers/pages/044.webp",
+    "sha256": "734c9df3cd3d207448f9871a23707cad777fed40f4e035a99d17f8c80ea68e22"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 14360,
+      "completion_tokens_details": {
+        "reasoning_tokens": 10588
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1152
+      },
+      "total_tokens": 15711
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 108,
+  "kind": "transcription",
+  "markdown": "4. (15分)(2026·合肥开学考)随着科技的发展,AI技术正在改变着人们的生活和工作方式.为了调查AI技术在普通人中的使用情况,某调查机构对此进行了调查,并从参与调查的市民中分别抽取男、女各100人进行统计分析,整理得到如下列联表:\n\n单位:人\n\n| 性别 | 借助 AI 技术<br>经常 | 借助 AI 技术<br>不经常 | 合计 |\n|---|---|---|---|\n| 男 |  |  |  |\n| 女 |  | 50 |  |\n| 合计 | 120 |  |  |\n\n(1)完成上述列联表,并根据小概率值 $\\alpha=0.005$ 的独立性检验,分析是否经常借助 AI 技术与性别有关联;(7分)\n\n(2)采用按比例分配的分层随机抽样的方法,从表中不经常借助 AI 技术的人中抽取8人,再从这8人中随机抽取3人,记3人中男性人数为随机变量 $X$,求 $X$ 的分布列和数学期望.(8分)\n\n参考公式:$$\\chi^2=\\frac{n(ad-bc)^2}{(a+b)(c+d)(a+c)(b+d)},n=a+b+c+d.$$\n\n| $\\alpha$ | 0.05 | 0.01 | 0.005 |\n|---|---|---|---|\n| $x_\\alpha$ | 3.841 | 6.635 | 7.879 |",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/108.webp",
+    "sha256": "0c5dc0b3818e91fe8b54933dcdcd90d58278ab548bffad58cd6e6a51fbdcca6e"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 5418,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 6769
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

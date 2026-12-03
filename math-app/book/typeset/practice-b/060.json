@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 60,
+  "kind": "transcription",
+  "markdown": "11. 设数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，若 $a_n=a_{n-1}+a_{n+1}(n\\ge2)$，且 $a_{99}=100a_2=200$，则 $S_{100}=$______.\n\n12. 已知数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，且 $a_n=\\frac{1}{\\sqrt n+\\sqrt{n-1}}$，数列 $\\{b_n\\}$ 的前 $n$ 项和为 $T_n$，且 $(2^{b_n}-1)S_n=a_{n+1}$，则满足 $T_n\\ge2$ 的正整数 $n$ 的最小值为______.\n\n13. (15分)(2024·全国甲卷)记 $S_n$ 为数列 $\\{a_n\\}$ 的前 $n$ 项和，已知 $4S_n=3a_n+4$.\n(1)求 $\\{a_n\\}$ 的通项公式;(6分)\n(2)设 $b_n=(-1)^{n-1}na_n$，求数列 $\\{b_n\\}$ 的前 $n$ 项和 $T_n$.(9分)\n\n**C 素养提升**\n\n14. (15分)(2026·佛山模拟)在等差数列 $\\{a_n\\}$ 和等比数列 $\\{b_n\\}$ 中，$a_i$ 和 $b_i$ 是下表第 $i$ 行中的数 $(i=1,2,3)$，且 $a_1,a_2,a_3$ 中的任何两个数不在同一列，$b_1,b_2,b_3$ 中的任何两个数也不在同一列.\n\n|  | 第一列 | 第二列 | 第三列 | 第四列 |\n|---|---|---|---|---|\n| 第一行 | 1 | 2 | 3 | 4 |\n| 第二行 | 5 | 6 | 7 | 8 |\n| 第三行 | 9 | 10 | 11 | 12 |\n\n(1)请问满足题意的数列 $\\{a_n\\}$ 和 $\\{b_n\\}$ 各有多少个？写出它们的通项公式(无需说明理由);(6分)\n(2)若 $\\{b_n\\}$ 的公比为整数，且 $a_1+b_1=6$. 数列 $\\{c_n\\}$ 满足 $a_na_{n+1}c_n+(a_n-3)b_{n+1}=0$，求 $\\{c_n\\}$ 的前 $n$ 项和 $S_n$.(9分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/060.webp",
+    "sha256": "5364dfa95a3dc41bb19500ea58754c9b61a2108b7bda9af23a993df8263034c2"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 5621,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4973
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 6972
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 16,
+  "kind": "transcription",
+  "markdown": "**B 综合运用**\n\n10.(多选)已知 \\(f(x)\\) 是定义在 \\(\\mathbf R\\) 上的奇函数，\\(f(x)\\) 的图象关于直线 \\(x=1\\) 对称，当 \\(x\\in(0,1]\\) 时，\\(f(x)=e^{x-1}\\)，则（ ）\nA. \\(f(2\\,025)=1\\)\nB. \\(f(x)\\) 的周期为 4\nC. \\(f(x)\\) 的值域为 \\([-1,1]\\)\nD. \\(f(x+1)\\) 是偶函数\n\n11.(多选)(2025·辽宁五校联考)若定义域为 \\(\\mathbf R\\) 的函数 \\(f(x)\\) 满足 \\(f(1+2x)=4-f(1-2x)\\)，且函数 \\(g(x)=f(x)+2x\\) 的图象关于直线 \\(x=2\\) 对称，则（ ）\nA. \\(f(x)\\) 的图象关于点 \\((1,2)\\) 中心对称\nB. \\(g(x)\\) 的图象关于点 \\((1,2)\\) 中心对称\nC. \\(g(x+4)-g(x)\\)【待核对】\nD. 若 \\(f(2)=1\\)，则 \\(f(2\\,026)=-4\\,047\\)\n\n12.已知函数 \\(y=f(x)-1\\) 是奇函数，若曲线 \\(y=1+\\frac{1}{x}\\) 与曲线 \\(y=f(x)\\) 共有 6 个交点，分别为 \\((x_1,y_1),(x_2,y_2),\\cdots,(x_6,y_6)\\)，则 \\(\\sum_{i=1}^{6}(x_i+y_i)=\\) ________.\n\n13.(15分)设 \\(f(x)\\) 是 \\(\\mathbf R\\) 上的奇函数，\\(f(x+2)=-f(x)\\)，当 \\(0\\le x\\le1\\) 时，\\(f(x)=x\\).\n(1)求 \\(f(\\pi)\\) 的值；(7分)\n\n(2)当 \\(-4\\le x\\le4\\) 时，求 \\(f(x)\\) 的图象与 \\(x\\) 轴所围成图形的面积.(8分)\n\n**C 素养提升**\n\n14.(多选)设函数 \\(f(x)\\) 的定义域为 \\(\\mathbf R\\)，\\(f(x+1)\\) 为奇函数，\\(f(x+2)\\) 为偶函数，当 \\(x\\in[1,2]\\) 时，\\(f(x)=ax^2+b\\). 若 \\(f(0)+f(3)=9\\)，则下列关于 \\(f(x)\\) 的说法正确的有（ ）\nA. \\(f(x)\\) 的一个周期为 4\nB. 直线 \\(x=2\\,026\\) 是函数 \\(f(x)\\) 图象的一条对称轴\nC. 当 \\(x\\in[1,2]\\) 时，\\(f(x)=3x^2-3\\)\nD. \\(f\\left(\\frac{2\\,025}{2}\\right)=\\frac{15}{4}\\)",
+  "figures": [],
+  "uncertain": [
+    "第11题C选项仅见“g(x+4)-g(x)”，未见等号或右端，疑有缺漏"
+  ],
+  "source": {
+    "asset": "book/practice-a/pages/016.webp",
+    "sha256": "ba84117623e99425f43a209e46ca45131f0a2fb0912d8aa40ef6d4e26323c065"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6177,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5327
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 7528
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

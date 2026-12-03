@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 7,
+  "kind": "transcription",
+  "markdown": "尝试 练习\n\n1.（多选）已知 $a=\\frac{9-e}{3+e},b=\\ln 3,c=2\\ln 2-\\frac{2}{7}$，则\n\n（  ）\n\nA. $a>b$　　B. $a<b$\nC. $b>c$　　D. $b<c$\n\n2.（2022·新高考Ⅱ卷节选）设 $n\\in\\mathbb{N}^*$，证明：\n\n$$\\frac{1}{\\sqrt{1^2+1}}+\\frac{1}{\\sqrt{2^2+2}}+\\cdots+\\frac{1}{\\sqrt{n^2+n}}>\\ln(n+1).$$\n\n拓展6 泰勒公式\n\n1. 泰勒公式\n\n若函数 $f(x)$ 在含有 $x_0$ 的开区间 $(a,b)$ 内有 $n+1$ 阶导数，则当函数在此区间内时，可以展开为一个关于 $x-x_0$ 的多项式和一个余项的和：\n\n$$f(x)=f(x_0)+f'(x_0)\\cdot(x-x_0)+\\frac{f''(x_0)}{2!}\\cdot(x-x_0)^2+\\frac{f^{(3)}(x_0)}{3!}\\cdot(x-x_0)^3+\\cdots+\\frac{f^{(n)}(x_0)}{n!}\\cdot(x-x_0)^n+R_n(x).$$\n\n2. 常见的泰勒展开式\n\n在泰勒公式中，令 $x_0=0$，即可得到如下泰勒展开式：\n\n(1) $e^x=1+x+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\cdots+\\frac{x^n}{n!}+\\cdots$；\n\n(2) $\\ln(x+1)=x-\\frac{x^2}{2}+\\frac{x^3}{3}-\\frac{x^4}{4}+\\cdots+(-1)^{n-1}\\frac{x^n}{n}+\\cdots$；\n\n(3) $\\sin x=x-\\frac{x^3}{3!}+\\frac{x^5}{5!}-\\frac{x^7}{7!}+\\cdots+(-1)^{n-1}\\cdot\\frac{x^{2n-1}}{(2n-1)!}+\\cdots$；\n\n(4) $\\cos x=1-\\frac{x^2}{2!}+\\frac{x^4}{4!}-\\frac{x^6}{6!}+\\cdots+(-1)^{n-1}\\cdot\\frac{x^{2n-2}}{(2n-2)!}+\\cdots$；\n\n(5) $\\frac{1}{1-x}=1+x+x^2+\\cdots+x^n+\\cdots$。\n\n典例剖析\n\n【典例】（2022·全国甲卷）已知 $a=\\frac{31}{32},b=\\cos\\frac{1}{4},c=4\\sin\\frac{1}{4}$，则\n\n（  ）\n\nA. $c>b>a$　　B. $b>a>c$\nC. $a>b>c$　　D. $a>c>b$\n\n方法归纳\n\n(1)泰勒展开式将各种类型的复杂函数和多项式函数建立了联系。\n\n(2)通过泰勒展开式可以用多项式函数近似代替其他复杂函数，可用于近似计算和比较大小等问题的求解。",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/007.webp",
+    "sha256": "03d840a94a6e883b76bc9951dff16a29fb5e80a8e314e985977cc6cf4b3c8730"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 5537,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4740
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10005
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 9,
+  "kind": "transcription",
+  "markdown": "**尝试练习**\n\n1.（2026 · 抚顺模拟）已知函数 $f(x)=2\\sin\\left(2x-\\frac{\\pi}{3}\\right)\\cos\\left(2x+\\frac{\\pi}{3}\\right)$，则下列结论正确的是（    ）\n\nA. $f(x)$的最小正周期为 $\\pi$\n\nB. $f(x)$在 $\\left(-\\frac{\\pi}{8},\\frac{\\pi}{4}\\right)$ 上单调递增\n\nC. $f'(x)$为偶函数\n\nD. $f(x)$的最小值为 $\\frac{\\sqrt{3}}{2}$\n\n2. 在 $\\triangle ABC$ 中，$AB=1$，$C=\\frac{\\pi}{6}$，则 $AC+BC$ 的最大值是 $\\underline{\\hspace{4em}}$。\n\n### 拓展8　声音的合成\n\n人教 A 版必修第一册 $P^{250}$ 阅读与思考：\n\n声音中包含着正弦函数，声音是由于物体的振动产生的能引起听觉的波。每一个音都是由纯音合成的，纯音的数学模型是函数 $y=A\\sin\\omega t$，音有四要素：音调、响度、音长和音色，这都与正弦函数的参数有关。我们平时听到的乐音不只是一个音在响，而是许多个音的结合，称为复合音。\n\n声音的合成图如图所示\n\n![声音的合成函数图象](figure:fig1)\n\n**典例剖析**\n\n【典例】音乐是用声音来表达人的思想感情的一种艺术。声音的本质是声波，而声波在空气中的振动可以用三角函数来刻画。在音乐中可以用正弦函数来表示单音，用正弦函数相叠加表示和弦。某二和弦可表示为 $f(x)=\\sin 2x+\\sin 3x$，则函数 $y=f(x)$ 的图象大致为（    ）\n\n![函数图象的四个选项](figure:fig2)\n\n**方法归纳**\n\n此问题中的音乐背景别致新颖，但考查内容仍是三角函数的图象与性质，只要理解背景所给的一些专业术语，并与所学的三角函数知识结合起来，就能很好地解决问题。\n\n**尝试练习**\n\n1.（多选）（2026 · 重庆模拟）声音源于物体振动所产生的、能够激发听觉的波动。为了有效地消除噪声，人类研发了主动降噪的技术，该技术的原理是通过电子设备模拟产生一种与目标噪声频率、振幅完全相同，但相位恰好相反（即相位差为 $\\pi$ 的奇数倍）的声音，理论上就可以和噪声完全抵消。某一目标噪声的数学模型函数是 $f(x)=\\frac{3}{4}\\sin\\left(\\frac{2}{3}x-\\frac{\\pi}{6}\\right)$，则可以作为降噪模拟声的数学模型有（    ）\n\nA. $g(x)=-\\frac{3}{4}\\sin\\left(\\frac{2}{3}x-\\frac{\\pi}{6}\\right)$\n\nB. $g(x)=\\frac{3}{4}\\cos\\left(\\frac{2}{3}x+\\frac{\\pi}{3}\\right)$\n\nC. $g(x)=\\frac{3}{4}\\cos\\frac{2}{3}x$\n\nD. $g(x)=\\frac{3}{4}\\cos\\left(\\frac{2}{3}x-\\frac{\\pi}{6}\\right)$\n\n2. 若一个纯音的函数为 $f_1(x)=\\sin x$，一个复合音的函数为 $f_2(x)=\\sin x+\\frac{1}{2}\\sin 2x$，则复合音函数 $F(x)=f_1(x)+f_2\\left(x+\\frac{\\pi}{2}\\right)$ 的值域为 $\\underline{\\hspace{4em}}$。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        61,
+        487,
+        479,
+        599
+      ],
+      "caption": "声音的合成函数图象",
+      "src": "book/typeset/extension/figures/009-fig1.svg",
+      "kind": "source-trace",
+      "width": 726,
+      "height": 275,
+      "sourceDetail": "book/typeset/extension/figures/009-fig1.webp",
+      "cropPixels": [
+        106,
+        1195,
+        832,
+        1470
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-0.jpg",
+      "traceSourceSha256": "6bb5bd6aebadb535d4fc2fc9e3b7f15d9a44e431f6879a6c0b19a3571cb101a8",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-0.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        90,
+        778,
+        458,
+        908
+      ],
+      "caption": "函数图象的四个选项",
+      "src": "book/typeset/extension/figures/009-fig2.svg",
+      "kind": "source-trace",
+      "width": 639,
+      "height": 320,
+      "sourceDetail": "book/typeset/extension/figures/009-fig2.webp",
+      "cropPixels": [
+        156,
+        1910,
+        795,
+        2230
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-0.jpg",
+      "traceSourceSha256": "f5df6778d375b3a2082fcb6fb0dce2536b64b81c90b2995deaab5acb3179e649",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-0.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/009.webp",
+    "sha256": "76cd9c28d0c5a9f545dace9b625aef8306dcf123c60402b1795f05a33b6bc59e"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 10838,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9913
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 15306
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "逐幅按源页重新定位配图，核对标签、完整边界、连线和实虚线；裁剪证据在各图sourceReviewEvidence。照片保留源图，线稿按源笔画矢量化，输出另行核对。"
+      }
+    ]
+  }
+}

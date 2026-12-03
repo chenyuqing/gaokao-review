@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "book-trigonometry-03",
+  "markdown": "# 第2讲 同角三角函数的基本关系与诱导公式（PDF83—85）\n\n## PDF第83页\n### 知识梳理填空\n1. (1) $\\sin^2\\alpha+\\cos^2\\alpha=1$；(2) $\\tan\\alpha=\\frac{\\sin\\alpha}{\\cos\\alpha}$。\n\n2. 诱导公式表：$\\sin(\\pi+\\alpha)=-\\sin\\alpha$（3），$\\sin(-\\alpha)=-\\sin\\alpha$（4），$\\sin(\\pi-\\alpha)=\\sin\\alpha$（5），$\\sin(\\frac{\\pi}{2}-\\alpha)=\\cos\\alpha$（6），$\\sin(\\frac{\\pi}{2}+\\alpha)=\\cos\\alpha$（7）；$\\cos(\\pi+\\alpha)=-\\cos\\alpha$（8），$\\cos(-\\alpha)=\\cos\\alpha$（9），$\\cos(\\pi-\\alpha)=-\\cos\\alpha$（10），$\\cos(\\frac{\\pi}{2}-\\alpha)=\\sin\\alpha$（11），$\\cos(\\frac{\\pi}{2}+\\alpha)=-\\sin\\alpha$（12）；$\\tan(\\pi+\\alpha)=\\tan\\alpha$（13），$\\tan(-\\alpha)=-\\tan\\alpha$（14），$\\tan(\\pi-\\alpha)=-\\tan\\alpha$（15）。\n\n### 典例1\n$\\sin\\alpha<\\alpha<\\tan\\alpha$。因为 $\\alpha\\in(0,\\frac{\\pi}{2})$ 时，单位圆中正弦线、弧长、正切线依次有 $\\sin\\alpha<\\alpha<\\tan\\alpha$。\n\n### 典例2\n(1) 终边为从 $\\frac{\\pi}{3}$ 到 $\\frac{2\\pi}{3}$ 的扇形闭区域，集合 $\\{\\alpha\\mid 2k\\pi+\\frac{\\pi}{3}\\leqslant\\alpha\\leqslant2k\\pi+\\frac{2\\pi}{3},k\\in\\mathbb{Z}\\}$。\n(2) 终边为从 $\\frac{2\\pi}{3}$ 到 $\\frac{4\\pi}{3}$ 的扇形闭区域，集合 $\\{\\alpha\\mid 2k\\pi+\\frac{2\\pi}{3}\\leqslant\\alpha\\leqslant2k\\pi+\\frac{4\\pi}{3},k\\in\\mathbb{Z}\\}$。\n\n### 尝试训练\n1. B。第二象限 $\\sin\\alpha>0,\\cos\\alpha<0,\\tan\\alpha<0$，且 $\\sin\\alpha+\\tan\\alpha=\\sin\\alpha(1+\\frac1{\\cos\\alpha})<0$。\n2. $\\{\\alpha\\mid 2k\\pi+\\frac{\\pi}{6}\\leqslant\\alpha\\leqslant2k\\pi+\\frac{5\\pi}{6},k\\in\\mathbb{Z}\\}$。\n\n### 练基本技能1\n$\\cos\\alpha=-\\sqrt{1-\\frac{25}{169}}=-\\frac{12}{13}$，选 A。\n\n## PDF第84页\n### 练基本技能2\n原式 $=1+\\frac1{\\tan\\theta}=5$，选 C。\n\n### 练基本技能3\n$\\sin\\alpha=\\frac12$。A、C 正确；B、D 不恒成立。选 AC。\n\n### 练基本技能4\n原式 $=\\frac{\\sin\\alpha(-\\sin\\alpha)\\cos\\alpha}{\\cos\\alpha}=-\\sin^2\\alpha$（$\\cos\\alpha\\neq0$）。\n\n### 练基本技能5\n$(\\sin\\alpha-\\cos\\alpha)^2=1-2(-\\frac16)=\\frac43$，且 $\\sin\\alpha-\\cos\\alpha>0$，故为 $\\frac{2\\sqrt3}{3}$。\n\n### 题型一 考向1 例1\n(1) B，$\\sin\\alpha=\\frac45$。\n(2) $\\cos\\alpha=\\frac5{13}$，$\\tan\\alpha=-\\frac{12}{5}$。\n\n### 题型一 考向2 例2\n$\\tan\\alpha=\\frac23$。\n(1) $26/5$。\n(2) $28/13$。\n\n## PDF第85页\n### 考向3 例3\n平方得 $\\sin\\theta\\cos\\theta=-\\frac{12}{25}$，A 对；$\\sin\\theta-\\cos\\theta=\\frac75$，B 对；$\\tan\\theta=-\\frac43$，C 错；$\\sin^2\\theta-\\cos^2\\theta=\\frac7{25}$，D 对。选 ABD。\n\n### 考向3 对点训练1\n$1/(1-\\tan\\alpha)=-\\frac{\\sqrt3}{3}$，得 $\\tan\\alpha=1+\\sqrt3$，选 D。\n\n### 考向3 对点训练2\n由平方关系得 $a=1$ 或 $a=\\frac19$；$a=1$ 时 $\\sin\\theta=0$，不合第二象限；故 $a=\\frac19$。\n\n### 题型二1\n$\\sin3720^\\circ=\\frac{\\sqrt3}{2}$，$\\cos330^\\circ=\\frac{\\sqrt3}{2}$，$\\tan600^\\circ=\\sqrt3$，原式 $=\\sqrt3$，选 A。\n\n### 题型二2\n$\\cos(\\frac{9\\pi}{2}-\\alpha)=\\sin\\alpha=\\frac78$，故 $\\sin(3\\pi+\\alpha)=-\\frac78$，选 A。\n\n### 题型二3\n$f(\\alpha)=-\\tan\\alpha$，$f(\\frac{\\pi}{4})=-1$。\n\n### 题型二4\n顺时针旋转 $\\frac{3\\pi}{2}$ 等价于逆时针旋转 $\\frac{\\pi}{2}$，$A'=(-3,4)$。\n\n### 题型三 例1\n(1) $\\sin(\\frac{5\\pi}{6}-\\alpha)=\\sin(\\alpha+\\frac{\\pi}{6})=\\sqrt{1-(\\frac{\\sqrt3}{4})^2}=\\frac{\\sqrt{13}}4$，选 A。\n(2) 按源题分母应为 $\\cos(\\frac{5\\pi}{2}+\\alpha)$（OCR 误作 $-$）。$\\alpha$ 为第二象限且 $\\sin\\alpha=\\frac{2\\sqrt5}{5}$，则 $\\cos\\alpha=-\\frac{\\sqrt5}{5}$，$\\tan\\alpha=-2$。\n$$\\frac{\\sin(\\frac{5\\pi}{2}+\\alpha)}{\\tan(\\alpha+\\pi)}+\\frac{\\cos(\\frac{5\\pi}{2}-\\alpha)}{\\cos(\\frac{5\\pi}{2}+\\alpha)}=\\frac{\\cos\\alpha}{\\tan\\alpha}+\\frac{\\sin\\alpha}{-\\sin\\alpha}=\\frac{\\sqrt5}{10}-1=\\frac{\\sqrt5-10}{10}.$$\n\n### 题型三 对点训练1\n原式 $=\\frac{2\\sin\\theta}{2\\cos\\theta}=\\tan\\theta=3$，选 D。\n\n### 题型三 对点训练2\n令 $x=\\frac{\\pi}{6}-\\alpha$，则 $\\cos x=2\\cos(\\frac{3\\pi}{2}-x)=-2\\sin x$，故 $\\tan x=-\\frac12$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "PDF83:知识梳理1(1)",
+    "PDF83:知识梳理1(2)",
+    "PDF83:知识梳理2(3)-(15)",
+    "PDF83:典例1",
+    "PDF83:典例2(1)",
+    "PDF83:典例2(2)",
+    "PDF83:尝试训练1",
+    "PDF83:尝试训练2",
+    "PDF83:练基本技能1",
+    "PDF84:练基本技能2",
+    "PDF84:练基本技能3",
+    "PDF84:练基本技能4",
+    "PDF84:练基本技能5",
+    "PDF84:题型一考向1例1(1)",
+    "PDF84:题型一考向1例1(2)",
+    "PDF84:题型一考向2例2(1)",
+    "PDF84:题型一考向2例2(2)",
+    "PDF85:考向3例3",
+    "PDF85:考向3对点训练1",
+    "PDF85:考向3对点训练2",
+    "PDF85:题型二1",
+    "PDF85:题型二2",
+    "PDF85:题型二3",
+    "PDF85:题型二4",
+    "PDF85:题型三例1(1)",
+    "PDF85:题型三例1(2)",
+    "PDF85:题型三对点训练1",
+    "PDF85:题型三对点训练2"
+  ],
+  "checks": [
+    "知识梳理：平方关系、商数关系及诱导公式符号均核对无误。",
+    "典例1：0<α<π/2时，由单位圆三角函数线得 sinα<α<tanα。",
+    "典例2：sinα≥√3/2 对应 [π/3+2kπ,2π/3+2kπ]；cosα≤-1/2 对应 [2π/3+2kπ,4π/3+2kπ]。",
+    "尝试训练1选B；尝试训练2集合为 [π/6+2kπ,5π/6+2kπ]。",
+    "练基本技能1—5答案依次为 A、C、AC、-sin²α、2√3/3。",
+    "题型一例1答案 B、-12/5；例2答案 26/5、28/13。",
+    "考向3例3选 ABD；对点训练1选 D；对点训练2得 a=1/9。",
+    "题型二1选 A；题型二2选 A；题型二3得 -1；题型二4得 (-3,4)。",
+    "题型三例1(1)选 A；例1(2)修正后得 (√5-10)/10；对点训练1选 D；对点训练2得 -1/2。"
+  ],
+  "source": {
+    "digest": "b09b785485988117a104c93fda8bf62c2d8bf2d71be123894dbc36b3849b4bc5",
+    "pages": [
+      {
+        "volume": "innovation",
+        "page": 83,
+        "sha256": "7f34592f648097333463b83efc0809508bd395c9b72e226bb55e3b8562fb388b"
+      },
+      {
+        "volume": "innovation",
+        "page": 84,
+        "sha256": "5d046d5bf536961f84e87e201ff2bffd35f75c3c3cc65e5b5efa71b472afffcf"
+      },
+      {
+        "volume": "innovation",
+        "page": 85,
+        "sha256": "50488bac4c5716b427d86bf262f5665962d224faa9f5010a83e1cecb88ead8ee"
+      },
+      {
+        "volume": "innovation",
+        "page": 86,
+        "sha256": "21341d0c47f634a1a3c53dc552323845805109ab205f2f29b3c795545a5b3f16"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 18054,
+        "completion_tokens_details": {
+          "reasoning_tokens": 14285
+        },
+        "prompt_tokens": 6398,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 128
+        },
+        "total_tokens": 24452
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 14071,
+        "completion_tokens_details": {
+          "reasoning_tokens": 11532
+        },
+        "prompt_tokens": 10112,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 24183
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "题型三例1(2)中，OCR 将分母 cos(5π/2+α) 误作 cos(5π/2-α)，导致原候选按相同分子分母得第二项为1、答案 1+√5/10。按源题分母 + 修正，第二项为 -1，最终答案为 (√5-10)/10。"
+    ],
+    "unresolved": [],
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "method": "source-preserving-editorial-change",
+        "previousDigest": "34743c67efb74576adb9c7963641b18d47ee94d58897f6440b4c0f1d58f4a3de",
+        "currentDigest": "53c79d27cb55a3054db3fa1e9c2748d8fcfcd5cb3c521d53bd9a8bc7292ad0cb",
+        "pages": [
+          "innovation/084",
+          "innovation/086"
+        ],
+        "note": "逐项核对改动只涉及方法流程图转录、重复图移除及标点；练习、例题条件和答案未变，沿用已有模型复核，不表示新增模型复核。"
+      },
+      {
+        "date": "2026-12-03",
+        "method": "source-preserving-layout-change",
+        "pages": [
+          "innovation/086"
+        ],
+        "previousDigest": "53c79d27cb55a3054db3fa1e9c2748d8fcfcd5cb3c521d53bd9a8bc7292ad0cb",
+        "currentDigest": "b09b785485988117a104c93fda8bf62c2d8bf2d71be123894dbc36b3849b4bc5",
+        "note": "源图灯笼照片补回或公式表拆为段落，题目条件、计算和答案未变；沿用已有模型复核，不表示重新调用模型。"
+      }
+    ]
+  }
+}

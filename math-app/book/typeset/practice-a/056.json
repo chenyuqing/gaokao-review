@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 56,
+  "kind": "transcription",
+  "markdown": "三、填空题(本题共 3 小题,每小题 5 分,共 15 分.请把正确答案填在题中横线上.)\n9. 在平行四边形 $ABCD$ 中,$E$ 是线段 $BD$ 的中点,若 $\\overrightarrow{AB}=m\\overrightarrow{AD}+n\\overrightarrow{EC},m,n\\in\\mathbf{R}$,则 $m-n=$ ______.\n10. (2026·海口模拟)已知 $\\lvert\\boldsymbol{a}\\rvert=2\\sqrt{5},\\boldsymbol{b}=(9,18)$,$\\langle\\boldsymbol{a},\\boldsymbol{b}\\rangle=\\frac{\\pi}{3}$,则 $\\boldsymbol{a}$ 在 $\\boldsymbol{b}$ 上的投影向量是 ______.\n（用坐标表示）\n11. 设向量 $\\boldsymbol{a}$ 与 $\\boldsymbol{b}$ 的夹角为 $\\theta$,定义 $\\boldsymbol{a}$ 与 $\\boldsymbol{b}$ 的“向量积”为 $\\boldsymbol{a}\\times\\boldsymbol{b}$.$\\boldsymbol{a}\\times\\boldsymbol{b}$ 是一个向量,它的模为 $\\lvert\\boldsymbol{a}\\times\\boldsymbol{b}\\rvert=\\lvert\\boldsymbol{a}\\rvert\\cdot\\lvert\\boldsymbol{b}\\rvert\\cdot\\sin\\theta$.若 $\\boldsymbol{a}=(-1,1)$,$\\boldsymbol{b}=(0,2)$,则 $\\lvert\\boldsymbol{a}\\times\\boldsymbol{b}\\rvert=$ ______.\n四、解答题(本题共 3 小题,共 43 分.解答应写出必要的文字说明、证明过程或演算步骤.)\n12. (本小题满分 13 分)已知复数 $z_1=1+\\mathrm{i},z_2=2+m\\mathrm{i}(m\\in\\mathbf{R})$.\n(1) 若 $\\frac{z_2}{z_1}$ 为纯虚数,求 $m$ 的值;(6分)\n(2) 若 $\\frac{z_2}{z_1}\\in\\mathbf{R}$,求 $3z_1+\\mathrm{i}z_2$ 的实部与虚部之和.(7分)\n13. (本小题满分 15 分)如图,![矩形ABCD及点E、F示意图](figure:fig1)在矩形 $ABCD$ 中,$E$ 是 $BC$ 边的中点,点 $F$ 在边 $CD$ 上.\n(1) 若 $F$ 是边 $CD$ 上靠近点 $C$ 的三等分点,设 $\\overrightarrow{EF}=\\lambda\\overrightarrow{AB}+\\mu\\overrightarrow{AD}$,求 $\\lambda+\\mu$ 的值;(7分)\n(2) 若 $AB=\\sqrt{3},BC=2$,求 $\\overrightarrow{AF}\\cdot\\overrightarrow{EF}$ 的取值范围.(8分)\n14. (本小题满分 15 分)如图所示,![平面直角坐标系中单位圆及点A、B、P、Q示意图](figure:fig2)在平面直角坐标系中,$A(2,0),B(-2,0)$,点 $P,Q$ 在单位圆上运动,以 $x$ 轴的非负半轴为角的始边,以射线 $OP$ 为终边的角为 $\\theta$,以射线 $OQ$ 为终边的角为 $\\varphi$,且满足 $\\varphi-\\theta=\\frac{\\pi}{2}$.\n(1) 若 $\\theta=\\frac{\\pi}{3}$,求 $\\overrightarrow{OA}\\cdot\\overrightarrow{QA}$;(6分)\n(2) 当点 $P$ 在单位圆上运动时,求函数 $f(\\theta)=\\overrightarrow{AP}\\cdot\\overrightarrow{BQ}$ 的解析式,并求 $f(\\theta)$ 的最大值.(9分)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        365,
+        448,
+        475,
+        512
+      ],
+      "caption": "矩形ABCD及点E、F示意图",
+      "src": "book/typeset/practice-a/figures/056-fig1.webp",
+      "kind": "source-detail",
+      "width": 191,
+      "height": 157
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        760,
+        372,
+        915,
+        456
+      ],
+      "caption": "平面直角坐标系中单位圆及点A、B、P、Q示意图",
+      "src": "book/typeset/practice-a/figures/056-fig2.webp",
+      "kind": "source-detail",
+      "width": 269,
+      "height": 206
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/056.webp",
+    "sha256": "f2108e2fb188c7c602590bd653f56ad1f5e7f8c861fbf2f33e6c787f8b81fa6d"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 11444,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 12795
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

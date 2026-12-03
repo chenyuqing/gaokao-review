@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 83,
+  "kind": "transcription",
+  "markdown": "提醒 三角函数线的方向，即规定的有向线段的方向；凡三角函数线与 $x$ 轴或 $y$ 轴同向的相应三角函数值为正。\n\n[典例1] 已知 $\\alpha \\in \\left(0,\\frac{\\pi}{2}\\right)$，则 $\\sin\\alpha,\\alpha,\\tan\\alpha$ 的大小关系为______.\n\n[典例2] 在单位圆中画出适合下列条件的角 $\\alpha$ 的终边的范围，并由此写出角 $\\alpha$ 的集合.\n\n(1) $\\sin\\alpha \\geqslant \\frac{\\sqrt{3}}{2}$；\n\n(2) $\\cos\\alpha \\leqslant -\\frac{1}{2}$.\n\n[尝试训练] 1.若 $\\alpha$ 为第二象限角，则下列各式恒小于零的是（　　）\n\nA. $\\sin\\alpha+\\cos\\alpha$　　　　B. $\\sin\\alpha+\\tan\\alpha$\n\nC. $\\cos\\alpha-\\tan\\alpha$　　　　D. $\\sin\\alpha-\\tan\\alpha$\n\n2.满足 $f(\\alpha)=\\sqrt{2\\sin\\alpha-1}$ 的角 $\\alpha$ 的集合是______.\n\n**温馨提示** 巩固提升 $\\to$ 请做：第四章 第1讲\n\n## 第2讲 同角三角函数的基本关系与诱导公式\n\n**课标要求** 1.理解同角三角函数的基本关系式：$\\sin^2\\alpha+\\cos^2\\alpha=1,\\tan\\alpha=\\frac{\\sin\\alpha}{\\cos\\alpha}$。 2.借助单位圆及三角函数定义推出诱导公式。 3.能够运用同角三角函数基本关系和诱导公式解决相关问题.\n\n**落实 $\\Rightarrow$ 必备知识**\n\n**[理 $\\Rightarrow$ 主干知识]**\n\n1.同角三角函数的基本关系\n\n(1)平方关系：$\\boxed{1}$______.\n\n(2)商数关系：$\\tan\\alpha=\\boxed{2}$______\n\n（其中 $\\alpha \\neq k\\pi+\\frac{\\pi}{2},k\\in\\mathbf{Z}$）.\n\n**提醒** 平方关系对任意角都成立，而商数关系中 $\\alpha \\neq k\\pi+\\frac{\\pi}{2}(k\\in\\mathbf{Z})$.\n\n2.三角函数的诱导公式\n\n| 角 | $\\alpha+2k\\pi$<br>$(k\\in\\mathbf{Z})$ | $\\pi+\\alpha$ | $-\\alpha$ | $\\pi-\\alpha$ | $\\frac{\\pi}{2}-\\alpha$ | $\\frac{\\pi}{2}+\\alpha$ |\n|---|---|---|---|---|---|---|\n| 正弦 | $\\sin\\alpha$ | $\\boxed{3}$ | $\\boxed{4}$ | $\\boxed{5}$ | $\\boxed{6}$ | $\\boxed{7}$ |\n| 余弦 | $\\cos\\alpha$ | $\\boxed{8}$ | $\\boxed{9}$ | $\\boxed{10}$ | $\\boxed{11}$ | $\\boxed{12}$ |\n| 正切 | $\\tan\\alpha$ | $\\boxed{13}$ | $\\boxed{14}$ | $\\boxed{15}$ |  |  |\n\n**点拨** 诱导公式可简记为：奇变偶不变，符号看象限。“奇”“偶”指的是“$k\\cdot\\frac{\\pi}{2}+\\alpha(k\\in\\mathbf{Z})$”中的 $k$ 是奇数还是偶数。“变”与“不变”指的是函数的名称是否变化。“符号看象限”指的是在“$k\\cdot\\frac{\\pi}{2}+\\alpha(k\\in\\mathbf{Z})$”中，将 $\\alpha$ 看成锐角时，“$k\\cdot\\frac{\\pi}{2}+\\alpha(k\\in\\mathbf{Z})$”的终边所在的象限.\n\n**[练 $\\Rightarrow$ 基本技能]**\n\n1.（必修第一册 $P_{183}T_6$ 改编）已知角 $\\alpha$ 是第二象限角，$\\sin\\alpha=\\frac{5}{13}$，则 $\\cos\\alpha=$（　　）\n\nA. $-\\frac{12}{13}$　　　　B. $-\\frac{5}{13}$\n\nC. $\\frac{5}{13}$　　　　D. $\\frac{12}{13}$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/083.webp",
+    "sha256": "7f34592f648097333463b83efc0809508bd395c9b72e226bb55e3b8562fb388b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 10122,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 11473
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,555 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-exam-analytic",
+  "markdown": "### PDF第39页 · 第1题\n\n双曲线两个焦点为 $(0,4)$，$(0,-4)$，焦点在 $y$ 轴上，设方程为 $\\frac{y^2}{a^2}-\\frac{x^2}{b^2}=1$，则 $c=4$。点 $(-6,4)$ 到两焦点的距离分别为\n$$\\sqrt{(-6-0)^2+(4-4)^2}=6,\\qquad \\sqrt{(-6-0)^2+(4+4)^2}=10.$$\n由双曲线定义，$2a=10-6=4$，故 $a=2$。于是离心率\n$$e=\\frac ca=\\frac42=2.$$\n正确选项：C。\n\n### PDF第39页 · 第2题\n\n由 $b$ 是 $a,c$ 的等差中项，得\n$$2b=a+c\\quad\\Rightarrow\\quad c=2b-a.$$\n直线方程化为\n$$ax+by+c=ax+by+2b-a=a(x-1)+b(y+2)=0,$$\n故直线恒过定点 $P(1,-2)$。圆\n$$x^2+y^2+4y-1=0$$\n化为\n$$x^2+(y+2)^2=5,$$\n圆心为 $O(0,-2)$，半径 $r=\\sqrt5$。点 $P$ 到圆心距离\n$$d=|OP|=1<r,$$\n故 $P$ 在圆内，过 $P$ 的弦最短时弦垂直于 $OP$。最短弦长为\n$$|AB|_{\\min}=2\\sqrt{r^2-d^2}=2\\sqrt{5-1}=4.$$\n正确选项：C。\n\n### PDF第39页 · 第3题\n\n抛物线 $C:y^2=4x$ 的焦点为 $F(1,0)$，准线为 $x=-1$。由 $B(3,0)$，得\n$$|BF|=|3-1|=2.$$\n设 $A(x_0,y_0)$ 在抛物线上，由抛物线定义，$|AF|$ 等于 $A$ 到准线 $x=-1$ 的距离，即\n$$|AF|=x_0+1.$$\n由 $|AF|=|BF|$，得\n$$x_0+1=2\\quad\\Rightarrow\\quad x_0=1.$$\n代入 $y^2=4x$，得 $y_0^2=4$，故 $y_0=\\pm2$，即 $A(1,\\pm2)$。于是\n$$|AB|=\\sqrt{(3-1)^2+(0\\mp2)^2}=\\sqrt{4+4}=2\\sqrt2.$$\n正确选项：B。\n\n### PDF第39页 · 第4题\n\n椭圆 $C:\\frac{x^2}{5}+y^2=1$ 的上顶点为 $B(0,1)$。设 $P(x,y)$ 在椭圆上，则\n$$x^2=5(1-y^2),\\qquad -1\\le y\\le1.$$\n于是\n$$|PB|^2=x^2+(y-1)^2=5(1-y^2)+(y-1)^2=6-4y^2-2y.$$\n令 $f(y)=6-4y^2-2y$，其图象开口向下，对称轴为\n$$y=-\\frac{1}{4}\\in[-1,1].$$\n故最大值为\n$$f\\left(-\\frac14\\right)=6-4\\cdot\\frac1{16}-2\\cdot\\left(-\\frac14\\right)=\\frac{25}{4}.$$\n所以\n$$|PB|_{\\max}=\\sqrt{\\frac{25}{4}}=\\frac52.$$\n正确选项：A。\n\n### PDF第39页 · 第5题\n\n题干：已知双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$ $(a>0,b>0)$ 的离心率为 $\\sqrt5$，$C$ 的一条渐近线与圆 $(x-2)^2+(y-3)^2=1$ 交于 $A,B$ 两点，则 $\\lvert AB\\rvert=$（　）\n\n选项：A. $\\frac{\\sqrt5}{5}$　B. $\\frac{2\\sqrt5}{5}$　C. $\\frac{3\\sqrt5}{5}$　D. $\\frac{4\\sqrt5}{5}$\n\n由 $e=\\frac ca=\\sqrt5$，且 $c^2=a^2+b^2$，得\n$$5a^2=a^2+b^2\\Rightarrow b^2=4a^2\\Rightarrow b=2a.$$\n故渐近线为 $y=\\pm 2x$。圆心为 $(2,3)$，半径为 $1$。\n\n直线 $y=2x$ 即 $2x-y=0$，圆心到它的距离\n$$d=\\frac{\\lvert 2\\times2-3\\rvert}{\\sqrt{2^2+(-1)^2}}=\\frac1{\\sqrt5}<1,$$\n故相交。另一条渐近线 $y=-2x$ 即 $2x+y=0$，圆心到它的距离为 $\\frac7{\\sqrt5}>1$，不相交。因此取 $y=2x$。\n\n弦长\n$$\\lvert AB\\rvert=2\\sqrt{1-d^2}=2\\sqrt{1-\\frac15}=\\frac{4}{\\sqrt5}=\\frac{4\\sqrt5}{5}.$$\n\n故选 D。\n\n### PDF第39页 · 第6题\n\n题干：设 $A,B$ 为双曲线 $x^2-\\frac{y^2}{9}=1$ 上两点，下列四个点中，可以为线段 $AB$ 中点的是（　）\n\n选项：A. $(1,1)$　B. $(-1,2)$　C. $(1,3)$　D. $(-1,-4)$\n\n设中点 $M(x_0,y_0)$，令\n$$A(x_0+u,y_0+v),\\qquad B(x_0-u,y_0-v).$$\n两点均在双曲线上，代入相减得\n$$9x_0u=y_0v.$$\n两式相加得\n$$u^2-\\frac{v^2}{9}=1-x_0^2+\\frac{y_0^2}{9}.$$\n当 $y_0\\neq0$ 时，$v=\\frac{9x_0}{y_0}u$，于是\n$$u^2\\left(1-\\frac{9x_0^2}{y_0^2}\\right)=1-x_0^2+\\frac{y_0^2}{9}.$$\n逐项检验：\n\nA. $(1,1)$：右边为 $\\frac19$，系数为 $1-9=-8$，得 $u^2<0$，不存在。\n\nB. $(-1,2)$：右边为 $\\frac49$，系数为 $1-\\frac94=-\\frac54$，得 $u^2<0$，不存在。\n\nC. $(1,3)$：系数为 $1-\\frac99=0$，而右边为 $1$，矛盾，不存在。\n\nD. $(-1,-4)$：右边为 $1-1+\\frac{16}{9}=\\frac{16}{9}$，系数为 $1-\\frac{9}{16}=\\frac7{16}$，故\n$$u^2=\\frac{16/9}{7/16}=\\frac{256}{63}>0.$$\n又 $v=\\frac{9x_0}{y_0}u=\\frac94u$，取 $u=\\frac{16}{\\sqrt{63}}$，则 $v=\\frac{36}{\\sqrt{63}}$，对应两点存在且中点为 $(-1,-4)$。\n\n因此只有 $(-1,-4)$ 可以成为线段 $AB$ 的中点。故选 D。\n\n### PDF第39页 · 第7题\n\n题干：已知 $x,y$ 满足 $x^2+y^2-4x-2y-4=0$，则 $x-y$ 的最大值是（　）\n\n选项：A. $1+\\frac{3\\sqrt2}{2}$　B. $4$　C. $1+3\\sqrt2$　D. $7$\n\n配方得\n$$(x-2)^2+(y-1)^2=9,$$\n即圆心为 $(2,1)$、半径为 $3$ 的圆。设\n$$x=2+3\\cos\\theta,\\qquad y=1+3\\sin\\theta.$$\n则\n$$x-y=1+3(\\cos\\theta-\\sin\\theta)=1+3\\sqrt2\\cos\\left(\\theta+\\frac{\\pi}{4}\\right).$$\n因为 $\\cos\\left(\\theta+\\frac{\\pi}{4}\\right)\\le 1$，所以\n$$x-y\\le 1+3\\sqrt2,$$\n当 $\\theta=-\\frac{\\pi}{4}$ 时取等号。\n\n因此最大值为 $1+3\\sqrt2$。故选 C。\n\n### PDF第39页 · 第8题\n\n题干：已知双曲线 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$ $(a>0,b>0)$ 的左、右焦点分别为 $F_1,F_2$，过 $F_2$ 向一条渐近线作垂线，垂足为 $P$。若 $\\lvert PF_2\\rvert=2$，直线 $PF_1$ 的斜率为 $\\frac{\\sqrt2}{4}$，则双曲线的方程为（　）\n\n选项：A. $\\frac{x^2}{8}-\\frac{y^2}{4}=1$　B. $\\frac{x^2}{4}-\\frac{y^2}{8}=1$　C. $\\frac{x^2}{4}-\\frac{y^2}{2}=1$　D. $\\frac{x^2}{2}-\\frac{y^2}{4}=1$\n\n设 $F_2(c,0)$，则 $c^2=a^2+b^2$。双曲线的渐近线为 $y=\\pm\\frac ba x$。焦点到任一条渐近线的距离为\n$$\\frac{bc}{\\sqrt{a^2+b^2}}=\\frac{bc}{c}=b,$$\n故由 $\\lvert PF_2\\rvert=2$ 得 $b=2$。\n\n由于直线 $PF_1$ 的斜率为正，取渐近线 $y=\\frac ba x$。过 $F_2(c,0)$ 作它的垂线，垂足为\n$$P\\left(\\frac{a^2}{c},\\frac{ab}{c}\\right).$$\n于是\n$$k_{PF_1}=\\frac{\\frac{ab}{c}}{\\frac{a^2}{c}+c}=\\frac{ab}{a^2+c^2}.$$\n又 $b=2$，$c^2=a^2+4$，所以\n$$\\frac{2a}{a^2+a^2+4}=\\frac{a}{a^2+2}=\\frac{\\sqrt2}{4}.$$\n解得\n$$4a=\\sqrt2(a^2+2)\\Rightarrow a^2-2\\sqrt2a+2=0\\Rightarrow (a-\\sqrt2)^2=0,$$\n故 $a=\\sqrt2$，$a^2=2$，$b^2=4$。\n\n双曲线方程为\n$$\\frac{x^2}{2}-\\frac{y^2}{4}=1.$$\n故选 D。\n\n### PDF第39页 · 第9题\n\n**题干**：过点$(0,-2)$与圆$x^2+y^2-4x-1=0$相切的两条直线的夹角为$\\alpha$，则$\\sin\\alpha=$（　　）\nA. $1$　B. $\\frac{\\sqrt{15}}{4}$　C. $\\frac{\\sqrt{10}}{4}$　D. $\\frac{\\sqrt{6}}{4}$\n\n**解析**：圆化为$(x-2)^2+y^2=5$，圆心$C(2,0)$，半径$r=\\sqrt5$。点$P(0,-2)$到圆心的距离\n$$PC=\\sqrt{(0-2)^2+(-2-0)^2}=2\\sqrt2>r,$$\n故过$P$有两条切线。设$PC$与一条切线的夹角为$\\theta$，则\n$$\\sin\\theta=\\frac{r}{PC}=\\frac{\\sqrt5}{2\\sqrt2}=\\frac{\\sqrt{10}}4,$$\n所以\n$$\\cos\\theta=\\sqrt{1-\\sin^2\\theta}=\\frac{\\sqrt6}{4}.$$\n两条切线关于$PC$对称，它们的夹角取锐角时，其正弦与$\\sin(2\\theta)$相同，因此\n$$\\sin\\alpha=\\sin(2\\theta)=2\\sin\\theta\\cos\\theta=2\\cdot\\frac{\\sqrt{10}}4\\cdot\\frac{\\sqrt6}{4}=\\frac{\\sqrt{15}}4.$$\n\n**结论**：选B。\n\n### PDF第39页 · 第10题\n\n**题干**：已知椭圆$C:\\frac{x^2}{3}+y^2=1$的左、右焦点分别为$F_1,F_2$，直线$y=x+m$与$C$交于$A,B$两点。若$\\triangle F_1AB$面积是$\\triangle F_2AB$面积的$2$倍，则$m=$（　　）\nA. $\\frac23$　B. $\\frac{\\sqrt2}{3}$　C. $-\\frac{\\sqrt2}{3}$　D. $-\\frac23$\n\n**解析**：$a^2=3$，$b^2=1$，故$c=\\sqrt{a^2-b^2}=\\sqrt2$，于是\n$$F_1(-\\sqrt2,0),\\quad F_2(\\sqrt2,0).$$\n直线写为$l:x-y+m=0$。两个三角形同底$AB$，面积比等于对应高之比，即$F_1,F_2$到直线$l$的距离比：\n$$\\frac{S_{\\triangle F_1AB}}{S_{\\triangle F_2AB}}=\\frac{d(F_1,l)}{d(F_2,l)}=\\frac{|m-\\sqrt2|}{|m+\\sqrt2|}.$$\n由题意该比为$2$，所以\n$$|m-\\sqrt2|=2|m+\\sqrt2|.$$\n平方得\n$$(m-\\sqrt2)^2=4(m+\\sqrt2)^2,$$\n即\n$$3m^2+10\\sqrt2\\,m+6=0,$$\n解得\n$$m=-\\frac{\\sqrt2}{3}\\quad\\text{或}\\quad m=-3\\sqrt2.$$\n\n又直线与椭圆有两个交点，代入$y=x+m$：\n$$\\frac{x^2}{3}+(x+m)^2=1,$$\n即\n$$\\frac43x^2+2mx+m^2-1=0.$$\n其判别式\n$$\\Delta=4m^2-\\frac{16}{3}(m^2-1)=\\frac43(4-m^2)>0,$$\n所以$|m|<2$。而$|-3\\sqrt2|>2$，应舍去，故\n$$m=-\\frac{\\sqrt2}{3}.$$\n\n**结论**：选C。\n\n### PDF第39页 · 第11题\n\n**题干**：设$O$为坐标原点，$F_1,F_2$为椭圆$C:\\frac{x^2}{9}+\\frac{y^2}{6}=1$的两个焦点，点$P$在$C$上，$\\cos\\angle F_1PF_2=\\frac35$，则$|OP|=$（　　）\nA. $\\frac{13}{5}$　B. $\\frac{\\sqrt{30}}{2}$　C. $\\frac{14}{5}$　D. $\\frac{\\sqrt{35}}{2}$\n\n**解析**：$a^2=9$，$b^2=6$，故$a=3$，\n$$c=\\sqrt{a^2-b^2}=\\sqrt3,$$\n所以$F_1F_2=2c=2\\sqrt3$。设\n$$r_1=|PF_1|,\\quad r_2=|PF_2|.$$\n由椭圆定义，\n$$r_1+r_2=2a=6.$$\n在$\\triangle F_1PF_2$中，由余弦定理：\n$$\\frac{r_1^2+r_2^2-(2\\sqrt3)^2}{2r_1r_2}=\\frac35.$$\n记$T=r_1r_2$，则\n$$r_1^2+r_2^2=(r_1+r_2)^2-2r_1r_2=36-2T.$$\n代入得\n$$\\frac{36-2T-12}{2T}=\\frac35,$$\n即\n$$\\frac{12-T}{T}=\\frac35,$$\n解得\n$$T=\\frac{15}{2}.$$\n于是\n$$r_1^2+r_2^2=36-2\\cdot\\frac{15}{2}=21.$$\n因为$O$是$F_1F_2$的中点，由中线公式\n$$r_1^2+r_2^2=2(|OP|^2+|OF_1|^2),$$\n且$|OF_1|=c=\\sqrt3$，所以\n$$21=2(|OP|^2+3),$$\n$$|OP|^2=\\frac{15}{2},$$\n故\n$$|OP|=\\sqrt{\\frac{15}{2}}=\\frac{\\sqrt{30}}2.$$\n\n**结论**：选B。\n\n### PDF第40页 · 第12题\n\n设椭圆离心率为 $e$，令 $t=\\frac{a^2}{b^2}>1$，点 $P(x,y)$，令 $u=\\frac{y}{b}\\in[-1,1]$。由 $x^2=a^2\\left(1-\\frac{y^2}{b^2}\\right)$，得\n$$\\lvert PB\\rvert^2=x^2+(y-b)^2=a^2+b^2-2b^2u-(a^2-b^2)u^2.$$\n记 $F(u)=a^2+b^2-2b^2u-(a^2-b^2)u^2$，其对称轴为\n$$u_0=-\\frac{b^2}{a^2-b^2}=-\\frac{1}{t-1}.$$\n当 $1<t\\le 2$ 时，$u_0\\le -1$，$F(u)$ 在 $[-1,1]$ 上单调递减，最大值为 $F(-1)=4b^2$，所以任意点 $P$ 都有 $\\lvert PB\\rvert\\le 2b$。\n当 $t>2$ 时，$-1<u_0<0$，最大值为\n$$F(u_0)=b^2\\left(t+1+\\frac{1}{t-1}\\right)>4b^2,$$\n不满足题意。\n因此条件等价于 $t\\le 2$，即 $a^2\\le 2b^2$。于是\n$$e^2=1-\\frac{b^2}{a^2}\\le 1-\\frac12=\\frac12,$$\n又 $0<e<1$，故 $0<e\\le\\frac{\\sqrt2}{2}$。选 C。\n\n### PDF第40页 · 第13题\n\n圆心为 $O(0,0)$，半径 $r$。圆心到直线 $l:ax+by-r^2=0$ 的距离为\n$$d=\\frac{r^2}{\\sqrt{a^2+b^2}}.$$\nA. 若 $A(a,b)$ 在圆上，则 $a^2+b^2=r^2$，于是 $d=r$，直线与圆相切，正确。\nB. 若 $A$ 在圆内，则 $a^2+b^2<r^2$，于是 $d>r$，直线与圆相离，正确。\nC. 若 $A$ 在圆外，则 $a^2+b^2>r^2$，于是 $d<r$，直线与圆相交，不是相离，错误。\nD. 若 $A$ 在直线 $l$ 上，则 $a^2+b^2-r^2=0$，即 $a^2+b^2=r^2$，所以 $d=r$，直线与圆相切，正确。\n故选 ABD。\n\n### PDF第40页 · 第14题\n\n直线 $AB$ 过 $A(4,0)$、$B(0,2)$，方程为\n$$x+2y-4=0.$$\n圆 $(x-5)^2+(y-5)^2=16$ 的圆心为 $C(5,5)$，半径 $4$。圆心到直线 $AB$ 的距离为\n$$D=\\frac{\\lvert 5+2\\cdot 5-4\\rvert}{\\sqrt{1^2+2^2}}=\\frac{11}{\\sqrt5}.$$\n点 $P$ 到直线 $AB$ 的距离范围为\n$$\\left[\\frac{11}{\\sqrt5}-4,\\frac{11}{\\sqrt5}+4\\right].$$\n因为 $\\frac{11}{\\sqrt5}+4<10$，所以 A 正确。\n又 $\\frac{11}{\\sqrt5}-4<2$，所以点 $P$ 到直线 $AB$ 的距离不一定大于 $2$，B 错误。\n从 $B$ 向圆引切线，切线长为\n$$\\sqrt{BC^2-r^2}=\\sqrt{(5-0)^2+(5-2)^2-16}=\\sqrt{18}=3\\sqrt2.$$\n直线 $AB$ 与圆相离，因此从 $B$ 看圆时，射线 $BP$ 的方向范围由两条切线界定；$\\angle PBA$ 的最小值和最大值分别在两条切线处取得，此时 $BP$ 为切线，故 $\\lvert PB\\rvert=3\\sqrt2$。因此 C、D 均正确。\n故选 ACD。\n\n### PDF第40页 · 第15题\n\n抛物线 $C:y^2=2px$ 的焦点为 $\\left(\\frac p2,0\\right)$。直线 $y=-\\sqrt3(x-1)$ 过焦点，所以\n$$\\frac p2=1,\\quad p=2.$$\n故 A 正确。此时 $C:y^2=4x$，准线为 $l:x=-1$。\n将 $y=-\\sqrt3(x-1)$ 代入 $y^2=4x$，得\n$$3(x-1)^2=4x\\quad\\Rightarrow\\quad 3x^2-10x+3=0,$$\n解得 $x=3$ 或 $x=\\frac13$。可取\n$$M(3,-2\\sqrt3),\\quad N\\left(\\frac13,\\frac{2\\sqrt3}{3}\\right).$$\n于是\n$$\\lvert MN\\rvert=\\sqrt{\\left(3-\\frac13\\right)^2+\\left(-2\\sqrt3-\\frac{2\\sqrt3}{3}\\right)^2}=\\frac{16}{3}\\ne\\frac83,$$\n故 B 错误。\n以 $MN$ 为直径的圆，圆心为 $MN$ 中点，半径为 $\\frac{\\lvert MN\\rvert}{2}=\\frac83$。圆心横坐标为\n$$\\frac{3+\\frac13}{2}=\\frac53,$$\n到准线 $x=-1$ 的距离为 $\\frac53+1=\\frac83$，等于半径，所以该圆与 $l$ 相切，C 正确。\n又\n$$\\lvert OM\\rvert^2=3^2+(-2\\sqrt3)^2=21,$$\n$$\\lvert ON\\rvert^2=\\left(\\frac13\\right)^2+\\left(\\frac{2\\sqrt3}{3}\\right)^2=\\frac{13}{9},$$\n$$\\lvert MN\\rvert^2=\\left(\\frac{16}{3}\\right)^2=\\frac{256}{9},$$\n三边不相等，故 D 错误。\n故选 AC。\n\n### PDF第40页 · 第16题\n\n点 $A(1,1)$ 在 $C:x^2=2py$ 上，所以\n$$1=2p,\\quad p=\\frac12.$$\n故 $C:x^2=y$，其准线为 $y=-\\frac p2=-\\frac14$，不是 $y=-1$，A 错误。\n直线 $AB$ 过 $A(1,1)$、$B(0,-1)$，斜率为 $2$，方程为\n$$y=2x-1.$$\n代入 $x^2=y$，得\n$$x^2=2x-1\\quad\\Rightarrow\\quad (x-1)^2=0,$$\n所以直线 $AB$ 与抛物线相切，B 正确。\n设过 $B(0,-1)$ 且与 $C$ 交于两点的直线为 $y=kx-1$，代入 $x^2=y$，得\n$$x^2-kx+1=0.$$\n设 $P(x_1,x_1^2)$、$Q(x_2,x_2^2)$，则\n$$x_1+x_2=k,\\quad x_1x_2=1,$$\n且有两个不同交点要求 $k^2-4>0$，即 $\\lvert k\\rvert>2$。\n计算\n$$\\lvert OP\\rvert^2=x_1^2+x_1^4=x_1^2(1+x_1^2),\\quad \\lvert OQ\\rvert^2=x_2^2(1+x_2^2).$$\n因此\n$$\\lvert OP\\rvert^2\\lvert OQ\\rvert^2=(x_1x_2)^2(1+x_1^2)(1+x_2^2).$$\n利用 $x_1x_2=1$，$x_1+x_2=k$，得\n$$(1+x_1^2)(1+x_2^2)=1+(x_1+x_2)^2-2x_1x_2+(x_1x_2)^2=k^2,$$\n所以 $\\lvert OP\\rvert\\lvert OQ\\rvert=\\lvert k\\rvert>2$。\n而 $\\lvert OA\\rvert^2=1^2+1^2=2$，故 C 正确。\n又\n$$\\lvert BP\\rvert=\\sqrt{1+k^2}\\lvert x_1\\rvert,\\quad \\lvert BQ\\rvert=\\sqrt{1+k^2}\\lvert x_2\\rvert,$$\n所以\n$$\\lvert BP\\rvert\\lvert BQ\\rvert=(1+k^2)\\lvert x_1x_2\\rvert=1+k^2>5.$$\n而\n$$\\lvert BA\\rvert^2=(1-0)^2+(1+1)^2=5,$$\n故 D 正确。\n故选 BCD。\n\n### PDF第40页 · 第17题\n\n已知点 $A(1,\\sqrt5)$ 在抛物线 $C:y^2=2px$ 上，求 $A$ 到 $C$ 的准线的距离。\n\n将 $A(1,\\sqrt5)$ 代入 $y^2=2px$，得\n$$5=2p\\cdot1\\Rightarrow p=\\frac52.$$\n抛物线 $y^2=2px$ 的准线为\n$$x=-\\frac p2=-\\frac54.$$\n点 $A$ 的横坐标为 $1$，故 $A$ 到准线的距离为\n$$\\left\\lvert 1-\\left(-\\frac54\\right)\\right\\rvert=\\frac94.$$\n\n答案：$\\boxed{\\frac94}$。\n\n### PDF第40页 · 第18题\n\n双曲线 $y^2-\\frac{x^2}{m^2}=1\\ (m>0)$ 的渐近线为\n$$y^2-\\frac{x^2}{m^2}=0\\Rightarrow y=\\pm\\frac{x}{m}.$$\n圆\n$$x^2+y^2-4y+3=0$$\n配方得\n$$x^2+(y-2)^2=1,$$\n圆心为 $(0,2)$，半径为 $1$。\n\n渐近线可取 $x-my=0$。它与圆相切，所以圆心到该直线的距离等于半径：\n$$\\frac{\\lvert 0-2m\\rvert}{\\sqrt{1+m^2}}=1.$$\n因为 $m>0$，故\n$$\\frac{2m}{\\sqrt{1+m^2}}=1\n\\Rightarrow 4m^2=1+m^2\n\\Rightarrow 3m^2=1\n\\Rightarrow m=\\frac1{\\sqrt3}=\\frac{\\sqrt3}{3}.$$\n\n答案：$\\boxed{\\frac{\\sqrt3}{3}}$。\n\n### PDF第40页 · 第19题\n\n设圆心 $M=(a,b)$，半径为 $r$。因为点 $(3,0)$ 和 $(0,1)$ 均在 $\\odot M$ 上，所以\n$$(a-3)^2+b^2=a^2+(b-1)^2.$$\n化简得\n$$-6a+9=-2b+1\\Rightarrow 3a-b-4=0\\Rightarrow b=3a-4.$$\n又点 $M$ 在直线 $2x+y-1=0$ 上，所以\n$$2a+b-1=0.$$\n代入 $b=3a-4$：\n$$2a+3a-4-1=0\\Rightarrow 5a=5\\Rightarrow a=1,$$\n从而 $b=-1$。圆心为 $M(1,-1)$，半径平方为\n$$r^2=(1-3)^2+(-1)^2=5.$$\n故圆 $M$ 的方程为\n$$\\boxed{(x-1)^2+(y+1)^2=5}.$$\n\n也可写为 $x^2+y^2-2x+2y-3=0$。\n\n### PDF第40页 · 第20题\n\n圆 $(x-1)^2+y^2=25$ 的圆心为 $(1,0)$。它与抛物线 $y^2=2px$ 的焦点 $F$ 重合，而抛物线焦点为 $\\left(\\frac p2,0\\right)$，故\n$$\\frac p2=1\\Rightarrow p=2,$$\n抛物线为 $y^2=4x$。\n\n联立\n$$\\begin{cases}\n(x-1)^2+y^2=25,\\\\ y^2=4x.\n\\end{cases}$$\n代入得\n$$(x-1)^2+4x=25\\Rightarrow x^2+2x-24=0\\Rightarrow (x+6)(x-4)=0.$$\n因交点在抛物线 $y^2=4x$ 上，$x\\ge0$，故 $x=4$。第一象限内 $y=4$，所以 $A(4,4)$。焦点 $F(1,0)$。\n直线 $AF$ 的方程为\n$$\\frac{y-0}{4-0}=\\frac{x-1}{4-1}\\Rightarrow y=\\frac43(x-1),$$\n即\n$$4x-3y-4=0.$$\n原点到直线 $AF$ 的距离为\n$$d=\\frac{\\lvert 4\\cdot0-3\\cdot0-4\\rvert}{\\sqrt{4^2+(-3)^2}}=\\frac45.$$\n\n答案：$\\boxed{\\frac45}$。\n\n### PDF第40页 · 第21题\n\n**题干**：已知直线 $l$ 与椭圆 $\\frac{x^2}{6}+\\frac{y^2}{3}=1$ 在第一象限交于 $A,B$ 两点，$l$ 与 $x$ 轴、$y$ 轴分别交于 $M,N$，且 $\\lvert MA\\rvert=\\lvert NB\\rvert$，$\\lvert MN\\rvert=2\\sqrt3$，求 $l$ 的方程。\n\n**解答**：因 $A,B$ 均在第一象限且为同一直线与椭圆的交点，直线斜率必为负；否则正斜率直线与第一象限椭圆弧至多一个交点。故可设 $M(m,0)$，$N(0,n)$，且 $m>0,n>0$，则 $l:\\frac{x}{m}+\\frac{y}{n}=1$，斜率 $k=-\\frac{n}{m}$。\n\n设 $A,B$ 对应参数 $t_1,t_2$（点 $M+t(N-M)$）。由 $\\lvert MA\\rvert=\\lvert NB\\rvert$ 得 $t_1=1-t_2$，故 $A,B$ 的中点为 $P\\left(\\frac m2,\\frac n2\\right)$。于是 $P$ 是椭圆弦 $AB$ 的中点。对椭圆 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$，以 $(u,v)$ 为中点的弦斜率为 $k=-\\frac{b^2u}{a^2v}$。此处 $a^2=6,b^2=3$，$u=\\frac m2,v=\\frac n2$，故 $k=-\\frac{3\\cdot m/2}{6\\cdot n/2}=-\\frac{m}{2n}$。\n\n与 $k=-\\frac nm$ 比较，得 $\\frac nm=\\frac{m}{2n}$，即 $m^2=2n^2$。因 $m,n>0$，$m=\\sqrt2 n$。又 $\\lvert MN\\rvert=\\sqrt{m^2+n^2}=2\\sqrt3$，故 $m^2+n^2=12$。代入得 $3n^2=12$，$n=2$，$m=2\\sqrt2$。\n\n所以 $l:\\frac{x}{2\\sqrt2}+\\frac y2=1$，即\n$$x+\\sqrt2 y-2\\sqrt2=0.$$\n\n**答案**：$x+\\sqrt2 y-2\\sqrt2=0$。\n\n### PDF第40页 · 第22题\n\n**题干**：设双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1\\ (a>0,b>0)$ 的左、右焦点分别为 $F_1,F_2$。过 $F_2$ 作平行于 $y$ 轴的直线交 $C$ 于 $A,B$ 两点。若 $\\lvert F_1A\\rvert=13$，$\\lvert AB\\rvert=10$，求 $C$ 的离心率。\n\n**解答**：设 $F_1(-c,0),F_2(c,0)$，则 $c^2=a^2+b^2$。过 $F_2$ 的竖线为 $x=c$，代入双曲线得\n$$\\frac{c^2}{a^2}-\\frac{y^2}{b^2}=1\\quad\\Rightarrow\\quad y^2=b^2\\left(\\frac{c^2}{a^2}-1\\right)=b^2\\cdot\\frac{b^2}{a^2},$$\n故交点的纵坐标为 $\\pm\\frac{b^2}{a}$，于是\n$$\\lvert AB\\rvert=2\\cdot\\frac{b^2}{a}=10\\quad\\Rightarrow\\quad \\frac{b^2}{a}=5.$$\n不妨取 $A\\left(c,\\frac{b^2}{a}\\right)=\\left(c,5\\right)$。由 $\\lvert F_1A\\rvert=13$，\n$$(2c)^2+5^2=13^2\\quad\\Rightarrow\\quad4c^2=144\\quad\\Rightarrow\\quad c=6.$$\n又 $b^2=5a$，且 $c^2=a^2+b^2$，故\n$$36=a^2+5a\\quad\\Rightarrow\\quad a^2+5a-36=0\\quad\\Rightarrow\\quad(a-4)(a+9)=0.$$\n因 $a>0$，取 $a=4$。离心率\n$$e=\\frac ca=\\frac64=\\frac32.$$\n\n**答案**：$\\frac32$。\n\n### PDF第40页 · 第23题\n\n**题干**：写出与圆 $x^2+y^2=1$ 和 $(x-3)^2+(y-4)^2=16$ 都相切的一条直线的方程。\n\n**解答**：两圆圆心分别为 $O(0,0)$、$C(3,4)$，半径分别为 $1,4$。圆心距\n$$\\lvert OC\\rvert=\\sqrt{3^2+4^2}=5=1+4,$$\n故两圆外切。取它们在连心线上的公切点 $P$。因 $OP:PC=1:4$，\n$$P=O+\\frac15\\overrightarrow{OC}=\\left(\\frac35,\\frac45\\right).$$\n连心线 $OC$ 的斜率为 $\\frac43$，故公切线斜率为 $-\\frac34$。所求直线：\n$$y-\\frac45=-\\frac34\\left(x-\\frac35\\right),$$\n化简得\n$$3x+4y-5=0.$$\n\n**答案**：$3x+4y-5=0$（写出任一条公切线均可）。\n\n### PDF第40页 · 第24题\n\n**题干**：已知双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1\\ (a>0,b>0)$ 的左、右焦点分别为 $F_1,F_2$。点 $A$ 在 $C$ 上，点 $B$ 在 $y$ 轴上，$\\overrightarrow{F_1A}\\perp\\overrightarrow{F_1B}$，$\\overrightarrow{F_2A}=-\\frac23\\overrightarrow{F_2B}$，求 $C$ 的离心率。\n\n**解答**：设 $F_1(-c,0),F_2(c,0)$，$B(0,t)$，$A(x,y)$，则 $c^2=a^2+b^2$。由\n$$\\overrightarrow{F_2A}=A-F_2=(x-c,y),\\qquad \\overrightarrow{F_2B}=B-F_2=(-c,t),$$\n及 $\\overrightarrow{F_2A}=-\\frac23\\overrightarrow{F_2B}$，得\n$$x-c=\\frac{2c}{3},\\qquad y=-\\frac{2t}{3},$$\n故\n$$x=\\frac{5c}{3},\\qquad t=-\\frac{3y}{2}.$$\n又 $\\overrightarrow{F_1A}=(x+c,y)=\\left(\\frac{8c}{3},y\\right)$，$\\overrightarrow{F_1B}=(c,t)=\\left(c,-\\frac{3y}{2}\\right)$。由垂直条件，\n$$\\frac{8c}{3}\\cdot c+y\\left(-\\frac{3y}{2}\\right)=0,$$\n即\n$$\\frac{8c^2}{3}=\\frac{3y^2}{2}\\quad\\Rightarrow\\quad y^2=\\frac{16c^2}{9}.$$\n点 $A$ 在双曲线上，故\n$$\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1.$$\n令 $e=\\frac ca$，则 $b^2=a^2(e^2-1)$，且 $x^2=\\frac{25c^2}{9}$，$y^2=\\frac{16c^2}{9}$。代入得\n$$\\frac{25e^2}{9}-\\frac{16e^2}{9(e^2-1)}=1.$$\n令 $u=e^2$，则 $u>1$，且\n$$25u-\\frac{16u}{u-1}=9,$$\n$$25u(u-1)-16u=9(u-1),$$\n$$25u^2-50u+9=0.$$\n解得\n$$u=\\frac{50\\pm40}{50},$$\n即 $u=\\frac95$ 或 $u=\\frac15$。因 $u>1$，取 $u=\\frac95$。于是\n$$e=\\sqrt{\\frac95}=\\frac{3}{\\sqrt5}=\\frac{3\\sqrt5}{5}.$$\n\n**答案**：$\\frac{3\\sqrt5}{5}$。\n\n### PDF第40页 · 第25题\n\n**题目**：已知 \\(A(0,3)\\) 和 \\(P\\left(3,\\frac32\\right)\\) 为椭圆 \\(C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1\\ (a>b>0)\\) 上两点。\n\n（1）求 \\(C\\) 的离心率；\n\n（2）若过 \\(P\\) 的直线 \\(l\\) 交 \\(C\\) 于另一点 \\(B\\)，且 \\(\\triangle ABP\\) 的面积为 \\(9\\)，求 \\(l\\) 的方程。\n\n**解**：\n\n（1）由 \\(A(0,3)\\) 在椭圆上且 \\(a>b>0\\)，得 \\(b=3\\)，即 \\(b^2=9\\)。代入 \\(P\\left(3,\\frac32\\right)\\)：\n\\[\n\\frac{9}{a^2}+\\frac{(3/2)^2}{9}=1\n\\Rightarrow \\frac{9}{a^2}+\\frac14=1\n\\Rightarrow a^2=12.\n\\]\n于是 \\(c^2=a^2-b^2=12-9=3\\)，故\n\\[\\ne=\\frac ca=\\sqrt{\\frac{3}{12}}=\\frac12.\n\\]\n\n（2）椭圆为 \\(\\frac{x^2}{12}+\\frac{y^2}{9}=1\\)。设 \\(B(u,v)\\)。因为\n\\[\nS_{\\triangle ABP}\n=\\frac12\\left\\lvert\\det\\begin{pmatrix}3&u\\\\-\\frac32&v-3\\end{pmatrix}\\right\\rvert\n=\\frac32\\left\\lvert v+\\frac u2-3\\right\\rvert,\n\\]\n由 \\(S_{\\triangle ABP}=9\\) 得\n\\[\n\\left\\lvert v+\\frac u2-3\\right\\rvert=6,\n\\]\n即 \\(v+\\frac u2=9\\) 或 \\(v+\\frac u2=-3\\)。\n\n又 \\(B\\) 在椭圆上：\n\\[\n\\frac{u^2}{12}+\\frac{v^2}{9}=1.\n\\]\n若 \\(v+\\frac u2=-3\\)，则 \\(v=-3-\\frac u2\\)，代入得\n\\[\n\\frac{u^2}{12}+\\frac{\\left(-3-\\frac u2\\right)^2}{9}=1\n\\Rightarrow u^2+3u=0,\n\\]\n故 \\(u=0\\) 或 \\(u=-3\\)，对应\n\\[\nB_1(0,-3),\\quad B_2\\left(-3,-\\frac32\\right).\n\\]\n若 \\(v+\\frac u2=9\\)，则 \\(v=9-\\frac u2\\)，代入得\n\\[\n\\frac{u^2}{12}+\\frac{\\left(9-\\frac u2\\right)^2}{9}=1\n\\Rightarrow u^2-9u+72=0,\n\\]\n判别式 \\(\\Delta=81-288<0\\)，无实数解。\n\n当 \\(B=(0,-3)\\) 时，直线 \\(PB\\) 的斜率为 \\(\\frac{\\frac32-(-3)}{3-0}=\\frac32\\)，故\n\\[\nl:y=\\frac32x-3,\n\\]\n即 \\(3x-2y-6=0\\)。\n\n当 \\(B=\\left(-3,-\\frac32\\right)\\) 时，直线 \\(PB\\) 的斜率为 \\(\\frac{\\frac32-\\left(-\\frac32\\right)}{3-(-3)}=\\frac12\\)，故\n\\[\nl:y=\\frac12x,\n\\]\n即 \\(x-2y=0\\)。\n\n**结论**：（1）\\(e=\\frac12\\)；（2）\\(l\\) 的方程为 \\(3x-2y-6=0\\) 或 \\(x-2y=0\\)。\n\n### PDF第41页 · 第26题\n\n### 26.（2024·北京卷）\n\n(1) 椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ 的焦点为 $(\\pm c,0)$，短轴端点为 $(0,\\pm b)$。这四点构成菱形，边长为 $\\sqrt{b^2+c^2}=a$。正方形边长为 $2$，故 $a=2$。正方形两对角线相等，故 $2c=2b$，即 $b=c$。由 $a^2=b^2+c^2$ 得 $2b^2=4$，所以 $b=c=\\sqrt2$。因此\n$$E:\\frac{x^2}{4}+\\frac{y^2}{2}=1,\\qquad e=\\frac ca=\\frac{\\sqrt2}{2}.$$\n\n(2) 设 $A(x_1,y_1),B(x_2,y_2)$，直线 $AB$ 为 $y=kx+t$（$k$ 存在）。因 $t>\\sqrt2$ 时水平线 $y=t$ 与椭圆无交点，故 $k\\ne0$。又 $A$ 不在 $y$ 轴上，否则 $AB$ 为竖直线，故 $x_1\\ne0$。\n\n代入 $x^2+2y^2=4$，得\n$$(1+2k^2)y^2-2ty+t^2-4k^2=0.$$\n记 $S=y_1+y_2,\\ P=y_1y_2$，则\n$$S=\\frac{2t}{1+2k^2},\\qquad P=\\frac{t^2-4k^2}{1+2k^2}.$$\n\n直线 $AC$ 过 $A$ 与 $C(0,1)$。设其方程为 $y=mx+1$，其中 $m=\\frac{y_1-1}{x_1}$。与椭圆联立得\n$$(1+2m^2)x^2+4mx-2=0,$$\n两根为 $x_1,x_D$。利用 $x_1^2+2y_1^2=4$，有\n$$1+2m^2=\\frac{x_1^2+2(y_1-1)^2}{x_1^2}=\\frac{2(3-2y_1)}{x_1^2},$$\n故 $x_1x_D=-\\frac{2}{1+2m^2}=-\\frac{x_1^2}{3-2y_1}$，即\n$$x_D=-\\frac{x_1}{3-2y_1},\\qquad y_D=1+mx_D=\\frac{4-3y_1}{3-2y_1}.$$\n\n条件“直线 $BD$ 的斜率为 $0$”等价于 $y_B=y_D$，即\n$$y_2=\\frac{4-3y_1}{3-2y_1}.$$\n化简得\n$$3(y_1+y_2)-2y_1y_2=4,$$\n即\n$$3S-2P=4\\quad\\Rightarrow\\quad P=\\frac{3S-4}{2}.$$\n另一方面，由 $S=\\frac{2t}{1+2k^2}$ 得 $1+2k^2=\\frac{2t}{S}$，且\n$$P=\\frac{t^2-4k^2}{1+2k^2}=\\frac{t^2+2-\\frac{4t}{S}}{\\frac{2t}{S}}.$$\n代入 $P=\\frac{3S-4}{2}$，化简得\n$$S(t^2-3t+2)=0.$$\n因 $S>0$，故 $t^2-3t+2=0$，即 $t=1$ 或 $t=2$。结合 $t>\\sqrt2$，舍去 $t=1$，所以\n$$\\boxed{t=2}.$$\n\n存在性验证：取 $AB:y=-x+2$，与椭圆交于 $A(2,0),B\\left(\\frac23,\\frac43\\right)$；直线 $AC$ 的另一交点 $D\\left(-\\frac23,\\frac43\\right)$，故 $BD$ 斜率为 $0$，且 $t=2>\\sqrt2$。\n\n### PDF第41页 · 第27题\n\n**27.（2023·新课标Ⅰ卷）**\n\n**(1)** 设 \\(P(x,y)\\)。由题意，\\(P\\) 到 \\(x\\) 轴的距离为 \\(\\lvert y\\rvert\\)，到点 \\((0,\\frac12)\\) 的距离为\n\\[\n\\sqrt{x^2+\\left(y-\\frac12\\right)^2}.\n\\]\n故\n\\[\n\\lvert y\\rvert=\\sqrt{x^2+\\left(y-\\frac12\\right)^2}.\n\\]\n两边平方并整理：\n\\[\ny^2=x^2+y^2-y+\\frac14 \\quad\\Longrightarrow\\quad x^2-y+\\frac14=0,\n\\]\n即\n\\[\nW:\\quad y=x^2+\\frac14.\n\\]\n由所得方程 \\(y=x^2+\\frac14\\ge\\frac14>0\\)，故原距离条件与平方后的方程等价，无额外限制。\n\n**(2)** 取三个在 \\(W\\) 上的矩形顶点，重新命名为 \\(A,B,C\\)，使 \\(B\\) 为直角顶点，即 \\(\\angle ABC=90^\\circ\\)。设\n\\[\nA\\left(x_1,x_1^2+\\frac14\\right),\\quad\nB\\left(x_2,x_2^2+\\frac14\\right),\\quad\nC\\left(x_3,x_3^2+\\frac14\\right).\n\\]\n抛物线 \\(W\\) 上两点 \\((x_i,x_i^2+\\frac14),(x_j,x_j^2+\\frac14)\\) 的弦斜率为\n\\[\n\\frac{x_i^2-x_j^2}{x_i-x_j}=x_i+x_j.\n\\]\n于是\n\\[\nk_{AB}=x_1+x_2=m,\\qquad k_{BC}=x_2+x_3=n.\n\\]\n由 \\(AB\\perp BC\\)，得\n\\[\nmn=-1.\n\\]\n不妨设 \\(m>0\\)，则 \\(n=-\\frac1m<0\\)。令 \\(u=x_2\\)，则\n\\[\nx_1=m-u,\\qquad x_3=n-u.\n\\]\n因此\n\\[\nAB=\\lvert x_1-x_2\\rvert\\sqrt{1+m^2}\n=\\lvert m-2u\\rvert\\sqrt{1+m^2},\n\\]\n\\[\nBC=\\lvert x_3-x_2\\rvert\\sqrt{1+n^2}\n=\\lvert n-2u\\rvert\\sqrt{1+n^2}.\n\\]\n记\n\\[\na=\\sqrt{1+m^2},\\qquad b=\\sqrt{1+n^2}.\n\\]\n对任意实数 \\(u\\)，有\n\\[\n\\begin{aligned}\nAB+BC\n&=a\\lvert m-2u\\rvert+b\\lvert n-2u\\rvert\\\\\n&\\ge \\min\\{a,b\\}\\bigl(\\lvert m-2u\\rvert+\\lvert n-2u\\rvert\\bigr)\\\\\n&\\ge \\min\\{a,b\\}\\lvert m-n\\rvert\n=\\min\\{a,b\\}\\left(m+\\frac1m\\right).\n\\end{aligned}\n\\]\n当 \\(m\\ge1\\) 时，\\(b\\le a\\)，故\n\\[\nAB+BC\\ge b\\left(m+\\frac1m\\right)\n=\\frac{(1+m^2)^{3/2}}{m^2}.\n\\]\n令 \\(s=m^2\\ge1\\)，则\n\\[\n\\frac{(1+m^2)^{3/2}}{m^2}\n=\\frac{(1+s)^{3/2}}{s}.\n\\]\n设 \\(\\phi(s)=\\frac{(1+s)^{3/2}}{s}\\)，则\n\\[\n\\bigl(\\ln\\phi^2(s)\\bigr)'=\\frac{3}{1+s}-\\frac2s\n=\\frac{s-2}{s(1+s)}.\n\\]\n故 \\(\\phi(s)\\) 在 \\(s=2\\) 处取最小值\n\\[\n\\phi(2)=\\frac{3^{3/2}}2=\\frac{3\\sqrt3}{2}.\n\\]\n所以 \\(AB+BC\\ge\\frac{3\\sqrt3}{2}\\)。若等号成立，则须 \\(s=2\\)（即 \\(m=\\sqrt2\\)）且上述绝对值不等式取等；当 \\(m>1\\) 时取等要求 \\(u=\\frac m2\\)，即 \\(x_1=x_2\\)，导致 \\(A=B\\)，与矩形顶点互异矛盾（\\(m=1\\) 时下界值 \\(2\\sqrt2>\\frac{3\\sqrt3}{2}\\)，亦不取等）。故\n\\[\nAB+BC>\\frac{3\\sqrt3}{2}.\n\\]\n\n当 \\(0<m<1\\) 时，\\(a<b\\)，同理\n\\[\nAB+BC\\ge a\\left(m+\\frac1m\\right)\n=\\frac{(1+m^2)^{3/2}}{m}.\n\\]\n令 \\(s=m^2\\in(0,1)\\)，则\n\\[\n\\frac{(1+m^2)^{3/2}}{m}\n=\\frac{(1+s)^{3/2}}{\\sqrt{s}}.\n\\]\n设 \\(\\psi(s)=\\frac{(1+s)^{3/2}}{\\sqrt{s}}\\)，则\n\\[\n\\bigl(\\ln\\psi^2(s)\\bigr)'=\\frac{3}{1+s}-\\frac1s\n=\\frac{2s-1}{s(1+s)}.\n\\]\n故 \\(\\psi(s)\\) 在 \\(s=\\frac12\\) 处取最小值\n\\[\n\\psi\\left(\\frac12\\right)=\\frac{3\\sqrt3}{2}.\n\\]\n所以 \\(AB+BC\\ge\\frac{3\\sqrt3}{2}\\)。若等号成立，则须 \\(s=\\frac12\\)（即 \\(m=\\frac1{\\sqrt2}\\)）且取等要求 \\(u=\\frac n2\\)，即 \\(x_3=x_2\\)，导致 \\(C=B\\)，矛盾。故此时也有\n\\[\nAB+BC>\\frac{3\\sqrt3}{2}.\n\\]\n\n综上，对任意满足条件的矩形，\n\\[\nAB+BC>\\frac{3\\sqrt3}{2}.\n\\]\n因此矩形周长\n\\[\n2(AB+BC)>2\\cdot\\frac{3\\sqrt3}{2}=3\\sqrt3.\n\\]\n结论成立。\n\n### PDF第42页 · 第28题\n\n### 28. (2023·全国乙卷)\n\n已知椭圆 $C:\\frac{y^{2}}{a^{2}}+\\frac{x^{2}}{b^{2}}=1$（$a>b>0$）的离心率是 $\\frac{\\sqrt{5}}{3}$，点 $A(-2,0)$ 在 $C$ 上。\n\n#### (1) 求 $C$ 的方程\n\n点 $A(-2,0)$ 在椭圆上，所以\n$$\\frac{0}{a^{2}}+\\frac{(-2)^{2}}{b^{2}}=1\\Longrightarrow b^{2}=4.$$\n又椭圆焦点在 $y$ 轴上，离心率\n$$e=\\frac{c}{a}=\\frac{\\sqrt{a^{2}-b^{2}}}{a}=\\frac{\\sqrt{5}}{3}.$$\n两边平方得\n$$1-\\frac{b^{2}}{a^{2}}=\\frac{5}{9}\\Longrightarrow \\frac{b^{2}}{a^{2}}=\\frac{4}{9}.$$\n代入 $b^{2}=4$，得 $a^{2}=9$。因此\n$$\\boxed{C:\\frac{y^{2}}{9}+\\frac{x^{2}}{4}=1}.$$\n\n#### (2) 证明：线段 $MN$ 的中点为定点\n\n设过点 $B(-2,3)$ 的直线为 $l$。若 $l$ 斜率不存在，则 $l:x=-2$，与椭圆只切于 $A$，不满足交于 $P,Q$ 两点；故斜率存在。设\n$$l:y=k(x+2)+3.$$\n设 $P(x_{1},y_{1}),Q(x_{2},y_{2})$，令 $t_i=x_i+2\\ (i=1,2)$，则 $x_i=t_i-2,\\ y_i=kt_i+3$。代入椭圆 $9x^{2}+4y^{2}=36$，得\n$$9(t-2)^{2}+4(kt+3)^{2}=36,$$\n即\n$$(9+4k^{2})t^{2}+(24k-36)t+36=0.$$\n其判别式为\n$$\\Delta=(24k-36)^{2}-4(9+4k^{2})\\cdot36=-1728k.$$\n因 $l$ 与椭圆有两个不同交点，$\\Delta>0$，故 $k<0$（$k=0$ 时 $l:y=3$ 为切线，不满足两点）。于是\n$$t_{1}+t_{2}=\\frac{36-24k}{9+4k^{2}},\\qquad t_{1}t_{2}=\\frac{36}{9+4k^{2}}.$$\n且 $t_{1}t_{2}>0$，所以 $t_1,t_2\\neq0$。\n\n直线 $AP$ 与 $y$ 轴交于 $M$。由 $A(-2,0)$，直线 $AP$ 的斜率为 $\\frac{y_1}{x_1+2}=\\frac{kt_1+3}{t_1}$，故\n$$y_M=\\frac{2y_1}{x_1+2}=\\frac{2(kt_1+3)}{t_1}.$$\n同理\n$$y_N=\\frac{2(kt_2+3)}{t_2}.$$\n于是 $MN$ 中点的纵坐标为\n$$\\frac{y_M+y_N}{2}=\\frac{kt_1+3}{t_1}+\\frac{kt_2+3}{t_2}=2k+3\\left(\\frac1{t_1}+\\frac1{t_2}\\right)=2k+3\\cdot\\frac{t_1+t_2}{t_1t_2}.$$\n代入韦达定理：\n$$\\frac{t_1+t_2}{t_1t_2}=\\frac{36-24k}{36}=1-\\frac{2k}{3}.$$\n所以\n$$\\frac{y_M+y_N}{2}=2k+3\\left(1-\\frac{2k}{3}\\right)=2k+3-2k=3.$$\n又 $M,N$ 均在 $y$ 轴上，其中点横坐标为 $0$。因此线段 $MN$ 的中点恒为定点\n$$\\boxed{(0,3)}.$$\n\n取值限制：两交点条件给出 $k<0$；$k=0$ 与斜率不存在时均为切线，不符合题设。上述推导对任意满足条件的直线均成立。\n\n### PDF第42页 · 第29题\n\n### 29.（2024·上海卷）\n\n双曲线 $\\Gamma:x^2-\\frac{y^2}{b^2}=1\\ (b>0)$，故 $A_1(-1,0),A_2(1,0)$。\n\n**(1)** 半实轴 $a=1$，半焦距 $c=\\sqrt{1+b^2}$，离心率\n$$e=\\frac ca=\\sqrt{1+b^2}=2,$$\n故 $b^2=3$，又 $b>0$，所以\n$$b=\\sqrt3.$$\n\n**(2)** 当 $b=\\frac{2\\sqrt6}{3}$ 时，$b^2=\\frac83$，双曲线为\n$$x^2-\\frac{3y^2}{8}=1,\\qquad y^2=\\frac83(x^2-1).$$\n设 $P(x,y)$ 在第一象限，则 $x>1,y>0$。又 $M(-2,0),A_2(1,0)$，故 $MA_2=3$，且\n$$MP^2=(x+2)^2+y^2=(x+2)^2+\\frac83(x^2-1)=\\frac{11x^2+12x+4}{3},$$\n$$A_2P^2=(x-1)^2+y^2=(x-1)^2+\\frac83(x^2-1)=\\frac{11x^2-6x-5}{3}.$$\n分三种等腰情况：\n\n① 若 $MP=MA_2=3$，则\n$$11x^2+12x+4=27 \\Longrightarrow (x-1)(11x+23)=0,$$\n得 $x=1$ 或 $x=-\\frac{23}{11}$，均不满足 $x>1$。\n\n② 若 $A_2P=MA_2=3$，则\n$$11x^2-6x-5=27 \\Longrightarrow (x-2)(11x+16)=0.$$\n结合 $x>1$，得 $x=2$，此时\n$$y^2=\\frac83(4-1)=8,\\qquad y=2\\sqrt2,$$\n故 $P(2,2\\sqrt2)$。\n\n③ 若 $MP=A_2P$，则\n$$\\frac{11x^2+12x+4}{3}=\\frac{11x^2-6x-5}{3}\n\\Longrightarrow 18x+9=0\n\\Longrightarrow x=-\\frac12,$$\n不满足 $x>1$。\n\n综上，$P(2,2\\sqrt2)$。\n\n**(3)** 设 $P(x_1,y_1),Q(x_2,y_2)$，则 $R=-Q=(-x_2,-y_2)$。于是\n$$\\overrightarrow{A_1R}=(1-x_2,-y_2),\\qquad\n\\overrightarrow{A_2P}=(x_1-1,y_1).$$\n条件 $\\overrightarrow{A_1R}\\cdot\\overrightarrow{A_2P}=1$ 化为\n$$(1-x_2)(x_1-1)-y_1y_2=1,$$\n即\n$$(x_1-1)(x_2-1)+y_1y_2=-1. \\tag{*}$$\n先考虑非竖直直线。设过 $M(-2,0)$ 的直线为\n$$y=k(x+2),\\qquad t=k^2\\ge0.$$\n代入 $\\Gamma$ 得\n$$(b^2-t)x^2-4tx-(4t+b^2)=0.$$\n当 $t\\ne b^2$ 时，直线与双曲线有两个交点，且\n$$x_1+x_2=\\frac{4t}{b^2-t},\\qquad\nx_1x_2=-\\frac{4t+b^2}{b^2-t}.$$\n又 $y_1y_2=t(x_1+2)(x_2+2)$，代入 $(*)$：\n$$(x_1-1)(x_2-1)+t(x_1+2)(x_2+2)=-1.$$\n展开得\n$$(1+t)x_1x_2+(2t-1)(x_1+x_2)+4t+2=0.$$\n由韦达定理代入，化简得\n$$b^2+(3b^2-10)t=0,$$\n即\n$$(10-3b^2)t=b^2. \\tag{**}$$\n要使非竖直直线满足条件，需要 $t\\ge0$ 且 $t\\ne b^2$。\n\n- 当 $0<b^2<\\frac{10}{3}$ 时，由 $(**)$ 得\n$$t=\\frac{b^2}{10-3b^2}>0,$$\n且 $t\\ne b^2\\iff b^2\\ne3$。故 $b^2\\in\\left(0,\\frac{10}{3}\\right)\\setminus\\{3\\}$。\n\n- 当 $b^2=\\frac{10}{3}$ 时，$(**)$ 变为 $0\\cdot t=\\frac{10}{3}$，无非竖直解。\n\n- 当 $b^2>\\frac{10}{3}$ 时，$(**)$ 给出 $t<0$，不合题意。\n\n再考虑竖直直线 $x=-2$。代入 $\\Gamma$：\n$$4-\\frac{y^2}{b^2}=1\n\\Longrightarrow y^2=3b^2.$$\n两交点为 $(-2,\\pm\\sqrt3b)$。取 $P=(-2,p),Q=(-2,-p)$，则 $p^2=3b^2$，且 $R=(2,p)$。于是\n$$\\overrightarrow{A_1R}\\cdot\\overrightarrow{A_2P}\n=(3,p)\\cdot(-3,p)=p^2-9=3b^2-9.$$\n由条件得\n$$3b^2-9=1\n\\Longrightarrow b^2=\\frac{10}{3}.$$\n此时竖直直线确实与双曲线交于两点，符合题意。\n\n合并得\n$$0<b^2<3\\quad\\text{或}\\quad 3<b^2\\le\\frac{10}{3}.$$\n因此\n$$b\\in(0,\\sqrt3)\\cup\\left(\\sqrt3,\\sqrt{\\frac{10}{3}}\\right]\n=(0,\\sqrt3)\\cup\\left(\\sqrt3,\\frac{\\sqrt{30}}{3}\\right].$$",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "39:1",
+    "39:2",
+    "39:3",
+    "39:4",
+    "39:5",
+    "39:6",
+    "39:7",
+    "39:8",
+    "39:9",
+    "39:10",
+    "39:11",
+    "40:12",
+    "40:13",
+    "40:14",
+    "40:15",
+    "40:16",
+    "40:17",
+    "40:18",
+    "40:19",
+    "40:20",
+    "40:21",
+    "40:22",
+    "40:23",
+    "40:24",
+    "40:25",
+    "41:26",
+    "41:27",
+    "42:28",
+    "42:29"
+  ],
+  "checks": [
+    "39:1：点 $(-6,4)$ 到两焦点距离为 $6,10$，故 $2a=4$，$a=2$",
+    "39:1：$c=4$，$e=\\frac ca=2$，对应选项 C；另由 $a^2+b^2=16$ 且代入点可验证 $a^2=4$",
+    "39:2：圆心 $O(0,-2)$，半径 $r=\\sqrt5$；定点 $P(1,-2)$ 满足 $|OP|=1<\\sqrt5$",
+    "39:2：最短弦长 $2\\sqrt{5-1}=4$，对应选项 C；取直线 $x=1$ 时交圆所得弦长确为 $4$",
+    "39:3：$|BF|=2$，由 $|AF|=x_0+1=2$ 得 $x_0=1$，再得 $y_0=\\pm2$",
+    "39:3：取 $A(1,2)$，$|AB|=\\sqrt{(3-1)^2+(0-2)^2}=2\\sqrt2$；取 $A(1,-2)$ 结果相同，对应选项 B",
+    "39:4：当 $y=-\\frac14$ 时，$x^2=\\frac{75}{16}$，$|PB|^2=\\frac{75}{16}+\\frac{25}{16}=\\frac{25}{4}$",
+    "39:4：端点 $y=1,-1$ 时 $|PB|^2$ 分别为 $0,4$，均小于 $\\frac{25}{4}$，最大值在区间内部取得，对应选项 A",
+    "39:5：圆心到 $2x-y=0$ 的距离 $d=1/\\sqrt5$，半弦长为 $\\sqrt{1-d^2}=2/\\sqrt5$，弦长为 $2\\cdot 2/\\sqrt5=4\\sqrt5/5$。",
+    "39:6：取 $u=16/\\sqrt{63}$，$v=36/\\sqrt{63}$，两点为 $(-1+16/\\sqrt{63},-4+36/\\sqrt{63})$ 与 $(-1-16/\\sqrt{63},-4-36/\\sqrt{63})$，代入双曲线均满足，且中点为 $(-1,-4)$。",
+    "39:7：取等时 $x=2+\\frac{3}{\\sqrt2}$，$y=1-\\frac{3}{\\sqrt2}$，代入圆方程成立，且 $x-y=1+3\\sqrt2$。",
+    "39:8：代回：$a^2=2,b^2=4,c=\\sqrt6$，$P=(\\sqrt6/3,2/\\sqrt3)$，则 $\\lvert PF_2\\rvert=2$，且 $k_{PF_1}=\\frac{2/\\sqrt3}{\\sqrt6/3+\\sqrt6}=\\frac{\\sqrt2}{4}$。",
+    "39:9：$PC=2\\sqrt2$，$r=\\sqrt5$，$\\sin\\theta=\\frac{\\sqrt{10}}4$，$\\cos\\theta=\\frac{\\sqrt6}{4}$，故$\\sin2\\theta=\\frac{\\sqrt{15}}4$；两切线夹角的补角正弦不变。",
+    "39:10：代回$m=-\\frac{\\sqrt2}{3}$：$d(F_1,l)=\\frac{4\\sqrt2}{3}$，$d(F_2,l)=\\frac{2\\sqrt2}{3}$，距离比为$2$；且$|m|=\\frac{\\sqrt2}{3}<2$，判别式为正。",
+    "39:10：$m=-3\\sqrt2$时$|m|>2$，判别式为负，直线与椭圆无两个交点，故舍去。",
+    "39:11：$r_1+r_2=6$，$r_1r_2=\\frac{15}{2}$，则$(r_1-r_2)^2=36-4\\cdot\\frac{15}{2}=6>0$，点$P$存在。",
+    "39:11：由中线公式$21=2(|OP|^2+3)$得$|OP|^2=\\frac{15}{2}$，故$|OP|=\\frac{\\sqrt{30}}2$。",
+    "40:12：取 $a^2=2b^2$，最大距离在 $P$ 为下顶点处，恰为 $2b$；取 $a^2=4b^2$，内部极值给出最大距离大于 $2b$，验证边界正确。",
+    "40:13：用圆心到直线距离与半径比较：$d=r$ 相切，$d<r$ 相交，$d>r$ 相离，逐项验证。",
+    "40:14：点 $P$ 到 $AB$ 距离最大值约 $8.92<10$，最小值约 $0.92<2$；切线长平方 $34-16=18$，验证 $3\\sqrt2$。",
+    "40:15：由交点坐标直接计算 $\\lvert MN\\rvert=\\frac{16}{3}$，圆心到准线距离为 $\\frac83$，与半径相等；三边平方分别为 $21,\\frac{13}{9},\\frac{256}{9}$。",
+    "40:16：$p=\\frac12$ 代回得准线 $y=-\\frac14$；直线 $AB$ 代入得到重根；取 $k=3$ 时 $\\lvert OP\\rvert\\lvert OQ\\rvert=3>2$，$\\lvert BP\\rvert\\lvert BQ\\rvert=10>5$，与推导一致。",
+    "40:17：代回：$p=\\frac52$ 时 $2p\\cdot1=5=(\\sqrt5)^2$，点 $A$ 在抛物线上。",
+    "40:17：准线 $x=-\\frac54$，水平距离 $1-\\left(-\\frac54\\right)=\\frac94$。",
+    "40:18：$m=\\frac{\\sqrt3}{3}$ 时，圆心 $(0,2)$ 到 $x-my=0$ 的距离为 $\\frac{2m}{\\sqrt{1+m^2}}=1$，等于半径。",
+    "40:18：两条渐近线关于 $y$ 轴对称，到圆心距离相同，故均相切。",
+    "40:19：圆心 $(1,-1)$ 代入直线：$2\\cdot1+(-1)-1=0$，满足条件。",
+    "40:19：到 $(3,0)$ 的距离平方为 $(1-3)^2+(-1)^2=5$；到 $(0,1)$ 的距离平方为 $(1-0)^2+(-1-1)^2=5$，两点均在圆上。",
+    "40:20：$p=2$ 时焦点 $(1,0)$ 与圆心重合；$A(4,4)$ 同时满足圆：$(4-1)^2+4^2=25$ 和抛物线：$4^2=4\\cdot4$。",
+    "40:20：原点到 $4x-3y-4=0$ 的距离为 $\\frac{\\lvert-4\\rvert}{5}=\\frac45$。",
+    "40:21：代回验证：与椭圆交点横坐标为 $x=\\sqrt2\\pm1$，对应 $y=2-\\frac{x}{\\sqrt2}>0$，均在第一象限。",
+    "40:21：由 $m^2=2n^2$ 且 $m^2+n^2=12$ 得 $n=2,m=2\\sqrt2$，此时 $\\lvert MN\\rvert=2\\sqrt3$。",
+    "40:22：代回：$a=4,b^2=20,c=6$，过 $F_2$ 的竖线交点纵坐标为 $\\pm5$，故 $\\lvert AB\\rvert=10$。",
+    "40:22：此时 $\\lvert F_1A\\rvert=\\sqrt{(2c)^2+5^2}=\\sqrt{12^2+5^2}=13$，满足条件。",
+    "40:23：圆心 $O(0,0)$ 到 $3x+4y-5=0$ 的距离为 $\\frac{\\lvert -5\\rvert}{5}=1$，等于圆 $x^2+y^2=1$ 的半径。",
+    "40:23：圆心 $C(3,4)$ 到 $3x+4y-5=0$ 的距离为 $\\frac{\\lvert 9+16-5\\rvert}{5}=4$，等于圆 $(x-3)^2+(y-4)^2=16$ 的半径。",
+    "40:24：取 $c=3$，由 $e=3/\\sqrt5$ 得 $a=\\sqrt5,b=2$，双曲线为 $\\frac{x^2}{5}-\\frac{y^2}{4}=1$。",
+    "40:24：此时可取 $A(5,4),B(0,-6)$，验证 $\\overrightarrow{F_2A}=(2,4)=-\\frac23\\overrightarrow{F_2B}$，且 $\\overrightarrow{F_1A}\\cdot\\overrightarrow{F_1B}=(8,4)\\cdot(3,-6)=0$。",
+    "40:25：由 \\(A(0,3)\\) 得 \\(b=3\\)，由 \\(P\\left(3,\\frac32\\right)\\) 代入得 \\(a^2=12\\)，故 \\(c^2=3\\)，\\(e=\\frac12\\)。",
+    "40:25：将 \\(B_1=(0,-3)\\) 代回椭圆：\\(0+\\frac{9}{9}=1\\)；面积 \\(S=\\frac12\\lvert 3(-6)-0\\rvert=9\\)。",
+    "40:25：将 \\(B_2=\\left(-3,-\\frac32\\right)\\) 代回椭圆：\\(\\frac{9}{12}+\\frac{9/4}{9}=\\frac34+\\frac14=1\\)；面积 \\(S=\\frac12\\left\\lvert 3\\left(-\\frac92\\right)-\\left(-\\frac32\\right)(-3)\\right\\rvert=9\\)。",
+    "40:25：分别联立 \\(y=\\frac32x-3\\) 与椭圆得 \\(x=0,3\\)；联立 \\(y=\\frac12x\\) 与椭圆得 \\(x=-3,3\\)，另一交点分别为所设 \\(B_1,B_2\\)。",
+    "41:26：由 $b=c=\\sqrt2$ 得 $a=2$，椭圆为 $x^2/4+y^2/2=1$，$e=\\sqrt2/2$；焦点 $(\\pm\\sqrt2,0)$ 与短轴端点 $(0,\\pm\\sqrt2)$ 构成边长为 $2$ 的正方形。",
+    "41:26：取 $t=2$，直线 $y=-x+2$ 与椭圆交于 $A(2,0),B(2/3,4/3)$，过 $A,C(0,1)$ 的直线另一交点为 $D(-2/3,4/3)$，$BD$ 水平，验证 $t=2$ 可取；$t=1$ 不满足 $t>\\sqrt2$。",
+    "41:27：(1) 代回 \\(P(0,\\frac14)\\)：到 \\(x\\) 轴距离为 \\(\\frac14\\)，到 \\((0,\\frac12)\\) 距离也为 \\(\\frac14\\)，满足 \\(W:y=x^2+\\frac14\\)。",
+    "41:27：(2) 弦斜率复算：\\(k_{PQ}=\\frac{(p^2+1/4)-(q^2+1/4)}{p-q}=p+q\\)，故 \\(k_{AB}=x_1+x_2=m\\)，\\(k_{BC}=x_2+x_3=n\\)，且 \\(mn=-1\\)。",
+    "41:27：(2) 取 \\(m=\\sqrt2\\) 时 \\(s=2\\)，半周长下界为 \\(\\frac{3\\sqrt3}{2}\\)；取 \\(m=\\frac1{\\sqrt2}\\) 时 \\(s=\\frac12\\)，下界同为 \\(\\frac{3\\sqrt3}{2}\\)，而等号分别对应 \\(A=B\\) 或 \\(C=B\\)，故实际半周长严格大于该值。",
+    "42:28：(1) 代入 $A(-2,0)$ 得 $b^{2}=4$；由 $e^{2}=1-\\frac{b^{2}}{a^{2}}=\\frac{5}{9}$ 得 $a^{2}=9$，故 $c=\\sqrt{9-4}=\\sqrt{5}$，$e=\\frac{\\sqrt{5}}{3}$，代回成立。",
+    "42:28：(2) 判别式 $\\Delta=-1728k$，两不同交点要求 $\\Delta>0$，故 $k<0$；由韦达定理得 $t_1+t_2=\\frac{36-24k}{9+4k^2}$、$t_1t_2=\\frac{36}{9+4k^2}$，从而 $MN$ 中点纵坐标为 $2k+3\\cdot\\frac{36-24k}{36}=3$，横坐标为 $0$。",
+    "42:28：取 $k=-1$ 验证：直线为 $y=-x+1$，代入椭圆得 $13x^{2}-8x-32=0$；对应 $t_1+t_2=\\frac{60}{13}$、$t_1t_2=\\frac{36}{13}$，中点纵坐标为 $-2+3\\cdot\\frac{60}{36}=3$，与定点 $(0,3)$ 一致。",
+    "42:29：(1) 当 $b=\\sqrt3$ 时，$c=\\sqrt{1+b^2}=2$，$e=\\frac ca=2$，符合题意。",
+    "42:29：(2) $P(2,2\\sqrt2)$ 代入双曲线：$4-\\frac{3}{8}\\cdot8=1$；且 $A_2P^2=(2-1)^2+(2\\sqrt2)^2=9=MA_2^2$，符合。",
+    "42:29：(3) 当 $b^2=\\frac{10}{3}$ 时，取竖直直线 $x=-2$，交点纵坐标平方为 $10$，点积 $=10-9=1$；当 $b^2=3$ 时非竖直解要求 $t=b^2$，此时直线与渐近线平行，只有一个有限交点，竖直情形点积为 $0$，故排除 $b=\\sqrt3$。"
+  ],
+  "source": {
+    "digest": "83251f5c5cb80f6013e885857ef6eef0202866b241ed279d89015b14367ca12a",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 39,
+        "sha256": "98eb8253969b7de944ed995a6f2c998fd5a4451f7419c81bc2cb5b6f1325c710"
+      },
+      {
+        "volume": "extension",
+        "page": 40,
+        "sha256": "6ac7f0fbe80480213d1537c45cb6b54e9985a3220cb7a9a3288824d93fbaa493"
+      },
+      {
+        "volume": "extension",
+        "page": 41,
+        "sha256": "eb654d3233079a3435cefe0dd2620e10557eb16714f9b953ae4f049d7ef41899"
+      },
+      {
+        "volume": "extension",
+        "page": 42,
+        "sha256": "590e526ebbc673baa1fcbc76d40210179691a742645275af747ab1ba02b45078"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement-parts",
+    "originalAnswer": false,
+    "parts": [
+      {
+        "questionIds": [
+          "39:1",
+          "39:2",
+          "39:3",
+          "39:4"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 4498,
+            "completion_tokens_details": {
+              "reasoning_tokens": 3292
+            },
+            "prompt_tokens": 2541,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 7039
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 3243,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 3872,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 7115
+          }
+        }
+      },
+      {
+        "questionIds": [
+          "39:5",
+          "39:6",
+          "39:7",
+          "39:8"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 6954,
+            "completion_tokens_details": {
+              "reasoning_tokens": 4755
+            },
+            "prompt_tokens": 2541,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 9495
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 7109,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 4866,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 11975
+          }
+        }
+      },
+      {
+        "questionIds": [
+          "39:9",
+          "39:10",
+          "39:11"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 8295,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 2536,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 10831
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 4109,
+            "completion_tokens_details": {
+              "reasoning_tokens": 2260
+            },
+            "prompt_tokens": 4227,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 8336
+          }
+        }
+      },
+      {
+        "questionIds": [
+          "40:12",
+          "40:13",
+          "40:14",
+          "40:15",
+          "40:16"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 9008,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 2724,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 11732
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 6389,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 5426,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 11815
+          }
+        }
+      },
+      {
+        "questionIds": [
+          "40:17",
+          "40:18",
+          "40:19",
+          "40:20"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 3867,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 2719,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 6586
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 4306,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 4405,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 8711
+          }
+        }
+      },
+      {
+        "questionIds": [
+          "40:21",
+          "40:22",
+          "40:23",
+          "40:24"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 11274,
+            "completion_tokens_details": {
+              "reasoning_tokens": 8672
+            },
+            "prompt_tokens": 2719,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 13993
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 7859,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 5451,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 13310
+          }
+        }
+      },
+      {
+        "questionIds": [
+          "40:25"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 6738,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 2704,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 9442
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 4174,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 4098,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 8272
+          }
+        }
+      },
+      {
+        "questionIds": [
+          "41:26"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 13524,
+            "completion_tokens_details": {
+              "reasoning_tokens": 12401
+            },
+            "prompt_tokens": 1529,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 15053
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 8507,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 2761,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 11268
+          }
+        }
+      },
+      {
+        "questionIds": [
+          "41:27"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 6262,
+            "completion_tokens_details": {
+              "reasoning_tokens": 4692
+            },
+            "prompt_tokens": 1529,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 7791
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 10712,
+            "completion_tokens_details": {
+              "reasoning_tokens": 8752
+            },
+            "prompt_tokens": 3207,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 384
+            },
+            "total_tokens": 13919
+          }
+        }
+      },
+      {
+        "questionIds": [
+          "42:28"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 4794,
+            "completion_tokens_details": {
+              "reasoning_tokens": 3522
+            },
+            "prompt_tokens": 1580,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 6374
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 8524,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 2962,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 11486
+          }
+        }
+      },
+      {
+        "questionIds": [
+          "42:29"
+        ],
+        "solver": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 11584,
+            "completion_tokens_details": {
+              "reasoning_tokens": 9639
+            },
+            "prompt_tokens": 1580,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 13164
+          }
+        },
+        "reviewer": {
+          "requestedModel": "group/steady-1",
+          "model": "group/steady-1",
+          "usage": {
+            "completion_tokens": 10304,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "prompt_tokens": 3634,
+            "prompt_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0
+            },
+            "total_tokens": 13938
+          }
+        }
+      }
+    ]
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "unresolved": [],
+    "corrections": []
+  }
+}

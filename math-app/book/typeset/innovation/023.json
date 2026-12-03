@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 23,
+  "kind": "transcription",
+  "markdown": "### 探究 $\\Rightarrow$ 核心题型\n\n#### 题型一 函数的定义域\n\n1. 函数 $f(x)=\\frac{\\sqrt{x+5}}{x^2-4}$ 的定义域是 ( )\n\nA. $\\{x \\mid x \\geqslant -5 \\text{ 且 } x \\neq \\pm 2\\}$\nB. $\\{x \\mid x \\geqslant -5\\}$\nC. $\\{x \\mid x \\neq \\pm 2\\}$\nD. $\\{x \\mid x > -5 \\text{ 且 } x \\neq 2\\}$\n\n2. 若函数 $f(x)=\\frac{x-3}{(a-1)x^2+(a-1)x-1}$ 的定义域为 $\\mathbf{R}$，则实数 $a$ 的取值范围为 ( )\n\nA. $(-3,-1)$\nB. $[-3,-1]$\nC. $(-3,1]$\nD. $[-3,1)$\n\n3. 已知函数 $y=f(2x+1)$ 的定义域为 $[-1,2]$，则函数 $y=\\frac{f(x)}{\\log_2(x+1)}$ 的定义域为 \\_\\_\\_\\_\\_\\_\\_\\_。\n\n4. 已知等腰三角形的周长为 $12\\text{ cm}$，则该三角形的底边长 $y$（单位：$\\text{cm}$）关于腰长 $x$（单位：$\\text{cm}$）的函数解析式为 \\_\\_\\_\\_\\_\\_\\_\\_；其定义域为 \\_\\_\\_\\_\\_\\_\\_\\_。\n\n【素养小结】 (1)求给定函数解析式的定义域\n\n①求给定函数解析式的定义域转化为使解析式有意义的不等式(组)求解;\n\n②当函数解析式较复杂时,要先确定全部限制条件,依次列出不等式(组),再分别求出每个不等式的解集,最后求出这些集合的交集即为函数的定义域.\n\n(2)\n\n**求抽象函数的定义域的方法**\n\n| 已知与所求 | 方法 |\n| --- | --- |\n| 已知函数 $f(x)$ 的定义域为 $[a,b]$，求复合函数 $f(g(x))$ 的定义域 | 由不等式 $a\\leqslant g(x)\\leqslant b$ 解得 $x$ 的取值范围，即为函数 $f(g(x))$ 的定义域 |\n| 已知复合函数 $f(g(x))$ 的定义域为 $[a,b]$，求函数 $f(x)$ 的定义域 | 求出 $y=g(x)$ 在 $x\\in[a,b]$ 时的值域，即为函数 $f(x)$ 的定义域 |\n\n**注意** 定义域要用集合或区间表示,如果定义域是多个区间,要用符号“$\\cup$”连接.\n\n#### 题型二 函数的解析式\n\n[例 1] (1)已知 $f(1-\\sin x)=\\cos^2 x$，求函数 $f(x)$ 的解析式；\n\n(2)已知二次函数 $f(x)$ 满足 $f(2x+1)=4x^2-6x+5$，求函数 $f(x)$ 的解析式；\n\n(3)已知函数 $f(x)$ 满足 $2f(x)+f\\left(\\frac{1}{x}\\right)=3x$，求函数 $f(x)$ 的解析式.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/023.webp",
+    "sha256": "10277a7c335f0df3b3e5213c5cc6fe9b5d1952f991298c0501fd6c214a39e664"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 2363,
+      "total_tokens": 3794,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1621
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "按源图将抽象函数定义域的两个分支完整转成正文表格；题目条件和题号不变。"
+      }
+    ]
+  }
+}

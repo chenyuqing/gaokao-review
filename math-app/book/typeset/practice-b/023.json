@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 23,
+  "kind": "transcription",
+  "markdown": "# 周测四\n\n（满分：100分 时间：80分钟）\n\n一、单项选择题（本题共6小题，每小题5分，共30分。在每小题给出的四个选项中，只有一项是符合题目要求的。）\n\n1. 若函数 $y=f(x)$ 是函数 $y=a^x(a>0,且a\\neq1)$ 的反函数，且 $f(2)=1$，则 $f(x)=$ （    ）\nA. $\\log_2 x$\nB. $\\frac{1}{2^x}$\nC. $\\log_{\\frac{1}{2}}x$\nD. $2^{x-2}$\n\n2. （2026·重庆开学考）已知幂函数 $f(x)=(3m^2-7m-5)x^{m-1}$ 是定义域上的奇函数，则 $m=$ （    ）\nA. $-\\frac{2}{3}$ 或 $3$\nB. $3$\nC. $\\frac{2}{3}$\nD. $-\\frac{2}{3}$\n\n3. （2026·唐山模拟）已知 $f(x)=e^{\\lvert x\\rvert}$，则下列说法正确的是 （    ）\nA. $f(5)>f(-3)>f(2)$\nB. $f(-3)>f(2)>f(5)$\nC. $f(5)>f(2)>f(-3)$\nD. $f(2)>f(5)>f(-3)$\n\n4. （2026·河南部分学校联考）已知函数 $f(x)=\\log_a(ax-x^2)$ 的最大值为1，则实数 $a=$ （    ）\nA. $1$\nB. $2$ 或 $-2$\nC. $4$\nD. $4$ 或 $-4$\n\n5. （2025·南通一调）在某个时期，某湖泊中的蓝藻每天以 $p\\%$ 的增长率呈指数增长。若增长为原来的 $\\frac{5}{4}$ 倍经过了4天，则增长为原来的2倍需要经过的天数约为（参考数据：$\\lg2\\approx0.3$） （    ）\nA. $6$\nB. $12$\nC. $16$\nD. $20$\n\n6. （2026·河南模拟）已知函数 $f(x)=\\begin{cases}\\lvert \\ln x\\rvert, & x>0,\\\\ 2^x, & x\\leq0,\\end{cases}$ 若 $a<b<c$，且 $f(a)=f(b)=f(c)$，则 $cf(c)$ 的取值范围为 （    ）\nA. $(0,e]$\nB. $(0,e)$\nC. $(0,+\\infty)$\nD. $\\left(-\\frac{1}{e},+\\infty\\right)$\n\n二、多项选择题（本题共2小题，每小题6分，共12分。在每小题给出的选项中，有多项符合题目要求。全部选对的得6分，部分选对的得部分分，有选错的得0分。）\n\n7. 已知函数 $f(x)=\\log_2(1-\\lvert x\\rvert)$，则下列关于函数 $f(x)$ 的说法正确的是 （    ）\nA. $f(x)$ 的图象关于原点对称\nB. $f(x)$ 的图象关于 $y$ 轴对称\nC. $f(x)$ 的最大值为0\nD. $f(x)$ 在区间 $(-1,1)$ 上单调递增\n\n8. 已知函数 $f(x)=\\begin{cases}e^x-1, & x\\geq m,\\\\ -x^2-4x-4, & x<m\\end{cases}$ ($m\\in\\mathbf{R}$，$e$ 为自然对数的底数)，则 （    ）\nA. 函数 $f(x)$ 至多有2个零点\nB. 当 $m<-3$ 时，$\\forall x_1\\neq x_2$，总有 $\\frac{f(x_1)-f(x_2)}{x_1-x_2}>0$ 成立\nC. 函数 $f(x)$ 至少有1个零点\nD. 当 $m=0$ 时，方程 $f(f(x))=0$ 有3个不同实数根\n\n三、填空题（本题共3小题，每小题5分，共15分。请把正确答案填在题中横线上。）\n\n9. 计算：$\\left(\\frac{1}{2}\\right)^{-2}+4^{\\log_4\\sqrt{2}}+\\log_{\\sqrt{2}}4=$ ________。\n\n10. （2026·上海期中）设 $p,q\\in\\mathbf{R}$，$f(x)=x^2+px+q$。已知定义在 $[1,4]$ 上的两个函数 $y=f(x)$ 和 $y=x+\\frac{4}{x}$ 具有相同的最大值，则 $f(2)$ 的最大值为 ________。\n\n11. 若 $x_1$ 是方程 $xe^x=1$ 的解，$x_2$ 是方程 $x\\ln x=1$ 的解，则 $x_1x_2=$ ________。\n\n四、解答题（本题共3小题，共43分。解答应写出必要的文字说明，证明过程或演算步骤。）\n\n12. （本小题满分13分）已知函数 $f(x)=\\begin{cases}x^2-1, & -1\\leq x<2,\\\\ f(x-3), & 2\\leq x\\leq5.\\end{cases}$\n（1）作出函数 $f(x)$ 的图象，并写出 $f(x)$ 的单调区间；（7分）\n（2）求不等式 $f(x)-1<0$ 的解集。（6分）",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/023.webp",
+    "sha256": "24cc12e373b063a6739bed5fec2a3ef182e89144bbd4fb82c3ef1bd6f08f3a0f"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 17365,
+      "completion_tokens_details": {
+        "reasoning_tokens": 16002
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 18716
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

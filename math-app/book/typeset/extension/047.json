@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 47,
+  "kind": "transcription",
+  "markdown": "居民在讲座前和讲座后问卷答题的正确率如图，则（ ）\n\n![讲座前后问卷答题正确率散点图](figure:fig1)\n\nA. 讲座前问卷答题的正确率的中位数小于 $70\\%$\nB. 讲座后问卷答题的正确率的平均数大于 $85\\%$\nC. 讲座前问卷答题的正确率的标准差小于讲座后正确率的标准差\nD. 讲座后问卷答题的正确率的极差大于讲座前正确率的极差\n\n5.(多选)(2023·新课标Ⅰ卷)有一组样本数据 $x_1,x_2,\\cdots,x_6$，其中 $x_1$ 是最小值，$x_6$ 是最大值，则（ ）\n\nA. $x_2,x_3,x_4,x_5$ 的平均数等于 $x_1,x_2,\\cdots,x_6$ 的平均数\nB. $x_2,x_3,x_4,x_5$ 的中位数等于 $x_1,x_2,\\cdots,x_6$ 的中位数\nC. $x_2,x_3,x_4,x_5$ 的标准差不小于 $x_1,x_2,\\cdots,x_6$ 的标准差\nD. $x_2,x_3,x_4,x_5$ 的极差不大于 $x_1,x_2,\\cdots,x_6$ 的极差\n\n6.(2023·全国乙卷)某厂为比较甲、乙两种工艺对橡胶产品伸缩率的处理效应，进行10次配对试验，每次配对试验选用材质相同的两个橡胶产品，随机地选其中一个用甲工艺处理，另一个用乙工艺处理，测量处理后的橡胶产品的伸缩率，甲、乙两种工艺处理后的橡胶产品的伸缩率分别记为 $x_i,y_i(i=1,2,\\cdots,10)$，试验结果如下：\n\n| 试验序号<br>$i$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| 伸缩率<br>$x_i$ | 545 | 533 | 551 | 522 | 575 | 544 | 541 | 568 | 596 | 548 |\n| 伸缩率<br>$y_i$ | 536 | 527 | 543 | 530 | 560 | 533 | 522 | 550 | 576 | 536 |\n\n记 $z_i=x_i-y_i(i=1,2,\\cdots,10)$，记 $z_1,z_2,\\cdots,z_{10}$ 的样本平均数为 $\\bar z$，样本方差为 $s^2$。\n\n(1)求 $\\bar z,s^2$；\n\n(2)判断甲工艺处理后的橡胶产品的伸缩率较乙工艺处理后的橡胶产品的伸缩率是否有显著提高（如果 $\\bar z\\ge 2\\sqrt{\\frac{s^2}{10}}$，则认为甲工艺处理后的橡胶产品的伸缩率较乙工艺处理后的橡胶产品的伸缩率有显著提高，否则不认为有显著提高）。\n\n7.(2022·新高考Ⅱ卷)在某地区进行流行病学调查，随机调查了100位某种疾病患者的年龄，得到如下的样本数据的频率分布直方图：\n\n![患者年龄频率分布直方图](figure:fig2)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        72,
+        101,
+        477,
+        248
+      ],
+      "caption": "讲座前后问卷答题正确率散点图",
+      "src": "book/typeset/extension/figures/047-fig1.svg",
+      "kind": "source-trace",
+      "width": 703,
+      "height": 362,
+      "sourceDetail": "book/typeset/extension/figures/047-fig1.webp",
+      "cropPixels": [
+        125,
+        248,
+        828,
+        610
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-4.jpg",
+      "traceSourceSha256": "ab94402061a2281564aa50768cf126324b7e4bd44cb726b9787384e5522831ff",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": true,
+      "traceGrayVersion": 1,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-gray-final.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        541,
+        810,
+        892,
+        957
+      ],
+      "caption": "患者年龄频率分布直方图",
+      "src": "book/typeset/extension/figures/047-fig2.svg",
+      "kind": "source-trace",
+      "width": 610,
+      "height": 360,
+      "sourceDetail": "book/typeset/extension/figures/047-fig2.webp",
+      "cropPixels": [
+        940,
+        1990,
+        1550,
+        2350
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-4.jpg",
+      "traceSourceSha256": "57d82233da3a3fd26b05481c4b7a7c957589f4a2285cb0c4bb16b2b3a4e37a9b",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-4.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/047.webp",
+    "sha256": "d8f752f323f16ff82b5498ce2c47646d0629c79fb5370c779450623fcb839f0e"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 8233,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7397
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 9584
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "逐幅按源页重新定位配图，核对标签、完整边界、连线和实虚线；裁剪证据在各图sourceReviewEvidence。照片保留源图，线稿按源笔画矢量化，输出另行核对。"
+      }
+    ]
+  }
+}

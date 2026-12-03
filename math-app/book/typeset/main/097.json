@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 97,
+  "kind": "transcription",
+  "markdown": "# 第5讲 三角函数的图象与性质\n\n**课标要求** 1. 能画出 $y=\\sin x, y=\\cos x, y=\\tan x$ 的图象，理解三角函数的周期性、单调性、奇偶性、最大(小)值等性质. 2. 能利用正弦、余弦函数在 $[0,2\\pi]$ 上及正切函数在 $\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$ 上的图象与性质解决问题.\n\n### 必备知识 自主排查\n\n#### 知识梳理\n\n1. 正弦、余弦函数图象上的五个关键点\n   (1) 在正弦函数 $y=\\sin x, x\\in[0,2\\pi]$ 的图象上，五个关键点是: $(0,0)$, $\\boxed{1}\\underline{\\hspace{2cm}}$, $(\\pi,0)$, $\\boxed{2}\\underline{\\hspace{2cm}}$, $(2\\pi,0)$;\n   (2) 在余弦函数 $y=\\cos x, x\\in[0,2\\pi]$ 的图象上，五个关键点是: $\\boxed{3}\\underline{\\hspace{2cm}}$, $\\left(\\frac{\\pi}{2},0\\right)$, $\\boxed{4}\\underline{\\hspace{2cm}}$, $\\left(\\frac{3\\pi}{2},0\\right)$, $(2\\pi,1)$.\n\n**提醒** 函数 $y=\\sin x, x\\in[0,2\\pi]$, $y=\\cos x, x\\in[0,2\\pi]$ 的五个关键点的横坐标是零点或极值点(最值点).\n\n2. 正弦、余弦、正切函数的图象与性质(表中 $k\\in\\mathbf{Z}$)\n\n| 函数 | $y=\\sin x$ | $y=\\cos x$ | $y=\\tan x$ |\n| :--- | :--- | :--- | :--- |\n| 图象 | ![y=\\sin x 的图象](figure:fig1) | ![y=\\cos x 的图象](figure:fig2) | ![y=\\tan x 的图象](figure:fig3) |\n| 定义域 | $\\mathbf{R}$ | $\\mathbf{R}$ | $\\left\\{x \\mid x\\ne k\\pi+\\frac{\\pi}{2}\\right\\}$ |\n| 值域 | $\\boxed{5}\\underline{\\hspace{1.8cm}}$ | $\\boxed{6}\\underline{\\hspace{1.8cm}}$ | $\\mathbf{R}$ |\n| 最小正周期 | $2\\pi$ | $\\boxed{7}\\underline{\\hspace{1.8cm}}$ | $\\boxed{8}\\underline{\\hspace{1.8cm}}$ |\n| 奇偶性 | $\\boxed{9}\\underline{\\hspace{1.8cm}}$ | $\\boxed{10}\\underline{\\hspace{1.8cm}}$ | 奇函数 |\n| 递增区间 | $\\left[-\\frac{\\pi}{2}+2k\\pi, \\frac{\\pi}{2}+2k\\pi\\right]$ | $\\boxed{11}\\underline{\\hspace{1.8cm}}$ | $\\left(-\\frac{\\pi}{2}+k\\pi, \\frac{\\pi}{2}+k\\pi\\right)$ |\n| 递减区间 | $\\left[\\frac{\\pi}{2}+2k\\pi, \\frac{3\\pi}{2}+2k\\pi\\right]$ | $\\boxed{12}\\underline{\\hspace{1.8cm}}$ | 无 |\n| 对称中心 | $\\boxed{13}\\underline{\\hspace{1.8cm}}$ | $\\left(k\\pi+\\frac{\\pi}{2}, 0\\right)$ | $\\left(\\frac{k\\pi}{2}, 0\\right)$ |\n| 对称轴方程 | $x=k\\pi+\\frac{\\pi}{2}$ | $\\boxed{14}\\underline{\\hspace{1.8cm}}$ | 无 |\n| 零点 | $k\\pi$ | $k\\pi+\\frac{\\pi}{2}$ | $k\\pi$ |\n\n**提醒** 正、余弦函数一个完整的单调区间的长度是半个周期；$y=\\tan x$ 无单调递减区间；$y=\\tan x$ 在整个定义域内不单调.\n\n#### 常用结论\n\n1. 对称性与周期性\n   (1) 正弦曲线、余弦曲线相邻两对称中心、相邻两对称轴之间的距离是 $\\frac{1}{2}$ 个周期，相邻对称中心与对称轴之间的距离是 $\\frac{1}{4}$ 个周期；\n   (2) 正切曲线相邻两对称中心之间的距离是 $\\frac{1}{2}$ 个周期.\n2. 与三角函数的奇偶性相关的结论\n   (1) 若 $y=A\\sin(\\omega x+\\varphi)$ 为偶函数，则有 $\\varphi=k\\pi+\\frac{\\pi}{2}$ ($k\\in\\mathbf{Z}$)；若为奇函数，则有 $\\varphi=k\\pi$ ($k\\in\\mathbf{Z}$)；\n   (2) 若 $y=A\\cos(\\omega x+\\varphi)$ 为偶函数，则有 $\\varphi=k\\pi$ ($k\\in\\mathbf{Z}$)；若为奇函数，则有 $\\varphi=k\\pi+\\frac{\\pi}{2}$ ($k\\in\\mathbf{Z}$)；\n   (3) 若 $y=A\\tan(\\omega x+\\varphi)$ 为奇函数，则 $\\varphi=\\frac{k\\pi}{2}$ ($k\\in\\mathbf{Z}$).",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        128,
+        612,
+        254,
+        695
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/097-fig1.svg",
+      "kind": "source-trace",
+      "width": 242,
+      "height": 224,
+      "sourceDetail": "book/typeset/main/figures/097-fig1.webp",
+      "cropPixels": [
+        217,
+        1498,
+        459,
+        1722
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "59b6ee676fe77117c2360ff638ffb96ab6bee81c650f9d3a6a5c73252f8ac3f6"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        260,
+        612,
+        382,
+        695
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/097-fig2.svg",
+      "kind": "source-trace",
+      "width": 234,
+      "height": 214,
+      "sourceDetail": "book/typeset/main/figures/097-fig2.webp",
+      "cropPixels": [
+        447,
+        1498,
+        681,
+        1712
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "9158e9873b6ac900ff65e25d6ed9a33322f6fc966f62bec5f6a47c5d644540e5"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        394,
+        611,
+        480,
+        695
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/097-fig3.svg",
+      "kind": "source-trace",
+      "width": 160,
+      "height": 216,
+      "sourceDetail": "book/typeset/main/figures/097-fig3.webp",
+      "cropPixels": [
+        679,
+        1496,
+        839,
+        1712
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "6d03f4889531ffc3d2005fff72c6c0376e97383fa6dca7a6121ddaceb6df5e4d"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/097.webp",
+    "sha256": "dc31cce83016d524c16ef0a191ef7dc926e6dc46e4c1eed25960659dcad36322"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 4867,
+      "total_tokens": 6298,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3378
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

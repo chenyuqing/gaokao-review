@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-topic-17",
+  "markdown": "# 拓展17 将军饮马问题｜完整修订解答\n\n范围说明：本节只包含PDF第19—20页“拓展17”下的五题：人教A版P103 T12、典例剖析(1)(2)、PDF第20页尝试练习1、2。PDF第19页页首参数直线残题及“尝试练习”1、2属于上一讲，PDF第20页页尾拓展18属于下一讲，均不纳入。\n\n### 1. 人教A版选择性必修第一册 P103 T12\n已知 $l:x-2y-8=0$，$A(-2,0)$，$B(2,4)$，求 $l$ 上 $P$ 使 $|PA|+|PB|$ 最小。\n\n解：$A$、$B$ 在 $l$ 同侧。设 $A$ 关于 $l$ 的对称点为 $A_1$。由对称公式得 $A_1=(2,-8)$。于是 $|PA|+|PB|=|PA_1|+|PB|\\ge |A_1B|=12$。等号当 $P$ 为 $A_1B$ 与 $l$ 交点。$A_1B$ 为 $x=2$，代入 $l$ 得 $2-2y-8=0$，即 $y=-3$。故 $P=(2,-3)$，最小值为 $12$。\n\n### 2. 典例剖析(1)\n$A(1,2)$，$B$ 在 $y$ 轴，$C$ 在 $x-y-1=0$，求 $\\triangle ABC$ 周长最小。\n\n解：作 $A$ 关于 $y$ 轴对称点 $A_1=(-1,2)$，作 $A$ 关于直线 $x-y-1=0$ 的对称点 $A_2=(3,0)$。周长 $=|A_1B|+|BC|+|CA_2|\\ge |A_1A_2|=2\\sqrt5$。线段 $A_1A_2$ 与 $y$ 轴交于 $B=(0,3/2)$，与 $x-y-1=0$ 交于 $C=(5/3,2/3)$，顺序正确，等号可取。故最小值为 $2\\sqrt5$，选 A。\n\n### 3. 典例剖析(2)\n$P$ 在 $y=x-2$ 上，$E$ 在 $x^2+y^2=1$ 上，$F(6,-2)$，求 $|PF|-|PE|$ 最大值。\n\n解：对固定 $P$，$P$ 在圆外，$|PE|$ 最小值为 $|PO|-1$，故目标最大值为 $\\max(|PF|-|PO|)+1$。将 $O(0,0)$ 关于 $y=x-2$ 对称得 $O'=(2,-2)$，则 $|PO|=|PO'|$。于是 $|PF|-|PO'|\\le |FO'|=4$，等号当 $P=(0,-2)$（$O'$ 在线段 $PF$ 上）。此时 $E=(0,-1)$，$|PF|=6$，$|PE|=1$，差为 $5$。故最大值为 $5$。\n\n### 4. PDF第20页尝试练习1\n求 $y=\\sqrt{x^2-2x+2}+\\sqrt{x^2-8x+25}$ 的最小值。\n\n解：$y=\\sqrt{(x-1)^2+1}+\\sqrt{(x-4)^2+9}$。令 $X=(x,0)$，$A=(1,1)$，$B=(4,3)$，则 $y=|XA|+|XB|$。作 $A$ 关于 $x$ 轴对称点 $A'=(1,-1)$，则 $|XA|+|XB|=|XA'|+|XB|\\ge |A'B|=\\sqrt{3^2+4^2}=5$。等号时 $X$ 为 $A'B$ 与 $x$ 轴交点，$x=7/4$。故最小值 $5$，选 B。\n\n### 5. PDF第20页尝试练习2\n椭圆 $C:x^2/8+y^2/4=1$ 与 $y$ 轴交于 $A(0,2)$、$B(0,-2)$，$P(2,\\sqrt2)$ 在 $C$ 上。$l:y=kx+4$ 与 $C$ 交于不同两点 $M,N$，$AN$ 与 $BM$ 交于 $G$，求 $|GA|+|GP|$ 最小值。\n\n解：椭圆化为 $x^2+2y^2=8$。设 $M=(m,km+4)$，$N=(n,kn+4)$。联立得 $(1+2k^2)x^2+16kx+24=0$，故 $m+n=-16k/(1+2k^2)$，$mn=24/(1+2k^2)$，且 $k^2>3/2$。\n\n$AN:y=2+(kn+2)x/n$，$BM:y=-2+(km+6)x/m$。解得 $x_G=2mn/(3n-m)$，且\n$y_G-1=1+(k+2/n)x_G=[3(m+n)+2kmn]/(3n-m)=0$，所以 $G$ 在直线 $y=1$ 上，设 $G=(t,1)$。由直线 $AG$ 与椭圆另一交点 $N$ 可得 $k=-(t^2+6)/(4t)$（$t\\ne0$）。条件 $k^2>3/2$ 等价于 $(t^2-6)^2>0$，故 $t\\ne0,\\pm\\sqrt6$；等号点 $t=\\sqrt2$ 满足。\n\n$A(0,2)$ 关于 $y=1$ 的对称点为 $A'=(0,0)$。于是 $|GA|+|GP|=|GA'|+|GP|\\ge |A'P|=\\sqrt{2^2+(\\sqrt2)^2}=\\sqrt6$。等号当 $G$ 在线段 $A'P$ 上；$A'P$ 与 $y=1$ 交于 $G=(\\sqrt2,1)$，对应 $k=-\\sqrt2$，满足条件。故最小值为 $\\sqrt6$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "PDF第19页:人教A版选择性必修第一册P103 T12",
+    "PDF第19页:典例剖析(1)",
+    "PDF第19页:典例剖析(2)",
+    "PDF第20页:尝试练习1",
+    "PDF第20页:尝试练习2"
+  ],
+  "checks": [
+    "独立验证P=(2,-3)：在l上，|PA|=5，|PB|=7，和为12=|A1B|，为最小值。",
+    "独立验证典例(1)：取等点B=(0,3/2)、C=(5/3,2/3)，周长=√5/2+5√5/6+2√5/3=2√5，选A。",
+    "独立验证典例(2)：P=(0,-2)、E=(0,-1)时|PF|-|PE|=6-1=5；三角不等式给上界5，故最大值5。",
+    "独立验证尝试练习1：x=7/4时两个根式分别为5/4、15/4，和5，选B。",
+    "独立验证尝试练习2：取k=-√2，M=(6√2/5,8/5)、N=(2√2,0)，G=(√2,1)，|GA|+|GP|=√3+(√6-√3)=√6；且G在y=1上，对称下界为√6。"
+  ],
+  "source": {
+    "digest": "b749ed03ee81d11d4a9f392ca7902560c250f5eeca038d4a31abd8fe2054607f",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 19,
+        "sha256": "09491da0a9ba95df8b4db76e7e5b68d67d76ff424acd739ba9476e0dff891eea"
+      },
+      {
+        "volume": "extension",
+        "page": 20,
+        "sha256": "a6827c3f681b03bde0b205c394a3d329feb07720b9c8b5e0299355bf3f49bd99"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 21113,
+        "completion_tokens_details": {
+          "reasoning_tokens": 18309
+        },
+        "prompt_tokens": 10730,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 31843
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 13348,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 7489,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 20837
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [],
+    "unresolved": []
+  }
+}

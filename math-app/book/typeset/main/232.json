@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 232,
+  "kind": "transcription",
+  "markdown": "2. 为了提高市民参观的体验感，某博物馆需要招募若干志愿者对馆藏文物进行整理. 已知整理所需时长 $y$(单位:时)与招募的志愿者人数 $x$(单位:人)的数据统计如下表：\n\n| 志愿者人数 $x$ | 1 | 2 | 3 | 4 | 5 |\n| --- | --- | --- | --- | --- | --- |\n| 整理时长 $y$ | 70 | $m$ | 50 | 40 | 35 |\n\n(1)若 $\\sum_{i=1}^{5} y_i =250$，求 $y$ 关于 $x$ 的经验回归方程；\n(2)根据(1)中的经验回归方程，若博物馆计划在20小时内完成对文物的整理工作，求博物馆至少需要招募的志愿者人数.\n\n参考公式：经验回归方程 $\\hat y = \\hat b x + \\hat a$ 中斜率和截距的最小二乘估计分别为\n$$ \\hat b = \\frac{\\sum_{i=1}^{n} x_i y_i - n\\bar{x}\\bar{y}}{\\sum_{i=1}^{n} x_i^2 - n\\bar{x}^2}, $$\n$$ \\hat a = \\bar{y} - \\hat b\\bar{x}. $$\n\n考点三 独立性检验 考教衔接\n\n例4 （2025·全国一卷）为研究某疾病与超声波检查结果的关系，从做过超声波检查的人群中随机调查了1 000人，得到如下列联表：\n\n| 组别／超声波检查结果 | 正常 | 不正常 | 合计 |\n| --- | --- | --- | --- |\n| 患该疾病 | 20 | 180 | 200 |\n| 未患该疾病 | 780 | 20 | 800 |\n| 合计 | 800 | 200 | 1 000 |\n\n(1)记超声波检查结果不正常者患该疾病的概率为 $p$，求 $p$ 的估计值；\n(2)根据小概率值 $\\alpha=0.001$ 的独立性检验，分析超声波检查结果是否与患该疾病有关.\n\n附：$\\chi^2 = \\frac{n(ad-bc)^2}{(a+b)(c+d)(a+c)(b+d)}$.\n\n| $P(\\chi^2 \\ge k)$ | 0.050 | 0.010 | 0.001 |\n| --- | --- | --- | --- |\n| $k$ | 3.841 | 6.635 | 10.828 |",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/232.webp",
+    "sha256": "93f46502a597a24841fe39dbeb9e97b168d54e3725b76420a6b2dda56abe97c2"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6505,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 7856
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

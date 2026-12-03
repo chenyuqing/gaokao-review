@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 185,
+  "kind": "transcription",
+  "markdown": "微拓展 / 立体几何中的动态问题\n\n“动态”问题是高考立体几何问题中最具创新意识的题型，它渗透了一些“动态”的点、线、面等元素，给静态的立体几何问题赋予了活力，题意更新颖，同时，由于“动态”的存在，也使立体几何问题更多元化，将立体几何问题与平面几何中的解三角形问题、多边形面积问题以及解析几何问题之间建立桥梁，使得它们之间灵活转化，加强了对学生空间想象能力的考查。\n\n【典例】 (1)在四棱锥 $P-ABCD$ 中，侧面 $PAD$ 为正三角形，底面 $ABCD$ 为正方形，侧面 $PAD \\perp$ 底面 $ABCD$，$M$ 为底面 $ABCD$ 内的一个动点，且满足 $MP=MC$，则点 $M$ 在正方形 $ABCD$ 内的轨迹为 （    ）\n\n![四棱锥 P-ABCD（图内标注 P,D,A,B,C）](figure:fig1)\n\nA. ![选项A：正方形 ABCD 内点 M 的轨迹示意图（图内标注 D,C,A,B,M）](figure:fig2)　B. ![选项B：正方形 ABCD 内点 M 的轨迹示意图（图内标注 D,C,A,B,M）](figure:fig3)\n\nC. ![选项C：正方形 ABCD 内点 M 的轨迹示意图（图内标注 D,C,A,B,M）](figure:fig4)　D. ![选项D：正方形 ABCD 内点 M 的轨迹示意图（图内标注 D,C,A,B,M）](figure:fig5)\n\n(2)(2026·黑龙江模拟)已知正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 $1$，$E$ 为棱 $DD_1$ 的中点，点 $P$ 在面对角线 $BC_1$ 上运动（$P$ 点异于 $B,C_1$ 点），以下说法错误的是 （    ）\n\n![正方体 ABCD-A1B1C1D1，E为DD1中点，P在BC1上（图内标注 A1,B1,C1,D1,A,B,C,D,E,P）](figure:fig6)\n\nA. $BD_1 \\parallel$ 平面 $AEC$\n\nB. $A_1P \\perp B_1D$\n\nC. 直线 $B_1E$ 与平面 $CDD_1C_1$ 所成角的余弦值为 $\\frac{2}{3}$\n\nD. 三棱锥 $P-ACD_1$ 的体积为 $\\frac{1}{6}$\n\n【技法点拨】 解决与几何体有关的动点轨迹问题的方法\n\n(1)几何法：根据平面的性质进行判定。\n\n(2)定义法：转化为平面轨迹问题，用圆锥曲线的定义判定，或用代入法进行计算。\n\n(3)特殊值法：根据空间图形线段长度关系取特殊值或位置进行排除。\n\n【训练】 1. 已知正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 $3$，$P$ 是侧面 $CDD_1C_1$ 上的动点（含边界），且满足 $S_{\\triangle PDA}=2S_{\\triangle PBC}$，则 $P$ 点的轨迹长度为 （    ）\n\n![正方体 ABCD-A1B1C1D1，P在侧面 CDD1C1 上（图内标注 A1,B1,C1,D1,A,B,C,D,P）](figure:fig7)\n\nA. $\\frac{\\sqrt{3}\\pi}{3}$　B. $\\frac{2\\pi}{3}$　C. $\\frac{\\sqrt{5}\\pi}{3}$　D. $\\frac{\\sqrt{6}\\pi}{3}$\n\n2. 已知在矩形 $ABCD$ 中，$AB=3$，$BC=2$，将 $\\triangle CBD$ 沿 $BD$ 折起至 $\\triangle C'BD$。当直线 $C'B$ 与 $AD$ 所成的角最大时，三棱锥 $C'-ABD$ 的体积为 （    ）\n\n![矩形ABCD沿BD折起至△C'BD的示意图（图内标注 C,D,B,A,C',B,D,A）](figure:fig8)\n\nA. $\\frac{\\sqrt{5}}{3}$　B. $\\frac{5\\sqrt{13}}{13}$　C. $\\frac{2\\sqrt{5}}{3}$　D. $\\frac{6\\sqrt{13}}{13}$\n\n温馨提示 巩固提升 → 请做：周测十四",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        307,
+        242,
+        456,
+        323
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/185-fig1.webp",
+      "kind": "source-detail",
+      "width": 313,
+      "height": 246,
+      "sourceDetail": "book/typeset/main/figures/185-fig1.webp",
+      "cropPixels": [
+        505,
+        589,
+        818,
+        835
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        80,
+        330,
+        154,
+        386
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/185-fig2.webp",
+      "kind": "source-detail",
+      "width": 151,
+      "height": 154,
+      "sourceDetail": "book/typeset/main/figures/185-fig2.webp",
+      "cropPixels": [
+        134,
+        799,
+        285,
+        953
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        178,
+        330,
+        251,
+        386
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/185-fig3.webp",
+      "kind": "source-detail",
+      "width": 172,
+      "height": 154,
+      "sourceDetail": "book/typeset/main/figures/185-fig3.webp",
+      "cropPixels": [
+        290,
+        799,
+        462,
+        953
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        276,
+        330,
+        349,
+        386
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/185-fig4.webp",
+      "kind": "source-detail",
+      "width": 151,
+      "height": 159,
+      "sourceDetail": "book/typeset/main/figures/185-fig4.webp",
+      "cropPixels": [
+        465,
+        794,
+        616,
+        953
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        375,
+        330,
+        448,
+        386
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/185-fig5.webp",
+      "kind": "source-detail",
+      "width": 162,
+      "height": 151,
+      "sourceDetail": "book/typeset/main/figures/185-fig5.webp",
+      "cropPixels": [
+        624,
+        802,
+        786,
+        953
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        190,
+        465,
+        352,
+        576
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/185-fig6.webp",
+      "kind": "source-detail",
+      "width": 324,
+      "height": 514,
+      "sourceDetail": "book/typeset/main/figures/185-fig6.webp",
+      "cropPixels": [
+        309,
+        1135,
+        633,
+        1649
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        612,
+        337,
+        800,
+        455
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/185-fig7.webp",
+      "kind": "source-detail",
+      "width": 369,
+      "height": 299,
+      "sourceDetail": "book/typeset/main/figures/185-fig7.webp",
+      "cropPixels": [
+        1045,
+        823,
+        1414,
+        1122
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig8",
+      "bbox": [
+        562,
+        677,
+        858,
+        764
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/185-fig8.webp",
+      "kind": "source-detail",
+      "width": 533,
+      "height": 256,
+      "sourceDetail": "book/typeset/main/figures/185-fig8.webp",
+      "cropPixels": [
+        967,
+        1642,
+        1500,
+        1898
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/185.webp",
+    "sha256": "b034c634c7898f4f320300467610629319a30053b6630742391df4a8f9eae0c0"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 13759,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 15110
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

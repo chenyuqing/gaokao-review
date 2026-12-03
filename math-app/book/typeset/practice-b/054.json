@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 54,
+  "kind": "transcription",
+  "markdown": "10. 若 \\(z=(a-\\sqrt{2})+ai\\) 为纯虚数，其中 \\(a\\in\\mathbf{R}\\)，则 \\(\\frac{a+i}{1+ai}=\\) ________.\n\n11. 如图所示，平行四边形 \\(OABC\\)，顶点 \\(O,A,C\\) 分别对应复数 \\(0,3+2i,-2+4i\\)。向量 \\(\\overrightarrow{CA}\\) 所对应的复数为 ________，向量 \\(\\overrightarrow{OB}\\) 所对应的复数为 ________.\n\n![平行四边形OABC示意图](figure:fig1)\n\n12. 已知复数 \\(z\\) 在复平面内对应的点在第二象限，\\(\\bar z\\) 为 \\(z\\) 的共轭复数，且满足 \\(|z+\\bar z|=|z-\\bar z|=|z|^2\\)，则复数 \\(z=\\) ________.\n\n### B 综合运用\n\n13. 任何一个复数 \\(z=a+bi(a,b\\in\\mathbf{R})\\) 都可以表示成 \\(z=r(\\cos\\theta+i\\sin\\theta)(r\\ge0)\\) 的形式，通常称之为复数的三角形式。法国数学家棣莫弗发现：\\([r(\\cos\\theta+i\\sin\\theta)]^n=r^n(\\cos n\\theta+i\\sin n\\theta)(n\\in\\mathbf{N}^*)\\)，我们称这个结论为棣莫弗定理。则 \\((1-\\sqrt{3}i)^{2025}=\\) （    ）\n\nA. \\(1\\)　　　　B. \\(2^{2025}\\)  \nC. \\(-2^{2025}\\)　　　　D. \\(i\\)\n\n14. (2025·上海卷)已知复数 \\(z\\) 满足 \\(z^2=\\bar z^2\\)，\\(|z|\\le1\\)，则 \\(|z-2-3i|\\) 的最小值是 ________.\n\n15. (15分)已知在复数范围内，关于 \\(x\\) 的一元二次方程 \\(x^2-2x+k=0(k\\in\\mathbf{R})\\) 有两个虚数根 \\(z_1\\) 和 \\(z_2\\)。若 \\(|z_1-z_2|=2\\)，且 \\(z_1\\) 的虚部为正数。\n(1) 求实数 \\(k\\) 的值；(7分)\n(2) 求 \\(\\frac{z_1}{z_2}+\\left(\\frac{z_1}{z_2}\\right)^2+\\left(\\frac{z_1}{z_2}\\right)^3+\\cdots+\\left(\\frac{z_1}{z_2}\\right)^{2025}\\) 的值。(8分)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        785,
+        110,
+        995,
+        255
+      ],
+      "caption": "平行四边形OABC示意图",
+      "src": "book/typeset/practice-b/figures/054-fig1.webp",
+      "kind": "source-detail",
+      "width": 364,
+      "height": 356
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/054.webp",
+    "sha256": "f2e0645b24ef9fcf8f437794a4ff08e1d69c4506a108d29b9f70f26248badb6e"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7695,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6993
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 9046
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

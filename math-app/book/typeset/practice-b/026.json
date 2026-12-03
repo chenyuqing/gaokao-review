@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 26,
+  "kind": "transcription",
+  "markdown": "11. (2026·湖北部分学校模拟)已知函数 \\(f(x)=(x-2)^n,n\\in\\mathbf{N}^{*}\\)，则“\\(n=1\\)”是“\\(f(x)\\)是增函数”的 $(\\quad)$\nA. 充分不必要条件\nB. 必要不充分条件\nC. 充要条件\nD. 既不充分也不必要条件\n\n12. (多选)已知函数 \\(y=f(x)\\) 与 \\(y=f'(x)\\) 的图象如图所示，则关于 \\(g(x)=\\frac{e^x}{f(x)}\\) 的说法正确的是 $(\\quad)$\n\n![函数 \\(y=f(x)\\) 与 \\(y=f'(x)\\) 的图象](figure:fig1)\n\nA. 在区间 \\((0,1)\\) 上单调递增\nB. 在区间 \\((1,4)\\) 上单调递减\nC. 在区间 \\(\\left(1,\\frac{4}{3}\\right)\\) 上单调递减\nD. 在区间 \\(\\left(\\frac{4}{3},4\\right)\\) 上单调递减\n\n13. (13分)(2026·河南模拟)已知 \\(f(x)=e^{ax}\\sin 2x-2ax\\)，且曲线 \\(y=f(x)\\) 在点 \\((0,f(0))\\) 处的切线方程为 \\(2x+y=0\\).\n(1)求 \\(a\\) 的值；(4分)\n(2)设 \\(f(x)\\) 的导函数为 \\(g(x)\\)，求 \\(g(x)\\) 的单调区间.(9分)\n\n### 素养提升\n\n14. (15分)(2025·新乡、驻马店模拟节选)已知函数 \\(f(x)=xe^x-\\frac{a}{2}(x+1)^2\\). 试讨论 \\(f(x)\\) 的单调性.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        405,
+        198,
+        500,
+        280
+      ],
+      "caption": "函数 y=f(x) 与 y=f'(x) 的图象",
+      "src": "book/typeset/practice-b/figures/026-fig1.webp",
+      "kind": "source-detail",
+      "width": 165,
+      "height": 202
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/026.webp",
+    "sha256": "4ca12e9c24cd24a5a68b35aed7adf4667325803a9143aa7d646054822149a584"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 4191,
+      "completion_tokens_details": {
+        "reasoning_tokens": 3690
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 5542
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 139,
+  "kind": "transcription",
+  "markdown": "### 【感悟进阶】求等差数列前 $n$ 项和 $S_n$ 最值的两种方法\n\n- **二次函数法**：当 $d\\ne0$ 时，利用 $S_n=\\frac{d}{2}n^2+\\left(a_1-\\frac{d}{2}\\right)n$，结合二次函数图象的对称轴求最值\n- **邻项变号法**：\n  - 当 $a_1>0,d<0$ 时，满足 $\\begin{cases}a_m\\ge0,\\\\a_{m+1}\\le0\\end{cases}$ 的项数 $m$ 使得 $S_n$ 取得最大值 $S_m$\n  - 当 $a_1<0,d>0$ 时，满足 $\\begin{cases}a_m\\le0,\\\\a_{m+1}\\ge0\\end{cases}$ 的项数 $m$ 使得 $S_n$ 取得最小值 $S_m$\n\n**训练**　1.（多选）（2026·广东模拟）已知公差不为 $0$ 的等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，且 $S_3=9$，$a_3$ 是 $a_1$ 与 $a_4$ 的等比中项，则下列说法正确的是（　　）\n\nA. $a_2=3$\n\nB. $d=-1$\n\nC. 数列 $\\left\\{\\frac{S_n}{n}\\right\\}$ 是递增数列\n\nD. 当 $S_n>0$ 时，$n$ 的最大值为 $8$\n\n2. 已知等差数列 $\\{a_n\\}$ 的项数为奇数，其中所有奇数项和为 $290$，所有偶数项和为 $261$，则该数列的项数为______.\n\n3.（2026·扬州期末）已知数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，$a_1=2$，$S_n=na_{n+1}-2n(n+1)(n\\in\\mathbf{N}^{*})$，则 $S_n=$______.\n\n> **温馨提示**　巩固提升　→　请做：第六章 第2讲\n\n# 第3讲　等比数列\n\n**课标要求**　1. 理解等比数列的概念并掌握其通项公式与前 $n$ 项和公式. 2. 能在具体的问题情境中发现数列的等比关系，并解决相应的问题. 3. 体会等比数列与指数函数的关系.\n\n## 必备知识 · 自主排查\n\n### 知识梳理\n\n1. 等比数列的有关概念\n\n(1) 定义：如果一个数列从 ①______ 起，每一项与它的前一项的比都等于 ②______，那么这个数列叫做等比数列，这个常数叫做等比数列的 ③______，通常用字母 ④______ 表示$(q\\ne0)$，定义的表达式为 $\\frac{a_{n+1}}{a_n}=q$.\n\n(2) 等比中项：如果 $a,G,b$ 成等比数列，那么 ⑤______ 叫做 $a$ 与 $b$ 的等比中项. 即：$G$ 是 $a$ 与 $b$ 的等比中项 $\\Leftrightarrow a,G,b$ 成等比数列 $\\Rightarrow G^2=ab$.\n\n**提醒**　(1) 等比数列中的项不含有 $0$；\n\n(2) 同号的两个数才有等比中项，且等比中项有两个，它们互为相反数.\n\n2. 等比数列的基本公式\n\n(1) 通项公式：$a_n=$ ⑥______.\n\n(2) 前 $n$ 项和公式：\n\n$$S_n=\\begin{cases}\\text{⑦}\\ \\underline{\\qquad}, & q=1,\\\\[4pt]\\text{⑧}\\ \\underline{\\qquad}=\\text{⑨}\\ \\underline{\\qquad}, & q\\ne1.\\end{cases}$$\n\n**提醒**　在求等比数列的前 $n$ 项和时，易忽略 $q=1$ 这一特殊情形.\n\n3. 等比数列的常用性质\n\n已知数列 $\\{a_n\\}$ 是等比数列，$S_n$ 是其前 $n$ 项和.\n\n(1) 通项公式的推广：$a_n=a_m\\cdot q^{n-m}(m,n\\in\\mathbf{N}^{*})$；\n\n(2) 若 $m+n=p+q=2k(m,n,p,q,k\\in\\mathbf{N}^{*})$，则 $a_ma_n=$ ⑩______ $=$ ⑪______；\n\n(3) 若数列 $\\{a_n\\}$，$\\{b_n\\}$（项数相同）都是等比数列，则 $\\{\\lambda a_n\\}(\\lambda\\ne0)$，$\\left\\{\\frac{1}{a_n}\\right\\}$，$\\{a_n^2\\}$，$\\{a_nb_n\\}$，$\\left\\{\\frac{a_n}{b_n}\\right\\}$ 仍然是等比数列；\n\n(4) 在等比数列 $\\{a_n\\}$ 中，等距离取出若干项也构成一个等比数列，即 $a_n,a_{n+k},a_{n+2k},a_{n+3k},\\cdots$ 为等比数列，公比为 $q^k$；\n\n(5) 公比不为 $-1$ 的等比数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，则 $S_n,S_{2n}-S_n,S_{3n}-S_{2n},\\cdots$ 仍成等比数列，其公比为 $q^n$；当公比为 $-1$ 时，$S_n,S_{2n}-S_n,S_{3n}-S_{2n},\\cdots$ 不一定构成等比数列.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/139.webp",
+    "sha256": "dcc72b579432bfa3222385541f56c53c6939cfa0b59ee595b61e7c04a0d09f00"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 19854,
+      "completion_tokens_details": {
+        "reasoning_tokens": 18470
+      },
+      "prompt_tokens": 1951,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 21805
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

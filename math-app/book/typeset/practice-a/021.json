@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 21,
+  "kind": "transcription",
+  "markdown": "第9讲　函数的图象\n\n### A 基础达标\n\n1. 要得到函数 $y=\\frac{x}{x-1}$ 的图象，只需将函数 $y=\\frac{1}{x}$ 的图象（　　）\n\nA. 向右平移 $1$ 个单位长度，再向上平移 $1$ 个单位长度\n\nB. 向右平移 $1$ 个单位长度，再向下平移 $1$ 个单位长度\n\nC. 向左平移 $1$ 个单位长度，再向上平移 $1$ 个单位长度\n\nD. 向左平移 $1$ 个单位长度，再向下平移 $1$ 个单位长度\n\n2. （2025·天津卷）已知函数 $y=f(x)$ 的图象如图所示，则 $f(x)$ 的解析式可能为（　　）\n\n![题2函数图象](figure:fig1)\n\nA. $f(x)=\\frac{x}{1-\\lvert x\\rvert}$\n\nB. $f(x)=\\frac{x}{\\lvert x\\rvert-1}$\n\nC. $f(x)=\\frac{\\lvert x\\rvert}{1-x^2}$\n\nD. $f(x)=\\frac{\\lvert x\\rvert}{x^2-1}$\n\n3. 如图，已知函数 $y=\\lvert x\\rvert$ 的图象与函数 $y=\\lvert x-m\\rvert$ 的图象关于直线 $x=1$ 对称，则 $m=$（　　）\n\n![题3绝对值函数图象](figure:fig2)\n\nA. $0.5$\n\nB. $1$\n\nC. $1.5$\n\nD. $2$\n\n4. （2026·福州质检）若函数 $f(x)=x^a,x\\in(0,+\\infty)$ 的图象如图所示，则函数 $g(x)=\\log_a x+\\log_a(2-x)$ 的图象大致为（　　）\n\n![题4幂函数图象](figure:fig3)\n\nA. ![题4选项A图象](figure:fig4)\n\nB. ![题4选项B图象](figure:fig5)\n\nC. ![题4选项C图象](figure:fig6)\n\nD. ![题4选项D图象](figure:fig7)\n\n5. 已知函数 $f(x)=\\frac{\\lvert x\\rvert+x}{2}+1,g(x)=f(x-2)+1$，则不等式 $f(x)<g(x)$ 的解集为（　　）\n\nA. $(-\\infty,1)$\n\nB. $(1,2)$\n\nC. $(1,+\\infty)$\n\nD. $(2,+\\infty)$\n\n6. （多选）设函数 $f(x)=\\ln x$，则下列说法正确的是（　　）\n\nA. 函数 $f(x)$ 的图象与函数 $y=\\ln(-x)$ 的图象关于 $x$ 轴对称\n\nB. 函数 $f(\\lvert x\\rvert)$ 的图象关于 $y$ 轴对称\n\nC. 函数 $\\lvert f(x+1)\\rvert$ 在 $(0,+\\infty)$ 上单调递增\n\nD. $\\left\\lvert f\\left(\\frac{1}{3}\\right)\\right\\rvert<\\left\\lvert f(4)\\right\\rvert$\n\n7. 已知函数 $f(x)$ 是定义在 $\\mathbb{R}$ 上的奇函数，且当 $x\\ge 0$ 时，$f(x)=x^2-x$。若 $f(a)<4+f(-a)$，则实数 $a$ 的取值范围是__________。\n\n8. 函数 $f(x)=\\frac{x+1}{x}$ 的图象与直线 $y=kx+1$ 交于不同的两点 $(x_1,y_1),(x_2,y_2)$，则 $y_1+y_2=$__________。\n\n9. （13分）如图所示是函数 $F(x)$ 的图象，由指数函数 $f(x)=a^x$ 与幂函数 $g(x)=x^b$ “拼接”而成。\n\n![题9函数图象](figure:fig8)\n\n（1）求 $F(x)$ 的解析式；（6分）\n\n（2）若方程 $F(x-2026)-t^2-\\frac{1}{2}t=0$ 存在实数解，求 $t$ 的取值范围。（7分）",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        342,
+        413,
+        490,
+        514
+      ],
+      "caption": "题2函数图象",
+      "src": "book/typeset/practice-a/figures/021-fig1.webp",
+      "kind": "source-detail",
+      "width": 257,
+      "height": 248
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        343,
+        563,
+        490,
+        643
+      ],
+      "caption": "题3关于直线x=1对称的两个绝对值函数图象",
+      "src": "book/typeset/practice-a/figures/021-fig2.webp",
+      "kind": "source-detail",
+      "width": 255,
+      "height": 196
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        357,
+        654,
+        481,
+        745
+      ],
+      "caption": "题4幂函数图象",
+      "src": "book/typeset/practice-a/figures/021-fig3.webp",
+      "kind": "source-detail",
+      "width": 215,
+      "height": 224
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        102,
+        766,
+        187,
+        845
+      ],
+      "caption": "题4选项A图象",
+      "src": "book/typeset/practice-a/figures/021-fig4.webp",
+      "kind": "source-detail",
+      "width": 148,
+      "height": 194
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        202,
+        766,
+        296,
+        845
+      ],
+      "caption": "题4选项B图象",
+      "src": "book/typeset/practice-a/figures/021-fig5.webp",
+      "kind": "source-detail",
+      "width": 163,
+      "height": 194
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        304,
+        766,
+        391,
+        845
+      ],
+      "caption": "题4选项C图象",
+      "src": "book/typeset/practice-a/figures/021-fig6.webp",
+      "kind": "source-detail",
+      "width": 151,
+      "height": 194
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        405,
+        766,
+        490,
+        845
+      ],
+      "caption": "题4选项D图象",
+      "src": "book/typeset/practice-a/figures/021-fig7.webp",
+      "kind": "source-detail",
+      "width": 148,
+      "height": 194
+    },
+    {
+      "id": "fig8",
+      "bbox": [
+        790,
+        416,
+        924,
+        527
+      ],
+      "caption": "题9函数F(x)的分段图象",
+      "src": "book/typeset/practice-a/figures/021-fig8.webp",
+      "kind": "source-detail",
+      "width": 233,
+      "height": 272
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/021.webp",
+    "sha256": "a0874ea6ac6a2a1adbc98570b3fa124ce62a4afd9683256b1cd9911b4ea2b7dd"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 10043,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8798
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 14511
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

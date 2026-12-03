@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 170,
+  "kind": "transcription",
+  "markdown": "# 第 6 讲 几何法求空间角与距离\n\n**课标要求** 1. 了解异面直线所成的角、直线与平面所成的角及平面与平面所成的角及这些角的范围. 2. 会用平移法、构造法作出所求空间角的平面角,并能使用解三角形的相关知识求出相应角. 3. 了解点到线、点到面、线到面、面到面的距离的概念,并能解决相关的距离问题.\n\n### 必备知识·自主排查\n\n#### 知识梳理\n\n1. 异面直线所成的角\n(1)定义:设 $a, b$ 是两条异面直线,经过空间 $\\boxed{1}$ $O$ 分别作直线 $a' // a, b' // b$,把 $a'$ 与 $b'$ 所成的 $\\boxed{2}$ 叫做异面直线 $a$ 与 $b$ 所成的角(或夹角).\n(2)取值范围: $\\boxed{3}$.\n\n2. 直线和平面所成的角\n(1)定义:平面的一条斜线和它在平面上的射影所成的角,叫做这条直线和这个平面所成的角.\n一条直线垂直于平面,则它们所成的角是 $\\frac{\\pi}{2}$; 一条直线和平面平行或在平面内,则它们所成的角是 $0$.\n(2)取值范围: $\\boxed{4}$.\n\n3. 二面角\n(1)定义:从一条直线出发的两个半平面所组成的图形叫做二面角.\n(2)二面角的平面角\n若有 ①$O \\in l$, ②$OA \\subset \\alpha, OB \\subset \\beta$, ③$OA \\perp l, OB \\perp l$, 则二面角 $\\alpha\\text{-}l\\text{-}\\beta$ 的平面角是 $\\angle AOB$.\n![二面角的平面角示意图](figure:fig1)\n(3)二面角的平面角 $\\alpha$ 的取值范围: $\\boxed{5}$.\n\n4. 空间距离\n(1)点到平面的距离:过一点作垂直于已知平面的直线,则该点与垂足间的线段,叫做这个点到该平面的垂线段,垂线段的长度叫做这个点到该平面的 $\\boxed{6}$.\n(2)直线到平面的距离:一条直线与一个平面平行时,这条直线上 $\\boxed{7}$ 一点到这个平面的距离,叫做这条直线到这个平面的距离.\n(3)两个平行平面间的距离:如果两个平面平行,那么其中一个平面内的 $\\boxed{8}$ 一点到另一个平面的距离都 $\\boxed{9}$,我们把它叫做这两个平行平面间的距离.\n\n#### 自我诊断\n\n1. 直线 $l$ 与平面 $\\alpha$ 相交,$A, B$ 在 $l$ 上,$AB=4$, $AB$ 在 $\\alpha$ 内的射影长为 $2\\sqrt{2}$,则 $l$ 与 $\\alpha$ 所成的角为( )\nA. $\\frac{\\pi}{6}$\nB. $\\frac{\\pi}{4}$\nC. $\\frac{\\pi}{3}$\nD. $\\frac{\\pi}{2}$\n\n2. 如图,在正方体 $ABCD-A_1B_1C_1D_1$ 中,异面直线 $A_1C_1$ 与 $BC$ 所成的角是( )\nA. $30^{\\circ}$\nB. $45^{\\circ}$\nC. $60^{\\circ}$\nD. $90^{\\circ}$\n![正方体ABCD-A1B1C1D1](figure:fig2)\n\n3. (多选)如图,在四面体 $ABCD$ 中,$AD \\perp$ 平面 $BCD$, $BC \\perp CD$,则下列叙述中正确的是( )\nA. 线段 $AD$ 的长是点 $A$ 到平面 $BCD$ 的距离\nB. 线段 $AC$ 的长是点 $A$ 到直线 $BC$ 的距离\nC. $\\angle ABD$ 是二面角 $A\\text{-}BC\\text{-}D$ 的一个平面角\nD. $\\angle ACD$ 是直线 $AC$ 与平面 $BCD$ 所成的角\n![四面体ABCD](figure:fig3)\n\n4. 在长方体 $ABCD-A_1B_1C_1D_1$ 中,$AB=4, BC=3, BB_1=2$,那么 $BC$ 到平面 $ADD_1A_1$ 的距离为_______;平面 $AA_1B_1B$ 和平面 $DD_1C_1C$ 的距离为_______.\n\n5. 如图,在直三棱柱 $ABC-A_1B_1C_1$ 中,底面三角形是等边三角形,且 $AB=\\sqrt{3}, AA_1=\\frac{3}{2}$,则二面角 $A_1\\text{-}BC\\text{-}A$ 的大小为_______.\n![直三棱柱ABC-A1B1C1](figure:fig4)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        374,
+        677,
+        486,
+        725
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/170-fig1.svg",
+      "kind": "source-trace",
+      "width": 229,
+      "height": 128,
+      "sourceDetail": "book/typeset/main/figures/170-fig1.webp",
+      "cropPixels": [
+        635,
+        1658,
+        864,
+        1786
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "00ff17ea93b779e05328869b78b8078a8a290c3094799027db366b44af58af71"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        813,
+        477,
+        931,
+        563
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/170-fig2.svg",
+      "kind": "source-trace",
+      "width": 218,
+      "height": 221,
+      "sourceDetail": "book/typeset/main/figures/170-fig2.webp",
+      "cropPixels": [
+        1404,
+        1167,
+        1622,
+        1388
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "c2ce32f98c9df626f56c31e8c964d870b4527a9dff0f41badbb2a9597b44f1ee"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        783,
+        581,
+        927,
+        691
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/170-fig3.svg",
+      "kind": "source-trace",
+      "width": 260,
+      "height": 285,
+      "sourceDetail": "book/typeset/main/figures/170-fig3.webp",
+      "cropPixels": [
+        1355,
+        1422,
+        1615,
+        1707
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "c9b30bb72c2efd1653373bd29524d941242bfe287a16adf0ad6c7bea98337ea2"
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        818,
+        851,
+        926,
+        942
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/170-fig4.svg",
+      "kind": "source-trace",
+      "width": 197,
+      "height": 234,
+      "sourceDetail": "book/typeset/main/figures/170-fig4.webp",
+      "cropPixels": [
+        1416,
+        2085,
+        1613,
+        2319
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "11f77fe45ab1fcc5e0d93bb33a482e68ea0c87eac7425494a6d447e40b3a6f39"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/170.webp",
+    "sha256": "b2162d9d4f300cbfdc5fd1db9ac039b5822fe8a7322a8e891ee5477d752660f9"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 1373,
+      "total_tokens": 2804,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

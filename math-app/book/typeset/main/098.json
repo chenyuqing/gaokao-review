@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 98,
+  "kind": "transcription",
+  "markdown": "自我诊断\n\n1. 判断正误（正确的打“√”，错误的打“×”）\n（1）余弦函数 $y=\\cos x$ 图象的对称轴是 $y$ 轴。$\\quad(\\quad)$\n（2）正切函数 $y=\\tan x$ 在定义域内是增函数。$\\quad(\\quad)$\n（3）已知 $y=k\\sin x+1$，$x\\in\\mathbb{R}$，则 $y$ 的最大值为 $k+1$。$\\quad(\\quad)$\n（4）$y=\\sin\\lvert x\\rvert$ 是偶函数。$\\quad(\\quad)$\n\n2.（必修第一册 $P_{212}$ 例6改编）函数 $y=2\\tan\\left(3x+\\frac{\\pi}{6}\\right)$ 的定义域是$\\quad(\\quad)$\nA. $\\left\\{x\\mid x\\ne\\frac{\\pi}{2}+k\\pi,k\\in\\mathbb{Z}\\right\\}$\nB. $\\left\\{x\\mid x\\ne\\frac{\\pi}{12}+k\\pi,k\\in\\mathbb{Z}\\right\\}$\nC. $\\left\\{x\\mid x\\ne\\frac{\\pi}{6}+\\frac{k\\pi}{3},k\\in\\mathbb{Z}\\right\\}$\nD. $\\left\\{x\\mid x\\ne\\frac{\\pi}{9}+\\frac{k\\pi}{3},k\\in\\mathbb{Z}\\right\\}$\n\n3.（多选）已知函数 $f(x)=\\sin\\left(x-\\frac{\\pi}{2}\\right)$，下列结论正确的是$\\quad(\\quad)$\nA. 函数 $f(x)$ 的最小正周期为 $2\\pi$\nB. 函数 $f(x)$ 在区间 $\\left[0,\\frac{\\pi}{2}\\right]$ 上单调递增\nC. 函数 $f(x)$ 的图象关于 $y$ 轴对称\nD. 函数 $f(x)$ 是奇函数\n\n4. 函数 $y=3\\sin\\left(ax+\\frac{\\pi}{6}\\right)$ 的最小正周期是 $\\pi$，则 $a=$________.\n\n5.（用结论）已知函数 $f(x)=5\\sin\\left(4x+\\frac{\\varphi}{2}\\right)(0<\\varphi<2\\pi)$ 为偶函数，则 $\\varphi=$________.\n\n第1课时 三角函数的图象与性质（一）\n\n考点一 三角函数的定义域\n\n例1 函数 $y=\\sqrt{\\sin x-\\cos x}$ 的定义域为________.\n\n【感悟进阶】（1）求三角函数的定义域一般可归结为解三角不等式（或等式）.\n（2）求三角函数的定义域经常借助两个工具：三角函数线和三角函数的图象，有时也利用数轴.\n（3）对于求较为复杂的三角函数的定义域问题，应先列出不等式（组）分别求解，然后利用数轴或三角函数线求交集.\n易错点 解三角不等式时要注意周期，且 $k\\in\\mathbb{Z}$ 不可忽略.\n\n训练 1. 函数 $f(x)=\\frac{\\tan 2x}{\\tan x}$ 的定义域为$\\quad(\\quad)$\nA. $\\left\\{x\\mid x\\ne\\frac{k\\pi}{4},k\\in\\mathbb{Z}\\right\\}$\nB. $\\left\\{x\\mid x\\ne k\\pi+\\frac{\\pi}{2},k\\in\\mathbb{Z}\\right\\}$\nC. $\\left\\{x\\mid x\\ne k\\pi+\\frac{\\pi}{4},k\\in\\mathbb{Z}\\right\\}$\nD. $\\left\\{x\\mid x\\ne k\\pi-\\frac{\\pi}{4},k\\in\\mathbb{Z}\\right\\}$\n\n2. 函数 $y=\\lg(2\\sin x+1)$ 的定义域为$\\quad(\\quad)$\nA. $\\left\\{x\\mid k\\pi-\\frac{\\pi}{6}<x<k\\pi+\\frac{5\\pi}{6},k\\in\\mathbb{Z}\\right\\}$\nB. $\\left\\{x\\mid k\\pi-\\frac{\\pi}{6}<x<k\\pi+\\frac{7\\pi}{6},k\\in\\mathbb{Z}\\right\\}$\nC. $\\left\\{x\\mid 2k\\pi-\\frac{\\pi}{6}<x<2k\\pi+\\frac{5\\pi}{6},k\\in\\mathbb{Z}\\right\\}$\nD. $\\left\\{x\\mid 2k\\pi-\\frac{\\pi}{6}<x<2k\\pi+\\frac{7\\pi}{6},k\\in\\mathbb{Z}\\right\\}$\n\n考点二 三角函数的单调性　考教衔接\n\n例2（2025·全国二卷）已知函数 $f(x)=\\cos(2x+\\varphi)(0\\le\\varphi<\\pi)$，$f(0)=\\frac{1}{2}$.\n（1）求 $\\varphi$；\n（2）设函数 $g(x)=f(x)+f\\left(x-\\frac{\\pi}{6}\\right)$，求 $g(x)$ 的值域和单调区间.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/098.webp",
+    "sha256": "693cb7073f68845ae84c9525e0d126d22e8366d7b1860568c7cb9f750b6e1d44"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9790,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 11141
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

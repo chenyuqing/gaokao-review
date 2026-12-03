@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 147,
+  "kind": "transcription",
+  "markdown": "又 $M$ 为 $PD$ 上靠近 $P$ 的三等分点，\n所以 $V_{\\text{三棱锥 }M-ADC}=\\frac{2}{3}V_{\\text{三棱锥 }P-ADC}$，\n则 $V_{\\text{三棱锥 }M-ACP}=V_{\\text{三棱锥 }P-ADC}-V_{\\text{三棱锥 }M-ADC}$\n$=\\frac{1}{3}V_{\\text{三棱锥 }P-ADC}=\\frac{2}{3}$。\n\n14.解析：先证明一个结论：\n如果平面 $\\alpha\\perp$ 平面 $\\gamma$，平面 $\\beta\\perp$ 平面 $\\gamma$，平面 $\\alpha\\cap\\beta=l$，则 $l\\perp\\gamma$。\n证明如下：设 $\\alpha\\cap\\gamma=a,\\beta\\cap\\gamma=b$，在平面 $\\gamma$ 取一点 $O,O\\notin a,O\\notin b$，在平面 $\\gamma$ 内过 $O$ 作直线 $m$，使得 $m\\perp a$，作直线 $n$，使得 $n\\perp b$，易证 $m\\perp\\alpha,n\\perp\\beta$，而 $l\\subset\\alpha,l\\subset\\beta$，故 $m\\perp l,n\\perp l$，而 $m\\cap n=O,m,n\\subset\\gamma$，故 $l\\perp\\gamma$。\n下面回问题。\n\n![图1 多面体示意图](figure:fig1)\n\n连接 $BE$，因为 $AB\\perp BC$ 且 $AF\\parallel BC$，故 $AF\\perp AB$。同理 $BC\\perp CD,EF\\perp ED$，而 $AB=BC=8,AF=CD=4$，故直角梯形 $ABEF$ 与直角梯形 $CBED$ 全等，故 $\\angle BEF=\\angle BED=45^\\circ$。\n在直角梯形 $ABEF$ 中，过点 $B$ 作 $BP\\perp EF$，垂足为 $P$，则四边形 $ABPF$ 为矩形，且 $\\triangle BPE$ 为以 $\\angle BPE$ 为直角的等腰直角三角形，故 $EF=FP+PE=AB+BP=AB+AF=12$。\n平面 $AFR\\perp$ 平面 $ABEF$，平面 $AFR\\cap$ 平面 $ABEF=AF$，$AF\\perp AB$，$AB\\subset$ 平面 $ABEF$，故 $AB\\perp$ 平面 $AFR$。取 $AF$ 的中点为 $M$，$BE$ 的中点为 $U$，$CD$ 的中点为 $V$，连接 $RM,MU,SU,UV,TV$，则 $MU\\parallel RS$，同理可证 $RM\\perp$ 平面 $ABEF$，而 $RM\\subset$ 平面 $RMUS$，故平面 $RMUS\\perp$ 平面 $ABEF$，同理平面 $VUST\\perp$ 平面 $ABEF$，而平面 $RMUS\\cap$ 平面 $VUST=SU$，故 $SU\\perp$ 平面 $ABEF$，故 $RM\\parallel SU$，故四边形 $RMUS$ 为平行四边形，故 $MU=RS=\\frac{1}{2}\\times(8+12)=10$。\n在平面 $ABSR$ 中过点 $B$ 作 $BH\\parallel AR$，交 $RS$ 于点 $H$。连接 $HP$。\n\n![图2 几何体示意图](figure:fig2)\n\n则四边形 $ABHR$ 为平行四边形，且 $RH\\parallel AB,RH=AB$，故 $RH\\parallel FP,RH=FP$，故四边形 $RHPF$ 为平行四边形，而 $BH\\perp AB,BP\\perp AB,BP\\cap BH=B,BP,BH\\subset$ 平面 $BHP$，故 $AB\\perp$ 平面 $BHP$，故平面 $AFR\\parallel$ 平面 $BHP$，而 $AR=BH,RF=HP,AF=BP$，故 $\\triangle ARF\\cong\\triangle BHP$，故几何体 $ARF-BHP$ 为直三棱柱，\n而 $S_{\\triangle ARF}=\\frac{1}{2}\\times4\\times\\sqrt{\\left(\\frac{5}{2}\\right)^2-2^2}=3$，\n故 $V_{\\text{棱柱 }ARF-BHP}=8\\times3=24$。因为 $AB\\parallel EF$，故 $EF\\perp$ 平面 $ARF$，而 $EF\\subset$ 平面 $RSEF$，故平面 $ARF\\perp$ 平面 $RSEF$，在平面 $ARF$ 中过 $A$ 作 $AG\\perp RF$，垂足为 $G$，同理可证 $AG\\perp$ 平面 $RSEF$，而 $\\frac{1}{2}AG\\times RF=3$，故 $AG=\\frac{12}{5}$。\n\n故 $V_{\\text{四棱锥 }H-HPES}=\\frac{1}{3}\\times\\frac{12}{5}\\times\\frac{1}{2}\\times(2+4)\\times\\frac{5}{2}=6$【待核对】，由对称性可得该多面体的体积为 $2\\times(24+6)=60$。\n答案：60\n\n## 第2讲 培优课——球的切、接\n\n1.解析：选C。易知截面是一个非等边的等腰三角形，排除A，D；等腰三角形的底边是正三棱锥的一条棱，这条棱不可能与内切球有交点，所以排除B；而等腰三角形的两条腰正好是正三棱锥两个面的中线，且经过内切球在两个面上的切点，故选C。\n\n2.解析：选C。由题意作图如图，过点 $O$ 作平面 $ABC$ 的垂线，垂足为 $M$。连接 $OA,AM$。\n因为 $AB=3,AC=4,AB\\perp AC$，所以 $BC=5,M$ 为 $BC$ 的中点，又 $AM=\\frac{1}{2}BC=\\frac{5}{2},OM=\\frac{1}{2}AA_1=6$，所以球 $O$ 的半径为 $OA=\\sqrt{\\left(\\frac{5}{2}\\right)^2+6^2}=\\frac{13}{2}$。\n\n![图3 圆柱与球示意图](figure:fig3)\n\n3.解析：选B。对于A，由于正方体的棱长为 $10\\text{ cm}$，故圆柱或圆锥底面圆最大为正方体底面的内切圆，故半径最大为 $5\\text{ cm}$，圆柱或圆锥的高最大不超过 $10\\text{ cm}$，故A错误；B正确；正方体的内切球的半径为 $5\\text{ cm}$，为正方体内最大的球，故C错误；正方体的面对角线的长度为 $10\\sqrt2\\text{ cm}$，故棱长不超过 $10\\sqrt2\\text{ cm}$，D错误。\n\n4.解析：选A。方法一：由题意知，圆锥的母线长 $l=4$，圆锥的底面周长 $C=\\frac{1}{4}\\times2\\pi\\times4=2\\pi$，所以圆锥的底面半径 $R=1$。圆锥与其内切球的轴截面如图，$OE\\perp AC,AD\\perp BC,AC=4,CD=1$，则 $CE=CD=1$。在 $\\text{Rt}\\triangle ADC$ 中，$AD=\\sqrt{4^2-1^2}=\\sqrt{15}$。在 $\\text{Rt}\\triangle AOE$ 中，$OE^2=AO^2-AE^2=(AD-OD)^2-(AC-CE)^2=(\\sqrt{15}-OE)^2-(4-1)^2$，解得 $OE=\\frac{\\sqrt{15}}{5}$，所以圆锥内切球的表面积为 $4\\pi\\times\\left(\\frac{\\sqrt{15}}{5}\\right)^2=\\frac{12\\pi}{5}$。\n方法二（利用面积相等求三角形内切圆半径）：如图一，由方法一知 $AB=AC=4,BC=2,AD=\\sqrt{15}$。设内切球的半径为 $r$，则 $\\frac{1}{2}(AB+AC+BC)r=\\frac{1}{2}BC\\cdot AD$，所以 $\\frac{1}{2}(4+4+2)r=\\frac{1}{2}\\times2\\times\\sqrt{15}$，解得 $r=\\frac{\\sqrt{15}}{5}$，所以圆锥内切球的表面积为 $4\\pi\\times\\left(\\frac{\\sqrt{15}}{5}\\right)^2=\\frac{12\\pi}{5}$。\n\n![图4 圆锥轴截面示意图](figure:fig4)\n\n5.解析：选C。设正四面体的内切球的半径为 $r$，则 $4\\pi r^2=4\\pi$，所以 $r=1$。设正四面体的外接球的半径为 $R$，正四面体的棱长为 $a$，则正四面体的高为 $\\sqrt{a^2-\\left(\\frac{2}{3}\\times\\frac{\\sqrt3}{2}a\\right)^2}=\\frac{\\sqrt6}{3}a$，\n\n则 $R^2=\\left(\\frac{2}{3}\\times\\frac{\\sqrt3}{2}a\\right)^2+r^2$，且 $R+r=\\frac{\\sqrt6}{3}a$，\n解得 $R=\\frac{\\sqrt6}{4}a,r=\\frac{\\sqrt6}{12}a$，所以 $R=3r$，又 $r=1$，\n所以 $R=3$，所以该正四面体的外接球的体积为 $\\frac{4}{3}\\pi R^3=36\\pi$。\n\n6.解析：选C。取 $BC$ 的中点 $M$，$PA$ 的中点 $O$，连接 $PM,AM,OM$。\n设 $BC=a$，外接球的半径为 $R$，则 $PM=AM=\\frac{\\sqrt3}{2}a$。\n因为 $\\angle PBA=\\angle PCA=90^\\circ$，所以 $PA=\\sqrt2 a$，且 $PA$ 为三棱锥 $P-ABC$ 外接球的直径。\n因为 $BC\\perp PM,BC\\perp AM,PM\\cap AM=M$，$PM,AM\\subset$ 平面 $PAM$，所以 $BC\\perp$ 平面 $PAM$，所以由 $V_{\\text{三棱锥 }P-ABC}=18\\sqrt2$ 可得 $\\frac{1}{3}BC\\cdot S_{\\triangle PAM}=18\\sqrt2$，$\\frac{1}{3}a\\cdot \\frac{1}{2}\\times\\sqrt2 a\\cdot\\sqrt{\\left(\\frac{\\sqrt3}{2}a\\right)^2-\\left(\\frac{\\sqrt2}{2}a\\right)^2}=18\\sqrt2$，所以 $a^3=216$，解得 $a=6$，所以 $PA=2R=6\\sqrt2$，即 $R=3\\sqrt2$，所以三棱锥 $P-ABC$ 的外接球的表面积 $S=4\\pi R^2=72\\pi$。\n\n![图5 三棱锥外接球示意图](figure:fig5)\n\n7.解析：选B。如图，作出圆台的轴截面，要使球的表面积最大，则球需要与 $AD,CD,BC$ 相切。设圆 $O$ 的半径为 $R$，则 $OE=OF=R$。因为 $OE\\perp CD,OF\\perp BC$，所以 $\\triangle OCE\\cong\\triangle OCF$，作 $BH\\perp CD$，连接 $OB$，延长 $EO$ 交 $AB$ 于点 $G$，因为 $BG=1,CE=4$，所以 $CH=3$，而 $BH=3\\sqrt3$，由勾股定理得 $BC=\\sqrt{(3\\sqrt3)^2+3^2}=6$，则 $OG=3\\sqrt3-R$。且 $OB^2=BG^2+OG^2=1^2+(3\\sqrt3-R)^2$，而 $BF=BC-CF=BC-CE=2$，即 $(3\\sqrt3-R)^2+1^2=R^2+2^2$，解得 $R=\\frac{4\\sqrt3}{3}$，则该球的表面积的最大值为 $S=4\\pi R^2=4\\pi\\times\\frac{16\\times3}{9}=\\frac{64\\pi}{3}$。\n\n![图6 圆台轴截面示意图](figure:fig6)\n\n8.解析：因为 $3^2+4^2=5^2$，所以底面是斜边为5的直角三角形，设其内切圆的半径为 $r$，三棱柱的高为 $h$，由等面积法得 $\\frac12\\times(3+4+5)r=\\frac12\\times3\\times4$，解得 $r=1$。如果该三棱柱存在内切球，那么 $h=2r=2$，所以该三棱柱的体积为 $\\frac12\\times3\\times4\\times2=12$。\n答案：12\n\n9.解析：因为球心在正四棱台的一个底面上，设球心所在底面为下底面，正四棱台的高为3，球半径为5，如图。设上底面边长为 $a$，则上底面中心到顶点距离为 $\\frac{\\sqrt2}{2}a$，根据勾股定理得 $\\left(\\frac{\\sqrt2}{2}a\\right)^2+3^2=5^2$，\n\n![图7 正四棱台示意图](figure:fig7)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        35,
+        125,
+        250,
+        225
+      ],
+      "caption": "多面体示意图",
+      "src": "book/typeset/answers/figures/147-fig1.webp",
+      "kind": "source-detail",
+      "width": 373,
+      "height": 246
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        140,
+        255,
+        245,
+        345
+      ],
+      "caption": "几何体示意图",
+      "src": "book/typeset/answers/figures/147-fig2.webp",
+      "kind": "source-detail",
+      "width": 183,
+      "height": 221
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        465,
+        170,
+        560,
+        265
+      ],
+      "caption": "圆柱与球示意图",
+      "src": "book/typeset/answers/figures/147-fig3.webp",
+      "kind": "source-detail",
+      "width": 165,
+      "height": 233
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        465,
+        335,
+        560,
+        445
+      ],
+      "caption": "圆锥轴截面示意图",
+      "src": "book/typeset/answers/figures/147-fig4.webp",
+      "kind": "source-detail",
+      "width": 165,
+      "height": 270
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        790,
+        110,
+        910,
+        215
+      ],
+      "caption": "三棱锥外接球示意图",
+      "src": "book/typeset/answers/figures/147-fig5.webp",
+      "kind": "source-detail",
+      "width": 209,
+      "height": 258
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        805,
+        320,
+        915,
+        420
+      ],
+      "caption": "圆台轴截面示意图",
+      "src": "book/typeset/answers/figures/147-fig6.webp",
+      "kind": "source-detail",
+      "width": 191,
+      "height": 246
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        805,
+        890,
+        915,
+        985
+      ],
+      "caption": "正四棱台示意图",
+      "src": "book/typeset/answers/figures/147-fig7.webp",
+      "kind": "source-detail",
+      "width": 191,
+      "height": 233
+    }
+  ],
+  "uncertain": [
+    "左中栏交界处四棱锥下标 H-HPES 字迹模糊",
+    "左栏第二幅几何图标签略模糊",
+    "右栏第5题开头 R 的上标是否为2略模糊"
+  ],
+  "source": {
+    "asset": "book/answers/pages/147.webp",
+    "sha256": "25aaca8add644b10b97c66c07cbbc1f43db37aedcd6881e3d2ac75cac9a77ce1"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19484,
+      "completion_tokens_details": {
+        "reasoning_tokens": 15956
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 20835
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

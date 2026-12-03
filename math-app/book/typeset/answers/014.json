@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 14,
+  "kind": "transcription",
+  "markdown": "(3)原式$=\\frac{\\lg 3}{\\lg 2}\\times\\frac{3\\lg 2}{\\lg 3}+3^{\\frac{1}{2}\\log_3 4}=3+3^{\\log_3 2}=3+2=5.$\n\n[训练]\n\n1. 解析：选D. 因为$\\log_2(\\log_3 x)=\\log_3(\\log_2 y)=1$，所以$\\log_3 x=2,\\log_2 y=3$，所以$x+y=3^2+2^3=9+8=17$.\n\n2. 解析：原式$=3+\\log_5 6-\\log_5 3=3+\\log_5 2=3+\\frac{1}{2}=\\frac{7}{2}$.\n\n答案：$\\frac{7}{2}$\n\n[考点四]\n\n[例4][解析] （1）因为$2^m=9^n=6$，则$m=\\log_2 6,n=\\log_9 6$，所以$\\frac{1}{m}=\\log_6 2,\\frac{1}{n}=\\log_6 9$.\n\n因此$\\frac{1}{m}+\\frac{1}{2n}=\\log_6 2+\\frac{1}{2}\\log_6 9=\\log_6(2\\times 9^{\\frac{1}{2}})=1$.\n\n（2）由题意得训练数据量$N$从$10^6$个单位增加到$1.024\\times10^9$个单位时，训练时间增加20小时，即$k\\cdot\\log_2(1.024\\times10^9)-k\\cdot\\log_2 10^6=k\\cdot\\log_2 1024=10k=20$，解得$k=2$. 则$T=2\\log_2 N$. 所以当训练数据量$N$从$1.024\\times10^9$个单位增加到$4.096\\times10^9$个单位时，训练时间增加$2\\log_2(4.096\\times10^9)-2\\log_2(1.024\\times10^9)=2\\log_2 4=4$（小时）.\n\n[答案] （1）C （2）B\n\n[训练]\n\n1. 解析：选B. 依题意，得$10\\%=m\\cdot a^{10},20\\%=m\\cdot a^{20}$，解得$m=\\frac{1}{20},a^{10}=2$. 当$h=40\\%$时，$40\\%=\\frac{1}{20}\\cdot a^t$，即$40\\%=\\frac{1}{20}\\cdot a^{10}\\cdot a^{t-10}$，解得$a^{t-10}=4=(a^{10})^2=a^{20}$，于是得$t-10=20$，解得$t=30$，所以这种水果采摘后30天失去40%新鲜度.\n\n2. 解析：因为$\\log_a b+4\\log_b a=4$，所以$\\log_a b+\\frac{4}{\\log_a b}=4$. 可得$(\\log_a b-2)^2=0$，所以$\\log_a b=2$，即$a^2=b$，所以$\\frac{a^2}{2b}=\\frac{a^2}{2a^2}=\\frac{1}{2}$.\n\n答案：$\\frac{1}{2}$\n\n一题一课  三类特殊函数\n\n[探究一]\n\n[例1][解] $f(x)=2x-1+\\frac{4}{2x-1}-4$，令$2x-1=m$，因为$1\\le x\\le3$，所以$1\\le m\\le5$，则$f(x)$可化为$h(m)=m+\\frac{4}{m}-4,m\\in[1,5]$.\n\n由对勾函数的性质，可得$h(m)$在$[1,2]$上单调递减，在$[2,5]$上单调递增，所以$f(x)$在$\\left[1,\\frac{3}{2}\\right)$上单调递减，在$\\left(\\frac{3}{2},3\\right]$上单调递增，$f(1)=1,f\\left(\\frac{3}{2}\\right)=0,f(3)=\\frac{9}{5}$. 综上可得，$f(x)$的单调递减区间为$\\left[1,\\frac{3}{2}\\right)$，单调递增区间为$\\left(\\frac{3}{2},3\\right]$，值域为$\\left[0,\\frac{9}{5}\\right]$.\n\n[探究二]\n\n[例2][解析] $f(x)=2x-\\frac{4}{2x-1}-5$，且$x\\in[1,3]$，令$t=2x-1$，所以$t\\in[1,5]$，函数变形为$y=t-\\frac{4}{t}-4$.\n\n因为$y=t-\\frac{4}{t}-4$在$[1,5]$上单调递增，所以$f(x)$在$[1,3]$上单调递增. 当$x=1$时，$f(1)=2-\\frac{4}{1}-5=-7$；当$x=3$时，$f(3)=6-\\frac{4}{5}-5=\\frac{1}{5}$. 综上可得，$f(x)$的单调递增区间为$[1,3]$，值域为$\\left[-7,\\frac{1}{5}\\right]$.\n\n[答案] $[1,3]$ $\\left[-7,\\frac{1}{5}\\right]$\n\n[探究三]\n\n[例3][解] 因为函数$f(x)$的定义域为$\\{x\\mid x\\ne-3\\}$，所以$a=3$.\n\n（1）因为$f(x)=\\frac{2x+1}{x+3}=\\frac{2x+6-5}{x+3}=2-\\frac{5}{x+3}$，由于$\\frac{5}{x+3}\\ne0$，所以$2-\\frac{5}{x+3}\\ne2$. 因此函数$f(x)$的值域为$(-\\infty,2)\\cup(2,+\\infty)$.\n\n（2）因为$f(x)=2-\\frac{5}{x+3}$，所以函数$f(x)$的单调递增区间是$(-\\infty,-3)$和$(-3,+\\infty)$. 又因为$f(x)$在区间$(-\\infty,b)$上单调递增，所以$b\\le-3$，即实数$b$的取值范围为$(-\\infty,-3]$.\n\n[尝试训练]\n\n1. 解析：选C. 当$m=0$时，$f(x)=\\lvert x\\rvert(x\\ne0)$，A有可能；\n\n当$m=1$时，$f(x)=\\begin{cases}x-\\frac{1}{x},&x>0,\\\\-x-\\frac{1}{x},&x<0,\\end{cases}$易得$f(x)$在$(0,+\\infty)$上单调递增，根据对勾函数图象易得$f(x)$在$(-\\infty,-1)$上单调递减，在$(-1,0)$上单调递增，D有可能；\n\n当$m=-1$时，$f(x)=\\begin{cases}x+\\frac{1}{x},&x>0,\\\\-x+\\frac{1}{x},&x<0,\\end{cases}$易得$f(x)$在$(-\\infty,0)$上单调递减，在$(0,1)$上单调递减，在$(1,+\\infty)$上单调递增，B有可能，所以C不可能.\n\n2. 解析：选BD. 对于A，由反比例函数的性质可知$y=\\pm x$是函数$y=-\\frac{1}{x}$图象的对称轴，故A错误；\n\n对于B，根据反比例函数的图象知两条坐标轴是其渐近线，两渐近线互相垂直，由双曲线定义知其为等轴双曲线，即$a=b$，$e=\\sqrt{1+\\left(\\frac{b}{a}\\right)^2}=\\sqrt{2}$，故B正确；\n\n对于C，易知$y=-x$与$y=-\\frac{1}{x}$的交点为$(-1,1),(1,-1)$，即该双曲线的两个顶点为$(-1,1),(1,-1)$，所以$a=\\sqrt{2},c=2$，所以两焦点坐标为$F_1(-\\sqrt{2},\\sqrt{2})$和$F_2(\\sqrt{2},-\\sqrt{2})$，根据双曲线的定义知，若$\\lvert PF_1\\rvert=\\frac{1}{2}+2\\sqrt{2}<2+\\sqrt{2}$，则$P$更靠近$F_1$，则$\\lvert PF_2\\rvert=\\lvert PF_1\\rvert+2a=\\frac{1}{2}+4\\sqrt{2}$，故C错误；\n\n对于D，$y=x+\\frac{1}{x}$图象的渐近线为$y=x,x=0$，对称轴为两条渐近线角平分线，其图象绕原点逆时针旋转$\\frac{\\pi}{8}$即可得到标准的双曲线，故D正确.\n\n3. 解析：选ABD. 因为$f(-x)+f(x)=\\frac{-x}{1+\\lvert -x\\rvert}+\\frac{x}{1+\\lvert x\\rvert}=0,x\\in\\mathbf{R}$，故$f(x)$为奇函数，令$t=x-1$，即$f(-t)+f(t)=f(-x+1)+f(x-1)=0$，故A正确；当$x>0$时，$f(x)=\\frac{x}{1+x}=1-\\frac{1}{1+x}$，所以$f(x)$在$(0,+\\infty)$上单调递增，又$f(0)=0,f(x)=\\frac{x}{1+x}<1$，且$f(x)$是奇函数，所以$f(x)$的值域为$(-1,1)$，$f(x)$的单调递增区间为$(-\\infty,+\\infty)$，故B正确，C错误；故对$\\forall x_1\\ne x_2,\\frac{f(x_1)-f(x_2)}{x_1-x_2}>0$，故D正确.\n\n第7讲  指数函数\n\n必备知识  自主排查\n\n【知识梳理】\n\n①$a>0$且$a\\ne1$ ②$\\mathbf{R}$ ③$(0,+\\infty)$ ④$(0,1)$\n\n⑤增函数 ⑥减函数\n\n【自我诊断】\n\n1. （1）√ （2）√ （3）×\n\n2. 解析：选CD. $y=x^2$的值域为$[0,+\\infty)$；$y=x^{-1}$的值域为$(-\\infty,0)\\cup(0,+\\infty)$；$y=2^x$的值域为$(0,+\\infty)$；$y=3^x$的值域为$(0,+\\infty)$.\n\n3. 解析：令$x-4=0$，得$x=4$，所以$f(4)=a^{x-4}+3=4$，所以函数$f(x)=a^{x-4}+3$的图象恒过定点$(4,4)$.\n\n答案：$(4,4)$\n\n4. 解析：由指数函数的性质，得$x-1<3-x$，解得$x<2$. 所以$x$的取值范围是$(-\\infty,2)$.\n\n答案：$(-\\infty,2)$\n\n5. 解析：若$a>1$，则$f(x)_{\\max}=f(1)=a-2=2$；若$0<a<1$，则$f(x)_{\\max}=f(-1)=a^{-1}-2=2$，得$a=\\frac{1}{2}$. 综上，$a=2$或$a=\\frac{1}{2}$.\n\n答案：2或$\\frac{1}{2}$\n\n核心考点  师生共研\n\n【考点一】\n\n【例1】【解析】 （1）函数$f(x)=a^x+b$（其中$a>0$且$a\\ne1$）的图象过第一、三、四象限，根据图象的性质可得$a>1,a^0+b<0$，即$a>1,b<-1$.\n\n（2）函数$y=\\lvert 3^x-1\\rvert$的图象是由函数$y=3^x$的图象向下平移1个单位长度后，再把位于$x$轴下方的图象沿$x$轴翻折到$x$轴上方得到的，函数图象如图所示.\n\n![函数 $y=\\lvert 3^x-1\\rvert$ 的图象](figure:fig1)\n\n由图象知，其在$(-\\infty,0]$上单调递减，\n\n所以$k$的取值范围为$(-\\infty,0]$.\n\n【答案】 （1）BD （2）$(-\\infty,0]$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        756,
+        849,
+        854,
+        919
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/014-fig1.webp",
+      "kind": "source-detail",
+      "width": 183,
+      "height": 191,
+      "sourceDetail": "book/typeset/answers/figures/014-fig1.webp",
+      "cropPixels": [
+        1308,
+        2073,
+        1491,
+        2264
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/014.webp",
+    "sha256": "c1e249cc986791fae2f7f405d2c11062eb46e212990e7f135359ac57ae947195"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 18659,
+      "completion_tokens_details": {
+        "reasoning_tokens": 15858
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4352
+      },
+      "total_tokens": 23127
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  },
+  "formatCorrections": [
+    "2026-12-03：修复2处公式排版语法（矩阵/分段换行转义或括号），保持题目和算式不变。"
+  ]
+}

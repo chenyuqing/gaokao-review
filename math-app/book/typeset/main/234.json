@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 234,
+  "kind": "transcription",
+  "markdown": "# 第十章 计数原理、概率、随机变量及其分布\n\n**DI SHI ZHANG**\n\n## 第 1 讲 两个计数原理、排列与组合\n\n**课标要求** 1. 通过实例,理解分类加法计数原理、分步乘法计数原理及其意义. 2. 通过实例,理解排列、组合的概念. 3. 能利用两个计数原理推导排列数公式、组合数公式. 4. 能利用排列与组合的知识解决简单的实际问题.\n\n### 必备知识 自主排查\n\n#### 知识梳理\n\n1. 两个计数原理\n(1)分类加法计数原理:完成一件事有两类不同方案,在第 $1$ 类方案中有 $m$ 种不同的方法,在第 $2$ 类方案中有 $n$ 种不同的方法,那么完成这件事共有 $N=\\fbox{ 1 }$ 种不同的方法.\n(2)分步乘法计数原理:完成一件事需要两个步骤,做第 $1$ 步有 $m$ 种不同的方法,做第 $2$ 步有 $n$ 种不同的方法,那么完成这件事共有 $N=\\fbox{ 2 }$ 种不同的方法.\n2. 排列与组合\n(1)排列与组合的概念\n\n| 类别 | 定义 | |\n| :--- | :--- | :--- |\n| 排列 | 一般地,从 $n$ 个不同元素中取出 $m(m\\leqslant n)$ 个元素 | 并按照$\\fbox{ 3 }$排成一列 |\n| 组合 | | $\\fbox{ 4 }$ |\n\n(2)排列数、组合数的定义、公式、性质\n\n| 类别 | 排列数 | 组合数 |\n| :---: | :--- | :--- |\n| 定义 | 从 $n$ 个不同元素中取出 $m(m\\leqslant n)$ 个元素的所有 $\\fbox{ 5 }$ 的个数 | 从 $n$ 个不同元素中取出 $m(m\\leqslant n)$ 个元素的所有 $\\fbox{ 6 }$ 的个数 |\n| 公式 | $\\begin{aligned} \\mathrm{A}_n^m &= n(n-1)(n-2)\\cdots(n-m+1) \\\\ &= \\frac{n!}{(n-m)!} \\end{aligned}$ | $\\begin{aligned} \\mathrm{C}_n^m &= \\frac{\\mathrm{A}_n^m}{\\mathrm{A}_m^m} = \\frac{n(n-1)\\cdots(n-m+1)}{m!} \\\\ &= \\frac{n!}{m!(n-m)!} \\end{aligned}$ |\n\n| 性质 | $\\mathrm{A}_n^n=\\fbox{ 7 }$,<br> $0!=\\fbox{ 8 }$ | $\\mathrm{C}_n^m=\\mathrm{C}_n^{n-m},\\mathrm{C}_n^m+\\mathrm{C}_n^{m-1}=\\mathrm{C}_{n+1}^m$,<br> $\\mathrm{C}_n^n=\\fbox{ 9 }$,<br> $\\mathrm{C}_n^0=\\fbox{ 10 }$ |\n\n#### 自我诊断\n\n1. 判断正误(正确的打“√”,错误的打“×”)\n(1)在分类加法计数原理中,两类不同方案中的方法可以相同. ( )\n(2)所有元素完全相同的两个排列为相同排列. ( )\n(3)从一个组合中取出的元素讲究元素的先后顺序. ( )\n(4)两个组合相同的充要条件是其中的元素完全相同. ( )\n2. (选择性必修第三册 $\\mathrm{P}_{16}$ 例 2 改编)现从 $6$ 名学生干部中选出 $3$ 名同学分别参加全校资源、生态和环保 $3$ 个夏令营活动,则不同选派方案的种数是 ( )\nA. 20\nB. 90\nC. 120\nD. 240\n3. (选择性必修第三册 $\\mathrm{P}_{11}$ 练习 $\\mathrm{T}_3$ 改编)已知某公园有 $4$ 个门,从一个门进,另一个门出,则不同的走法种数为 ( )\nA. 16\nB. 13\nC. 12\nD. 10\n4. 把 $5$ 个相同的小球分给 $3$ 个小朋友,使每个小朋友都能分到小球的分法有 $\\underline{\\quad\\quad}$ 种.\n5. 有 $4$ 名学生和 $2$ 名老师站成一排拍照,若 $2$ 名老师不站两端,则不同排列方式共有 $\\underline{\\quad\\quad}$ 种.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/234.webp",
+    "sha256": "87fba2c0cebe2b3e5ba75c08dc563fa7bd41dd0e1f88ecffee7781d004647061"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 3842,
+      "total_tokens": 5273,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2703
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

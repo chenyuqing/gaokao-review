@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 68,
+  "kind": "transcription",
+  "markdown": "**B 综合运用**\n\n10. 在三棱台 \\(A_1B_1C_1-ABC\\) 中，点 \\(D\\) 在 \\(A_1B_1\\) 上，且 \\(AA_1\\parallel BD\\)，点 \\(M\\) 是 \\(\\triangle A_1B_1C_1\\) 内（含边界）的一个动点，且有平面 \\(BDM\\parallel\\) 平面 \\(AA_1C_1C\\)，则动点 \\(M\\) 的轨迹是（　　）\nA. 三角形 \\(A_1B_1C_1\\) 边界的一部分\nB. 一个点\nC. 线段的一部分\nD. 圆的一部分\n\n![第10题三棱台示意图](figure:fig1)\n\n11. （2025·黑龙江月考）在三棱柱 \\(ABC-A_1B_1C_1\\) 中，点 \\(D\\) 在棱 \\(BB_1\\) 上，且 \\(BB_1=4BD\\)，\\(M\\) 为 \\(A_1C_1\\) 的中点，点 \\(N\\) 在棱 \\(BB_1\\) 上，若 \\(MN\\parallel\\) 平面 \\(ADC_1\\)，则 \\(\\frac{BN}{B_1N}=\\)（　　）\nA. 2　　B. 3　　C. 4　　D. 5\n\n12. （多选）（2026·温州模拟）在四棱锥 \\(P-ABCD\\) 中，\\(E,F\\) 分别是 \\(AP,BC\\) 上的点，\\(\\frac{AE}{EP}=\\frac{BF}{FC}\\)，则下列条件可以确定 \\(EF\\parallel\\) 平面 \\(PCD\\) 的是（　　）\nA. \\(AD\\parallel BC\\)\nB. \\(AB\\parallel CD\\)\nC. \\(BC\\parallel\\) 平面 \\(PAD\\)\nD. \\(CD\\parallel\\) 平面 \\(PAB\\)\n\n13. （13分）如图，在六面体 \\(ABCDEF\\) 中，\\(DE\\parallel CF\\)，四边形 \\(ABCD\\) 是平行四边形，\\(DE=2CF\\).\n\n![第13题六面体示意图](figure:fig2)\n\n(1)证明：平面 \\(ADE\\parallel\\) 平面 \\(BCF\\)；（6分）\n(2)若 \\(G\\) 是棱 \\(BC\\) 的中点，证明：\\(AE\\parallel FG\\).（7分）\n\n**C 素养提升**\n\n14. （15分）如图1，设半圆的半径为2，点 \\(B,C\\) 三等分半圆，\\(P,M,N\\) 分别是 \\(OA,OB,OC\\) 的中点，将此半圆以 \\(OA\\) 为母线卷成一个圆锥，如图2. 在图2中完成下列各题.\n\n![图1](figure:fig3)\n\n![图2](figure:fig4)\n\n(1)求证：平面 \\(PMN\\parallel\\) 平面 \\(ABC\\).（6分）\n(2)若 \\(D\\) 是 \\(AN\\) 的中点，在线段 \\(OB\\) 上是否存在一点 \\(E\\)，使得 \\(DE\\parallel\\) 平面 \\(ABC\\)？若存在，求 \\(\\frac{OE}{EB}\\) 的值，并证明你的结论；若不存在，说明理由.（9分）",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        313,
+        190,
+        452,
+        287
+      ],
+      "caption": "第10题三棱台示意图",
+      "src": "book/typeset/practice-a/figures/068-fig1.webp",
+      "kind": "source-detail",
+      "width": 241,
+      "height": 238
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        311,
+        458,
+        460,
+        570
+      ],
+      "caption": "第13题六面体示意图",
+      "src": "book/typeset/practice-a/figures/068-fig2.webp",
+      "kind": "source-detail",
+      "width": 259,
+      "height": 275
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        543,
+        270,
+        720,
+        395
+      ],
+      "caption": "图1",
+      "src": "book/typeset/practice-a/figures/068-fig3.webp",
+      "kind": "source-detail",
+      "width": 308,
+      "height": 307
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        728,
+        245,
+        912,
+        395
+      ],
+      "caption": "图2",
+      "src": "book/typeset/practice-a/figures/068-fig4.webp",
+      "kind": "source-detail",
+      "width": 319,
+      "height": 368
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/068.webp",
+    "sha256": "fe47e69ad15c38dd9b8a6580df646ae0e18c6b978633a50f9facc26d11fd13d2"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7974,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 9325
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

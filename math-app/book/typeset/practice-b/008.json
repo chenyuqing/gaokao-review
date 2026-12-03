@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 8,
+  "kind": "transcription",
+  "markdown": "13.（本小题满分15分）已知 $a>b>1$.\n\n（1）证明：$\\frac{a}{a-1}<\\frac{b}{b-1}$；（6分）\n\n（2）若 $a+b=5$，求 $\\frac{1}{a-1}+\\frac{4}{b+1}$ 的最小值.（9分）\n\n14.（本小题满分15分）已知命题 $p$：“$\\forall x\\in\\mathbf{R}, x^2+ax+4\\neq 0(a>0)$”是真命题.\n\n（1）求实数 $a$ 的取值所构成的集合 $A$；（7分）\n\n（2）在（1）的条件下，设不等式 $\\left\\lvert 1-\\frac{x}{3}\\right\\rvert<b$ 的解集为非空集合 $B$，若“$x\\in A$”是“$x\\in B$”的必要条件，求实数 $b$ 的取值范围.（8分）",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/008.webp",
+    "sha256": "62b79cfffe07cc8364a8f6e72ea512863dc43aabc0380ad3658bb2757b8bbb8a"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 2664,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 4015
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 41,
+  "kind": "transcription",
+  "markdown": "26.（2024·北京卷）已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ $(a>b>0)$，以椭圆 $E$ 的焦点和短轴端点为顶点的四边形是边长为 $2$ 的正方形。过点 $(0,t)$ $(t>\\sqrt{2})$ 且斜率存在的直线与椭圆 $E$ 交于不同的两点 $A,B$，过点 $A$ 和 $C(0,1)$ 的直线 $AC$ 和椭圆 $E$ 的另一个交点为 $D$。\n(1)求椭圆 $E$ 的方程及离心率；\n(2)若直线 $BD$ 的斜率为 $0$，求 $t$ 的值。\n\n27.（2023·新课标Ⅰ卷）在直角坐标系 $xOy$ 中，点 $P$ 到 $x$ 轴的距离等于点 $P$ 到点 $(0,\\frac{1}{2})$ 的距离，记动点 $P$ 的轨迹为 $W$。\n(1)求 $W$ 的方程；\n(2)已知矩形 $ABCD$ 有三个顶点在 $W$ 上，证明：矩形 $ABCD$ 的周长大于 $3\\sqrt{3}$。",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/041.webp",
+    "sha256": "eb654d3233079a3435cefe0dd2620e10557eb16714f9b953ae4f049d7ef41899"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 1547,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1232
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 2898
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

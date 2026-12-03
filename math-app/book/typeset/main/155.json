@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 155,
+  "kind": "transcription",
+  "markdown": "![正四面体示意图](figure:fig1)\n![正四面体与外接球示意图](figure:fig2)\n\n说明 若正四面体的棱长为 $a$，高为 $h$，正四面体的外接球半径为 $R$，内切球半径为 $r$，则 $h=\\dfrac{\\sqrt{6}}{3}a$，\n$$R=\\dfrac{\\sqrt{6}}{4}a,\\quad r=\\dfrac{\\sqrt{6}}{12}a,\\quad R:r=3:1.$$\n\n三、圆锥与球\n\n若 $h$ 是圆锥的高，$R$ 是圆锥底面圆的半径，$r_1$ 是圆锥外接球的半径，$r_2$ 是圆锥内切球的半径.\n\n(1)内切球：$$\\dfrac{r_2}{R}=\\dfrac{h-r_2}{\\sqrt{h^2+R^2}};$$\n\n(2)外接球：$$r_1^2=R^2+(h-r_1)^2.$$\n\n![圆锥内切球与外接球示意图](figure:fig3)\n\n**题型一 外接球问题**\n\n**技法 1 定义法**\n\n**例1** （2026·武清模拟）如图，在四面体 $PABC$ 中，$D,E$ 分别为 $PC,AB$ 的中点，且 $AC\\perp BC$，$PC\\perp DE$，$AB=2$，则该四面体的外接球体积为 （ ）\n\n![四面体 PABC 示意图](figure:fig4)\n\nA. $4\\pi$ \\quad B. $\\dfrac{2\\pi}{3}$ \\quad C. $\\dfrac{4\\pi}{3}$ \\quad D. $\\dfrac{8\\pi}{3}$\n\n【感悟进阶】 由球的定义，若一个定点与一个简单多面体的所有顶点的距离都相等，那么这个定点就是该简单多面体的外接球的球心. 在一些特殊的几何体中，如正方体、长方体，其体对角线的中点就是外接球的球心.\n\n**技法 2 补形法**\n\n**例2** （2025·贵阳七校联考）如图1，在边长为2的正方形 $ABCD$ 中，$E,F$ 分别是 $AB,BC$ 的中点，将 $\\triangle AED,\\triangle BEF,\\triangle DCF$ 分别沿 $DE,EF,DF$ 折起，使得 $A,B,C$ 三点重合于点 $A'$，如图2，若三棱锥 $A'-EFD$ 的所有顶点均在球 $O$ 的球面上，则球 $O$ 的体积为 （ ）\n\n![正方形 ABCD 折叠前示意图](figure:fig5)\n![三棱锥 A'-EFD 示意图](figure:fig6)\n\nA. $\\sqrt{6}\\pi$ \\quad B. $6\\pi$ \\quad C. $8\\pi$ \\quad D. $8\\sqrt{6}\\pi$\n\n【感悟进阶】 补形法的常用策略\n(1)正四面体可补形成正方体.\n(2)三条侧棱两两垂直的三棱锥、相对的棱相等的三棱锥可补形成长方体.\n(3)若已知棱锥含有线面垂直关系，则可将棱锥补形成棱柱.\n\n**技法 3 截面法**\n\n**例3** （2026·广州综合测试）已知球 $O$ 的表面积为 $4\\pi$，一圆台的上、下底面圆周都在球 $O$ 的球面上，且下底面过球心 $O$，母线与下底面所成角为 $\\dfrac{\\pi}{3}$，则该圆台的侧面积为 （ ）\n\nA. $\\dfrac{3\\sqrt{3}\\pi}{4}$ \\quad B. $\\dfrac{3\\pi}{2}$ \\quad C. $\\dfrac{3\\sqrt{3}\\pi}{2}$ \\quad D. $3\\pi$\n\n【感悟进阶】 与球截面有关的解题策略\n(1)定球心：如果是内切球，球心到切点的距离相等且为半径；如果是外接球，球心到接点的距离相等且为半径.\n(2)作截面：选准最佳角度作出截面，实现空间问题平面化的目的.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        50,
+        30,
+        225,
+        175
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/155-fig1.webp",
+      "kind": "source-detail",
+      "width": 382,
+      "height": 369,
+      "sourceDetail": "book/typeset/main/figures/155-fig1.webp",
+      "cropPixels": [
+        82,
+        69,
+        464,
+        438
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        232,
+        30,
+        415,
+        175
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/155-fig2.webp",
+      "kind": "source-detail",
+      "width": 410,
+      "height": 374,
+      "sourceDetail": "book/typeset/main/figures/155-fig2.webp",
+      "cropPixels": [
+        378,
+        69,
+        788,
+        443
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        150,
+        455,
+        412,
+        548
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/155-fig3.webp",
+      "kind": "source-detail",
+      "width": 492,
+      "height": 239,
+      "sourceDetail": "book/typeset/main/figures/155-fig3.webp",
+      "cropPixels": [
+        256,
+        1112,
+        748,
+        1351
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        386,
+        536,
+        493,
+        636
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/155-fig4.webp",
+      "kind": "source-detail",
+      "width": 220,
+      "height": 352,
+      "sourceDetail": "book/typeset/main/figures/155-fig4.webp",
+      "cropPixels": [
+        641,
+        1311,
+        861,
+        1663
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        626,
+        183,
+        735,
+        282
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/155-fig5.webp",
+      "kind": "source-detail",
+      "width": 252,
+      "height": 285,
+      "sourceDetail": "book/typeset/main/figures/155-fig5.webp",
+      "cropPixels": [
+        1042,
+        424,
+        1294,
+        709
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        760,
+        183,
+        870,
+        282
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/155-fig6.webp",
+      "kind": "source-detail",
+      "width": 253,
+      "height": 279,
+      "sourceDetail": "book/typeset/main/figures/155-fig6.webp",
+      "cropPixels": [
+        1266,
+        422,
+        1519,
+        701
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/155.webp",
+    "sha256": "6792f7950070185cd3f472ad1f8878e1bb55028dd8883c5c9a1f1038a28bfc2d"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9369,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 10720
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

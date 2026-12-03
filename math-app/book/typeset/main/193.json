@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 193,
+  "kind": "transcription",
+  "markdown": "### 2. 直线与圆的位置关系\n| 位置关系 | 相离 | 相切 | 相交 |\n|---|---|---|---|\n| 图形 | 图1 | 图2 | 图3 |\n| 量化：方程观点 | $\\Delta\\boxed{1}0$ | $\\Delta\\boxed{5}0$ | $\\Delta\\boxed{6}0$ |\n| 量化：几何观点 | $d\\boxed{7}r$ | $d\\boxed{8}r$ | $d\\boxed{9}r$ |\n\n![直线与圆相离示意图](figure:fig1)\n![直线与圆相切示意图](figure:fig2)\n![直线与圆相交示意图](figure:fig3)\n\n注意 圆心到直线的距离为$d$，圆的半径为$r$.\n\n### 3. 圆与圆位置关系的判定\n(1)几何法\n若两圆的半径分别为$r_1,r_2$，两圆的圆心距为$d$，则两圆的位置关系的判定方法如下：\n\n| 位置关系 | 外离 | 外切 | 相交 | 内切 | 内含 |\n|---|---|---|---|---|---|\n| 图示 | 图4 | 图5 | 图6 | 图7 | 图8 |\n| $d$ 与 $r_1,r_2$ 的关系 | $\\boxed{10}$ | $\\boxed{11}$ | $\\boxed{12}$ | $d=\\boxed{13}$<br>$(r_1\\ne r_2)$ | $0\\le d<\\boxed{14}$<br>$(r_1\\ne r_2)$ |\n\n![两圆外离示意图](figure:fig4)\n![两圆外切示意图](figure:fig5)\n![两圆相交示意图](figure:fig6)\n![两圆内切示意图](figure:fig7)\n![两圆内含示意图](figure:fig8)\n\n(2)代数法\n通过两圆方程组成的方程组的公共解的个数进行判定.\n$$\n\\begin{cases}\n\\text{圆 }C_1\\text{ 方程}\\\\\n\\text{圆 }C_2\\text{ 方程}\n\\end{cases}\n\\xrightarrow{\\text{消元}}\n\\text{一元二次方程}\n\\begin{cases}\n\\Delta>0\\Rightarrow\\boxed{15};\\\\\n\\Delta=0\\Rightarrow\\boxed{16};\\\\\n\\Delta<0\\Rightarrow\\boxed{17}.\n\\end{cases}\n$$\n提醒 两圆相切应注意是内切还是外切.\n\n常用结论\n1. 以$A(x_1,y_1),B(x_2,y_2)$为直径端点的圆的方程为$(x-x_1)(x-x_2)+(y-y_1)(y-y_2)=0$.\n2. 二元二次方程$Ax^2+Bxy+Cy^2+Dx+Ey+F=0$表示圆的充要条件为：$A=C\\ne0$且$B=0$且$D^2+E^2-4AF>0$.\n\n### 3. 圆与圆的位置关系的常用结论\n(1) 公共弦方程：两圆相交时公共弦所在直线的方程可由两圆方程相减得到.\n(2) 两个圆系方程\n① 过直线 $Ax+By+C=0$ 与圆 $x^2+y^2+Dx+Ey+F=0$ 交点的圆系方程为 $x^2+y^2+Dx+Ey+F+\\lambda(Ax+By+C)=0$（$\\lambda\\in\\mathbf{R}$）.\n② 过圆 $C_1:x^2+y^2+D_1x+E_1y+F_1=0$ 和圆 $C_2:x^2+y^2+D_2x+E_2y+F_2=0$ 交点的圆系方程为 $x^2+y^2+D_1x+E_1y+F_1+\\lambda(x^2+y^2+D_2x+E_2y+F_2)=0$（$\\lambda\\ne -1$，该圆系不含圆 $C_2$，解题时，注意检验圆 $C_2$ 是否满足题意，以防漏解）.\n\n## 自我诊断\n1. 判断正误(正确的打“√”，错误的打“×”)\n(1) 点$(1,3)$在圆$x^2+y^2=24$的内部. （ ）\n(2) 方程$x^2+y^2+4mx-2y+5m=0$表示圆. （ ）\n(3) 若两圆相切，则有且只有一条公切线. （ ）\n(4) 若直线与圆有公共点，则直线与圆相交或相切. （ ）\n(5) 若两圆没有公共点，则两圆一定外离. （ ）\n\n2. 圆心为$(-1,2)$且与$x$轴相切的圆的方程是（ ）\nA. $(x-1)^2+(y+2)^2=2$\nB. $(x+1)^2+(y-2)^2=2$\nC. $(x-1)^2+(y+2)^2=4$\nD. $(x+1)^2+(y-2)^2=4$\n\n3. (选择性必修第一册 $P_{98}$ 练习 $T_1$ 改编)圆$C_1:x^2+y^2=1$与圆$C_2:x^2+y^2-6x-8y+9=0$的位置关系是（ ）\nA. 内切\nB. 相交\nC. 外切\nD. 相离\n\n4. (选择性必修第一册 $P_{102}$ $T_2$ 改编)若方程$x^2+y^2+2ax+2ay+2a^2+a-1=0$表示圆，则实数$a$的取值范围是________.\n\n5. (用结论)过直线$2x-y+1=0$和圆$x^2+y^2-2x-15=0$的交点且过原点的圆的方程是________.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        190,
+        123,
+        286,
+        186
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/193-fig1.webp",
+      "kind": "source-detail",
+      "width": 203,
+      "height": 165,
+      "sourceDetail": "book/typeset/main/figures/193-fig1.webp",
+      "cropPixels": [
+        299,
+        297,
+        502,
+        462
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        294,
+        123,
+        391,
+        186
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/193-fig2.webp",
+      "kind": "source-detail",
+      "width": 190,
+      "height": 165,
+      "sourceDetail": "book/typeset/main/figures/193-fig2.webp",
+      "cropPixels": [
+        494,
+        297,
+        684,
+        462
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        399,
+        123,
+        496,
+        186
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/193-fig3.webp",
+      "kind": "source-detail",
+      "width": 182,
+      "height": 165,
+      "sourceDetail": "book/typeset/main/figures/193-fig3.webp",
+      "cropPixels": [
+        685,
+        297,
+        867,
+        462
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        125,
+        414,
+        190,
+        463
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/193-fig4.webp",
+      "kind": "source-detail",
+      "width": 123,
+      "height": 130,
+      "sourceDetail": "book/typeset/main/figures/193-fig4.webp",
+      "cropPixels": [
+        212,
+        1012,
+        335,
+        1142
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        198,
+        414,
+        262,
+        463
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/193-fig5.webp",
+      "kind": "source-detail",
+      "width": 121,
+      "height": 130,
+      "sourceDetail": "book/typeset/main/figures/193-fig5.webp",
+      "cropPixels": [
+        339,
+        1012,
+        460,
+        1142
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        270,
+        414,
+        335,
+        463
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/193-fig6.webp",
+      "kind": "source-detail",
+      "width": 123,
+      "height": 130,
+      "sourceDetail": "book/typeset/main/figures/193-fig6.webp",
+      "cropPixels": [
+        464,
+        1012,
+        587,
+        1142
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        343,
+        414,
+        407,
+        463
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/193-fig7.webp",
+      "kind": "source-detail",
+      "width": 121,
+      "height": 130,
+      "sourceDetail": "book/typeset/main/figures/193-fig7.webp",
+      "cropPixels": [
+        591,
+        1012,
+        712,
+        1142
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig8",
+      "bbox": [
+        415,
+        414,
+        480,
+        463
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/193-fig8.webp",
+      "kind": "source-detail",
+      "width": 123,
+      "height": 130,
+      "sourceDetail": "book/typeset/main/figures/193-fig8.webp",
+      "cropPixels": [
+        716,
+        1012,
+        839,
+        1142
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/193.webp",
+    "sha256": "3c5c8f435fe98a1a066b286f4aa52f28f386ff864b6255219b2702c12a7ddb12"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 14040,
+      "completion_tokens_details": {
+        "reasoning_tokens": 12389
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 15391
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

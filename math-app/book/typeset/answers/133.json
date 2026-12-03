@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 133,
+  "kind": "transcription",
+  "markdown": "7. 解析：由题意知 $\\overrightarrow{AC}=\\frac14\\overrightarrow{AB}$，则\n$$\\overrightarrow{OC}=\\overrightarrow{OA}+\\overrightarrow{AC}=\\overrightarrow{OA}+\\frac14\\overrightarrow{AB}=\\overrightarrow{OA}+\\frac14(\\overrightarrow{OB}-\\overrightarrow{OA})=\\frac34\\overrightarrow{OA}+\\frac14\\overrightarrow{OB}.$$\n答案：$\\frac34\\overrightarrow{OA}+\\frac14\\overrightarrow{OB}$\n\n8. 解析：$\\overrightarrow{OB}+\\overrightarrow{OC}-2\\overrightarrow{OA}=(\\overrightarrow{OB}-\\overrightarrow{OA})+(\\overrightarrow{OC}-\\overrightarrow{OA})=\\overrightarrow{AB}+\\overrightarrow{AC}$，$\\overrightarrow{OB}-\\overrightarrow{OC}=\\overrightarrow{CB}=\\overrightarrow{AB}-\\overrightarrow{AC}$，所以 $\\lvert\\overrightarrow{AB}+\\overrightarrow{AC}\\rvert=\\lvert\\overrightarrow{AB}-\\overrightarrow{AC}\\rvert$。故 $A,B,C$ 为矩形的三个顶点，$\\triangle ABC$ 为直角三角形。\n答案：直角三角形\n\n9. 解：(1)因为点 $A$ 是线段 $BC$ 的中点，点 $D$ 是线段 $OB$ 上靠近点 $B$ 的三等分点，所以 $\\overrightarrow{AC}=-\\overrightarrow{AB}$，$\\overrightarrow{CB}=2\\overrightarrow{AB}$，$\\overrightarrow{BD}=\\frac13\\overrightarrow{BO}$。因为 $\\overrightarrow{AB}=\\boldsymbol a$，$\\overrightarrow{AO}=\\boldsymbol b$，所以\n$$\\overrightarrow{OC}=\\overrightarrow{OA}+\\overrightarrow{AC}=-\\overrightarrow{AO}-\\overrightarrow{AB}=-\\boldsymbol a-\\boldsymbol b,$$\n$$\\overrightarrow{CD}=\\overrightarrow{CB}+\\overrightarrow{BD}=2\\overrightarrow{AB}+\\frac13\\overrightarrow{BO}=2\\overrightarrow{AB}+\\frac13(\\overrightarrow{BA}+\\overrightarrow{AO})=\\frac53\\overrightarrow{AB}+\\frac13\\overrightarrow{AO}=\\frac53\\boldsymbol a+\\frac13\\boldsymbol b.$$\n(2)$C,D,E$ 三点不共线。理由如下：因为 $\\overrightarrow{OE}=\\frac35\\overrightarrow{OA}$，所以\n$$\\overrightarrow{CE}=\\overrightarrow{CO}+\\overrightarrow{OE}=\\overrightarrow{CO}+\\frac35\\overrightarrow{OA}=-\\overrightarrow{OC}-\\frac35\\overrightarrow{AO}=\\boldsymbol a+\\boldsymbol b-\\frac35\\boldsymbol b=\\boldsymbol a+\\frac25\\boldsymbol b.$$\n由(1)知 $\\overrightarrow{CD}=\\frac53\\boldsymbol a+\\frac13\\boldsymbol b$，所以不存在实数 $\\lambda$，使得 $\\overrightarrow{CE}=\\lambda\\overrightarrow{CD}$，所以 $C,D,E$ 三点不共线。\n\n10. 解析：选 A。设 $AB$ 的中点为 $M$，\n![第10题三角形示意图](figure:fig1)\n因为 $\\overrightarrow{DA}+\\overrightarrow{DB}+\\frac12\\overrightarrow{DC}=\\boldsymbol 0$，所以 $\\overrightarrow{CD}=2(\\overrightarrow{DA}+\\overrightarrow{DB})$，所以 $\\overrightarrow{CD}=4\\overrightarrow{DM}$，所以点 $D$ 是线段 $CM$ 上靠近点 $M$ 的五等分点，所以 $\\frac{S_{\\triangle ABC}}{S_{\\triangle ABD}}=\\frac{CM}{DM}=5$，所以 $\\triangle ABC$ 的面积是 $\\triangle ABD$ 面积的 $5$ 倍。\n\n11. 解析：因为 $6\\overrightarrow{AP}+5\\overrightarrow{DA}=4\\overrightarrow{DC}$，\n则 $6\\overrightarrow{AP}=4\\overrightarrow{DC}-4\\overrightarrow{DA}-\\overrightarrow{DA}=4\\overrightarrow{AC}+\\overrightarrow{AD}$，\n所以 $\\overrightarrow{AP}=\\frac23\\overrightarrow{AC}+\\frac16\\overrightarrow{AD}$。\n又\n$$\\overrightarrow{MP}=\\overrightarrow{MA}+\\overrightarrow{AP}=\\overrightarrow{MB}+\\overrightarrow{BA}+\\frac23(\\overrightarrow{AB}+\\overrightarrow{AD})+\\frac16\\overrightarrow{AD}=\\frac13\\overrightarrow{AD}-\\frac13\\overrightarrow{AB}=\\frac13\\overrightarrow{BD},$$\n$$\\overrightarrow{MN}=\\overrightarrow{MC}+\\overrightarrow{CN}=\\frac12\\overrightarrow{BC}+\\frac12\\overrightarrow{CD}=\\frac12\\overrightarrow{BD},$$\n所以 $\\frac{\\lvert\\overrightarrow{MP}\\rvert}{\\lvert\\overrightarrow{MN}\\rvert}=\\frac23$。\n答案：$\\frac23$\n\n12. 解析：$\\overrightarrow{AP}=\\frac13\\overrightarrow{AB}+t\\overrightarrow{AC}$，其中 $t$ 为实数，当点 $P$ 在线段 $BC$ 上时，由 $B,P,C$ 三点共线得 $\\overrightarrow{AP}=\\frac13\\overrightarrow{AB}+\\frac23\\overrightarrow{AC}$。如图，在 $AB$ 上取一点 $D$，使得 $\\overrightarrow{AD}=\\frac13\\overrightarrow{AB}$，在 $AC$ 上取一点 $E$，使得 $\\overrightarrow{AE}=\\frac23\\overrightarrow{AC}$。\n![第12题三角形示意图](figure:fig2)\n又 $\\overrightarrow{AP}=\\frac13\\overrightarrow{AB}+t\\overrightarrow{AC}$，点 $P$ 在 $\\triangle ABC$ 的内部（不包含边界），所以 $0<t<\\frac23$。\n答案：$\\left(0,\\frac23\\right)$\n\n13. 解：(1)证明：设 $\\overrightarrow{OA}=\\boldsymbol a$，$\\overrightarrow{OB}=\\boldsymbol b$，因为点 $G$ 是 $\\triangle OAB$ 的重心，所以\n$$\\overrightarrow{OG}=\\frac23\\times\\frac12(\\boldsymbol a+\\boldsymbol b)=\\frac13(\\boldsymbol a+\\boldsymbol b),$$\n$$\\overrightarrow{PQ}=\\overrightarrow{OQ}-\\overrightarrow{OP}=n\\boldsymbol b-m\\boldsymbol a,$$\n$$\\overrightarrow{PG}=\\overrightarrow{OG}-\\overrightarrow{OP}=\\frac13(\\boldsymbol a+\\boldsymbol b)-m\\boldsymbol a=\\left(\\frac13-m\\right)\\boldsymbol a+\\frac13\\boldsymbol b.$$\n因为 $G,P,Q$ 三点共线，所以存在实数 $\\lambda(\\lambda\\ne0)$，使得 $\\overrightarrow{PQ}=\\lambda\\overrightarrow{PG}$，即\n$$n\\boldsymbol b-m\\boldsymbol a=\\lambda\\left[\\left(\\frac13-m\\right)\\boldsymbol a+\\frac13\\boldsymbol b\\right].$$\n所以有\n$$\\begin{cases}-m=\\lambda\\left(\\frac13-m\\right),\\ n=\\frac13\\lambda,\\end{cases}$$\n得 $\\frac1m+\\frac1n=3$。\n(2)因为 $m>0,n>0$，\n所以\n$$m+n=\\frac13(m+n)\\left(\\frac1m+\\frac1n\\right)=\\frac13\\left(2+\\frac nm+\\frac mn\\right)\\geqslant\\frac13\\left(2+2\\sqrt{\\frac nm\\cdot\\frac mn}\\right)=\\frac43.$$\n当且仅当 $\\frac nm=\\frac mn$，即 $m=n=\\frac23$ 时取等号，所以 $m+n$ 的最小值为 $\\frac43$。\n\n14. 解析：因为 $\\overrightarrow{PQ}=\\lambda\\overrightarrow{PD}+\\overrightarrow{PA}$，所以 $\\overrightarrow{PQ}-\\overrightarrow{PA}=\\overrightarrow{AQ}=\\lambda\\overrightarrow{PD}$，则 $AQ\\parallel DP$。\n取 $DE$ 的中点 $H$，连接 $AH$，\n![第14题三角形示意图](figure:fig3)\n因为 $BD=AF=DF=DE$，所以 $BD=2HD$，\n又 $BP=2AP$，所以 $\\frac{BP}{BA}=\\frac{BD}{BH}=\\frac23$，故 $DP\\parallel AH$，且 $\\frac{DP}{AH}=\\frac23$，所以 $\\lambda$ 的最大值为 $\\frac32$，此时点 $Q$ 与点 $H$ 重合。\n答案：$\\frac32$\n\n第 2 讲　平面向量基本定理及\n坐标表示\n\n1. 解析：选 D。由题意知，向量 $\\boldsymbol a,\\boldsymbol b$ 不共线，故 $2m\\ne3m-2$，即 $m\\ne2$。\n\n2. 解析：选 A。由 $A(0,1),B(3,2)$，得 $\\overrightarrow{AB}=(3,1)$。因为 $\\overrightarrow{AC}=(-4,-3)$，所以 $\\overrightarrow{BC}=\\overrightarrow{AC}-\\overrightarrow{AB}=(-4,-3)-(3,1)=(-7,-4)$。\n\n3. 解析：选 A。$\\overrightarrow{BE}=\\overrightarrow{AE}-\\overrightarrow{AB}=\\frac23\\overrightarrow{AD}-\\overrightarrow{AB}=\\frac23\\times\\frac12(\\overrightarrow{AB}+\\overrightarrow{AC})-\\overrightarrow{AB}=-\\frac23\\overrightarrow{AB}+\\frac13\\overrightarrow{AC}$。\n\n4. 解析：选 A。由题意知 $\\cos\\alpha=\\sin^2\\alpha=1-\\cos^2\\alpha$，即 $\\cos^2\\alpha+\\cos\\alpha-1=0$，解得 $\\cos\\alpha=\\frac{-1+\\sqrt5}{2}$ 或 $\\cos\\alpha=\\frac{-1-\\sqrt5}{2}$（舍去）。\n\n5. 解析：选 D。依题意作图，如图所示，\n![第5题三角形示意图](figure:fig4)\n设\n$$\\overrightarrow{BD}=\\mu\\overrightarrow{BA}=\\mu(\\overrightarrow{CA}-\\overrightarrow{CB})=-\\mu\\overrightarrow{CB}+\\mu\\overrightarrow{CA}.$$\n由条件 $\\overrightarrow{BD}=\\frac12\\overrightarrow{CB}+\\frac{\\lambda}{2}\\overrightarrow{CA}$，\n得 $\\mu=-\\frac12$，$\\frac{\\lambda}{2}=\\mu$，故 $\\overrightarrow{BD}=-\\frac12\\overrightarrow{BA}$，\n所以点 $D$ 在 $AB$ 的延长线上，\n且 $\\frac{S_1}{S_2}=\\frac{AB}{AD}=\\frac23$。\n\n6. 解析：选 ACD。对于 A，若 $\\overrightarrow{AB}=3\\overrightarrow{BC}$，则 $\\overrightarrow{AB},\\overrightarrow{BC}$ 共线且 $\\overrightarrow{AB}$ 的终点是 $\\overrightarrow{BC}$ 的起点，所以 $A,B,C$ 三点共线，故 A 正确；\n对于 B，因为 $\\frac23\\ne-\\frac14$，所以 $\\overrightarrow{AB},\\overrightarrow{AC}$ 不共线，则 $A,B,C$ 三点不共线，故 B 错误；\n对于 C，若 $\\overrightarrow{OB}=\\frac13\\overrightarrow{OA}+\\frac23\\overrightarrow{OC}$，则 $\\frac13\\overrightarrow{OB}+\\frac23\\overrightarrow{OB}=\\frac13\\overrightarrow{OA}+\\frac23\\overrightarrow{OC}$，则 $\\frac13\\overrightarrow{OB}-\\frac13\\overrightarrow{OA}=\\frac23\\overrightarrow{OC}-\\frac23\\overrightarrow{OB}$，即 $\\overrightarrow{AB}=2\\overrightarrow{BC}$，则 $\\overrightarrow{AB}$ 与 $\\overrightarrow{BC}$ 共线，又 $\\overrightarrow{AB},\\overrightarrow{BC}$ 有共同端点 $B$，则 $A,B,C$ 三点共线，故 C 正确；\n对于 D，若 $\\overrightarrow{AB}=(1,-2)$，$\\overrightarrow{AC}=(2,-4)$，则 $\\overrightarrow{AB}=\\frac12\\overrightarrow{AC}$，则 $\\overrightarrow{AB}$ 与 $\\overrightarrow{AC}$ 共线，又 $\\overrightarrow{AB},\\overrightarrow{AC}$ 有共同端点 $A$，故 $A,B,C$ 三点共线，故 D 正确。\n\n7. 解析：设 $P(x,y)$，则由 $\\overrightarrow{AP}=\\overrightarrow{AB}+\\lambda\\overrightarrow{AC}$，得\n$$(x-2,y-3)=(2,2)+\\lambda(5,7)=(2+5\\lambda,2+7\\lambda),$$\n所以 $x=5\\lambda+4$，$y=7\\lambda+5$。又点 $P$ 在直线 $x-2y=0$ 上，故 $5\\lambda+4-2(7\\lambda+5)=0$，解得 $\\lambda=-\\frac23$。\n答案：$-\\frac23$\n\n8. 解析：设 $O$ 为坐标原点，因为 $\\overrightarrow{AC}=\\frac12\\overrightarrow{BC}$，\n所以 $\\overrightarrow{OC}-\\overrightarrow{OA}=\\frac12(\\overrightarrow{OC}-\\overrightarrow{OB})$，\n所以 $\\overrightarrow{OC}=2\\overrightarrow{OA}-\\overrightarrow{OB}=(3,-6)$，\n所以点 $C$ 的坐标为 $(3,-6)$。\n又因为 $\\lvert\\overrightarrow{CE}\\rvert=\\frac14\\lvert\\overrightarrow{ED}\\rvert$，且点 $E$ 在 $DC$ 的延长线上，所以 $\\overrightarrow{CE}=-\\frac14\\overrightarrow{ED}$。设 $E(x,y)$，则\n$$(x-3,y+6)=-\\frac14(4-x,-3-y),$$\n所以\n$$\\begin{cases}x-3=-\\frac14(4-x),\\ y+6=-\\frac14(-3-y),\\end{cases}$$\n解得\n$$\\begin{cases}x=\\frac83,\\ y=-7,\\end{cases}$$\n所以点 $E$ 的坐标为 $\\left(\\frac83,-7\\right)$。\n答案：$\\left(\\frac83,-7\\right)$\n\n9. 解：(1)由已知可得 $AD=DG=CG=\\frac12AB=\\frac12DE$。由题图可得 $\\overrightarrow{DF}=\\overrightarrow{DE}+\\overrightarrow{DG}=2\\overrightarrow{AD}+\\frac12\\overrightarrow{AB}$，$\\overrightarrow{BG}=\\overrightarrow{BC}+\\overrightarrow{CG}=\\overrightarrow{AD}-\\frac12\\overrightarrow{AB}$。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        241,
+        500,
+        326,
+        598
+      ],
+      "caption": "第10题三角形及中线示意图",
+      "src": "book/typeset/answers/figures/133-fig1.webp",
+      "kind": "source-detail",
+      "width": 147,
+      "height": 241
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        240,
+        822,
+        327,
+        918
+      ],
+      "caption": "第12题三角形及内部线段示意图",
+      "src": "book/typeset/answers/figures/133-fig2.webp",
+      "kind": "source-detail",
+      "width": 151,
+      "height": 236
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        544,
+        505,
+        646,
+        636
+      ],
+      "caption": "第14题三角形及内部线段示意图",
+      "src": "book/typeset/answers/figures/133-fig3.webp",
+      "kind": "source-detail",
+      "width": 177,
+      "height": 322
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        831,
+        26,
+        943,
+        105
+      ],
+      "caption": "第5题三角形及延长线示意图",
+      "src": "book/typeset/answers/figures/133-fig4.webp",
+      "kind": "source-detail",
+      "width": 195,
+      "height": 194
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/133.webp",
+    "sha256": "f2dabfc9a53323d28c82b181f6967d2431a4d1e0ddbe67487e464908d9154b5f"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 14366,
+      "completion_tokens_details": {
+        "reasoning_tokens": 11421
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4352
+      },
+      "total_tokens": 18834
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

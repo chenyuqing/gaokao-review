@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 126,
+  "kind": "transcription",
+  "markdown": "# 第 4 讲 平面向量中的综合问题\n\n**课标要求** 1. 会用向量的方法解决某些简单的平面几何问题、力学问题与其他实际问题. 2. 能根据已知条件求某个变量的范围、最值.\n\n### 考点一 平面向量的应用\n\n#### 角度 1 在几何中的应用\n\n**例 1** 如图，在 $\\triangle ABC$ 中，$\\angle BAC = 120^\\circ$，$AB = AC = 3$，点 $D$ 在线段 $BC$ 上，且 $BD = \\frac{1}{2}DC$.\n\n则：(1)$AD$ 的长为________；\n\n(2)$\\angle DAC$ 的大小为________.\n\n![三角形ABC示意图](figure:fig1)\n\n【感悟进阶】 用向量方法解决平面几何问题的步骤\n\n平面几何问题 $\\xrightarrow{\\text{设向量}}$ 向量问题 $\\xrightarrow{\\text{计算}}$ 解决向量问题 $\\xrightarrow[\\text{题}]{\\text{还原}}$ 解决平面几何问题.\n\n#### 角度 2 在物理中的应用\n\n**例 2** 如图，用无弹性的绳子把物体 $M$ 吊在水平杆子 $AB$ 上，$\\angle AOB = \\theta$. 已知物体 $M$ 的重力大小为 $20$，且 $\\angle AOM = 150^\\circ$，则当 $\\theta =$________时，绳 $OB$ 承受的拉力最小.\n\n![物体吊在杆上的受力示意图](figure:fig2)\n\n【感悟进阶】 用向量方法解决物理问题的步骤\n\n* **表示** $\\rightarrow$ 把物理问题中的相关量用向量表示出来\n* **转化** $\\rightarrow$ 转化为向量问题，运用向量相关知识解决问题\n* **还原** $\\rightarrow$ 把结果还原为物理问题\n\n**训练** （多选）(2026·广东开学考试)无人机的飞行速度、风速会影响其实际飞行轨迹. 无人机不受风影响时的飞行速度对应的向量称为空速向量，实际观测到的飞行速度对应的向量称为地速向量，其为空速向量与风速向量之和. 无人机搭载的设备可监测线路缺陷，当无人机相对线路的横向偏移量（垂直线路方向的向量分量）超过 $2\\text{ m/s}$ 或纵向偏移量（沿线路方向的向量分量，其标准值为 $4\\text{ m/s}$）超过标准值 $1\\text{ m/s}$ 时，需调整飞行姿态. 已知某区域风速稳定，某次无人机计划沿 $x$ 轴正方向为线路巡检时，空速向量为 $(3,4)$（单位：$\\text{m/s}$），风速向量为 $(1,-1)$（单位：$\\text{m/s}$），则（　　）\n\n![空速、风速与地速向量合成示意图](figure:fig3)\n\nA. 地速大小为 $5\\text{ m/s}$\nB. 地速向量的方向与空速向量方向相同\nC. 纵向偏移量与标准值无偏差\nD. 该无人机需要调整飞行姿态\n\n### 考点二 平面向量中的最值（范围）问题\n\n#### 角度 1 与系数有关的最值（范围）\n\n**例 3** (2026·长春摸底考)已知点 $C$ 为扇形 $AOB$ 的弧 $AB$ 上的任意一点，且 $\\angle AOB = 60^\\circ$，若 $\\overrightarrow{OC} = \\lambda \\overrightarrow{OA} + \\mu \\overrightarrow{OB}(\\lambda,\\mu \\in \\mathbf{R})$，则 $\\lambda + \\mu$ 的取值范围是（　　）\n\nA. $\\left[\\frac{1}{2},\\frac{2\\sqrt{3}}{3}\\right]$\nB. $\\left[\\frac{1}{2},\\frac{3\\sqrt{3}}{4}\\right]$\nC. $\\left[1,\\frac{2\\sqrt{3}}{3}\\right]$\nD. $\\left[1,\\frac{3\\sqrt{3}}{4}\\right]$\n\n【感悟进阶】 与系数有关的最值（范围）问题的一般解题步骤\n\n* **第一步** $\\rightarrow$ 利用向量的运算将问题转化为相应的等式关系\n* **第二步** $\\rightarrow$ 运用基本不等式或函数的性质求其最值",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        362,
+        248,
+        488,
+        297
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/126-fig1.svg",
+      "kind": "source-trace",
+      "width": 230,
+      "height": 130,
+      "sourceDetail": "book/typeset/main/figures/126-fig1.webp",
+      "cropPixels": [
+        624,
+        604,
+        854,
+        734
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "fdd73bb7186295b550269173f65a8c38ab6e8a2d7cd3cb4e5ecb68c92d207cd8"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        365,
+        552,
+        471,
+        646
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/126-fig2.svg",
+      "kind": "source-trace",
+      "width": 281,
+      "height": 247,
+      "sourceDetail": "book/typeset/main/figures/126-fig2.webp",
+      "cropPixels": [
+        576,
+        1351,
+        857,
+        1598
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "a8b3120d2a2bf1dd0d933cab8bfcc48a02e3f1b9732e89b47a5416dbf2d47df9"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        743,
+        201,
+        924,
+        252
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/126-fig3.svg",
+      "kind": "source-trace",
+      "width": 325,
+      "height": 135,
+      "sourceDetail": "book/typeset/main/figures/126-fig3.webp",
+      "cropPixels": [
+        1286,
+        489,
+        1611,
+        624
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "77aea4e5d4cbb1211580d96e819a450cddcdb2c1abb32f68c347ea14fed46c5c"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/126.webp",
+    "sha256": "4dbdc1c4c1a0ac399cf5d88b1f9c7c4aa1651b0c7448fc0aa546e0dfc80b5890"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 3516,
+      "total_tokens": 4947,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2308
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

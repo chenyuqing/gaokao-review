@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 153,
+  "kind": "transcription",
+  "markdown": "角度2 直观图\n\n例2 如图所示，矩形$O'A'B'C'$是水平放置的一个平面图形的直观图，其中$O'A'=3,O'C'=1$，则原图形是（    ）\n\n![例2直观图](figure:fig1)\n\nA. 面积为$6\\sqrt{2}$的矩形\nB. 面积为$\\frac{3\\sqrt{2}}{4}$的矩形\nC. 面积为$6\\sqrt{2}$的菱形\nD. 面积为$\\frac{3\\sqrt{2}}{4}$的菱形\n\n【感悟进阶】 斜二测画法中的“三变”与“三不变”\n(1)“三变”：坐标轴的夹角改变；与$y$轴平行的线段的长度改变（减半）；图形改变。\n(2)“三不变”：平行性不变；与$x$轴、$z$轴平行的线段长度不变；相对位置不变。\n\n训练 1.（多选）下列命题中为假命题的有（    ）\nA. 圆台的侧面展开图是一个扇形\nB. 用任意一个平面去截棱锥，棱锥底面和截面之间的部分为棱台\nC. 有两个面互相平行，其余各面都是四边形，且每相邻两个四边形的公共边都互相平行的多面体是棱柱\nD. 五棱柱共有10个顶点，5条侧棱\n\n2. 在平面直角坐标系中水平放置的直角梯形$OABC$如图所示. 已知$O$为坐标原点，$A(2\\sqrt{2},0),B(2\\sqrt{2},2),C(0,6)$，在用斜二测画法画出的直观图中，四边形$O'A'B'C'$的面积为（    ）\n\n![训练2示意图](figure:fig2)\n\nA. $4$ B. $4\\sqrt{2}$ C. $8$ D. $8\\sqrt{2}$\n\n考点二 空间几何体的表面积\n\n例3 （1）（2025·湖北协作体模拟）已知一个圆锥和圆柱的底面半径和高分别相等，若圆锥的轴截面是等边三角形，则这个圆锥和圆柱的侧面积的比值为（    ）\nA. $\\frac{1}{2}$ B. $\\frac{\\sqrt{2}}{2}$ C. $\\frac{\\sqrt{3}}{3}$ D. $\\sqrt{3}$\n\n(2)攒尖是中国古建筑中屋顶的一种结构形式，兰州市著名景点三台阁(如图1)的屋顶部分是典型的攒尖结构. 如图2所示是某研究性学习小组制作的三台阁仿真模型的屋顶部分，它可以看作是不含下底面的正四棱台和正三棱柱的组合体，已知正四棱台上底边、下底边、侧棱的长度(单位:dm)分别为$2,6,4$，正三棱柱各棱长均相等，则该结构的表面积为______$\\mathrm{dm}^2$.\n\n图1\n\n![图2 屋顶模型组合体示意图](figure:fig3)\n\n图2\n\n【感悟进阶】 空间几何体的表面积的求法\n(1)旋转体的表面积问题应注意其轴截面及侧面展开图的应用，并弄清底面半径、母线长与对应侧面展开图中边的关系.\n(2)多面体的表面积是各个面的面积之和；组合体的表面积应注意衔接部分的处理.\n\n训练 （2026·济南模拟）已知圆台的侧面展开图是半个圆环，侧面积为$4\\pi$，则圆台上、下底面面积之差的绝对值为（    ）\nA. $\\pi$ B. $2\\pi$ C. $4\\pi$ D. $8\\pi$\n\n考点三 空间几何体的体积\n\n角度1 直接法\n\n例4 （2026·河南洛平许济模拟）已知圆锥的轴截面为正三角形，圆锥的内切球的表面积为$12\\pi$，则该圆锥的体积为（    ）\nA. $9\\sqrt{3}\\pi$ B. $12\\sqrt{3}\\pi$ C. $18\\sqrt{3}\\pi$ D. $27\\sqrt{3}\\pi$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        260,
+        85,
+        405,
+        180
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/153-fig1.webp",
+      "kind": "source-detail",
+      "width": 305,
+      "height": 254,
+      "sourceDetail": "book/typeset/main/figures/153-fig1.webp",
+      "cropPixels": [
+        440,
+        204,
+        745,
+        458
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        395,
+        432,
+        480,
+        508
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/153-fig2.webp",
+      "kind": "source-detail",
+      "width": 168,
+      "height": 197,
+      "sourceDetail": "book/typeset/main/figures/153-fig2.webp",
+      "cropPixels": [
+        678,
+        1056,
+        846,
+        1253
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        725,
+        142,
+        885,
+        222
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/153-fig3.webp",
+      "kind": "source-detail",
+      "width": 328,
+      "height": 250,
+      "sourceDetail": "book/typeset/main/figures/153-fig3.webp",
+      "cropPixels": [
+        1237,
+        317,
+        1565,
+        567
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [
+    "例2直观图中$D'$标签（约原图像素x=400,y=205）是否真实存在，待核对。"
+  ],
+  "source": {
+    "asset": "book/pages/153.webp",
+    "sha256": "e03f141b844a52ba8fc55f555a9ee94c729216ecc1979e8dea92625fcc39c743"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 10393,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9245
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 11744
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

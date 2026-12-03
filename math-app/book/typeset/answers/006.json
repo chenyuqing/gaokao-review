@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 6,
+  "kind": "transcription",
+  "markdown": "令 $x+3y=t$，则 $t>0$ 且 $t^2+12t-108\\ge0$，得 $t\\ge6$，即 $x+3y$ 的最小值为 $6$.\n【答案】 6\n[训练]\n1. 解析：选 D. 因为 $x>0,y>0$，所以 $xy=2x+y+16\\ge2\\sqrt{2xy}+16$，当且仅当 $2x=y$ 时取等号. 令 $t=\\sqrt{xy}>0$，得 $t^2\\ge2\\sqrt2 t+16$，即 $t^2-2\\sqrt2 t-16\\ge0$，解得 $t\\ge4\\sqrt2$，此时 $\\sqrt{xy}\\ge4\\sqrt2\\Rightarrow xy\\ge32$，当且仅当 $2x=y$，即 $x=4,y=8$ 时取等号. 所以 $xy$ 的最小值为32.\n2. 解析：正数 $x,y$ 满足 $x^2-2xy+2=0$，故 $y=\\frac{x^2+2}{2x}=\\frac{x}{2}+\\frac{1}{x}$，故 $x+y=x+\\frac{x}{2}+\\frac{1}{x}=\\frac{3x}{2}+\\frac{1}{x}\\ge2\\sqrt{\\frac{3x}{2}\\cdot\\frac{1}{x}}=\\sqrt6$，当且仅当 $\\frac{3x}{2}=\\frac{1}{x}$，即 $x=\\frac{\\sqrt6}{3},y=\\frac{2\\sqrt6}{3}$ 时，等号成立.\n答案：$\\sqrt6$\n\n第5讲 基本不等式的应用\n[考点一]\n[例1] [解析] 因为 $a+b=1$，得 $\\frac{a^2+b^2}{2}\\ge\\left(\\frac{a+b}{2}\\right)^2=\\frac14$，即 $a^2+b^2\\ge\\frac12$，当且仅当 $a-b=\\frac12$ 时取得等号，故A正确；\n因为 $a+b=1,a>0,b>0$，所以 $a+1=2a+b>b$，所以 $a-b>-1$，所以 $2^{a-b}>2^{-1}=\\frac12$，故B正确；\n因为 $a+b=1\\ge2\\sqrt{ab}$，所以 $ab\\le\\frac14$，$\\log_2a+\\log_2b=\\log_2ab\\le\\log_2\\frac14=-2$，当且仅当 $a=b=\\frac12$ 时取等号，故C错误；\n因为 $a+b=1\\ge2\\sqrt{ab}$，所以 $2\\sqrt{ab}\\le1$，$(\\sqrt a+\\sqrt b)^2=a+b+2\\sqrt{ab}\\le2$，所以 $\\sqrt a+\\sqrt b\\le\\sqrt2$，当且仅当 $a=b=\\frac12$ 时取等号，故D正确，故选ABD.\n【答案】ABD\n[变式] 解析：选ABC. 对于A，$ab\\le\\left(\\frac{a+b}{2}\\right)^2=\\frac14$，当且仅当 $a=b=\\frac12$ 时取等号，所以A正确；对于B，因为 $\\frac{a+b}{2}\\le\\sqrt{\\frac{a^2+b^2}{2}}$，所以 $a^2+b^2\\ge\\frac{(a+b)^2}{2}=\\frac12$，即 $2a^2+2b^2\\ge1$，当且仅当 $a=b=\\frac12$ 时取等号，所以B正确；对于C，由题意知，$a,b\\in(0,1)$，所以 $ab<b$，即 $a(b+1)<b+a=1$，所以C正确；对于D，$\\frac{b}{a}+\\frac{2}{b}=\\frac{b}{a}+\\frac{2(a+b)}{b}=\\frac{b}{a}+\\frac{2a}{b}+2\\ge2\\sqrt{\\frac{b}{a}\\cdot\\frac{2a}{b}}+2=2\\sqrt2+2$，当且仅当 $\\frac{b}{a}=\\frac{2a}{b}$，$a+b=1$，即 $\\begin{cases}a=\\sqrt2-1,\\\\b=2-\\sqrt2\\end{cases}$ 时等号成立，所以 $\\frac{b}{a}+\\frac{2}{b}$ 的最小值为 $2\\sqrt2+2$，所以D错误.\n\n[训练] 解析：选C. 对于A，当 $a=b$ 时，$a^2+b^2=2ab$，故A错误；对于B，D，取 $a=\\frac12,b=\\frac14$，此时 $\\frac1a+\\frac1b=2+4=6<\\frac{1}{\\frac12\\times\\frac14}=8=\\frac1{ab}$，$\\frac1a+\\frac1b=2+4=6>\\frac{2}{\\sqrt{\\frac12\\times\\frac14}}=4\\sqrt2=\\frac{2}{\\sqrt{ab}}$，故B，D错误；对于C，由基本不等式可得 $a+b\\ge2\\sqrt{ab}>\\sqrt{ab}$，故C正确.\n[考点二]\n[例2] [解析] （1）因为 $a>0,b>0$，$\\frac m{a+b}\\le\\frac{a+b}{ab}$ 恒成立，即 $m\\le\\frac{(a+b)^2}{ab}=\\frac{a^2+b^2+2ab}{ab}=\\frac{a}{b}+\\frac{b}{a}+2$ 恒成立，即 $m\\le\\left(\\frac{a}{b}+\\frac{b}{a}+2\\right)_{\\min}$，又因为 $\\frac{a}{b}+\\frac{b}{a}+2\\ge2\\sqrt{\\frac{a}{b}\\cdot\\frac{b}{a}}+2=4$，当且仅当 $\\frac{a}{b}=\\frac{b}{a}$，即 $a=b$ 时取等号，所以 $m\\le4$，所以 $m$ 的最大值为4.\n（2）因为正实数 $x,y$ 满足 $3x+y=1$，所以 $\\frac yx+\\frac1y=\\frac yx+\\frac{3x+y}{y}=\\frac yx+\\frac{3x}{y}+1\\ge2\\sqrt{\\frac yx\\cdot\\frac{3x}{y}}+1=2\\sqrt3+1$，当且仅当 $\\frac yx=\\frac{3x}{y}$，即 $x=\\frac{3-\\sqrt3}{6},y=\\frac{\\sqrt3-1}{2}$ 时取等号，所以 $\\frac yx+\\frac1y$ 的最小值为 $2\\sqrt3+1$. 因为不等式 $\\frac yx+\\frac1y\\le m$ 有解，所以 $m\\ge2\\sqrt3+1$，即实数 $m$ 的取值范围是 $\\{m\\mid m\\ge2\\sqrt3+1\\}$.\n【答案】（1）A （2）$\\{m\\mid m\\ge2\\sqrt3+1\\}$\n[训练] 解析：选A. $x+2y=xy$ 可化为 $\\frac2x+\\frac1y=1$，则 $x+2y=(x+2y)\\left(\\frac2x+\\frac1y\\right)=4+\\frac{4y}{x}+\\frac{x}{y}\\ge4+2\\sqrt{\\frac{4y}{x}\\cdot\\frac{x}{y}}=8$，当且仅当 $\\frac{4y}{x}=\\frac{x}{y}$，即 $x=2y=4$ 时，等号成立，即 $x+2y$ 的最小值为8，因为 $x+2y\\ge m^2-2m$ 恒成立，所以 $m^2-2m\\le8$，解得 $-2\\le m\\le4$，则实数 $m$ 的取值范围是 $[-2,4]$.\n[考点三]\n[例3] [解] （1）根据题意，$y=30x-64-(x^2+4x)=-x^2+26x-64$，故 $y$ 关于 $x$ 的函数关系式为 $y=-x^2+26x-64(x\\in\\mathbf N^*)$.\n（2）由（1）知盈利总额 $y=-x^2+26x-64(x\\in\\mathbf N^*)$，则年平均盈利额 $W=\\frac{-x^2+26x-64}{x}=26-\\left(x+\\frac{64}{x}\\right)(x\\in\\mathbf N^*)$，因为 $x+\\frac{64}{x}\\ge2\\sqrt{x\\cdot\\frac{64}{x}}=16$，当且仅当 $x=8$ 时取等号，所以 $W\\le26-16=10$ 万元，故该设备使用8年后年平均盈利额取得最大值，最大值为10万元.\n[训练] 解析：选B. 设 $EFGH$ 上的贵宾席的两个等腰直角三角形的直角边长为 $x$，$ABCD$ 上的贵宾席的三个等腰直角三角形的直角边长为 $y$，所以 $x^2+\\frac32y^2=P$，即 $2x^2+3y^2=2P$，且正方形 $EFGH$ 的边长为 $2x+\\sqrt2 y$，所以舞台面积 $S=(2x+\\sqrt2y)^2-2x^2=2x^2+4\\sqrt2xy+2y^2\\le2x^2+(2x^2+4y^2)+2y^2=2(2x^2+3y^2)=4P$，当且仅当 $\\begin{cases}\\sqrt2x=2y,\\\\2x^2+3y^2=2P,\\end{cases}$ 即 $x=2\\sqrt{\\frac P7},y=\\sqrt{\\frac{2P}7}$ 时，等号成立，此时 $S\\le4P$.\n[微拓展] 柯西不等式\n[典例] [解析] （1）$(2x+3y)^2\\le(2^2+3^2)(x^2+y^2)$，所以 $x^2+y^2\\ge13$，当且仅当 $\\frac x2=\\frac y3$，即 $x=2,y=3$ 时取等号. 所以 $x^2+y^2$ 的最小值为13.\n（2）$x+\\frac y2+\\frac z3=\\left(\\frac1x+\\frac2y+\\frac3z\\right)\\left(x+\\frac y2+\\frac z3\\right)\\ge\\left(\\frac1{\\sqrt x}\\cdot\\sqrt x+\\sqrt{\\frac2y}\\cdot\\sqrt{\\frac y2}+\\sqrt{\\frac3z}\\cdot\\sqrt{\\frac z3}\\right)^2=9$，当且仅当 $x=3,y=6,z=9$ 时，等号成立，即 $x+\\frac y2+\\frac z3$ 的最小值为9.\n【答案】（1）13 （2）9\n[训练]\n1. 解析：由题意得 $\\begin{cases}x-1\\ge0,\\\\10-2x\\ge0,\\end{cases}$ 解得 $1\\le x\\le5$，$y^2=(5\\sqrt{x-1}+\\sqrt{10-2x})^2=(5\\sqrt{x-1}+\\sqrt2\\cdot\\sqrt{5-x})^2\\le(5^2+2)(x-1+5-x)=108$，当且仅当 $x=\\frac{127}{27}<5$ 时等号成立，所以 $y\\le6\\sqrt3$.\n答案：$6\\sqrt3$\n2. 解析：$(ax+by+cz)^2\\le(a^2+b^2+c^2)\\cdot(x^2+y^2+z^2)=9$，所以 $ax+by+cz\\le3$，当且仅当 $a=3x,b=3y,c=3z$ 时，等号成立，所以 $ax+by+cz$ 的最大值为3.\n答案：3\n\n第6讲 二次函数\n必备知识 自主排查\n[知识梳理]\n① $ax^2+bx+c(a\\ne0)$ ② $(m,n)$ ③ $\\left[\\frac{4ac-b^2}{4a},+\\infty\\right)$ ④ $\\left(-\\infty,\\frac{4ac-b^2}{4a}\\right]$ ⑤ $x=-\\frac b{2a}$\n[自我诊断]\n1. (1)$\\surd$ (2)$\\times$ (3)$\\times$\n2. 解析：选D. 函数 $f(x)=x^2-2x+4$ 的图象开口向上，对称轴为直线 $x=1$，可知函数 $f(x)$ 的最大值为 $f(3)=9-6+4=7$.\n3. 解析：依题意知，$\\frac k8\\ge20$ 或 $\\frac k8\\le5$，解得 $k\\ge160$ 或 $k\\le40$.\n答案：$(-\\infty,40]\\cup[160,+\\infty)$\n4. 解析：由题意，可设 $f(x)=a(x-2)^2-4(a>0)$，又图象过原点，所以 $f(0)=4a-4=0$，解得 $a=1$，所以 $f(x)=(x-2)^2-4=x^2-4x$.\n答案：$f(x)=x^2-4x$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/006.webp",
+    "sha256": "8f6a370533c54b383919aaa0d673637683aee8bfd0a143c48d64a1c7efc95bf7"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 15681,
+      "completion_tokens_details": {
+        "reasoning_tokens": 12365
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 17032
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 64,
+  "kind": "transcription",
+  "markdown": "截得的部分叫做球冠的高，若球冠所在球面的半径为 $R$，球冠的高为 $h$，则球冠的面积 $S=2\\pi Rh$。如图1，已知该灯笼的高为 $58\\,\\mathrm{cm}$，圆柱的高为 $5\\,\\mathrm{cm}$，圆柱的底面圆直径为 $14\\,\\mathrm{cm}$，则围成该灯笼中间球面部分所需布料的面积为（　　）\n\n![图1：灯笼及其尺寸标注](figure:fig1)\n\n![图2：球冠及半径、高标注](figure:fig2)\n\nA. $1\\,940\\pi\\,\\mathrm{cm}^2$\nB. $2\\,350\\pi\\,\\mathrm{cm}^2$\nC. $2\\,400\\pi\\,\\mathrm{cm}^2$\nD. $2\\,540\\pi\\,\\mathrm{cm}^2$\n\n11.（2026·揭阳月考）中国古代数学的瑰宝《九章算术》中记载了一种被称为“曲池”的几何体，该几何体为上、下底面均为扇环形的柱体（扇环是指圆环被扇形截得的部分）。现有一个如图所示的“曲池”，其高为 $3$，$AA_1$ 与底面垂直，底面扇环所对的圆心角为 $\\frac{\\pi}{2}$，$\\widehat{AD}$ 的长度为 $\\widehat{BC}$ 长度的 $3$ 倍，且线段 $AB=CD=2$，则该“曲池”的体积为（　　）\n\n![曲池几何体示意图](figure:fig3)\n\nA. $\\frac{9\\pi}{2}$\nB. $5\\pi$\nC. $\\frac{11\\pi}{2}$\nD. $6\\pi$\n\n12.（多选）某班级到一工厂参加社会实践劳动，加工出如图所示的圆台 $O_1O_2$，在轴截面 $ABCD$ 中，$AB=AD=BC=2\\,\\mathrm{cm}$，且 $CD=2AB$，则（　　）\n\n![圆台及其轴截面示意图](figure:fig4)\n\nA. 该圆台的高为 $1\\,\\mathrm{cm}$\nB. 该圆台轴截面面积为 $3\\sqrt{3}\\,\\mathrm{cm}^2$\nC. 该圆台的体积为 $\\frac{7\\sqrt{3}\\pi}{3}\\,\\mathrm{cm}^3$\nD. 一只小虫从点 $C$ 沿着该圆台的侧面爬行到 $AD$ 的中点，所经过的最短路程为 $5\\,\\mathrm{cm}$\n\n13.（13分）如图，在正四棱锥 $P-ABCD$ 中，$AB=2$，$PO=3$，其中 $O$ 为底面中心，$M$ 为 $PD$ 上靠近 $P$ 的三等分点。\n\n![正四棱锥示意图](figure:fig5)\n\n(1)求四棱锥 $P-ABCD$ 的表面积；(6分)\n(2)求四面体 $M-ACP$ 的体积；(7分)\n\n**C 素养提升**\n\n14.（2025·北京卷）某科技兴趣小组用 3D 打印机制作的一个零件可以抽象为如图所示的多面体，其中 $ABCDEF$ 是一个平行多边形，平面 $AFR\\perp$ 平面 $ABC$，平面 $CDT\\perp$ 平面 $ABC$，$AB\\perp BC$，$AB\\parallel EF\\parallel RS\\parallel CD$，$BC\\parallel DE\\parallel ST\\parallel AF$，若 $AB=BC=8$，$AF=CD=4$，$RA=RF=TC=TD=\\frac{5}{2}$，则该多面体的体积为________。\n\n![多面体示意图](figure:fig6)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        151,
+        169,
+        287,
+        280
+      ],
+      "caption": "灯笼及其尺寸标注",
+      "src": "book/typeset/practice-b/figures/064-fig1.webp",
+      "kind": "source-detail",
+      "width": 237,
+      "height": 273
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        337,
+        208,
+        449,
+        280
+      ],
+      "caption": "球冠及半径、高标注",
+      "src": "book/typeset/practice-b/figures/064-fig2.webp",
+      "kind": "source-detail",
+      "width": 195,
+      "height": 177
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        365,
+        337,
+        503,
+        421
+      ],
+      "caption": "曲池几何体示意图",
+      "src": "book/typeset/practice-b/figures/064-fig3.webp",
+      "kind": "source-detail",
+      "width": 240,
+      "height": 206
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        341,
+        600,
+        496,
+        699
+      ],
+      "caption": "圆台及其轴截面示意图",
+      "src": "book/typeset/practice-b/figures/064-fig4.webp",
+      "kind": "source-detail",
+      "width": 270,
+      "height": 243
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        346,
+        849,
+        493,
+        965
+      ],
+      "caption": "正四棱锥示意图",
+      "src": "book/typeset/practice-b/figures/064-fig5.webp",
+      "kind": "source-detail",
+      "width": 255,
+      "height": 285
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        753,
+        739,
+        936,
+        844
+      ],
+      "caption": "多面体示意图",
+      "src": "book/typeset/practice-b/figures/064-fig6.webp",
+      "kind": "source-detail",
+      "width": 318,
+      "height": 258
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/064.webp",
+    "sha256": "238a9b538e9d3ca3fa9b3bdc7909675e45c8193633b7f5537b98ba0e8766a9bb"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 14130,
+      "completion_tokens_details": {
+        "reasoning_tokens": 13147
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 18598
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

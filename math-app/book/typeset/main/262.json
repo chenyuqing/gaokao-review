@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 262,
+  "kind": "transcription",
+  "markdown": "**训练。** （2026·重庆模拟）已知椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的左、右焦点分别为 $F_1,F_2$，上顶点为 $A$，直线 $AF_1$ 的斜率为 $1$ 且与 $C$ 的另一个交点为 $B$，$\\triangle ABF_2$ 的周长为 $8$.\n（1）求椭圆 $C$ 的方程及 $\\lvert AB\\rvert$ 的值；\n（2）如图，将 $C$ 沿 $x$ 轴折起，使得折叠后平面 $AF_1F_2\\perp$ 平面 $BF_1F_2$，求点 $F_2$ 到平面 $ABF_1$ 的距离。\n\n![折叠后椭圆与平面示意图](figure:fig1)\n\n**类型三　以概率统计为背景的融合问题**\n\n**例 3** （2026·南岸模拟）甲、乙两人进行知识问答比赛，比赛规则如下：每题由 $1$ 人作答；若答对，则答题者得一分，并继续回答下一题；若答错，则对方得一分，并由对方回答下一题。比赛规定：先得 $3$ 分者赢得比赛且比赛结束。若比赛中甲答对任一问题的概率为 $p$，乙答对任一问题的概率为 $q$，且每人每题是否答对相互独立。赛前抽签，确定甲优先答题。\n(1)求乙在第二题得分的概率(用 $p,q$ 表示)；\n(2)若 $p+q=1$，记比赛结束时答题数为 $X$，求 $E(X)$ 的最大值。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        334,
+        236,
+        488,
+        321
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/262-fig1.webp",
+      "kind": "source-detail",
+      "width": 299,
+      "height": 235,
+      "sourceDetail": "book/typeset/main/figures/262-fig1.webp",
+      "cropPixels": [
+        554,
+        558,
+        853,
+        793
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/262.webp",
+    "sha256": "3e3f1bdd50f36bb06df51a74872b0910a227e2a492d0eea5c43bc40b2626a7c8"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6068,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5599
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 7419
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

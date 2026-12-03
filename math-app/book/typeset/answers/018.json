@@ -1,0 +1,235 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 18,
+  "kind": "transcription",
+  "markdown": "［训练］\n1.解析:选 B. 易知函数 $f(x)$ 的定义域为 $[0,+\\infty)$，$f(x)$ 的图象为一条连续的曲线，$y=0.3^x$ 与 $y=-\\sqrt{x}$ 均在 $[0,+\\infty)$ 上单调递减，所以 $f(x)$ 在 $[0,+\\infty)$ 上单调递减。\n$f(0)=1>0$，$f(0.3)=0.3^{0.3}-0.3^{\\frac{1}{2}}>0$，$f(0.5)=\\sqrt{0.3}-\\sqrt{0.5}<0$，$f(1)=-0.7<0$，$f(2)=0.09-\\sqrt{2}<0$，根据函数零点存在定理可得，零点所在区间是 $(0.3,0.5)$。\n2.解析:由二分法的规律，经过 $n$ 次计算后，区间长度变为 $\\frac{0.1}{2^n}$，则 $\\frac{0.1}{2^n}\\le 0.001$，即 $2^n\\ge100$，且 $n\\in\\mathbb{N}^*$，$2^6=64<100$，$2^7=128>100$，所以至少需要计算 $7$ 次。\n答案：$7$\n\n［考点二］\n\n[例2][解析] (1)令 $g(x)=f(x)-\\frac{1}{2}=0$，即 $f(x)=\\frac{1}{2}$，当 $x\\le0$ 时，令 $\\left(\\frac{1}{2}\\right)^x=\\frac{1}{2}$，解得 $x=1$，不满足 $x\\le0$，所以无解；当 $x>0$ 时，令 $\\left\\lvert\\log_2x\\right\\rvert=\\frac{1}{2}$，解得 $x=\\sqrt{2}$ 或 $x=\\frac{\\sqrt{2}}{2}$，所以 $g(x)$ 的零点个数为 $2$。\n(2)由 $\\begin{cases}x+1>0,\\\\x\\ne0\\end{cases}$ 得函数 $f(x)$ 的定义域为 $(-1,0)\\cup(0,+\\infty)$。\n函数 $f(x)=\\lg(x+1)-\\frac{1}{x}$ 的零点个数即函数 $y=\\lg(x+1)$ 的图象和函数 $y=\\frac{1}{x}$ 的图象在 $(-1,0)\\cup(0,+\\infty)$ 上的交点个数。\n\n![函数 y=lg(x+1) 与 y=1/x 的图象](figure:fig1)\n\n如图所示，易知函数 $y=\\lg(x+1)$ 的图象和函数 $y=\\frac{1}{x}$ 的图象的交点个数为 $2$。\n【答案】 (1)C (2)C\n\n[训练]解析:方法一:因为 $f(0)f(1)=(-1)\\times1=-1<0$，函数 $f(x)$ 在定义域上单调递增且图象连续不断，所以函数 $f(x)$ 在区间 $(0,1)$ 内有且只有 $1$ 个零点。\n方法二:在同一平面直角坐标系中画出 $y=2^x$ 与 $y=2-x^3$ 的图象如图所示，在区间 $(0,1)$ 内，两图象的交点个数即为 $f(x)$ 的零点个数。故函数 $f(x)$ 在区间 $(0,1)$ 内有且只有 $1$ 个零点。\n\n![函数 y=2^x 与 y=2-x^3 的图象](figure:fig2)\n\n答案：$1$\n\n［考点三］\n\n[例3][解析] 作出 $f(x)=\\left\\lvert2^x-3\\right\\rvert$ 的图象，如图，\n\n![函数 y=f(x)=|2^x-3| 的图象](figure:fig3)\n\n令 $t=f(x)=\\left\\lvert2^x-3\\right\\rvert$，则方程 $[f(x)]^2-2mf(x)+3=0$，即为 $t^2-2mt+3=0$ 有 $4$ 个不同的实数根，则 $t^2-2mt+3=0$ 在 $(0,3)$ 内有两个不等实根，\n所以 $\\begin{cases}\\Delta=(-2m)^2-4\\times3>0,\\\\0<m<3,\\\\9-6m+3>0,\\end{cases}$ 解得 $\\sqrt{3}<m<2$，所以实数 $m$ 的取值范围为 $(\\sqrt{3},2)$。\n【答案】 $(\\sqrt{3},2)$\n\n[例4][解析] 因为 $f(x)$ 是定义在 $\\mathbb{R}$ 上的奇函数，所以 $f(0)=0$。\n因为 $f(x+e)=f(x-e)$，所以 $f(x)$ 是以 $2e$ 为周期的函数，且当 $x=0$ 时，$f(e)=f(-e)=-f(e)$，得 $f(e)=0$。\n方法一:由 $y=\\ln x$ 的图象知，$f(x)$ 在 $(0,e)$ 上有且仅有一个零点 $1$。又 $f(x)$ 为 $\\mathbb{R}$ 上的奇函数，所以 $f(x)$ 在 $(-e,0)$ 上有且仅有一个零点 $-1$。又 $f(x)$ 的周期为 $2e$，所以 $f(x)$ 在 $(e,2e)$ 上有且仅有一个零点 $-1+2e$。综上，$f(x)$ 在区间 $(-e,2e)$ 上的所有零点为 $-1,0,1,e,-1+2e$，所求零点之和为 $3e-1$。\n方法二:$f(x)$ 在 $(0,e)$ 上单调递增，由 $f(x)$ 为奇函数知，$f(x)$ 在 $(-e,0)$ 上的图象与其在 $(0,e)$ 上的图象关于坐标原点对称，由 $f(x)$ 的周期为 $2e$ 知，$f(x)$ 在 $(e,2e)$ 上的图象是由其在 $(-e,0)$ 上的图象向右平移 $2e$ 个单位长度得到的，故作出 $f(x)$ 在区间 $(-e,2e)$ 上的图象，如图所示，由图可知，$f(x)$ 在区间 $(-e,2e)$ 上的所有零点为 $-1,0,1,e,-1+2e$，所求零点之和为 $3e-1$。\n\n![周期函数 f(x) 在区间 (-e,2e) 上的图象](figure:fig4)\n\n【答案】 A\n\n[训练]\n1.解析:选 B. 易知函数 $f(x)=\\log_2x+x^2+m$ 在区间 $(0,+\\infty)$ 上单调递增，由于 $f(x)=\\log_2x+x^2+m$ 在区间 $(1,2)$ 上存在零点，所以 $\\begin{cases}f(1)<0,\\\\f(2)>0\\end{cases}$，即 $\\begin{cases}\\log_21+1^2+m<0,\\\\log_22+2^2+m>0\\end{cases}$，解得 $-5<m<-1$，所以实数 $m$ 的取值范围是 $(-5,-1)$。\n2.解析:选 C. 由 $\\left\\lvert\\ln x\\right\\rvert-e^{-x}=0$ 可得 $\\left\\lvert\\ln x\\right\\rvert=e^{-x}$，在同一平面直角坐标系中作出函数 $y=\\left\\lvert\\ln x\\right\\rvert$ 和 $y=\\left(\\frac{1}{e}\\right)^x$ 的大致图象如图所示，设两函数图象交点的横坐标为 $x_1,x_2(0<x_1<1<x_2)$，则 $\\left\\lvert\\ln x_1\\right\\rvert=\\left(\\frac{1}{e}\\right)^{x_1}$，$\\left\\lvert\\ln x_2\\right\\rvert=\\left(\\frac{1}{e}\\right)^{x_2}$。因为函数 $y=\\left(\\frac{1}{e}\\right)^x$ 在 $\\mathbb{R}$ 上单调\n\n![函数 y=|ln x| 与 y=(1/e)^x 的图象](figure:fig5)\n\n递减，所以 $\\left(\\frac{1}{e}\\right)^{x_1}>\\left(\\frac{1}{e}\\right)^{x_2}$，即 $-\\ln x_1>\\ln x_2$，所以 $\\ln x_1+\\ln x_2<0$，即 $0<x_1x_2<1$，故 $0<m<1$。\n\n【微拓展】嵌套函数的零点问题\n\n[例1][解析] 令 $\\mu=f(x)$，$g(x)=0$，则 $f(\\mu)-2=0$；当 $\\mu>1$ 时，则 $f(\\mu)=\\ln(\\mu-1)$，所以 $\\ln(\\mu-1)-2=0$，解得 $\\mu=e^2+1$；当 $\\mu\\le1$ 时，$f(\\mu)=-\\mu+1$，则 $-\\mu+1-2=0$，解得 $\\mu=-1$。作出函数 $\\mu=f(x)$ 的图象如图所示，\n\n![分段函数 μ=f(x) 与水平直线 μ=e^2+1、μ=-1 的图象](figure:fig6)\n\n直线 $\\mu=-1$ 与函数 $\\mu=f(x)$ 的图象只有 $1$ 个交点，直线 $\\mu=e^2+1$ 与函数 $\\mu=f(x)$ 的图象有 $2$ 个交点，因此函数 $g(x)$ 的零点个数为 $3$。\n【答案】 A\n\n[例2][解析] 函数 $h(x)$ 的零点即为方程 $h(x)=0$ 的解，也即 $g(f(x))=a$ 的解。令 $t=f(x)$，则原方程的解变为方程组 $\\begin{cases}t=f(x)\\quad①,\\\\g(t)=a\\quad②,\\end{cases}$ 的解。作出函数 $y=f(x)$ 的图象和直线 $y=t$ 如图1所示。由图可知，当 $t>-1$ 时，$t=f(x)$ 有两个不同的解；当 $t=-1$ 时，$t=f(x)$ 有一个解，当 $t<-1$ 时，$t=f(x)$ 无解。\n\n![函数 y=f(x) 与直线 y=t 的图象](figure:fig7)\n\n图1\n\n![函数 y=g(t) 与直线 y=a 的图象](figure:fig8)\n\n图2\n\n作出函数 $y=g(t)$ 的图象和直线 $y=a$ 如图2所示。\n由关于 $x$ 的方程组 $\\begin{cases}t=f(x)\\quad①,\\\\g(t)=a\\quad②,\\end{cases}$ 有 $6$ 个不同的解知，方程②有三个不同的 $t$，且都大于 $-1$。当 $a\\in(2,3]$ 时满足要求。综上，实数 $a$ 的取值范围为 $(2,3]$。\n【答案】 $(2,3]$\n\n[训练]\n1.解析:选 D. $f(x)=x+\\frac{1}{\\lvert x\\rvert}=\\begin{cases}x+\\frac{1}{x},&x>0,\\\\x-\\frac{1}{x},&x<0,\\end{cases}$\n易知当 $x<0$ 时，$f(x)=x-\\frac{1}{x}$ 单调递增。当 $x>0$ 时，$f(x)=x+\\frac{1}{x}$，由对勾函数的性质知 $f(x)$ 在 $(0,1)$ 上单调递减，在 $(1,+\\infty)$ 上单调递增，画出函数 $y=f(x)$ 的图象和直线 $y=3$ 如图，\n\n![函数 y=f(x) 与直线 y=3 的图象](figure:fig9)\n\n令 $f(x)=t$，则 $f(t)=3$，由图知 $f(t)=3$ 有 $3$ 个根，设为 $t_1,t_2,t_3$，且 $t_1<t_2<t_3$，由图知 $t_1\\in(-1,0)$，$t_2\\in(0,1)$，$t_3\\in(2,+\\infty)$。\n由图知 $f(x)=t_1$ 只有 $1$ 个解，方程 $f(f(x))=3$ 有 $1$ 个解；",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        85,
+        584,
+        301,
+        682
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/018-fig1.webp",
+      "kind": "source-detail",
+      "width": 385,
+      "height": 251,
+      "sourceDetail": "book/typeset/answers/figures/018-fig1.webp",
+      "cropPixels": [
+        143,
+        1429,
+        528,
+        1680
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        247,
+        779,
+        339,
+        861
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/018-fig2.webp",
+      "kind": "source-detail",
+      "width": 204,
+      "height": 224,
+      "sourceDetail": "book/typeset/answers/figures/018-fig2.webp",
+      "cropPixels": [
+        412,
+        1896,
+        616,
+        2120
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        452,
+        23,
+        602,
+        91
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/018-fig3.webp",
+      "kind": "source-detail",
+      "width": 271,
+      "height": 177,
+      "sourceDetail": "book/typeset/answers/figures/018-fig3.webp",
+      "cropPixels": [
+        780,
+        51,
+        1051,
+        228
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        390,
+        571,
+        637,
+        681
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/018-fig4.webp",
+      "kind": "source-detail",
+      "width": 461,
+      "height": 290,
+      "sourceDetail": "book/typeset/answers/figures/018-fig4.webp",
+      "cropPixels": [
+        665,
+        1395,
+        1126,
+        1685
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        568,
+        777,
+        639,
+        854
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/018-fig5.webp",
+      "kind": "source-detail",
+      "width": 136,
+      "height": 199,
+      "sourceDetail": "book/typeset/answers/figures/018-fig5.webp",
+      "cropPixels": [
+        982,
+        1903,
+        1118,
+        2102
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        821,
+        137,
+        938,
+        204
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/018-fig6.webp",
+      "kind": "source-detail",
+      "width": 237,
+      "height": 186,
+      "sourceDetail": "book/typeset/answers/figures/018-fig6.webp",
+      "cropPixels": [
+        1421,
+        320,
+        1658,
+        506
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        668,
+        405,
+        811,
+        495
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/018-fig7.webp",
+      "kind": "source-detail",
+      "width": 259,
+      "height": 231,
+      "sourceDetail": "book/typeset/answers/figures/018-fig7.webp",
+      "cropPixels": [
+        1155,
+        990,
+        1414,
+        1221
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig8",
+      "bbox": [
+        819,
+        405,
+        944,
+        495
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/018-fig8.webp",
+      "kind": "source-detail",
+      "width": 237,
+      "height": 231,
+      "sourceDetail": "book/typeset/answers/figures/018-fig8.webp",
+      "cropPixels": [
+        1418,
+        990,
+        1655,
+        1221
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig9",
+      "bbox": [
+        740,
+        821,
+        911,
+        905
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/018-fig9.webp",
+      "kind": "source-detail",
+      "width": 315,
+      "height": 239,
+      "sourceDetail": "book/typeset/answers/figures/018-fig9.webp",
+      "cropPixels": [
+        1280,
+        2005,
+        1595,
+        2244
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/018.webp",
+    "sha256": "6843c7664f4aa8a8e273211cb8c4b76acbbfead9bb561f3b6be58be48307ef15"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19346,
+      "completion_tokens_details": {
+        "reasoning_tokens": 16261
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4352
+      },
+      "total_tokens": 23814
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  },
+  "formatCorrections": [
+    "2026-12-03：修复6处公式排版语法（矩阵/分段换行转义或括号），保持题目和算式不变。"
+  ]
+}

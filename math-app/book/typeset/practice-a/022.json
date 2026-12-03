@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 22,
+  "kind": "transcription",
+  "markdown": "**B 综合运用**\n\n10. (2026·重庆月考)已知函数 \\(f(x)=\\)\n$$\n\\begin{cases}\nh(x),x<0,\\\\\n-\\left(\\frac{1}{e}\\right)^x-1,x\\ge0.\n\\end{cases}\n$$\n将函数 \\(h(x)\\) 的图象向左平移一个单位长度，再向上平移一个单位长度后得到函数 \\(y=-\\frac{4}{x}\\) 的图象. 若 \\(f(x+2)<f(x^2)\\)，则实数 \\(x\\) 的取值范围为（ ）\nA. \\((-1,2)\\)\nB. \\((-\\infty,-1)\\cup(2,+\\infty)\\)\nC. \\([-2,-1)\\cup(2,+\\infty)\\)\nD. \\((-\\infty,-1]\\cup[2,+\\infty)\\)\n\n11. (多选)(2026·衡阳开学考)\n我们定义一种新函数：形如 \\(y=\\lvert ax^2+bx+c\\rvert(a\\ne0,b^2-4ac>0)\\) 的函数叫做“鹊桥”函数. 小丽同学画出了“鹊桥”函数 \\(y=\\lvert x^2-2x-3\\rvert\\) 的图象，如图所示，下列关于该函数的结论正确的是（ ）\n![第11题鹊桥函数图象](figure:fig1)\nA. 图象具有对称性，对称轴是直线 \\(x=1\\)\nB. 当 \\(-1\\le x\\le1\\) 或 \\(x\\ge3\\) 时，函数值 \\(y\\) 随 \\(x\\) 值的增大而增大\nC. 当 \\(x=-1\\) 或 \\(x=3\\) 时，函数取最小值0\nD. 当 \\(x=1\\) 时，函数取最大值4\n\n12. 设函数 \\(f(x)\\) 的定义域为 \\(\\mathbf{R}\\)，满足 \\(f(x)=2f(x-2)\\)，且当 \\(x\\in(0,2]\\) 时，\\(f(x)=x(2-x)\\)，若对任意 \\(x\\in(-\\infty,m]\\)，都有 \\(f(x)\\le3\\)，则实数 \\(m\\) 的取值范围是______.\n\n13. (15分)定义域为 \\(\\mathbf{R}\\) 的奇函数 \\(f(x)\\) 满足 \\(f(x+2)=f(x)\\)，当 \\(x\\in(0,1]\\) 时，\\(f(x)=\\log_a x\\)，且 \\(f\\left(\\frac{15}{2}\\right)=1\\).\n(1) 当 \\(x\\in[-1,1]\\) 时，画出函数 \\(f(x)\\) 的图象，并求其单调区间；(7分)\n(2) 求函数 \\(f(x)\\) 在区间 \\([5,7]\\) 上的解析式. (8分)\n\n**C 素养提升**\n\n14. (新定义)设函数 \\(f(x)\\) 的定义域为 \\(D\\)，如果存在正实数 \\(m\\)，使得对任意 \\(x\\in D\\)，都有 \\(f(x+m)>f(x)\\)，则称 \\(f(x)\\) 为 \\(D\\) 上的“\\(m\\) 型增函数”. 已知函数 \\(f(x)\\) 是定义在 \\(\\mathbf{R}\\) 上的奇函数，且当 \\(x>0\\) 时，\\(f(x)=\\lvert x-a\\rvert-a(a\\in\\mathbf{R})\\). 若 \\(f(x)\\) 为 \\(\\mathbf{R}\\) 上的“20 型增函数”，则实数 \\(a\\) 的取值范围是______.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        349,
+        397,
+        480,
+        520
+      ],
+      "caption": "第11题鹊桥函数图象",
+      "src": "book/typeset/practice-a/figures/022-fig1.webp",
+      "kind": "source-detail",
+      "width": 228,
+      "height": 302
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/022.webp",
+    "sha256": "bcdf9bff4510067d6dd3ab1cd6d868d6047ca33654033fd7bef067afb58f5032"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7418,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6459
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 8769
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

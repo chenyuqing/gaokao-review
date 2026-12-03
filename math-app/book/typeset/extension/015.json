@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 15,
+  "kind": "transcription",
+  "markdown": "$L$，作第$3$个正方形$IJKL$，依此方法一直继续下去. 若从正方形$ABCD$开始，连续$5$个正方形面积之和为$31$，则$a=$______（  ）\n\n![嵌套正方形及顶点标注示意图](figure:fig1)\n\nA. $1$　　B. $2$　　C. $3$　　D. $4$\n\n2. 谢尔宾斯基三角形是由波兰数学家谢尔宾斯基在$1915$年提出的一种分形几何图形，它是按照如下规则得到的：在一个等边三角形中，连接三边的中点，得到四个小三角形，然后将中间的那个小三角形涂成黑色，对余下的三个白色小三角形重复上述操作，便可获得谢尔宾斯基三角形. 记操作$n$次后，该三角形中白色三角形的个数为$a_n$，则$a_4=$______，若黑色三角形的个数为$b_n$，则$b_n=$______.\n\n![谢尔宾斯基三角形操作示意图](figure:fig2)\n\n## 拓展13　可补成长方体的几种四面体模型\n\n四面体是空间中最简单的多面体，我们称之为立体几何的基本体，它在空间关系的论证、计算中起着重要的作用. 四面体和长方体的联系十分紧密，下面给出几种可补成长方体的四面体模型.\n\n（1）一顶点引出的三条棱两两垂直的四面体，\n\n因为形状像墙角，又称为墙角模型\n\n如图1，若$SA=a$，$SB=b$，$SC=c$，则四面体的外接球半径$R=\\frac{\\sqrt{a^2+b^2+c^2}}{2}$.\n\n![图1、图2四面体模型示意图](figure:fig3)\n\n图1　　　　　　　　　　图2\n\n（2）底面为直角三角形，侧棱垂直于底面，垂足为底面三角形的非直角顶点的四面体，\n\n（2）实际上就是（1）的变式，区别在于垂足是直角顶点还是非直角顶点.\n\n如图2，若$SC=a$，$AB=b$，$AC=c$，则四面体的外接球半径$R=\\frac{\\sqrt{a^2+b^2+c^2}}{2}$.\n\n（3）对于对棱相等的四面体，如图3，可以把对棱作为长方体相对的两个面的面对角线，进而补形成长方体. 若$AB=CD=a$，$BC=AD=b$，$AC=BD=c$，则四面体的外接球半径$R=\\frac{\\sqrt{a^2+b^2+c^2}}{2\\sqrt{2}}$.\n\n![图3、图4四面体补形示意图](figure:fig4)\n\n图3　　　　　　　　　　图4\n\n（4）顶点在底面的射影恰与底面三个顶点构成长方形的四面体，如图4. 求出长方体的外接球半径即可得三棱锥$A-BCD$的外接球半径.\n\n### 典例剖析\n\n【典例】（多选）如图，在边长为$2$的正方形$SG_1G_2G_3$中，$E,F$分别是$G_1G_2,G_2G_3$的中点，$D$是$EF$的中点，若将$\\triangle SG_1E,\\triangle SG_3F$分别沿$SE,SF$折起，使$G_1,G_3$两点重合于$G$，下列说法正确的是（  ）\n\n![正方形折叠示意图](figure:fig5)\n\nA. 若把$\\triangle G_2EF$沿着$EF$继续折起，$G_2$与$G$恰好重合\n\nB. $SG\\perp EF$\n\nC. 点$G$在平面$SEF$上的射影为$\\triangle SEF$的重心\n\nD. 四面体$SGEF$的外接球体积为$\\sqrt{6}\\pi$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        213,
+        126,
+        364,
+        233
+      ],
+      "caption": "嵌套正方形及顶点标注示意图",
+      "src": "book/typeset/extension/figures/015-fig1.svg",
+      "kind": "source-trace",
+      "width": 262,
+      "height": 262,
+      "sourceDetail": "book/typeset/extension/figures/015-fig1.webp",
+      "cropPixels": [
+        370,
+        310,
+        632,
+        572
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-1.jpg",
+      "traceSourceSha256": "da636e48ba3aaaecfaca300281630b982f70b02c6bd9092edc2c2e6cc97ef9a7",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": true,
+      "traceGrayVersion": 1,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-gray-final.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        545,
+        226,
+        918,
+        299
+      ],
+      "caption": "谢尔宾斯基三角形操作示意图",
+      "src": "book/typeset/extension/figures/015-fig2.svg",
+      "kind": "source-trace",
+      "width": 648,
+      "height": 179,
+      "sourceDetail": "book/typeset/extension/figures/015-fig2.webp",
+      "cropPixels": [
+        947,
+        556,
+        1595,
+        735
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-1.jpg",
+      "traceSourceSha256": "aa39eaf1c52788d160aab7239788b42218424aa0487d03cd181078c0f7fc9c1b",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": true,
+      "traceGrayVersion": 1,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-gray-final.png"
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        143,
+        582,
+        423,
+        706
+      ],
+      "caption": "图1、图2四面体模型示意图",
+      "src": "book/typeset/extension/figures/015-fig3.svg",
+      "kind": "source-trace",
+      "width": 486,
+      "height": 305,
+      "sourceDetail": "book/typeset/extension/figures/015-fig3.webp",
+      "cropPixels": [
+        248,
+        1430,
+        734,
+        1735
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-1.jpg",
+      "traceSourceSha256": "0b6dadb14b83baf48dd83df4b0555f53af6d94e5f542962daebda1c0693a7b47",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-1.png"
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        550,
+        390,
+        884,
+        489
+      ],
+      "caption": "图3、图4四面体补形示意图",
+      "src": "book/typeset/extension/figures/015-fig4.svg",
+      "kind": "source-trace",
+      "width": 580,
+      "height": 242,
+      "sourceDetail": "book/typeset/extension/figures/015-fig4.webp",
+      "cropPixels": [
+        956,
+        958,
+        1536,
+        1200
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-2.jpg",
+      "traceSourceSha256": "e057b6b60907a68bffb4beb2b0a72f19cd037afae10601394b7e691ff51edade",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-2.png"
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        656,
+        729,
+        800,
+        834
+      ],
+      "caption": "正方形折叠示意图",
+      "src": "book/typeset/extension/figures/015-fig5.svg",
+      "kind": "source-trace",
+      "width": 250,
+      "height": 258,
+      "sourceDetail": "book/typeset/extension/figures/015-fig5.webp",
+      "cropPixels": [
+        1140,
+        1790,
+        1390,
+        2048
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-2.jpg",
+      "traceSourceSha256": "8a28c978a99b7142977b7c85feec9f12024ee48f8b773bb64c79ace61795a9c7",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-2.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/015.webp",
+    "sha256": "a1fba6210414b5091095792879a93e0cb4fde780be66e0f183681e7fbe61644b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 11773,
+      "completion_tokens_details": {
+        "reasoning_tokens": 10753
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 16241
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "逐幅按源页重新定位配图，核对标签、完整边界、连线和实虚线；裁剪证据在各图sourceReviewEvidence。照片保留源图，线稿按源笔画矢量化，输出另行核对。"
+      }
+    ]
+  }
+}

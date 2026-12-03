@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 166,
+  "kind": "transcription",
+  "markdown": "3. 两个相交平面同时垂直于第三个平面，它们的交线也垂直于第三个平面.\n\n自我诊断\n\n1. 判断正误(正确的打“√”，错误的打“×”)\n(1)直线 $l$ 与平面 $\\alpha$ 内的无数条直线都垂直，则 $l\\perp\\alpha$. （　　）\n(2)垂直于同一个平面的两平面平行. （　　）\n(3)若两平面垂直，则其中一个平面内的任意一条直线垂直于另一个平面. （　　）\n(4)若平面 $\\alpha$ 内的一条直线垂直于平面 $\\beta$ 内的无数条直线，则 $\\alpha\\perp\\beta$. （　　）\n2. 空间中直线 $l$ 和三角形的两边 $AC,BC$ 同时垂直，则这条直线 $l$ 和三角形的第三边 $AB$ 的位置关系是 （　　）\nA. 平行　　B. 垂直\nC. 相交　　D. 不确定\n\n核心考点 ▼ 师生共研\n\n考点一　直线与平面垂直\n\n例1　如图，四棱锥 $P-ABCD$ 中，四边形 $ABCD$ 是正方形.\n![四棱锥 P-ABCD 的几何图](figure:fig1)\n(1)若 $BP\\perp$ 平面 $ADP$，求证：$AD\\perp$ 平面 $ABP$；\n(2)若 $AB=BP=\\frac{\\sqrt{2}}{2}AP$，求证：$AB\\perp PC$.\n\n3.(用结论)(多选)已知 $\\alpha,\\beta,\\gamma$ 是三个不同的平面，$m,n$ 为两条不同的直线，下列结论正确的有 （　　）\nA. 若 $m\\parallel n,m\\perp\\alpha$，则 $n\\perp\\alpha$\nB. 若 $m\\perp\\alpha,\\alpha\\parallel\\beta$，则 $m\\perp\\beta$\nC. 若 $\\alpha\\perp\\beta,m\\perp\\alpha$，则 $m\\parallel\\beta$\nD. 若 $\\alpha\\perp\\beta,\\alpha\\perp\\gamma,\\beta\\cap\\gamma=m$，则 $m\\perp\\alpha$\n4. 如图所示，已知 $PA\\perp$ 平面 $ABC$，$BC\\perp AC$，则图中互相垂直的平面有 ______ 对.\n![四面体 P-ABC 的几何图](figure:fig2)\n5.(必修第二册 $P_{152}T_4$ 改编)过 $\\triangle ABC$ 所在平面 $\\alpha$ 外一点 $P$，作 $PO\\perp\\alpha$，垂足为 $O$，连接 $PA,PB,PC$. 若 $PA=PB=PC$，则点 $O$ 是 $\\triangle ABC$ 的 ______ 心.(填“内”“外”“重”或“垂”)\n\n【感悟进阶】（1）证明直线和平面垂直的常用方法：①判定定理；②传递性（$a\\parallel b,a\\perp\\alpha\\Rightarrow b\\perp\\alpha$）；③面面平行的性质（$a\\perp\\alpha,\\alpha\\parallel\\beta\\Rightarrow a\\perp\\beta$）；④面面垂直的性质定理.\n（2）证明线面垂直的关键是证明线线垂直，而证明线线垂直需借助线面垂直的定义.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        352,
+        538,
+        481,
+        675
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/166-fig1.webp",
+      "kind": "source-detail",
+      "width": 243,
+      "height": 380,
+      "sourceDetail": "book/typeset/main/figures/166-fig1.webp",
+      "cropPixels": [
+        606,
+        1283,
+        849,
+        1663
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        674,
+        246,
+        790,
+        370
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/166-fig2.webp",
+      "kind": "source-detail",
+      "width": 224,
+      "height": 346,
+      "sourceDetail": "book/typeset/main/figures/166-fig2.webp",
+      "cropPixels": [
+        1160,
+        578,
+        1384,
+        924
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/166.webp",
+    "sha256": "a8e71843eecebefdcafbb0c5fe0cf106cdb7dc30740f4d9b764e98cb3533e384"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 11276,
+      "completion_tokens_details": {
+        "reasoning_tokens": 10447
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 15744
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

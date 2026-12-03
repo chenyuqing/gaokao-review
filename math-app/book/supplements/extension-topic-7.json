@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-topic-7",
+  "markdown": "# 拓展7 积化和差与和差化积（PDF第8—9页）\n\n**范围说明**：本节只解拓展7及其第9页尝试练习。第8页顶部“尝试练习”1、2与第9页“拓展8 声音的合成”属于相邻讲次，不纳入本节；第9页拓展8中的图象题、多选题等亦不纳入。\n\n## 第8页 知识梳理与例8\n\n### 第8页:例8（人教A版必修第一册P225例8）\n\n**题干**：求证：(1) $\\sin\\alpha\\cos\\beta=\\frac12[\\sin(\\alpha+\\beta)+\\sin(\\alpha-\\beta)]$；(2) $\\sin\\theta+\\sin\\varphi=2\\sin\\frac{\\theta+\\varphi}{2}\\cos\\frac{\\theta-\\varphi}{2}$。\n\n**证明**：由和差角公式\n$$\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta,$$\n$$\\sin(\\alpha-\\beta)=\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta.$$\n两式相加得\n$$\\sin(\\alpha+\\beta)+\\sin(\\alpha-\\beta)=2\\sin\\alpha\\cos\\beta,$$\n故(1)成立。\n\n对于(2)，令 $u=\\frac{\\theta+\\varphi}{2}$，$v=\\frac{\\theta-\\varphi}{2}$，则 $\\theta=u+v$，$\\varphi=u-v$。于是\n$$\\sin\\theta+\\sin\\varphi=\\sin(u+v)+\\sin(u-v)=2\\sin u\\cos v=2\\sin\\frac{\\theta+\\varphi}{2}\\cos\\frac{\\theta-\\varphi}{2},$$\n故(2)成立。\n\n**知识梳理：积化和差公式**：\n$$\\sin\\alpha\\cos\\beta=\\frac12[\\sin(\\alpha+\\beta)+\\sin(\\alpha-\\beta)],$$\n$$\\cos\\alpha\\sin\\beta=\\frac12[\\sin(\\alpha+\\beta)-\\sin(\\alpha-\\beta)],$$\n$$\\cos\\alpha\\cos\\beta=\\frac12[\\cos(\\alpha+\\beta)+\\cos(\\alpha-\\beta)],$$\n$$\\sin\\alpha\\sin\\beta=-\\frac12[\\cos(\\alpha+\\beta)-\\cos(\\alpha-\\beta)].$$\n后三式可分别由 $\\sin(\\alpha+\\beta)-\\sin(\\alpha-\\beta)$、$\\cos(\\alpha+\\beta)+\\cos(\\alpha-\\beta)$、$\\cos(\\alpha-\\beta)-\\cos(\\alpha+\\beta)$ 得到。\n\n**知识梳理：和差化积公式**：\n$$\\sin\\theta+\\sin\\varphi=2\\sin\\frac{\\theta+\\varphi}{2}\\cos\\frac{\\theta-\\varphi}{2},$$\n$$\\sin\\theta-\\sin\\varphi=2\\cos\\frac{\\theta+\\varphi}{2}\\sin\\frac{\\theta-\\varphi}{2},$$\n$$\\cos\\theta+\\cos\\varphi=2\\cos\\frac{\\theta+\\varphi}{2}\\cos\\frac{\\theta-\\varphi}{2},$$\n$$\\cos\\theta-\\cos\\varphi=-2\\sin\\frac{\\theta+\\varphi}{2}\\sin\\frac{\\theta-\\varphi}{2}.$$\n令 $u=\\frac{\\theta+\\varphi}{2}$，$v=\\frac{\\theta-\\varphi}{2}$，则 $\\theta=u+v$，$\\varphi=u-v$，利用 $\\sin(u\\pm v)$、$\\cos(u\\pm v)$ 展开后相加减即可得到。\n\n## 第8页 典例剖析\n\n### 第8页:典例（人教A版必修第一册P230 T18）\n\n**题干**：观察\n$$\\sin^2 30^\\circ+\\cos^2 60^\\circ+\\sin 30^\\circ\\cos 60^\\circ=\\frac34,$$\n$$\\sin^2 20^\\circ+\\cos^2 50^\\circ+\\sin 20^\\circ\\cos 50^\\circ=\\frac34,$$\n$$\\sin^2 15^\\circ+\\cos^2 45^\\circ+\\sin 15^\\circ\\cos 45^\\circ=\\frac34.$$\n写出一般规律并证明。\n\n**结论**：三式中后一个角都比前一个角大 $30^\\circ$，即若 $\\beta=\\alpha+30^\\circ$，则\n$$\\sin^2\\alpha+\\cos^2\\beta+\\sin\\alpha\\cos\\beta=\\frac34.$$\n等价地，令 $\\beta=\\alpha+\\frac\\pi6$，有\n$$\\sin^2\\alpha+\\cos^2\\left(\\alpha+\\frac\\pi6\\right)+\\sin\\alpha\\cos\\left(\\alpha+\\frac\\pi6\\right)=\\frac34.$$\n\n**证明**：设 $\\beta=\\alpha+\\frac\\pi6$，记\n$$E=\\sin^2\\alpha+\\cos^2\\beta+\\sin\\alpha\\cos\\beta.$$\n由降幂公式与积化和差公式，\n$$\\sin^2\\alpha=\\frac{1-\\cos2\\alpha}{2},\\qquad \\cos^2\\beta=\\frac{1+\\cos2\\beta}{2},$$\n$$\\sin\\alpha\\cos\\beta=\\frac12[\\sin(\\alpha+\\beta)+\\sin(\\alpha-\\beta)].$$\n所以\n$$E=1+\\frac12(\\cos2\\beta-\\cos2\\alpha)+\\frac12\\sin(\\alpha+\\beta)+\\frac12\\sin(\\alpha-\\beta).$$\n又\n$$\\cos2\\beta-\\cos2\\alpha=-2\\sin(\\alpha+\\beta)\\sin(\\beta-\\alpha)=-2\\sin(\\alpha+\\beta)\\sin\\frac\\pi6=-\\sin(\\alpha+\\beta),$$\n$$\\sin(\\alpha-\\beta)=\\sin\\left(-\\frac\\pi6\\right)=-\\frac12.$$\n代入得\n$$E=1-\\frac12\\sin(\\alpha+\\beta)+\\frac12\\sin(\\alpha+\\beta)-\\frac14=\\frac34.$$\n故一般规律成立。角度制下取 $\\alpha=30^\\circ,20^\\circ,15^\\circ$ 即分别得到题中三式。\n\n## 第9页 尝试练习\n\n### 第9页:尝试练习1\n\n**题干**：已知 $f(x)=2\\sin\\left(2x-\\frac\\pi3\\right)\\cos\\left(2x+\\frac\\pi3\\right)$，判断结论。\n\n**化简**：由积化和差公式，\n$$f(x)=\\sin\\left[\\left(2x-\\frac\\pi3\\right)+\\left(2x+\\frac\\pi3\\right)\\right]+\\sin\\left[\\left(2x-\\frac\\pi3\\right)-\\left(2x+\\frac\\pi3\\right)\\right]$$\n$$=\\sin4x+\\sin\\left(-\\frac{2\\pi}3\\right)=\\sin4x-\\frac{\\sqrt3}{2}.$$\n\n判断：\n- A：最小正周期 $T=\\frac{2\\pi}{4}=\\frac\\pi2$，不是 $\\pi$，错误。\n- B：$f'(x)=4\\cos4x$。当 $x\\in\\left(-\\frac\\pi8,\\frac\\pi4\\right)$ 时，$4x\\in\\left(-\\frac\\pi2,\\pi\\right)$；$\\cos4x$ 在 $\\left(-\\frac\\pi2,\\frac\\pi2\\right)$ 为正，在 $\\left(\\frac\\pi2,\\pi\\right)$ 为负，故 $f(x)$ 先增后减，不是单调递增，错误。\n- C：$f'(x)=4\\cos4x$，定义域为 $\\mathbf R$，且 $f'(-x)=4\\cos(-4x)=4\\cos4x=f'(x)$，所以 $f'(x)$ 为偶函数，正确。\n- D：$\\sin4x$ 的最小值为 $-1$，故 $f(x)$ 的最小值为 $-1-\\frac{\\sqrt3}{2}$，不是 $\\frac{\\sqrt3}{2}$，错误。\n\n**答案**：C。\n\n### 第9页:尝试练习2\n\n**题干**：在 $\\triangle ABC$ 中，$AB=1$，$C=\\frac\\pi6$，求 $AC+BC$ 的最大值。\n\n**解答**：设 $a=BC$，$b=CA$，$c=AB=1$。由正弦定理，\n$$\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}=\\frac{1}{\\sin\\frac\\pi6}=2,$$\n所以\n$$a=2\\sin A,\\qquad b=2\\sin B,$$\n且\n$$A+B=\\pi-C=\\frac{5\\pi}6.$$\n于是\n$$AC+BC=a+b=2(\\sin A+\\sin B).$$\n由和差化积公式，\n$$\\sin A+\\sin B=2\\sin\\frac{A+B}{2}\\cos\\frac{A-B}{2}=2\\sin\\frac{5\\pi}{12}\\cos\\frac{A-B}{2},$$\n所以\n$$AC+BC=4\\sin\\frac{5\\pi}{12}\\cos\\frac{A-B}{2}.$$\n因为 $A,B>0$，$A+B=\\frac{5\\pi}6$，故 $\\frac{A-B}{2}\\in\\left(-\\frac{5\\pi}{12},\\frac{5\\pi}{12}\\right)$，从而 $\\cos\\frac{A-B}{2}\\le1$，等号在 $A=B=\\frac{5\\pi}{12}$ 时成立。此时三角形非退化，$C=\\frac\\pi6$。\n所以最大值为\n$$4\\sin\\frac{5\\pi}{12}=4\\cdot\\frac{\\sqrt6+\\sqrt2}{4}=\\sqrt6+\\sqrt2.$$\n\n**答案**：$\\sqrt6+\\sqrt2$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "第8页:例8",
+    "第8页:典例",
+    "第9页:尝试练习1",
+    "第9页:尝试练习2"
+  ],
+  "checks": [
+    "例8公式代θ=π/3,φ=π/6：左边 sinθ+sinφ=√3/2+1/2≈1.3660，右边 2sin(π/4)cos(π/12)≈1.3660。",
+    "典例三组代入均为0.75；一般式取α=0时得 cos²30°=0.75。",
+    "尝试1：f(0)=-√3/2≈-0.8660，f'(0)=4，f'(π/8)=0，f_min≈-1.8660，周期π/2。",
+    "尝试2：A=B=75°时AC=BC=2sin75°≈1.9319，和≈3.8637=√6+√2；A=30°,B=120°时和≈2.732<3.8637。",
+    "覆盖核对：第8页顶部尝试练习1、2为上一讲内容，第9页拓展8为下一讲内容，均不纳入本讲；本讲例8、典例、第9页尝试练习1、2均已独立核验。"
+  ],
+  "source": {
+    "digest": "c21937a41f3f2bd38c75097c25dfa86f013a26f5021bc8ffc069aba287723868",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 8,
+        "sha256": "1e626bc0794066773deae4c231111bfc264c13fd2f843595e48390028926f29c"
+      },
+      {
+        "volume": "extension",
+        "page": 9,
+        "sha256": "76cd9c28d0c5a9f545dace9b625aef8306dcf123c60402b1795f05a33b6bc59e"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 10355,
+        "completion_tokens_details": {
+          "reasoning_tokens": 7590
+        },
+        "prompt_tokens": 3005,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 128
+        },
+        "total_tokens": 13360
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 10375,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 5701,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 16076
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [],
+    "unresolved": []
+  }
+}

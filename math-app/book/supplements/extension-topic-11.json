@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-topic-11",
+  "markdown": "### 独立解答范围\n本讲为“拓展11 等和线定理”。源页第14页上方两道“尝试练习”均属本讲；从“拓展12 分形几何与数列”起属于下一讲，不纳入。\n\n### PDF第13页｜【典例】\n**必要题干：** 边长为 $2$ 的正六边形 $ABCDEF$ 中，半径为 $1$ 的动圆 $Q$ 的圆心在线段 $CD$（含端点）上运动，$P$ 是圆 $Q$ 上及内部的动点。若 $\\overrightarrow{AP}=m\\overrightarrow{AB}+n\\overrightarrow{AF}$，求 $m+n$ 的取值范围。\n\n**结论：** 选 C，$m+n\\in[2,5]$。\n\n**推导：** 取 $A=(0,0)$，令 $\\overrightarrow{AB}=(2,0)$。按图中正六边形的位置，$\\overrightarrow{AF}=(-1,\\sqrt{3})$，从而 $C=(3,\\sqrt{3})$，$D=(2,2\\sqrt{3})$。设 $P=(x,y)$，则\n$$\\overrightarrow{AP}=(2m-n,\\sqrt{3}n),$$\n所以 $n=\\frac{y}{\\sqrt{3}}$，$m=\\frac{x}{2}+\\frac{y}{2\\sqrt{3}}$，即\n$$k:=m+n=\\frac{x}{2}+\\frac{\\sqrt{3}y}{2}=q\\cdot P,\\qquad q=\\left(\\frac{1}{2},\\frac{\\sqrt{3}}{2}\\right),\\qquad |q|=1.$$\n若 $P$ 在以 $Q$ 为圆心、半径为 $1$ 的圆上或圆内，则\n$$|k(P)-k(Q)|=|q\\cdot(P-Q)|\\le |q||P-Q|\\le1.$$\n沿 $q$ 或其反方向取到边界，故固定圆心 $Q$ 时 $k$ 恰取 $[k(Q)-1,k(Q)+1]$。又\n$$k(C)=\\frac{3}{2}+\\frac{3}{2}=3,\\qquad k(D)=1+3=4,$$\n且 $Q$ 在线段 $CD$ 上连续运动时 $k(Q)$ 取遍 $[3,4]$，所以\n$$k\\in\\bigcup_{s\\in[3,4]}[s-1,s+1]=[2,5].$$\n**选项核对：** A 为 $(1,2]$，与实际范围只在 $2$ 相交；B 为 $[5,6]$，只含实际上端点 $5$；D 为 $[3,5]$，漏掉 $[2,3)$。故选 C。\n\n### PDF第14页｜尝试练习 1\n**必要题干：** 在 $\\triangle ABC$ 中，$M$ 为边 $BC$ 上任意一点，$N$ 为 $AM$ 中点，且 $\\overrightarrow{AN}=\\lambda\\overrightarrow{AB}+\\mu\\overrightarrow{AC}$，求 $\\lambda^2+\\mu^2$ 的最小值。\n\n**结论：** 选 C，最小值为 $\\frac{1}{8}$。\n\n**推导：** 设 $s\\in[0,1]$，使\n$$\\overrightarrow{AM}=(1-s)\\overrightarrow{AB}+s\\overrightarrow{AC}.$$\n因为 $N$ 是 $AM$ 的中点，\n$$\\overrightarrow{AN}=\\frac{1}{2}\\overrightarrow{AM}=\\frac{1-s}{2}\\overrightarrow{AB}+\\frac{s}{2}\\overrightarrow{AC},$$\n故 $\\lambda=\\frac{1-s}{2}$，$\\mu=\\frac{s}{2}$。于是 $\\lambda\\ge0$，$\\mu\\ge0$，且 $\\lambda+\\mu=\\frac{1}{2}$。因此\n$$\\lambda^2+\\mu^2=\\frac{(\\lambda+\\mu)^2+(\\lambda-\\mu)^2}{2}=\\frac{1}{8}+\\frac{(\\lambda-\\mu)^2}{2}\\ge\\frac{1}{8}.$$\n等号在 $\\lambda=\\mu=\\frac{1}{4}$ 时成立，即 $s=\\frac{1}{2}$、$M$ 为 $BC$ 中点，满足题设。A 的 $\\frac{1}{16}$ 只是此时单个系数的平方；B 的 $\\frac{1}{4}$ 是 $M$ 取端点时的值，并非最小值；D 的 $1$ 超过该约束下的最大值 $\\frac{1}{4}$。故选 C。\n\n### PDF第14页｜尝试练习 2\n**必要题干：** 正方形 $OABC$ 的边长为 $1$，点 $D$ 在 $OA$ 的延长线上且 $AD=1$，$P$ 是 $\\triangle BCD$ 内（含边界）的动点。若 $\\overrightarrow{OP}=\\lambda\\overrightarrow{OC}+\\mu\\overrightarrow{OD}$，求 $\\lambda+\\mu$ 的最大值。\n\n**结论：** 最大值为 $\\frac{3}{2}$。\n\n**推导：** 取 $O=(0,0)$，$A=(1,0)$，$B=(1,1)$，$C=(0,1)$，$D=(2,0)$。这时 $\\overrightarrow{OC}=(0,1)$，$\\overrightarrow{OD}=(2,0)$，二者不共线，故表示唯一。对 $P=(x,y)$，由\n$$(x,y)=\\lambda(0,1)+\\mu(2,0)$$\n得 $\\lambda=y$，$\\mu=\\frac{x}{2}$，所以\n$$\\lambda+\\mu=y+\\frac{x}{2}.$$\n这是关于 $(x,y)$ 的线性函数，在闭三角形 $BCD$ 上的最大值可在顶点处检验。三个顶点对应为\n$C$：$(\\lambda,\\mu)=(1,0)$，$\\lambda+\\mu=1$；\n$D$：$(\\lambda,\\mu)=(0,1)$，$\\lambda+\\mu=1$；\n$B$：$(\\lambda,\\mu)=\\left(1,\\frac{1}{2}\\right)$，$\\lambda+\\mu=\\frac{3}{2}$。\n等价地，若 $P=\\alpha B+\\beta C+\\gamma D$，其中 $\\alpha,\\beta,\\gamma\\ge0$ 且 $\\alpha+\\beta+\\gamma=1$，则 $\\lambda+\\mu=1+\\frac{\\alpha}{2}\\le\\frac{3}{2}$。当 $\\alpha=1$，即 $P=B$ 时取等号；$B$ 属于允许范围，故最大值为 $\\frac{3}{2}$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "PDF第13页:典例",
+    "PDF第14页:尝试练习1",
+    "PDF第14页:尝试练习2"
+  ],
+  "checks": [
+    "第13页典例：$C=(3,\\sqrt{3})$、$D=(2,2\\sqrt{3})$ 时 $(m,n)$ 分别为 $(2,1)$、$(2,2)$，故圆心对应 $k=3,4$；取 $P=C-(\\frac{1}{2},\\frac{\\sqrt{3}}{2})$ 得 $k=2$，取 $P=D+(\\frac{1}{2},\\frac{\\sqrt{3}}{2})$ 得 $k=5$，两端均可达到。",
+    "第14页尝试练习1：$s=\\frac{1}{2}$ 时 $\\lambda=\\mu=\\frac{1}{4}$，$\\lambda^2+\\mu^2=\\frac{1}{8}$；$s=0,1$ 时均为 $\\frac{1}{4}$，故最小值为 $\\frac{1}{8}$，选 C。",
+    "第14页尝试练习2：$B=(1,1)$ 时 $(\\lambda,\\mu)=(1,\\frac{1}{2})$、$\\lambda+\\mu=\\frac{3}{2}$；$C,D$ 处均为 $1$，故最大值确为 $\\frac{3}{2}$。"
+  ],
+  "source": {
+    "digest": "29570a0522676edfb19fb7ee685233477f053b3a98eeac1726548aa991740406",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 13,
+        "sha256": "67655ca69fc620c6b1502aff0e4ec58497d0686e7f7c5b4f4276e1b77b39ef62"
+      },
+      {
+        "volume": "extension",
+        "page": 14,
+        "sha256": "5c435bd6ee9d41af9ae55f342253e2da9e5b4bfae4d5debe17097171417ee518"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 12064,
+        "completion_tokens_details": {
+          "reasoning_tokens": 10059
+        },
+        "prompt_tokens": 10413,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 22477
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 11594,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 6262,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 17856
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "第13页典例选项 A 原文为 $(1,2]$，候选排除说明中曾写作 $[1,2]$，已按源页改为 $(1,2]$。",
+      "源页第14页“尝试练习 2”位于“拓展12 分形几何与数列”标题之前，属于本讲等和线练习；原OCR阅读顺序易误置，候选已正确纳入，无需改为下一讲。"
+    ],
+    "unresolved": []
+  }
+}

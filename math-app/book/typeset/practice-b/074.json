@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 74,
+  "kind": "transcription",
+  "markdown": "6. (15分)(2025·湖北七市调研)如图,点 $D$ 是以 $AB$ 为直径的半圆上的动点,已知\n$AB=BC=3$,且 $AB\\perp BC$,平面 $BCD\\perp$ 平面 $ACD$.\n(1)证明:$BD\\perp BC$;(6分)\n(2)若线段 $AC$ 上存在一点 $E$ 满足 $\\overrightarrow{CE}=2\\overrightarrow{EA}$,当三棱锥 $C-ABD$ 的体积取得最大值\n时,求平面 $BED$ 与平面 $AEB$ 夹角的余弦值.(9分)\n\n![第6题几何图，顶点标签 C、E、B、A、D](figure:fig1)\n\n7. (实践探究)(17分)(2026·安徽月考)折纸是一种\n将纸张折成各种不同形状的艺术活动.“菱角”折纸教\n程:如图1,将一张长方形的纸条用虚线分成6个全等\n的等腰直角三角形,沿着虚线折叠便可得到一个如图\n2所示的“菱角”$ABCPQ$.\n\n![图1：长方形纸条示意，标签 A、P、C、E、D、B、Q、F](figure:fig2)\n\n![图2：菱角示意，标签 P(E)、B、C、A(F)、Q(D)](figure:fig3)\n\n(1)证明:$AC\\perp$平面 $BPQ$;(3分)\n(2)试判断该“菱角”所有的顶点是否在同一个球面上,并说明理由;(5分)\n(3)求二面角 $P-AQ-C$ 的余弦值.(9分)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        780,
+        25,
+        950,
+        150
+      ],
+      "caption": "第6题几何图，顶点标签 C、E、B、A、D",
+      "src": "book/typeset/practice-b/figures/074-fig1.webp",
+      "kind": "source-detail",
+      "width": 295,
+      "height": 307
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        490,
+        460,
+        700,
+        575
+      ],
+      "caption": "图1：长方形纸条示意，标签 A、P、C、E、D、B、Q、F",
+      "src": "book/typeset/practice-b/figures/074-fig2.webp",
+      "kind": "source-detail",
+      "width": 365,
+      "height": 282
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        735,
+        435,
+        950,
+        570
+      ],
+      "caption": "图2：菱角示意，标签 P(E)、B、C、A(F)、Q(D)",
+      "src": "book/typeset/practice-b/figures/074-fig3.webp",
+      "kind": "source-detail",
+      "width": 373,
+      "height": 332
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/074.webp",
+    "sha256": "d29b15ec76ce2d0c3857614d57c09131a94698288c7c8188740974e9c4e72d4b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7956,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 9307
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

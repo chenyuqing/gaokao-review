@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 248,
+  "kind": "transcription",
+  "markdown": "# 第 6 讲 离散型随机变量的分布列及数字特征\n\n**课标要求** 1. 理解取有限个值的离散型随机变量及其分布列. 2. 理解并会求离散型随机变量的数字特征.\n\n## 必备知识 · 自主排查\n\n### 知识梳理\n\n1. 离散型随机变量的分布列\n\n(1)一般地，对于随机试验样本空间 $\\Omega$ 中的每个样本点 $\\omega$，都有 ① $\\underline{\\qquad}$ 的实数 $X(\\omega)$ 与之对应，我们称 $X$ 为随机变量. 可能取值为有限个或可以 ② $\\underline{\\qquad}$ 的随机变量，我们称为离散型随机变量.\n\n(2)一般地，设离散型随机变量 $X$ 的可能取值为 $x_1,x_2,\\cdots,x_n$，我们称 $X$ 取每一个值 $x_i$ 的概率 ③ $\\underline{\\qquad}$，$i=1,2,\\cdots,n$ 为 $X$ 的概率分布列，简称分布列.\n\n(3)离散型随机变量分布列的性质\n\n① $p_i\\ge 0(i=1,2,\\cdots,n)$；\n\n② $p_1+p_2+\\cdots+p_n=$ ④ $\\underline{\\qquad}$.\n\n2. 离散型随机变量的均值与方差\n\n一般地，若离散型随机变量 $X$ 的分布列如表所示，\n\n| $X$ | $x_1$ | $x_2$ | $\\cdots$ | $x_n$ |\n| --- | --- | --- | --- | --- |\n| $P$ | $p_1$ | $p_2$ | $\\cdots$ | $p_n$ |\n\n(1)称 $E(X)=x_1p_1+x_2p_2+\\cdots+x_np_n=$ ⑤ $\\underline{\\qquad}$ 为随机变量 $X$ 的均值或数学期望，数学期望简称期望；$E(X)$ 是一个实数，由 $X$ 的分布列唯一确定，它描述 $X$ 取值的平均状态.\n\n(2)称 $D(X)=(x_1-E(X))^2p_1+(x_2-E(X))^2p_2+\\cdots+(x_n-E(X))^2p_n=$ ⑥ $\\underline{\\qquad}$ 为随机变量 $X$ 的方差，并称 $\\sqrt{D(X)}$ 为随机变量 $X$ 的标准差，记为 $\\sigma(X)$，它们都反映了随机变量取值偏离均值的程度，方差或标准差越小，随机变量的取值越集中；方差或标准差越大，随机变量的取值越分散.\n\n(3)均值与方差的性质\n\n① $E(aX+b)=$ ⑦ $\\underline{\\qquad}$；\n\n② $D(aX+b)=$ ⑧ $\\underline{\\qquad}$.\n\n### 常用结论\n\n1. 若 $X$ 是随机变量，$Y=aX+b$，$a,b$ 是常数，则 $Y$ 也是随机变量.\n\n2. $E(X_1+X_2)=E(X_1)+E(X_2)$.\n\n3. $D(X)=\\sum_{i=1}^{n}x_i^2p_i-(E(X))^2=E(X^2)-(E(X))^2$.\n\n### 自我诊断\n\n1. 判断正误(正确的打“√”，错误的打“×”)\n\n(1)离散型随机变量的分布列描述了由这个随机变量所刻画的随机现象. （ ）\n\n(2)离散型随机变量的分布列中，随机变量取各个值的概率之和可以小于1. （ ）\n\n(3)离散型随机变量的各个可能值表示的事件是彼此互斥的. （ ）\n\n(4)随机变量的方差和标准差都反映了随机变量取值偏离均值的平均程度，方差或标准差越小，随机变量的取值越集中. （ ）\n\n2. (选择性必修第三册 $P_{50}T_2$ 改编)袋中有3个白球、5个黑球，从中任取2个，可以作为随机变量的是（ ）\n\nA. 至少取到1个白球 B. 至多取到1个白球\n\nC. 取到的白球的个数 D. 取到球的个数\n\n3. 某一随机变量 $\\xi$ 的概率分布列如表所示，且 $m+2n=1.2$，则 $m-\\frac{n}{2}=$（ ）\n\n| $\\xi$ | 0 | 1 | 2 | 3 |\n| --- | --- | --- | --- | --- |\n| $P$ | 0.1 | $m$ | $n$ | 0.1 |\n\nA. $-0.2$ B. $0.2$\n\nC. $0.1$ D. $-0.1$\n\n4. 从一个装有1个白球和3个红球的袋子中一次性取出2个球，记 $X$ 为取得红球的个数，则 $E(X)=$ $\\underline{\\qquad}$.\n\n5. (用结论)已知 $X$ 是离散型随机变量，$E(X)=6$，$D(X)=0.5$，$X_1=2X-5$，那么 $E(X_1)=$ $\\underline{\\qquad}$，$D(X_1)=$ $\\underline{\\qquad}$.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/248.webp",
+    "sha256": "1e267c843acc5300f3f36f0963f678d3384024e6a57214a4858d3b4d03a69cd8"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "prompt_tokens": 1345,
+      "completion_tokens": 10472,
+      "total_tokens": 11817,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9177,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0,
+        "audio_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

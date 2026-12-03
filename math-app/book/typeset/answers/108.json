@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 108,
+  "kind": "transcription",
+  "markdown": "(2)因为曲线 $y=f(x)$ 存在两条垂直于 $y$ 轴的切线，即关于 $x$ 的方程 $3x^2+2(1-a)x-a(a+2)=0$ 有两个不相等的实根，\n所以 $\\Delta=4(1-a)^2-12a(a+2)>0$，\n即 $4a^2+4a+1>0$，解得 $a\\ne -\\frac{1}{2}$。所以 $a$ 的取值范围为 $\\left(-\\infty,-\\frac{1}{2}\\right)\\cup\\left(-\\frac{1}{2},+\\infty\\right)$。\n\n14. 解析：由题意可知，两抛物线 $y=x^2+a$ 与 $y^2=\\frac{\\sqrt{2}}{2}x$ 只可能在第一象限相切。\n设两抛物线相切于点 $(x_0,y_0)$，对于 $y=x^2+a$，$y'=2x$，所以抛物线 $y=x^2+a$ 在点 $(x_0,y_0)$ 处的切线的斜率为 $2x_0$，\n抛物线 $y^2=\\frac{\\sqrt{2}}{2}x$ 在第一象限的图象为曲线 $y=\\sqrt{\\frac{\\sqrt{2}}{2}x}$【待核对】，对于 $y=\\sqrt{\\frac{\\sqrt{2}}{2}x}$，$y'=\\frac{1}{2}\\sqrt{\\frac{\\sqrt{2}}{2}}\\cdot\\frac{1}{\\sqrt{x}}$，所以抛物线 $y^2=\\frac{\\sqrt{2}}{2}x$ 在点 $(x_0,y_0)$ 处的切线的斜率为 $\\frac{1}{2}\\sqrt{\\frac{\\sqrt{2}}{2}}\\cdot\\frac{1}{\\sqrt{x_0}}$，所以有 $2x_0=\\frac{1}{2}\\sqrt{\\frac{\\sqrt{2}}{2}}\\cdot\\frac{1}{\\sqrt{x_0}}$，解方程得 $x_0=2^{-\\frac{1}{3}},y_0=\\sqrt{\\frac{\\sqrt{2}}{2}\\times 2^{-\\frac{1}{3}}}=\\frac{1}{2}$，所以切点坐标为 $\\left(2^{-\\frac{1}{3}},\\frac{1}{2}\\right)$，代入 $y=x^2+a$，解得 $a=\\frac{3}{8}$。\n答案：$\\frac{3}{8}$\n\n![第14题解析中的抛物线相切示意图](figure:fig1)\n\n第2讲 导数与函数的单调性\n\n1. 解析：选 C. 由题图可知，当 $0<x<2$ 时，$f'(x)<0$，函数 $f(x)$ 单调递减，所以 $y=f(x)$ 的单调递减区间是 $(0,2)$。\n\n2. 解析：选 A. 易知 $f(x)=x^3-3x+a$【待核对】，且 $f'(x)\\le0$ 的解集为 $[-1,4]$，则 $-1$ 与 $4$ 是方程 $x^2-3x+a=0$ 的两个根【待核对】，故 $a=-1\\times4=-4$。\n\n3. 解析：选 D. A 选项，$y'=1-\\cos x$，当 $x\\in(0,\\pi)$ 时，$\\cos x<1$，所以 $y'>0$ 恒成立，则 $y=x-\\sin x$ 在区间 $(0,\\pi)$ 上单调递增，A错误；B选项，$y'=1-\\sin x$，当 $x\\in(0,\\pi)$ 时，$\\sin x\\le1$，所以 $y'\\ge0$ 恒成立，则 $y=x+\\cos x$ 在区间 $(0,\\pi)$ 上单调递增，B错误；C选项，$y'=\\sin x+x\\cos x-\\sin x=x\\cos x$，当 $x\\in\\left(0,\\frac{\\pi}{2}\\right)$ 时，$\\cos x>0$，所以 $y'>0$，$y=\\sin x+x\\cos x$ 在区间 $\\left(0,\\frac{\\pi}{2}\\right)$ 上单调递增，C错误；D选项，$y'=\\cos x-\\sin x\\cos x-\\sin x=-\\sin x$，当 $x\\in(0,\\pi)$ 时，$\\sin x>0$，所以 $y'<0$ 恒成立，所以 $y=x\\cos x-\\sin x$ 在区间 $(0,\\pi)$ 上单调递减，D正确。\n\n4. 解析：选 A. 由题意得 $f'(x)=f'(2)e^{x-1}-f(0)+x$，所以 $f'(2)=f'(2)-f(0)+2$，则 $f(0)=2$，所以 $f(0)=f'(2)e^{-1}=2$【待核对】，则 $f'(2)=2e^2$，所以 $f(x)=2e^x-2x+\\frac{1}{2}x^2$，$f'(x)=2e^x-2+x$。易知 $f'(x)$ 在 $\\mathbf R$ 上单调递增，且 $f'(0)=0$，所以当 $x<0$ 时，$f'(x)<0$，$f(x)$ 在 $(-\\infty,0)$ 上单调递减，故 $f(x)$ 的单调递减区间为 $(-\\infty,0)$。\n\n5. 解析：选 CD. 对于 A，由题图可以看出，$f'(x)$ 的符号是先负后正，再负再正，所以函数 $f(x)$ 有四个单调区间，故 A 错误；对于 B，当 $x\\in[-2,-1]$ 时，$f'(x)\\le0$，函数 $f(x)$ 单调递减，所以 $f(-2)>f(-1)$，故 B 错误；对于 C，当 $x\\in[-1,2]$ 时，$f'(x)\\ge0$，函数 $f(x)$ 单调递增，所以 $f(-1)<f(1)$，故 C 正确；对于 D，当 $x\\in[2,4]$ 时，$f'(x)\\le0$，函数 $f(x)$ 单调递减，故 D 正确。\n\n6. 解析：选 BCD. 对于 A，$f(x)$ 的定义域为 $(0,+\\infty)$，$f'(x)=\\frac{1-\\ln x}{x^2}$，当 $x\\in(0,e)$ 时，$f'(x)>0$，当 $x\\in(e,+\\infty)$ 时，$f'(x)<0$，所以 $f(x)$ 在 $(0,e)$ 上单调递增，$(e,+\\infty)$ 上单调递减，A错误；对于 B，$f(x)$ 的定义域为 $(0,+\\infty)$，$f'(x)=\\frac{1}{x}+\\frac{2}{x^2}>0$，所以 $f(x)$ 在 $(0,+\\infty)$ 上为增函数，B正确；对于 C，$f(x)=e^x\\cdot2^{-x}=\\left(\\frac{e}{2}\\right)^x$ 为增函数，C正确；对于 D，$f'(x)=e^x(x^2+1)+e^x\\cdot2x=e^x(x^2+2x+1)=e^x(x+1)^2\\ge0$，所以 $f(x)$ 为增函数，D正确。\n\n7. 解析：由题意得 $f(x)$ 的定义域为 $(0,+\\infty)$。因为 $f(x)=\\ln x-\\frac{1}{2x}$，所以 $f'(x)=\\frac{1}{x}+\\frac{1}{2x^2}=\\frac{2x+1}{2x^2}>0$，所以 $f(x)$ 在 $(0,+\\infty)$ 上是增函数。\n答案：增\n\n8. 解析：当 $x<0$ 时，$f(x)=-x-2$，则 $f(x)$ 在 $(-\\infty,0)$ 上单调递减；当 $x\\ge0$ 时，$f(x)=(x-2)e^x$，则 $f'(x)=e^x+(x-2)e^x=(x-1)e^x$，当 $0\\le x<1$ 时，$f'(x)<0$，$f(x)$ 在 $[0,1]$ 上单调递减，又 $(0-2)e^0=-2<0$，所以 $f(x)$ 的单调递减区间为 $(-\\infty,1)$。\n答案：$(-\\infty,1)$\n\n9. 解：由题知，$f'(x)=\\frac{e^x-2a}{a},x>1$，当 $0<a\\le\\frac{e}{2}$ 时，$f'(x)>0$，$f(x)$ 在 $(1,+\\infty)$ 上单调递增。当 $a>\\frac{e}{2}$ 时，令 $f'(x)=0$，得 $x=\\ln(2a)$，当 $1<x<\\ln(2a)$ 时，$f'(x)<0$，$f(x)$ 在 $(1,\\ln(2a))$ 上单调递减；当 $x>\\ln(2a)$ 时，$f'(x)>0$，$f(x)$ 在 $(\\ln(2a),+\\infty)$ 上单调递增。综上，当 $0<a\\le\\frac{e}{2}$ 时，$f(x)$ 在 $(1,+\\infty)$ 上单调递增；当 $a>\\frac{e}{2}$ 时，$f(x)$ 在 $(1,\\ln(2a))$ 上单调递减，在 $(\\ln(2a),+\\infty)$ 上单调递增。\n\n10. 解析：选 A. 由题意知，$f(x)$ 的定义域关于原点对称，$f(-x)=\\frac{1}{2}(-x)^3+\\cos(-x)=-\\frac{1}{2}x^3+\\cos x=f(x)$，所以 $f(x)$ 为偶函数，排除 C,D；下面只需讨论 $x\\in[0,\\pi]$ 时的情况，因为 $f'(x)=x-\\sin x$，令 $g(x)=f'(x)$，则 $g'(x)=1-\\cos x\\ge0$，所以 $f'(x)$ 在 $[0,\\pi]$ 上单调递增，又 $f'(0)=0$，所以 $f'(x)\\ge0$ 在 $[0,\\pi]$ 上恒成立，因此 $f(x)$ 在 $[0,\\pi]$ 上单调递增，排除 B，故选 A。\n\n11. 解析：选 A. 由 $f(x)=(x-2)^n,n\\in\\mathbf N^*$，得 $f'(x)=n(x-2)^{n-1},n\\in\\mathbf N^*$。当 $n=2k+1,k\\in\\mathbf N$ 时，$f'(x)\\ge0$ 且 $f'(x)$ 不恒为 0，$f(x)=(x-2)^{2k+1}$ 是增函数，由 $n=1$，可得 $f(x)$ 是增函数；当 $f(x)$ 是增函数时，$n=2k+1,k\\in\\mathbf N$。所以“$n=1$”是“$f(x)$ 是增函数”的充分不必要条件。\n\n12. 解析：选 AC. 当 $x=0$ 或 $x=2$ 时，$f(x)=0$，则函数 $g(x)=\\frac{e^x}{f(x)}$ 的定义域为 $(-\\infty,0)\\cup(0,2)\\cup(2,+\\infty)$，排除选项 B,D；$g'(x)=\\frac{e^x[f(x)-f'(x)]}{[f(x)]^2}$，由题图易得，当 $x\\in(0,1)$ 时，$f(x)>f'(x)$，即 $g'(x)=\\frac{e^x[f(x)-f'(x)]}{[f(x)]^2}>0$，所以函数 $g(x)=\\frac{e^x}{f(x)}$ 在 $(0,1)$ 上单调递增，故 A 正确；又由题图得，当 $x\\in\\left(1,\\frac{4}{3}\\right)$ 时，$f(x)<f'(x)$，即 $g'(x)=\\frac{e^x[f(x)-f'(x)]}{[f(x)]^2}<0$，所以函数 $g(x)=\\frac{e^x}{f(x)}$ 在 $\\left(1,\\frac{4}{3}\\right)$ 上单调递减，故 C 正确。\n\n13. 解：(1) 因为 $f(x)=e^{ax}\\sin 2x-2ax$，所以 $f'(x)=ae^{ax}\\sin 2x+2e^{ax}\\cos 2x-2a$，因为曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线方程为 $2x+y=0$，所以 $f'(0)=2-2a=-2$，解得 $a=2$。\n(2) 由(1)可得 $f(x)=e^{2x}\\sin 2x-4x$，所以 $f'(x)=2e^{2x}\\sin 2x+2e^{2x}\\cos 2x-4$，则 $g(x)=f'(x)=2e^{2x}(\\sin 2x+\\cos 2x)-4$，定义域为 $\\mathbf R$，所以 $g'(x)=2\\left[2e^{2x}(\\sin 2x+\\cos 2x)+e^{2x}(2\\cos 2x-2\\sin 2x)\\right]=8e^{2x}\\cos 2x$，因为 $e^{2x}>0$，令 $g'(x)>0$，即 $\\cos 2x>0$，解得 $-\\frac{\\pi}{4}+k\\pi<x<\\frac{\\pi}{4}+k\\pi,k\\in\\mathbf Z$；令 $g'(x)<0$，即 $\\cos 2x<0$，解得 $\\frac{\\pi}{4}+k\\pi<x<\\frac{3\\pi}{4}+k\\pi,k\\in\\mathbf Z$，所以 $g(x)$ 的单调递增区间为 $\\left(-\\frac{\\pi}{4}+k\\pi,\\frac{\\pi}{4}+k\\pi\\right),k\\in\\mathbf Z$，单调递减区间为 $\\left(\\frac{\\pi}{4}+k\\pi,\\frac{3\\pi}{4}+k\\pi\\right),k\\in\\mathbf Z$。\n\n14. 解：因为 $f(x)=xe^x-\\frac{a}{2}(x+1)^2,x\\in\\mathbf R$，所以 $f'(x)=e^x+xe^x-a(x+1)=(x+1)\\cdot(e^x-a)$。当 $a\\le0$ 时，$e^x-a>0$，若 $x>-1$，则 $f'(x)>0$，若 $x<-1$，则 $f'(x)<0$，所以 $f(x)$ 在 $(-\\infty,-1)$ 上单调递减，在 $(-1,+\\infty)$ 上单调递增。当 $a>0$ 时，令 $f'(x)=0$，解得 $x=-1$ 或 $x=\\ln a$，当 $a=\\frac{1}{e}$ 时，$f'(x)\\ge0$，所以 $f(x)$ 在 $(-\\infty,+\\infty)$ 上单调递增。当 $a>\\frac{1}{e}$ 时，令 $f'(x)>0$，解得 $x<-1$ 或 $x>\\ln a$，令 $f'(x)<0$，解得 $-1<x<\\ln a$，所以 $f(x)$ 在 $(-\\infty,-1)$ 和 $(\\ln a,+\\infty)$ 上单调递增，在 $(-1,\\ln a)$ 上单调递减。当 $0<a<\\frac{1}{e}$ 时，令 $f'(x)>0$，解得 $x<\\ln a$ 或 $x>-1$，令 $f'(x)<0$，解得 $\\ln a<x<-1$，",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        150,
+        100,
+        260,
+        185
+      ],
+      "caption": "第14题解析中的抛物线相切示意图",
+      "src": "book/typeset/answers/figures/108-fig1.webp",
+      "kind": "source-detail",
+      "width": 191,
+      "height": 208
+    }
+  ],
+  "uncertain": [
+    "左栏第2题解析中的函数与方程系数印刷较模糊，待核对",
+    "左栏第4题解析中 f(0) 处撇号疑似模糊，待核对",
+    "左栏第14题解析中“函数/图象”字样模糊，待核对"
+  ],
+  "source": {
+    "asset": "book/answers/pages/108.webp",
+    "sha256": "ec0c6ef6d0def34a624d1269e10854175b2c565b8a7d3477b2a540c02318ecaa"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 14471,
+      "completion_tokens_details": {
+        "reasoning_tokens": 10465
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 15822
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

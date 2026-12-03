@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 85,
+  "kind": "transcription",
+  "markdown": "## 第8讲 抛物线\n\n### A 基础达标\n\n1.(2026·焦作模拟)如图，曲线 $AOB$ 是抛物线 $C:x^2=4y$ 的一部分，且曲线 $AOB$ 关于 $y$ 轴对称，$\\lvert AB\\rvert=4$，则点 $B$ 到 $C$ 的焦点的距离为 ( )\n\n![第1题抛物线示意图](figure:fig1)\n\nA.4 B.3 C.2 D.1\n\n2.(2026·石家庄质量检测)已知 $A$ 为抛物线 $C:y^2=2px(p>0)$ 上一点，点 $A$ 到 $C$ 的焦点的距离为 $12$，到 $y$ 轴的距离为 $9$，则 $p=$ ( )\nA.2 B.3 C.4 D.6\n\n3.(2026·安徽期中)某校科技节中，同学们设计了一个抛物线型的卫星信号接收器，其镜面的剖面轮廓符合抛物线 $y^2=8x$。为提高信号接收稳定性，需要在镜面剖面上安装三个信号源 $A,B,C$，使得信号接收焦点 $F$ 恰好是这三个信号源所组成的三角形的重心，则这三个信号源到焦点 $F$ 的距离之和为 ( )\nA.8 B.10 C.12 D.14\n\n4.(2026·汕头期末)已知 $O$ 为坐标原点，$F$ 为抛物线 $C:y^2=2px(p>0)$ 的焦点，点 $M(x_0,4)$ 在 $C$ 上，且 $\\lvert MF\\rvert=2\\lvert OF\\rvert$，则 $C$ 的方程为 ( )\nA.$y^2=4x$ B.$y^2=8x$\nC.$y^2=2x$ D.$y^2=x$\n\n5.(2025·武汉二调)已知 $O$ 为坐标原点，过抛物线 $y^2=2px(p>0)$ 焦点的直线与该抛物线交于 $A,B$ 两点，若 $\\lvert AB\\rvert=12$，$\\triangle OAB$ 面积为 $4\\sqrt6$，则 $p=$ ( )\nA.4 B.3 C.$2\\sqrt6$ D.$3\\sqrt2$\n\n6.(多选)(2026·广西质量监测)已知抛物线 $C:y^2=2px(p>0)$，过 $C$ 的焦点 $F$ 作直线 $l:x=ty+1$，若 $C$ 与 $l$ 交于 $A,B$ 两点，$\\overrightarrow{AF}=2\\overrightarrow{FB}$，则下列结论正确的有 ( )\nA.$p=2$\nB.$\\lvert AF\\rvert=3$\nC.$t=2\\sqrt2$ 或 $-2\\sqrt2$\nD.线段 $AB$ 中点的横坐标为 $\\frac54$\n\n7.(2024·上海卷)已知抛物线 $y^2=4x$ 上有一点 $P$ 到准线的距离为 $9$，那么点 $P$ 到 $x$ 轴的距离为 ______.\n\n8.(2026·宁波模拟)已知抛物线 $C:y^2=4x$ 的焦点为 $F$，$P$ 为 $C$ 上一点且 $\\lvert PF\\rvert=3$，$O$ 为坐标原点，则 $S_{\\triangle OPF}=$ ______.\n\n9.(13分)(2026·白银期末)已知 $O$ 为坐标原点，抛物线 $C:x^2=2py(p>0)$ 的焦点 $F$ 到准线的距离为 $1$.\n(1)求抛物线 $C$ 的标准方程；(4分)\n(2)$M,N$ 为抛物线 $C$ 上的两点，若直线 $MN$ 与 $y$ 轴垂直，且 $\\triangle OMN$ 为等腰直角三角形，求 $\\triangle OMN$ 的面积。(9分)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        316,
+        100,
+        463,
+        180
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-a/figures/085-fig1.svg",
+      "kind": "source-trace",
+      "width": 301,
+      "height": 318,
+      "sourceDetail": "book/typeset/practice-a/figures/085-fig1.webp",
+      "cropPixels": [
+        542,
+        241,
+        843,
+        559
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "829ed0586b963c3bd4e27f6322354c09a91609e95d5517f0a104b2990c094337"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/085.webp",
+    "sha256": "911ff94869fc693cce8519cf6dc3b5897fd15dcefcb082ce1f94b23f5baae31b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 6699,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 8050
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

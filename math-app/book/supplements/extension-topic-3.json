@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-topic-3",
+  "markdown": "# 拓展3 部分奇偶性（PDF第4—5页）\n\n> 本讲仅处理“部分奇偶性”的典例与尝试练习；同页前面的反函数内容及后面的“拓展4 类周期函数”属于其他讲次，不纳入。\n\n**知识要点**：若 $f(x)$ 为奇函数，则 $g(x)=f(x)+c$ 满足 $g(x)+g(-x)=2c$，图象关于 $(0,c)$ 对称；若 $h(x)=f(x)+g(x)$，其中 $f$ 奇、$g$ 偶，则常可由 $h(x)+h(-x)$ 消去奇函数部分。\n\n## PDF第4页\n\n### 【典例】（2026·上海模拟）\n**题干**：已知 $f(x)=e^x-e^{-x}+4$，若 $f(a-2)+f(a^2)<8$，求实数 $a$ 的取值范围。\n\n**解答**：令 $\\varphi(x)=e^x-e^{-x}$，则 $\\varphi(-x)=-\\varphi(x)$，且\n$$\\varphi'(x)=e^x+e^{-x}>0,$$\n所以 $\\varphi(x)$ 在 $\\mathbf R$ 上严格递增。又 $f(x)=4+\\varphi(x)$，故\n$$\nf(a-2)+f(a^2)<8\n\\iff \\varphi(a-2)+\\varphi(a^2)<0\n\\iff \\varphi(a^2)<-\\varphi(a-2)=\\varphi(2-a).\n$$\n由 $\\varphi$ 严格递增，得\n$$\na^2<2-a\n\\iff a^2+a-2<0\n\\iff (a+2)(a-1)<0\n\\iff -2<a<1.\n$$\n因此选 **B**。边界 $a=-2,1$ 时取等号，故不含端点。\n\n## PDF第5页\n\n### 【尝试练习1】（2026·保定模拟）\n**题干**：已知 $f(x)=\\dfrac{4^x+3\\cdot 2^x-1}{2^x}$，$f(a)=4$，求 $f(-a)$。\n\n**解答**：化简\n$$\nf(x)=\\frac{4^x}{2^x}+3-\\frac1{2^x}=2^x-2^{-x}+3.\n$$\n令 $\\psi(x)=2^x-2^{-x}$，则 $\\psi(-x)=-\\psi(x)$，故\n$$\nf(x)+f(-x)=[3+\\psi(x)]+[3+\\psi(-x)]=6.\n$$\n由 $f(a)=4$，得\n$$\nf(-a)=6-f(a)=6-4=2.\n$$\n因此选 **A**。\n\n### 【尝试练习2】（2026·信阳模拟）\n**题干**：已知 $f(x)=\\log_2(\\sqrt{x^2+1}+x)+x^3+3$，求不等式 $f(3x+8)+f(2-x)\\ge 6$ 的解集。\n\n**解答**：令\n$$\nh(x)=\\log_2(\\sqrt{x^2+1}+x)+x^3.\n$$\n先证 $h(x)$ 为奇函数：\n$$\n\\sqrt{(-x)^2+1}-x=\\sqrt{x^2+1}-x\n=\\frac{1}{\\sqrt{x^2+1}+x},\n$$\n所以\n$$\n\\log_2(\\sqrt{x^2+1}-x)\n=\\log_2\\frac{1}{\\sqrt{x^2+1}+x}\n=-\\log_2(\\sqrt{x^2+1}+x),\n$$\n且 $(-x)^3=-x^3$，故 $h(-x)=-h(x)$。\n\n又\n$$\nh'(x)=\\frac{1}{\\sqrt{x^2+1}\\ln 2}+3x^2>0,\n$$\n故 $h(x)$ 在 $\\mathbf R$ 上严格递增。原不等式为\n$$\n[h(3x+8)+3]+[h(2-x)+3]\\ge 6\n\\iff h(3x+8)+h(2-x)\\ge 0.\n$$\n利用 $h$ 为奇函数且严格递增：\n$$\nh(3x+8)\\ge -h(2-x)=h(x-2)\n\\iff 3x+8\\ge x-2\n\\iff 2x\\ge -10\n\\iff x\\ge -5.\n$$\n因此解集为 $[-5,+\\infty)$，选 **C**。\n\n**统一校验**：\n- 典例中 $a=0$ 时 $a^2+a-2=-2<0$，满足；$a=1$ 与 $a=-2$ 均使 $a^2+a-2=0$，不满足严格小于。\n- 尝试1中 $f(x)+f(-x)=6$，由 $f(a)=4$ 得 $f(-a)=2$；例如 $x=0$ 时 $f(0)=3$，满足 $3+3=6$。\n- 尝试2中取 $x=-5$，有 $3x+8=-7,\\ 2-x=7$，由 $h(-7)+h(7)=0$，故原式等于 $6$；取 $x=-6$，有 $3x+8=-10,\\ 2-x=8$，因 $h$ 递增得 $h(-10)+h(8)<0$，原式小于 $6$，故不含 $x<-5$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "4:典例",
+    "5:尝试练习1",
+    "5:尝试练习2"
+  ],
+  "checks": [
+    "典例：令 $\\varphi(x)=e^x-e^{-x}$ 为奇函数且严格递增，原不等式化为 $a^2<2-a$，解得 $(-2,1)$，选 B。",
+    "尝试练习1：$f(x)=2^x-2^{-x}+3$，故 $f(x)+f(-x)=6$；由 $f(a)=4$ 得 $f(-a)=2$，选 A。",
+    "尝试练习2：$h(x)=\\log_2(\\sqrt{x^2+1}+x)+x^3$ 为奇函数且严格递增，$h'(x)=\\frac{1}{\\sqrt{x^2+1}\\ln 2}+3x^2>0$；原不等式化为 $3x+8\\ge x-2$，得 $x\\ge -5$，选 C。",
+    "范围核对：仅纳入拓展3部分奇偶性的典例与尝试练习；同页反函数题与拓展4类周期函数属于其他讲次，未纳入。"
+  ],
+  "source": {
+    "digest": "b80789ef866ca8ecffef48b3bed6ee6c6ab056c4cf5abdfc1f6b382ec1bb4ea1",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 4,
+        "sha256": "a46b16c6c8b08e970d624d063f8b857c6f81b40d947f6da5f61c9da3f36cdd36"
+      },
+      {
+        "volume": "extension",
+        "page": 5,
+        "sha256": "a5bfe74f7cd471c20aa6718d6816d7b825f88c7fdb453c86bc6f903446215cca"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 9318,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 2022,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 11340
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 7320,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 3678,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 10998
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "尝试练习2中 $h'(x)$ 的求导应补上 $\\ln 2$：$h'(x)=\\frac{1}{\\sqrt{x^2+1}\\ln 2}+3x^2>0$；候选漏写 $\\ln2$，不影响单调性与最终答案。",
+      "数学公式定界统一改为 $...$ 与 $$...$$。"
+    ],
+    "unresolved": []
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 190,
+  "kind": "transcription",
+  "markdown": "## 核心考点·师生共研\n\n### 考点一 两直线的平行与垂直\n\n**例1** (1)(2026·河南部分学校期中)已知直线\n$l_1:(a-1)x+2y+1=0,l_2:ax+(1-a)y+2=0$.\n设甲:$l_1\\perp l_2$;乙:$a=2$,则甲是乙的 ( )\nA. 充分不必要条件\nB. 必要不充分条件\nC. 充要条件\nD. 既不充分也不必要条件\n\n(2)已知四边形$ABCD$的四个顶点分别为\n$A(0,0),B(3,-2),C(5,1),D(2,3)$,则四边形$ABCD$的形状是 ( )\nA. 平行四边形 B. 正方形\nC. 菱形 D. 矩形\n\n【感悟进阶】 解决两直线平行与垂直的参数问题要“前思后想”。\n\n- **前思**：在解题前考虑斜率不存在的可能性，是否需要分类讨论。\n- **后想**：在解题后要检验答案的正确性，看是否出现增解或漏解。\n\n☑训练. (2026·济南模拟)若直线$l_1:(m-2)x+3y+3=0$与直线$l_2:2x+(m-1)y+2=0$平行,则$m=$ ( )\nA. 4 B. $-4$\nC. 1或$-4$ D. $-1$或4\n\n### 考点二 两直线的交点问题\n\n**例2** 经过两直线$l_1:2x-y+3=0$与$l_2:x+2y-1=0$的交点,且平行于直线$3x+2y+7=0$的直线方程是 ( )\nA. $2x-3y+5=0$ B. $2x+3y-1=0$\nC. $3x+2y-2=0$ D. $3x+2y+1=0$\n\n【感悟进阶】 常见的直线系方程\n(1)与直线 $Ax+By+C=0$（$A,B$ 不同时为 $0$）平行的直线系方程为 $Ax+By+C_1=0(C_1\\ne C)$.\n(2)与直线 $Ax+By+C=0$（$A,B$ 不同时为 $0$）垂直的直线系方程为 $Bx-Ay+C_2=0$.\n(3)过直线 $l_1:A_1x+B_1y+C_1=0$ 与 $l_2:A_2x+B_2y+C_2=0$ 的交点的直线系方程为 $A_1x+B_1y+C_1+\\lambda(A_2x+B_2y+C_2)=0,\\lambda\\in\\mathbf R$,但不包括直线 $l_2$.\n\n☑训练 1.已知直线 $l_1:ax+4y-2=0$ 与直线 $l_2:2x-5y+b=0$ 互相垂直,交点坐标为 $(1,c)$,则 $a+b+c$ 的值为 ( )\nA. 20 B. $-4$\nC. 0 D. 24\n\n2.过两直线 $l_1:x-3y+4=0$ 和 $l_2:2x+y+5=0$ 的交点和原点的直线方程为 ( )\nA. $3x-19y=0$ B. $19x-3y=0$\nC. $19x+3y=0$ D. $3x+19y=0$\n\n### 考点三 距离问题\n\n**例3** (1)已知经过点 $P(2,2)$ 的直线 $l$ 与直线 $ax-y+1=0$ 垂直.若点 $M(1,0)$ 到直线 $l$ 的距离等于 $\\sqrt5$,则 $a$ 的值是 ( )\nA. $-\\frac12$ B. 1 C. 2 D. $\\frac12$\n\n(2)已知直线 $l_1,l_2$,分别过点 $M(1,4),N(3,1)$,它们分别绕点 $M$ 和 $N$ 旋转,但必须保持平行,那么它们之间的距离 $d$ 的最大值是 ( )\nA. 5 B. 4\nC. $\\sqrt{13}$ D. 3",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/190.webp",
+    "sha256": "5f2f4340806a23c97456a89046664d4a8613f57a70f05bcf3e54607990f4591c"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 9098,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 10449
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      "按原页将前思后想流程转为正文。"
+    ]
+  },
+  "formatCorrections": [
+    "按原页将前思后想流程转为正文。"
+  ]
+}

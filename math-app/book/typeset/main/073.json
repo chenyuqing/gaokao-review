@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 73,
+  "kind": "transcription",
+  "markdown": "### 核心考点 · 师生共研\n\n**考点一 由函数图象判断极值**\n\n**例1**（多选）(2026·黑龙江月考)如图所示的是 $y=f(x)$ 的导函数 $y=f'(x)$ 的部分图象，则下列结论中正确的有（　　）\n\n![例1导函数图象](figure:fig1)\n\nA. $f(x)$ 的单调递增区间是 $(-1,2),(4,+\\infty)$\nB. $-1$ 是 $f(x)$ 的极小值点\nC. $f(x)$ 在区间 $(2,4)$ 上单调递减\nD. $2$ 是 $f(x)$ 的极小值点\n\n**【感悟进阶】** 由图象判断函数 $y=f(x)$ 的极值的关键\n(1)由 $y=f'(x)$ 的图象与 $x$ 轴的交点，可得函数 $y=f(x)$ 的可能极值点.\n(2)由 $y=f'(x)$ 的图象可以看出 $y=f'(x)$ 的值的正负，从而可得函数 $y=f(x)$ 的单调性. 两者结合可得极值.\n\n**训练** 如图是函数 $y=f(x)$ 的导函数 $y=f'(x)$ 的图象，下列结论正确的是（　　）\n\n![训练题导函数图象](figure:fig2)\n\nA. $y=f(x)$ 在 $x=-1$ 处取得极大值\nB. $1$ 是函数 $y=f(x)$ 的极值点\nC. $-2$ 是函数 $y=f(x)$ 的极小值点\nD. 函数 $y=f(x)$ 在区间 $(-1,1)$ 上单调递减\n\n**考点二 求已知函数的极值**\n\n**例2** 已知函数 $f(x)=(x-1)e^x-\\frac{1}{2}ax^2(a\\in \\mathbf{R})$.\n\n讨论 $f(x)$ 的极值点个数.\n\n**【感悟进阶】** 求函数 $f(x)$ 的极值或极值点的步骤\n(1)求导数 $f'(x)$，不要忘记函数 $f(x)$ 的定义域；\n(2)求方程 $f'(x)=0$ 的根；\n(3)检查在方程的根的左、右两侧 $f'(x)$ 的符号，确定函数的极值或极值点.\n\n**训练** 1. (2024·全国甲卷改编) 已知函数 $f(x)=(1+2x)\\ln(1+x)-x$，则 $f(x)$ 的极小值为 ______.\n2. (2026·武汉调研) 已知函数 $f(x)=x(a+\\ln x)$，曲线 $y=f(x)$ 在点 $(e,f(e))$ 处的切线与直线 $y=4x-1$ 平行.\n(1)求 $a$ 的值；\n(2)求 $f(x)$ 的极值.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        348,
+        135,
+        500,
+        228
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/073-fig1.webp",
+      "kind": "source-detail",
+      "width": 380,
+      "height": 264,
+      "sourceDetail": "book/typeset/main/figures/073-fig1.webp",
+      "cropPixels": [
+        493,
+        327,
+        873,
+        591
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        282,
+        480,
+        485,
+        585
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/073-fig2.webp",
+      "kind": "source-detail",
+      "width": 398,
+      "height": 323,
+      "sourceDetail": "book/typeset/main/figures/073-fig2.webp",
+      "cropPixels": [
+        463,
+        1174,
+        861,
+        1497
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/073.webp",
+    "sha256": "22f80b4a05f45b419d13e26b6006ed1a41f19e2af7ae61f2e0f7b828ec2d6c24"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 8450,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 9801
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 30,
+  "kind": "transcription",
+  "markdown": "19. (2023·新课标Ⅰ卷) 已知在 \\(\\triangle ABC\\) 中，\\(A+B=3C\\)，\\(2\\sin(A-C)=\\sin B\\)。\n\n(1) 求 \\(\\sin A\\)；\n\n(2) 设 \\(AB=5\\)，求 \\(AB\\) 边上的高。\n\n20. (2022·全国乙卷) 记 \\(\\triangle ABC\\) 的内角 \\(A,B,C\\) 的对边分别为 \\(a,b,c\\)，已知 \\(\\sin C\\sin(A-B)=\\sin B\\sin(C-A)\\)。\n\n(1) 证明：\\(2a^2=b^2+c^2\\)；\n\n(2) 若 \\(a=5\\)，\\(\\cos A=\\frac{25}{31}\\)，求 \\(\\triangle ABC\\) 的周长。",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/030.webp",
+    "sha256": "2a8c9b145208cc4c294e5be98bce2f18db76730f966248a8d1891a296ede07af"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 1112,
+      "completion_tokens_details": {
+        "reasoning_tokens": 873
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 2463
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

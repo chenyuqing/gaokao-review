@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 43,
+  "kind": "transcription",
+  "markdown": "训练。 1. 已知 $ab=-5$，则 $a\\sqrt{-\\frac{b}{a}}+b\\sqrt{-\\frac{a}{b}}$ 的值是（    ）\nA. $2\\sqrt5$　　B. $0$\nC. $-2\\sqrt5$　　D. $\\pm2\\sqrt5$\n\n2. 已知 $a^{\\frac12}-a^{-\\frac12}=\\sqrt5$，则 $a^{\\frac12}+a^{-\\frac12}=$_______.\n\n### 考点三　对数式的运算\n**例3**　计算下列各式：\n(1) $\\log_3 81-\\log_{0.8}8\\times\\log_2 3-2^{\\log_3 1}+\\lg\\sqrt2+\\lg\\sqrt5$；\n(2) $\\dfrac{\\lg2+\\lg5-\\lg8}{\\lg50-\\lg40}$；\n(3) $\\log_2 3\\times\\log_3 8+(\\sqrt3)^{\\log_3 4}$【待核对】.\n\n【感悟进阶】　对数运算的一般思路\n(1)拆：首先利用幂的运算把底数或真数进行变形，化成分数指数幂的形式，使幂的底数最简，然后利用对数的运算性质化简、合并.\n(2)合：将对数式化为同底数的和、差、倍数运算，然后逆用对数的运算性质，转化为同底对数的真数的积、商、幂的运算.\n\n训练。 1.(2026·临沂模拟)已知实数 $x,y$ 满足 $\\log_2(\\log_3 x)=\\log_3(\\log_2 y)=1$，则 $x+y=$（    ）\nA. $11$　　B. $12$\nC. $16$　　D. $17$\n\n2. 计算：$4^{\\log_4 3}+\\log_2\\sqrt6-\\log_{16}9=$_______.\n\n### 考点四　指数式与对数式的综合应用\n**例4**　(1) 已知 $2^m=9^n=6$，则 $\\frac1m+\\frac1{2n}$ 的值为（    ）\nA. $\\frac52$　　B. $3$\nC. $1$　　D. $2$\n\n(2)(2025·北京卷)在一定条件下，某人工智能大语言模型训练 $N$ 个单位的数据量所需要时间 $T=k\\log_2 N$(单位：小时)，其中 $k$ 为常数. 在此条件下，已知训练数据量 $N$ 从 $10^6$ 个单位增加到 $1.024\\times10^9$ 个单位时，训练时间增加 $20$ 小时；当训练数据量 $N$ 从 $1.024\\times10^9$ 个单位增加到 $4.096\\times10^9$ 个单位时，训练时间增加(单位：小时)（    ）\nA. $2$　　B. $4$\nC. $20$　　D. $40$\n\n【感悟进阶】　利用指数、对数运算解决实际问题时需认清所给函数模型、变量、参数，利用待定系数法确定参数的值，然后解决问题.\n\n训练。 1. 果农采摘水果，采摘下来的水果会慢慢失去新鲜度. 已知某种水果失去的新鲜度 $h$ 与其采摘后时间 $t$(天)满足的函数关系式为 $h=m\\cdot a^t$. 若采摘后 $10$ 天，这种水果失去的新鲜度为 $10\\%$，采摘后 $20$ 天，这种水果失去的新鲜度为 $20\\%$. 那么这种水果采摘后失去 $40\\%$ 新鲜度的时间为（    ）\nA. $25$ 天　　B. $30$ 天\nC. $35$ 天　　D. $40$ 天\n\n2. 已知 $\\log_a b+4\\log_b a=4$，则 $\\frac{a^2}{b}$ 的值为_______.\n\n**温馨提示**　巩固提升→　请做：第二章　第6讲",
+  "figures": [],
+  "uncertain": [
+    "左栏例3(3)第二个对数的底数疑似为 8，正文按 3 转录并标注待核对"
+  ],
+  "source": {
+    "asset": "book/pages/043.webp",
+    "sha256": "d1e981c1dcea7013c175faba7c19ee82b99688c80f009fc2d6d822a0cc8c677c"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9505,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 10856
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

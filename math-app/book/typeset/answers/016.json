@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 16,
+  "kind": "transcription",
+  "markdown": "$2f(2)$，可得 $2f(2)\\ge f(\\log_2 a)+f(-\\log_2 a)$\n$=2f(\\log_2 a)$，即 $f(\\log_2 a)\\le f(2)$，即\n$f(\\log_2 a)\\le f(2)$，所以 $\\lvert\\log_2 a\\rvert\\le2$，即 $-2\\le\\log_2 a\\le2$，解得 $\\frac14\\le a\\le4$。因此实数 $a$ 的取值范围是 $\\left[\\frac14,4\\right]$。\n【答案】 $\\left[\\frac14,4\\right]$\n【训练】\n1.解析：选 D。因为 $a=\\log_e e>1$，$b=\\ln2\\in(0,1)$，$c=-\\log_{\\frac13}\\frac13=-\\log_3 3>1$【待核对】，所以 $c>a>b$。\n2.解析：选 A。由 $2^a>2$，可得 $a>1$。\n由 $\\log_a\\left(a+\\frac12\\right)>0$，\n可得 $\\log_a\\left(a+\\frac12\\right)>\\log_a1$，\n所以 $\\begin{cases}a>1,\\\\ a+\\frac12>1\\end{cases}$ 或 $\\begin{cases}0<a<1,\\\\ 0<a+\\frac12<1,\\end{cases}$\n解得 $a>1$ 或 $0<a<\\frac12$。\n因此“$2^a>2$”是“$\\log_a\\left(a+\\frac12\\right)>0$”的充分不必要条件。\n【考点三】\n【例4】【解析】（1）由题意可得 $\\begin{cases}x+6>0,\\\\ 4-x>0,\\end{cases}$\n得 $-6<x<4$，即 $f(x)$ 的定义域是 $(-6,4)$。\n则 A 正确；$f(x)=\\log_2(-x^2-2x+24)$，令 $t=-x^2-2x+24$，易得 $t$ 在 $(-6,-1)$ 上单调递增，在 $(-1,4)$ 上单调递减，又因为 $y=\\log_2 t$ 在 $(0,+\\infty)$ 上单调递增，所以 $f(x)$ 在 $(-6,-1)$ 上单调递增，在 $(-1,4)$ 上单调递减，所以 $f(x)_{\\max}=f(-1)=2\\log_2 5$，则 B 正确，D 错误；因为 $f(x)$ 在 $(-6,-1)$ 上单调递增，在 $(-1,4)$ 上单调递减，且 $f(-4)=f(2)=4$，所以不等式 $f(x)<4$ 的解集是 $(-6,-4)\\cup(2,4)$，则 C 错误。\n（2）函数 $y=\\log_a(9-ax)$，故 $a>0$，所以 $t=9-ax$ 为减函数，由题意及复合函数单调性知，函数 $y=\\log_a x$ 为增函数，则 $a>1$，且 $9-3a\\ge0$，即 $1<a\\le3$，故 $a$ 的取值范围是 $[1,3]$。\n【答案】（1）AB（2）D\n【训练】\n1.解析：选 AD。因为函数 $f(x)=\\log_a\\lvert x-1\\rvert$ 在 $(0,1)$ 上单调递减，所以 $f(x)=\\log_a(1-x)$ 在 $(0,1)$ 上单调递减，而 $y=1-x$ 是减函数，故 $a>1$，所以当 $x>1$ 时，$f(x)=\\log_a(x-1)$，而 $y=x-1$ 是增函数，且 $a>1$，则 $f(x)$ 在 $(1,+\\infty)$ 上单调递增且无最大值，故 A 正确，B 错误；又 $f(-x)=\\log_a\\lvert -x-1\\rvert=\\log_a\\lvert x+1\\rvert\\ne f(x)$，故 C 错误；因为 $f(2-x)=\\log_a\\lvert2-x-1\\rvert=\\log_a\\lvert x-1\\rvert=f(x)$，所以 $f(x)$ 的图象关于直线 $x=1$ 对称，故 D 正确。\n2.解析：选 B。设 $h(x)=2^{x^2-2x}$，$g(x)=\\lg\\frac{x-1}{x+1}$，由 $\\frac{x-1}{x+1}>0$，解得 $x<-1$ 或 $x>1$。\n所以函数 $g(x)=\\lg\\frac{x-1}{x+1}$ 的定义域为 $(-\\infty,-1)\\cup(1,+\\infty)$，关于原点对称，\n$g(-x)=\\lg\\frac{-x-1}{-x+1}=\\lg\\frac{x+1}{x-1}$\n$=\\lg\\left(\\frac{x-1}{x+1}\\right)^{-1}=-\\lg\\frac{x-1}{x+1}=-g(x)$，\n所以函数 $g(x)=\\lg\\frac{x-1}{x+1}$ 为奇函数。又 $f(x)=2^{x^2-2ax}\\cdot\\lg\\frac{x-1}{x+1}$ 为奇函数，所以 $h(x)=2^{x^2-2ax}$ 为偶函数，所以 $h(-x)=h(x)$，即 $2^{x^2-2ax}=2^{(-x)^2-2a(-x)}$，解得 $a=0$。\n【微拓展】 指、对、幂的大小比较\n【类型一】\n【例1】【解析】令 $2+\\log_2 x=3+\\log_3 y=5+\\log_5 z=t$，\n当 $t=3$ 时，$x=2,y=1,z=\\frac1{25}$，则 $x>y>z$。\n选项 A 成立；当 $t=5$ 时，$x=8,y=9,z=1$，则 $y>x>z$，选项 C 成立；当 $t=8$ 时，$x=64,y=243,z=125$，则 $y>z>x$，选项 D 成立。\n【答案】B\n【训练】解析：选 C。取特殊值，令 $a=4,b=2,c=\\frac14$，则 $a^c=4^{\\frac14},b^c=2^{\\frac12}$，所以 $a^c>b^c$，故 A 错误；$ab^c=4\\times2^{\\frac14}=2^{\\frac94},ba^c=2\\times4^{\\frac14}=2^{\\frac32}$，所以 $ab^c>ba^c$，故 B 错误；$\\log_c a=\\log_{\\frac14}4=-1,\\log_c b=\\log_{\\frac14}2=-\\frac12$，$a\\log_b c=-8,b\\log_a c=-2$，所以 $a\\log_b c<b\\log_a c,\\log_c a<\\log_c b$，故 D 错误。\n【类型二】\n【例2】【解析】因为 $c=\\ln\\frac13<\\ln1=0$，$a=2^{\\frac12}>1$，$b=\\lg3<\\lg10=1$。\n故 $\\ln\\frac13<0<\\lg3<1<2^{\\frac12}$，即 $a>b>c$。\n【答案】A\n【训练】解析：因为 $a=2^{-\\frac12}<2^0=1$，$b=\\log_{\\frac13}\\frac13=1$，$c=\\log_3 4$【待核对】，故 $a<b<c$。\n【类型三】\n【例3】【解析】因为 $y=0.3^x$ 在 R 上为减函数，所以 $0.3^{0.2}<0.3^{0.3}<0.3^0=1$。因为 $y=2^x$ 在 R 上为增函数，所以 $2^{0.2}>2^0=1$，所以 $0.3^{0.3}<0.3^{0.2}<1<2^{0.2}$，所以 $b>c>a$。\n【答案】C\n【训练】\n1.解析：选 C。$b=\\log_2 6=\\log_2\\sqrt{36},c=\\log_2 9=\\log_2\\sqrt{81}$【待核对】，因为 $3>\\sqrt6>\\sqrt{?}$，$y=\\log_2 x$ 在 $(0,+\\infty)$ 上单调递增，所以 $c<b<a$。\n2.解析：由题意知，$a=\\left(\\frac32\\right)^{\\frac13}=\\left(\\frac23\\right)^{-\\frac13}$。因为 $y=\\left(\\frac23\\right)^x$ 在定义域 R 上单调递减，所以 $c=\\left(\\frac23\\right)^{?}<\\left(\\frac23\\right)^{?}=a$。因为 $y=x^{\\frac13}$ 在定义域 R 上单调递增，所以 $a=\\left(\\frac23\\right)^{\\frac13}<\\left(\\frac34\\right)^{\\frac13}=b$，所以 $c<a<b$。\n义域 R 上单调递增，所以 $a=\\left(\\frac23\\right)^{\\frac13}<\\left(\\frac34\\right)^{\\frac13}=b$，所以 $c<a<b$。\n答案：$c<a<b$\n【类型四】\n【例4】【解析】由 $x,y,z$ 为正实数，设 $\\log_2 x=\\log_3 y=\\log_5 z=k>1$，可得 $x=2^k>2,y=3^k>3,z=5^k>5$，所以 $\\frac{x}{2}=2^{k-1}>1,\\frac{y}{3}=3^{k-1}>1,\\frac{z}{5}=5^{k-1}>1$。令 $f(x)=x^{k-1}$，因为 $f(x)$ 在 $(0,+\\infty)$ 上单调递增，所以 $f(2)<f(3)<f(5)$，即 $\\frac{x}{2}<\\frac{y}{3}<\\frac{z}{5}$。\n【答案】B\n【训练】解析：选 ACD。由 $4^n-4^m<5^{-n}-5^{-m}$ 得 $4^n-5^{-n}<4^m-5^{-m}$，令 $f(x)=4^x-5^{-x}$，则 $f(m)<f(n)$。因为函数 $y=4^x,y=-5^{-x}$ 在 R 上都是增函数，所以 $f(x)$ 在 R 上是增函数，所以 $m<n$，故 A 正确；当 $m=1,n=2$ 时，$\\frac18=n^{-3}<m^{-3}=1$，故 B 错误；因为函数 $y=x^{\\frac{?}{?}}$ 在 R 上单调递增，所以由 $m<n$ 得 $\\sqrt[m]{?}<\\sqrt[n]{?}$【待核对】，故 C 正确；因为函数 $y=3^x$ 在 R 上单调递增，所以由 $m<n$ 得 $3^{-m}<3^{-n}$【待核对】，故 D 正确。\n第9讲 函数的图象\n必备知识 自主排查\n【知识梳理】\n①列表 ②描点 ③连线 ④$f(-x)$\n⑤$f(-x)$ ⑥$-f(x)$ ⑦$\\log_a x(a>0,且a\\ne1,x>0)$ ⑧$\\lvert f(x)\\rvert$ ⑨$f(\\lvert x\\rvert)$\n⑩$f(ax)$ ⑪$af(x)$\n【自我诊断】\n1.（1）× （2）× （3）×\n2.解析：选 C。题中函数图象是由 $y=x^2$ 图象中 $x<0$ 的部分和 $y=x-1$ 图象中 $x\\ge0$ 的部分组成。\n3.解析：选 AD。由题意可得，函数 $y=\\ln x$ 的图象纵坐标不变，横坐标缩短为原来的 $\\frac1e$，可得到函数 $y=\\ln(ex)$ 的图象，故 C 错误，D 正确；因为 $y=\\ln(ex)=\\ln x+1$，所以将函数 $y=\\ln x$ 的图象向上平移一个单位长度可得到函数 $y=\\ln(ex)$ 的图象，故 A 正确，B 错误。\n4.解析：选 C。因为题图2中的图象是在题图1的基础上，去掉函数 $y=f(x)$ 图象在 $y$ 轴右侧的部分，然后将 $y$ 轴左侧的图象翻折到 $y$ 轴右侧得到的，所以题图2中的图象对应的函数可能是 $y=f(-\\lvert x\\rvert)$。\n5.解析：由结论知函数 $y=f(-4-x)$ 与 $y=f(x)$ 的图象关于直线 $x=-2$ 对称。\n答案：$x=-2$\n核心考点 师生共研\n【类型一】\n【例1】【解】（1）将函数 $y=\\log_2 x$ 的图象向左平移1个单位长度，再将 $x$ 轴下方的图象沿 $x$ 轴翻折上去，即可得到函数 $y=\\lvert\\log_2(x+1)\\rvert$ 的图象，如图1所示。",
+  "figures": [],
+  "uncertain": [
+    "左栏第1题解析中 $c$ 的底数与真数表达式模糊，已标【待核对】。",
+    "中间栏【类型二】训练中 $c$ 的真数模糊，已标【待核对】。",
+    "中间栏【类型三】训练1、2中部分根式与指数模糊，已标【待核对】。",
+    "右栏【训练】解析中 C 项根式及 D 项不等号方向模糊，已标【待核对】。"
+  ],
+  "source": {
+    "asset": "book/answers/pages/016.webp",
+    "sha256": "4fff3249b90cf7dd6430060e19f5e3d3a922a52a6a9ab403c934c7fbd5c04727"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 17178,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 18529
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

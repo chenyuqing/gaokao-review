@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 88,
+  "kind": "transcription",
+  "markdown": "3. (15分)(2026·茂名综合测试)已知椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的焦距为 2，点 $A\\left(1,\\frac{3}{2}\\right)$ 在 $C$ 上，$F$ 是 $C$ 的右焦点，设过点 $B(t,0)$ 的直线 $l$ 与 $C$ 交于 $P,Q$ 两点.\n(1)求椭圆 $C$ 的方程；(6分)\n(2)直线 $l$ 不与 $x$ 轴重合，且 $FA$ 平分 $\\angle PFQ$. 求 $t$ 的值.(9分)\n\n4. (17分)(2026·长沙模拟)已知双曲线 $E$ 的中心在坐标原点，焦点在 $x$ 轴上，且焦点到渐近线的距离为 $\\sqrt{5}$，其离心率为 $\\frac{3}{2}$，记直线 $l$ 从下到上与 $x$ 轴、双曲线的右支、两条渐近线、双曲线的左支依次交于点 $P,A,B,C,D$，如图所示.\n![双曲线与直线交点示意图](figure:fig1)\n(1)求双曲线 $E$ 的方程；(5分)\n(2)证明：$\\lvert AB\\rvert = \\lvert CD\\rvert$；(6分)\n(3)若 $\\frac{1}{\\lvert PA\\rvert},\\frac{1}{\\lvert PB\\rvert},\\frac{1}{\\lvert PD\\rvert}$ 成等差数列，求 $\\triangle OPA,\\triangle OCD$ 的面积的和.(6分)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        760,
+        10,
+        1000,
+        130
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-b/figures/088-fig1.svg",
+      "kind": "source-trace",
+      "width": 425,
+      "height": 371,
+      "sourceDetail": "book/typeset/practice-b/figures/088-fig1.webp",
+      "cropPixels": [
+        1312,
+        20,
+        1737,
+        391
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "cad1b47b7a14aacb1b4eebbb303c36947330e2492f69f34acb6f6bde52446513"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/088.webp",
+    "sha256": "20ee66237defcbd9f627b841bad6abc23118d167ba3afa21ea741a99c0b5165a"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 6740,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6295
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 8091
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

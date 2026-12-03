@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 21,
+  "kind": "transcription",
+  "markdown": "第10讲 函数与方程\n\nA 基础达标\n\n1. (2026·南昌模拟)已知 \\(f(x)=\\begin{cases}x^2-2x,x<0,\\\\2^x,x\\ge0.\\end{cases}\\) 则方程 \\(f(x)=8\\) 的所有根之和为（ ）\nA. 1 B. 2 C. 5 D. 7\n\n2. 已知函数 \\(f(x)\\) 的图象是一条连续不断的曲线，且 \\(f(0)>0,f(1)>0,f(2)>0,f(3)<0,f(4)<0\\)，则在下列区间中，一定包含 \\(f(x)\\) 零点的区间是（ ）\nA. \\((0,1)\\) B. \\((1,2)\\) C. \\((2,3)\\) D. \\((3,4)\\)\n\n3. (2026·西安联考)已知函数 \\(f(x)=\\begin{cases}2^x+a,x<0,\\\\-x+2,x\\ge0,\\end{cases}\\) 若 \\(f(x)\\) 在 \\(\\mathbf{R}\\) 上有2个零点，则 \\(a\\) 的取值范围是（ ）\nA. \\((-\\infty,-1)\\) B. \\((-1,0)\\) C. \\((-\\infty,-1]\\) D. \\([-1,0)\\)\n\n4. 已知函数 \\(f(x)=a-\\frac{2}{2^x+1}\\) 是 \\(\\mathbf{R}\\) 上的奇函数，若函数 \\(y=f(x-2m)\\) 的零点在区间 \\((-1,1)\\) 内，则 \\(m\\) 的取值范围是（ ）\nA. \\((-\\frac12,\\frac12)\\) B. \\((-1,1)\\) C. \\((-2,2)\\) D. \\((0,1)\\)\n\n5. (多选)(2026·东莞五校联考)下列说法正确的是（ ）\nA. 方程 \\(e^x=8-\\frac{x}{2}\\) 的解在区间 \\((1,2)\\) 内\nB. 函数 \\(h(x)=x^2-x-6\\) 的零点是 \\((3,0),(-2,0)\\)\nC. 函数 \\(y=2^x-x^2\\) 有三个不同的零点\nD. 用二分法求函数 \\(f(x)=3^x+3x-8\\) 在区间 \\((1,2)\\) 内的零点近似值的过程中得到 \\(f(1)<0,f(1.5)>0,f(1.25)<0\\)，则零点近似值在区间 \\((1.25,1.5)\\) 内\n\n6. (多选)(2026·绍兴期末)设函数 \\(f(x)=\\begin{cases}\\frac1x-1,0<x\\le1,\\\\1-\\frac1x,x>1.\\end{cases}\\) 若 \\(x_1<x_2\\)，且 \\(f(x_1)=f(x_2)\\)，则（ ）\nA. \\(0<x_1<\\frac12\\)\nB. \\(2x_1x_2=x_1+x_2\\)\nC. \\(x_1x_2>1\\)\nD. \\(x_1+x_2>2\\)\n\n7. 已知函数 \\(f(x)=\\begin{cases}\\ln(-x),x<0,\\\\x^2-3x-4,x>0,\\end{cases}\\) 则函数 \\(y=f(x)\\) 的零点是______.\n\n8. 若函数 \\(f(x)=\\log_2(a-2^x)+x-1\\) 存在零点，则实数 \\(a\\) 的取值范围是______.\n\n9. (13分)已知函数 \\(f(x)=x^2+bx+c\\) 的两个零点为2,3.\n(1)求 \\(b,c\\) 的值;(5分)\n(2)若函数 \\(g(x)=f(x)+mx\\) 的两个零点分别在区间 \\((1,2),(2,4)\\) 内，求实数 \\(m\\) 的取值范围.(8分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/021.webp",
+    "sha256": "a9c7514eb1c561309ebb0f16d28d126f1eb06b00611274dbd73fb006e588d894"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6503,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5490
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 7854
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 4,
+  "kind": "transcription",
+  "markdown": "8.（多选）设计如图所示的四个电路图，若 \\(p\\):开关 \\(S\\) 闭合，\\(q\\):灯泡 \\(L\\) 亮，则满足 \\(p\\) 是 \\(q\\) 的充要条件的电路图是（　　）\n\n![第8题四个电路图A-D](figure:fig1)\n\n9.（多选）下列命题正确的是（　　）\nA. 若 \\(x,y\\in\\mathbf{R}\\) 且 \\(x+y>2\\)，则 \\(x,y\\) 至少有一个大于 \\(1\\)\nB. “任意 \\(x<1\\)，则 \\(x^2<1\\)”的否定是“存在 \\(x<1\\)，则 \\(x^2\\ge1\\)”\nC. 设 \\(x,y\\in\\mathbf{R}\\)，则“\\(x\\ge2\\) 且 \\(y\\ge2\\)”是“\\(x^2+y^2\\ge4\\)”的必要不充分条件\nD. 设 \\(a,b\\in\\mathbf{R}\\)，则“\\(a\\ne0\\)”是“\\(ab\\ne0\\)”的必要不充分条件\n\n10. 为了证明“所有的素数都是奇数”是假命题，只要证明：$\\underline{\\qquad\\qquad\\qquad\\qquad}$．\n\n11. 已知条件 \\(p:x>a\\)，条件 \\(q:x\\ge2\\).\n（1）若 \\(p\\) 是 \\(q\\) 的充分不必要条件，则实数 \\(a\\) 的取值范围是$\\underline{\\qquad\\qquad}$；\n\n（2）若 \\(p\\) 是 \\(q\\) 的必要不充分条件，则实数 \\(a\\) 的取值范围是$\\underline{\\qquad\\qquad}$.\n\n12. 已知命题“\\(\\exists x\\in\\mathbf{R}, mx^2-mx+1\\le0\\)”是假命题，则实数 \\(m\\) 的取值范围是$\\underline{\\qquad\\qquad}$.\n\n**B 综合运用**\n\n13.（开放探究）（2026·泉州检测）甲、乙、丙、丁四位同学在玩一个猜数字游戏，甲、乙、丙共同写出三个集合：\\(A=\\{x\\mid 0<\\Delta x<2\\},B=\\{x\\mid -3\\le x\\le5\\},C=\\left\\{x\\mid 0<x<\\frac{2}{3}\\right\\}\\)，然后他们三人各用一句话来正确地描述“\\(\\Delta\\)”处的数字，让丁同学找出该数字，以下是甲、乙、丙三位同学的描述.甲：此数为小于 \\(5\\) 的正整数；乙：\\(B\\) 是 \\(A\\) 的必要不充分条件；丙：\\(C\\) 是 \\(A\\) 的充分不必要条件.则“\\(\\Delta\\)”处的数字是（　　）\nA. \\(3\\) 或 \\(4\\)\nB. \\(2\\) 或 \\(3\\)\nC. \\(1\\) 或 \\(2\\)\nD. \\(1\\) 或 \\(3\\)\n\n14. 已知函数 \\(f(x)=x+\\frac{4}{x},g(x)=2^x+a\\)，若 \\(\\forall x_1\\in\\left[\\frac{1}{2},1\\right],\\exists x_2\\in[2,3]\\)，使得 \\(f(x_1)\\le g(x_2)\\)，则实数 \\(a\\) 的取值范围是$\\underline{\\qquad\\qquad}$.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        128,
+        86,
+        422,
+        206
+      ],
+      "caption": "第8题四个电路图A-D",
+      "src": "book/typeset/practice-b/figures/004-fig1.webp",
+      "kind": "source-detail",
+      "width": 511,
+      "height": 295
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/004.webp",
+    "sha256": "a0c5e220edb724d5607ddad5ce9290929f743a5f7baff80714d6972718fcecf6"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 10130,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9201
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 11481
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

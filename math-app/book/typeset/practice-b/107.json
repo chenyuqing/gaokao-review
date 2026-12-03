@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 107,
+  "kind": "transcription",
+  "markdown": "3.(15分)(2026·日照模拟)某网购专营店统计了2025年1月5日到9日这5天到该专营店购物的人数 $y$ 和时间第 $x$ 天间的数据,列表如下：\n\n| $x$ | 1 | 2 | 3 | 4 | 5 |\n| --- | --- | --- | --- | --- | --- |\n| $y$ | 75 | 84 | 93 | 98 | 100 |\n\n(1)由表中给出的数据判断是否可以用线性回归模型拟合人数 $y$ 和时间第 $x$ 天之间的关系?若可用,估计1月10日到该专营店购物的人数;若不可用,请说明理由(人数用四舍五入法取整数,若样本相关系数 $\\lvert r\\rvert>0.75$,则线性相关程度很高,可以用线性回归模型拟合,$r$精确到$0.01$);(7分)\n\n(2)该专营店为了吸引顾客,推出两种促销方案.方案一:购物金额每满100元可减5元;方案二:一次性购物金额超过800元可抽奖三次,每次中奖的概率均为 $\\frac{1}{4}$,且每次抽奖互不影响,中奖一次打9折,中奖两次打8折,中奖三次打6折.某顾客计划在此专营店购买1000元的商品,请从实际付款金额的数学期望的角度分析选哪种方案更优惠.(8分)\n\n参考数据:$\\sqrt{4\\,340}\\approx65.88$.\n\n附:样本相关系数\n$$\nr=\\frac{\\sum_{i=1}^{n}(x_i-\\bar x)(y_i-\\bar y)}{\\sqrt{\\sum_{i=1}^{n}(x_i-\\bar x)^2\\sum_{i=1}^{n}(y_i-\\bar y)^2}},\\quad\n\\hat b=\\frac{\\sum_{i=1}^{n}(x_i-\\bar x)(y_i-\\bar y)}{\\sum_{i=1}^{n}(x_i-\\bar x)^2},\\quad\n\\hat a=\\bar y-\\hat b\\bar x.\n$$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/107.webp",
+    "sha256": "a2d14bad3e868e329f226e93f50fcdcacb76347a222b830edc2b09012f128cec"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 6888,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 8239
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 82,
+  "kind": "transcription",
+  "markdown": "14.(本小题满分15分)在平面直角坐标系中，已知圆 $C$ 经过原点和点 $A(1,-1)$，并且圆心 $C$ 在 $x$ 轴上，圆 $C$ 与 $x$ 轴正半轴的交点为 $P$。\n(1)求圆 $C$ 的标准方程；(3分)\n(2)设 $P_1P_2$ 为圆 $C$ 的动弦，且 $P_1P_2$ 不经过点 $P$，记 $k_1,k_2$ 分别为弦 $P_1P,P_2P$ 的斜率。\n①若 $k_1\\cdot k_2=-1$，求 $\\triangle PP_1P_2$ 面积的最大值。(5分)\n②若 $k_1\\cdot k_2=4$，请判断动弦 $P_1P_2$ 是否过定点？若过定点，求该定点坐标；若不过定点，请说明理由。(7分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/082.webp",
+    "sha256": "14d946db2a09faa87dc4fa43fb7397ea4a93400fb49e03376b4cbd388900ecc6"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 1598,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 2949
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

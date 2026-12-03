@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 54,
+  "kind": "transcription",
+  "markdown": "## 第 12 讲 函数模型及应用\n\n**课标要求** 1. 在实际情境中,会选择恰当的函数类型刻画现实问题的变化规律. 2. 理解“直线上升”“指数爆炸”“对数增长”等术语的现实含义. 3. 感悟数学模型中参数的现实意义.\n\n### 落实 必备知识\n\n#### 理 主干知识\n\n1. 六种常见的函数模型\n\n| 函数模型 | 函数解析式 |\n| --- | --- |\n| 一次函数模型 | $f(x)=ax+b$($a,b$ 为常数,$a\\neq 0$) |\n| 二次函数模型 | $f(x)=ax^2+bx+c$($a,b,c$ 为常数,$a\\neq 0$) |\n| 指数函数模型 | $f(x)=ba^x+c$($a,b,c$ 为常数,$a>0$ 且 $a\\neq 1,b\\neq 0$) |\n| 对数函数模型 | $f(x)=b\\log_a x+c$($a,b,c$ 为常数,$a>0$ 且 $a\\neq 1,b\\neq 0$) |\n| 幂函数模型 | $f(x)=ax^n+b$($a,b,n$ 为常数,$a\\neq 0,n\\neq 0$) |\n| “对勾”函数模型 | $y=ax+\\dfrac{b}{x}(ab>0)$ |\n\n2. 三种函数模型性质比较\n\n| 类别 | $y=a^x$<br>($a>1$) | $y=\\log_a x$<br>($a>1$) | $y=x^n$<br>($n>0$) |\n| --- | --- | --- | --- |\n| 在$(0,+\\infty)$上的单调性 | ① | ② | ③ |\n| 增长速度 | ④ | ⑤ | 相对平稳 |\n| 图象的变化 | 随 $x$ 值增大,图象与⑥接近平行 | 随 $x$ 值增大,图象与⑦接近平行 | 随 $n$ 值变化而不同 |\n\n**点拨** 幂函数模型 $y=x^n(n>0)$ 可以描述增长速度的变化,当 $n$ 值较小($0<n\\leq 1$)时,增长较慢;当 $n$ 值较大($n>1$)时,增长较快.\n\n#### 练 基本技能\n\n1. 下列函数中,当 $x$ 足够大时,增长速度最快的是（ ）\nA. $y=1.1^x$\nB. $y=2026x^2$\nC. $y=\\log_{2026}x$\nD. $y=x^{2026}$\n\n2. (必修第一册 $P_{140} T_6$ 改编)某工厂近 6 年来生产某种产品的情况:前 3 年年产量的增长速度越来越快,后 3 年年产量保持不变,则可以描述该厂近 6 年这种产品的总产量 $c$ 随时间 $t$ 变化的图象是（ ）\n\n![四个函数图象选项A、B、C、D](figure:fig1)\n\nA B C D\n\n3. 某车间分批生产某种产品,每批的生产准备费用为 800 元,若每批生产 $x$ 件,则平均仓储时间为 $\\dfrac{x}{4}$ 天,且每件产品每天的仓储费用为 2 元,为使平均每件产品的生产准备费用与仓储费用之和最小,每批应生产产品________件.\n\n4. 某食品的保鲜时间 $y$(单位:h)与储藏温度 $x$(单位:℃)满足函数关系 $y=e^{kx+b}$($e$ 为自然对数的底数,$k,b$ 为常数).若该食品在 0℃ 的保鲜时间是 192 小时,在 22℃ 的保鲜时间是 48 小时,则该食品在 33℃ 的保鲜时间是________小时.\n\n### 探究 核心题型\n\n**题型一 借助函数图象刻画变化过程**\n\n[例1] (多选)某医药研究机构研发了一种新药,据监测,如果患者每次按规定的剂量注射该药物,注射后每毫升血液中的含药量 $y$(单位:$\\mu$g)随时间 $t$(单位:h)变化的图象近似符合如图所示的曲线.据进一步测定,当每毫升血液中含药量不少于 0.125 $\\mu$g\n\n![例1中含药量随时间变化的函数图象](figure:fig2)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        546,
+        509,
+        929,
+        575
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/054-fig1.svg",
+      "kind": "source-trace",
+      "width": 665,
+      "height": 161,
+      "sourceDetail": "book/typeset/innovation/figures/054-fig1.webp",
+      "cropPixels": [
+        948,
+        1251,
+        1613,
+        1412
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "78758e726b39925a0b987eafdca1b6e1152d039ce0762aa437f8844c33aa2eea",
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-0.png",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-0.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        794,
+        861,
+        940,
+        952
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/054-fig2.svg",
+      "kind": "source-trace",
+      "width": 253,
+      "height": 224,
+      "sourceDetail": "book/typeset/innovation/figures/054-fig2.webp",
+      "cropPixels": [
+        1380,
+        2114,
+        1633,
+        2338
+      ],
+      "cropVersion": 4,
+      "traceSourceSha256": "66e3216649fe5cfd75510ceaa295574e37050899bd48d1f45ae1c44cdff17b0a",
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-0.png",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-0.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/054.webp",
+    "sha256": "44504ce2d2bf3f63309334432132e9e10af7d642db5541d13be9e32c6bd546b0"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "prompt_tokens": 1367,
+      "completion_tokens": 4010,
+      "total_tokens": 5377,
+      "completion_tokens_details": {
+        "reasoning_tokens": 2837
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

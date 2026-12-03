@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 11,
+  "kind": "transcription",
+  "markdown": "方法点拨\n\n使用三角形中线长公式的注意事项\n\n(1)公式需在三角形中正确应用，确保边长与中线对应关系准确；\n(2)若用于解答题，建议通过余弦定理分步推导，以体现解题过程的严谨性；\n(3)对于复杂问题，可结合向量法、倍长中线法等辅助求解。\n\n尝试 练习\n\n1. 记$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c$，$A=120^\\circ,b^2+c^2=8$，$D$为$BC$的中点，则$AD$的最小值为（    ）\n\nA. $\\frac{1}{2}$\\quad B. $\\frac{\\sqrt{2}}{2}$\n\nC. $1$\\quad D. $\\sqrt{2}$\n\n2. 记$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c$。已知$\\sin C\\sin(A-B)=\\sin B\\sin(C-A)$。\n\n(1)求$A$的范围；\n\n(2)若$BC$边上的中线$AD=\\sqrt{3}$，求$a$的值。\n\n拓展 10 单位圆·向量·三角函数\n\n人教A版必修第一册$P_{215}$图5.5-1、必修第二册$P_{35}$例12：\n\n关于两角差的余弦公式$\\cos(\\alpha-\\beta)=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta$，在单位圆中，利用旋转对称与两点间的距离公式给出了证明。学习了向量知识后，在单位圆中，利用向量工具再次作了如下的证明。\n\n证明：如图，在平面直角坐标系$Oxy$内作单位圆$O$，以$x$轴的非负半轴为始边作角$\\alpha,\\beta$，它们的终边与单位圆$O$的交点分别为$A,B$，则$\\overrightarrow{OA}=(\\cos\\alpha,\\sin\\alpha)$，$\\overrightarrow{OB}=(\\cos\\beta,\\sin\\beta)$。\n\n![图1 单位圆中角α、β终边及点A、B示意图](figure:fig1)\n\n![图2 单位圆中角α、β终边及点A、B的另一种位置示意图](figure:fig2)\n\n由向量数量积的坐标表示，\n\n有$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta$。\n\n设$\\overrightarrow{OA}$与$\\overrightarrow{OB}$的夹角为$\\theta$，\n\n则$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=\\lvert OA\\rvert\\lvert OB\\rvert\\cdot\\cos\\theta=\\cos\\theta$。\n\n所以$\\cos\\theta=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta$。\n\n另一方面，由图1可知，$\\alpha=2k\\pi+\\beta+\\theta$；\n\n由图2可知，$\\alpha=2k\\pi+\\beta-\\theta$。\n\n于是$\\alpha-\\beta=2k\\pi\\pm\\theta,k\\in\\mathbf{Z}$。\n\n所以$\\cos(\\alpha-\\beta)=\\cos\\theta$。\n\n于是$\\cos(\\alpha-\\beta)=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta$。\n\n以上内容说明，单位圆、向量、三角函数是和谐统一的整体，体现了知识的互联互通。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        85,
+        837,
+        234,
+        956
+      ],
+      "caption": "单位圆中角α、β终边及点A、B示意图（图1）",
+      "src": "book/typeset/extension/figures/011-fig1.svg",
+      "kind": "source-trace",
+      "width": 259,
+      "height": 293,
+      "sourceDetail": "book/typeset/extension/figures/011-fig1.webp",
+      "cropPixels": [
+        148,
+        2055,
+        407,
+        2348
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/final-crops-0.jpg",
+      "traceSourceSha256": "d8005a9ea276e2ef88e26c36da192f03d8066fb0ae8dfe5a489761f977f055a5",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-0.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        294,
+        841,
+        464,
+        956
+      ],
+      "caption": "单位圆中角α、β终边及点A、B的另一种位置示意图（图2）",
+      "src": "book/typeset/extension/figures/011-fig2.svg",
+      "kind": "source-trace",
+      "width": 296,
+      "height": 283,
+      "sourceDetail": "book/typeset/extension/figures/011-fig2.webp",
+      "cropPixels": [
+        510,
+        2065,
+        806,
+        2348
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/edge-fixes.png",
+      "traceSourceSha256": "49552f5196580b49cdde53a14107521e23da352a397cbe701b98b0262a8f9a67",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-0.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/011.webp",
+    "sha256": "5e02a899e50a3122f39d0b4d19d836fdff2d00fead3f8ec54cbc208c2d5e8dc9"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6736,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 8087
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "逐幅按源页重新定位配图，核对标签、完整边界、连线和实虚线；裁剪证据在各图sourceReviewEvidence。照片保留源图，线稿按源笔画矢量化，输出另行核对。"
+      }
+    ]
+  }
+}

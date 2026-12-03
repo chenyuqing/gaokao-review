@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 127,
+  "kind": "transcription",
+  "markdown": "### 角度2 与数量积有关的最值(范围)\n\n**例4** (2026·南京模拟)在四边形 $ABCD$ 中，$AB\\parallel DC$，$A=90^\\circ$，$AB=AD=2CD=2$，$E$是线段$AD$的中点，$F$是线段$BE$上的动点，则 $\\overrightarrow{FB}\\cdot\\overrightarrow{FC}$ 的最小值为(    )\nA. $-\\frac{4}{3}$　　B. $-\\frac{5}{4}$　　C. $-\\frac{4}{5}$　　D. $-\\frac{7}{9}$\n\n**【感悟进阶】** 与数量积有关的最值(范围)问题的解法\n(1)坐标法：通过建立平面直角坐标系，运用向量的坐标运算转化为代数问题处理。\n(2)向量法：运用向量数量积的定义、不等式、极化恒等式等有关向量知识解决。\n\n### 角度3 与模有关的最值(范围)\n\n**例5** 设向量 $\\boldsymbol a,\\boldsymbol b,\\boldsymbol c$ 满足 $\\lvert \\boldsymbol a\\rvert=1,\\lvert \\boldsymbol b\\rvert=2,\\boldsymbol a\\cdot \\boldsymbol b=0,\\boldsymbol c\\cdot(\\boldsymbol a+\\boldsymbol b-\\boldsymbol c)=0$，则 $\\lvert \\boldsymbol c\\rvert$ 的最大值为(    )\nA. $\\sqrt{5}$　　B. $1+\\frac{\\sqrt{5}}{2}$　　C. $2$　　D. $1$\n\n**【感悟进阶】** 破解与平面向量的模有关的最值(范围)问题的方法：一种是借助函数，可以建系借助坐标法求解；另一种是借助向量的几何意义，常用三角形法则与数形结合求解。\n\n### 角度4 与夹角有关的最值(范围)\n\n**例6** 已知平面向量 $\\boldsymbol a,\\boldsymbol b$ 满足 $\\lvert \\boldsymbol a\\rvert=3\\lvert \\boldsymbol b\\rvert$，且 $\\lvert \\boldsymbol a-\\boldsymbol b\\rvert=4$，则 $\\boldsymbol a$ 与 $\\boldsymbol a-\\boldsymbol b$ 夹角的正弦值的最大值为(    )\nA. $\\frac{1}{4}$　　B. $\\frac{1}{3}$\nC. $\\frac{1}{2}$　　D. $\\frac{2}{3}$\n\n**【感悟进阶】** 求夹角的最值(范围)问题要根据夹角余弦值的表达式，利用基本不等式或函数的性质进行计算。\n\n**训练** 1.(2026·北京模拟)已知$P$是边长为$2$的正六边形$ABCDEF$内的一点，则 $\\overrightarrow{AP}\\cdot\\overrightarrow{AB}$ 的取值范围是(    )\nA. $(-2,6)$　　B. $(-6,2)$\nC. $(-2,4)$　　D. $(-4,6)$\n\n2.已知平面向量 $\\boldsymbol a,\\boldsymbol b,\\boldsymbol e$ 满足 $\\lvert \\boldsymbol e\\rvert=1,\\boldsymbol a\\cdot\\boldsymbol e=1,\\boldsymbol b\\cdot\\boldsymbol e=2$，则 $\\lvert \\boldsymbol a+\\boldsymbol b\\rvert$ 的最小值为(    )\nA. $1$　　B. $\\frac{3}{2}$\nC. $2$　　D. $3$\n\n**温馨提示** 巩固提升→ 请做：第五章 第4讲\n\n### 微拓展 极化恒等式\n\n1. 极化恒等式：\n$$\\boldsymbol a\\cdot\\boldsymbol b=\\frac{1}{4}\\left[(\\boldsymbol a+\\boldsymbol b)^2-(\\boldsymbol a-\\boldsymbol b)^2\\right].$$\n\n2. 几何解释\n(1)平行四边形模型(如图)：向量的数量积等于“和对角线长”与“差对角线长”平方差的 $\\frac{1}{4}$，即\n$$\\boldsymbol a\\cdot\\boldsymbol b=\\frac{1}{4}\\left[(\\boldsymbol a+\\boldsymbol b)^2-(\\boldsymbol a-\\boldsymbol b)^2\\right].$$\n![平行四边形模型](figure:fig1)\n\n(2)三角形模型(如图)：向量的数量积等于第三边的中线长与第三边长的一半的平方差，即\n$$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=\\overrightarrow{AM}^2-\\frac{1}{4}\\overrightarrow{CB}^2=\\overrightarrow{AM}^2-\\overrightarrow{MB}^2$$\n($M$为$BC$的中点)。\n![三角形模型](figure:fig2)\n\n极化恒等式表明，向量的数量积可以由向量的模来表示，可以建立起向量与几何长度之间的等量关系。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        815,
+        735,
+        935,
+        820
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/127-fig1.webp",
+      "kind": "source-detail",
+      "width": 239,
+      "height": 251,
+      "sourceDetail": "book/typeset/main/figures/127-fig1.webp",
+      "cropPixels": [
+        1390,
+        1800,
+        1629,
+        2051
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        815,
+        820,
+        935,
+        890
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/127-fig2.webp",
+      "kind": "source-detail",
+      "width": 239,
+      "height": 225,
+      "sourceDetail": "book/typeset/main/figures/127-fig2.webp",
+      "cropPixels": [
+        1390,
+        1999,
+        1629,
+        2224
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/127.webp",
+    "sha256": "ad2cea9f9fa0f284dcedd7e1c6367278a25d12dedde451bf37ad42409f2d89d7"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 14685,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 16036
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

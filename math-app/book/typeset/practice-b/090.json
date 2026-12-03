@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 90,
+  "kind": "transcription",
+  "markdown": "6. (15分)(2026·泰州调研)在平面直角坐标系中，点 $M$ 到定点 $F(4,0)$ 的距离与点 $M$ 到直线 $l:x=1$ 的距离之比为 $2:1$，点 $M$ 的轨迹为曲线 $C$.\n(1)求曲线 $C$ 的方程;(5分)\n(2)已知点 $P(1,m)$，$m\\ne0$，$A,B$ 为曲线 $C$ 的左、右顶点. 若直线 $PA,PB$ 与曲线 $C$ 的右支分别交于点 $D,E$（异于点 $B$）. 求实数 $m^2$ 的取值范围.(10分)\n\n7. (17分)(2025·全国一卷)已知椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的离心率为 $\\frac{2\\sqrt{2}}{3}$，下顶点为 $A$，右顶点为 $B$，$\\lvert AB\\rvert=\\sqrt{10}$.\n(1)求 $C$ 的方程;(3分)\n(2)已知动点 $P$ 不在 $y$ 轴上，点 $R$ 在射线 $AP$ 上，且满足 $\\lvert AP\\rvert\\cdot\\lvert AR\\rvert=3$.\n①设 $P(m,n)$，求 $R$ 的坐标（用 $m,n$ 表示）;(6分)\n②设 $O$ 为坐标原点，$Q$ 是 $C$ 上的动点，直线 $OR$ 的斜率是直线 $OP$ 的斜率的 $3$ 倍，求 $\\lvert PQ\\rvert$ 的最大值.(8分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/090.webp",
+    "sha256": "2791238faaf2887eb4c2f34f6036ab714f1cf764c3ea825b4c6e3f47768e7ab9"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 3790,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 5141
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

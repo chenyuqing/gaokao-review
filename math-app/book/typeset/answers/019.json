@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 19,
+  "kind": "transcription",
+  "markdown": "$f(x)=t_2$ 只有 $1$ 个解，方程 $f(f(x))=3$ 有 $1$ 个解；\n$f(x)=t_3$ 有 $3$ 个解，方程 $f(f(x))=3$ 有 $3$ 个解。\n综上，方程 $f(f(x))=3$ 的实数根的个数为 $5$。\n2.解析：作出 $f(x)$ 的图象如图所示，\n![图形说明](figure:fig1)\n令 $f(x)=t$，由图象可知当 $t=1$ 时 $f(x)=t$ 有三个解；当 $t\\ne 1$ 时 $f(x)=t$ 有两个解。因为关于 $t$ 的方程 $t^2+bt+c=0$ 有三个零点，所以 $t^2+bt+c=0$ 只能有一个根 $t=1$，所以由 $f(x)=1$ 解得 $x_1=0,x_2=1,x_3=2$，所以 $x_1+x_2+x_3=3$。\n答案：$3$\n\n第11讲  函数模型及应用\n\n必备知识  自主排查\n\n【知识梳理】\n①递增  ②递增  ③快  ④慢  ⑤$y$轴\n⑥$x$轴\n\n【自我诊断】\n1.(1)×  (2)×  (3)×  (4)×\n2.解析：选D。在平面直角坐标系中，描点连线画出图象（图略），观察图象知选D。\n3.解析：选A。因为前3年年产量的增长速度越来越快，所以当 $0\\le t\\le 3$ 时，随着 $t$ 的增大 $c$ 的增长速度越来越快，$c$ 关于 $t$ 的函数图象下凹。又后3年年产量保持不变，所以当 $3<t\\le 6$ 时，$c$ 随着 $t$ 的增大保持固定的增长速度。\n4.解析：利润 $L(x)=20x-C(x)=-\\frac{1}{2}(x-18)^2+142$，当 $x=18$ 时，$L(x)$ 有最大值。\n答案：$18$\n5.解析：当 $t=0$ 时，$y=a$，当 $t=8$ 时，$y=ae^{-8k}=\\frac{1}{2}a$，所以 $e^{-8k}=\\frac{1}{2}$，若容器中的细砂只有开始时的八分之一，则 $y=ae^{-kt}=\\frac{1}{8}a$，即 $e^{-kt}=\\frac{1}{8}=(e^{-8k})^3=e^{-24k}$，即 $t=24$，$24-8=16\\ \\mathrm{min}$，所以再经过 $16\\ \\mathrm{min}$，容器中的细砂只有开始时的八分之一。\n答案：$16$\n\n核心考点  师生共研\n\n[考点一]\n\n【例1】【解析】由题图2可得\n$$\n\\begin{cases}\n4a+2b+c=50,\\\\\n9a+3b+c=80,\\\\\n16a+4b+c=70,\n\\end{cases}\n$$\n解得\n$$\n\\begin{cases}\na=-20,\\\\\nb=130,\\\\\nc=-130,\n\\end{cases}\n$$\n则 $p=-20t^2+130t-130$。所以当 $t=-\\frac{b}{2a}=3.25\\ \\mathrm{min}$ 时，$p$ 取得最大值。\n【答案】C\n[训练]解析：选B。水位由高变低，排除C，D。流完半缸水前水位下降速度先快后慢，流完半缸水后水位下降速度先慢后快。\n\n[考点二]\n\n【例2】【解析】因为 $L_p=20\\times\\lg\\frac{p}{p_0}$，则 $L_p$ 随着 $p$ 的增大而增大，且 $L_{p_1}\\in[60,90]$，$L_{p_2}\\in[50,60]$，所以 $L_{p_1}\\ge L_{p_2}$，所以 $p_1\\ge p_2$，故A正确；由 $L_p=20\\times\\lg\\frac{p}{p_0}$，得 $p=p_0 10^{\\frac{L_p}{20}}$，因为 $L_{p_3}=40$，所以 $p_3=p_0 10^{\\frac{40}{20}}=100p_0$，故C正确；假设 $p_2>10p_3$，则 $p_0 10^{\\frac{L_{p_2}}{20}}>10p_0 10^{\\frac{L_{p_3}}{20}}$，所以 $10^{\\frac{L_{p_2}}{20}-\\frac{L_{p_3}}{20}}>10$，所以 $L_{p_2}-L_{p_3}>20$，此不等式不可能成立，故B不正确；因为 $\\frac{100p_2}{p_1}=\\frac{100p_0 10^{\\frac{L_{p_2}}{20}}}{p_0 10^{\\frac{L_{p_1}}{20}}}=10^{\\frac{L_{p_2}-L_{p_1}}{20}+2}\\ge 1$，所以 $p_1\\le 100p_2$，故D正确。\n【答案】ACD\n[变式]  解析：选C。由题意可知，$W(T_R)=10^{-6}W_0$，即 $e^{-\\frac{T_R}{\\tau}}=10^{-6}$，等号两边同时取自然对数得 $\\ln e^{-\\frac{T_R}{\\tau}}=\\ln 10^{-6}$，即 $-\\frac{T_R}{\\tau}=-6\\ln 10$，所以 $T_R=\\tau\\times 6\\ln 10=\\tau\\times 6\\times(\\ln 2+\\ln 5)\\approx 13.8\\tau$。\n[训练]解析：选ACD。对于A，由题意可知，入水时的坐标为 $(x_0,0)$，即 $4\\times 0.1^{x_0-2}-4=0$，解得 $x_0=2$，A正确；对于B，将点 $(2,0)$ 代入 $h=-kx^2+kx+10$ 得 $-4k+2k+10=0$，解得 $k=5$，B错误；对于C，当 $0\\le x<2$ 时，$h=-5x^2+5x+10=-5\\left(x-\\frac{1}{2}\\right)^2+\\frac{45}{4}$，当 $x=\\frac{1}{2}$ 时，$h_{\\max}=\\frac{45}{4}=11.25\\ \\mathrm{m}$，C正确；对于D，易知 $x=4$ 时，$h_{\\min}=4\\times 0.1^{4-2}-4=-3.96\\ \\mathrm{m}$，所以最大高度差为 $11.25-(-3.96)=15.21\\ \\mathrm{m}$，D正确。\n\n[考点三]\n\n【例3】【解】（1）因为每件商品售价为5元，所以 $x$ 万件商品的销售收入为 $5x$ 万元，依题意得，当 $0<x<8$ 时，$L(x)=5x-\\left(\\frac{1}{3}x^2+x\\right)-3=-\\frac{1}{3}x^2+4x-3$；\n当 $x\\ge 8$ 时，$L(x)=5x-\\left(6x+\\frac{100}{x}-38\\right)-3=35-\\left(x+\\frac{100}{x}\\right)$。\n所以\n$$\nL(x)=\\begin{cases}\n-\\frac{1}{3}x^2+4x-3, & 0<x<8,\\\\\n35-\\left(x+\\frac{100}{x}\\right), & x\\ge 8.\n\\end{cases}\n$$\n（2）当 $0<x<8$ 时，$L(x)=-\\frac{1}{3}(x-6)^2+9$，即当 $x=6$ 时，$L(x)$ 取得最大值，最大值为9万元；当 $x\\ge 8$ 时，$L(x)=35-\\left(x+\\frac{100}{x}\\right)\\le 35-2\\sqrt{x\\cdot\\frac{100}{x}}=35-20=15$，当且仅当 $x=\\frac{100}{x}$，即 $x=10$ 时，等号成立，即当 $x=10$ 时，$L(x)$ 取得最大值，最大值为15万元。\n\n因为 $9<15$，所以当年产量为10万件时，小王在这一商品的生产中所获利润最大，最大利润为15万元。\n\n【例4】【解析】选项A，$f(24)=2\\,000=2f(0)$，$f(48)=3\\,000\\ne 2f(24)$，A不符合；选项B，$f(2)=2\\,000=2f(0)$，$f(4)=4\\,000=2f(2)$，$f(2n)=1\\,000\\times 2^n,n\\in\\mathbf{N}^*$，B符合；\n选项C，$\\lg f(t)=3+\\frac{\\lg 2}{24}t$，则 $f(t)=10^{3+\\frac{\\lg 2}{24}t}=1\\,000\\times 2^{\\frac{t}{24}}$，$f(24)=2\\times 1\\,000=2f(0)$，$f(48)=4\\,000=2f(24)$，$f(24n)=1\\,000\\times 2^n,n\\in\\mathbf{N}^*$，C符合；选项D，$\\lg f(t)=3+\\lg\\left(\\frac{3}{2}t+1\\right)$，$f(t)=1\\,000\\times\\left(\\frac{3}{2}t+1\\right)^{\\frac{1}{2}}$，$f(2)=2\\times 1\\,000=2f(0)$，$f(4)=1\\,000\\times 7^{\\frac{1}{2}}\\ne 2f(2)$，D不符合。\n【答案】BC\n[训练]\n1.解析：选A。设仓库到车站的距离为 $x\\ \\mathrm{km}$，由题意可设 $y_1=\\frac{k_1}{x}$，$y_2=k_2x$，其中 $x>0$。\n当 $x=10$ 时，$y_1$，$y_2$ 分别是2万元和8万元，可得 $k_1=20$，$k_2=\\frac{4}{5}$。\n故 $y_1+y_2=\\frac{20}{x}+\\frac{4}{5}x\\ge 2\\sqrt{\\frac{20}{x}\\cdot\\frac{4}{5}x}=8$，当且仅当 $\\frac{20}{x}=\\frac{4}{5}x$，即 $x=5$ 时取等号。\n2.解：（1）由题意可得\n$$\n\\begin{cases}\n64=c\\left(\\frac{1}{2}\\right)^{4m},\\\\\n32=c\\left(\\frac{1}{2}\\right)^{8m},\n\\end{cases}\n$$\n两式相除，解得\n$$\n\\begin{cases}\nc=128,\\\\\nm=\\frac{1}{4}.\n\\end{cases}\n$$\n（2）由题意可得 $128\\left(\\frac{1}{2}\\right)^{\\frac{1}{4}t}\\le 0.5$，所以 $\\left(\\frac{1}{2}\\right)^{\\frac{1}{4}t}\\le\\left(\\frac{1}{2}\\right)^8$，即 $\\frac{1}{4}t\\ge 8$，解得 $t\\ge 32$。\n故至少排气32分钟，这个地下车库中的一氧化碳含量才能达到正常状态。\n\n第三章  一元函数的导数及其应用\n\n第1讲  导数的概念及运算\n\n必备知识  自主排查\n\n【知识梳理】\n①切线斜率  ②$0$  ③$ax^{a-1}$  ④$\\cos x$\n⑤$-\\sin x$  ⑥$e^x$  ⑦$a^x\\ln a$  ⑧$\\frac{1}{x}$\n⑨$\\frac{1}{x\\ln a}$  ⑩$f'(x)\\pm g'(x)$  ⑪$f'(x)g(x)+f(x)g'(x)$\n⑫$y'_u\\cdot u'_x$\n\n【自我诊断】\n1.(1)×  (2)×  (3)×  (4)√\n2.解析：选B。$\\sin\\frac{\\pi}{6}$ 是常数，其导数为0，故A错误；$(x\\cos x)'=\\cos x-x\\sin x$，故B正确；$(e^{2x})'=2e^{2x}$，故C错误；$(2^x+x^2)'=2^x\\ln 2+2x$，故D错误。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        134,
+        138,
+        274,
+        232
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/019-fig1.webp",
+      "kind": "source-detail",
+      "width": 253,
+      "height": 247,
+      "sourceDetail": "book/typeset/answers/figures/019-fig1.webp",
+      "cropPixels": [
+        228,
+        328,
+        481,
+        575
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/019.webp",
+    "sha256": "8264a12a93cf52bf15222ac3591dd1d1de7b9002f02fd81339bbe6d43face4c9"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 14951,
+      "completion_tokens_details": {
+        "reasoning_tokens": 11882
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 19419
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

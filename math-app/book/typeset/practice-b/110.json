@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 110,
+  "kind": "transcription",
+  "markdown": "10. (多选)(2026·深圳联考)已知函数 \\(f_n(x)=\\sin^{2n}x+\\cos^{2n}x\\) (\\(n\\geqslant2\\) 且 \\(n\\in\\mathbf{N}^*\\)),则 (    )\n\nA. \\(f_n\\left(x+\\frac{\\pi}{2}\\right)=f_n(x)\\)\n\nB. 曲线 \\(y=f_2(x)\\) 关于直线 \\(x=\\frac{\\pi}{4}\\) 对称\n\nC. \\(f_3(x)\\) 在区间 \\(\\left(0,\\frac{\\pi}{4}\\right)\\) 上单调递增\n\nD. \\(f_n(x)\\) 的值域为 \\([2^{-n+1},1]\\)\n\n11. (15分)已知函数 \\(f(x)=A\\sin(\\omega x+\\varphi)(A>0,\\omega>0,\\lvert\\varphi\\rvert<\\frac{\\pi}{2})\\) 的部分图象如图所示，其中 \\(f(x)\\) 在 \\(y\\) 轴右侧第一个极值点为 \\(\\frac{\\pi}{6}\\).\n\n![第11题函数图象示意图](figure:fig1)\n\n(1)求函数 \\(f(x)\\) 的解析式;(5分)\n\n(2)若 \\(g(x)=-x^2+\\sqrt{3}x+\\frac{1}{2}\\)，判断在区间 \\(\\left(0,\\frac{\\pi}{4}\\right)\\) 上，\\(f(x)-g(x)\\) 与 \\(0\\) 的大小关系，并说明理由.(10分)\n\n**C 素养提升**\n\n12. (15分)已知函数 \\(f(x)=\\frac{1}{2}x^2+\\frac{1}{2}x\\)，数列 \\(\\{a_n\\}\\) 的前 \\(n\\) 项和为 \\(S_n\\)，点 \\((n,S_n)(n\\in\\mathbf{N}^*)\\) 均在函数 \\(y=f(x)\\) 的图象上.\n\n(1)求数列 \\(\\{a_n\\}\\) 的通项公式;(4分)\n\n(2)若 \\(g(x)=\\frac{4}{2^x+2}+\\sin\\pi x\\)，令 \\(b_n=g\\left(\\frac{a_n}{2025}\\right)(n\\in\\mathbf{N}^*)\\)，求数列 \\(\\{b_n\\}\\) 的前 \\(4049\\) 项和 \\(T_{4049}\\).(11分)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        335,
+        207,
+        520,
+        360
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/practice-b/figures/110-fig1.svg",
+      "kind": "source-trace",
+      "width": 339,
+      "height": 391,
+      "sourceDetail": "book/typeset/practice-b/figures/110-fig1.webp",
+      "cropPixels": [
+        569,
+        503,
+        908,
+        894
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "b573ffd8003fd763b2993c37f7a9d1c9fbb2664b55eacd04b2d10ebe5c87cd6b"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/110.webp",
+    "sha256": "50b8e3e39acdac9885e8585b1b8ebc0f6ad3761785b3a7252f012b2b0ff01cdd"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 6601,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5944
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 7952
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 99,
+  "kind": "transcription",
+  "markdown": "**细研真题**\n\n真题源于人教A版必修第一册 $P_{255}T_{21}$. 已知函数 $f(x)=\\sin\\left(x+\\frac{\\pi}{6}\\right)+\\sin\\left(x-\\frac{\\pi}{6}\\right)+\\cos x+a$ 的最大值为1，\n(1)求常数 $a$ 的值；\n(2)求函数 $f(x)$ 的单调递减区间；\n(3)求使 $f(x)\\ge 0$ 成立的 $x$ 的取值集合.\n\n※相似度 两题考查内容与解题思路高度相似，均先化简、再利用函数值求参数，最后依据单一三角函数性质求单调区间或取值范围.\n\n※变式点 真题可以从函数形式、条件类型、参数范围、目标问题四个方面进行变式.\n\n[变式1] 函数 $f(x)=\\sin\\left(\\frac{\\pi}{3}-2x\\right)$ 在 $[0,\\pi]$ 上的单调递减区间为______.\n\n[变式2] 函数 $f(x)=\\left\\lvert \\cos\\left(2x+\\frac{\\pi}{6}\\right)\\right\\rvert$ 的单调递增区间是______.\n\n**【感悟进阶】** 已知三角函数解析式求单调区间，首先将函数化成 $y=A\\sin(\\omega x+\\varphi)$（或 $y=A\\cos(\\omega x+\\varphi)$），$\\omega>0$ 的形式，再求三角函数的单调区间，只需把 $\\omega x+\\varphi$ 看成一个整体代入 $y=\\sin x$（或 $y=\\cos x$）的相应单调区间内即可.\n\n注意 要先把 $\\omega$ 化为正数.\n\n训练. 函数 $y=\\tan\\left(-3x+\\frac{\\pi}{4}\\right)$ 的单调递减区间为______.\n\n### 考点三 三角函数单调性的应用\n\n**角度1 利用单调性比较大小**\n\n**例3** 已知函数 $f(x)=2\\cos\\left(x+\\frac{\\pi}{6}\\right)$，设 $a=f\\left(\\frac{\\pi}{7}\\right),b=f\\left(\\frac{\\pi}{6}\\right),c=f\\left(\\frac{\\pi}{4}\\right)$，则 $a,b,c$ 的大小关系是（ ）\n\nA. $a>b>c$　　　　B. $a>c>b$\n\nC. $c>a>b$　　　　D. $b>a>c$\n\n**【感悟进阶】** 利用单调性比较三角函数值大小，先将三角函数化为同名的三角函数，然后利用诱导公式把角化为同一单调区间内的角，再利用函数的单调性进行比较.\n\n**角度2 利用单调性求值域(最值)**\n\n**例4** 已知函数 $f(x)=3\\sin\\left(\\omega x+\\frac{\\pi}{3}\\right)(\\omega>0)$ 的最小正周期为 $\\pi$，则 $f(x)$ 在 $\\left[-\\frac{\\pi}{12},\\frac{\\pi}{6}\\right]$ 上的最小值为（ ）\n\nA. $-\\frac{3\\sqrt{3}}{2}$　　　　B. $-\\frac{3}{2}$\n\nC. $0$　　　　D. $\\frac{3}{2}$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/099.webp",
+    "sha256": "354f947434a68c9ec220bcd75965100dc4d39dbae824fab292d256f7de9095ce"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 6414,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5606
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1152
+      },
+      "total_tokens": 7765
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

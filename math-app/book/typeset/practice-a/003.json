@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 3,
+  "kind": "transcription",
+  "markdown": "班级：________________ 姓名：________________ 学号：________________\n\n# 第一章　第1讲　集合\n\n## A 基础达标\n\n1. (2026·宁波模拟) 集合 $A=\\{-2,0,1\\},B=\\{y\\mid y=x^2,x\\in A\\}$，则 $A\\cup B=$　（　）\nA. $\\{-2,0,1\\}$　　　　B. $\\{0,1,4\\}$\nC. $\\{0,1\\}$　　　　D. $\\{-2,0,1,4\\}$\n\n2. 已知集合 $M=\\{x\\mid \\sqrt{x+1}\\ge0\\},N=\\{x\\mid -2<x<1\\}$，则 $M\\cap N=$　（　）\nA. $\\{x\\mid x\\ge-1\\}$　　　　B. $\\{x\\mid x<1\\}$\nC. $\\{x\\mid -1<x<1\\}$　　　　D. $\\{x\\mid -1\\le x<1\\}$\n\n3. (2026·成都检测) 若 $a\\in\\{1,2,a^3\\}$，则 $a$ 的所有可能的取值构成的集合为　（　）\nA. $\\{0\\}$　　　　B. $\\{0,-1\\}$\nC. $\\{0,2\\}$　　　　D. $\\{0,-1,2\\}$\n\n4. (2026·长沙月考) 设集合 $P=\\{y\\mid y=e^x+1\\},M=\\{x\\mid y=\\log_2(x-2)\\}$，则集合 $M$ 与集合 $P$ 的关系是　（　）\nA. $M=P$　　　　B. $P\\in M$\nC. $M\\subseteq P$　　　　D. $P\\subseteq M$\n\n5. 已知集合 $A=\\{x\\mid x^2+8x+16=0\\},B=\\{x\\in\\mathbf Z\\mid x^2+6x+5\\le0\\}$，则满足 $A\\subseteq Q\\subseteq B$ 的集合 $Q$ 的个数为　（　）\nA. 16　　　　B. 15\nC. 10　　　　D. 8\n\n6. 已知集合 $A=\\{x\\mid -2<x<1\\},B=\\{x\\mid x\\le2\\}$，则集合 $\\{x\\mid x\\le-2\\text{或}x\\ge1\\}=$　（　）\nA. $A\\cup B$　　　　B. $A\\cap B$\nC. $C_{\\mathbf R}(A\\cup B)$　　　　D. $C_{\\mathbf R}(A\\cap B)$\n\n7. 已知集合 $A=\\{x^2+8\\mid x\\in\\mathbf N\\},B=\\{y^2+17\\mid y\\in\\mathbf N\\}$．若 $A\\cap B=C$，则集合 $C$ 中的元素个数为　（　）\nA. 0　　　　B. 1　　　　C. 2　　　　D. 3",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/003.webp",
+    "sha256": "34bae56ae864a7e6d9bb874d6bc2dd3b9ea70981c8bdf08404b5590f50447821"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 6832,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 8183
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 113,
+  "kind": "transcription",
+  "markdown": "以 $f(e)=1-ae=-3$，解得 $a=\\frac{4}{e}>0$，舍去；\n②当 $a>0$ 时，由 $f'(x)=\\frac{1-ax}{x}=0$，得 $x=\\frac{1}{a}$，\n当 $0<\\frac{1}{a}<e$，即 $a>\\frac{1}{e}$ 时，若 $x\\in(0,\\frac{1}{a})$，则 $f'(x)>0$，若 $x\\in(\\frac{1}{a},e]$，则 $f'(x)<0$，\n所以 $f(x)$ 的单调递增区间是 $(0,\\frac{1}{a})$，单调递减区间是 $(\\frac{1}{a},e]$，则 $f(x)$ 在 $(0,e]$ 上的最大值为 $f(\\frac{1}{a})$，所以 $f(\\frac{1}{a})=-1-\\ln a=-3$，所以 $a=e^2$；当 $\\frac{1}{a}\\ge e$，即 $0<a\\le\\frac{1}{e}$ 时，$f(x)$ 在 $(0,e]$ 上单调递增，所以 $f(x)$ 的最大值是 $f(e)$，所以 $f(e)=1-ae=-3$，解得 $a=\\frac{4}{e}>\\frac{1}{e}$，舍去。\n综上，存在实数 $a$ 使得 $f(x)$ 的最大值是 $-3$，此时 $a=e^2$。\n14. 解析：由函数 $f(x)=x^3-3x^2+2x-2$，得 $f'(x)=3x^2-6x+2$，则 $f''(x)=6x-6$，由 $f''(x)=6x-6=0$，解得 $x=1$，又 $f(1)=1^3-3\\times1^2+2\\times1-2=-2$，所以函数 $f(x)$ 的“拐点”$A$ 的坐标为 $(1,-2)$。\n由 $f'(x)=3x^2-6x+2$，得 $f'(1)=3\\times1^2-6\\times1+2=-1$，所以曲线 $y=f(x)$ 在点 $A$ 处的切线方程为 $y-(-2)=-(x-1)$，即 $y=-x-1$，所以 $g(x)=-x-1$，若存在 $x\\in(0,+\\infty)$，使不等式 $ax(g(x)+1)+\\ln x\\ge0$ 成立，即存在 $x\\in(0,+\\infty)$，使不等式 $ax(-x-1+1)+\\ln x\\ge0$ 成立，即 $ax^2\\le\\ln x$ 成立，即 $a\\le\\frac{\\ln x}{x^2}$ 在 $(0,+\\infty)$ 上成立，\n令 $h(x)=\\frac{\\ln x}{x^2},x>0$，则 $h'(x)=\\frac{1-2\\ln x}{x^3}$，由 $h'(x)=\\frac{1-2\\ln x}{x^3}=0$，得 $x=e^{\\frac{1}{2}}$，当 $x\\in(0,e^{\\frac{1}{2}})$ 时，$h'(x)>0$，函数 $h(x)$ 单调递增，当 $x\\in(e^{\\frac{1}{2}},+\\infty)$ 时，$h'(x)<0$，函数 $h(x)$ 单调递减，所以 $h(x)_{\\max}=h(e^{\\frac{1}{2}})=\\frac{\\ln e^{\\frac{1}{2}}}{(e^{\\frac{1}{2}})^2}=\\frac{1}{2e}$，所以 $a\\le\\frac{1}{2e}$，故实数 $a$ 的取值范围是 $(-\\infty,\\frac{1}{2e}]$。\n答案：$(1,-2)$　$(-\\infty,\\frac{1}{2e}]$\n周测五\n1. 解析：选B.由已知可得 $y'=e^{x^2-1}\\cdot(x^2-1)'=2xe^{x^2-1}$。\n2. 解析：选B.由题中 $f'(x)$ 的图象可知，当 $x\\in(-2,2)$ 或 $x\\in(4,5)$ 时，$f'(x)<0$，则 $f(x)$ 单调递减，故A错误；当 $x\\in(-3,-2)$ 或 $x\\in(2,4)$ 时，$f'(x)>0$，则 $f(x)$ 单调递增，所以当 $x=2$ 时，$f(x)$ 有极小值 $f(2)$，故B正确；所以当 $x=-2,2,4$ 时，$f(x)$ 有极值，所以 $f(x)$ 有 $3$ 个极值点，故C错误；当 $x\\in(-3,-2)$ 时，$f'(x)>0$，则 $f(x)$ 单调递增，所以 $f(-3)<f(-2)$，$f(x)$ 在 $x=-3$ 处取不到最大值，故D错误。\n3. 解析：选C.因为 $f(x)=\\frac{x}{e^x}$，所以 $f'(x)=\\frac{e^x-xe^x}{(e^x)^2}=\\frac{1-x}{e^x}$，当 $x\\in[0,1)$ 时，$f'(x)>0$，函数 $f(x)$ 单调递增；当 $x\\in(1,2]$ 时，$f'(x)<0$，函数 $f(x)$ 单调递减，所以当 $x=1$ 时，$f(x)$ 有极大值，也即最大值。又当 $x=0$ 时，$f(0)=0$，当 $x=2$ 时，$f(2)=\\frac{2}{e^2}$，所以函数 $f(x)$ 在 $[0,2]$ 上的最小值为 $0$。\n4. 解析：选A.函数 $f(x)=2\\sin x-ax$，求导得 $f'(x)=2\\cos x-a$，则 $f'(\\frac{\\pi}{2})=2\\cos\\frac{\\pi}{2}-a=-a$，由曲线 $y=f(x)$ 在点 $(\\frac{\\pi}{2},f(\\frac{\\pi}{2}))$ 处的切线方程为 $x+y+k=0$，得 $f'(\\frac{\\pi}{2})=-a=-1$，解得 $a=1$，则 $f'(x)=2\\cos x-1$，由 $f'(x)=2\\cos x-1\\le0$，得 $\\cos x\\le\\frac{1}{2}$，又 $x\\in(0,2\\pi)$，解得 $\\frac{\\pi}{3}\\le x\\le\\frac{5\\pi}{3}$，所以函数 $f(x)$ 在 $(0,2\\pi)$ 内的单调递减区间是 $[\\frac{\\pi}{3},\\frac{5\\pi}{3}]$。\n5. 解析：选B.令 $F(x)=\\frac{f(x)}{x},x>0$，则 $F'(x)=\\frac{xf'(x)-f(x)}{x^2}$，因为当 $x>0$ 时，$f(x)-xf'(x)>0$ 恒成立，所以当 $x>0$ 时，$F'(x)=\\frac{xf'(x)-f(x)}{x^2}<0$，即 $F(x)$ 在 $(0,+\\infty)$ 上单调递减，所以 $F(\\frac{1}{2})<F(\\frac{1}{4})$，即 $\\frac{f(\\frac{1}{2})}{\\frac{1}{2}}<\\frac{f(\\frac{1}{4})}{\\frac{1}{4}}$，即 $f(\\frac{1}{2})<2f(\\frac{1}{4})$，故A错误，B正确；$F(\\frac{1}{2})>F(1)$，即 $\\frac{f(\\frac{1}{2})}{\\frac{1}{2}}>\\frac{f(1)}{1}$，即 $2f(\\frac{1}{2})>f(1)$，所以 $f(\\frac{1}{2})$ 与 $f(1)$ 的大小关系无法判断，故C，D错误。\n6. 解析：选A.$f(x)=a\\ln x+\\frac{2}{x}-\\frac{1}{2x^2}$，定义域为 $(0,+\\infty)$，则 $f'(x)=\\frac{ax^2-2x+1}{x^3}$，因为 $x_1,x_2$ 是函数 $f(x)$ 的两个极值点，所以 $x_1,x_2$ 是方程 $ax^2-2x+1=0$ 的两个不相等的正实根，所以 $\\begin{cases}\\Delta=4-4a>0,\\\\x_1x_2=\\frac{1}{a}>0,\\\\x_1+x_2=\\frac{2}{a}>0,\\end{cases}$ 解得 $0<a<1$。\n则 $f(x_1)+f(x_2)=a\\ln x_1+\\frac{2}{x_1}-\\frac{1}{2x_1^2}+a\\ln x_2+\\frac{2}{x_2}-\\frac{1}{2x_2^2}=a\\ln(x_1x_2)+\\frac{2(x_1+x_2)}{x_1x_2}-\\frac{(x_1+x_2)^2-2x_1x_2}{2x_1^2x_2^2}=a\\ln\\frac{1}{a}+4-2+a=-a\\ln a+a+2$，又 $f(x_1)+f(x_2)=\\frac{2}{e}+2$，所以 $-a\\ln a+a+2=\\frac{2}{e}+2$，即 $-a\\ln a+a=\\frac{2}{e}$。令 $g(x)=-x\\ln x+x,0<x<1$，则 $g'(x)=-\\ln x>0$，所以函数 $g(x)$ 在 $(0,1)$ 上单调递增，又 $g(\\frac{1}{e})=-\\frac{1}{e}\\ln\\frac{1}{e}+\\frac{1}{e}=\\frac{1}{e}+\\frac{1}{e}=\\frac{2}{e}$，所以关于 $a$ 的方程 $-a\\ln a+a=\\frac{2}{e}$ 在 $(0,1)$ 上有且只有一个实数根 $\\frac{1}{e}$，故 $a=\\frac{1}{e}$。\n7. 解析：选ABC.对于A，因为对 $\\forall x\\in\\mathbf{R}$，$f(-x)=-x^3+3x=-f(x)$，故A正确；对于B，$f'(x)=3x^2-3=3(x-1)(x+1)$，令 $f'(x)>0$ 可得 $x<-1$ 或 $x>1$，令 $f'(x)<0$ 可得 $-1<x<1$，所以函数 $f(x)$ 在 $(-\\infty,-1)$ 和 $(1,+\\infty)$ 上单调递增，在 $(-1,1)$ 上单调递减，故B正确；对于C，由 $f'(x)=3x^2-3=0$，得 $x=\\pm1$，结合选项B可知，$-1$ 是函数 $f(x)$ 的极大值点，此时函数 $f(x)$ 的极大值为 $f(-1)=-1+3=2$，故C正确；对于D，由B选项可知，函数 $f(x)$ 在 $(-\\infty,-1)$ 和 $(1,+\\infty)$ 上单调递增，在 $(-1,1)$ 上单调递减，作出 $f(x)$ 的大致图象如图所示，\n![函数 $f(x)=x^3-3x$ 的大致图象](figure:fig1)\n易知 $f(x)$ 的值域为 $\\mathbf{R}$，故D错误。\n8. 解析：选ABD.由已知得 $N(e^{a^2},a)$，$f'(x)=\\frac{1}{ax},x>0$，对于A，当 $a=1$ 时，$N(e,1)$，则 $f'(e)=\\frac{1}{e}$，切线 $l$ 的方程为 $y-1=\\frac{1}{e}(x-e)$，即 $y=\\frac{1}{e}x$，故A正确；对于B，当 $a=1$ 时，$P(0,0),N(e,1),M(0,1)$，则 $S_{\\triangle PMN}=\\frac{1}{2}e$，故B正确；对于C，切线 $l$ 的方程为 $y-a=\\frac{1}{ae^{a^2}}(x-e^{a^2})$，当 $x=0$ 时，$y=a-\\frac{1}{a}$，则 $P(0,a-\\frac{1}{a})$，故C错误；对于D，因为 $M(0,a)$，$N(e^{a^2},a)$，$P(0,a-\\frac{1}{a})$，所以 $|MN|=e^{a^2}$，$|MP|=\\frac{1}{a}$，$MN\\perp MP$，所以 $S_{\\triangle PMN}=\\frac{1}{2}\\times\\frac{1}{a}\\times e^{a^2}=\\frac{e^{a^2}}{2a}$，令 $S(a)=\\frac{e^{a^2}}{2a},a>0$，所以 $S'(a)=\\frac{(2a^2-1)e^{a^2}}{2a^2}$，令 $S'(a)=0$，即 $(2a^2-1)\\cdot e^{a^2}=0$，解得 $a=\\frac{\\sqrt{2}}{2}$，当 $0<a<\\frac{\\sqrt{2}}{2}$ 时，$S'(a)<0$，所以函数 $S(a)$ 单调递减，当 $a>\\frac{\\sqrt{2}}{2}$ 时，$S'(a)>0$，所以函数 $S(a)$ 单调递增，所以当 $a=\\frac{\\sqrt{2}}{2}$ 时，函数 $S(a)$ 有最小值，最小值为 $\\frac{\\sqrt{2e}}{2}$，故D正确。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        825,
+        430,
+        930,
+        510
+      ],
+      "caption": "函数 f(x)=x^3-3x 的大致图象",
+      "src": "book/typeset/answers/figures/113-fig1.webp",
+      "kind": "source-detail",
+      "width": 182,
+      "height": 197
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/113.webp",
+    "sha256": "d13172c392c73eda70dbba9698d82302730a9547f7e3bfa4333df0849dd3d08a"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 18141,
+      "completion_tokens_details": {
+        "reasoning_tokens": 14962
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 22609
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  },
+  "formatCorrections": [
+    {
+      "date": "2026-12-03",
+      "note": "修复1处方程组换行反斜线转义，保留原有公式内容。"
+    }
+  ]
+}

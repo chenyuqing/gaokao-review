@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 256,
+  "kind": "transcription",
+  "markdown": "4.（多选）一个袋子中装有除颜色外完全相同的10个球，其中有6个黑球、4个白球.现从中任取4个球，记随机变量 $X$ 为取出白球的个数，随机变量 $Y$ 为取出黑球的个数.若取出1个白球得2分，取出1个黑球得1分，随机变量 $Z$ 为取出4个球的总得分，则下列结论中正确的是（    ）\nA. $X$ 服从超几何分布\nB. $P(X=0)=\\frac{1}{14}$\nC. $E(X)>E(Y)$\nD. $P(Z=5)=\\frac{8}{21}$\n\n5. 甲口袋中有3个红球、2个白球和5个黑球，乙口袋中有3个红球、3个白球和4个黑球.先从甲口袋中随机取出1个球放入乙口袋，分别以 $A_1,A_2$ 和 $A_3$ 表示由甲口袋取出的球是红球、白球和黑球的事件，再从乙口袋中随机取出1个球，以 $B$ 表示由乙口袋取出的球是红球的事件，则下列结论中正确的是（    ）\nA. $P(B\\mid A_2)=\\frac{4}{11}$\nB. 事件 $A_1$ 与事件 $B$ 相互独立\nC. $P(A_3\\mid B)=\\frac{1}{2}$\nD. $P(B)=\\frac{3}{10}$\n\n## 第8讲 培优课——统计与概率中的综合问题\n\n### 考点一 统计图表与概率\n\n**例1** （2025·豫西北教研联盟质检）某新能源汽车制造商为了评估一批新型电池的续航时间（单位：小时），从这批电池中随机抽取50组进行测试，把测得的数据进行适当分组后（每组为左闭右开的区间），画出频率分布直方图如图所示.\n\n![频率分布直方图](figure:fig1)\n\n(1)求 $a$ 的值；\n(2)从抽取的50组电池中任取2组，求恰有1组电池续航时间不少于35小时的概率；\n(3)将样本分布的频率视为总体分布的概率，从该批次电池组中任取2组，设 $X$ 为续航时间不少于35小时的电池组的数量，求 $X$ 的分布列及数学期望.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        170,
+        569,
+        331,
+        689
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/256-fig1.svg",
+      "kind": "source-trace",
+      "width": 425,
+      "height": 334,
+      "sourceDetail": "book/typeset/main/figures/256-fig1.webp",
+      "cropPixels": [
+        283,
+        1365,
+        708,
+        1699
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "41ededae03854583956f5bdee3fdefc87b8c0928fabf965faf98c09d397c73a7"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/256.webp",
+    "sha256": "249b31de3e49f6191c69c7f03605abe420afa772c239ed4bc67e17e845d00f66"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9383,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10734
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

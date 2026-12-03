@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 75,
+  "kind": "transcription",
+  "markdown": "周测十四\n\n（满分：100分 时间：80分钟）\n\n一、单项选择题（本题共6小题，每小题5分，共30分。在每小题给出的四个选项中，只有一项是符合题目要求的。）\n\n1. 已知直线 $l_1$ 的一个方向向量为 $\\boldsymbol{m}=(x,-2,0)$，直线 $l_2$ 的一个方向向量为 $\\boldsymbol{n}=(0,1,1)$，若直线 $l_1,l_2$ 所成的角等于 $60^\\circ$，则 $x=$ （ ）\n\nA. $0$\nB. $\\pm2$\nC. $\\pm\\sqrt2$\nD. $2$\n\n2. 在正四棱柱 $ABCD-A_1B_1C_1D_1$ 中，$AA_1=2AB=4$，点 $E$ 在线段 $CC_1$ 上，且 $\\overrightarrow{CC_1}=4\\overrightarrow{CE}$，点 $F$ 为 $BD$ 的中点，则点 $D_1$ 到直线 $EF$ 的距离为 （ ）\n\nA. $\\frac{\\sqrt{114}}{3}$\nB. $\\frac{\\sqrt{114}}{2}$\nC. $\\frac{\\sqrt{74}}{2}$\nD. $\\frac{\\sqrt{74}}{3}$\n\n3. 已知点 $A(1,0,0),B(0,1,0),C(0,0,1),P(3,2,1)$，则三棱锥 $P-ABC$ 的体积是 （ ）\n\nA. $\\frac52$\nB. $\\frac56$\nC. $\\frac{5\\sqrt3}{6}$\nD. $\\frac{5\\sqrt3}{2}$\n\n4. (2026·贵阳摸底考试)已知正四棱台的上、下底面边长分别为 $1$ 和 $2$，侧棱与底面所成的角为 $\\frac{\\pi}{4}$，则该正四棱台的体积是 （ ）\n\nA. $\\frac76$\nB. $\\frac{7\\sqrt2}{6}$\nC. $\\frac{7\\sqrt2}{3}$\nD. $\\frac{7\\sqrt2}{2}$\n\n5. 如图，将菱形纸片 $ABCD$ 沿对角线 $AC$ 折成直二面角，$E,F$ 分别为 $AD,BC$ 的中点，$O$ 是 $AC$ 的中点，$\\angle ABC=\\frac{2\\pi}{3}$，则折后二面角 $E-OF-A$ 的余弦值为 （ ）\n\n![第5题图](figure:fig1)\n\nA. $\\frac{\\sqrt{21}}{7}$\nB. $-\\frac{\\sqrt{21}}{7}$\nC. $\\frac{3\\sqrt{13}}{7}$\nD. $-\\frac{3\\sqrt{11}}{11}$\n\n6. 《九章算术》是我国古代数学名著，书中将底面为矩形，且有一条侧棱垂直于底面的四棱锥称为阳马。如图，在阳马 $P-ABCD$ 中，$PA \\perp$ 平面 $ABCD$，底面 $ABCD$ 是矩形，$E,F$ 分别为 $PD,PB$ 的中点，$G$ 为直线 $CP$ 上的动点，$PA=2$，$AB=1$，若 $AG \\perp$ 平面 $EFC$，则 $\\frac{CG}{CP}=$ （ ）\n\n![第6题图](figure:fig2)\n\nA. $\\frac27$\nB. $\\frac37$\nC. $\\frac47$\nD. $\\frac57$\n\n二、多项选择题（本题共2小题，每小题6分，共12分。在每小题给出的选项中，有多项符合题目要求。全部选对的得6分，部分选对的得部分分，有选错的得0分。）\n\n7. 如图，在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是边长为 $2$ 的正方形，$PA \\perp$ 平面 $ABCD$，$PA=2$，$\\overrightarrow{PE}=\\overrightarrow{ED}$，则 （ ）\n\n![第7题图](figure:fig3)\n\nA. $\\overrightarrow{BE}=\\frac12\\overrightarrow{AP}-\\overrightarrow{AB}+\\frac12\\overrightarrow{AD}$\nB. $\\lvert\\overrightarrow{BE}\\rvert=6$【待核对】\nC. 异面直线 $BE$ 与 $PA$ 所成角的余弦值为 $\\frac{\\sqrt6}{6}$\nD. 点 $E$ 到平面 $PAC$ 的距离为 $\\frac{\\sqrt2}{2}$\n\n8. (2025·南京、盐城模考)在边长为 $2$ 的菱形 $ABCD$ 中，$\\angle BAD=\\frac{\\pi}{3}$，将菱形 $ABCD$ 沿对角线 $BD$ 折成四面体 $A'BCD$，使得 $\\angle A'BC=\\frac{\\pi}{2}$，则 （ ）\n\nA. 直线 $A'C$ 与直线 $BD$ 所成的角为 $\\frac{\\pi}{2}$\nB. 直线 $A'C$ 与平面 $BCD$ 所成角的余弦值为 $\\frac{\\sqrt6}{3}$\nC. 四面体 $A'BCD$ 的体积为 $\\frac{4\\sqrt2}{3}$\nD. 四面体 $A'BCD$ 外接球的表面积为 $8\\pi$\n\n三、填空题（本题共3小题，每小题5分，共15分。请把正确答案填在题中横线上。）\n\n9. 如图，在长方体 $ABCD-A_1B_1C_1D_1$ 中，$AD=A_1A=1$，$AB=2$，点 $E$ 在棱 $AB$ 上，若 $D_1E \\perp EC$，则 $AE=$ ________.\n\n![第9题图](figure:fig4)\n\n10. 已知圆锥 $PO$ ($P$ 为圆锥顶点，$O$ 为底面圆心) 的轴截面是边长为 $2$ 的等边三角形，$A,B,C$ 为底面圆周上三点，若空间中一动点 $Q$ 满足 $\\overrightarrow{PQ}=2x\\overrightarrow{PA}+y\\overrightarrow{PB}+(1-2x-y)\\overrightarrow{PC}$，则 $\\lvert\\overrightarrow{PQ}\\rvert$ 的最小值为 ________.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        212,
+        209,
+        440,
+        297
+      ],
+      "caption": "第5题菱形折叠示意图",
+      "src": "book/typeset/practice-a/figures/075-fig1.webp",
+      "kind": "source-detail",
+      "width": 396,
+      "height": 216
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        212,
+        348,
+        405,
+        447
+      ],
+      "caption": "第6题阳马示意图",
+      "src": "book/typeset/practice-a/figures/075-fig2.webp",
+      "kind": "source-detail",
+      "width": 335,
+      "height": 243
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        770,
+        136,
+        958,
+        252
+      ],
+      "caption": "第7题四棱锥示意图",
+      "src": "book/typeset/practice-a/figures/075-fig3.webp",
+      "kind": "source-detail",
+      "width": 327,
+      "height": 285
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        770,
+        390,
+        958,
+        480
+      ],
+      "caption": "第9题长方体示意图",
+      "src": "book/typeset/practice-a/figures/075-fig4.webp",
+      "kind": "source-detail",
+      "width": 327,
+      "height": 221
+    }
+  ],
+  "uncertain": [
+    "第7题B选项 $\\lvert\\overrightarrow{BE}\\rvert$ 的值在扫描中模糊，可能为 $6$ 或 $\\sqrt6$（第7题选项B处）"
+  ],
+  "source": {
+    "asset": "book/practice-a/pages/075.webp",
+    "sha256": "02967dde5228d5d1578da05870d9012a76c5cceec32f24a479d184689f4df8b4"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 10810,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9092
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 12161
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

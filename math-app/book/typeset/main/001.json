@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 1,
+  "kind": "transcription",
+  "markdown": "2027版　高考总复习\n\n主编　张学宪\n\n优化方案\n\n新高考\n\n数学\n\n长江出版传媒\n崇文书局",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/001.webp",
+    "sha256": "b61bc55e3a2ccc65ee5f251e462490f2c68c2c804412a76af27789229a2a75a6"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 672,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 2023
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

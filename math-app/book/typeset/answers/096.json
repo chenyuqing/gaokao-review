@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 96,
+  "kind": "transcription",
+  "markdown": "8. 解析: 因为函数 $y=f(2x)$ 的定义域为 $[-2,4]$，则 $-2\\le 2x\\le 4$，可得 $-4\\le 2x\\le 8$，所以函数 $y=f(x)$ 的定义域为 $[-4,8]$。对于函数 $y=f(x)-f(-x)$，则有 $\\begin{cases}-4\\le x\\le 8,\\\\-4\\le -x\\le 8,\\end{cases}$ 解得 $-4\\le x\\le 4$，因此函数 $y=f(x)-f(-x)$ 的定义域为 $[-4,4]$。\n答案: $[-4,4]$\n\n9. 解:(1)因为 $f(x)$ 是一次函数，设 $f(x)=ax+b(a\\ne0)$，所以 $3[a(x+1)+b]-2[a(x-1)+b]=2x+17$，即 $ax+5a+b=2x+17$，所以 $\\begin{cases}a=2,\\\\5a+b=17,\\end{cases}$ 解得 $\\begin{cases}a=2,\\\\b=7.\\end{cases}$ 所以 $f(x)=2x+7$.\n(2)令 $x=0$，得 $f(-y)=f(0)-y(-y+1)=1+y^2-y=(-y)^2+(-y)+1$，所以 $f(x)=x^2+x+1$.\n\n10. 解析: 选C.因为 $g(x)=f(2x-1)+1$，且 $g(x)$ 的定义域为 $(1,4]$，值域为 $[3,+\\infty)$，所以 $f(2x-1)$ 的定义域为 $(1,4]$，值域为 $[2,+\\infty)$。由 $1<x\\le4$，得 $1<2x-1\\le7$，所以 $f(x)$ 的定义域为 $(1,7]$，值域为 $[2,+\\infty)$，则 $A=(1,7],B=[2,+\\infty)$，所以 $A\\cap B=[2,7]$.\n\n11. 解析: 选C.当 $x<-\\frac12$ 时，$x+\\frac12<0$，所以 $f(x)+f\\left(x+\\frac12\\right)=\\left(\\frac13\\right)^x+1+\\left(\\frac13\\right)^{x+\\frac12}+1=\\left(\\frac13\\right)^x+\\left(\\frac13\\right)^{x+\\frac12}+2>2$ 恒成立，符合题意；当 $-\\frac12\\le x<0$ 时，$x+\\frac12\\ge0$，所以 $f(x)+f\\left(x+\\frac12\\right)=\\left(\\frac13\\right)^x+1+\\left[-2\\left(x+\\frac12\\right)+2\\right]=\\left(\\frac13\\right)^x-2x+2>2$ 恒成立，符合题意；当 $x\\ge0$ 时，$x+\\frac12>0$，所以 $f(x)+f\\left(x+\\frac12\\right)=-2x+2+\\left[-2\\left(x+\\frac12\\right)+2\\right]=-4x+3>2$，解得 $x<\\frac14$，则 $0\\le x<\\frac14$，符合题意。综上所述，满足 $f(x)+f\\left(x+\\frac12\\right)>2$ 的实数 $x$ 的取值范围是 $\\left(-\\infty,\\frac14\\right)$.\n\n12. 解析: 当 $f(x_0)\\in A$ 时，若 $f(f(x_0))-f(x_0)+\\frac12\\in A$，则 $0\\le f(x_0)+\\frac12<\\frac12$【待核对】，矛盾，不符合题意。\n当 $f(x_0)\\in B$ 时，若 $f(f(x_0))-2[1-f(x_0)]\\in A$，则 $0\\le2[1-f(x_0)]<\\frac12\\Rightarrow\\frac34<f(x_0)\\le1$。\n令 $f(x_0)=x_0+\\frac12$【待核对】，则 $\\frac34<x_0+\\frac12\\le1\\Rightarrow\\frac14<x_0\\le\\frac12$，此时 $x_0\\in\\left(\\frac14,\\frac12\\right]$，符合题意。\n所以 $x_0\\in\\left(\\frac14,\\frac12\\right]$，则 $\\frac1{x_0}\\in(2,4)$.\n答案: $(2,4)$\n\n13. 解:(1)当点P与点B重合时，$AP=2\\text{ cm}$，且点P的速度为$2\\text{ cm/s}$，所以点P的运动时间$x=1\\text{ s}$.\n(2)当$0<x\\le1$时，如图1，$AP=AQ=2x\\text{ cm}$，\n\n所以 $y=\\frac12 AP\\cdot AQ=2x^2$；\n\n![图1](figure:fig1)\n![图2](figure:fig2)\n\n图1　　图2\n\n当 $1<x\\le2$ 时，如图2，$AQ=2x\\text{ cm}$，$\\triangle APQ$ 的高为 $AB$ 的长，所以 $y=\\frac12 AB\\cdot AQ=2x$；\n当 $2<x\\le3$ 时，如图3，$DQ=(2x-4)\\text{ cm}$，$BP=(2x-2)\\text{ cm}$，$PC=QC=(6-2x)\\text{ cm}$，所以 $y=AB\\cdot AD-\\frac12 AB\\cdot BP-\\frac12 AD\\cdot DQ-\\frac12 PC\\cdot QC=-2x^2+6x$.\n\n![图3](figure:fig3)\n\n图3\n\n综上，$y=\\begin{cases}2x^2,0<x\\le1,\\\\2x,1<x\\le2,\\\\-2x^2+6x,2<x\\le3.\\end{cases}$\n(3)由题意可知，当点P在AB上运动或点Q在CD上运动时PQ的长度一定发生变化，所以讨论$1\\le x\\le2$时即可，此时点P在BC上运动，点Q在AD上运动，如图4，过点P作$PE\\perp AD$于点E.\n所以 $AE=BP=(2x-2)\\text{cm}, AQ=2x\\text{cm}, PE=AB=2\\text{cm}$，所以 $EQ=2x-(2x-2)=2\\text{cm}, PQ=\\sqrt{PE^2+EQ^2}=2\\sqrt2\\text{cm}$.\n所以当PQ的长度不变时，x的取值范围为$[1,2]$. 此时$PQ=2\\sqrt2\\text{ cm}$.\n\n![图4](figure:fig4)\n\n图4\n\n### 第2讲　函数的单调性与最值\n\n1. 解析: 选A. 对于A，$y=\\ln x$ 在定义域$(0,+\\infty)$上单调递增，故A符合题意；\n对于B，$y=-\\sqrt{x}$ 在定义域$[0,+\\infty)$上单调递减，故B不符合题意；\n对于C，$y=-\\left(\\frac13\\right)^x$ 在定义域$\\mathbf{R}$上单调递减，故C不符合题意；\n对于D，结合对勾函数的性质易知 $y=x+\\frac1x$ 在$(0,1)$上单调递减，故D不符合题意.\n\n2. 解析: 选B.因为函数$f(x)=(m-1)x+b$在$\\mathbf{R}$上是减函数，所以$m-1<0$，得$m<1$，所以$f(m)>f(1)$.\n\n3. 解析: 选D. 由 $x^2-6x+5\\ge0$，可得 $x\\le1$ 或 $x\\ge5$，即函数 $f(x)$ 的定义域为 $(-\\infty,1]\\cup[5,+\\infty)$，又因为 $t=x^2-6x+5$ 在 $[5,+\\infty)$ 上单调递增，在 $(-\\infty,1]$ 上单调递减，$y=\\sqrt t$ 在 $[0,+\\infty)$ 上单调递增，由复合函数的单调性可知 $f(x)=\\sqrt{x^2-6x+5}$ 在区间 $[5,+\\infty)$ 上单调递增，所以 $a\\ge5$.\n\n4. 解析: 选A. A中，因为函数$f(x)$在$\\mathbf{R}$上是增函数，所以$y=-f(x)$在$\\mathbf{R}$上是减函数，故A正确；B中，函数$f(x)$在$\\mathbf{R}$上是增函数，但$y=\\frac1{f(x)}$在$\\mathbf{R}$上不一定是减函数，如$f(x)=x$在$\\mathbf{R}$上是增函数，但$y=\\frac1{f(x)}=\\frac1x$的定义域为$(-\\infty,0)\\cup(0,+\\infty)$，故B错误；C中，函数$f(x)$在$\\mathbf{R}$上是增函数，但$y=[f(x)]^2$在$\\mathbf{R}$上不一定是增函数，如$f(x)=x$在$\\mathbf{R}$上是增函数，但$y=[f(x)]^2=x^2$在$\\mathbf{R}$上不是增函数，故C错误；D中，函数$f(x)$在$\\mathbf{R}$上是增函数，但$y=af(x)(a$为实数$)$在$\\mathbf{R}$上不一定是增函数，例如$f(x)=x$在$\\mathbf{R}$上是增函数，但$y=-2x$【待核对】在$\\mathbf{R}$上不是增函数，故D错误.\n\n5. 解析: 选A. $f(x)=\\begin{cases}(x+a)^2,x\\le0,\\\\x+\\frac1x+a,x>0,\\end{cases}$ 当$x=0$时，$f(0)=a^2$，由于$f(0)$是$f(x)$的最小值，所以$f(x)$在$(-\\infty,0]$上单调递减，即有$a\\le0$，且$a^2\\le x+\\frac1x+a,x>0$恒成立.\n当$x>0$时，$x+\\frac1x\\ge2\\sqrt{x\\cdot\\frac1x}=2$，当且仅当$x=1$时取等号，所以$a^2\\le2+a$，解得$-1\\le a\\le2$. 综上，实数$a$的取值范围为$[-1,0]$.\n\n6. 解析: 选BD. 函数$f(x)=\\frac{2x-m}{x+1}=2-\\frac{m+2}{x+1}$，由$f(x)$在区间$(n,+\\infty)$上单调递增，则$m+2>0$，即$m>-2$，故A错误，B正确；又$f(x)=2-\\frac{m+2}{x+1}$在区间$(-1,+\\infty)$上单调递增，则$(n,+\\infty)\\subseteq(-1,+\\infty)$，即$n\\ge-1$，故C错误，D正确.\n\n7. 解析: 由$f(x)$是定义在$[-1,1]$上的增函数，且$f(x-1)<f(1-3x)$，得$-1\\le x-1<1-3x\\le1$，解得$0\\le x<\\frac12$. 综上所述，不等式$f(x-1)<f(1-3x)$的解集为$\\left[0,\\frac12\\right)$.\n答案: $\\left[0,\\frac12\\right)$\n\n8. 解析: 令$-2x^2+1>-x$，即$2x^2-x-1<0$，解得$-\\frac12<x<1$，\n所以$M(x)=\\begin{cases}-x,-\\frac12<x<1,\\\\-2x^2+1,x\\le-\\frac12\\text{或}x\\ge1.\\end{cases}$\n作出函数$M(x)$的图象如图所示，由图象易得函数$M(x)$的最大值为$\\frac12$.\n答案: $\\frac12$\n\n![图5](figure:fig5)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        330,
+        60,
+        460,
+        155
+      ],
+      "caption": "图1 几何示意图",
+      "src": "book/typeset/answers/figures/096-fig1.webp",
+      "kind": "source-detail",
+      "width": 226,
+      "height": 234
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        480,
+        60,
+        620,
+        155
+      ],
+      "caption": "图2 几何示意图",
+      "src": "book/typeset/answers/figures/096-fig2.webp",
+      "kind": "source-detail",
+      "width": 243,
+      "height": 234
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        480,
+        205,
+        620,
+        290
+      ],
+      "caption": "图3 几何示意图",
+      "src": "book/typeset/answers/figures/096-fig3.webp",
+      "kind": "source-detail",
+      "width": 243,
+      "height": 209
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        480,
+        330,
+        620,
+        415
+      ],
+      "caption": "图4 几何示意图",
+      "src": "book/typeset/answers/figures/096-fig4.webp",
+      "kind": "source-detail",
+      "width": 243,
+      "height": 209
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        715,
+        780,
+        850,
+        890
+      ],
+      "caption": "函数图象",
+      "src": "book/typeset/answers/figures/096-fig5.webp",
+      "kind": "source-detail",
+      "width": 234,
+      "height": 270
+    }
+  ],
+  "uncertain": [
+    "左栏第12题解析中“$f(f(x_0))-f(x_0)+\\frac12\\in A$”及“$0\\le f(x_0)+\\frac12<\\frac12$”处符号略模糊【待核对】",
+    "左栏第12题解析中“令 $f(x_0)=x_0+\\frac12$”的等号略模糊【待核对】",
+    "右栏第4题解析末尾“$y=-2x$”处字母略模糊【待核对】"
+  ],
+  "source": {
+    "asset": "book/answers/pages/096.webp",
+    "sha256": "2d50ede18ef4139873196dfb0b486959a5dc8c8d56b53ed2ebaf5c3dc5139be4"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 14989,
+      "completion_tokens_details": {
+        "reasoning_tokens": 11758
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 16340
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

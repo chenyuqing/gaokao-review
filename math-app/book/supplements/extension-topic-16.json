@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-topic-16",
+  "markdown": "独立解答（仅“拓展16 直线的方向向量与参数方程”）\n范围说明：本讲次对应PDF第18页“拓展16”至第19页“典例剖析/尝试练习”。PDF第18页上方“方法点拨/尝试练习1、2”属于前一讲法向量，PDF第19页下方“拓展17”属于下一讲，均不纳入。本讲知识梳理为正文，无填空；核心结论：过$P_0(x_0,y_0)$且方向向量为$(m,n)$的直线参数方程为$x=x_0+mt,\\ y=y_0+nt$；直线$Ax+By+C=0$的一个方向向量为$(-B,A)$。\n\n### PDF第18页\n【典例】(1)（PDF18）结论：$\\sqrt{3}x-y+2=0$或$\\sqrt{3}x-y-2=0$（即$y=\\sqrt{3}x\\pm2$）。\n推导：方向向量$(1,\\sqrt{3})$，取法向量$(\\sqrt{3},-1)$，设切线为$\\sqrt{3}x-y+C=0$。圆$x^2+y^2=1$的圆心为$(0,0)$、半径为$1$，相切条件为\n$$\\frac{\\lvert C\\rvert}{\\sqrt{(\\sqrt{3})^2+(-1)^2}}=1\\Rightarrow \\frac{\\lvert C\\rvert}{2}=1\\Rightarrow C=\\pm2.$$\n故两条切线为$\\sqrt{3}x-y+2=0$、$\\sqrt{3}x-y-2=0$。由$(-B,A)=(1,\\sqrt{3})$可知方向向量符合题设。\n\n### PDF第19页\n【典例】(2)（PDF19）结论：$Q(4,\\sqrt{3})$或$Q(0,-3\\sqrt{3})$。\n推导：参数方程对应定点$P(2,-\\sqrt{3})$，方向向量$v=(\\frac12,\\frac{\\sqrt{3}}2)$，且$\\lvert v\\rvert=1$。所以$Q=P+tv$，$\\lvert PQ\\rvert=\\lvert t\\rvert$。令$\\lvert t\\rvert=4$，得$t=\\pm4$。代入：$t=4$时$Q=(2+2,-\\sqrt{3}+2\\sqrt{3})=(4,\\sqrt{3})$；$t=-4$时$Q=(2-2,-\\sqrt{3}-2\\sqrt{3})=(0,-3\\sqrt{3})$。\n\n【尝试练习】1（PDF19）结论：C，$2x-3y+1=0$。\n推导：联立$x+y=2$与$x-y=0$，得交点$(1,1)$。所求直线平行于$v=(3,2)$，故方程为$2(x-1)=3(y-1)$，即$2x-3y+1=0$。关键排除：A虽过$(1,1)$但方向向量$(2,3)$不平行$(3,2)$；B方向向量$(-2,3)$不平行；D与C平行但代入$(1,1)$得$2-3-1\\ne0$，不过交点。\n\n【尝试练习】2（PDF19）结论：D，$k=\\sqrt{3}$。\n推导：参数直线方向向量为$(-\\frac12,\\frac{\\sqrt{3}}2)$，斜率为$-\\sqrt{3}$。直线$kx+y+1=0$的斜率为$-k$，平行需$-k=-\\sqrt{3}$，故$k=\\sqrt{3}$。此时参数直线化为$\\sqrt{3}x+y-5=0$，与$\\sqrt{3}x+y+1=0$常数不同，不重合，平行条件成立。关键排除：其余选项所得斜率不等于$-\\sqrt{3}$。\n\n覆盖说明：本讲次页面仅见上述典例(1)(2)与尝试练习1、2，无额外自我诊断、训练、选择、填空、解答题题号。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "PDF18:典例(1)",
+    "PDF19:典例(2)",
+    "PDF19:尝试练习1",
+    "PDF19:尝试练习2"
+  ],
+  "checks": [
+    "典例(1)：设$\\sqrt{3}x-y+C=0$，由圆心到直线距离$\\frac{|C|}{2}=1$得$C=\\pm2$，两切线方向向量均为$(1,\\sqrt{3})$。",
+    "典例(2)：参数方向向量长度$1$，故$|t|=|PQ|=4$；$t=4$得$(4,\\sqrt{3})$，$t=-4$得$(0,-3\\sqrt{3})$。",
+    "尝试练习1：交点$(1,1)$，所求方程$2x-3y+1=0$，方向向量$(3,2)$，对应选项C。",
+    "尝试练习2：参数直线斜率$-\\sqrt{3}$，平行条件给$k=\\sqrt{3}$，且两线常数不同，对应选项D。"
+  ],
+  "source": {
+    "digest": "3ed32abbb70e2cf2ade42d8f3f94aec20c39407f19f0c40bbbcf97c1fb46e658",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 18,
+        "sha256": "8f9c31536bcee5b96e8e2a3dfe0062007908cc3ca2f7a34421f814e7bdcd13ba"
+      },
+      {
+        "volume": "extension",
+        "page": 19,
+        "sha256": "09491da0a9ba95df8b4db76e7e5b68d67d76ff424acd739ba9476e0dff891eea"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 11554,
+        "completion_tokens_details": {
+          "reasoning_tokens": 10321
+        },
+        "prompt_tokens": 4668,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 128
+        },
+        "total_tokens": 16222
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 7212,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 5831,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 13043
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [],
+    "unresolved": []
+  }
+}

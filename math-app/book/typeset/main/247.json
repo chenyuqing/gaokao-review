@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 247,
+  "kind": "transcription",
+  "markdown": "考点三 全概率公式的应用\n\n例4 （2026·淄博模拟）某学校有 $A,B$ 两家餐厅，王同学第1天午餐时随机地选择一家餐厅用餐.如果第1天去 $A$ 餐厅，那么第2天去 $A$ 餐厅的概率为 $0.6$；如果第1天去 $B$ 餐厅，那么第2天去 $A$ 餐厅的概率为 $0.4$.则王同学第2天去 $A$ 餐厅用餐的概率为（ ）\nA.$0.24$ B.$1$\nC.$0.5$ D.$0.52$\n\n【感悟进阶】 利用全概率公式求解概率的步骤\n第一步 用字母表示已知事件和所求事件\n\n第二步 按照某种标准，将所求的复杂事件表示为两两互斥事件的并事件\n\n第三步 使用概率的加法公式和乘法公式求得复杂事件的概率\n\n![全概率公式求解概率步骤示意图](figure:fig1)\n\n☑训练 1.（2025·广东部分学校联考）已知事件 $A,B$ 互斥，且 $P(A)=P(B)=0.5$，$M$ 满足 $P(M\\mid A)=0.8$，$P(M\\mid B)=0.7$，则 $P(M)=$（ ）\nA.$0.25$ B.$0.35$\nC.$0.4$ D.$0.75$\n\n2.（2026·德阳质量监测）已知一道解答题共有两小问，第一问5分，第二问8分，现每10个人中有6个人能够答出第一问，在第一问解答不出的情况下，解答出第二问的概率为 $0.1$，在第一问解答出来的情况下，第二问解答不出来的概率为 $0.7$，则解答出第二问的概率为（ ）\nA.$0.04$ B.$0.18$\nC.$0.22$ D.$0.46$\n\n温馨提示 巩固提升 ⇨ 请做：第十章 第5讲\n\n微拓展/ 条件概率的性质\n\n条件概率在高中阶段是个难点，原因有二：第一，条件概率本身就比较难理解；第二，条件概率的性质似乎总是在似懂非懂之间.下面介绍条件概率的性质：\n(1)$0\\le P(B\\mid A)\\le 1$；\n(2)$P(\\Omega\\mid A)=1$；\n(3)若 $B,C$ 互斥，则 $P(B\\cup C\\mid A)=(B\\mid A)+P(C\\mid A)$；【待核对】\n(4)设 $\\overline{B}$ 为 $B$ 的对立事件，则 $P(\\overline{B}\\mid A)=1-P(B\\mid A)$；\n(5)若 $B$ 是 $A$ 的子事件，则 $P(AB)=P(B)$；\n(6)设 $\\overline{A}$ 是 $A$ 的对立事件，$\\overline{B}$ 是 $B$ 的对立事件，则 $P(AB)=P(A)-P(A\\overline{B})=P(B)-P(\\overline{A}B)$.\n\n典例 设 $P(\\overline{A})=0.3,P(B)=0.4,P(A\\overline{B})=0.5$，则 $P(B\\mid(A+\\overline{B}))=$________.\n\n☑训练 1.设 $A,B$ 是任意两个事件，且 $A\\subseteq B$，$P(B)>0$，则下列选项正确的是（ ）\n\nA.$P(A)<P(A\\mid B)$ B.$P(A)\\le P(A\\mid B)$\nC.$P(A)>P(A\\mid B)$ D.$P(A)\\ge P(A\\mid B)$\n\n2.已知 $P(\\overline{A})=\\frac{1}{3},P(\\overline{B}\\mid A)=\\frac{1}{2},P(B\\mid\\overline{A})=\\frac{1}{4}$，则 $P(B)=$（ ）\nA.$\\frac{7}{12}$ B.$\\frac{7}{24}$ C.$\\frac{5}{12}$ D.$\\frac{5}{24}$\n\n温馨提示 巩固提升 ⇨ 请做：周测十九",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        100,
+        230,
+        316,
+        302
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/247-fig1.webp",
+      "kind": "source-detail",
+      "width": 385,
+      "height": 202,
+      "sourceDetail": "book/typeset/main/figures/247-fig1.webp",
+      "cropPixels": [
+        169,
+        545,
+        554,
+        747
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [
+    "条件概率性质第(3)条等号右侧第一个 P 是否清晰，位置约在“条件概率的性质”方框内第(3)行"
+  ],
+  "source": {
+    "asset": "book/pages/247.webp",
+    "sha256": "9ed7beabbcc2175f5ccf77930f030dd9f145d76aa97b3c6d264a31e249a3914a"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 11448,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 12799
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

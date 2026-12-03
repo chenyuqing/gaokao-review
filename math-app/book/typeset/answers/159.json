@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 159,
+  "kind": "transcription",
+  "markdown": "当 $0<x<\\frac{\\sqrt3}{3}$ 时，$g'(x)>0$，所以 $g(x)$ 在\n\n$$\n\\left(0,\\frac{\\sqrt3}{3}\\right)\n$$\n\n上单调递增，当 $x>\\frac{\\sqrt3}{3}$ 时，$g'(x)<0$，\n\n所以 $g(x)$ 在 $\\left(\\frac{\\sqrt3}{3},+\\infty\\right)$ 上单调递减，\n\n所以\n\n$$\ng(x)_{\\max}=g\\left(\\frac{\\sqrt3}{3}\\right)=\\frac13\\times\\frac{\\sqrt3}{3}\\times\\left(1-\\frac13\\right)\n=\\frac{2\\sqrt3}{27},\n$$\n\n所以 $g(x)\\le\\frac{2\\sqrt3}{27}$，所以 $V\\le\\frac{2\\sqrt3}{27}$，\n\n所以三棱锥 $A-BCD$ 体积的最大值为 $\\frac{2\\sqrt3}{27}$。\n\n6. 解：(1)证明：过点 $B$ 作 $BH\\perp CD$ 于 $H$，因为平面 $BCD\\perp$ 平面 $ACD$，平面 $BCD\\cap$ 平面 $ACD=CD$，$BH\\subset$ 平面 $BCD$，\n\n![三棱锥及辅助线示意图](figure:col1-fig1)\n\n所以 $BH\\perp$ 平面 $ACD$，因为 $AD\\subset$ 平面 $ACD$，所以 $BH\\perp AD$，又 $AB$ 为直径，所以 $BD\\perp AD$，又 $BD\\cap BH=B$，$BD,BH\\subset$ 平面 $BCD$，所以 $AD\\perp$ 平面 $BCD$，因为 $BC\\subset$ 平面 $BCD$，所以 $BC\\perp AD$，又 $AB\\perp BC$，$AD,AB\\subset$ 平面 $ABD$，$AD\\cap AB=A$，所以 $BC\\perp$ 平面 $ABD$，因为 $BD\\subset$ 平面 $ABD$，所以 $BD\\perp BC$。\n\n(2)由(1)知 $BD\\perp AD$，故\n\n$$\nV_{\\text{三棱锥 }C-ABD}=\\frac13BC\\cdot S_{\\triangle ABD}=\\frac12BD\\cdot AD\\le\\frac14(BD^2+AD^2)=\\frac14AB^2=\\frac94,\n$$\n\n当且仅当 $BD=AD=\\frac{3\\sqrt2}{2}$ 时，$V_{\\text{三棱锥 }C-ABD}$ 取最大值，此时 $D$ 为 $\\overset{\\frown}{AB}$ 的中点。\n\n过点 $D$ 作 $DO\\perp AB$ 于 $O$，\n\n建立以 $O$ 为坐标原点，$OD$ 所在直线为 $x$ 轴，$OA$ 所在直线为 $y$ 轴，过 $O$ 点垂直于平面 $ABD$ 的直线为 $z$ 轴的空间直角坐标系，\n\n![空间直角坐标系中的三棱锥示意图](figure:col1-fig2)\n\n如图，则 $B\\left(0,-\\frac32,0\\right)$，\n$A\\left(0,\\frac32,0\\right)$，\n$C\\left(0,-\\frac32,3\\right)$，\n$D\\left(\\frac32,0,0\\right)$，\n$E\\left(0,\\frac12,1\\right)$，\n\n所以 $\\overrightarrow{BD}=\\left(\\frac32,\\frac32,0\\right)$，$\\overrightarrow{BE}=(0,2,1)$。\n\n设平面 $BED$ 的法向量为 $n_1=(x,y,z)$，\n\n则\n\n$$\n\\left\\{\n\\begin{array}{l}\n\\overrightarrow{BD}\\cdot n_1=\\frac32x+\\frac32y=0,\\\\\n\\overrightarrow{BE}\\cdot n_1=2y+z=0,\n\\end{array}\n\\right.\n$$\n\n令 $x=1$，可得 $n_1=(1,-1,2)$，易知平面 $AEB$ 的一个法向量为 $n_2=(1,0,0)$，则平面 $BED$ 与平面 $AEB$ 夹角的余弦值为\n\n$$\n\\lvert\\cos(n_1,n_2)\\rvert=\\frac{\\lvert n_1\\cdot n_2\\rvert}{\\lvert n_1\\rvert\\lvert n_2\\rvert}=\\frac{\\sqrt6}{6}.\n$$\n\n7. 解：(1)证明：由题可知，$BP\\perp CP$，$BP\\perp AP$，$CP\\cap AP=P$，$CP,AP\\subset$ 平面 $ACP$，则 $BP\\perp$ 平面 $ACP$，$AC\\subset$ 平面 $ACP$，所以 $BP\\perp AC$，同理可得 $BQ\\perp AC$。因为 $BP\\cap BQ=B$，$BP,BQ\\subset$ 平面 $BPQ$，所以 $AC\\perp$ 平面 $BPQ$。\n\n（2）由题可知，该“菱形”由两个正三棱锥 $P-ABC$，$Q-ABC$ 组成，且 $AB=\\sqrt{2}BP=\\sqrt{2}BQ$。\n根据对称性，可知 $P,Q$ 在平面 $ABC$ 内的投影为 $\\triangle ABC$ 的中心 $O$。\n若该“菱形”所有的顶点在同一个球面上，则 $O$ 为球心，连接 $BO$。\n不妨令 $AB=2$，则 $BP=\\sqrt{2}$，$OB=\\dfrac{AB}{2\\sin\\angle ACB}=\\dfrac{2\\sqrt{3}}{3}$，$OP=\\sqrt{BP^2-OB^2}=\\dfrac{\\sqrt{6}}{3}$。\n因为 $OB\\ne OP$，所以该“菱形”所有的顶点不在同一个球面上。\n\n（3）由（2）知 $\\triangle ABC$ 的中心为 $O$，过 $O$ 作 $AC$ 的平行线，易得该直线与 $OB,OP$ 两两垂直。以 $O$ 为坐标原点，建立如图所示的空间直角坐标系。\n\n![两个正三棱锥组成的菱形及空间直角坐标系示意图](figure:col2-fig1)\n\n令 $AB=2$，得 $P(0,0,\\dfrac{\\sqrt{6}}{3})$，$Q(0,0,-\\dfrac{\\sqrt{6}}{3})$，\n$A(-\\dfrac{\\sqrt{3}}{3},1,0)$，$C(-\\dfrac{\\sqrt{3}}{3},-1,0)$，\n则 $\\overrightarrow{PQ}=\\left(0,0,-\\dfrac{2\\sqrt{6}}{3}\\right)$，$\\overrightarrow{AQ}=\\left(\\dfrac{\\sqrt{3}}{3},-1,-\\dfrac{\\sqrt{6}}{3}\\right)$，$\\overrightarrow{AC}=(0,-2,0)$。\n\n设平面 $APQ$ 的法向量为 $\\boldsymbol m=(x_1,y_1,z_1)$，由\n$$\\begin{cases}\\overrightarrow{PQ}\\cdot\\boldsymbol m=0,\\\\ \\overrightarrow{AQ}\\cdot\\boldsymbol m=0,\\end{cases}$$\n可得\n$$\\begin{cases}-\\dfrac{2\\sqrt{6}}{3}z_1=0,\\\\ \\dfrac{\\sqrt{3}}{3}x_1-y_1-\\dfrac{\\sqrt{6}}{3}z_1=0,\\end{cases}$$\n令 $x_1=\\sqrt{3}$，得 $\\boldsymbol m=(\\sqrt{3},1,0)$。\n\n设平面 $ACQ$ 的法向量为 $\\boldsymbol n=(x_2,y_2,z_2)$，由\n$$\\begin{cases}\\overrightarrow{AQ}\\cdot\\boldsymbol n=0,\\\\ \\overrightarrow{AC}\\cdot\\boldsymbol n=0,\\end{cases}$$\n可得\n$$\\begin{cases}\\dfrac{\\sqrt{3}}{3}x_2-y_2-\\dfrac{\\sqrt{6}}{3}z_2=0,\\\\ -2y_2=0,\\end{cases}$$\n令 $x_2=\\sqrt{2}$，得 $\\boldsymbol n=(\\sqrt{2},0,1)$。\n\n$\\cos\\langle\\boldsymbol m,\\boldsymbol n\\rangle=\\dfrac{\\boldsymbol m\\cdot\\boldsymbol n}{\\lvert\\boldsymbol m\\rvert\\lvert\\boldsymbol n\\rvert}=\\dfrac{\\sqrt{6}}{2\\sqrt{3}}=\\dfrac{\\sqrt{2}}{2}$。\n\n由图可知，二面角 $P-AQ-C$ 为锐二面角，故二面角 $P-AQ-C$ 的余弦值为 $\\dfrac{\\sqrt{2}}{2}$。\n\n周测十四\n\n1. 解析：选 B。由题意可得\n$$\\left\\lvert\\cos\\langle\\boldsymbol m,\\boldsymbol n\\rangle\\right\\rvert=\\frac{\\left\\lvert\\boldsymbol m\\cdot\\boldsymbol n\\right\\rvert}{\\lvert\\boldsymbol m\\rvert\\lvert\\boldsymbol n\\rvert}=\\frac{2}{\\sqrt{x^2+4}\\cdot\\sqrt{2}}=\\cos60^\\circ=\\frac{1}{2},$$\n解得 $x=\\pm2$。\n\n2. 解析：选 A。如图，连接 $ED_1$，以 $D$ 为坐标原点，$DA,DC,DD_1$ 所在直线分别为 $x$ 轴、$y$ 轴、$z$ 轴建立空间直角坐标系。\n\n![以 D 为原点的空间几何体及空间直角坐标系示意图](figure:col2-fig2)\n\n由题可得 $D_1(0,0,4)$，$E(0,2,1)$，$F(1,1,0)$，\n则 $\\overrightarrow{ED_1}=(0,-2,3)$，$\\overrightarrow{EF}=(1,-1,-1)$，\n\n所以点 $D_1$ 到直线 $EF$ 的距离为\n$$\n\\sqrt{\\left\\lvert\\overrightarrow{ED_1}\\right\\rvert^2-\\left(\\frac{\\overrightarrow{ED_1}\\cdot\\overrightarrow{EF}}{\\left\\lvert\\overrightarrow{EF}\\right\\rvert}\\right)^2}\n=\\sqrt{13-\\left(\\frac{-1}{\\sqrt3}\\right)^2}=\\frac{\\sqrt{114}}{3}.\n$$\n\n3. 解析：选 B. 由题意可得 $\\overrightarrow{AB}=(-1,1,0)$，$\\overrightarrow{AC}=(-1,0,1)$，$\\overrightarrow{BC}=(0,-1,1)$，$\\overrightarrow{AP}=(2,2,1)$，则 $\\left\\lvert\\overrightarrow{AB}\\right\\rvert=\\left\\lvert\\overrightarrow{AC}\\right\\rvert=\\left\\lvert\\overrightarrow{BC}\\right\\rvert=\\sqrt2$，所以 $\\triangle ABC$ 的面积 $S=\\frac{\\sqrt3}{4}\\times(\\sqrt2)^2=\\frac{\\sqrt3}{2}$.\n\n设平面 $ABC$ 的法向量为 $n=(x,y,z)$，则\n$$\n\\begin{cases}\nn\\cdot\\overrightarrow{AB}=-x+y=0,\\\\\nn\\cdot\\overrightarrow{AC}=-x+z=0,\n\\end{cases}\n$$\n可取 $n=(1,1,1)$，所以点 $P$ 到平面 $ABC$ 的距离 $d=\\frac{\\left\\lvert\\overrightarrow{AP}\\cdot n\\right\\rvert}{\\left\\lvert n\\right\\rvert}=\\frac{5}{\\sqrt3}$，则三棱锥 $P-ABC$ 的体积是 $\\frac13\\times\\frac{\\sqrt3}{2}\\times\\frac{5}{\\sqrt3}=\\frac56$.\n\n4. 解析：选 B. 如图，记正四棱台为 $ABCD-A_1B_1C_1D_1$，连接 $AC,A_1C_1$，过点 $C$ 作 $CE\\perp A_1C_1$，垂足为 $E$，则侧棱与底面所成的角为 $\\angle CC_1E=\\frac{\\pi}{4}$，所以 $CE=C_1E$.\n\n![正四棱台及垂线 CE 示意图](figure:col3-fig1)\n\n由题意知，$AB=1$，$A_1B_1=2$，易得 $AC=\\sqrt2AB=\\sqrt2$，$A_1C_1=\\sqrt2A_1B_1=2\\sqrt2$，$C_1E=\\frac12(A_1C_1-AC)=\\frac{\\sqrt2}{2}$，则该正四棱台的高为 $CE=\\frac{\\sqrt2}{2}$，所以该正四棱台的体积为 $\\frac13\\times\\left(1^2+2^2+\\sqrt{1^2\\times2^2}\\right)\\times\\frac{\\sqrt2}{2}=\\frac{7\\sqrt2}{6}$.\n\n5. 解析：选 A. 由题意知平面 $ADC\\perp$ 平面 $ABC$，如图，连接\n\n![空间直角坐标系中菱形及点 E、F 示意图](figure:col3-fig2)\n\n$OD,OB$，因为四边形 $ABCD$ 是菱形，$O$ 是 $AC$ 的中点，所以 $OD\\perp AC$，$OB\\perp AC$，又平面 $ADC\\cap$ 平面 $ABC=AC$，$OD\\subset$ 平面 $ADC$，所以 $OD\\perp$ 平面 $ABC$，而 $OB\\subset$ 平面 $ABC$，所以 $OD\\perp OB$，从而 $OB,OC,OD$ 两两垂直。\n\n以 $O$ 为坐标原点，$OB,OC,OD$ 所在直线分别为 $x$ 轴、$y$ 轴、$z$ 轴建立如图所示的空间直角坐标系，令 $AB=2$，则 $O(0,0,0)$，$D(0,0,1)$，$E\\left(0,-\\frac{\\sqrt3}{2},\\frac12\\right)$，$F\\left(\\frac12,\\frac{\\sqrt3}{2},0\\right)$，$\\overrightarrow{OE}=\\left(0,-\\frac{\\sqrt3}{2},\\frac12\\right)$，$\\overrightarrow{OF}=\\left(\\frac12,\\frac{\\sqrt3}{2},0\\right)$。设平面 $OEF$ 的法向量为 $n=(x,y,z)$，则 $\\begin{cases}n\\cdot\\overrightarrow{OE}=0,\\\\n\\cdot\\overrightarrow{OF}=0,\\end{cases}$ 即\n$$\n\\begin{cases}\n-\\frac{\\sqrt3}{2}y+\\frac12z=0,\\\\\n\\frac12x+\\frac{\\sqrt3}{2}y=0,\n\\end{cases}\n$$\n取 $y=1$，则 $x=-\\sqrt3$，$z=\\sqrt3$，得平面 $OEF$ 的一个法向量为 $n=(-\\sqrt3,1,\\sqrt3)$. 易知平面 $OFA$ 的一个法向量为 $\\overrightarrow{OD}$",
+  "figures": [
+    {
+      "id": "col1-fig1",
+      "src": "book/typeset/answers/figures/159-col1-fig1.webp",
+      "bbox": [
+        227.4035693724813,
+        209.28338762214983,
+        336.78756476683935,
+        330.2117263843648
+      ],
+      "caption": "三棱锥及辅助线示意图",
+      "kind": "source-detail",
+      "width": 190,
+      "height": 297
+    },
+    {
+      "id": "col1-fig2",
+      "src": "book/typeset/answers/figures/159-col1-fig2.webp",
+      "bbox": [
+        227.4035693724813,
+        575.3257328990228,
+        337.36327000575704,
+        686.0749185667753
+      ],
+      "caption": "空间直角坐标系中的三棱锥示意图",
+      "kind": "source-detail",
+      "width": 191,
+      "height": 272
+    },
+    {
+      "id": "col2-fig1",
+      "src": "book/typeset/answers/figures/159-col2-fig1.webp",
+      "bbox": [
+        466.89694876223376,
+        179.1530944625407,
+        629.8215313759355,
+        283.3876221498371
+      ],
+      "caption": "两个正三棱锥组成的菱形及空间直角坐标系示意图",
+      "kind": "source-detail",
+      "width": 283,
+      "height": 256
+    },
+    {
+      "id": "col2-fig2",
+      "src": "book/typeset/answers/figures/159-col2-fig2.webp",
+      "bbox": [
+        542.8900402993668,
+        825.7328990228013,
+        637.3056994818653,
+        947.4755700325733
+      ],
+      "caption": "以 D 为原点的空间几何体及空间直角坐标系示意图",
+      "kind": "source-detail",
+      "width": 164,
+      "height": 299
+    },
+    {
+      "id": "col3-fig1",
+      "src": "book/typeset/answers/figures/159-col3-fig1.webp",
+      "bbox": [
+        713.2987910189983,
+        407.9804560260586,
+        921.7040875071963,
+        467.8338762214984
+      ],
+      "caption": "正四棱台及垂线 CE 示意图",
+      "kind": "source-detail",
+      "width": 362,
+      "height": 147
+    },
+    {
+      "id": "col3-fig2",
+      "src": "book/typeset/answers/figures/159-col3-fig2.webp",
+      "bbox": [
+        789.867587795049,
+        586.7263843648209,
+        933.2181922855498,
+        680.3745928338762
+      ],
+      "caption": "空间直角坐标系中菱形及点 E、F 示意图",
+      "kind": "source-detail",
+      "width": 249,
+      "height": 230
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/159.webp",
+    "sha256": "d319bca77a73eb6e7247b3d64753cbb5a85fcc47a208ca405e09d10528532c7f"
+  },
+  "provenance": {
+    "method": "vision-transcription-regions",
+    "requestedModel": "group/steady-1",
+    "regions": [
+      {
+        "pixels": [
+          52,
+          49,
+          591,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 11473,
+          "completion_tokens_details": {
+            "reasoning_tokens": 10237
+          },
+          "prompt_tokens": 1705,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 13178
+        }
+      },
+      {
+        "pixels": [
+          591,
+          49,
+          1108,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 14083,
+          "completion_tokens_details": {
+            "reasoning_tokens": 12987
+          },
+          "prompt_tokens": 1633,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 15716
+        }
+      },
+      {
+        "pixels": [
+          1108,
+          49,
+          1711,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 10010,
+          "completion_tokens_details": {
+            "reasoning_tokens": 8738
+          },
+          "prompt_tokens": 1849,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 11859
+        }
+      }
+    ]
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

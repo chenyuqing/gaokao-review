@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 90,
+  "kind": "transcription",
+  "markdown": "四、解答题(本题共 3 小题,共 43 分.解答应写出必要的文字说明,证明过程或演算步骤.)\n\n12.(本小题满分 13 分)(2026·南京调研)已知 $F_1,F_2$ 分别是双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的左、右焦点,$\\lvert F_1F_2\\rvert=2\\sqrt{6}$,点 $T(2\\sqrt{6},\\sqrt{10})$ 在 $C$ 上.\n(1)求 $C$ 的方程;(6分)\n(2)设直线 $l$ 过点 $D(1,0)$,且与 $C$ 交于 $A,B$ 两点.若 $\\overrightarrow{DA}=3\\overrightarrow{DB}$,求 $\\triangle F_1F_2A$ 的面积.(7分)\n\n13.(本小题满分 15 分)(2025·豫西北教研联盟质检)已知椭圆 $C:\\frac{y^2}{a^2}+\\frac{x^2}{b^2}=1(a>b>0)$ 的焦距为 $2\\sqrt{6}$,且过点 $P(-1,2)$.\n(1)求椭圆 $C$ 的标准方程;(5分)\n\n(2)过点 $P$ 作两条直线分别交椭圆 $C$ 于 $A,B$ 两点,若直线 $x=-1$ 平分 $\\angle APB$,求证:直线 $AB$ 的斜率为定值,并求出这个定值.(10分)\n\n14.(本小题满分 15 分)(2026·武汉模拟)已知椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的离心率为 $\\frac12$,左、右焦点分别为 $F_1(-1,0),F_2(1,0)$.\n(1)求椭圆 $C$ 的方程;(4分)\n(2)已知点 $M_0(-1,4)$,证明:线段 $M_0F_2$ 的垂直平分线与椭圆 $C$ 恰有一个公共点;(5分)\n(3)是否存在定圆 $D$($M$ 是定圆 $D$ 上的动点),使得线段 $MF_2$ 的垂直平分线与椭圆 $C$ 恰有一个公共点 $T$?若存在,证明 $M,T,F_1$ 三点共线;若不存在,说明理由.(6分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/090.webp",
+    "sha256": "9b81ad3c4e57d1805a616d989975af25b3ed5e4c71488ce4a33ed3c97e4ccbc8"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "prompt_tokens": 1345,
+      "completion_tokens": 8291,
+      "total_tokens": 9636,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7683,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0,
+        "audio_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 256,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 62,
+  "kind": "transcription",
+  "markdown": "6.(15分)已知 $S_n$ 为数列 $\\{a_n\\}$ 的前 $n$ 项和，$a_1=1$，且 $a_nS_{n+1}+2a_{n+1}=a_n(S_n+1)$。\n\n(1)证明：数列 $\\left\\{\\frac{1}{a_n}+1\\right\\}$ 是等比数列；(6分)\n\n(2)设函数 $f(x)=\\frac{x}{a_1}+\\frac{x^2}{a_2}+\\cdots+\\frac{x^n}{a_n}(n\\in\\mathbf{N}^*)$，求 $f'(1)$。(9分)\n\n7.(15分)(2026·广西质量监测)已知数列 $\\{a_n\\}$ 满足 $a_1=1$，点 $(a_n,a_{n+1})$ 在直线 $y=3x+1$ 上，$b_n=a_n+\\frac{1}{2}$。\n\n(1)证明：$\\{b_n\\}$ 为等比数列；(3分)\n\n(2)求数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n$；(4分)\n\n(3)设 $\\left\\{\\frac{1}{a_n}\\right\\}$ 的前 $n$ 项和为 $T_n$，证明：$T_n<\\frac{3}{2}$。(8分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/062.webp",
+    "sha256": "b84f4fcc389db8a0671752843dad850e2fca9241c6a1f1bc7b5202d51f005914"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 2349,
+      "completion_tokens_details": {
+        "reasoning_tokens": 2000
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 3700
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

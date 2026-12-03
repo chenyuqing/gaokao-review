@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 117,
+  "kind": "transcription",
+  "markdown": "单调递增，在 $(\\frac{2}{3},2)$ 上单调递减，且极大值为 $f(\\frac{2}{3})=\\frac{16}{27}$，极小值为 $f(2)=0$。函数 $y=f(x)$ 的大致图象如图所示，\n\n![函数图象](figure:fig1)\n\n观察图象可知，方程 $f(x)=3$ 有唯一正实数解，方程 $f(x)=-1$ 有唯一负实数解，故 B,C 正确；又 $f(0)=0$，结合函数的单调性，当 $x<0$ 时，$f(x)<0$，所以 $f(x)=1$ 无负实数解，故 D 错误。\n\n**9. 解析：**由题意可得 $\\neg p:\\exists x\\in[-1,1],x^3<a-2x$ 为真命题，所以当 $x\\in[-1,1]$ 时，$a>x^3+2x$ 有解，令 $f(x)=x^3+2x,x\\in[-1,1]$，$f'(x)=3x^2+2>0$，所以 $f(x)$ 在区间 $[-1,1]$ 上单调递增，所以 $f(x)_{\\min}=f(-1)=-3$，所以只需 $a>-3$，即实数 $a$ 的取值范围是 $(-3,+\\infty)$。\n\n**答案：**$(-3,+\\infty)$\n\n**10. 解析：**$g(x)=e^x-x$，则 $g'(x)=e^x-1$，当 $x>0$ 时，$g'(x)=e^x-1>0$，$g(x)$ 单调递增。\n\n当 $x\\in(1,e^2)$ 时，$f(x)\\le g(x)$ 恒成立，即 $x^a-a\\ln x\\le e^x-x$ 恒成立，又 $a>0$，所以 $y=x^a$ 在 $(1,e^2)$ 上单调递增，所以 $x^a>1$，则 $e^{\\ln x^a}-\\ln x^a\\le e^x-x$ 在 $(1,e^2)$ 上恒成立，结合 $g(x)$ 的单调性，可知 $\\ln x^a\\le x$，即 $a\\le\\frac{x}{\\ln x}$ 在 $(1,e^2)$ 上恒成立，令 $k(x)=\\frac{x}{\\ln x},x\\in(1,e^2)$，则 $k'(x)=\\frac{\\ln x-1}{(\\ln x)^2}$，则当 $x\\in(1,e)$ 时，$k'(x)<0$，$k(x)$ 单调递减；当 $x\\in(e,e^2)$ 时，$k'(x)>0$，$k(x)$ 单调递增，则当 $x=e$ 时 $k(x)$ 取得最小值 $k(e)=\\frac{e}{\\ln e}=e$，则 $a\\le e$，则实数 $a$ 的取值范围是 $(0,e]$。\n\n**答案：**$(0,e]$\n\n**11. 解析：**当 $x\\le0$ 时，$f(x)=-x^3+x^2$，$f'(x)=-3x^2+2x=x(-3x+2)\\le0$，故 $f(x)=-x^3+x^2$ 在 $(-\\infty,0]$ 上单调递减，且 $f(0)=0$，当 $x>0$ 时，$f(x)=\\frac{\\ln x}{x}$，\n\n$f'(x)=\\frac{\\frac{1}{x}\\cdot x-\\ln x}{x^2}=\\frac{1-\\ln x}{x^2}$，\n\n当 $0<x<e$ 时，$f'(x)>0$，$f(x)$ 单调递增，当 $x>e$ 时，$f'(x)<0$，$f(x)$ 单调递减，故 $f(x)=\\frac{\\ln x}{x}$ 在 $x=e$ 处取得极大值，也是最大值，$f(e)=\\frac{\\ln e}{e}=\\frac{1}{e}$，且当 $x>1$ 时，$f(x)>0$ 恒成立，$f(x)$ 的图象如图，\n\n![函数图象](figure:fig2)\n\n方程 $f(x)=m$ 恰有一个实根，则 $m<0$ 或 $m>\\frac{1}{e}$，则实数 $m$ 的取值范围是 $(-\\infty,0)\\cup(\\frac{1}{e},+\\infty)$。\n\n**答案：**$(-\\infty,0)\\cup(\\frac{1}{e},+\\infty)$\n\n**12. 解：**(1) $f(x)=\\frac{1}{2}x^2-\\ln x$ 的定义域为 $(0,+\\infty)$，$f'(x)=x-\\frac{1}{x}=\\frac{x^2-1}{x}$，令 $f'(x)=0$，则 $x=1$。\n\n当 $x$ 变化时，$f'(x),f(x)$ 的变化情况如表：\n\n| $x$ | $(0,1)$ | $1$ | $(1,+\\infty)$ |\n|---|---|---|---|\n| $f'(x)$ | $-$ | $0$ | $+$ |\n| $f(x)$ | 单调递减 | $\\frac{1}{2}$ | 单调递增 |\n\n故 $f(x)$ 的单调递减区间是 $(0,1)$，单调递增区间是 $(1,+\\infty)$。\n\n(2) 证明：令 $h(x)=f(x)-g(x)=\\frac{2}{3}x^3-\\frac{1}{2}x^2-\\ln x,x>1$，则 $h'(x)=2x^2-x-\\frac{1}{x}=\\frac{2x^3-x^2-1}{x}=\\frac{(x-1)(2x^2+x+1)}{x}$，因为 $x>1$，所以 $h'(x)>0$。所以 $h(x)$ 在 $(1,+\\infty)$ 上单调递增。\n\n又 $h(1)=\\frac{1}{6}>0$，所以 $h(x)>0$ 在 $(1,+\\infty)$ 上恒成立，即 $f(x)>g(x)$ 在 $(1,+\\infty)$ 上恒成立，故当 $x>1$ 时，函数 $f(x)$ 的图象恒在函数 $g(x)$ 的图象的上方。\n\n**13. 解：**(1) 由函数 $f(x)=x(x+c)^2$，求导可得 $f'(x)=(x+c)(3x+c)$。\n\n由函数 $f(x)=x(x+c)^2$ 在 $x=1$ 处有极大值，则 $f'(1)=0$，解得 $c=-1$ 或 $c=-3$。\n\n当 $c=-1$ 时，可得 $f'(x)=(x-1)(3x-1)$，易知当 $\\frac{1}{3}<x<1$ 时，$f'(x)<0$，$f(x)$ 单调递减；当 $x<\\frac{1}{3}$，或 $x>1$ 时，$f'(x)>0$，$f(x)$ 单调递增。\n\n则此时函数 $f(x)$ 在 $x=1$ 处取得极小值，不符合题意，舍去；\n\n当 $c=-3$ 时，可得 $f'(x)=(x-3)(3x-3)$，易知当 $x<1$，或 $x>3$ 时，$f'(x)>0$，$f(x)$ 单调递增；当 $1<x<3$ 时，$f'(x)<0$，$f(x)$ 单调递减。\n\n则此时函数 $f(x)$ 在 $x=1$ 处取得极大值，符合题意，综上所述，$c=-3$。\n\n(2) 由(1)可得函数 $f(x)=x(x-3)^2$，$f(x)$ 在 $(-\\infty,1),(3,+\\infty)$ 上单调递增，在 $(1,3)$ 上单调递减，所以函数 $f(x)$ 的极大值为 $f(1)=4$，极小值为 $f(3)=0$，函数 $g(x)=f(x)+a$ 存在三个不同的零点，等价于函数 $f(x)$ 的图象与直线 $y=-a$ 存在三个交点，$y=f(x)$ 图象如图所示，\n\n![函数图象](figure:fig3)\n\n由图可得 $0<-a<4$，则 $-4<a<0$，所以实数 $a$ 的取值范围为 $(-4,0)$。\n\n**14. 解：**(1) 证明：$f'(x)=(x+1)e^x-\\frac{1}{x}-1=(x+1)(e^x-\\frac{1}{x}),x>0$，$f'(x)=0$ 等价于 $e^x-\\frac{1}{x}=0$。\n\n设 $h(x)=e^x-\\frac{1}{x},x>0$，则 $h(x)$ 在 $(0,+\\infty)$ 内单调递增，因为 $h(\\frac{1}{2})=\\sqrt e-2<0$，$h(1)=e-1>0$，所以 $h(x)$ 在 $(0,+\\infty)$ 内存在唯一零点 $x_0\\in(\\frac{1}{2},1)$，使得 $h(x_0)=0$，所以 $f'(x)=0$ 有唯一实数解。\n\n(2) 由(1)知，当 $0<x<x_0$ 时，$h(x)<0$，即 $f'(x)<0$，$f(x)$ 单调递减，当 $x>x_0$ 时，$h(x)>0$，即 $f'(x)>0$，$f(x)$ 单调递增，所以 $f(x)\\ge f(x_0)=x_0e^{x_0}-\\ln x_0-x_0-1$。\n\n因为 $e^{x_0}-\\frac{1}{x_0}=0$，所以 $x_0e^{x_0}=1$，$x_0=e^{-x_0}$，$x_0\\in(\\frac{1}{2},1)$，$f(x_0)=1-\\ln e^{-x_0}-x_0-1=0$，即 $f(x)\\ge0$。\n\n$g'(x)=\\frac{x-1-m}{e^x}$，令 $g'(x)=0$，得 $x=m+1$，令 $g'(x)>0$，得 $x>m+1$，令 $g'(x)<0$，得 $x<m+1$，所以 $g(x)$ 在 $(-\\infty,m+1)$ 上单调递减，在 $(m+1,+\\infty)$ 上单调递增，所以 $g(x)\\ge g(m+1)=\\frac{m-(m+1)}{e^{m+1}}=-\\frac{1}{e^{m+1}}$。\n\n因为 $\\forall x_1\\in(0,+\\infty),\\exists x_2\\in\\mathbf{R},f(x_1)-1\\ge g(x_2)$，所以 $f(x)_{\\min}-1\\ge g(x)_{\\min}$，所以 $-1\\ge-\\frac{1}{e^{m+1}}$，解得 $m\\le-1$，所以 $m$ 的取值范围为 $(-\\infty,-1]$。\n\n## 第四章　三角函数与解三角形\n\n### 第1讲　任意角和弧度制、三角函数的概念\n\n1. 解析：选 C.因为 $-1845^\\circ=-6\\times360^\\circ+315^\\circ$，所以 $-1845^\\circ$ 转化成弧度为 $-12\\pi+\\frac{7\\pi}{4}$。\n\n2. 解析：选 D.$300^\\circ=360^\\circ-60^\\circ$，则 $300^\\circ$ 角是第四象限角，故 $\\sin300^\\circ<0$，A 错误；$-305^\\circ=-360^\\circ+55^\\circ$，则 $-305^\\circ$ 角是第一象限角，故 $\\cos(-305^\\circ)>0$，B 错误；$-\\frac{22\\pi}{3}=-8\\pi+\\frac{2\\pi}{3}$，则 $-\\frac{22\\pi}{3}$ 是第二象限角，故 $\\tan(-\\frac{22\\pi}{3})<0$，C 错误；$3\\pi<10<\\frac{7\\pi}{2}$，则 10 是第三象限角，故 $\\sin10<0$，D 正确。\n\n3. 解析：选 B.因为 $P(\\sin\\theta,\\cos\\theta)$ 是角 $-\\frac{\\pi}{3}$ 的终边上一点，所以 $\\cos(-\\frac{\\pi}{3})=\\sin\\theta=\\frac{1}{2}$，$\\sin(-\\frac{\\pi}{3})=\\cos\\theta=-\\frac{\\sqrt3}{2}$，则 $\\tan\\theta=\\frac{\\sin\\theta}{\\cos\\theta}=-\\frac{\\sqrt3}{3}$。\n\n4. 解析：选 C.由大轮有 25 个齿，小轮有 15 个齿，大轮每分钟转 3 圈，得小轮每分钟转的圈数为 $\\frac{3\\times25}{15}=5$，因此小轮每秒转的弧度数为 $\\frac{5\\times2\\pi}{60}=\\frac{\\pi}{6}$，所以小轮每秒转过的弧长是 $\\frac{\\pi}{6}\\times2=\\frac{\\pi}{3}$ cm。\n\n5. 解析：选 BC.因为 $\\angle AOB=\\frac{\\pi}{3}=60^\\circ$，所以 A 错误；$\\widehat{AB}$ 的长 $l=\\frac{\\pi}{3}\\times2=\\frac{2\\pi}{3}$，所以 B 正确；扇形 $OAB$ 的周长为 $\\frac{2\\pi}{3}+4$，所以 C 正确；扇",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        125,
+        58,
+        186,
+        151
+      ],
+      "caption": "函数 y=f(x) 的大致图象",
+      "src": "book/typeset/answers/figures/117-fig1.webp",
+      "kind": "source-detail",
+      "width": 106,
+      "height": 229
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        124,
+        787,
+        187,
+        851
+      ],
+      "caption": "函数 f(x)=ln x/x 的图象",
+      "src": "book/typeset/answers/figures/117-fig2.webp",
+      "kind": "source-detail",
+      "width": 110,
+      "height": 157
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        531,
+        682,
+        617,
+        770
+      ],
+      "caption": "函数 y=f(x) 与直线 y=a 的图象",
+      "src": "book/typeset/answers/figures/117-fig3.webp",
+      "kind": "source-detail",
+      "width": 150,
+      "height": 216
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/117.webp",
+    "sha256": "238ab0bf2d463c1f460486ff0317efa0388e42a51647b01bf2101778d8f0b7ee"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19647,
+      "completion_tokens_details": {
+        "reasoning_tokens": 16330
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 24115
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

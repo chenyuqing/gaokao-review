@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 200,
+  "kind": "transcription",
+  "markdown": "**【感悟进阶】** 求椭圆方程的两个基本方法\n(1)定义法：根据椭圆的定义确定 $a^2,b^2$ 的值，再结合焦点位置求出椭圆方程.\n(2)待定系数法：先定形，再定量，即首先确定焦点所在位置，然后再根据条件建立关于 $a,b$ 的方程组.如果焦点位置不确定，要考虑是否有两解，有时为了解题方便，也可把椭圆方程设为 $mx^2+ny^2=1(m>0,n>0,m\\neq n)$ 的形式.\n\n**训练** 1.若方程 $\\frac{x^2}{1-m}+\\frac{y^2}{m+1}=1$ 表示焦点在 $x$ 轴上的椭圆，则 (    )\nA. $-1<m<1$\nB. $0<m<1$\nC. $-1<m<0$\nD. $-1<m<0$ 或 $0<m<1$\n\n2.已知椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的离心率为 $\\frac{1}{2}$，$A_1,A_2$ 分别为 $C$ 的左、右顶点，$B$ 为 $C$ 的上顶点.若 $\\overrightarrow{BA_1}\\cdot\\overrightarrow{BA_2}=-2$，则椭圆 $C$ 的方程为 (    )\nA. $\\frac{x^2}{16}+\\frac{y^2}{12}=1$\nB. $\\frac{x^2}{8}+\\frac{y^2}{6}=1$\nC. $\\frac{x^2}{4}+\\frac{y^2}{3}=1$\nD. $\\frac{x^2}{2}+\\frac{2y^2}{3}=1$\n\n**考点三 椭圆的几何性质**\n\n**角度1 离心率**\n\n**例3** (1)(2025·武汉二调)已知直线 $3x+2y=6$ 经过椭圆 $m^2x^2+n^2y^2=1(m\\neq n)$ 的两个顶点，则该椭圆的离心率为______.\n(2)已知矩形 $ABCD$ 的四个顶点都在椭圆 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 上，边 $AD$ 和 $BC$ 分别经过椭圆的左、右焦点，且 $3\\lvert AB\\rvert=2\\lvert BC\\rvert$，则该椭圆的离心率为______.\n\n**【感悟进阶】** 求椭圆的离心率的方法\n(1)直接求出 $a,c$ 来求解，通过已知条件列方程组，解出 $a,c$ 的值.\n(2)构造 $a,c$ 的齐次式，解出 $e$.由已知条件得出关于 $a,c$ 的二元齐次方程，然后转化为关于离心率 $e$ 的一元二次方程求解.\n\n**角度2 最值(范围)问题**\n\n**例4** (1)已知椭圆 $C$ 的方程为 $\\frac{x^2}{4}+y^2=1$，点 $A$ 是椭圆 $C$ 的上顶点，点 $M$ 是椭圆 $C$ 上任意一点，则 $\\lvert MA\\rvert$ 的最大值是 (    )\nA. $2$\nB. $4$\nC. $\\frac{4\\sqrt{3}}{3}$\nD. $\\sqrt{2}$\n\n(2)(2026·长沙月考)过椭圆 $C:\\frac{x^2}{16}+\\frac{y^2}{9}=1$ 的中心作直线 $l$ 交椭圆于 $P,Q$ 两点，$F$ 是 $C$ 的一个焦点，则 $\\triangle PFQ$ 周长的最小值为 (    )\nA. $16$\nB. $14$\nC. $12$\nD. $10$\n\n**【感悟进阶】** 与椭圆有关的最值或范围问题的求解方法\n(1)利用数形结合、几何意义，尤其是椭圆的性质.\n(2)利用函数，尤其是二次函数.\n(3)利用不等式，尤其是基本不等式.\n\n**训练** 1.若点 $O$ 和点 $F$ 分别为椭圆 $\\frac{x^2}{4}+\\frac{y^2}{3}=1$ 的中心和左焦点，点 $P$ 为椭圆上的任意一点，则 $\\overrightarrow{OP}\\cdot\\overrightarrow{FP}$ 的最大值为 (    )\nA. $2$\nB. $3$\nC. $6$\nD. $8$\n\n2.(2026·淮安段考)设 $F_1,F_2$ 分别是椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的左、右焦点，过点 $F_2$ 作 $x$ 轴的垂线与椭圆 $C$ 交于 $A,B$ 两点.若 $\\triangle ABF_1$ 为钝角三角形，则离心率 $e$ 的取值范围为 (    )\nA. $(0,\\sqrt{2}-1)$\nB. $(\\sqrt{2}-1,1)$\nC. $(\\frac{1}{2},1)$\nD. $(0,\\frac{1}{2})$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/200.webp",
+    "sha256": "88d2b46828445c87f4a0a37f0ef19256c6439d5cdee0dc0ee349bb442f9ee18d"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 9390,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 10741
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 177,
+  "kind": "transcription",
+  "markdown": "（2）点到平面的距离：如图，![点到平面的距离示意图](figure:fig1)\n已知平面 $\\alpha$ 的法向量为 $\\boldsymbol{n}$，$A$ 是平面 $\\alpha$ 内的定点，$P$ 是平面 $\\alpha$ 外一点，过点 $P$ 作平面 $\\alpha$ 的垂线 $l$，交平面 $\\alpha$ 于点 $Q$，则 $\\boldsymbol{n}$ 是直线 $l$ 的方向向量，且点 $P$ 到平面 $\\alpha$ 的距离\n$$\nPQ=\\left\\lvert\\overrightarrow{AP}\\cdot\\frac{\\boldsymbol{n}}{\\lvert\\boldsymbol{n}\\rvert}\\right\\rvert=\\frac{\\lvert\\overrightarrow{AP}\\cdot\\boldsymbol{n}\\rvert}{\\lvert\\boldsymbol{n}\\rvert}.\n$$\n（3）直线到平面的距离、平面到平面的距离都可以转化为点到平面的距离.\n\n**自我诊断**\n\n1. 判断正误（正确的打“√”，错误的打“×”）\n（1）直线的方向向量是唯一确定的. （ ）\n（2）若直线 $a$ 的方向向量和平面 $\\alpha$ 的法向量平行，则 $a\\parallel\\alpha$. （ ）\n（3）点到直线的距离也就是该点到直线上任意一点连线的长度. （ ）\n\n（4）直线 $l$ 平行于平面 $\\alpha$，则直线 $l$ 上各点到平面 $\\alpha$ 的距离相等. （ ）\n\n2. 在空间直角坐标系中，已知 $A(1,2,3)$，$B(-2,-1,6)$，$C(3,2,1)$，$D(4,3,0)$，则直线 $AB$ 与 $CD$ 的位置关系是 （ ）\nA. 异面 B. 平行 C. 垂直 D. 相交但不垂直\n\n3. 若平面 $\\alpha$ 过点 $A(2,3,0)$ 且该平面的一个法向量为 $\\boldsymbol{n}=(2,1,1)$，则点 $P(-4,-9,30)$ 到平面 $\\alpha$ 的距离为 （ ）\nA. $\\sqrt{6}$ B. $\\frac{2\\sqrt{3}}{3}$ C. $2\\sqrt{3}$ D. $2\\sqrt{6}$\n\n4. 已知平面 $\\alpha$ 的一个法向量为 $\\boldsymbol{n}=(1,-1,2)$，$\\overrightarrow{AB}=(2,0,-1)$，那么直线 $AB$ 与平面 $\\alpha$ 的位置关系是________.\n\n5. 在空间直角坐标系中，已知点 $A(1,2,0)$，$B(0,1,0)$，$P(2,2,2)$，则点 $P$ 到直线 $AB$ 的距离为________.\n\n**核心考点·师生共研**\n\n**考点一 证明平行、垂直**\n\n**例1** 如图，已知 $AA_1\\perp$ 平面 $ABC$，$BB_1\\parallel AA_1$，$AB=AC=3$，$BC=2\\sqrt{5}$，$AA_1=\\sqrt{7}$，点 $E$ 和 $F$ 分别为 $BC$ 和 $A_1C$ 的中点.\n求证：\n（1）$EF\\parallel$ 平面 $A_1B_1BA$；\n（2）平面 $AEA_1\\perp$ 平面 $BCB_1$.\n\n![例1几何图形](figure:fig2)\n\n**【感悟进阶】** 利用空间向量证明空间垂直、平行的一般步骤\n\n| 步骤 | 内容 |\n| --- | --- |\n| 建系 | 建系时要尽可能地利用条件中的垂直关系 |\n| 表示 | 用空间向量表示出问题中所涉及的点、直线、平面的要素 |\n| 运算 | 通过空间向量的运算求出直线的方向向量或平面的法向量 |\n| 结论 | 将空间向量运算的结果转化为空间图形中待证的结论 |",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        341.969,
+        59.039,
+        495.107,
+        148.616
+      ],
+      "caption": "点到平面的距离示意图",
+      "src": "book/typeset/main/figures/177-fig1.svg",
+      "kind": "source-trace",
+      "width": 266,
+      "height": 220,
+      "sourceDetail": "book/typeset/main/figures/177-fig1.webp",
+      "cropPixels": [
+        594,
+        145,
+        860,
+        365
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "6c9ddc5951c0f195154a710a46186e6d7c03711b66e5f40ab86f51404248c5fa",
+      "traceVersion": 2
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        363.27,
+        548.86,
+        491.652,
+        708.469
+      ],
+      "caption": "例1空间向量证明平行与垂直示意图",
+      "src": "book/typeset/main/figures/177-fig2.svg",
+      "kind": "source-trace",
+      "width": 223,
+      "height": 392,
+      "sourceDetail": "book/typeset/main/figures/177-fig2.webp",
+      "cropPixels": [
+        631,
+        1348,
+        854,
+        1740
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "5edb3e2f51f249b7a34162e25521e973e47bf0b6f93f1fe927374d001975f588",
+      "traceVersion": 2
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/177.webp",
+    "sha256": "fa5715289019254b905daa47106c4f321cf8a7b8348f4d35361b1938ff7cb1ae"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 8914,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7851
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 10265
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      "对照原页流程图，保留并核对打印体文字，移除重复的扫描流程图：fig3",
+      "对照原页上下分区，恢复完整自我诊断后再进入核心考点；重裁两图并核正待证字样。"
+    ]
+  },
+  "formatCorrections": [
+    "对照原页流程图，保留并核对打印体文字，移除重复的扫描流程图：fig3",
+    "对照原页上下分区，恢复完整自我诊断后再进入核心考点；重裁两图并核正待证字样。"
+  ]
+}

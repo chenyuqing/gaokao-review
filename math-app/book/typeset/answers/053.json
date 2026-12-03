@@ -1,0 +1,348 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 53,
+  "kind": "transcription",
+  "markdown": "$(2r-5)(2r-29)=0$，因为 $r<4$，所以 $r=2.5$。\n\n(2)如图所示，设 $O$ 为大球的球心，大球的半径为 $R$，正四面体的底面中心为 $E$，高为 $h$，$CD$ 的中点为 $F$，连接 $OA,OB,OC,OD,OE,BF$，因为棱长 $AB=12$，则 $BE=\\frac{2}{3}BF=\\frac{2}{3}\\times\\frac{\\sqrt{3}}{2}\\times12=4\\sqrt{3}$，$h=AE=\\sqrt{AB^2-BE^2}=4\\sqrt{6}$，因为 $V_{\\text{正四面体}ABCD}=4V_{\\text{三棱锥}O-BCD}$，所以 $\\frac{1}{3}S_{\\triangle BCD}\\cdot h=4\\times\\frac{1}{3}S_{\\triangle BCD}\\cdot R$，所以 $R=\\frac{1}{4}h=\\sqrt{6}$，设小球的半径为 $r$，小球也可看作一个小的正四面体的内切球，且小正四面体的高 $h_{\\text{小}}=h-2R=2\\sqrt{6}$，所以 $r=\\frac{1}{4}h_{\\text{小}}=\\frac{1}{4}\\times2\\sqrt{6}=\\frac{\\sqrt{6}}{2}$，所以小球的体积为 $\\frac{4}{3}\\pi r^3=\\frac{4}{3}\\pi\\times\\left(\\frac{\\sqrt{6}}{2}\\right)^3=\\sqrt{6}\\pi$。\n\n![正四面体与大球、小球示意图](figure:col1-fig1)\n\n【答案】 (1)2.5 (2)$\\sqrt{6}\\pi$\n\n[尝试训练]\n\n1.解析:选 A.如图,正方体 $ABCD-A_1B_1C_1D_1$ 中,棱长为 2,所以四面体 $A_1-BDC_1$ 是棱长为 $2\\sqrt{2}$ 的正四面体,当正四面体的各条棱都与同一球面相切时,该球为正方体的内切球,半径为 1,所以该球的体积为 $\\frac{4\\pi}{3}$,因为正四面体的体积为 $8-4\\times\\frac{1}{3}\\times\\frac{1}{2}\\times2\\times2\\times2=8-\\frac{16}{3}=\\frac{8}{3}$,所以该球与此正四面体的体积之比为 $\\frac{\\frac{4\\pi}{3}}{\\frac{8}{3}}=\\frac{\\pi}{2}$.\n\n![正方体与正四面体内切球示意图](figure:col1-fig2)\n\n2.解析:选 C.如图,作出符合题意的图形,设三个半径为 3 的白球的球心分别为 $A,B,C$,红球半径为 $r$,球心为 $D$,连接 $AB,BC,AC,AD,BD,CD$,则 $D$ 在平面 $ABC$ 上的射影为底面正三角形 $ABC$ 的外心 $G$,连接 $DG,BG$,可得 $BG=\\frac{2}{3}\\times\\sqrt{6^2-3^2}=2\\sqrt{3}$,\n\n三棱锥 $D-ABC$ 为正三棱锥,侧棱 $DB=r+3$,设黑球的球心为 $O$,由对称性可得,$O$ 在线段 $DG$ 上,连接 $OB$,要使黑球与四个小球都内切,则 $OD=7-r,OB=7-3=4$,\n\n所以 $OG=\\sqrt{OB^2-BG^2}=2$,\n\n又因为 $BG^2+DG^2=BD^2$,所以 $12+(2+7-r)^2=(r+3)^2$,解得 $r=\\frac{7}{2}$,\n\n则红球的表面积 $S=4\\pi r^2=49\\pi$.\n\n![三棱锥与白球、红球、黑球示意图](figure:col1-fig3)\n\n3.解析:由题意可知,当两个球外切且均与半球相切(与球面相切,且与半球的盖所在平面相切)时,$r$ 取得最大值,相当\n\n![四分之一圆的内切圆示意图](figure:col1-fig4)\n\n于求半径为10分米的四分之一球的内切球，如图，由$\\sqrt{2}r+r=10$，解得$r=10(\\sqrt{2}-1)$.\n\n答案：$10(\\sqrt{2}-1)$\n\n第3讲 空间点、直线、平面\n之间的位置关系\n\n必备知识 自主排查\n【知识梳理】\n①不在 ②两个点 ③一条 ④平行\n⑤一个 ⑥相交 ⑦平行 ⑧相交 ⑨平行\n⑩任何一个 ⑪相等或互补 ⑫相交\n⑬平行 ⑭直线在平面内 ⑮平行 ⑯相交\n【自我诊断】\n1. (1)$\\surd$ (2)$\\surd$ (3)$\\surd$ (4)$\\times$\n2. 解析：选D. 若$m$与$n$平行，由于$A\\in m$，$A\\in\\alpha$，$n\\subset\\alpha$，可得$m\\subset\\alpha$，与$m\\not\\subset\\alpha$矛盾，故$m$与$n$不可能平行.\n3. 解析：选C. 直线$BC_1$的异面直线有$A_1B_1$，$AC$，$AA_1$，共3条.\n4. 解析：经过平面外一点可以作1个平面平行于这个平面，可以作无数条直线平行于这个平面.\n答案：1 无数\n5. 解析：因为$E,F,G$分别为棱$A_1C_1,B_1C_1,BB_1$的中点，所以$EF\\parallel A_1B_1$，$EF\\parallel AB$，$FG\\parallel BC_1$，所以$\\angle EFG$与$\\angle ABC_1$的两边分别对应平行，一组对应边方向相同，另一组对应边方向相反，故$\\angle EFG$与$\\angle ABC_1$互补.\n答案：互补\n\n核心考点 师生共研\n[考点一]\n[例1]【证明】 (1)如图所示，连接$B_1D_1$.\n\n![图形说明](figure:col2-fig1)\n\n因为$EF$是$\\triangle C_1D_1B_1$的中位线，所以$EF\\parallel B_1D_1$.\n在正方体$ABCD-A_1B_1C_1D_1$中，$B_1D_1\\parallel BD$，\n所以$EF\\parallel BD$，所以$EF,BD$确定一个平面，\n即$D,B,F,E$四点共面.\n(2)在正方体$ABCD-A_1B_1C_1D_1$中，\n设$A_1,C,C_1$确定的平面为$\\alpha$，\n平面$DBFE$为$\\beta$.\n因为$Q\\in A_1C_1$，所以$Q\\in\\alpha$.\n又$Q\\in EF$，所以$Q\\in\\beta$，\n所以$Q$是$\\alpha$与$\\beta$的公共点，\n同理，$P$是$\\alpha$与$\\beta$的公共点.\n所以$\\alpha\\cap\\beta=PQ$. 又$A_1C\\cap\\beta=R$，\n所以$R\\in A_1C,R\\in\\alpha$，且$R\\in\\beta$，\n则$R\\in PQ$，故$P,Q,R$三点共线.\n(3)因为$EF\\parallel BD$且$EF<BD$，\n所以$DE$与$BF$相交，设交点为$M$，\n则由$M\\in DE,DE\\subset$平面$D_1DCC_1$，\n得$M\\in$平面$D_1DCC_1$，\n同理，$M\\in$平面$B_1BCC_1$.\n又平面$D_1DCC_1\\cap$平面$B_1BCC_1=CC_1$，\n所以$M\\in CC_1$.\n所以$DE,BF,CC_1$三线交于一点.\n[训练]\n1. 解析：选AD. 在A中，假设其中有三点共线，则该直线和直线外的另一点确定一个平面，这与四点不共面矛盾，故其中任意三点不共\n\n线,所以 $A$ 正确;在 $B$ 中,如图,两个相交平面有三个公共点 $A,B,C$,且点 $A,B,C,D$ 共面,点 $A,B,C,E$ 共面,但点 $A,B,C,D,E$ 不共面,所以 $B$ 不正确;选项 $C$ 显然不正确;在 $D$ 中,过直线与直线外一点可确定一个平面,设为 $\\alpha$,因此这三条直线都在平面 $\\alpha$ 内,即三条直线共面,所以 $D$ 正确.\n\n![两个相交平面示意图](figure:col3-fig1)\n\n2. 解析:选 $B$. 如图,连接 $BD_1,AD_1,BC_1$,因为 $O \\in$ 直线 $AE$,$AE \\subset$ 平面 $ABC_1D_1$,所以 $O \\in$ 平面 $ABC_1D_1$,又因为 $O \\in$ 平面 $BB_1D_1D$, 平面 $ABC_1D_1 \\cap$ 平面 $BB_1D_1D=BD_1$,所以 $O \\in$ 直线 $BD_1$,所以三点 $D_1,O,B$ 共线.因为 $AB \\parallel D_1E$,所以 $\\triangle ABO \\sim \\triangle ED_1O$,所以 $OB:OD_1=AB:ED_1=3:1$,所以 $OB=3OD_1$.\n\n![立方体连接 $BD_1,AD_1,BC_1$ 的示意图](figure:col3-fig2)\n\n[考点二]\n\n[例 2]【解析】 延长 $AA_1,BB_1,CC_1,DD_1$,由正四棱台的性质可得侧棱 $AA_1,BB_1,CC_1,DD_1$ 的延长线交于同一点,设该交点为 $P$.因为 $E,F,G,H$ 分别为棱 $A_1D_1,B_1C_1,BC,AD$ 的中点,所以延长 $HE,GF$,则 $HE,GF$ 的延长线必过点 $P$,则直线 $HE$ 与直线 $GF$ 相交于点 $P$;与直线 $BB_1$ 相交于点 $P$;与直线 $CC_1$ 相交于点 $P$;所以直线 $HE$ 与直线 $GF,BB_1,CC_1$ 分别共面,与直线 $BF$ 是异面直线.\n\n![正四棱台侧棱延长交于 $P$ 的示意图](figure:col3-fig3)\n\n【答案】 $C$\n\n[训练]\n\n1. 解析:选 $D$. 如图所示,在长方体中,$m,n_1$ 与 $l$ 都异面,$m \\parallel n_1$,$m,n_2$ 与 $l$ 都异面,且 $m,n_2$ 也异面,$m,n_3$ 与 $l$ 都异面,$m$ 与 $n_3$ 相交.\n\n![长方体中 $m,n_1,n_2,n_3,l$ 的位置示意图](figure:col3-fig4)\n\n2. 解析:选 $CD$. 因为点 $A$ 在平面 $CDD_1C_1$ 外,点 $M$ 在平面 $CDD_1C_1$ 内,直线 $CC_1$ 在平面 $CDD_1C_1$ 内,$CC_1$ 不过点 $M$,所以直线 $AM$ 与 $CC_1$ 是异面直线,故 $A$ 错误;\n取 $DD_1$ 的中点 $E$,连接 $AE$(图略),则 $BN \\parallel AE$,但 $AE$ 与 $AM$ 相交,\n所以 $AM$ 与 $BN$ 不平行,故 $B$ 错误;\n因为点 $B_1$ 与直线 $BN$ 都在平面 $BCC_1B_1$ 内,点 $M$ 在平面 $BCC_1B_1$ 外,$BN$ 不过点 $B_1$,\n所以 $BN$ 与 $MB_1$ 是异面直线,故 $C$ 正确;连接 $MN,CD_1,A_1B$(图略),\n因为 $M,N$ 分别为棱 $C_1D_1,C_1C$ 的中点,所以 $MN \\parallel \\frac{1}{2}CD_1$【待核对】,即 $MN \\parallel \\frac{1}{2}A_1B$【待核对】,所以 $A_1M$ 与 $BN$ 在同一平面内且不平行,\n所以 $A_1M$ 与 $BN$ 是相交直线,$D$ 正确.\n\n[考点三]\n\n[例 3]【解析】 (1)如图,$AB$ 和 $CD$,$AB$ 和 $GH$,$EF$ 和 $GH$ 都是异面直线,有 $3$ 对.\n\n![正方体中 $AB,CD,GH,EF$ 的示意图](figure:col3-fig5)",
+  "figures": [
+    {
+      "id": "col1-fig1",
+      "src": "book/typeset/answers/figures/053-col1-fig1.svg",
+      "bbox": [
+        231.434,
+        54.153,
+        340.818,
+        142.508
+      ],
+      "caption": "正四面体与大球、小球示意图",
+      "kind": "source-trace",
+      "width": 190,
+      "height": 217,
+      "sourceDetail": "book/typeset/answers/figures/053-col1-fig1.webp",
+      "cropPixels": [
+        402,
+        133,
+        592,
+        350
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "737e0bccfe378d7907befe1a5290c74a6f1ec34d753f76c26c633120f0bc35c6",
+      "traceVersion": 2
+    },
+    {
+      "id": "col1-fig2",
+      "src": "book/typeset/answers/figures/053-col1-fig2.svg",
+      "bbox": [
+        232.585,
+        361.971,
+        341.969,
+        440.961
+      ],
+      "caption": "正方体与正四面体内切球示意图",
+      "kind": "source-trace",
+      "width": 190,
+      "height": 194,
+      "sourceDetail": "book/typeset/answers/figures/053-col1-fig2.webp",
+      "cropPixels": [
+        404,
+        889,
+        594,
+        1083
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "57e4709ee835fe72831150e9d323644211b35571e98dffe25f013e96ea5b2ee2",
+      "traceVersion": 2
+    },
+    {
+      "id": "col1-fig3",
+      "src": "book/typeset/answers/figures/053-col1-fig3.svg",
+      "bbox": [
+        230.858,
+        599.756,
+        344.272,
+        724.756
+      ],
+      "caption": "三棱锥与白球、红球、黑球示意图",
+      "kind": "source-trace",
+      "width": 197,
+      "height": 307,
+      "sourceDetail": "book/typeset/answers/figures/053-col1-fig3.webp",
+      "cropPixels": [
+        401,
+        1473,
+        598,
+        1780
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "7da2f855f260d305982a55f4cd23e65c6d5b1056edac78b7357c9308db996ee9",
+      "traceVersion": 2
+    },
+    {
+      "id": "col1-fig4",
+      "src": "book/typeset/answers/figures/053-col1-fig4.svg",
+      "bbox": [
+        248.705,
+        890.472,
+        343.696,
+        957.248
+      ],
+      "caption": "四分之一圆的内切圆示意图",
+      "kind": "source-trace",
+      "width": 165,
+      "height": 164,
+      "sourceDetail": "book/typeset/answers/figures/053-col1-fig4.webp",
+      "cropPixels": [
+        432,
+        2187,
+        597,
+        2351
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "fc888afa9571553cb1c8eb58da06ca3b84aeace67e26de6e4082539c31f43bb1",
+      "traceVersion": 2
+    },
+    {
+      "id": "col2-fig1",
+      "src": "book/typeset/answers/figures/053-col2-fig1.svg",
+      "bbox": [
+        441.566,
+        492.264,
+        559.585,
+        579.397
+      ],
+      "caption": "正方体 $ABCD-A_1B_1C_1D_1$ 及点 $E,F,P,Q,R$ 示意图",
+      "kind": "source-trace",
+      "width": 205,
+      "height": 214,
+      "sourceDetail": "book/typeset/answers/figures/053-col2-fig1.webp",
+      "cropPixels": [
+        767,
+        1209,
+        972,
+        1423
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "00021dcccde67af479e45f52775d12d20fa980607401a00eea45dba2c4ef56a1",
+      "traceVersion": 2
+    },
+    {
+      "id": "col3-fig1",
+      "src": "book/typeset/answers/figures/053-col3-fig1.svg",
+      "bbox": [
+        816.926,
+        22.394,
+        938.975,
+        70.44
+      ],
+      "caption": "两个相交平面示意图",
+      "kind": "source-trace",
+      "width": 212,
+      "height": 118,
+      "sourceDetail": "book/typeset/answers/figures/053-col3-fig1.webp",
+      "cropPixels": [
+        1419,
+        55,
+        1631,
+        173
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "f62200f75f06c80cf0f99d6b2be05aac1a0b00212e183e3277f2bfb0bb6c3ab0",
+      "traceVersion": 2
+    },
+    {
+      "id": "col3-fig2",
+      "src": "book/typeset/answers/figures/053-col3-fig2.svg",
+      "bbox": [
+        814.623,
+        141.694,
+        940.702,
+        226.792
+      ],
+      "caption": "立方体连接 $BD_1,AD_1,BC_1$ 的示意图",
+      "kind": "source-trace",
+      "width": 219,
+      "height": 209,
+      "sourceDetail": "book/typeset/answers/figures/053-col3-fig2.webp",
+      "cropPixels": [
+        1415,
+        348,
+        1634,
+        557
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "4df81f56d715e1f69da95f911ec2658e1aecd0add775fb1abb456bbb116572bf",
+      "traceVersion": 2
+    },
+    {
+      "id": "col3-fig3",
+      "src": "book/typeset/answers/figures/053-col3-fig3.svg",
+      "bbox": [
+        811.744,
+        306.189,
+        938.4,
+        414.495
+      ],
+      "caption": "正四棱台侧棱延长交于 $P$ 的示意图",
+      "kind": "source-trace",
+      "width": 220,
+      "height": 266,
+      "sourceDetail": "book/typeset/answers/figures/053-col3-fig3.webp",
+      "cropPixels": [
+        1410,
+        752,
+        1630,
+        1018
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "004af0079e6540989250758b0fcc374cd536061aec4243159efbe308f4a7fda5",
+      "traceVersion": 2
+    },
+    {
+      "id": "col3-fig4",
+      "src": "book/typeset/answers/figures/053-col3-fig4.svg",
+      "bbox": [
+        831.894,
+        533.795,
+        941.854,
+        597.313
+      ],
+      "caption": "长方体中 $m,n_1,n_2,n_3,l$ 的位置示意图",
+      "kind": "source-trace",
+      "width": 191,
+      "height": 156,
+      "sourceDetail": "book/typeset/answers/figures/053-col3-fig4.webp",
+      "cropPixels": [
+        1445,
+        1311,
+        1636,
+        1467
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "856073262fffd29453bff0a0074e1db0ed4a6c872e6ca384a6847fd1a68420a7",
+      "traceVersion": 2
+    },
+    {
+      "id": "col3-fig5",
+      "src": "book/typeset/answers/figures/053-col3-fig5.svg",
+      "bbox": [
+        745.538,
+        884.772,
+        854.922,
+        961.726
+      ],
+      "caption": "正方体中 $AB,CD,GH,EF$ 的示意图",
+      "kind": "source-trace",
+      "width": 190,
+      "height": 189,
+      "sourceDetail": "book/typeset/answers/figures/053-col3-fig5.webp",
+      "cropPixels": [
+        1295,
+        2173,
+        1485,
+        2362
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "2b399227be8f4abdf333e9c8a8c2b99ea81fca1d859b3e10508b4c8074ae1f0b",
+      "traceVersion": 2
+    }
+  ],
+  "uncertain": [
+    "第1栏：第3题末尾“相当”后被页面裁切，后续内容不可见，未补写。",
+    "第3栏：训练2解析中“$MN \\parallel \\frac{1}{2}CD_1$”“$MN \\parallel \\frac{1}{2}A_1B$”的符号疑似为平行或等号，已按平行转录，待核对。"
+  ],
+  "source": {
+    "asset": "book/answers/pages/053.webp",
+    "sha256": "a9d6b73635a7db22c7990ef86376c6894c06ac7adba86aa89744f23ea100c074"
+  },
+  "provenance": {
+    "method": "vision-transcription-regions",
+    "requestedModel": "group/steady-1",
+    "regions": [
+      {
+        "pixels": [
+          78,
+          49,
+          603,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 9093,
+          "completion_tokens_details": {
+            "reasoning_tokens": 7909
+          },
+          "prompt_tokens": 1167,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 256
+          },
+          "total_tokens": 10260
+        }
+      },
+      {
+        "pixels": [
+          603,
+          49,
+          1126,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 8317,
+          "completion_tokens_details": {
+            "reasoning_tokens": 7227
+          },
+          "prompt_tokens": 1167,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 256
+          },
+          "total_tokens": 9484
+        }
+      },
+      {
+        "pixels": [
+          1126,
+          49,
+          1650,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 12318,
+          "completion_tokens_details": {
+            "reasoning_tokens": 10892
+          },
+          "prompt_tokens": 1167,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 256
+          },
+          "total_tokens": 13485
+        }
+      }
+    ]
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      "对照原页重新定位十幅图，保留原图顶点、延长线和实虚线；中栏图移回对应例题原图区域。"
+    ]
+  },
+  "formatCorrections": [
+    "对照原页重新定位十幅图，保留原图顶点、延长线和实虚线；中栏图移回对应例题原图区域。"
+  ]
+}

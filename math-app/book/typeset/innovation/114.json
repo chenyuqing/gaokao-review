@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 114,
+  "kind": "transcription",
+  "markdown": "3. (多选)下列命题正确的有 （ ）\nA. 若$\\boldsymbol{a},\\boldsymbol{b}$都是单位向量,则$\\boldsymbol{a}=\\boldsymbol{b}$\nB. “$\\lvert \\boldsymbol{a}\\rvert=\\lvert \\boldsymbol{b}\\rvert$”是“$\\boldsymbol{a}=\\boldsymbol{b}$”的必要不充分条件\nC. 若$\\boldsymbol{a},\\boldsymbol{b}$都为非零向量,则使$\\frac{\\boldsymbol{a}}{\\lvert \\boldsymbol{a}\\rvert}+\\frac{\\boldsymbol{b}}{\\lvert \\boldsymbol{b}\\rvert}=\\boldsymbol{0}$成立的条件是$\\boldsymbol{a}$与$\\boldsymbol{b}$反向共线\nD. 若$\\boldsymbol{a}=\\boldsymbol{b},\\boldsymbol{b}=\\boldsymbol{c}$,则$\\boldsymbol{a}=\\boldsymbol{c}$\n\n4. 在平行四边形$ABCD$中,已知点$E$在线段$CD$上,且$DE=2EC$,设向量$\\overrightarrow{AB}=\\boldsymbol{a},\\overrightarrow{AD}=\\boldsymbol{b}$,用$\\boldsymbol{a},\\boldsymbol{b}$表示$\\overrightarrow{AE}$,则$\\overrightarrow{AE}=$ ________.\n5. (必修第二册$P_{16}T_3$改编)已知$\\boldsymbol{e}_1,\\boldsymbol{e}_2$为平面内两个不共线的向量,$\\overrightarrow{MN}=2\\boldsymbol{e}_1-3\\boldsymbol{e}_2,\\overrightarrow{NP}=\\lambda \\boldsymbol{e}_1+6\\boldsymbol{e}_2$. 若$M,N,P$三点共线,则$\\lambda=$ ________.\n\n常用结论\n1. 若$P$为线段$AB$的中点,$O$为平面内任意一点,则$\\overrightarrow{OP}=\\frac{1}{2}(\\overrightarrow{OA}+\\overrightarrow{OB})$.\n2. 若$G$为$\\triangle ABC$的重心,$O$是平面内任意一点,则有(1)$\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}=\\boldsymbol{0}$;(2)$\\overrightarrow{AG}=\\frac{1}{3}(\\overrightarrow{AB}+\\overrightarrow{AC})$;\n(3)$\\overrightarrow{OG}=\\frac{1}{3}(\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OC})$.\n3. 已知$\\overrightarrow{OA}=\\lambda\\overrightarrow{OB}+\\mu\\overrightarrow{OC}$($\\lambda,\\mu$为实数且$O,B,C$是不共线的三点),若点$A,B,C$共线,则$\\lambda+\\mu=1$.\n4. 已知向量$\\boldsymbol{e}_1,\\boldsymbol{e}_2$是两个不共线的向量,若有$x\\boldsymbol{e}_1+y\\boldsymbol{e}_2=\\boldsymbol{0}$($x,y$为实数),则$x=y=0$.\n\n探究 $\\rightarrow$ 核心题型\n\n## 题型一 平面向量的有关概念\n1. (多选)给出下列命题,其中假命题为 （ ）\nA. 平面上所有单位向量,其终点在同一个圆上\nB. 零向量的长度等于0\nC. 若$\\boldsymbol{a}$与$\\boldsymbol{b}$同向,且$\\lvert \\boldsymbol{a}\\rvert>\\lvert \\boldsymbol{b}\\rvert$,则$\\boldsymbol{a}>\\boldsymbol{b}$\nD. $\\lambda,\\mu$为实数,若$\\lambda\\boldsymbol{a}=\\mu\\boldsymbol{b}$,则$\\boldsymbol{a}$与$\\boldsymbol{b}$共线\n\n2. 如图所示,在正三角形$ABC$中,$P,Q,R$分别是$AB,BC,AC$的中点,则与向量$\\overrightarrow{PQ}$相等的向量是 ________.\n![正三角形ABC中点连线示意图](figure:fig1)\n\n3. 在平面四边形$ABCD$中,若$\\overrightarrow{AB}=\\overrightarrow{DC}$,且$\\lvert \\overrightarrow{AC}\\rvert=\\lvert \\overrightarrow{BD}\\rvert$,则四边形$ABCD$的形状为 ________.\n\n【素养小结】 平面向量有关概念的四个关注点\n(1)相等向量具有传递性,非零向量的平行也具有传递性.\n(2)共线向量即为平行向量,它们均与起点和终点无关.\n(3)向量可以平移,平移后的向量与原向量是相等向量,解题时,不要把它与函数图象的移动混淆.\n(4)已知非零向量$\\boldsymbol{a}$,则$\\frac{\\boldsymbol{a}}{\\lvert \\boldsymbol{a}\\rvert}$是与$\\boldsymbol{a}$同方向的单位向量,$-\\frac{\\boldsymbol{a}}{\\lvert \\boldsymbol{a}\\rvert}$是与$\\boldsymbol{a}$反方向的单位向量.\n\n## 题型二 平面向量的线性运算\n考向1 向量加、减法的几何意义\n[例1] (1)已知$\\triangle ABC$的三个顶点$A,B,C$及平面内一点$P$满足$\\overrightarrow{PA}+\\overrightarrow{PB}=\\overrightarrow{PC}$,则点$P$在 （ ）\nA. $\\triangle ABC$的内部\nB. 线段$AB$上\nC. 直线$BC$上\nD. $\\triangle ABC$的外部\n(2)已知在边长为2的等边三角形$ABC$中,向量$\\boldsymbol{a},\\boldsymbol{b}$满足$\\overrightarrow{AB}=\\boldsymbol{a},\\overrightarrow{BC}=\\boldsymbol{a}+\\boldsymbol{b}$,则$\\lvert \\boldsymbol{b}\\rvert=$ （ ）\nA. 2\nB. $2\\sqrt{2}$\nC. $2\\sqrt{3}$\nD. 3\n\n【素养小结】 利用向量加、减法的几何意义解决问题的方法\n(1)根据两个向量的和与差,构造相应的平行四边形或三角形,再结合其他知识求解相关问题.\n(2)平面几何中如果出现平行四边形或可能构造出平行四边形或三角形的问题,可考虑利用向量知识来求解.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        371,
+        586,
+        499,
+        676
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/114-fig1.svg",
+      "kind": "source-trace",
+      "width": 221,
+      "height": 221,
+      "sourceDetail": "book/typeset/innovation/figures/114-fig1.webp",
+      "cropPixels": [
+        645,
+        1439,
+        866,
+        1660
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-3.png",
+      "traceSourceSha256": "c45c51cfc097213a45e32ccfc3ce3aad534dda3667a519d12e2b959eb3a51d85",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-3.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/114.webp",
+    "sha256": "4d259b41953bdf91a3caff3d0c9df91d227a74bdac0c1ef13004c3183e9ee170"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9208,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7799
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 10559
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

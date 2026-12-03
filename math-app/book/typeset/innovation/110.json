@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 110,
+  "kind": "transcription",
+  "markdown": "**题型二 三角形的“三线”问题**\n\n**考向1 三角形的中线**\n\n[例2] 已知 $\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$，$\\overrightarrow{AB}\\cdot\\overrightarrow{BC}=\\frac{a^2+c^2-b^2}{4\\cos B}$.\n\n(1)求 $B$；\n\n(2)若 $AC$ 边上的中线 $BD=2\\sqrt{3}$，且 $ac=8$，求 $\\triangle ABC$ 的周长.\n\n【素养小结】 三角形中线问题的处理策略\n\n如图1，在 $\\triangle ABC$ 中，$AD$ 为 $BC$ 边上的中线，已知 $AB,AC$ 及 $\\angle BAC$，求中线 $AD$ 长.\n\n![图1：三角形ABC及中线AD](figure:fig1)\n\n![图2：三角形ABC及辅助线](figure:fig2)\n\n(1)倍长中线：如图2，构造全等，再用余弦定理即可；\n\n(2)向量法：$\\overrightarrow{AD}=\\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{AC})$，平方即可；\n\n(3)余弦定理：邻补角的余弦值互为相反数，即 $\\cos\\angle ADB+\\cos\\angle ADC=0$.\n\n注意 若将条件“$AD$ 为 $BC$ 边上的中线”换为“$\\frac{BD}{CD}=\\lambda$”，则可以考虑方法(2)或方法(3).\n\n**考向2 三角形的角平分线**\n\n[例3]（2026·武汉模拟）记 $\\triangle ABC$ 的内角 $A$，$B,C$ 的对边分别为 $a,b,c$，已知 $\\cos B=\\frac{7}{9}$，$a=4$，\n\n角 $B$ 的平分线交 $AC$ 于点 $D$，且 $BD=3\\sqrt{2}$.\n\n(1)求 $CD$ 的长；\n\n(2)求 $\\triangle ABC$ 的面积.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        621,
+        154,
+        723,
+        223
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/110-fig1.svg",
+      "kind": "source-trace",
+      "width": 177,
+      "height": 171,
+      "sourceDetail": "book/typeset/innovation/figures/110-fig1.webp",
+      "cropPixels": [
+        1079,
+        377,
+        1256,
+        548
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-3.png",
+      "traceSourceSha256": "ebf98de9de373a2a002955a73073b6cb2552385b04a8fc0311ae45cc5713272b",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-3.png"
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        751,
+        124,
+        854,
+        224
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/innovation/figures/110-fig2.svg",
+      "kind": "source-trace",
+      "width": 179,
+      "height": 246,
+      "sourceDetail": "book/typeset/innovation/figures/110-fig2.webp",
+      "cropPixels": [
+        1305,
+        305,
+        1484,
+        551
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-crops-3.png",
+      "traceSourceSha256": "ccd9093c60efae60d57edd9422bbe35731e3f5dd95b3cbe610f2f27b7766dbcb",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "tracePreserveGray": false,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/remaining-round8/innovation-rendered-3.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/110.webp",
+    "sha256": "082ade0a6043dce422f33b97f5cbcceca030eb9cc2232ec1cbd375347b56b478"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 6247,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5665
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 7598
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

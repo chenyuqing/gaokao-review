@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 10,
+  "kind": "transcription",
+  "markdown": "## 拓展 9 三角形中线长公式\n\n人教 A 版必修第二册 $P_{53}$ $T_{15}$：\n\n$\\triangle ABC$ 的三边分别为 $a,b,c$，边 $BC,CA,AB$ 上的中线分别记为 $m_a,m_b,m_c$，则\n\n$$m_a=\\frac{1}{2}\\sqrt{2(b^2+c^2)-a^2},$$\n\n$$m_b=\\frac{1}{2}\\sqrt{2(a^2+c^2)-b^2},$$\n\n$$m_c=\\frac{1}{2}\\sqrt{2(a^2+b^2)-c^2}.$$\n\n三角形的中线是三角形的重要元素，其长度不但是数学的重要内容之一，也是高考试题中解三角形的主要考点。下面给出三种证明方法：\n\n证明：设 $D$ 为边 $BC$ 的中点，\n\n![三角形中线示意图](figure:fig1)\n\n方法一：余弦定理思想 1\n\n在 $\\triangle ABD$ 与 $\\triangle ABC$ 中利用公共角 $B$，\n\n$$m_a^2=\\left(\\frac{a}{2}\\right)^2+c^2-2\\times\\frac{a}{2}\\times c\\cos B=\\frac{a^2}{4}+c^2-ac\\cdot\\frac{a^2+c^2-b^2}{2ac}=\\frac{2(b^2+c^2)-a^2}{4}.$$\n\n所以 $m_a=\\frac{1}{2}\\sqrt{2(b^2+c^2)-a^2}$.\n\n方法二：余弦定理思想 2\n\n在 $\\triangle ABD$ 与 $\\triangle ACD$ 中，利用 $\\angle ADB$ 与 $\\angle ADC$ 互补，\n\n$$c^2=m_a^2+\\left(\\frac{a}{2}\\right)^2-2m_a\\cdot\\frac{a}{2}\\cos\\angle ADB,\\quad ①$$\n\n$$b^2=m_a^2+\\left(\\frac{a}{2}\\right)^2-2m_a\\cdot\\frac{a}{2}\\cos\\angle ADC,\\quad ②$$\n\n①+②得 $b^2+c^2=2m_a^2+\\frac{a^2}{2}$.\n\n所以 $m_a=\\frac{1}{2}\\sqrt{2(b^2+c^2)-a^2}$.\n\n方法三：向量思想\n\n由于 $\\overrightarrow{AD}=\\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{AC})$，\n\n因此 $\\lvert\\overrightarrow{AD}\\rvert^2=\\frac{1}{4}(\\lvert\\overrightarrow{AB}\\rvert^2+\\lvert\\overrightarrow{AC}\\rvert^2+2\\overrightarrow{AB}\\cdot\\overrightarrow{AC})$，\n\n即 $m_a^2=\\frac{1}{4}(c^2+b^2+2\\overrightarrow{AB}\\cdot\\overrightarrow{AC})$. ①\n\n又 $\\overrightarrow{AC}-\\overrightarrow{AB}=\\overrightarrow{BC}$，\n\n故 $\\lvert\\overrightarrow{AC}\\rvert^2+\\lvert\\overrightarrow{AB}\\rvert^2-2\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=\\lvert\\overrightarrow{BC}\\rvert^2$.\n\n即 $b^2+c^2-2\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=a^2$. ②\n\n将②代入①得 $m_a^2=\\frac{2(b^2+c^2)-a^2}{4}$,\n\n所以 $m_a=\\frac{1}{2}\\sqrt{2(b^2+c^2)-a^2}$.\n\n同理可证 $m_b=\\frac{1}{2}\\sqrt{2(a^2+c^2)-b^2}$,\n\n$$m_c=\\frac{1}{2}\\sqrt{2(a^2+b^2)-c^2}.$$\n\n### 典例剖析\n\n【典例】（2023·新课标Ⅱ卷节选）记$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c$，已知$\\triangle ABC$面积为$\\sqrt3$，$D$为$BC$的中点，且$AD=1$. 若$b^2+c^2=8$，求$b,c$.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        354,
+        383,
+        495,
+        451
+      ],
+      "caption": "三角形ABC及中线AD示意图",
+      "src": "book/typeset/extension/figures/010-fig1.svg",
+      "kind": "source-trace",
+      "width": 244,
+      "height": 168,
+      "sourceDetail": "book/typeset/extension/figures/010-fig1.webp",
+      "cropPixels": [
+        615,
+        940,
+        859,
+        1108
+      ],
+      "cropVersion": 4,
+      "sourceRegionReviewed": true,
+      "sourceReviewDate": "2026-12-03",
+      "sourceReviewEvidence": "tmp/typeset/review-detail/extension-round7/edge-fixes.png",
+      "traceSourceSha256": "43f267f862a6dbd0dffea63c30f2f84af81b7bec5ef4ac30341e9dd6b5c6c722",
+      "traceVersion": 2,
+      "traceThresholdConstant": 6,
+      "vectorOutputReviewed": true,
+      "vectorReviewDate": "2026-12-03",
+      "vectorReviewEvidence": "tmp/typeset/review-detail/extension-round7/rendered-0.png"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/010.webp",
+    "sha256": "9096f738a2959f44d9e4246448b830b1945b591919e2e64beb1c62a4e06d7be3"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 16203,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 17554
+    }
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "note": "原页教材出处为人教A版必修第二册P53 T15，原转录33错误。"
+      },
+      {
+        "date": "2026-12-03",
+        "note": "逐幅按源页重新定位配图，核对标签、完整边界、连线和实虚线；裁剪证据在各图sourceReviewEvidence。照片保留源图，线稿按源笔画矢量化，输出另行核对。"
+      }
+    ]
+  }
+}

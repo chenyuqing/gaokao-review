@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 53,
+  "kind": "transcription",
+  "markdown": "**第5讲 复 数**\n\n**A 基础达标**\n\n1. 设 $m\\in\\mathbf{R}$, 若复数 $z_1=-2+\\mathrm{i}$ 的虚部与复数 $z_2=m+m\\mathrm{i}$ 的虚部相等, 则 $z_1z_2=$ （ ）\n\nA. $-3+\\mathrm{i}$    B. $-1-\\mathrm{i}$\n\nC. $3-\\mathrm{i}$    D. $-3-\\mathrm{i}$\n\n2. (2026·合肥质检)在复平面内, 复数 $z$ 对应的点的坐标是 $(-1,2)$, 则复数 $\\frac{5\\mathrm{i}}{z}$ 的虚部是 （ ）\n\nA. $-1$    B. $1$    C. $-2$    D. $2$\n\n3. (2025·湖北十一校联考)设复数 $z=1+\\mathrm{i}$($\\mathrm{i}$为虚数单位), $z$ 的共轭复数是 $\\overline{z}$, 则 $\\frac{2-2\\overline{z}}{z}=$ （ ）\n\nA. $-1+\\mathrm{i}$    B. $-1-\\mathrm{i}$\n\nC. $1+\\mathrm{i}$    D. $1-\\mathrm{i}$\n\n4. (2026·晋中质检)若 $(m-\\mathrm{i})^2=3+4\\mathrm{i}$($m\\in\\mathbf{R}$), 则 $\\lvert 2+m\\mathrm{i}\\rvert=$ （ ）\n\nA. $\\sqrt{2}$    B. $2$\n\nC. $2\\sqrt{2}$    D. $4$\n\n5. (2026·安阳模拟)若复数 $z$ 满足 $\\lvert z-1\\rvert=2$, 则在复平面内, 复数 $z$ 所对应的点组成的图形的周长为 （ ）\n\nA. $\\pi$    B. $2\\pi$    C. $3\\pi$    D. $4\\pi$\n\n6. (2026·湖南月考)已知 $3+\\mathrm{i}$ 是关于 $x$ 的方程 $x^2-ax+b=0$ 的一个根, $a,b\\in\\mathbf{R}$, 则 $a+b=$ （ ）\n\nA. $-16$    B. $16$\n\nC. $-4$    D. $4$\n\n7. (2026·杭州月考)欧拉公式 $e^{\\mathrm{i}\\theta}=\\cos\\theta+\\mathrm{i}\\sin\\theta$ 是由瑞士著名数学家欧拉创立, 将其中的 $\\theta$ 取 $\\pi$ 就得到了欧拉恒等式, 数学家评价它是“上帝创造的公式”. 已知复数 $z$ 满足 $\\lvert z\\rvert=\\frac{1}{2}$, 则 $\\lvert z-e^{\\mathrm{i}\\pi}\\rvert$ 的最大值为 （ ）\n\nA. $\\frac{1}{2}$    B. $1$    C. $\\frac{5}{4}$    D. $\\frac{3}{2}$\n\n8. (多选)(2025·十堰一诊)已知虚数 $z$ 满足 $z^2=\\overline{z}$, 则 （ ）\n\nA. $z$ 的实部为 $-\\frac{1}{2}$    B. $z$ 的虚部为 $\\frac{\\sqrt{3}}{2}$\n\nC. $\\lvert z\\rvert=1$    D. $z$ 可能为纯虚数\n\n9. (多选)已知复数 $z_1=\\sqrt{3}+\\mathrm{i}$, $z_2=x+y\\mathrm{i}$($x,y\\in\\mathbf{R}$), 在复平面内, $z_1,z_2$ 对应的向量分别为 $\\overrightarrow{OZ_1},\\overrightarrow{OZ_2}$ ($O$为坐标原点), 则下列说法中正确的是 （ ）\n\nA. $\\lvert z_1\\rvert=2$\n\nB. 若 $\\overrightarrow{OZ_1}\\parallel\\overrightarrow{OZ_2}$, 则 $\\sqrt{3}x+y=0$\n\nC. 若 $\\overrightarrow{OZ_1}\\perp\\overrightarrow{OZ_2}$, 则 $z_1z_2=0$\n\nD. 若 $\\lvert z_1-z_2\\rvert=\\sqrt{3}$, 则 $\\lvert z_2\\rvert$ 的最大值为 $2+\\sqrt{3}$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/053.webp",
+    "sha256": "720680b5992ff8d42396a13b0a684e1df75e750c2dad210ac1e8b5963ad9ae4b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 8174,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9525
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

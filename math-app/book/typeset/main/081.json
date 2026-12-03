@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 81,
+  "kind": "transcription",
+  "markdown": "**类型一 经典不等式在比较大小中的应用**\n\n**例1** 已知 $a=1.01,b=e^{0.01},c=\\sqrt{1.02}$，则 $a,b,c$ 的大小关系为（　　）\nA. $a>b>c$\nB. $a>c>b$\nC. $b>a>c$\nD. $b>c>a$\n\n**类型二 经典不等式在证明不等式中的应用**\n\n**例2** 已知函数 $f(x)=\\ln x-a(x-1),a>0$.\n(1)若函数 $f(x)$ 在 $(1,+\\infty)$ 上单调递减，求实数 $a$ 的取值范围；\n(2)在(1)的条件下，当 $n\\in\\mathbf{N}^*$ 时，证明：\n$$(1+\\frac{1}{2})(1+\\frac{1}{2^2})(1+\\frac{1}{2^3})\\cdots(1+\\frac{1}{2^n})<e$$\n（其中 $e$ 为自然对数的底数）.\n\n**【技法点拨】** (1)使用经典不等式放缩时，需先证明所用的经典不等式（如 $e^x\\ge x+1$ 等），并在解答中注明取等条件.\n(2)放缩方向需根据题目要求选择，确保放缩后不等式的方向与原题一致.\n(3)若题目中函数形式复杂，可尝试通过换元、变形等方法将其转化为适合放缩的形式.\n\n**☑训练** 1.若 $e^a=\\ln b=c$，则 $a,b,c$ 的大小关系为（　　）\nA. $a<b<c$\nB. $a<c<b$\nC. $c<b<a$\nD. $b<a<c$\n\n2.已知函数 $f(x)=x^2+x-\\ln x$. 证明：对任意的 $x>0$，$f(x)+e^x>x^2+x+2$.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/081.webp",
+    "sha256": "08af0e18de1a1a9fff73937ec35972f194c4ba0a315ac24a62621e79bfd9e17f"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 3094,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 4445
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

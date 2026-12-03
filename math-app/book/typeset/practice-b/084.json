@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 84,
+  "kind": "transcription",
+  "markdown": "**B 综合运用**\n\n10. (2025·重庆一诊)已知直线 $y=b$ 与双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的两条渐近线围成的三角形面积为 $4$，则双曲线 $C$ 的焦距的最小值为 (    )\nA. $2$    B. $2\\sqrt{2}$    C. $4$    D. $4\\sqrt{2}$\n\n11. (2026·临沂模拟)已知 $F_1,F_2$ 分别为双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的左、右焦点，$P$ 为 $C$ 左支上一点，满足 $\\angle F_1PF_2=\\frac{\\pi}{3}$，$PF_2$ 与 $C$ 的右支交于点 $Q$，若 $\\angle F_1QF_2=\\frac{2\\pi}{3}$，则 $C$ 的离心率为 (    )\nA. $\\sqrt{3}$    B. $\\sqrt{5}$    C. $\\sqrt{6}$    D. $\\sqrt{7}$\n\n12. (多选)(2025·全国二卷)双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的左、右焦点分别为 $F_1,F_2$，左、右顶点分别为 $A_1,A_2$，以 $F_1F_2$ 为直径的圆与 $C$ 的一条渐近线交于 $M,N$ 两点，且 $\\angle NA_1M=\\frac{5\\pi}{6}$，则 (    )\nA. $\\angle A_1MA_2=\\frac{\\pi}{6}$\nB. $\\lvert MA_1\\rvert=2\\lvert MA_2\\rvert$\nC. $C$ 的离心率为 $\\sqrt{13}$\nD. 当 $a=\\sqrt{2}$ 时，四边形 $NA_1MA_2$ 的面积为 $8\\sqrt{3}$\n\n13. (15分)已知双曲线 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的右焦点为 $F(c,0)$.\n(1)若双曲线的一条渐近线方程为 $y=x$ 且 $c=2$，求双曲线的方程；(5分)\n(2)以原点 $O$ 为圆心，$c$ 为半径作圆，该圆与双曲线在第一象限的交点为 $A$，过点 $A$ 作圆的切线，斜率为 $-\\sqrt{3}$，求双曲线的离心率.(10分)\n\n**C 素养提升**\n\n14. (2026·新乡、驻马店模拟)若双曲线 $C_1$ 与双曲线 $C_2$ 的渐近线相同，则称双曲线 $C_1$ 与双曲线 $C_2$ 为“共渐双曲线”.设 $M$ 为双曲线 $C_1:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 右支上一点，$A,F$ 分别为双曲线 $C_1$ 的左顶点和右焦点，$\\triangle MAF$ 为等边三角形，双曲线 $C_1$ 与双曲线 $C_2:\\frac{y^2}{m^2}-\\frac{x^2}{n^2}=1(m>0,n>0)$ 为“共渐双曲线”，且双曲线 $C_2$ 的焦距为 $16$，则双曲线 $C_2$ 的标准方程是 (    )\nA. $\\frac{y^2}{30}-\\frac{x^2}{2}=1$    B. $\\frac{y^2}{2}-\\frac{x^2}{30}=1$\nC. $\\frac{y^2}{60}-\\frac{x^2}{4}=1$    D. $\\frac{y^2}{4}-\\frac{x^2}{60}=1$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/084.webp",
+    "sha256": "a329fc161c169b69e57878e87589a4e52a6469ed00b3d064dd74edf87707208a"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 7444,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 8795
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

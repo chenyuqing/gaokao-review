@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-topic-8",
+  "markdown": "# 拓展8 声音的合成（PDF第9页）独立解答\n\n说明：本讲只处理“拓展8 声音的合成”的典例与两个尝试练习。PDF第9页页首的函数性质、解三角形残题属于上一讲，不纳入；PDF第10页拓展9也不纳入本节。\n\n## 【典例】\n\n**题干**：二和弦可表示为 $f(x)=\\sin 2x+\\sin 3x$，判断函数 $y=f(x)$ 的图象大致为原图中的哪一项。\n\n**结论**：选 A。\n\n**推导**：\n\n1. $f(-x)=\\sin(-2x)+\\sin(-3x)=-(\\sin2x+\\sin3x)=-f(x)$，故 $f(x)$ 为奇函数，图象关于原点中心对称，且 $f(0)=0$。\n\n2. $f'(x)=2\\cos2x+3\\cos3x$，所以 $f'(0)=5>0$，即原点右侧附近函数值由 $0$ 递增为正。\n\n3. 取关键点：$f\\left(\\frac{\\pi}{6}\\right)=\\sin\\frac{\\pi}{3}+\\sin\\frac{\\pi}{2}=1+\\frac{\\sqrt3}{2}>0$；$f\\left(\\frac{\\pi}{3}\\right)=\\frac{\\sqrt3}{2}>0$；$f\\left(\\frac{2\\pi}{5}\\right)=\\sin\\frac{4\\pi}{5}+\\sin\\frac{6\\pi}{5}=0$；$f\\left(\\frac{\\pi}{2}\\right)=\\sin\\pi+\\sin\\frac{3\\pi}{2}=-1$。因此右侧先出现较高正峰，随后过零转负，并在 $\\frac{\\pi}{2}$ 处达到 $-1$。\n\n原图四个选项中只有 A 同时符合过原点、关于原点中心对称、原点附近上升以及右侧先正峰后过零转负；B、C、D 在 $y$ 轴处出现峰或谷，与 $f(0)=0$ 且为奇函数不符，故排除。\n\n## 【尝试练习1】（多选）\n\n**题干**：目标噪声 $f(x)=\\frac34\\sin\\left(\\frac23x-\\frac{\\pi}{6}\\right)$，选出可作为降噪模拟声的函数。\n\n**结论**：A、B。\n\n**推导**：\n\n降噪要求同频率、同振幅且相位差为 $\\pi$ 的奇数倍，等价于模拟声 $g(x)=-f(x)$。\n\nA：$g(x)=-\\frac34\\sin\\left(\\frac23x-\\frac{\\pi}{6}\\right)=-f(x)$，正确。\n\nB：$g(x)=\\frac34\\cos\\left(\\frac23x+\\frac{\\pi}{3}\\right)=\\frac34\\sin\\left(\\frac23x+\\frac{\\pi}{3}+\\frac{\\pi}{2}\\right)=\\frac34\\sin\\left(\\frac23x+\\frac{5\\pi}{6}\\right)$。而 $-f(x)=\\frac34\\sin\\left(\\frac23x-\\frac{\\pi}{6}+\\pi\\right)=\\frac34\\sin\\left(\\frac23x+\\frac{5\\pi}{6}\\right)$，故 B 正确。\n\nC：$g(x)=\\frac34\\cos\\frac23x=\\frac34\\sin\\left(\\frac23x+\\frac{\\pi}{2}\\right)$，其相位与 $-f$ 的相位相差 $-\\frac{\\pi}{3}$，不是 $\\pi$ 的整数倍，错误。\n\nD：$g(x)=\\frac34\\cos\\left(\\frac23x-\\frac{\\pi}{6}\\right)=\\frac34\\sin\\left(\\frac23x+\\frac{\\pi}{3}\\right)$，其相位与 $-f$ 的相位相差 $-\\frac{\\pi}{2}$，不是 $\\pi$ 的整数倍，错误。\n\n## 【尝试练习2】\n\n**题干**：$f_1(x)=\\sin x$，$f_2(x)=\\sin x+\\frac12\\sin2x$，求 $F(x)=f_1(x)+f_2\\left(x+\\frac{\\pi}{2}\\right)$ 的值域。\n\n**结论**：值域为 $\\left[-\\sqrt2-\\frac12,\\,1\\right]$。\n\n**推导**：\n\n$$F(x)=\\sin x+\\sin\\left(x+\\frac{\\pi}{2}\\right)+\\frac12\\sin\\left(2x+\\pi\\right)=\\sin x+\\cos x-\\frac12\\sin2x.$$\n\n令 $t=\\sin x+\\cos x$，则 $t\\in[-\\sqrt2,\\sqrt2]$，且 $\\sin2x=2\\sin x\\cos x=t^2-1$。于是\n\n$$F=-\\frac12t^2+t+\\frac12=1-\\frac12(t-1)^2.$$\n\n二次函数在 $t=1$ 处取最大值 $1$，且 $t=1$ 在 $[-\\sqrt2,\\sqrt2]$ 内，可以取到。比较端点：$F(\\sqrt2)=\\sqrt2-\\frac12$，$F(-\\sqrt2)=-\\sqrt2-\\frac12$。故最小值在 $t=-\\sqrt2$ 处取得，值域为 $\\left[-\\sqrt2-\\frac12,\\,1\\right]$。\n\n**取值限制校验**：$t=1$ 时如 $x=0$ 可取；$t=-\\sqrt2$ 时如 $x=\\frac{5\\pi}{4}$ 可取，因此两个端点和最大值均可实际取到。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "PDF第9页:典例",
+    "PDF第9页:尝试练习1",
+    "PDF第9页:尝试练习2"
+  ],
+  "checks": [
+    "典例独立计算：$f(-x)=-f(x)$，$f(0)=0$，$f'(0)=5>0$，$f(\\pi/6)=1+\\sqrt3/2$，$f(\\pi/3)=\\sqrt3/2$，$f(2\\pi/5)=0$，$f(\\pi/2)=-1$，与原图 A 的关键点变化一致。",
+    "降噪题独立计算：要求 $g=-f$；A 直接为 $-f$，B 化为 $\\frac34\\sin(\\frac23x+\\frac{5\\pi}{6})=-f$；C、D 与 $-f$ 的相位差分别为 $-\\pi/3$、$-\\pi/2$，均非 $\\pi$ 的奇数倍。",
+    "尝试练习2独立计算：$t=\\sin x+\\cos x\\in[-\\sqrt2,\\sqrt2]$，$F=1-\\frac12(t-1)^2$，在 $t=1$ 取最大值 $1$，在 $t=-\\sqrt2$ 取最小值 $-\\sqrt2-\\frac12$，且两端点均可取到，故值域为闭区间 $\\left[-\\sqrt2-\\frac12,1\\right]$。"
+  ],
+  "source": {
+    "digest": "648812f949cbd9e639aaf7b3589597e7992b11049c90f0f4533ae9d229619fa7",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 9,
+        "sha256": "76cd9c28d0c5a9f545dace9b625aef8306dcf123c60402b1795f05a33b6bc59e"
+      },
+      {
+        "volume": "extension",
+        "page": 10,
+        "sha256": "9096f738a2959f44d9e4246448b830b1945b591919e2e64beb1c62a4e06d7be3"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 13023,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 4001,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 17024
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 6930,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 5599,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 12529
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [],
+    "unresolved": [],
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "method": "adjacent-chapter-reference-correction",
+        "previousDigest": "3f7a6ab573d21c7ebd522d265e69d24ecb8726536bd88d29dd5ab14a597fed80",
+        "currentDigest": "648812f949cbd9e639aaf7b3589597e7992b11049c90f0f4533ae9d229619fa7",
+        "note": "唯一源变更为第10页拓展9的教材出处P33纠正为P53；拓展8的典例及两道练习均在第9页且内容未变，保留既有复核。"
+      }
+    ]
+  }
+}

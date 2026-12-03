@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 8,
+  "kind": "transcription",
+  "markdown": "12. 已知 $x,y$ 为正实数，则 $\\frac{y}{x}+\\frac{16x}{2x+y}$ 的最小值为（  ）\n\nA. $4$\nB. $5$\nC. $6$\nD. $8$\n\n13. ($13$ 分)甲、乙两地相距 $1\\,000\\ \\mathrm{km}$，货车从甲地匀速行驶到乙地，速度不得超过 $80\\ \\mathrm{km/h}$。已知货车每小时的运输成本(单位:元)由可变成本和固定成本组成，可变成本是速度平方的 $\\frac{1}{4}$，固定成本为 $a$ 元。\n($1$)将全程运输成本 $y$(单位:元)表示为速度 $v$(单位:$\\mathrm{km/h}$)的函数，并指出这个函数的定义域；($5$ 分)\n($2$)为了使全程运输成本最低，货车应以多大的速度行驶？($8$ 分)\n\nC 素养提升\n\n14. ($15$ 分)($2026$·上海市期中)设正实数 $x,y,z$ 满足 $x^2-3xy+4y^2-z=0$，当 $\\frac{xy}{z}$ 取得最大值时，求 $\\frac{2}{x}+\\frac{1}{y}-\\frac{2}{z}$ 的最大值。",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/008.webp",
+    "sha256": "1b75514920fa9a3bfe51549517f7472fd4d4657c74400c4e339f1b0dc9c39331"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 3481,
+      "completion_tokens_details": {
+        "reasoning_tokens": 3159
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 7949
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

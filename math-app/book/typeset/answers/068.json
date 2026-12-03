@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 68,
+  "kind": "transcription",
+  "markdown": "[训练]\n1.解析:选C.由椭圆$\\frac{x^2}{4}+\\frac{y^2}{3}=1$可得$F(-1,0)$,设$P(x,y)$,$-2\\leq x\\leq2$,则$\\overrightarrow{OP}\\cdot\\overrightarrow{FP}=x^2+x+y^2=x^2+x+3\\left(1-\\frac{x^2}{4}\\right)=\\frac{1}{4}x^2+x+3=\\frac{1}{4}(x+2)^2+2$,$-2\\leq x\\leq2$,则当且仅当$x=2$时,$\\overrightarrow{OP}\\cdot\\overrightarrow{FP}$取得最大值6.\n\n2.解析:选A.由题意可得$|AB|=\\frac{2b^2}{a}$,即$|AF_2|=\\frac{b^2}{a}$.因为$\\triangle ABF_1$为钝角三角形,所以$\\angle AF_1F_2>45^\\circ$,可得$|F_1F_2|<\\frac{b^2}{a}$,即$2c<\\frac{b^2}{a}$,即$b^2>2ac$.由$b^2=a^2-c^2$,可得$a^2-c^2>2ac$,即$c^2+2ac-a^2<0$,即$e^2+2e-1<0$,且$0<e<1$,解得$0<e<\\sqrt2-1$.\n\n第6讲 双曲线\n\n必备知识 自主排查\n\n【知识梳理】\n①$F_1,F_2$ ②$|F_1F_2|$ ③$F_1(-c,0),F_2(c,0)$ ④$F_1(0,-c),F_2(0,c)$ ⑤$2c$ ⑥原点 ⑦$A_1,A_2$ ⑧$2a$ ⑨$B_1,B_2$ ⑩$2b$ ⑪$a$ ⑫$b$ ⑬$(1,+\\infty)$ ⑭$y=\\pm\\frac{b}{a}x$ ⑮$y=\\pm\\frac{a}{b}x$ ⑯$a^2+b^2$\n\n【自我诊断】\n1.(1)$\\times$ (2)$\\times$ (3)$\\surd$ (4)$\\surd$\n2.解析:选D.由双曲线的定义知,点M的轨迹是双曲线的右支,故排除A,C.又由题意可知焦点在x轴上,且$c=5,a=3$,所以$b=\\sqrt{c^2-a^2}=4$,故点M的轨迹方程为$\\frac{x^2}{9}-\\frac{y^2}{16}=1(x\\geq3)$.\n3.解析:选D.设双曲线C的实轴长为2a,虚轴长为2b,焦距为2c.由题意知$2b=\\sqrt7\\times2a$,即$b=\\sqrt7a$,则$b^2=7a^2$.又$a^2+b^2=c^2$,所以$c^2-a^2=7a^2$,即$c^2=8a^2$,得C的离心率$e=\\frac{c}{a}=2\\sqrt2$.\n4.解析:选BC.由双曲线方程$\\frac{x^2}{16}-\\frac{y^2}{9}=1$,得$a=4,b=3,c=\\sqrt{16+9}=5$.又焦点在x轴上,所以焦点坐标为$(\\pm5,0)$,A错误;所以虚轴长为$2b=6$,B正确;焦距为$2c=10$,C正确;渐近线方程为$y=\\pm\\frac{b}{a}x=\\pm\\frac34x$,D错误.\n5.解析:根据题意,设双曲线方程为$\\frac{x^2}{9}-\\frac{y^2}{16}=\\lambda(\\lambda\\neq0)$,将点$(-3,2\\sqrt3)$代入双曲线方程,解得$\\lambda=\\frac14$,所以所求双曲线方程为$\\frac{4x^2}{9}-\\frac{y^2}{4}=1$.\n答案:$\\frac{4x^2}{9}-\\frac{y^2}{4}=1$\n\n核心考点 师生共研\n\n[考点一]\n【例1】【解析】由题设,双曲线的实半轴长$a=1$,且$|F_1F_2|=2\\sqrt2$,因为$|PF_1|=2|PF_2|$,故P在右支上且$|PF_1|-|PF_2|=2$,故$|PF_1|=4,|PF_2|=2$,由余弦定理的推论可得,\n$$\\cos\\angle F_1PF_2=\\frac{|PF_1|^2+|PF_2|^2-|F_1F_2|^2}{2|PF_1||PF_2|}=\\frac{16+4-8}{2\\times4\\times2}=\\frac34.$$\n【答案】C\n\n[训练]\n1.解析:选C.如图所示,设双曲线的右焦点为$F_2$,连接$PF_2$,由题意,双曲线上的点$P_1,P_2$关于y轴对称,根据双曲线的对称性,可得$|P_1F_1|=|P_2F_2|$,所以$|P_2F_1|-|P_1F_1|=|P_2F_1|-|P_2F_2|=2a=2\\times3=6$.\n![双曲线对称点示意图](figure:fig1)\n\n2.解析:选B.设两圆分别为圆$A:x^2+y^2=1$以及圆$B:x^2+y^2-6x+7=0$,整理得$(x-3)^2+y^2=2$,设动圆圆心为$M(x,y)$,半径为$r$,则$\\begin{cases}|MA|=1+r,\\\\|MB|=\\sqrt2+r,\\end{cases}$于是$|MB|-|MA|=\\sqrt2-1<|AB|$,即差为定值,因此动圆M的圆心轨迹是双曲线的一支.\n\n[考点二]\n【例2】【解析】(1)因为双曲线C的一个焦点是$F(0,2)$,设双曲线方程为$\\frac{y^2}{a^2}-\\frac{x^2}{b^2}=1(a>0,b>0)$,则双曲线的渐近线方程为$y=\\pm\\frac{a}{b}x$.\n所以$\\begin{cases}c=2,\\\\\\frac{a}{b}=\\sqrt3,\\\\c=\\sqrt{a^2+b^2},\\end{cases}$解得$\\begin{cases}a=\\sqrt3,\\\\b=1,\\\\c=2,\\end{cases}$所以C的方程是$\\frac{y^2}{3}-x^2=1$.\n(2)由题意知$e=\\frac{c}{a}=\\sqrt{1+\\left(\\frac{b}{a}\\right)^2}=\\frac{\\sqrt5}{2}$,解得$a=2b$,当焦点在x轴上时,设双曲线的标准方程为$\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$,因为点$(2,2\\sqrt5)$在该双曲线上,所以$\\frac{4}{a^2}-\\frac{20}{b^2}=1$,即$\\frac{4}{4b^2}-\\frac{20}{b^2}=1$,此方程无解;\n当焦点在y轴上时,设双曲线的标准方程为$\\frac{y^2}{a^2}-\\frac{x^2}{b^2}=1(a>0,b>0)$,因为点$(2,2\\sqrt5)$在该双曲线上,所以$\\frac{20}{a^2}-\\frac{4}{b^2}=1$,即$\\frac{20}{4b^2}-\\frac{4}{b^2}=1$,解得$b=1$,所以$a=2$,所以该双曲线的标准方程为$\\frac{y^2}{4}-x^2=1$.\n【答案】(1)D (2)$\\frac{y^2}{4}-x^2=1$\n\n[训练]\n1.解析:选B.因为双曲线的实轴在x轴上且一个焦点在直线$x-4y+2\\sqrt2=0$上,故令$y=0$得$x=-2\\sqrt2$,即$c=2\\sqrt2$.又因为$a=b$且$a^2+b^2=c^2$,所以$a^2=b^2=4$,所以该双曲线的方程是$\\frac{x^2}{4}-\\frac{y^2}{4}=1$,即$x^2-y^2=4$.\n2.解析:选D.由题意,设双曲线C的方程为$\\frac{y^2}{a^2}-\\frac{x^2}{b^2}=1(a>0,b>0)$,由题意可知$a=\\frac12$,由于$PF_1\\perp PF_2$,$|PF_1|\\cdot|PF_2|=4$,\n故$\\begin{cases}|PF_1|-|PF_2|=2a=1,\\\\|PF_1|^2+|PF_2|^2=4c^2,\\end{cases}$解得$c=\\frac32$,\n故$b=\\sqrt{c^2-a^2}=\\sqrt2$,\n故双曲线方程为$4y^2-\\frac{x^2}{2}=1$.\n\n[考点三]\n【例3】【解析】如图,因为$|F_1O|=3|OM|$,\n所以$\\tan\\angle PF_1F_2=\\frac13$.\n又$PF_1\\perp PF_2$,所以$\\frac{|PF_2|}{|PF_1|}=\\frac13$,且$|PF_1|-|PF_2|=2a$,所以$|PF_1|=3a,|PF_2|=a$.\n又$|PF_1|^2+|PF_2|^2=|F_1F_2|^2$,即$9a^2+a^2=4c^2$,故$5a^2=2c^2$,所以$\\frac{b^2}{a^2}=\\frac{c^2}{a^2}-1=\\frac32$,所以双曲线的渐近线方程为$y=\\pm\\frac{b}{a}x=\\pm\\frac{\\sqrt6}{2}x$.\n![双曲线渐近线与焦点示意图](figure:fig2)\n【答案】A\n\n【例4】【解析】(1)因为双曲线$C:\\frac{x^2}{a^2}-\\frac{y^2}{4}=1(a>0)$的焦距为$2\\sqrt5$,所以$2c=2\\sqrt5$,即$c=\\sqrt5$.又$c^2=a^2+b^2$,即$5=a^2+4$,解得$a=1$,所以C的离心率$e=\\frac{c}{a}=\\sqrt5$.\n(2)根据双曲线定义知,$\\triangle ABF_1$的周长为$4a+2|AB|$.所以$4a+2|AB|=10a$,\n所以$|AB|=3a$,又$|AB|\\geq\\frac{2b^2}{a}$,\n所以$3a\\geq\\frac{2b^2}{a}$,即$3a^2\\geq2b^2=2(c^2-a^2)$,即$5a^2\\geq2c^2$,\n解得$1<e\\leq\\frac{\\sqrt{10}}{2}$,故双曲线离心率的取值范围为$\\left(1,\\frac{\\sqrt{10}}{2}\\right]$.\n![双曲线焦点三角形示意图](figure:fig3)\n【答案】(1)C (2)D\n\n[训练]\n1.解析:选B.由题知$\\frac{\\sqrt{a^2+b^2}}{a}=\\sqrt{1+\\left(\\frac{b}{a}\\right)^2}=\\frac54$,所以$\\frac{b}{a}=\\frac34$,易知双曲线$E_2$的右焦点为$(5,0)$,所以$a=5,b=\\frac{15}{4}$,则双曲线$E_1$的虚轴长$2b=\\frac{15}{2}$.\n2.解析:易知双曲线的渐近线方程为$y=\\pm\\frac{b}{a}x$,\n故可设$l$的方程为$y=\\frac{b}{a}(x-a)$,即$bx-ay-ab=0$,由题意可得$\\frac{|-ab|}{\\sqrt{(-a)^2+b^2}}=\\frac{\\sqrt2}{3}c$,\n所以$\\frac{a^2b^2}{a^2+b^2}=\\frac{2}{9}c^2$,即$\\frac{a^2(c^2-a^2)}{c^2}=\\frac{2}{9}c^2$,\n化简可得$(2c^2-3a^2)(c^2-3a^2)=0$,可得$\\frac{c^2}{a^2}=3$或$\\frac{c^2}{a^2}=\\frac32$,又$b>a>0$,所以$\\frac{c^2}{a^2}=\\frac{a^2+b^2}{a^2}=1+\\frac{b^2}{a^2}>2$,所以$\\frac{c^2}{a^2}=3$,故$e=\\sqrt3$.\n答案:$\\sqrt3$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        330,
+        80,
+        445,
+        145
+      ],
+      "caption": "双曲线对称点示意图",
+      "src": "book/typeset/answers/figures/068-fig1.webp",
+      "kind": "source-detail",
+      "width": 200,
+      "height": 160
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        890,
+        80,
+        965,
+        145
+      ],
+      "caption": "双曲线渐近线与焦点示意图",
+      "src": "book/typeset/answers/figures/068-fig2.webp",
+      "kind": "source-detail",
+      "width": 130,
+      "height": 160
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        890,
+        270,
+        965,
+        335
+      ],
+      "caption": "双曲线焦点三角形示意图",
+      "src": "book/typeset/answers/figures/068-fig3.webp",
+      "kind": "source-detail",
+      "width": 130,
+      "height": 160
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/068.webp",
+    "sha256": "ef5e736d9ddb1d302f8e098c32c3c5f6b39529a97f6063f9a4eb994477aad69f"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 15948,
+      "completion_tokens_details": {
+        "reasoning_tokens": 12670
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1152
+      },
+      "total_tokens": 17299
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

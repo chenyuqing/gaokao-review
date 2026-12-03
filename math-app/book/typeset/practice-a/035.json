@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 35,
+  "kind": "transcription",
+  "markdown": "周测六\n\n（满分：$100$分  时间：$80$分钟）\n\n一、单项选择题（本题共$6$小题，每小题$5$分，共$30$分。在每小题给出的四个选项中，只有一项是符合题目要求的。）\n\n1. 已知$a$是实数，$x\\in[1,4]$，则“$a\\le\\frac{5}{2}$”是“$x+\\frac{1}{x+1}-a\\ge0$恒成立”的（   ）\n\nA. 充分不必要条件\n\nB. 必要不充分条件\n\nC. 充要条件\n\nD. 既不充分也不必要条件\n\n2. 函数$f(x)=\\frac{\\mathrm{e}^x}{x}+x^2-2x-a\\ (x>0)$，若恒有$f(x)\\ge0$，则$a$的取值范围是（   ）\n\nA. $(e,+\\infty)$\n\nB. $[e-1,+\\infty)$\n\nC. $(-\\infty,e-1]$\n\nD. $(-\\infty,0]$\n\n3. 若函数$f(x)=2x^3-6x+m$有三个零点，则实数$m$的取值范围是（   ）\n\nA. $(-4,4)$\n\nB. $[-4,4]$\n\nC. $(-\\infty,-4]\\cup[4,+\\infty)$\n\nD. $(-\\infty,-4)\\cup(4,+\\infty)$\n\n4. （$2025\\cdot$抚顺六校协作体检测）已知函数$f(x)=\\mathrm{e}^x-\\frac{1}{2}x^2-(1+a)x$，若对任意两个不相等的实数$x_1,x_2$，都有$\\frac{f(x_1)-f(x_2)}{x_1-x_2}>-1$，则$a$的最大值为（   ）\n\nA. $\\frac{1}{2}$\n\nB. $1$\n\nC. $2$\n\nD. $0$\n\n5. 方程$a\\mathrm{e}^{-x}=x+1$有两个不相等的实数解，则$a$的取值范围为（   ）\n\nA. $\\left(-\\frac{\\sqrt{\\mathrm{e}}}{\\mathrm{e}},0\\right)$\n\nB. $\\left(-1,-\\frac{1}{\\mathrm{e}^2}\\right)$\n\nC. $\\left(-\\frac{1}{\\mathrm{e}^2},0\\right)$\n\nD. $\\left(-\\frac{1}{\\mathrm{e}},0\\right)$\n\n6. 已知函数$f(x)=\\mathrm{e}^{ax}-3\\ln x$，若$f(x)>x^3-ax$恒成立，则实数$a$的取值范围为（   ）\n\nA. $\\left(\\frac{3}{\\mathrm{e}},+\\infty\\right)$\n\nB. $(3\\mathrm{e},+\\infty)$\n\nC. $\\left(0,\\frac{3}{\\mathrm{e}}\\right)$\n\nD. $(0,3\\mathrm{e})$\n\n二、多项选择题（本题共$2$小题，每小题$6$分，共$12$分。在每小题给出的选项中，有多项符合题目要求。全部选对的得$6$分，部分选对的得部分分，有选错的得$0$分。）\n\n7. （$2026\\cdot$福建期中）深度神经网络是人工智能领域中的重要模型之一，其中函数$f(x)=\\frac{x}{1+\\mathrm{e}^{-x}}$是神经网络的一种激活函数，则（   ）\n\nA. $f(x)$有且仅有一个零点\n\nB. $y=f(x)$的图象关于原点对称\n\nC. $f(x)$在$(0,+\\infty)$上单调递增\n\nD. $f(x)$有极小值点\n\n8. （$2026\\cdot$常州模拟）设函数$f(x)=\\frac{1}{2}x^3-2x^2+2x$，则下列结论正确的是（   ）\n\nA. 存在实数$x_0$使得$f(x_0)=f'(x_0)$\n\nB. 方程$f(x)=3$有唯一正实数解\n\nC. 方程$f(x)=-1$有唯一负实数解\n\nD. $f(x)=1$有负实数解\n\n三、填空题（本题共$3$小题，每小题$5$分，共$15$分。请把正确答案填在题中横线上。）\n\n9. 若命题$p:\\forall x\\in[-1,1],x^3\\ge a-2x$为假命题，则实数$a$的取值范围是______________。\n\n10. 已知函数$f(x)=x^a-a\\ln x\\ (a>0)$，$g(x)=\\mathrm{e}^x-x$，若$x\\in(1,\\mathrm{e}^2)$时，$f(x)\\le g(x)$恒成立，则实数$a$的取值范围是______________。\n\n11. 已知函数$$f(x)=\\begin{cases}-x^3+x^2,&x\\le0,\\\\frac{\\ln x}{x},&x>0,\\end{cases}$$若方程$f(x)=m$恰有一个实根，则实数$m$的取值范围是______________。",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/035.webp",
+    "sha256": "bdb4b2000f877ac70c35ffd8eaad4f87a492957a1e5298b0138576bdd720a6c4"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 4639,
+      "completion_tokens_details": {
+        "reasoning_tokens": 3506
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9107
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

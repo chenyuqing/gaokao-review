@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 67,
+  "kind": "transcription",
+  "markdown": "# 第4讲 空间直线、平面的平行\n\n**A 基础达标**\n\n1. 设 $a,b$ 是空间中不同的直线，$\\alpha,\\beta,\\gamma$ 是不同的平面，则下列说法正确的有（ ）\nA. 若 $a\\parallel b,a\\subset\\alpha,b\\subset\\beta$，则 $\\alpha\\parallel\\beta$\nB. 若 $a\\subset\\alpha,b\\subset\\beta,\\alpha\\parallel\\beta$，则 $a\\parallel b$\nC. 若 $a\\subset\\alpha,b\\subset\\alpha,a\\parallel\\beta,b\\parallel\\beta$，则 $\\alpha\\parallel\\beta$\nD. 若 $\\alpha\\parallel\\beta,\\alpha\\cap\\gamma=a,\\beta\\cap\\gamma=b$，则 $a\\parallel b$\n\n2. (2025·辽宁抚顺六校协作体检测) 在四棱锥 $P-ABCD$ 中，$E,F$ 分别为侧棱 $PC,PD$ 上一点（不含端点），则“$CD\\parallel EF$”是“$CD\\parallel$ 平面 $BEF$”的（ ）\nA. 充要条件 B. 充分不必要条件\nC. 必要不充分条件 D. 既不充分也不必要条件\n\n3. 在正方体 $EFGH-E_1F_1G_1H_1$ 中，下列四对截面彼此平行的是（ ）\nA. 平面 $E_1FG_1$ 与平面 $EGH_1$\nB. 平面 $FHG_1$ 与平面 $F_1H_1G$\nC. 平面 $F_1H_1E$ 与平面 $FHE_1$\nD. 平面 $E_1HG_1$ 与平面 $EGH_1$\n\n4. 已知平面 $\\alpha\\parallel\\beta$，点 $P$ 是 $\\alpha,\\beta$ 外一点，过点 $P$ 的直线 $m$ 与 $\\alpha,\\beta$ 分别交于点 $A,C$，过点 $P$ 的直线 $n$ 与 $\\alpha,\\beta$ 分别交于点 $B,D$，且 $PA=6,AC=9,PD=10$，则 $BD=$（ ）\nA. 6 B. 6或30\nC. $\\frac{10}{3}$ D. 6或$\\frac{10}{3}$\n\n5. 已知在三棱柱 $ABC-A_1B_1C_1$ 中，$M,N$ 分别为 $AC,B_1C_1$ 的中点，$E,F$ 分别为 $BC,B_1B$ 的中点，则直线 $MN$ 与直线 $EF$、平面 $ABB_1A_1$ 的位置关系分别为（ ）\nA. 平行、平行 B. 异面、平行\nC. 平行、相交 D. 异面、相交\n\n6. (多选)如图，在直三棱柱 $ABC-A_1B_1C_1$ 中，$E,F$ 分别是棱 $A_1C_1,BC$ 的中点，则下列结论中正确的是（ ）\nA. $CC_1\\parallel$ 平面 $A_1ABB_1$\nB. $AF\\parallel$ 平面 $A_1B_1C_1$\nC. $EF\\parallel$ 平面 $A_1ABB_1$\nD. $AE\\parallel$ 平面 $B_1BCC_1$\n\n![第6题直三棱柱示意图](figure:fig1)\n\n7. 如图所示，在三棱锥 $D-ABC$ 中，$E,F,G,H$ 分别在棱 $BD,BC,AC,AD$ 上，$CD,AB$ 均与平面 $EFGH$ 平行，且 $CD\\perp AB$，则四边形 $EFGH$ 的形状为________.\n\n![第7题三棱锥示意图](figure:fig2)\n\n8. 如图，空间图形 $A_1B_1C_1-ABC$ 是三棱台，在点 $A_1,B_1,C_1,A,B,C$ 中取3个点确定平面 $\\alpha$，$\\alpha\\cap$ 平面 $A_1B_1C_1=m$，且 $m\\parallel AB$，则所取的这3个点可以是________.\n\n![第8题三棱台示意图](figure:fig3)\n\n9. (13分)如图，在四棱锥 $C-ABED$ 中，四边形 $ABED$ 是正方形，点 $G,F$ 分别是线段 $EC,BD$ 的中点.\n(1) 求证：$GF\\parallel$ 平面 $ABC$；(6分)\n(2) 若 $H$ 是线段 $BC$ 的中点，证明：平面 $GFH\\parallel$ 平面 $ACD$. (7分)\n\n![第9题四棱锥示意图](figure:fig4)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        340,
+        388,
+        426,
+        498
+      ],
+      "caption": "第6题直三棱柱示意图",
+      "src": "book/typeset/practice-a/figures/067-fig1.webp",
+      "kind": "source-detail",
+      "width": 149,
+      "height": 270
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        695,
+        88,
+        822,
+        197
+      ],
+      "caption": "第7题三棱锥示意图",
+      "src": "book/typeset/practice-a/figures/067-fig2.webp",
+      "kind": "source-detail",
+      "width": 221,
+      "height": 268
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        663,
+        160,
+        812,
+        247
+      ],
+      "caption": "第8题三棱台示意图",
+      "src": "book/typeset/practice-a/figures/067-fig3.webp",
+      "kind": "source-detail",
+      "width": 258,
+      "height": 214
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        713,
+        247,
+        821,
+        339
+      ],
+      "caption": "第9题四棱锥示意图",
+      "src": "book/typeset/practice-a/figures/067-fig4.webp",
+      "kind": "source-detail",
+      "width": 188,
+      "height": 226
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/067.webp",
+    "sha256": "843cae92f0c8b85841b5e90b6f5cae853aae7772082fb95817ec276eb4dbadd4"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 11187,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9902
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 12538
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

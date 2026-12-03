@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "practice-a-analytic-38",
+  "markdown": "# 两直线的位置关系——完整修订解答\n\n## PDF第77页\n\n### 1.\n\n由 $3x-\\sqrt3y+1=0$ 得\n$$y=\\sqrt3x+\\frac{\\sqrt3}{3},$$\n所以 $l_1$ 的斜率为 $\\sqrt3$。与其垂直的直线斜率为\n$$-\\frac1{\\sqrt3}=-\\frac{\\sqrt3}{3}=\\tan150^\\circ .$$\n倾斜角的取值范围是 $[0^\\circ,180^\\circ)$，故选 A。\n\n### 2.\n\n点 $A(4,0)$ 到 $l$ 的距离为\n$$d_A=\\frac{|4+0-5|}{\\sqrt2}=\\frac1{\\sqrt2}.$$\n点 $B(2,a)$ 到 $l$ 的距离为\n$$d_B=\\frac{|2+a-5|}{\\sqrt2}=\\frac{|a-3|}{\\sqrt2}.$$\n由 $d_A=d_B$，得 $|a-3|=1$，所以 $a=2$ 或 $a=4$，选 D。\n\n### 3.\n\n两直线平行需满足\n$$2\\cdot3-m(m+1)=0,$$\n即\n$$(m+3)(m-2)=0,$$\n故 $m=-3$ 或 $m=2$。\n\n当 $m=-3$ 时，两直线为 $x-y+2=0$ 与 $x-y+\\frac23=0$；当 $m=2$ 时，两直线为 $2x+3y+4=0$ 与 $2x+3y-2=0$。两种情况下均平行且不重合。因此 $m=-3$ 能推出平行，但平行不一定推出 $m=-3$，是充分不必要条件，选 A。\n\n### 4.\n\n联立\n$$\\begin{cases}x+y=2,\\\\2x-y=1,\\end{cases}$$\n得交点 $(1,1)$。方向向量 $\\boldsymbol v=(-3,2)$ 的一个法向量为 $\\boldsymbol n=(2,3)$，因为\n$$\\boldsymbol n\\cdot\\boldsymbol v=2(-3)+3\\cdot2=0.$$\n所以直线方程为\n$$2(x-1)+3(y-1)=0,$$\n即 $2x+3y-5=0$，选 C。\n\n### 5.\n\n原点到直线的距离为\n$$d(\\lambda)=\\frac{|1-\\lambda|}{\\sqrt{\\lambda^2+1}}.$$\n由柯西不等式，\n$$|\\lambda-1|=|(\\lambda,1)\\cdot(1,-1)|\\le\\sqrt{\\lambda^2+1}\\sqrt2,$$\n故 $d(\\lambda)\\le\\sqrt2$。当 $\\lambda=-1$ 时取等号，因此最大值为 $\\sqrt2$，选 D。\n\n### 6.\n\n将 $l_2$ 整理为\n$$m(x-y+2)+(2x-y+5)=0.$$\n令 $x-y+2=0$、$2x-y+5=0$，解得定点 $(-3,-1)$，故 A 正确。\n\n当 $m=1$ 时，$l_2:3x-2y+7=0$，两法向量内积为\n$$4\\cdot3+(-3)(-2)=18\\ne0,$$\n故 B 错误。\n\n当 $m=2$ 时，$l_2:4x-3y+9=0$，与 $l_1:4x-3y+4=0$ 平行，故 C 正确。\n\n一般地，$l_1\\parallel l_2$ 的条件为\n$$4[-(m+1)]-(-3)(m+2)=0,$$\n解得 $m=2$。此时两平行线距离为\n$$\\frac{|9-4|}{\\sqrt{4^2+(-3)^2}}=1,$$\n故 D 正确。答案为 A、C、D。\n\n### 7.\n\n交点在 $y$ 轴上，令 $x=0$。由 $x-6y+12=0$ 得 $y=2$，故交点为 $(0,2)$。代入 $2x+3y-k=0$，得 $6-k=0$，所以\n$$k=6.$$\n\n### 8.\n\n由 $CD=2AB=6$，得 $AB=3$、$CD=6$。两条平行线间的距离为\n$$h=\\frac{|(-3)-7|}{\\sqrt{1^2+2^2}}=\\frac{10}{\\sqrt5}=2\\sqrt5.$$\n所以梯形面积为\n$$S=\\frac{AB+CD}{2}h=\\frac{3+6}{2}\\cdot2\\sqrt5=9\\sqrt5.$$\n\n### 9.\n\n联立\n$$\\begin{cases}3x-y+5=0,\\\\x+y+3=0,\\end{cases}$$\n得\n$$P=(-2,-1).$$\n\n（1）直线 $x+2y+5=0$ 的斜率为 $-\\frac12$，故所求垂线斜率为 $2$。由点斜式得\n$$y+1=2(x+2),$$\n即\n$$l:2x-y+3=0.$$\n\n（2）取原直线上的点 $Q=(-5,0)$，它关于 $P$ 的对称点为\n$$Q'=2P-Q=(1,-2).$$\n对称后的直线与原直线平行，设为 $x+2y+C=0$。代入 $Q'$，得\n$$1+2(-2)+C=0,$$\n所以 $C=3$，即\n$$m:x+2y+3=0.$$\n\n## PDF第78页\n\n### 10.\n\n$l_1:mx-y=0$ 恒过 $A=(0,0)$；而\n$$l_2:(x+4)+m(y-2)=0$$\n恒过 $B=(-4,2)$。\n\n设交点 $C=(x,y)$，则 $y=mx$，且\n$$(1+m^2)x+4-2m=0.$$\n于是\n$$x^2+y^2+4x-2y=x[(1+m^2)x+4-2m]=0,$$\n即 $C$ 在圆\n$$(x+2)^2+(y-1)^2=5$$\n上。\n\n三角形面积为\n$$S_{\\triangle ABC}=\\frac12|(-4)y-2x|=|x+2y|.$$\n令 $X=x+2$、$Y=y-1$，则 $X^2+Y^2=5$，且\n$$x+2y=X+2Y.$$\n由柯西不等式，\n$$|X+2Y|\\le\\sqrt{1^2+2^2}\\sqrt{X^2+Y^2}=5.$$\n当 $(X,Y)=(1,2)$，即 $C=(-1,3)$、$m=-3$ 时取等号，故最大面积为 $5$，选 C。\n\n### 11.\n\n一条直线是“W 直线”的充要条件是 $M(5,0)$ 到该直线的距离不大于 $4$。\n\nA：$x-y+1=0$，\n$$d=\\frac{|5-0+1|}{\\sqrt2}=3\\sqrt2>4,$$\n不符合。\n\nB：$y=2$，\n$$d=2\\le4,$$\n符合。\n\nC：$4x-3y=0$，\n$$d=\\frac{20}{5}=4,$$\n直线与半径为 $4$ 的圆相切，符合。\n\nD：$2x-y+10=0$，\n$$d=\\frac{|10+10|}{\\sqrt5}=4\\sqrt5>4,$$\n不符合。\n\n答案为 B、C。\n\n### 12.\n\n设 $A=(a,4-a)$，并令\n$$\\overrightarrow{AB}=t(1,-1),\\qquad \\overrightarrow{AD}=\\varepsilon t(1,1),\\qquad \\varepsilon=\\pm1.$$\n于是\n$$D=(a+\\varepsilon t,4-a+\\varepsilon t),$$\n$$C=(a+(1+\\varepsilon)t,4-a+(-1+\\varepsilon)t).$$\n\n由 $C$ 在 $2x-y-1=0$ 上、$D$ 在 $4x+y-23=0$ 上，得\n$$\\begin{cases}3a+(3+\\varepsilon)t-5=0,\\\\3a+5\\varepsilon t-19=0.\\end{cases}$$\n两式相减得\n$$(4\\varepsilon-3)t=14.$$\n\n当 $\\varepsilon=1$ 时，$t=14$，边长为 $14\\sqrt2$；\n当 $\\varepsilon=-1$ 时，$t=-2$，边长为 $2\\sqrt2$。\n\n两种构型均满足题意，故边长为\n$$2\\sqrt2\\quad\\text{或}\\quad14\\sqrt2.$$\n\n### 13.\n\n（1）点 $A$ 是直线 $AB$ 与 $AD$ 的交点。联立\n$$\\begin{cases}x+y-1=0,\\\\3x-y+4=0,\\end{cases}$$\n得\n$$A=\\left(-\\frac34,\\frac74\\right).$$\n\n$M(3,3)$ 是 $AC$ 的中点，故\n$$C=2M-A=\\left(\\frac{27}{4},\\frac{17}{4}\\right).$$\n\n（2）$BC\\parallel AD$，且经过 $C$，所以\n$$y-\\frac{17}{4}=3\\left(x-\\frac{27}{4}\\right),$$\n即\n$$BC:y=3x-16.$$\n\n$CD\\parallel AB$，且经过 $C$，所以\n$$y-\\frac{17}{4}=-\\left(x-\\frac{27}{4}\\right),$$\n即\n$$CD:y=-x+11.$$\n\n（3）由 $AB:y=1-x$ 与 $BC:y=3x-16$ 相交，得\n$$B=\\left(\\frac{17}{4},-\\frac{13}{4}\\right).$$\n由 $AD:y=3x+4$ 与 $CD:y=-x+11$ 相交，得\n$$D=\\left(\\frac74,\\frac{37}{4}\\right).$$\n\n因此\n$$\\overrightarrow{AB}=(5,-5),\\qquad \\overrightarrow{AD}=\\left(\\frac52,\\frac{15}{2}\\right).$$\n平行四边形面积为\n$$S=\\left|5\\cdot\\frac{15}{2}-(-5)\\cdot\\frac52\\right|=50.$$\n\n### 14.\n\n将两平行线旋转为水平直线，取\n$$l_2:y=0,\\qquad l_1:y=5,\\qquad A=(0,2).$$\n设\n$$B=(u,0),\\qquad C=(v,5).$$\n由\n$$\\overrightarrow{AB}=(u,-2),\\qquad \\overrightarrow{AC}=(v,3)$$\n及 $AB\\perp AC$，得\n$$uv-6=0,$$\n即 $uv=6$。\n\n直角三角形 $ABC$ 的面积为\n$$S=\\frac12|AB||AC|=\\frac32\\left(|u|+\\frac4{|u|}\\right).$$\n由基本不等式，\n$$|u|+\\frac4{|u|}\\ge4,$$\n所以 $S\\ge6$。当 $|u|=2$ 且 $v=6/u$ 时等号成立，故最小面积为\n$$6.$$",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "PDF第77页:1",
+    "PDF第77页:2",
+    "PDF第77页:3",
+    "PDF第77页:4",
+    "PDF第77页:5",
+    "PDF第77页:6",
+    "PDF第77页:7",
+    "PDF第77页:8",
+    "PDF第77页:9",
+    "PDF第78页:10",
+    "PDF第78页:11",
+    "PDF第78页:12",
+    "PDF第78页:13",
+    "PDF第78页:14"
+  ],
+  "checks": [
+    "第1题独立重算：$k_1=\\sqrt3$，垂线斜率 $k_2=-\\sqrt3/3=\\tan150^\\circ$，故选 A。",
+    "第2题独立重算：$|4-5|=1$，故 $|a-3|=1$，得到 $a=2$ 或 $4$，选 D。",
+    "第3题独立重算：平行条件为 $6-m(m+1)=0$，解为 $m=-3,2$；两值对应的直线均不重合，故为充分不必要条件，选 A。",
+    "第4题独立重算：交点为 $(1,1)$，$(2,3)\\cdot(-3,2)=0$，所得直线为 $2x+3y-5=0$，选 C。",
+    "第5题独立重算：$\\lambda=-1$ 时取到上界 $\\sqrt2$，最大值为 $\\sqrt2$，选 D。",
+    "第6题独立重算：定点为 $(-3,-1)$；$m=1$ 时法向量内积为 $18$，不垂直；平行仅在 $m=2$ 时成立且距离为 $1$，故选 A、C、D。",
+    "第7题独立重算：交点 $(0,2)$ 代入第一条直线得 $k=6$。",
+    "第8题独立重算：两底长之和为 $9$，高为 $2\\sqrt5$，面积为 $9\\sqrt5$。",
+    "第9题独立重算：$P=(-2,-1)$；第一问直线为 $2x-y+3=0$，第二问对称直线为 $x+2y+3=0$。",
+    "第10题独立重算：交点轨迹圆为 $(x+2)^2+(y-1)^2=5$，面积上界为 $5$，且 $m=-3$ 时取到，选 C。",
+    "第11题独立重算：按 A、B、C、D 顺序，距离为 $3\\sqrt2,2,4,4\\sqrt5$；相切情形计入，故选 B、C。",
+    "第12题独立重算：两种旋转方向分别得到 $t=14$ 与 $t=-2$，对应边长 $14\\sqrt2$ 与 $2\\sqrt2$，且两组顶点均逐点满足三条直线。",
+    "第13题独立重算：$A=(-3/4,7/4)$，$C=(27/4,17/4)$；另两边为 $y=3x-16$、$y=-x+11$；行列式面积为 $50$。",
+    "第14题独立重算：依据源图取 $A$ 到上、下平行线的距离分别为 $3$、$2$；垂直条件为 $uv=6$，面积下界 $6$ 在 $|u|=2$ 时取到。"
+  ],
+  "source": {
+    "digest": "f489ce7894a2500a0d1c41aa883d229edb2a1a5c6212175d59bf845cd31ac690",
+    "pages": [
+      {
+        "volume": "practice-a",
+        "page": 77,
+        "sha256": "00b4e97fe889dfdfef8f1f239b5cb01a69059754a9f77693379acf9dcf63d9f9"
+      },
+      {
+        "volume": "practice-a",
+        "page": 78,
+        "sha256": "141cb4e5eaf3a05f03fbffcd60c3b6459a47f5568a448da473b5d85de327e61c"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 16885,
+        "completion_tokens_details": {
+          "reasoning_tokens": 12641
+        },
+        "prompt_tokens": 5976,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 22861
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 12996,
+        "completion_tokens_details": {
+          "reasoning_tokens": 9426
+        },
+        "prompt_tokens": 10088,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 23084
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [
+      "第1题候选推导将 $l_1$ 写成 $y=\\sqrt3x+1$；由原方程应为 $y=\\sqrt3x+\\sqrt3/3$。斜率及最终选项 A 未变，但已改正过程。",
+      "第11题候选复核句把 B、C 两项误称为后两项；四项距离按 A、B、C、D 顺序为 $3\\sqrt2,2,4,4\\sqrt5$，正确选项仍为 B、C。"
+    ],
+    "unresolved": []
+  },
+  "formatCorrections": [
+    "2026-12-03：修复4处公式排版语法（矩阵/分段换行转义或括号），保持题目和算式不变。"
+  ]
+}

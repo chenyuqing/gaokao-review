@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 245,
+  "kind": "transcription",
+  "markdown": "发生的条件下，事件 $B$ 发生的条件概率，简称条件概率.\n\n(2)两个公式\n①利用古典概型：$P(B\\mid A)=$③$\\underline{\\qquad}$；\n②概率的乘法公式：$P(AB)=$④$\\underline{\\qquad}$.\n(3)条件概率的性质\n①$0\\le P(B\\mid A)\\le 1$，$P(\\Omega\\mid A)=$⑤$\\underline{\\qquad}$.\n②如果 $B$ 和 $C$ 是两个互斥事件，则 $P(B\\cup C\\mid A)=$⑥$\\underline{\\qquad}$.\n③设 $B$ 和 $\\overline{B}$ 互为对立事件，则 $P(\\overline{B}\\mid A)=$⑦$\\underline{\\qquad}$.\n3.全概率公式\n一般地，设 $A_1,A_2,\\cdots,A_n$ 是一组两两互斥的事件，$A_1\\cup A_2\\cup\\cdots\\cup A_n=\\Omega$，且 $P(A_i)>0,i=1,2,\\cdots,n$，则对任意的事件 $B\\subseteq\\Omega$，有 $P(B)=$⑧$\\underline{\\qquad}$.\n我们称上面的公式为全概率公式.\n提醒 注意 $P(B\\mid A)$ 和 $P(A\\mid B)$ 的区别.\n常用结论\n相互独立事件的概率：\n若事件 $A_1,A_2,\\cdots,A_n$ 相互独立，则 $P(A_1\\cup A_2\\cup\\cdots\\cup A_n)=1-P(\\overline{A_1})P(\\overline{A_2})\\cdots P(\\overline{A_n}).$\n\n**自我诊断**\n\n1.判断正误（正确的打“√”，错误的打“×”）\n(1)对于任意两个事件，$P(AB)=P(A)P(B)$ 都成立. （ ）\n(2)若事件 $A,B$ 互斥，则 $P(B\\mid A)=1$. （ ）\n(3)若三个事件 $A,B,C$ 两两独立，则 $P(ABC)=P(A)P(B)P(C)$. （ ）\n2.已知一批产品中，$A$ 项指标合格的比例为 $80\\%$，$B$ 项指标合格的比例为 $80\\%$，$A,B$ 两项指标都合格的比例为 $60\\%$，从这批产品中随机抽取一个产品，若 $A$ 项指标合格，则该产品的 $B$ 项指标也合格的概率是 （ ）\nA.$\\frac{3}{7}$ B.$\\frac{2}{3}$ C.$\\frac{3}{4}$ D.$\\frac{5}{6}$\n3.(多选)(必修第二册 $P_{253}T_1$ 改编)袋内有3个白球和2个黑球，从中有放回地摸球，用 $A$ 表示“第一次摸到白球”，如果“第二次摸到白球”记为 $B$，其对立事件记为 $C$，那么事件 $A$ 与 $B$，$A$ 与 $C$ 的关系是 （ ）\nA.$A$ 与 $B$ 相互独立 B.$A$ 与 $C$ 相互独立\nC.$A$ 与 $C$ 互斥 D.$A$ 与 $B$ 互斥\n4.(选择性必修第三册 $P_{46}$ 例1改编)将两枚质地均匀的骰子各掷一次，设事件 $A=$“两个点数互不相同”，事件 $B=$“出现一个5点”，则 $P(B\\mid A)=\\underline{\\qquad}$.\n5.某次测试共有8道单选题，每题均有4个选项可供选择，甲同学对其中5道题有思路，3道题完全没有思路，假设有思路的题能做对的概率为 $\\frac{3}{4}$，没有思路的题随机猜，在甲同学作答完成后随机抽取一道题，则该题答案正确的概率为$\\underline{\\qquad}$.\n\n**核心考点 · 师生共研**\n\n**考点一 相互独立事件**\n\n**角度1 相互独立事件的判断**\n\n**例1** (多选)设样本空间 $\\Omega=\\{1,2,3,4\\}$ 含有等可能的样本点，记事件 $A=\\{1,2\\}$，事件 $B=\\{1,3\\}$，事件 $C=\\{3,4\\}$，则下列说法正确的是 （ ）\nA.事件 $A$ 与事件 $B$ 相互独立\nB.事件 $A$ 与事件 $C$ 相互独立\nC.事件 $B$ 与事件 $C$ 相互独立\nD.事件 $A$ 与事件 $\\overline{B}$ 相互独立\n\n**【感悟进阶】** 两个事件是否相互独立的判断\n(1)直接法：由事件本身的性质直接判断两个事件的发生是否相互影响.\n(2)定义法：如果事件 $A,B$ 同时发生的概率等于事件 $A$ 发生的概率与事件 $B$ 发生的概率的积，则事件 $A,B$ 为相互独立事件.",
+  "figures": [],
+  "uncertain": [
+    "左栏公式填空编号③—⑧的外框样式（带圈/方框）略模糊，位置：左栏“(2)两个公式”至“全概率公式”各行"
+  ],
+  "source": {
+    "asset": "book/pages/245.webp",
+    "sha256": "5553f49418e803699548fb394c34eb2063f632e65840b27077e945f83de7e3c6"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 9608,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8358
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 10959
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

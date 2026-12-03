@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-topic-15",
+  "markdown": "## 拓展15 非坐标系下的法向量问题（PDF第17—18页）\n\n本节覆盖典例、尝试练习1、尝试练习2。页首旋转体尝试练习属前文内容，页尾“拓展16”属下一讲，均不纳入本节。\n\n### PDF第17页【典例】\n设 $\\vec{AB}=u,\\vec{AD}=v,\\vec{AA_1}=w$。由棱长均为 $2$ 及 $\\angle A_1AB=\\angle A_1AD=\\angle BAD=60^\\circ$，得\n$$|u|=|v|=|w|=2,\\quad u\\cdot v=u\\cdot w=v\\cdot w=2.$$\n\n(1) 由中点得\n$$\\vec{AM}=\\frac{1}{2}u+v+w,\\quad \\vec{AN}=u+\\frac{1}{2}v+w,$$\n故 $\\vec{MN}=\\frac{1}{2}(u-v)$。平面 $ACC_1A_1$ 由 $\\vec{AC}=u+v$ 与 $\\vec{AA_1}=w$ 张成，且\n$$(u-v)\\cdot(u+v)=|u|^2-|v|^2=0,\\quad (u-v)\\cdot w=u\\cdot w-v\\cdot w=0.$$\n所以 $MN\\perp AC$，$MN\\perp AA_1$，故 $MN\\perp$ 平面 $ACC_1A_1$。\n\n(2) 取平面 $ACC_1A_1$ 的法向量 $n_1=u-v$。平面 $A_1BC_1$ 中\n$$\\vec{A_1B}=u-w,\\quad \\vec{A_1C_1}=u+v.$$\n设其法向量 $n_2=xu+yv+zw$。由 $n_2\\cdot(u-w)=0$ 得 $x=z$；由 $n_2\\cdot(u+v)=0$ 得 $10x+6y=0$。取 $x=3$，得 $n_2=3u-5v+3w$。于是\n$$n_1\\cdot n_2=16,\\quad |n_1|=2,\\quad |n_2|=2\\sqrt{22}.$$\n两平面夹角余弦值为\n$$\\cos\\theta=\\frac{|n_1\\cdot n_2|}{|n_1||n_2|}=\\frac{16}{4\\sqrt{22}}=\\frac{2\\sqrt{22}}{11}.$$\n\n### PDF第18页【尝试练习1】\n直线 $BD_1$ 与平面 $ACC_1A_1$ 所成角的正弦值。取 $n=u-v$，$\\vec{BD_1}=v+w-u$。计算\n$$\\vec{BD_1}\\cdot n=-4,\\quad |\\vec{BD_1}|=2\\sqrt{2},\\quad |n|=2,$$\n故\n$$\\sin\\theta=\\frac{4}{2\\cdot2\\sqrt{2}}=\\frac{\\sqrt{2}}{2}.$$\n选 B。\n\n### PDF第18页【尝试练习2】\n由矩形得 $|a|=4,|b|=|c|=3,a\\cdot b=a\\cdot c=0,b\\cdot c=\\frac{9}{2}$。\n$$\\vec{AM}=\\lambda a+(1-\\lambda)b,\\quad \\vec{AN}=\\lambda(a+c),$$\n故\n$$\\vec{MN}=\\lambda c-(1-\\lambda)b.$$\n因 $MN$ 是平面 $ABCD$ 的法向量，须 $\\vec{MN}\\cdot b=0$（$\\vec{MN}\\cdot a=0$ 自动成立），即\n$$\\frac{9}{2}\\lambda-9(1-\\lambda)=0,$$\n解得 $\\lambda=\\frac{2}{3}$，且 $\\frac{2}{3}\\in(0,1)$。答案：$\\frac{2}{3}$。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "PDF17:典例",
+    "PDF18:尝试练习1",
+    "PDF18:尝试练习2"
+  ],
+  "checks": [
+    "典例(1)：$(u-v)\\cdot(u+v)=0$，$(u-v)\\cdot w=0$，故 $MN\\perp$ 平面 $ACC_1A_1$。",
+    "典例(2)：$n_1\\cdot n_2=16$，$|n_1|=2$，$|n_2|=2\\sqrt{22}$，余弦 $\\frac{2\\sqrt{22}}{11}$。",
+    "尝试练习1：$\\vec{BD_1}\\cdot n=-4$，$|\\vec{BD_1}|=2\\sqrt{2}$，$|n|=2$，$\\sin\\theta=\\frac{\\sqrt{2}}{2}$，选 B。",
+    "尝试练习2：$\\vec{MN}\\cdot b=\\frac{9}{2}\\lambda-9(1-\\lambda)=0$，得 $\\lambda=\\frac{2}{3}$。"
+  ],
+  "source": {
+    "digest": "a9227ae0c7502d3af0e932d5e381d8a8a0f0668f41c51e46754653ee1bee5c6f",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 17,
+        "sha256": "9970f1faa6dd2ab4f9df2da3861526c9e647de325563c1456cfb6243e7b9d165"
+      },
+      {
+        "volume": "extension",
+        "page": 18,
+        "sha256": "8f9c31536bcee5b96e8e2a3dfe0062007908cc3ca2f7a34421f814e7bdcd13ba"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 8664,
+        "completion_tokens_details": {
+          "reasoning_tokens": 6554
+        },
+        "prompt_tokens": 4333,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 128
+        },
+        "total_tokens": 12997
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 7280,
+        "completion_tokens_details": {
+          "reasoning_tokens": 6081
+        },
+        "prompt_tokens": 6374,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 13654
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [],
+    "unresolved": []
+  }
+}

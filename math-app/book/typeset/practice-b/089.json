@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 89,
+  "kind": "transcription",
+  "markdown": "第 11 讲 培优课——最值(范围)问题\n\n1. 已知椭圆 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的左、右焦点分别为 $F_1,F_2$，若椭圆上存在点 $Q$，使 $\\angle F_1QF_2=120^\\circ$，则椭圆离心率 $e$ 的取值范围为 (    )\n\nA. $\\left(0,\\frac{\\sqrt{3}}{2}\\right)$　　B. $\\left(0,\\frac{\\sqrt{3}}{2}\\right]$　　C. $\\left(\\frac{\\sqrt{3}}{2},1\\right)$　　D. $\\left[\\frac{\\sqrt{3}}{2},1\\right)$\n\n2. 若 $P,Q$ 分别为抛物线 $C:x^2=4y$ 与圆 $M:x^2+(y-3)^2=\\frac{1}{2}$ 上的两个动点，则 $\\lvert PQ\\rvert$ 的最小值为 (    )\n\nA. $\\frac{2\\sqrt{2}}{3}$　　B. $\\frac{\\sqrt{3}}{2}$　　C. $\\frac{3\\sqrt{2}}{2}$　　D. $\\frac{\\sqrt{3}}{3}$\n\n3. (2026·北京模拟)过点 $(2,0)$ 的直线与抛物线 $y^2=4x$ 交于 $A,B$ 两点，若 $M$ 点的坐标为 $(-1,0)$，则 $\\lvert MA\\rvert^2+\\lvert MB\\rvert^2$ 的最小值为________.\n\n4. 已知椭圆 $C_1$ 和双曲线 $C_2$ 有公共焦点，且左、右焦点分别为 $F_1,F_2$，$C_1$ 与 $C_2$ 在第一象限的交点为 $P$，$\\triangle PF_1F_2$ 是以 $PF_1$ 为底边的等腰三角形。若 $\\lvert PF_1\\rvert=10$，$C_1$ 与 $C_2$ 的离心率分别为 $e_1,e_2$，则 $2e_1+e_2$ 的取值范围是________.\n\n5. (15 分)已知抛物线 $C:y^2=2px(p>0)$ 的焦点为 $F$，过 $F$ 的直线 $l$ 与抛物线 $C$ 交于 $A,B$ 两点，当 $l\\perp x$ 轴时，$\\lvert AB\\rvert=4$.\n\n(1)求抛物线 $C$ 的方程及 $F$ 的坐标；(6 分)\n\n(2)设 $M(t,2)$ 是抛物线 $C$ 的准线上一点，当 $M$ 到直线 $l$ 的距离最大时，求 $\\triangle MAB$ 的面积。(9 分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/089.webp",
+    "sha256": "7782cfd084971258bc28228f4c1c85320da9061301346ea0d8433feaf90faf97"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 6046,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 7397
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

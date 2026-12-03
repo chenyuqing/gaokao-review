@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 168,
+  "kind": "transcription",
+  "markdown": "考点三　平行、垂直关系的综合应用\n\n例3　如图，在五面体 $ABCDEF$ 中，$AB\\parallel CD$，$BD\\perp BF$，$AB=AD=AE=2$，$BC=2\\sqrt{3}$，$EF=3$，$\\angle BAD=\\angle DAE=\\frac{\\pi}{3}$.\n\n![五面体 ABCDEF 的空间结构图](figure:fig1)\n\n(1)证明：$EF\\parallel$ 平面 $ABCD$；\n(2)若点 $O,G$ 分别为 $AD,BC$ 的中点，证明：平面 $EOGF\\perp$ 平面 $ABCD$.\n\n【感悟进阶】\n\n![平行、垂直关系转化示意图](figure:fig2)\n\n训练　如图，平面图形 $ABCD$ 为菱形，$CE\\perp$ 平面 $ABCD$，$AF\\perp$ 平面 $ABCD$ 且 $AF=CE$.\n\n![菱形 ABCD 及 CE、AF 的空间关系图](figure:fig3)\n\n(1)证明：直线 $DE\\parallel$ 平面 $ABF$；\n(2)若平面 $DEF\\perp$ 平面 $BEF$，求 $\\frac{BD}{AF}$ 的值。\n\n温馨提示　巩固提升　请做：第七章　第5讲",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        196,
+        188,
+        401,
+        263
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/168-fig1.webp",
+      "kind": "source-detail",
+      "width": 370,
+      "height": 195,
+      "sourceDetail": "book/typeset/main/figures/168-fig1.webp",
+      "cropPixels": [
+        332,
+        456,
+        702,
+        651
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        107,
+        844,
+        468,
+        976
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/168-fig2.webp",
+      "kind": "source-detail",
+      "width": 701,
+      "height": 349,
+      "sourceDetail": "book/typeset/main/figures/168-fig2.webp",
+      "cropPixels": [
+        117,
+        2061,
+        818,
+        2410
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        642,
+        117,
+        833,
+        226
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/168-fig3.webp",
+      "kind": "source-detail",
+      "width": 345,
+      "height": 305,
+      "sourceDetail": "book/typeset/main/figures/168-fig3.webp",
+      "cropPixels": [
+        1107,
+        269,
+        1452,
+        574
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/168.webp",
+    "sha256": "116158bcf1d05a3ae8e42b0ef0cea3c299f763feb2f4af78c1515dce7842db69"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7559,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7155
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 12027
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

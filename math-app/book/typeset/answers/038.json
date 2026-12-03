@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 38,
+  "kind": "transcription",
+  "markdown": "(2)根据正弦定理得，$\\frac{AC}{\\sin\\angle ABC}=\\frac{BC}{\\sin\\angle CAB}$，所以$\\sin\\angle CAB=\\frac{BC\\cdot\\sin\\angle ABC}{AC}=\\frac{4}{2\\sqrt{6}}\\times\\frac{\\sqrt{3}}{2}=\\frac{\\sqrt{2}}{2}$，又$\\angle CAB$为锐角，所以$\\angle CAB=45^\\circ$。\n\n[训练]\n\n1.解析：设$OA=h$米，因为在点$B$处测得点$A$的仰角为$\\theta$，$\\tan\\theta=2$，所以$\\frac{OA}{OB}=2$，所以$OB=\\frac{h}{2}$米。因为在点$C$处测得点$A$的仰角为$45^\\circ$，所以$OC=h$米。由余弦定理可得，$BC^2=OB^2+OC^2-2OB\\cdot OC\\cdot\\cos\\angle BOC$，即$10^2\\times7=\\frac{1}{4}h^2+h^2+\\frac{1}{2}h^2=\\frac{7}{4}h^2$，解得$h=20$（负值已舍去）。\n\n答案：20\n\n2.解析：为了在最短的时间内拦截小船检查，缉私艇应该在$OB$的延长线上与小船相遇，设经过$t$小时，缉私艇在$OB$延长线上的$D$处拦截小船，\n\n![缉私艇拦截方向示意图](figure:fig1)\n\n此时$CD=3vt$，$OD=vt+2$，$OC=6$，则有$(3vt)^2=(vt+2)^2+36$，解得$vt=\\frac{5}{2}$或$vt=-2$（舍去），此时$CD=\\frac{15}{2}$，$OD=\\frac{9}{2}$，因此$\\tan\\angle DCO=\\frac{OD}{OC}=\\frac{3}{4}$，则$\\angle DCO\\approx37^\\circ$，即缉私艇应向西偏北$37^\\circ$方向行驶。\n\n答案：37\n\n[考点二]\n\n[例4][解]（1）在$\\triangle ABD$中，$AB=5$，$BD=3\\sqrt{5}$，$\\sin A=\\frac{3}{5}$，由正弦定理可得$\\frac{AB}{\\sin\\angle ADB}=\\frac{BD}{\\sin A}$，即$\\frac{5}{\\sin\\angle ADB}=\\frac{3\\sqrt{5}}{\\frac{3}{5}}$，解得$\\sin\\angle ADB=\\frac{\\sqrt{5}}{5}$，又$A$为钝角，所以$\\angle ADB$为锐角，则$\\cos\\angle ADB=\\frac{2\\sqrt{5}}{5}$。\n\n（2）由平面四边形$ABCD$内接于一个圆可得$A+C=\\pi$，所以$\\sin C=\\frac{3}{5}$，又$A$为钝角，所以$C$为锐角，则$\\cos C=\\frac{4}{5}$，在$\\triangle BCD$中，由余弦定理可得$BD^2=BC^2+CD^2-2\\cdot BC\\cdot CD\\cdot\\cos C$，即$(3\\sqrt{5})^2=5^2+CD^2-2\\times5\\cdot CD\\cdot\\frac{4}{5}$，整理得$CD^2-8CD-20=0$，解得$CD=10$，则$S_{\\triangle BCD}=\\frac{1}{2}\\times10\\times5\\times\\frac{3}{5}=15$。\n\n[训练]解：（1）在$\\triangle ABD$中，由勾股定理得$BD=\\sqrt{AB^2+AD^2}=2\\sqrt{7}$，$\\sin\\angle ABD=\\frac{AD}{BD}=\\frac{2\\sqrt{7}}{7}$，$\\cos\\angle ABD=\\frac{AB}{BD}=\\frac{\\sqrt{21}}{7}$，故$\\cos\\angle DBC=\\cos(60^\\circ-\\angle ABD)=\\cos60^\\circ\\cos\\angle ABD+\\sin60^\\circ\\sin\\angle ABD=\\frac{1}{2}\\times\\frac{\\sqrt{21}}{7}+\\frac{\\sqrt{3}}{2}\\times\\frac{2\\sqrt{7}}{7}=\\frac{3\\sqrt{21}}{14}$。\n\n（2）因为$\\angle DCB=90^\\circ$，所以$BC=BD\\cdot\\cos\\angle DBC=3\\sqrt{3}$。在$\\triangle ABC$中，由余弦定理得$AC^2=AB^2+BC^2-2AB\\cdot BC\\cdot\\cos\\angle ABC=12+27-2\\times2\\sqrt{3}\\times3\\sqrt{3}\\times\\frac{1}{2}=21$，所以$AC$的长度为$\\sqrt{21}$。\n\n第9讲　正弦、余弦定理的应用（二）\n\n[考点一]\n\n[例1][证明]（1）由$(a-\\sqrt{2}b)\\cos C=c(\\sqrt{2}\\cos B-\\cos A)$，可得$a\\cos C+c\\cos A=\\sqrt{2}(b\\cos C+c\\cos B)$，所以$\\sin A\\cos C+\\sin C\\cos A=\\sqrt{2}(\\sin B\\cos C+\\sin C\\cos B)$，所以$\\sin B=\\sqrt{2}\\sin A$，所以$b=\\sqrt{2}a$。\n\n（2）由（1）可得$\\sin B=\\sqrt{2}\\sin A$。又$B=2C$，所以$\\sin2C=\\sqrt{2}\\sin(B+C)=\\sqrt{2}\\sin(2C+C)=\\sqrt{2}\\sin2C\\cos C+\\sqrt{2}\\cos2C\\sin C$，故$2\\sin C\\cos C=2\\sqrt{2}\\sin C\\cos^2C+\\sqrt{2}\\cos2C\\sin C$，又$\\sin C\\ne0$，所以$2\\cos C=2\\sqrt{2}\\cos^2C+2\\sqrt{2}\\cos^2C-\\sqrt{2}$，即$4\\sqrt{2}\\cos^2C-2\\cos C-\\sqrt{2}=0$，因为$B=2C$，所以$C$为锐角，解得$\\cos C=\\frac{\\sqrt{2}}{2}$（负值已舍去），即$C=\\frac{\\pi}{4}$，$B=\\frac{\\pi}{2}$，$A=\\frac{\\pi}{4}$，所以$\\triangle ABC$为等腰直角三角形。\n\n[训练]解：（1）由$\\frac{a}{\\sin C}=\\frac{b+c}{\\sin A}$，得$a\\sin A=(b+c)\\sin C$，所以由正弦定理得$a^2=bc+c^2$。由余弦定理得$2bc\\cos A=b^2+c^2-a^2=b^2-bc$，所以$b=c+2c\\cos A$。因为$A=\\frac{\\pi}{3}$，$c=1$，所以$b=1+2\\times1\\times\\cos\\frac{\\pi}{3}=2$。\n\n（2）证明：由（1）得$b-2c\\cos A=c$，所以$\\sin B-2\\sin C\\cos A=\\sin C$，所以$\\sin(A+C)-2\\sin C\\cos A=\\sin C$，所以$\\sin A\\cos C+\\cos A\\sin C-2\\sin C\\cos A=\\sin C$，所以$\\sin A\\cos C-\\cos A\\sin C=\\sin C$，所以$\\sin(A-C)=\\sin C$。因为$A,C$为三角形内角，所以$A-C=C$或$(A-C)+C=\\pi$，即$A=2C$或$A=\\pi$（舍去）。\n\n[考点二]\n\n[例2][解]（1）因为$\\cos A=-\\frac{1}{3}$，$A\\in(0,\\pi)$，所以$\\sin A=\\sqrt{1-\\cos^2A}=\\frac{2\\sqrt{2}}{3}$，\n\n由正弦定理有$a\\sin C=c\\sin A=\\frac{2\\sqrt{2}}{3}c=4\\sqrt{2}$，解得$c=6$。\n\n（2）因为$\\triangle ABC$的面积是$10\\sqrt{2}$，则$S_{\\triangle ABC}=\\frac{1}{2}bc\\sin A=\\frac{1}{2}b\\times6\\times\\frac{2\\sqrt{2}}{3}=10\\sqrt{2}$，解得$b=5$，由余弦定理可得$a=\\sqrt{b^2+c^2-2bc\\cos A}=\\sqrt{25+36-2\\times5\\times6\\times\\left(-\\frac{1}{3}\\right)}=9$，此时$\\triangle ABC$是存在的，设$BC$边上的高为$AD$，则$S_{\\triangle ABC}=\\frac{1}{2}a\\cdot AD=\\frac{9}{2}AD=10\\sqrt{2}$，即$AD=\\frac{20\\sqrt{2}}{9}$。\n\n[例3][解]（1）由正弦定理可得$\\sin B(\\sin A\\cdot\\cos C+\\sin C\\cos A)=\\sin B\\cos B$，即$\\sin B\\cdot\\sin(A+C)=\\sin B\\cos B$。在$\\triangle ABC$中，由$A+B+C=\\pi$，得$\\sin(A+C)=\\sin(\\pi-B)=\\sin B$，所以$\\sin^2B=\\sin B\\cos B$，又$B\\in(0,\\pi)$，$\\sin B\\ne0$，所以$\\tan B=1$，所以$B=\\frac{\\pi}{4}$。\n\n（2）因为$\\cos C=\\frac{3}{5}$，所以$\\sin C=\\frac{4}{5}$，所以$\\sin A=\\sin(B+C)=\\sin B\\cos C+\\cos B\\cdot\\sin C=\\frac{7\\sqrt{2}}{10}$，所以$\\frac{a}{b}=\\frac{\\sin A}{\\sin B}=\\frac{7}{5}$，即$b=\\frac{5}{7}a$，因为$S_{\\triangle ABC}=\\frac{1}{2}ab\\sin C=\\frac{1}{2}\\times a\\times\\frac{5}{7}a\\times\\frac{4}{5}=14$，即$a^2=49$，所以$a=7$，在$\\triangle ACD$中，由余弦定理可得$AD^2=CD^2+AC^2-2CD\\cdot AC\\cdot\\cos C=\\left(\\frac{7}{2}\\right)^2+25-2\\times\\frac{7}{2}\\times5\\times\\frac{3}{5}=\\frac{65}{4}$，所以$AD=\\frac{\\sqrt{65}}{2}$。\n\n[例4][解]（1）因为$(b+c)\\sin B=(a+c)\\cdot(\\sin A-\\sin C)$，所以由正弦定理得$(b+c)b=(a+c)(a-c)$，整理得$b^2+c^2-a^2=-bc$，所以$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{-bc}{2bc}=-\\frac{1}{2}$，因为$A\\in(0,\\pi)$，所以$A=\\frac{2\\pi}{3}$。\n\n（2）因为$\\angle BAC$的平分线为$AD$，所以$\\angle BAD=\\angle CAD=\\frac{\\pi}{3}$。因为$S_{\\triangle ABC}=S_{\\triangle ACD}+S_{\\triangle ABD}$，所以$\\frac{1}{2}bc\\cdot\\sin\\frac{2\\pi}{3}=\\frac{1}{2}b\\cdot AD\\cdot\\sin\\frac{\\pi}{3}+\\frac{1}{2}c\\cdot AD\\cdot\\sin\\frac{\\pi}{3}$，因为$b=2$，$AD=1$，所以$\\frac{1}{2}\\times2c\\times\\frac{\\sqrt{3}}{2}=\\frac{1}{2}\\times2\\times1\\times\\frac{\\sqrt{3}}{2}+\\frac{1}{2}c\\times1\\times\\frac{\\sqrt{3}}{2}$，解得$c=2$，所以$S_{\\triangle ABC}=\\frac{1}{2}bc\\sin\\angle BAC=\\frac{1}{2}\\times2\\times2\\times\\frac{\\sqrt{3}}{2}=\\sqrt{3}$。\n\n[训练]解：（1）因为$3c\\sin C=\\frac{S}{a\\cos A}$，所以$3c\\sin C=\\frac{\\frac{1}{2}ac\\sin B}{a\\cos A}=\\frac{\\frac{1}{2}ac\\cdot3\\sin C}{a\\cos A}$，即$\\cos A=\\frac{1}{2}$，又$A\\in(0,\\pi)$，所以$A=\\frac{\\pi}{3}$。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        139,
+        433,
+        287,
+        550
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/answers/figures/038-fig1.webp",
+      "kind": "source-detail",
+      "width": 277,
+      "height": 331,
+      "sourceDetail": "book/typeset/answers/figures/038-fig1.webp",
+      "cropPixels": [
+        227,
+        1031,
+        504,
+        1362
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/038.webp",
+    "sha256": "351c0fdcd379c0181aea36c74e6e3019e4bfa94221a3c5082955c28eec1b2736"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19676,
+      "completion_tokens_details": {
+        "reasoning_tokens": 16539
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 24144
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

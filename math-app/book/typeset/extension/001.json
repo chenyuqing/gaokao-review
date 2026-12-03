@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "extension",
+  "page": 1,
+  "kind": "transcription",
+  "markdown": "**第一部分　教材拓展**　1\n\n拓展 1　集合中元素的个数——容斥原理　1\n\n拓展 2　互为反函数的两个函数图象间的关系　1\n\n拓展 3　部分奇偶性　2\n\n拓展 4　类周期函数　3\n\n拓展 5　对数平均不等式　4\n\n拓展 6　泰勒公式　5\n\n拓展 7　积化和差与和差化积　6\n\n拓展 8　声音的合成　7\n\n拓展 9　三角形中线长公式　8\n\n拓展 10　单位圆·向量·三角函数　9\n\n拓展 11　等和线定理　11\n\n拓展 12　分形几何与数列　12\n\n拓展 13　可补成长方体的几种四面体模型　13\n\n拓展 14　祖暅原理及其应用　14\n\n拓展 15　非坐标系下的法向量问题　15\n\n拓展 16　直线的方向向量与参数方程　16\n\n拓展 17　将军饮马问题　17\n\n拓展 18　动点与两定点斜率关系的轨迹问题　18\n\n拓展 19　分组分配问题　19\n\n拓展 20　常见分布的辨析　20",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/extension/pages/001.webp",
+    "sha256": "b5559cfc68d152d40c39c8a1cb5f95c9044af67110b83a663b1e203e2a3c0d6c"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 965,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 2316
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

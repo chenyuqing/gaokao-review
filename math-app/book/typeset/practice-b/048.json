@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 48,
+  "kind": "transcription",
+  "markdown": "7.(15分)(2025·辽宁名校联盟模拟)在$\\triangle ABC$中,内角$A,B,C$所对的边分别是$a,b,c$,且满足\n$$\\frac{\\sqrt{3}b\\sin A}{1+\\cos B}=a.$$\n(1)求角$B$的大小;(4分)\n(2)若$b=\\sqrt{3}$,求$\\triangle ABC$面积的最大值;(4分)\n(3)求$\\sin A\\sin C+\\sin B\\sin C+\\sin B\\sin A$的取值范围.(7分)\n\n8.(15分)某农场有一块农田,如图所示,它的边界由圆$O$的一段圆弧$MPN$($P$为此圆弧的中点)和线段$MN$构成.\n\n![圆弧MPN与矩形ABCD、三角形CDP示意图](figure:fig1)\n\n已知圆$O$的半径为$40$米,点$P$到$MN$的距离为$50$米.现规划在此农田上修建两个温室大棚,大棚Ⅰ内的地块形状为矩形$ABCD$,大棚Ⅱ内的地块形状为$\\triangle CDP$,要求$A,B$均在线段$MN$上,$C,D$均在圆弧上.设$OC$与$MN$所成的角的大小为$\\theta$.\n(1)用$\\theta$分别表示矩形$ABCD$和$\\triangle CDP$的面积,并直接写出$\\sin\\theta$的取值范围;(7分)\n(2)若大棚Ⅰ内种植甲种蔬菜,大棚Ⅱ内种植乙种蔬菜,且甲、乙两种蔬菜的单位面积年产值之比为$4:3$.求当$\\theta$为何值时,能使甲、乙两种蔬菜的年总产值最大.(8分)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        594,
+        29,
+        760,
+        145
+      ],
+      "caption": "圆弧MPN与矩形ABCD、三角形CDP示意图",
+      "src": "book/typeset/practice-b/figures/048-fig1.webp",
+      "kind": "source-detail",
+      "width": 288,
+      "height": 285
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/048.webp",
+    "sha256": "736e25d1f6d6cfbded9662ff1e26470c5deb6b5f34fe9c0c5c2798b5f9aa99a0"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 4848,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 6199
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 135,
+  "kind": "transcription",
+  "markdown": "$\\lvert\\overrightarrow{BC}\\rvert\\cdot\\cos\\angle ACB+\\lvert\\overrightarrow{AC}\\rvert\\lvert\\overrightarrow{CD}\\rvert\\cdot\\cos(\\pi-\\angle ACD)=4\\times5\\times\\frac45-4\\times6\\times\\frac{4^2+6^2-7^2}{2\\times4\\times6}$\n\n$=\\frac{29}{2}$\n\n![四边形与向量关系示意图](figure:fig1)\n\n答案：$\\frac{29}{2}$\n\n9. 解：(1)设向量 $\\boldsymbol{a}$ 与 $\\boldsymbol{b}$ 的夹角为 $\\theta$.\n\n因为 $\\lvert\\boldsymbol{a}\\rvert=\\sqrt2$，$\\lvert\\boldsymbol{b}\\rvert=4$，所以 $\\boldsymbol{a}\\cdot(\\boldsymbol{b}-\\boldsymbol{a})=\\boldsymbol{a}\\cdot\\boldsymbol{b}-\\boldsymbol{a}^2=\\lvert\\boldsymbol{a}\\rvert\\lvert\\boldsymbol{b}\\rvert\\cos\\theta-\\boldsymbol{a}^2=4\\sqrt2\\cos\\theta-2=2$，\n\n所以 $\\cos\\theta=\\frac{\\sqrt2}{2}$，因为 $0\\leq\\theta\\leq\\pi$，所以 $\\theta=\\frac{\\pi}{4}$.\n\n(2)因为 $\\lvert t\\boldsymbol{a}-\\boldsymbol{b}\\rvert=2\\sqrt2$，由(1)知 $\\boldsymbol{a}\\cdot\\boldsymbol{b}=4$，\n\n所以 $t^2\\boldsymbol{a}^2-2t\\boldsymbol{a}\\cdot\\boldsymbol{b}+\\boldsymbol{b}^2=2t^2-8t+16=8$，\n\n即 $t^2-4t+4=0$，解得 $t=2$.\n\n10. 解析：选 B. 如图，\n\n![圆内三角形与垂足示意图](figure:fig2)\n\n因为 $2\\overrightarrow{AO}=\\overrightarrow{AB}+\\overrightarrow{AC}$，所以 $O$ 是 $BC$ 中点，则 $BC$ 是圆 $O$ 直径，$\\angle BAC=90^\\circ$，又 $\\lvert\\overrightarrow{OA}\\rvert=\\lvert\\overrightarrow{AB}\\rvert$，所以 $\\triangle OAB$ 是等边三角形，$B=60^\\circ$，$C=30^\\circ$，设 $AB=a$，则 $BC=2a$，作 $AH\\perp BC$ 于 $H$，则 $\\angle BAH=30^\\circ$，所以 $BH=\\frac12AB=\\frac{a}{2}$，$BH$ 即为向量 $\\overrightarrow{BA}$ 在向量 $\\overrightarrow{BC}$ 上的投影向量，$\\overrightarrow{BH}=\\frac14\\overrightarrow{BC}$.\n\n11. 解析：选 D. 由 $\\frac{\\overrightarrow{AB}}{\\lvert\\overrightarrow{AB}\\rvert}\\cdot\\frac{\\overrightarrow{AC}}{\\lvert\\overrightarrow{AC}\\rvert}=\\frac12$，\n\n得 $\\cos A=\\frac12$，又 $0<A<\\pi$，\n\n所以 $A=\\frac{\\pi}{3}$. 由 $\\frac{\\overrightarrow{AB}\\cdot\\overrightarrow{BC}}{\\lvert\\overrightarrow{AB}\\rvert}=\\frac{\\overrightarrow{AC}\\cdot\\overrightarrow{CB}}{\\lvert\\overrightarrow{AC}\\rvert}$，\n\n得 $\\left(\\frac{\\overrightarrow{AB}}{\\lvert\\overrightarrow{AB}\\rvert}+\\frac{\\overrightarrow{AC}}{\\lvert\\overrightarrow{AC}\\rvert}\\right)\\cdot\\overrightarrow{BC}=0$，\n\n所以角 $A$ 的平分线垂直于 $BC$，所以 $AB=AC$，\n\n又 $A=\\frac{\\pi}{3}$，所以 $\\triangle ABC$ 为等边三角形.\n\n12. 解析：如图，\n\n![三角形及内部分点与直角示意图](figure:fig3)\n\n因为 $\\overrightarrow{CE}=\\frac13\\overrightarrow{CD}$，所以 $\\overrightarrow{AE}-\\overrightarrow{AC}=\\frac13(\\overrightarrow{AD}-\\overrightarrow{AC})$，所以 $\\overrightarrow{AE}=\\frac13\\overrightarrow{AD}+\\frac23\\overrightarrow{AC}$.\n\n因为 $D$ 为 $AB$ 边的中点，所以 $\\overrightarrow{AD}=\\frac12\\overrightarrow{AB}$.\n\n所以 $\\overrightarrow{AE}=\\frac16\\overrightarrow{AB}+\\frac23\\overrightarrow{AC}=\\frac16\\boldsymbol{a}+\\frac23\\boldsymbol{b}$；\n\n又因为 $\\lvert\\overrightarrow{AE}\\rvert=5$，\n\n所以 $\\overrightarrow{AE}^{\\,2}=\\left(\\frac16\\boldsymbol{a}+\\frac23\\boldsymbol{b}\\right)^2=\\frac1{36}\\boldsymbol{a}^2+\\frac29\\boldsymbol{a}\\cdot\\boldsymbol{b}+\\frac49\\boldsymbol{b}^2=25$，①\n\n因为 $AE\\perp CB$，所以 $\\overrightarrow{AE}\\cdot\\overrightarrow{CB}=0$，\n\n即 $\\overrightarrow{AE}\\cdot\\overrightarrow{CB}=\\left(\\frac16\\boldsymbol{a}+\\frac23\\boldsymbol{b}\\right)\\cdot(\\boldsymbol{a}-\\boldsymbol{b})$\n\n$=\\frac16\\boldsymbol{a}^2+\\frac12\\boldsymbol{a}\\cdot\\boldsymbol{b}-\\frac23\\boldsymbol{b}^2=0$，\n\n所以 $\\boldsymbol{a}^2+3\\boldsymbol{a}\\cdot\\boldsymbol{b}=4\\boldsymbol{b}^2$，②\n\n由①②得，$\\boldsymbol{a}^2+4\\boldsymbol{a}\\cdot\\boldsymbol{b}=180$，\n\n所以 $\\overrightarrow{AE}\\cdot\\overrightarrow{CD}=\\left(\\frac16\\boldsymbol{a}+\\frac23\\boldsymbol{b}\\right)\\cdot\\left(\\frac12\\boldsymbol{a}-\\boldsymbol{b}\\right)$\n\n$=\\frac1{12}\\boldsymbol{a}^2+\\frac16\\boldsymbol{a}\\cdot\\boldsymbol{b}-\\frac23\\boldsymbol{b}^2$\n\n$=\\frac1{12}(\\boldsymbol{a}^2+2\\boldsymbol{a}\\cdot\\boldsymbol{b}-8\\boldsymbol{b}^2)$\n\n$=\\frac1{12}(\\boldsymbol{a}^2+2\\boldsymbol{a}\\cdot\\boldsymbol{b}-2\\boldsymbol{a}^2-6\\boldsymbol{a}\\cdot\\boldsymbol{b})$\n\n$=-\\frac1{12}(\\boldsymbol{a}^2+4\\boldsymbol{a}\\cdot\\boldsymbol{b})=-15$.\n\n答案：$\\frac16\\boldsymbol{a}+\\frac23\\boldsymbol{b}$，$-15$\n\n13. 解析：(1)连接 $AC$(图略).\n\n$\\overrightarrow{AC}=\\overrightarrow{AD}+\\overrightarrow{DC}=\\overrightarrow{AD}+\\frac12\\overrightarrow{AB}$，\n\n$\\overrightarrow{AE}=\\frac12(\\overrightarrow{AB}+\\overrightarrow{AC})$\n\n$=\\frac12\\left(\\overrightarrow{AB}+\\overrightarrow{AD}+\\frac12\\overrightarrow{AB}\\right)$\n\n$=\\frac34\\overrightarrow{AB}+\\frac12\\overrightarrow{AD}$，\n\n$\\overrightarrow{BC}=\\overrightarrow{AC}-\\overrightarrow{AB}=\\overrightarrow{AD}+\\frac12\\overrightarrow{AB}-\\overrightarrow{AB}$\n\n$=\\overrightarrow{AD}-\\frac12\\overrightarrow{AB}$.\n\n(2)由题意可知，$\\lvert\\overrightarrow{AD}\\rvert=\\frac{\\frac12(\\lvert\\overrightarrow{AB}\\rvert-\\lvert\\overrightarrow{DC}\\rvert)}{\\cos\\frac{\\pi}{3}}$\n\n$=\\frac{\\frac12(2-1)}{\\frac12}=1$，$\\overrightarrow{DB}=\\overrightarrow{AB}-\\overrightarrow{AD}$，\n\n所以 $\\overrightarrow{DB}\\cdot\\overrightarrow{AE}$\n\n$=(\\overrightarrow{AB}-\\overrightarrow{AD})\\cdot\\left(\\frac34\\overrightarrow{AB}+\\frac12\\overrightarrow{AD}\\right)$\n\n$=\\frac34\\lvert\\overrightarrow{AB}\\rvert^2-\\frac12\\lvert\\overrightarrow{AD}\\rvert^2-\\frac14\\overrightarrow{AB}\\cdot\\overrightarrow{AD}$\n\n$=\\frac34\\lvert\\overrightarrow{AB}\\rvert^2-\\frac12\\lvert\\overrightarrow{AD}\\rvert^2-\\frac14\\lvert\\overrightarrow{AB}\\rvert\\lvert\\overrightarrow{AD}\\rvert\\cos\\frac{\\pi}{3}$\n\n$=\\frac34\\times4-\\frac12\\times1-\\frac14\\times2\\times1\\times\\frac12$\n\n$=-\\frac94$.\n\n14. 解析：选 C. 依题意设 $\\overrightarrow{OM}=\\boldsymbol{m}=(x_3,y_3)$，$\\overrightarrow{ON}=\\boldsymbol{n}=(x_4,y_4)$，\n\n则 $\\overrightarrow{OP}=\\boldsymbol{p}=\\lambda\\boldsymbol{m}+\\mu\\boldsymbol{n}=(\\lambda x_3+\\mu x_4,\\lambda y_3+\\mu y_4)$，\n\n$S(\\boldsymbol{m},\\boldsymbol{n})=\\lvert x_3y_4-x_4y_3\\rvert$，\n\n$S(\\boldsymbol{m},\\boldsymbol{p})=\\lvert x_3(\\lambda y_3+\\mu y_4)-(\\lambda x_3+\\mu x_4)y_3\\rvert$\n\n$=\\lvert\\mu\\rvert\\lvert x_3y_4-x_4y_3\\rvert$，\n\n$S(\\boldsymbol{n},\\boldsymbol{p})=\\lvert x_4(\\lambda y_3+\\mu y_4)-(\\lambda x_3+\\mu x_4)y_4\\rvert$\n\n$=\\lvert\\lambda\\rvert\\lvert x_3y_4-x_4y_3\\rvert$，\n\n则 $\\frac{S(\\boldsymbol{m},\\boldsymbol{p})+S(\\boldsymbol{n},\\boldsymbol{p})}{S(\\boldsymbol{m},\\boldsymbol{n})}=\\lvert\\lambda\\rvert+\\lvert\\mu\\rvert$.\n\n第 4 讲　平面向量中的综合问题\n\n1. 解析：选 C. 因为 $A(-1,-2)$，$B(1,1)$，所以 $\\overrightarrow{AB}=(2,3)$，又 $F=(4,3)$，故力 $F$ 对冰球所做的功为 $W=F\\cdot\\overrightarrow{AB}=4\\times2+3\\times3=17$.\n\n2. 解析：选 D. 由已知得 $\\overrightarrow{CB}=3\\overrightarrow{CD}$，所以 $\\overrightarrow{CE}=x\\overrightarrow{CA}+y\\overrightarrow{CB}=x\\overrightarrow{CA}+3y\\overrightarrow{CD}$，因为 $E$ 为线段 $AD$ 上的动点（不含端点），所以 $A,D,E$ 三点共线，所以 $x+3y=1$ 且 $x>0,y>0$，所以 $\\frac1x+\\frac3y=\\left(\\frac1x+\\frac3y\\right)(x+3y)=10+\\frac{3y}{x}+\\frac{3x}{y}$\n\n$\\geq10+2\\sqrt{\\frac{3y}{x}\\cdot\\frac{3x}{y}}=16$，当且仅当 $x=y=\\frac14$ 时，等号成立。故 $\\frac1x+\\frac3y$ 的最小值为 $16$.\n\n3. 解析：选 C. 由题意得，$\\overrightarrow{AD}=\\lambda\\overrightarrow{AB}+(1-\\lambda)\\overrightarrow{AC}$，$0\\leq\\lambda\\leq1$，则 $\\overrightarrow{AB}\\cdot\\overrightarrow{AD}=\\overrightarrow{AB}\\cdot[\\lambda\\overrightarrow{AB}+(1-\\lambda)\\overrightarrow{AC}]=\\lambda\\overrightarrow{AB}^{\\,2}+(1-\\lambda)\\lvert\\overrightarrow{AB}\\rvert\\cdot\\lvert\\overrightarrow{AC}\\rvert\\cdot\\cos\\angle BAC=16\\lambda+4-4\\lambda=12\\lambda+4\\in[4,16].$\n\n4. 解析：选 B. 设 $\\overrightarrow{OA}=\\boldsymbol{a}$，$\\overrightarrow{OB}=\\boldsymbol{b}$，则 $\\lvert\\boldsymbol{a}-t\\boldsymbol{b}\\rvert$ 为直线 $OB$ 上的点 $C$ 与点 $A$ 之间的距离，当 $t=\\frac12$ 时，$\\lvert\\boldsymbol{a}-t\\boldsymbol{b}\\rvert$ 取得最小值，如图。\n\n![三角形与垂足示意图](figure:fig4)\n\n得 $C$ 为线段 $OB$ 的中点且 $AC\\perp OB$，如图。因为 $\\lvert\\boldsymbol{a}\\rvert=\\lvert\\boldsymbol{b}\\rvert$，所以 $(\\boldsymbol{a},\\boldsymbol{b})=\\angle AOC=\\frac{\\pi}{3}$.\n\n5. 解析：选 C. 因为 $\\lvert\\overrightarrow{AB}+\\overrightarrow{AC}\\rvert^2=\\overrightarrow{AB}^{\\,2}+\\overrightarrow{AC}^{\\,2}+2\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=\\lvert\\overrightarrow{AB}\\rvert^2+\\lvert\\overrightarrow{AC}\\rvert^2+2\\lvert\\overrightarrow{AB}\\rvert\\cdot\\lvert\\overrightarrow{AC}\\rvert\\cos\\frac{\\pi}{3}=12$，所以 $\\lvert\\overrightarrow{AB}-\\overrightarrow{AC}\\rvert=2\\sqrt3$，所以\n\n$\\lvert\\overrightarrow{AP}\\rvert=\\bigl\\lvert(\\overrightarrow{AP}-\\overrightarrow{AB}-\\overrightarrow{AC})+(\\overrightarrow{AB}+\\overrightarrow{AC})\\bigr\\rvert\\geq\\Bigl\\lvert\\bigl\\lvert\\overrightarrow{AP}-\\overrightarrow{AB}-\\overrightarrow{AC}\\bigr\\rvert-\\bigl\\lvert\\overrightarrow{AB}+\\overrightarrow{AC}\\bigr\\rvert\\Bigr\\rvert=2\\sqrt3-1$，当且仅当 $\\overrightarrow{AP}-\\overrightarrow{AB}-\\overrightarrow{AC}$ 与 $\\overrightarrow{AB}+\\overrightarrow{AC}$ 方向相反时，等号成立，因此 $\\lvert\\overrightarrow{AP}\\rvert$ 的最小值为 $2\\sqrt3-1$.\n\n6. 解析：选 BC. 对于 A，因为 $OC$ 平分 $\\angle AOB$，所以平行四边形 $OACB$ 为菱形，$\\boldsymbol{a},\\boldsymbol{b}$ 不一定垂直，所以 A 错误；对于 B，因为平行四边形 $OACB$ 为菱形，所以 $\\overrightarrow{OC}\\perp\\overrightarrow{BA}$，又因为 $\\overrightarrow{OC}=\\boldsymbol{a}+\\boldsymbol{b}$，$\\overrightarrow{BA}=\\boldsymbol{a}-\\boldsymbol{b}$，所以 $(\\boldsymbol{a}+\\boldsymbol{b})\\perp(\\boldsymbol{a}-\\boldsymbol{b})$，所以 B 正确；对于 C，设 $AB$ 与 $OC$ 的交点为 $D$，如图，\n\n![菱形及向量投影示意图](figure:fig5)\n\n向量 $\\boldsymbol{a}$ 在 $\\boldsymbol{a}+\\boldsymbol{b}$ 上的投影向量为 $\\overrightarrow{OD}$，向量 $\\boldsymbol{b}$ 在 $\\boldsymbol{a}+\\boldsymbol{b}$ 上的投影向量也为 $\\overrightarrow{OD}$，所以 C 正确；对于 D，$\\lvert\\boldsymbol{a}+\\boldsymbol{b}\\rvert=\\lvert\\overrightarrow{OC}\\rvert$，$\\lvert\\boldsymbol{a}-\\boldsymbol{b}\\rvert=\\lvert\\overrightarrow{BA}\\rvert$，$\\lvert\\overrightarrow{OC}\\rvert$ 与 $\\lvert\\overrightarrow{BA}\\rvert$ 不一定相等，所以 D 错误.\n\n7. 解析：如图所示，\n\n![方位与位移直角三角形示意图](figure:fig6)\n\n此人的位移是 $\\overrightarrow{OB}=\\overrightarrow{OA}+\\overrightarrow{AB}$，且 $\\overrightarrow{OA}\\perp\\overrightarrow{AB}$，\n\n则 $\\lvert\\overrightarrow{OB}\\rvert=\\sqrt{\\lvert\\overrightarrow{OA}\\rvert^2+\\lvert\\overrightarrow{AB}\\rvert^2}=60\\ \\mathrm{m}$，$\\tan\\angle BOA=\\frac{\\lvert\\overrightarrow{AB}\\rvert}{\\lvert\\overrightarrow{OA}\\rvert}=\\sqrt3$. 因为 $0^\\circ<\\angle BOA<90^\\circ$，所以 $\\angle BOA=60^\\circ$，所以 $\\overrightarrow{OB}$ 的方向为北偏东 $30^\\circ$.\n\n答案：$60$，$30^\\circ$.\n\n8. 解析：因为 $\\lambda,\\mu$ 为正实数，$\\overrightarrow{AD}=\\frac13\\overrightarrow{DC}$，故 $\\overrightarrow{AC}=4\\overrightarrow{AD}$，所以 $\\overrightarrow{AP}=\\lambda\\overrightarrow{AB}+\\mu\\overrightarrow{AC}=\\lambda\\overrightarrow{AB}+4\\mu\\overrightarrow{AD}$，又 $P,B,D$ 三点共线，所以 $\\lambda+4\\mu=1$，\n\n所以 $\\lambda\\mu=\\frac14\\cdot\\lambda\\cdot4\\mu\\leq\\frac14\\left(\\frac{\\lambda+4\\mu}{2}\\right)^2=\\frac1{16}$，\n\n当且仅当 $\\lambda=\\frac12$，$\\mu=\\frac18$ 时取等号，故 $\\lambda\\mu$ 的最大值为 $\\frac1{16}$.\n\n答案：$\\frac1{16}$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        113,
+        91,
+        288,
+        176
+      ],
+      "caption": "四边形及对角线、直角标记示意图",
+      "src": "book/typeset/answers/figures/135-fig1.webp",
+      "kind": "source-detail",
+      "width": 304,
+      "height": 209
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        230,
+        308,
+        331,
+        404
+      ],
+      "caption": "圆内三角形与垂足示意图",
+      "src": "book/typeset/answers/figures/135-fig2.webp",
+      "kind": "source-detail",
+      "width": 175,
+      "height": 236
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        258,
+        699,
+        327,
+        783
+      ],
+      "caption": "三角形及内部分点与直角示意图",
+      "src": "book/typeset/answers/figures/135-fig3.webp",
+      "kind": "source-detail",
+      "width": 120,
+      "height": 206
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        837,
+        204,
+        939,
+        291
+      ],
+      "caption": "点C在线段OB上的直角三角形示意图",
+      "src": "book/typeset/answers/figures/135-fig4.webp",
+      "kind": "source-detail",
+      "width": 177,
+      "height": 214
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        816,
+        546,
+        944,
+        641
+      ],
+      "caption": "平行四边形OACB及交点D示意图",
+      "src": "book/typeset/answers/figures/135-fig5.webp",
+      "kind": "source-detail",
+      "width": 223,
+      "height": 233
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        879,
+        654,
+        956,
+        737
+      ],
+      "caption": "方位与位移直角三角形示意图",
+      "src": "book/typeset/answers/figures/135-fig6.webp",
+      "kind": "source-detail",
+      "width": 134,
+      "height": 204
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/135.webp",
+    "sha256": "cba17f7abf0a694c51a6c4a7c49ea5e7b47091ae486a25fa81531d2213fb5bac"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19031,
+      "completion_tokens_details": {
+        "reasoning_tokens": 14841
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4096
+      },
+      "total_tokens": 23499
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

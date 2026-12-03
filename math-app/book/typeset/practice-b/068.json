@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 68,
+  "kind": "transcription",
+  "markdown": "11. 已知四棱锥 $P-ABCD$，平面 $PAD\\perp$ 平面 $ABCD$，四边形 $ABCD$ 是正方形，$E$ 为 $PC$ 中点，则 (    )\n\n![四棱锥P-ABCD示意图](figure:fig1)\n\nA. $BE\\parallel$平面$PAD$\n\nB. $PD\\perp$平面$ABCD$\n\nC. 平面$PAB\\perp$平面$PAD$\n\nD. $DE=EB$\n\n12. (2025·安徽一调)在四边形 $ABCD$ 中，$AD\\parallel BC$，$AD=AB$，$\\angle BCD=45^\\circ$，$\\angle BAD=90^\\circ$，将 $\\triangle ABD$ 折起，使平面 $ABD\\perp$ 平面 $BCD$，构成三棱锥 $A-BCD$，如图，在三棱锥 $A-BCD$ 中，下列结论不正确的是 (    )\n\n![折叠构成三棱锥A-BCD示意图](figure:fig2)\n\nA. $CD\\perp AB$\n\nB. $CD\\perp BD$\n\nC. 平面$ADC\\perp$平面$ABD$\n\nD. 平面$ABC\\perp$平面$BDC$\n\n13. (13分)如图，在四棱锥 $P-ABCD$ 中，$AB\\parallel CD$，$AB\\perp AD$，$CD=2AB$，平面 $PAD\\perp$ 平面 $ABCD$，$PA\\perp AD$，$E$ 和 $F$ 分别是 $CD$ 和 $PC$ 的中点，求证：\n\n![四棱锥P-ABCD示意图](figure:fig3)\n\n(1) $PA\\perp$平面$ABCD$；(5 分)\n\n(2) 平面$BEF\\perp$平面$PCD$。(8 分)\n\n### C 素养提升\n\n14. (15分)(2026·北京月考)如图，四棱锥 $P-ABCD$ 的底面是边长为 $2$ 的菱形，且 $\\angle ABC=60^\\circ$，侧面 $PAB$ 是正三角形，$M$ 是 $PD$ 上一动点，$N$ 是 $CD$ 的中点。\n\n![四棱锥P-ABCD示意图](figure:fig4)\n\n(1) 若 $PC\\parallel$ 平面 $BMN$，求证：$M$ 是 $PD$ 的中点；(3 分)\n\n(2) 若平面 $PAB\\perp$ 平面 $ABCD$，求线段 $PC$ 的长；(5 分)\n\n(3) 是否存在点 $M$ 使得 $PC\\perp BM$？若存在，求出 $\\frac{PM}{MD}$ 的值；若不存在，请说明理由。(7 分)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        330,
+        45,
+        493,
+        136
+      ],
+      "caption": "四棱锥P-ABCD示意图",
+      "src": "book/typeset/practice-b/figures/068-fig1.webp",
+      "kind": "source-detail",
+      "width": 283,
+      "height": 223
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        404,
+        263,
+        493,
+        368
+      ],
+      "caption": "折叠构成三棱锥A-BCD示意图",
+      "src": "book/typeset/practice-b/figures/068-fig2.webp",
+      "kind": "source-detail",
+      "width": 154,
+      "height": 258
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        390,
+        492,
+        490,
+        609
+      ],
+      "caption": "四棱锥P-ABCD示意图",
+      "src": "book/typeset/practice-b/figures/068-fig3.webp",
+      "kind": "source-detail",
+      "width": 174,
+      "height": 288
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        799,
+        82,
+        936,
+        169
+      ],
+      "caption": "四棱锥P-ABCD示意图",
+      "src": "book/typeset/practice-b/figures/068-fig4.webp",
+      "kind": "source-detail",
+      "width": 238,
+      "height": 214
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/068.webp",
+    "sha256": "382b67e1635c170ce98627ec4330976cf601d3dfae718c6bfd2e8704191ec50b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 10034,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11385
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

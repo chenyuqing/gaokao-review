@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 8,
+  "kind": "transcription",
+  "markdown": "**自我诊断**\n\n1. 判断正误(正确的打“√”,错误的打“×”)\n(1) $\\{0,2,1\\}$和$\\{0,1,2\\}$不是同一个集合.（ ）\n(2) 集合$\\{x\\mid x=x^3\\}$用列举法表示为$\\{-1,1\\}$.（ ）\n(3) 若集合$\\{x^2,1\\}=\\{0,1\\}$,则$x=0$.（ ）\n(4) $\\{x\\mid y=x^2\\}=\\{y\\mid y=x^2\\}=\\{(x,y)\\mid y=x^2\\}$.（ ）\n\n2. 设集合$A=\\{x\\mid x\\ge -1\\}$,则下列四个关系中正确的是（ ）\nA. $1\\in A$ \\quad B. $1\\notin A$ \\quad C. $\\{1\\}\\in A$ \\quad D. $1\\subseteq A$\n\n3. (2025·全国一卷)已知集合$U=\\{x\\mid x\\text{是小于9的正整数}\\}$,$A=\\{1,3,5\\}$,则$\\complement_U A$中元素的个数为（ ）\nA. 0 \\quad B. 3\nC. 5 \\quad D. 8\n\n4. (必修第一册 $P_{14}T_1$ 改编)若集合$A=\\{x\\mid -1<x<5\\}$,$B=\\{x\\mid x\\le 1\\text{或 }x\\ge 4\\}$,则$A\\cup B=$________,$A\\cap B=$________.\n\n5. (用结论)已知集合$A=\\{x\\mid x>1\\}$,$B=\\{x\\mid x>a\\}$,若$A\\cup B=B$,则实数$a$的取值范围是________.\n\n**核心考点 · 师生共研**\n\n**考点一 集合的基本概念**\n\n例1 (1)已知集合$A=\\{x\\mid 2x-a>0\\}$,且$1\\notin A$,$2\\in A$,则（ ）\nA. $a>4$ \\quad B. $a\\le 2$\nC. $2<a\\le 4$ \\quad D. $2\\le a<4$\n\n(2)设$a,b\\in\\mathbf{R}$,集合$\\{1,a+b,a\\}=\\{0,\\frac{b}{a},b\\}$,则$b-a$的值为________.\n\n【感悟进阶】 解决集合含义问题的关键点\n(1)确定集合中的代表元素.\n(2)确定元素的限制条件.\n(3)检验元素特性,注意集合中元素的互异性.\n\n训练 已知集合$A=\\{3,5\\}$,$B=\\{\\frac{1}{2},\\frac{1}{8}\\}$,$C=\\{x\\mid x=ab,a\\in A,b\\in B\\}$,则集合$C$中所有元素之和为________.\n\n**考点二 集合间的基本关系**\n\n例2 (1)已知集合$M=\\{x\\mid x=k+\\frac{1}{2},k\\in\\mathbf{Z}\\}$,\n$N=\\{x\\mid x=\\frac{k}{2}+1,k\\in\\mathbf{Z}\\}$,则（ ）\nA. $M\\subsetneqq N$ \\quad B. $N\\subseteq M$\nC. $M=N$ \\quad D. $M\\cap N=\\varnothing$\n\n(2)(2026·南京、盐城模拟)设集合$A=\\{x\\mid x^2-4\\le 0\\}$,$B=\\{x\\mid x+a\\le 0\\}$.若$A\\subseteq B$,则实数$a$的取值范围是（ ）\nA. $(-\\infty,2)$ \\quad B. $(-\\infty,2]$\nC. $(-\\infty,-2)$ \\quad D. $(-\\infty,-2]$\n\n【感悟进阶】 (1)若$B\\subseteq A$,应分$B=\\varnothing$和$B\\ne\\varnothing$两种情况讨论.\n(2)已知两个集合间的关系求参数时,关键是将条件转化为元素或区间端点间的关系,进而转化为参数所满足的关系,常用数轴、Venn图等来直观解决这类问题.\n\n训练 1. (2026·潍坊模拟)已知集合$A=\\{x\\in\\mathbf{N}\\mid x^3<27\\}$,则$A$的子集的个数是（ ）\nA. 4 \\quad B. 8\nC. 16 \\quad D. 32\n\n2. 已知集合$A=\\{x\\mid ax=1,a\\in\\mathbf{R}\\}$,$B=\\{-1,1\\}$,且$A\\subseteq B$,则$a$的取值集合为（ ）\nA. $\\{-1\\}$ \\quad B. $\\{-1,1\\}$\nC. $\\{0,1\\}$ \\quad D. $\\{-1,0,1\\}$",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/008.webp",
+    "sha256": "051230d563c332dd8ecfd87a2e1e652a27bcb3ef8b32e5454166d63154d2a805"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 10752,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 12103
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

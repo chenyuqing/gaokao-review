@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 73,
+  "kind": "transcription",
+  "markdown": "第9讲 空间向量的应用(二)\n\nA 基础达标\n\n1. 已知平面 $\\alpha$ 的一个法向量为 $\\boldsymbol{n}=(1,-\\sqrt{3},0)$，则 $x$ 轴与平面 $\\alpha$ 所成角的大小为（    ）\nA. $\\frac{\\pi}{6}$    B. $\\frac{\\pi}{4}$    C. $\\frac{\\pi}{3}$    D. $\\frac{\\pi}{2}$\n\n2. 如图，点 $A,B,C$ 分别在空间直角坐标系 $Oxyz$ 的三条坐标轴上，已知 $CM\\perp AB$，$ON\\perp AB$，垂足 $M,N$ 为两个不同的点，且 $\\langle\\overrightarrow{MC},\\overrightarrow{ON}\\rangle=\\frac{2\\pi}{3}$，设直线 $MC$ 与 $ON$ 所成的角为 $\\alpha$，二面角 $C-AB-O$ 的大小为 $\\beta$，则（    ）\n![第2题空间直角坐标系示意图](figure:fig1)\nA. $\\alpha=\\frac{\\pi}{3},\\beta=\\frac{\\pi}{3}$\nB. $\\alpha=\\frac{\\pi}{3},\\beta=\\frac{2\\pi}{3}$\nC. $\\alpha=\\frac{2\\pi}{3},\\beta=\\frac{\\pi}{3}$\nD. $\\alpha=\\frac{2\\pi}{3},\\beta=\\frac{2\\pi}{3}$\n\n3. 已知点 $A,B,C$ 分别在空间直角坐标系 $Oxyz$ 的三条坐标轴上，$A(2,0,0)$，$B(0,4,0)$，$C(0,0,2)$，设平面 $ABC$ 与平面 $ABO$ 的夹角为 $\\theta$，则 $\\cos\\theta=$（    ）\nA. $\\frac{1}{3}$    B. $\\frac{\\sqrt{5}}{3}$    C. $\\frac{2}{3}$    D. $-\\frac{2}{3}$\n\n4. 如图，矩形 $ABCD$ 是圆柱 $O_1O_2$ 的轴截面，点 $E$ 在圆 $O_2$ 上，若 $AD=2\\sqrt{2}$，$AB=2\\sqrt{3}$，$\\angle BAE=60^\\circ$，则异面直线 $BD$ 与 $O_1E$ 所成角的余弦值为（    ）\n![第4题圆柱轴截面示意图](figure:fig2)\nA. $\\frac{\\sqrt{55}}{24}$    B. $\\frac{\\sqrt{55}}{22}$    C. $\\frac{\\sqrt{22}}{24}$    D. $\\frac{\\sqrt{22}}{22}$\n\n5. (多选)在空间直角坐标系中，$O$ 为坐标原点，$A(1,0,0)$，$B(1,2,-2)$，$C(0,0,-2)$，则（    ）\nA. $\\overrightarrow{OC}\\cdot\\overrightarrow{AB}=4$\nB. 异面直线 $OC$ 与 $AB$ 所成的角为 $\\frac{\\pi}{3}$\nC. 平面 $AOC$ 的一个法向量可以是 $(0,1,0)$\nD. 直线 $OB$ 与平面 $AOC$ 所成角的正弦值为 $\\frac{2}{3}$\n\n6. (多选)(2025·山东师范大学附属中学模拟)在正四棱锥 $P-ABCD$ 中，$PA=2\\sqrt{5}$，$AB=2\\sqrt{2}$，$\\overrightarrow{PE}=\\frac{1}{2}\\overrightarrow{PB}$，$\\overrightarrow{PF}=\\frac{1}{3}\\overrightarrow{PD}$，则（    ）\nA. $\\lvert\\overrightarrow{EF}\\rvert=\\frac{\\sqrt{29}}{3}$\nB. 异面直线 $AE,CF$ 所成角的余弦值为 $\\frac{\\sqrt{26}}{78}$\nC. $\\overrightarrow{AE}$ 在 $\\overrightarrow{CF}$ 上的投影向量为 $\\frac{5}{52}\\overrightarrow{CF}$\nD. 直线 $AE$ 与平面 $PCD$ 所成角的正弦值为 $\\frac{4}{9}$\n\n7. 在直三棱柱 $ABC-A_1B_1C_1$ 中，$AB=AC=1$，且 $AB\\perp AC$，异面直线 $CB_1$ 与 $C_1A_1$ 所成的角为 $60^\\circ$，则该三棱柱的侧面积为_______。\n\n8. 在正方体 $ABCD-A_1B_1C_1D_1$ 中，$E,F,G$ 分别是 $CC_1,C_1D_1$ 和 $AD$ 的中点，则过 $E,F,G$ 三点的截面与底面 $ABCD$ 夹角的余弦值为_______。\n\n9. (13分)(2026·福州质检)如图，在四棱锥 $S-ABCD$ 中，$BC\\perp$ 平面 $SAB$，$AD\\parallel BC$，$SA=BC=1$，$SB=\\sqrt{2}$，$\\angle SBA=45^\\circ$。\n![第9题四棱锥示意图](figure:fig3)\n(1)求证：$SA\\perp$ 平面 $ABCD$；(5分)\n(2)若 $AD=\\frac{1}{2}$，求平面 $SCD$ 与平面 $SAB$ 的夹角的余弦值。(8分)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        330,
+        175,
+        480,
+        305
+      ],
+      "caption": "第2题空间直角坐标系示意图",
+      "src": "book/typeset/practice-a/figures/073-fig1.webp",
+      "kind": "source-detail",
+      "width": 261,
+      "height": 319
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        405,
+        480,
+        520,
+        620
+      ],
+      "caption": "第4题圆柱轴截面示意图",
+      "src": "book/typeset/practice-a/figures/073-fig2.webp",
+      "kind": "source-detail",
+      "width": 200,
+      "height": 344
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        830,
+        250,
+        965,
+        355
+      ],
+      "caption": "第9题四棱锥示意图",
+      "src": "book/typeset/practice-a/figures/073-fig3.webp",
+      "kind": "source-detail",
+      "width": 234,
+      "height": 258
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/073.webp",
+    "sha256": "d681594061c3d1f3d51dbe13cbbf9f85072d55250e6f0b7d5dd9e6c5f81363dc"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 13133,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 14484
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

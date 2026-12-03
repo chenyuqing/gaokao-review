@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "kind": "solution",
+  "unitId": "extension-topic-1",
+  "markdown": "# PDF第3页（页面底部页码1）\n\n## 拓展1 集合中元素的个数——容斥原理\n\n### 知识梳理\n有限集合 $A$ 的元素个数记为 $\\operatorname{card}(A)$。二元容斥原理（韦恩图：左圆 $A$，右圆 $B$，重叠部分 $A\\cap B$）：$$\\operatorname{card}(A\\cup B)=\\operatorname{card}(A)+\\operatorname{card}(B)-\\operatorname{card}(A\\cap B).$$ 三元容斥原理：$$\\operatorname{card}(A\\cup B\\cup C)=\\operatorname{card}(A)+\\operatorname{card}(B)+\\operatorname{card}(C)-\\operatorname{card}(A\\cap B)-\\operatorname{card}(A\\cap C)-\\operatorname{card}(B\\cap C)+\\operatorname{card}(A\\cap B\\cap C).$$ 事件形式：$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$。\n\n### 典例（PDF第3页，拓展1典例）\n**题干：** 总人数37，楷书20，隶书14，行书16，楷隶4，楷行5，隶行6，求三种都提交人数。选项：A.4人　B.3人　C.2人　D.1人。\n**答案：** C，2人。\n**推导：** 设三种都提交的有 $x$ 人。因37名提交作品的同学均属于楷书、隶书、行书三类作品的并集，由三元容斥，$$37=20+14+16-(4+5+6)+x=35+x,$$ 故 $x=2$。\n**校验：** 代回并集人数为 $20+14+16-4-5-6+2=37$；且 $0\\le x\\le \\min\\{4,5,6\\}=4$，$x=2$ 合法。若取4、3、1，则并集分别为39、38、36，均不为37。\n\n### 尝试练习1（PDF第3页，拓展1尝试练习1）\n**题干：** 全班45人，数学强基25人，物理强基18人，两者都参加8人，求两者都没参加人数。选项：A.10人　B.11人　C.12人　D.13人。\n**答案：** A，10人。\n**推导：** 设数学强基集合为 $A$，物理强基集合为 $B$。则 $$\\operatorname{card}(A\\cup B)=25+18-8=35.$$ 所以两者都没参加人数为 $$45-35=10.$$\n\n### 尝试练习2（PDF第3页，拓展1尝试练习2）\n**题干：** 爱好滑冰60%，滑雪50%，滑冰或滑雪70%；已知爱好滑雪，求也爱好滑冰的条件概率。选项：A.0.8　B.0.6　C.0.5　D.0.4。\n**答案：** A，0.8。\n**推导：** 设 $A$ 为爱好滑冰，$B$ 为爱好滑雪。$P(A)=0.6$，$P(B)=0.5$，$P(A\\cup B)=0.7$。由容斥，$$P(A\\cap B)=0.6+0.5-0.7=0.4.$$ 所求为 $$P(A\\mid B)=\\frac{P(A\\cap B)}{P(B)}=\\frac{0.4}{0.5}=0.8.$$\n**校验：** 四区域概率为 $0.2,0.4,0.1,0.3$，非负且和为1；选项0.6、0.5、0.4均非条件概率。\n\n### 覆盖说明\n本页本节包含上述1道典例和2道尝试练习选择题；无其他待做题目。拓展2“互为反函数的两个函数图象间的关系”属于其他讲次，不纳入本节。",
+  "figures": [],
+  "uncertain": [],
+  "questionIds": [
+    "3:典例",
+    "3:尝试练习1",
+    "3:尝试练习2"
+  ],
+  "checks": [
+    "典例：$37=20+14+16-(4+5+6)+x=35+x$，得$x=2$；代回并集为37，且$x=2$不超过任一交集人数。",
+    "尝试练习1：$\\operatorname{card}(A\\cup B)=25+18-8=35$，两者都没参加人数为$45-35=10$。",
+    "尝试练习2：$P(A\\cap B)=0.6+0.5-0.7=0.4$，$P(A\\mid B)=0.4/0.5=0.8$；四区域概率非负且和为1。"
+  ],
+  "source": {
+    "digest": "f3846e66dc967b78186c3b45aed72bc76ebd2a6619ea6ea6248947785b14ffe0",
+    "pages": [
+      {
+        "volume": "extension",
+        "page": 3,
+        "sha256": "6c55a4287c66b1a5ca6e2fc77471ad6e08cf24ec037de1eeea9e52b323e0731d"
+      }
+    ]
+  },
+  "provenance": {
+    "method": "independent-supplement",
+    "originalAnswer": false,
+    "solver": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 6193,
+        "completion_tokens_details": {
+          "reasoning_tokens": 5108
+        },
+        "prompt_tokens": 2196,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 128
+        },
+        "total_tokens": 8389
+      }
+    },
+    "reviewer": {
+      "requestedModel": "group/steady-1",
+      "model": "group/steady-1",
+      "usage": {
+        "completion_tokens": 5486,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 3210,
+        "prompt_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 8696
+      }
+    }
+  },
+  "review": {
+    "status": "model-cross-checked",
+    "corrections": [],
+    "unresolved": [],
+    "sourceChecks": [
+      {
+        "date": "2026-12-03",
+        "method": "source-preserving-layout-change",
+        "previousDigest": "4a620e0a5b5ac8a93862892314de6d8a03927cdf9e60dfdd6fca3436e43a104f",
+        "currentDigest": "f3846e66dc967b78186c3b45aed72bc76ebd2a6619ea6ea6248947785b14ffe0",
+        "note": "第3页仅将相邻拓展2的文字箭头图改为公式文字；本讲容斥原理的典例、练习及答案不变。"
+      }
+    ]
+  }
+}

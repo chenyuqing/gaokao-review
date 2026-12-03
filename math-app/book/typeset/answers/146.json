@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 146,
+  "kind": "transcription",
+  "markdown": "所以，$S_n=8+(3n-4)2^{n-1}$ 为 $T_n$ 中的最大元素，此时，$a_{n+1},b_{n-1}-S_n=(3n+2)2^{n-1}-[8+(3n-4)2^{n-1}]=6\\cdot2^{n-1}-8>0$ 恒成立，所以对 $\\forall t\\in T_n$，均有 $t<a_{n+1},b_{n-1}$。\n\n②当 $p_1,p_2,\\cdots,p_n$ 中有 $0$ 个 $1$ 时，此时元素之和为 $0$；\n当 $p_1,p_2,\\cdots,p_n$ 中有 $1$ 个 $1$ 时，此时元素之和为 $S_n$；\n当 $p_1,p_2,\\cdots,p_n$ 中有 $2$ 个 $1$ 时，此时元素之和为 $(n-1)S_n=C_{n-1}^{1}\\cdot S_n$；\n当 $p_1,p_2,\\cdots,p_n$ 中有 $3$ 个 $1$ 时，此时元素之和为 $\\frac{(n-1)(n-2)}{2}S_n=C_{n-1}^{2}\\cdot S_n$；\n……\n当 $p_1,p_2,\\cdots,p_n$ 中有 $(n-1)$ 个 $1$ 时，此时元素之和为 $C_{n-1}^{n-2}\\cdot S_n$；\n当 $p_1,p_2,\\cdots,p_n$ 中有 $n$ 个 $1$ 时，此时元素之和为 $S_n$。\n\n故 $T_n$ 中所有元素之和为 $C_{n-1}^{0}\\cdot S_n+C_{n-1}^{1}\\cdot S_n+C_{n-1}^{2}\\cdot S_n+\\cdots+C_{n-1}^{n-2}\\cdot S_n+C_{n-1}^{n-1}\\cdot S_n$\n$=(C_{n-1}^{0}+C_{n-1}^{1}+C_{n-1}^{2}+\\cdots+C_{n-1}^{n-2}+C_{n-1}^{n-1})\\cdot S_n$\n$=2^{n-1}\\cdot S_n=2^{n+2}+(3n-4)\\cdot2^{2n-2}$。\n\n第七章　立体几何与空间向量\n\n第1讲　基本立体图形及其\n表面积与体积\n\n1. 解析：选 C. 设圆锥的母线长为 $l$，底面半径为 $r$，由题意得 $\\pi rl=\\frac14\\pi l^2$，解得 $l=4r$，因为 $r=\\sqrt2$，所以 $l=4\\sqrt2$。\n\n2. 解析：选 D. A 中，用任何平面去截一个球，所得截面一定是圆，A 不正确；B 中，当平面与圆柱的母线平行或垂直时，截得的截面才为矩形或圆，否则为椭圆或椭圆的一部分，B 不正确；C 中，直平行六面体是平行六面体的侧棱与底面垂直，所以底面可以是平行四边形，它不是长方体，C 不正确；D 中，如图，在正方体 $ABCD-A_1B_1C_1D_1$ 中的四面体 $C_1-ABC$ 的四个面都是直角三角形，D 正确。\n\n![正方体及其中的四面体示意图](figure:fig1)\n\n3. 解析：选 C. 如图，设正四棱锥 $P-ABCD$ 的高 $PO=h$，$\\triangle PBC$ 的高 $PE=h'$，则 $\\frac12\\times2\\times h'\\times4=2\\times2^2$，解得 $h'=2$，所以在 $\\mathrm{Rt}\\triangle POE$ 中 $h=\\sqrt{h'^2-1}=\\sqrt3$，所以正四棱锥的体积 $V=\\frac13\\times2^2\\times\\sqrt3=\\frac{4\\sqrt3}{3}$。\n\n![正四棱锥截面示意图](figure:fig2)\n\n4. 解析：选 C. 在圆锥 $SO$ 中，$EF$ 为圆锥底面直径，正方体的棱长为 $a$，设点 $O_1$ 为正方体上底面的中心，过圆锥的顶点 $S$ 和正方体底面的一条对角线 $A_1C_1$ 作圆锥的截面，如图所示，则\n$O_1C=\\frac{\\sqrt2}{2}a$，$AC\\parallel EF$，\n则有 $\\frac{O_1C}{OF}=\\frac{SO_1}{SO}$，因为圆锥的底面半径为 $\\sqrt2$，高为 $2$，所以 $\\frac{\\frac{\\sqrt2}{2}a}{\\sqrt2}=\\frac{2-a}{2}$，解得 $a=1$。\n\n![圆锥与正方体轴截面示意图](figure:fig3)\n\n5. 解析：选 C. 由题意将梯形 $A'B'C'O'$ 复原为直角梯形 $ABCO$，其中 $AB=1$，$OA=4$，$OC=4$，则 $BC=\\sqrt{(4-1)^2+4^2}=5$。将梯形 $ABCO$ 绕 $OA$ 旋转一周得到的几何体为圆台，则圆台上底面半径为 $1$，下底面半径为 $4$，高为 $4$，母线长为 $5$，所以该几何体的侧面积为 $\\pi(1+4)\\times5=25\\pi$。\n\n![直角梯形ABCO坐标示意图](figure:fig4)\n\n6. 解析：选 D. 对于正三棱柱 $ABC-A_1B_1C_1$，且 $\\overrightarrow{BP}=\\lambda\\overrightarrow{BC}+\\overrightarrow{BB_1}$，$\\lambda\\in(0,1)$，则 $P$ 在线段 $B_1C_1$ 上运动（不包括 $B_1,C_1$），所以 $P$ 到平面 $A_1ABB_1$、平面 $A_1ACC_1$、平面 $A_1BC$ 的距离均是变化的，棱锥底面积都是定值，故 A,B,C 不符合题意；由 $B_1C_1\\parallel BC$，$BC\\subset$ 平面 $A_1BC$，$B_1C_1\\not\\subset$ 平面 $A_1BC$，则 $B_1C_1\\parallel$ 平面 $A_1BC$，所以 $P$ 到平面 $A_1BC$ 的距离为定值，且底面 $A_1BC$ 的面积是定值，所以三棱锥 $P-A_1BC$ 的体积为定值，D 符合题意。\n\n7. 解析：选 BCD. 设斗笠所在圆锥的底面半径为 $r$，母线长为 $l$，高为 $h$，则 $2\\pi r=160\\ \\mathrm{cm}$，$r=\\frac{80}{\\pi}\\ \\mathrm{cm}$，所以斗笠所在圆锥的底面积 $S_{\\text{底}}=\\pi r^2=\\frac{6400}{\\pi}\\ \\mathrm{cm}^2$，故 A 错误；\n\n斗笠所在圆锥的体积 $V=\\frac13S_{\\text{底}}h=\\frac13\\times\\frac{6400}{\\pi}\\times\\frac{60}{\\pi}=\\frac{128000}{\\pi^2}\\ \\mathrm{cm}^3$，故 B 正确；\n\n因为 $r=\\frac{80}{\\pi}\\ \\mathrm{cm}$，$h=\\frac{60}{\\pi}\\ \\mathrm{cm}$，\n\n所以 $l=\\sqrt{(\\frac{60}{\\pi})^2+(\\frac{80}{\\pi})^2}=\\frac{100}{\\pi}\\ \\mathrm{cm}$，故 C 正确；\n\n斗笠所在圆锥的侧面积 $S_{\\text{侧}}=\\pi rl=\\pi\\times\\frac{80}{\\pi}\\times\\frac{100}{\\pi}=\\frac{8000}{\\pi}\\ \\mathrm{cm}^2$。\n\n因为 $1\\ \\mathrm{kg}$ 的桐油大约可涂笠面面积为 $40\\times\\frac{1}{\\pi}=\\frac{40}{\\pi}\\ \\mathrm{m}^2$，所以 $1\\ \\mathrm{kg}$ 的桐油大约可涂刷斗笠的个数为 $\\frac{\\frac{40}{\\pi}}{\\frac{8000}{\\pi}\\times10^{-4}}=50$，故 D 正确。\n\n8. 解析：因为 $BD=4\\sqrt2$ 且四边形 $ABCD$ 为正方形，故 $BA=4$，而 $DB_1=9$，故 $BB_1^2+BD^2=81$，故 $BB_1=7$，故所求体积为 $7\\times16=112$。\n\n答案：112\n\n9. 解析：方法一（补形法）：如图1，将一个相同的几何体反过来盖在原几何体上，得到一个圆柱，其体积为原几何体体积的 $2$ 倍，由题意易得，圆柱的底面直径为 $2$，高为 $4+2=6$，\n\n![图1：补形法圆柱示意图](figure:fig5)\n\n故原几何体的体积为 $\\frac12\\times\\pi\\times1^2\\times6=3\\pi$。\n\n方法二（割补法）：将几何体上半部分按图2所示割补，得到一个圆柱，其体积等于原几何体的体积。由题意，易得圆柱的底面直径为 $2$，高为 $3$，故原几何体的体积为 $\\pi\\times1^2\\times3=3\\pi$。\n\n![图2：割补法圆柱示意图](figure:fig6)\n\n答案：$3\\pi$\n\n10. 解析：选 C. 由题意得，$R^2-(\\frac{58-10}{2})^2=7^2$，\n\n所以 $R=25\\ \\mathrm{cm}$，所以 $h=25-\\frac{58-10}{2}=1\\ (\\mathrm{cm})$，\n\n所以两个球冠的面积为 $2S=2\\times2\\pi Rh=2\\times2\\times\\pi\\times25\\times1=100\\pi\\ (\\mathrm{cm}^2)$，则围成该灯笼中间球面部分所需布料的面积为 $4\\pi R^2-2S=4\\times\\pi\\times25^2-100\\pi=2400\\pi\\ (\\mathrm{cm}^2)$。\n\n11. 解析：选 D. 设 $\\widehat{AD}$ 对应圆的半径为 $R$，$\\widehat{BC}$ 对应圆的半径为 $r$，“曲池”的高为 $h$。\n\n因为 $\\widehat{AD},\\widehat{BC}$ 所对的圆心角相同，设为 $\\alpha$，所以由弧长公式可知，$l_{\\widehat{AD}}=\\alpha R$，$l_{\\widehat{BC}}=\\alpha r$，\n\n又 $\\widehat{AD}$ 的长度为 $\\widehat{BC}$ 长度的 $3$ 倍，所以 $R=3r$。\n\n因为 $AB=CD=R-r=2$，所以 $R=3$，$r=1$，\n\n所以“曲池”的体积 $V=\\frac14(\\pi R^2h-\\pi r^2h)=\\frac{\\pi}{4}\\times(3^2-1^2)\\times3=6\\pi$。\n\n12. 解析：选 BCD. 对于 A，如图1，过点 $B$ 作 $BE\\perp CD$ 于点 $E$，则 $CE=\\frac{CD-AB}{2}=1$，\n\n![图1：圆台轴截面示意图](figure:fig7)\n\n所以 $BE=\\sqrt{BC^2-CE^2}=\\sqrt{2^2-1^2}=\\sqrt3$，即圆台的高为 $\\sqrt3\\ \\mathrm{cm}$，故 A 不正确；\n\n对于 B，圆台的轴截面面积为 $\\frac12\\times(2+4)\\times\\sqrt3=3\\sqrt3\\ (\\mathrm{cm}^2)$，故 B 正确；\n\n对于 C，圆台的体积为 $\\frac13\\times\\sqrt3\\times(\\pi+4\\pi+\\sqrt{\\pi\\cdot4\\pi})=\\frac{7\\sqrt3\\pi}{3}\\ (\\mathrm{cm}^3)$，故 C 正确；\n\n对于 D，将该圆台侧面的一半展开，得到如图2所示的扇环 $ADCB$，再将其补成扇形 $PDC$，则 $\\widehat{CD}$ 长为 $2\\pi$，半径 $PC$ 长为 $4$，所以圆心角 $\\angle CPD=\\frac{\\pi}{2}$，取 $AD$ 的中点为 $M$，连接 $CM$，则从点 $C$ 沿着该圆台的侧面爬行到 $AD$ 的中点 $M$ 的最短路程即扇环中线段 $CM$ 的长，$CM=\\sqrt{PC^2+PM^2}=\\sqrt{4^2+3^2}=5\\ (\\mathrm{cm})$，故 D 正确。\n\n![图2：圆台侧面展开扇环示意图](figure:fig8)\n\n13. 解：(1) 取 $BC$ 的中点 $E$，连接 $PE$，$EO$，则 $\\angle POE=90^\\circ$，所以 $OE=\\frac12AB=1$，$PE=\\sqrt{PO^2+OE^2}=\\sqrt{10}$。\n\n因为 $PB=PC$，所以 $PE\\perp BC$，\n\n所以 $S_{\\triangle PAB}=S_{\\triangle PBC}=S_{\\triangle PCD}=S_{\\triangle PAD}=\\frac12BC\\times PE=\\sqrt{10}$，$S_{\\text{正方形 }ABCD}=AB\\times BC=4$，所以四棱锥 $P-ABCD$ 的表面积为 $4S_{\\triangle PBC}+S_{\\text{正方形 }ABCD}=4+4\\sqrt{10}$。\n\n![四棱锥P-ABCD及中点E、M示意图](figure:fig9)\n\n(2) 因为 $AB=2$，$PO=3$，所以 $V_{\\text{三棱锥 }P-ADC}=\\frac13PO\\cdot S_{\\triangle ADC}=\\frac13\\times3\\times\\frac12\\times2\\times2=2$。",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        254,
+        546,
+        350,
+        622
+      ],
+      "caption": "正方体及其中的四面体示意图",
+      "src": "book/typeset/answers/figures/146-fig1.webp",
+      "kind": "source-detail",
+      "width": 167,
+      "height": 187
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        240,
+        623,
+        348,
+        718
+      ],
+      "caption": "正四棱锥截面示意图",
+      "src": "book/typeset/answers/figures/146-fig2.webp",
+      "kind": "source-detail",
+      "width": 187,
+      "height": 233
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        232,
+        792,
+        350,
+        933
+      ],
+      "caption": "圆锥与正方体轴截面示意图",
+      "src": "book/typeset/answers/figures/146-fig3.webp",
+      "kind": "source-detail",
+      "width": 205,
+      "height": 346
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        565,
+        24,
+        660,
+        124
+      ],
+      "caption": "直角梯形ABCO坐标示意图",
+      "src": "book/typeset/answers/figures/146-fig4.webp",
+      "kind": "source-detail",
+      "width": 165,
+      "height": 246
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        580,
+        749,
+        656,
+        854
+      ],
+      "caption": "图1：补形法圆柱示意图",
+      "src": "book/typeset/answers/figures/146-fig5.webp",
+      "kind": "source-detail",
+      "width": 132,
+      "height": 257
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        579,
+        853,
+        657,
+        948
+      ],
+      "caption": "图2：割补法圆柱示意图",
+      "src": "book/typeset/answers/figures/146-fig6.webp",
+      "kind": "source-detail",
+      "width": 135,
+      "height": 233
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        769,
+        316,
+        929,
+        455
+      ],
+      "caption": "图1：圆台轴截面示意图",
+      "src": "book/typeset/answers/figures/146-fig7.webp",
+      "kind": "source-detail",
+      "width": 278,
+      "height": 341
+    },
+    {
+      "id": "fig8",
+      "bbox": [
+        842,
+        544,
+        984,
+        648
+      ],
+      "caption": "图2：圆台侧面展开扇环示意图",
+      "src": "book/typeset/answers/figures/146-fig8.webp",
+      "kind": "source-detail",
+      "width": 246,
+      "height": 255
+    },
+    {
+      "id": "fig9",
+      "bbox": [
+        854,
+        730,
+        984,
+        896
+      ],
+      "caption": "四棱锥P-ABCD及中点E、M示意图",
+      "src": "book/typeset/answers/figures/146-fig9.webp",
+      "kind": "source-detail",
+      "width": 226,
+      "height": 408
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/146.webp",
+    "sha256": "51ed5fb2d1e12e712718e0e061ea1df050ff2715481ba93a7e42215d878a169b"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 18732,
+      "completion_tokens_details": {
+        "reasoning_tokens": 15140
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4352
+      },
+      "total_tokens": 23200
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

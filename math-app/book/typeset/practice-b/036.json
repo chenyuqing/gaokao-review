@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 36,
+  "kind": "transcription",
+  "markdown": "**B 综合运用**\n\n10. 下列角的终边落在射线 $y=\\sqrt{3}x\\ (x\\le 0)$ 上的是（　）\n\nA. $\\frac{\\pi}{6}$　　B. $\\frac{\\pi}{3}$\n\nC. $-\\frac{2\\pi}{3}$　　D. $-\\frac{5\\pi}{6}$\n\n11. 把一张半径为 $2$ 的圆形纸片按如图所示的方式折叠两次后展开，图中的虚线表示折痕，则劣弧 $\\widehat{BC}$ 的长为（　）\n\n![圆形纸片折叠两次后展开的折痕示意图](figure:fig1)\n\nA. $\\frac{4\\pi}{3}$　　B. $\\frac{2\\pi}{3}$\n\nC. $\\frac{5\\pi}{6}$　　D. $\\frac{5\\pi}{3}$\n\n12.（多选）下列说法正确的是（　）\n\nA. “$\\alpha$ 为第一象限角”是“$\\frac{\\alpha}{2}$ 为第一象限角或第三象限角”的充分不必要条件\n\nB. “$\\alpha=\\frac{\\pi}{6}+2k\\pi,k\\in\\mathbf{Z}$”是“$\\sin\\alpha=\\frac{1}{2}$”的充要条件\n\nC. 设 $M=\\{\\alpha\\mid\\alpha=k\\pi\\pm\\frac{\\pi}{4},k\\in\\mathbf{Z}\\}$，$N=\\{\\alpha\\mid\\alpha=\\frac{k\\pi}{4},k\\in\\mathbf{Z}\\}$，则“$\\theta\\in M$”是“$\\theta\\in N$”的充分不必要条件\n\nD. “$\\sin\\theta>0$”是“$\\tan\\frac{\\theta}{2}>0$”的必要不充分条件\n\n13.（13分）某企业欲做一个介绍企业发展史的铭牌，铭牌的截面形状是如图所示的扇形环面（由扇形 $OAD$ 挖去扇形 $OBC$ 后构成）。\n\n![扇形环面及圆心角示意图](figure:fig2)\n\n已知 $OA=10\\ \\mathrm{m}$，$OB=x\\ \\mathrm{m}$（$0<x<10$），线段 $BA$，线段 $CD$，$\\widehat{BC}$ 与 $\\widehat{AD}$ 的长度之和为 $30\\ \\mathrm{m}$，圆心角为 $\\theta$。\n\n(1) 求 $\\theta$ 关于 $x$ 的函数解析式；（4分）\n\n(2) 记铭牌的截面面积为 $y\\ \\mathrm{m}^2$，试问：$x$ 取何值时，$y$ 的值最大？并求出最大值。（9分）\n\n**C 素养提升**\n\n14.（科创数融）如图为某校数学社团用数字软件制作的“蚊香”。画法如下：在水平直线上取长度为 $1$ 的线段 $AB$，作一个等边 $\\triangle ABC$，然后以点 $B$ 为圆心，$AB$ 为半径逆时针画圆弧交线段 $CB$ 的延长线于点 $D$（第一段圆弧），再以点 $C$ 为圆心，$CD$ 为半径逆时针画圆弧交线段 $AC$ 的延长线于点 $E$，再以点 $A$ 为圆心，$AE$ 为半径逆时针画圆弧……以此类推，当得到的“蚊香”恰好有 $8$ 段圆弧时，“蚊香”的长度为（　）\n\n![蚊香螺旋与圆弧作图示意图](figure:fig3)\n\nA. $14\\pi$　　B. $18\\pi$　　C. $24\\pi$　　D. $30\\pi$",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        121,
+        306,
+        486,
+        386
+      ],
+      "caption": "圆形纸片折叠两次后展开的折痕示意图",
+      "src": "book/typeset/practice-b/figures/036-fig1.webp",
+      "kind": "source-detail",
+      "width": 634,
+      "height": 196
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        361,
+        720,
+        488,
+        789
+      ],
+      "caption": "扇形环面及圆心角示意图",
+      "src": "book/typeset/practice-b/figures/036-fig2.webp",
+      "kind": "source-detail",
+      "width": 221,
+      "height": 170
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        590,
+        841,
+        880,
+        930
+      ],
+      "caption": "蚊香螺旋与圆弧作图示意图",
+      "src": "book/typeset/practice-b/figures/036-fig3.webp",
+      "kind": "source-detail",
+      "width": 504,
+      "height": 219
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/036.webp",
+    "sha256": "dc1ab4ba618d43039366d052895e4ea5a7966072fecc9b388729b856f05967e6"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 10981,
+      "completion_tokens_details": {
+        "reasoning_tokens": 10004
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 15449
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

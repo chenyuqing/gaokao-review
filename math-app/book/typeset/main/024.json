@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 24,
+  "kind": "transcription",
+  "markdown": "【感悟进阶】 解含参的不等式，应对参数进行分类讨论，常见的分类如下：\n(1)根据二次项系数为正、负及零进行分类；\n(2)根据判别式 $\\Delta$ 与 $0$ 的关系判断根的个数；\n(3)有两个根时，有时还需根据两根的大小进行讨论。\n\n☑训练 1. 不等式 $-2x^2+3x+5>0$ 的解集为 $\\underline{\\qquad\\qquad}$。\n2. 解不等式 $12x^2-ax>a^2(a\\in\\mathbf{R})$。\n\n**考点二 三个二次之间的关系**\n\n**例3** （多选）已知关于 $x$ 的不等式 $ax^2+bx+c>0$ 的解集为 $(-\\infty,-2)\\cup(3,+\\infty)$，则 （ ）\nA. $a>0$\nB. $a+b+c>0$\nC. 不等式 $bx+c>0$ 的解集是 $\\{x\\mid x<-6\\}$\nD. 不等式 $cx^2-bx+a<0$ 的解集为 $\\left(-\\infty,-\\frac{1}{3}\\right)\\cup\\left(\\frac{1}{2},+\\infty\\right)$\n\n【感悟进阶】 （1）一元二次方程的根就是对应二次函数的零点，也就是对应一元二次不等式解集的端点值。\n（2）给出一元二次不等式的解集，相当于知道了相应二次函数图象的开口方向及与 $x$ 轴的交点，可以利用代入根或利用根与系数的关系求解。\n\n☑训练 已知二次函数 $y=x^2+bx+c$ 的图象如图所示。\n\n![二次函数图象（图内标注：$y$，$x$，$-2,-1,0,1,2$；$1,-1,-2$）](figure:fig1)\n\n则不等式 $bx^2-cx+3\\le 0$ 的解集为 $\\underline{\\qquad\\qquad}$。\n\n**考点三 几类重要的不等式的解法**\n\n**例4** （多选）下列选项中，正确的是 （ ）\nA. 不等式 $(x^2-4x-5)(x-1)>0$ 的解集为 $\\{x\\mid -1<x<1\\text{ 或 }x>5\\}$\nB. 不等式 $\\frac{2x+1}{x-2}\\le 1$ 的解集为 $\\{x\\mid -3\\le x<2\\}$\nC. 不等式 $\\lvert x-2\\rvert\\ge 1$ 的解集为 $\\{x\\mid 1\\le x\\le 3\\}$\nD. 不等式 $\\sqrt{2x^2+1}-x\\le 1$ 的解集为 $\\{x\\mid 0\\le x\\le 2\\}$\n\n【感悟进阶】 （1）分式不等式转化为整式不等式时，要注意等价转化，必要时要对分母进行限制，转化为不等式组。\n（2）解高次不等式的思路：先因式分解，再用穿根法。\n（3）解无理不等式，关键在于将其转化为有理不等式（组）求解，变形应为同解变形。\n\n☑训练 1.（2025·北京段考）不等式 $\\left\\lvert\\frac{x-2}{x}\\right\\rvert>\\frac{x-2}{x}$ 的解集是 （ ）\nA. $(0,2)$\nB. $(-\\infty,0)$\nC. $(2,+\\infty)$\nD. $(-\\infty,0)\\cup(0,+\\infty)$\n\n2. 已知集合 $A=\\{x\\mid \\sqrt{x^2-3x}\\le 2\\}$，$B=\\left\\{x\\mid x>\\frac{1}{2}\\right\\}$，则 $A\\cap B=$ （ ）\nA. $\\left[\\frac{1}{2},1\\right]$\nB. $[3,4]$\nC. $[1,4]$\nD. $\\left[\\frac{1}{2},3\\right]$\n\n**温馨提示** 巩固提升 → 请做：第一章 第7讲",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        775,
+        82,
+        952,
+        212
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/024-fig1.svg",
+      "kind": "source-trace",
+      "width": 323,
+      "height": 437,
+      "sourceDetail": "book/typeset/main/figures/024-fig1.webp",
+      "cropPixels": [
+        1336,
+        196,
+        1659,
+        633
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "b9e1435a9ae03a4d347769b70dc23c5921f4229c8ea36dc17915c35f54d98d4e"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/024.webp",
+    "sha256": "e2c5be29ec699e536975ef44a72aa102eaead01fe7d3f533547be91631444ff3"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9249,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 10600
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 130,
+  "kind": "transcription",
+  "markdown": "### 尝试训练\n\n1. 已知点 $P$ 是 $\\triangle ABC$ 所在平面内的一个动点，满足 $\\vec{AP}=\\lambda\\left(\\frac{\\vec{AB}}{|\\vec{AB}|}+\\frac{\\vec{AC}}{|\\vec{AC}|}\\right)(\\lambda>0)$，则射线 $AP$ 经过 $\\triangle ABC$ 的 ( )\n   A. 内心\n   B. 外心\n   C. 重心\n   D. 垂心\n\n2. 已知 $O$ 是 $\\triangle ABC$ 的外心，$\\vec{AB}+\\vec{AC}=2\\vec{AO}$，$|\\vec{OA}|=|\\vec{AB}|$，则向量 $\\vec{AB}$ 在向量 $\\vec{BC}$ 上的投影向量为 ( )\n   A. $\\frac{3}{4}\\vec{BC}$\n   B. $\\frac{\\sqrt{3}}{4}\\vec{BC}$\n   C. $-\\frac{1}{4}\\vec{BC}$\n   D. $-\\frac{\\sqrt{2}}{4}\\vec{BC}$\n\n3. 已知在 $\\triangle ABC$ 中，$G$ 为 $\\triangle ABC$ 的重心，$D$ 为边 $BC$ 中点，则 ( )\n   A. $\\vec{AB}+\\vec{AC}=2\\vec{AG}$\n   B. $\\vec{AD}=3\\vec{AG}$\n   C. $\\vec{AB}\\cdot\\vec{AC}=\\vec{AD}^2-\\vec{BD}^2$\n   D. $\\vec{AB}\\cdot\\vec{AD}=\\vec{AC}\\cdot\\vec{AD}$\n\n4. (多选)已知 $\\triangle ABC$ 的外心、重心、垂心依次位于同一条直线上，且重心到垂心的距离是重心到外心距离的两倍.若 $\\triangle ABC$ 的外心为 $O$，重心为 $G$，垂心为 $H$，$M$ 为边 $BC$ 的中点，且 $AB=5$，$AC=3$，则下列结论正确的有 ( )\n   A. $\\vec{AG}\\cdot\\vec{BC}=-\\frac{16}{3}$\n   B. $\\vec{AO}\\cdot\\vec{BC}=8$\n   C. $\\vec{OH}=\\vec{OA}+\\vec{OB}+\\vec{OC}$\n   D. $\\vec{AB}+\\vec{AC}=4\\vec{OM}+2\\vec{HM}$\n\n5. 如图，在 $\\triangle ABC$ 中，$D,E$ 分别为 $BC$，$AC$ 上的两点，满足 $\\vec{BD}=\\frac{1}{2}\\vec{BC}$，$\\vec{AE}=\\frac{2}{3}\\vec{AC}$，则直线 $AD$ 一定经过 $\\triangle ABC$ 的\\_\\_\\_\\_\\_\\_ (填“重心”“垂心”“内心”或“外心”)，若线段 $BE$ 和 $AD$ 相交于点 $N$，那么 $AN:ND$ 的值为\\_\\_\\_\\_\\_\\_.\n\n![三角形ABC](figure:fig1)\n\n# 第 5 讲 复 数\n\n**课标要求** 1. 通过方程的解，认识复数. 2. 理解复数的代数表示及其几何意义，理解两个复数相等的含义. 3. 掌握复数代数表示式的四则运算，了解复数加、减运算的几何意义.\n\n### 必备知识 · 自主排查\n\n#### 知识梳理\n\n1. 复数的有关概念\n\n(1)形如 $a+bi(a,b\\in\\mathbf{R})$ 的数叫做复数，其中实部是 $\\boxed{1}$，虚部是 $\\boxed{2}$.\n\n(2)分类\n\n| 条件 | $a,b$ 为实数 |\n| :--- | :--- |\n| 复数的分类 | $a+bi$ 为实数 $\\Leftrightarrow \\boxed{3}$<br>$a+bi$ 为虚数 $\\Leftrightarrow \\boxed{4}$<br>$a+bi$ 为纯虚数 $\\Leftrightarrow \\boxed{5}$ |\n\n(3)复数相等\n\n$a+bi=c+di \\Leftrightarrow \\boxed{6}$\n\n$(a,b,c,d\\in\\mathbf{R})$.\n\n(4)共轭复数\n\n$a+bi$ 与 $c+di$ 共轭 $\\Leftrightarrow \\boxed{7}$\n\n$(a,b,c,d\\in\\mathbf{R})$.\n\n(5)模\n\n设复平面内的点 $Z$ 表示复数 $z=a+bi$，向量 $\\vec{OZ}$ 的模叫做复数 $z=a+bi$ 的模，记作 $\\boxed{8}$ 或 $\\boxed{9}$，即 $|z|=|a+bi|=\\boxed{10}$ $(a,b\\in\\mathbf{R})$.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        812,
+        284,
+        930,
+        366
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/130-fig1.svg",
+      "kind": "source-trace",
+      "width": 215,
+      "height": 211,
+      "sourceDetail": "book/typeset/main/figures/130-fig1.webp",
+      "cropPixels": [
+        1405,
+        693,
+        1620,
+        904
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "10e0fb241e534b4b64323b6173a9bbfb35337b8c879bcdd91f83be44aaf8cb18"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/130.webp",
+    "sha256": "c0d524a800c54903bed0ef5e6b5c40a8877fc78c989ca09089013c5be8874c18"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-gemini-3-8-flash",
+    "usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 4233,
+      "total_tokens": 5664,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2993
+      }
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

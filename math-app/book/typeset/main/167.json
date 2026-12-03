@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 167,
+  "kind": "transcription",
+  "markdown": "训练　如图，在四棱锥 $P\\text{-}ABCD$ 中，四边形 $ABCD$ 是矩形，$AB\\perp$ 平面 $PAD$，$AD=AP$，$E$ 是 $PD$ 的中点，$M$，$N$ 分别在 $AB$，$PC$ 上，且 $MN\\perp AB$，$MN\\perp PC$. 证明：$AE\\parallel MN$.\n\n![四棱锥P-ABCD及点E、M、N的示意图](figure:fig1)\n\n**考点二　平面与平面垂直**\n\n例2　如图，在四棱锥 $P\\text{-}ABCD$ 中，底面 $ABCD$ 为矩形，平面 $PAD\\perp$ 平面 $ABCD$，$PA\\perp PD$，$PA=PD$，$E$ 为 $AD$ 的中点. 求证：\n\n(1) $PE\\perp BC$；\n\n(2) 平面 $PAB\\perp$ 平面 $PCD$.\n\n![四棱锥P-ABCD及点E的示意图](figure:fig2)\n\n【感悟进阶】 面面垂直判定的两种方法与一个转化\n\n(1) 两种方法：①面面垂直的定义；②面面垂直的判定定理 $(a\\perp\\beta,a\\subset\\alpha\\Rightarrow\\alpha\\perp\\beta)$.\n\n(2) 一个转化：已知两个平面垂直，一般要用性质定理进行转化. 在一个平面内作交线的垂线，转化为线面垂直，然后进一步转化为线线垂直.\n\n训练　如图，在三棱柱 $ABC\\text{-}A_1B_1C_1$ 中，$BC=CC_1$，平面 $A_1BC_1\\perp$ 平面 $BCC_1B_1$.\n\n![三棱柱ABC-A1B1C1及内部连线的示意图](figure:fig3)\n\n证明：平面 $AB_1C\\perp$ 平面 $A_1BC_1$.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        315,
+        72,
+        486,
+        162
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/167-fig1.webp",
+      "kind": "source-detail",
+      "width": 311,
+      "height": 243,
+      "sourceDetail": "book/typeset/main/figures/167-fig1.webp",
+      "cropPixels": [
+        538,
+        160,
+        849,
+        403
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        281,
+        633,
+        487,
+        740
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/167-fig2.webp",
+      "kind": "source-detail",
+      "width": 369,
+      "height": 341,
+      "sourceDetail": "book/typeset/main/figures/167-fig2.webp",
+      "cropPixels": [
+        483,
+        1481,
+        852,
+        1822
+      ],
+      "cropVersion": 3
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        812,
+        547,
+        928,
+        658
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/167-fig3.webp",
+      "kind": "source-detail",
+      "width": 212,
+      "height": 347,
+      "sourceDetail": "book/typeset/main/figures/167-fig3.webp",
+      "cropPixels": [
+        1405,
+        1274,
+        1617,
+        1621
+      ],
+      "cropVersion": 3
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/167.webp",
+    "sha256": "90195e0191f5406fc9fcffa2477759692b2fad7aeb741169dcd0fa2d1d43729a"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 7481,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6914
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11949
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

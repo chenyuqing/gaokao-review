@@ -1,0 +1,295 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 57,
+  "kind": "transcription",
+  "markdown": "在 $\\mathrm{Rt}\\triangle CBE$ 中，$CE=\\frac{2}{\\sqrt{5}}$，$BC=2$，\n\n$$\\frac{\\frac{2}{\\sqrt{5}}}{2}=\\frac{\\sqrt{5}}{5}.$$\n\n所以 $\\sin\\angle CBE=\\frac{\\sqrt{5}}{5}$.\n\n所以直线 $BC$ 与平面 $C_1BD$ 所成角的正弦值为 $\\frac{\\sqrt{5}}{5}$.\n\n【答案】 $\\frac{\\sqrt{5}}{5}$\n\n【例3】【解析】 由题意知 $AB=BD=3$，$BB_1=AA_1=\\frac{3\\sqrt{3}}{2}$，且 $\\angle ABD=\\frac{2\\pi}{3}$，连接 $AD$，过 $B$ 作 $BE\\perp AD$ 于 $E$，连接 $AB_1,B_1E,B_1D$，则 $BE=\\frac{3}{2}$，而 $BB_1\\perp$ 平面 $ABD$，$AD\\subset$ 平面 $ABD$，所以 $AD\\perp BB_1$，而 $BB_1\\cap BE=B$，$BB_1,BE\\subset$ 平面 $BEB_1$，所以 $AD\\perp$ 平面 $BEB_1$，易知 $AD\\perp B_1E$，故二面角 $B_1-AD-B$ 的平面角为 $\\angle BEB_1$，所以 $\\tan\\angle BEB_1=\\frac{BB_1}{BE}=\\sqrt{3}$，又 $\\angle BEB_1\\in[0,\\pi]$，所以 $\\angle BEB_1=\\frac{\\pi}{3}$.\n\n![立体几何辅助线示意图](figure:col1-fig1)\n\n【答案】 D\n\n【训练】\n\n1.解析:选 A.在正四棱锥 $P-ABCD$ 中，连接 $AC,BD$，设 $AC\\cap BD=O$，连接 $PO$，则 $PO\\perp$ 平面 $ABCD$，则 $\\angle PAO=60^\\circ$.\n\n![正四棱锥 P-ABCD 及辅助线示意图](figure:col1-fig2)\n\n由 $AO=\\frac{1}{2}AC=\\sqrt{2}$，得 $PO=\\sqrt{6}$，所以该正四棱锥的体积为 $\\frac{1}{3}\\times2^2\\times\\sqrt{6}=\\frac{4\\sqrt{6}}{3}$.\n\n2.解析:选 D.设 $E$ 为 $BC$ 的中点，连接 $FE,AE$，如图所示，\n\n![三棱锥及辅助线示意图](figure:col1-fig3)\n\n因为 $MA\\perp$ 平面 $ABC$，$AB,AC\\subset$ 平面 $ABC$，所以 $MA\\perp AB$，$MA\\perp AC$，所以由勾股定理得 $MB=\\sqrt{MA^2+AB^2}=4$，$MC=\\sqrt{MA^2+AC^2}=4$，因为 $E$ 是 $BC$ 的中点，$F$ 是 $MC$ 的中点，所以 $FE=\\frac{1}{2}MB=2$，$AF=2$，$AE=\\sqrt{3}$，$FE\\parallel MB$，所以异面直线 $MB$ 与 $AF$ 所成的角为 $\\angle AFE$ 或其补角，所以在 $\\triangle AFE$ 中，由余弦定理的推论可知 $\\cos\\angle AFE=\\frac{AF^2+FE^2-AE^2}{2AF\\cdot FE}=\\frac{2^2+2^2-(\\sqrt{3})^2}{2\\times2\\times2}=\\frac{5}{8}$，所以异面直线 $MB$ 与 $AF$ 所成角的余弦值为 $\\frac{5}{8}$.\n\n3.解析:选 C.因为平面 $ABC\\parallel$ 平面 $A_1B_1C_1$，所以平面 $ABC$ 与平面 $A_1BC_1$ 的夹角即为平面 $A_1B_1C_1$ 与平面 $A_1BC_1$ 的夹角.\n\n如图，取 $A_1C_1$ 的中点 $O$，连接 $OB,OB_1$.\n\n![正三棱柱及辅助线示意图](figure:col1-fig4)\n\n因为正三棱柱 $ABC-A_1B_1C_1$ 的所有棱长都为 $2$，所以 $BA_1=BC_1=2\\sqrt{2}$，所以 $OB\\perp A_1C_1$，又在正三角形 $A_1B_1C_1$ 中，$O$ 为 $A_1C_1$ 的中点，所以 $OB_1\\perp A_1C_1$，所以 $\\angle BOB_1$(或其补角)即为平面 $A_1B_1C_1$ 与平面 $A_1BC_1$ 的夹角.又 $A_1C_1=2$，所以 $OB=\\sqrt{7}$，$OB_1=\\sqrt{3}$，\n\n又 $BB_1=2$，\n\n所以 $\\cos\\angle BOB_1=\\frac{3+7-4}{2\\times\\sqrt3\\times\\sqrt7}=\\frac{\\sqrt{21}}7$。\n\n[考点二]\n\n【例4】【解析】（1）如图，连接 $AB_1$，$CB_1$，\n\n![三棱柱中的辅助线](figure:col2-fig1)\n\n因为 $AB=2$，$BB_1=\\sqrt2$，所以 $AB_1=\\sqrt6$，$CB_1=\\sqrt6$，$AC=2$，设 $AC$ 的中点为 $D$，连接 $B_1D$，则 $B_1D\\perp AC$。设点 $C$ 到直线 $AB_1$ 的距离为 $h$。\n\n故 $S_{\\triangle AB_1C}=\\frac12\\times B_1D\\times AC=\\frac12h\\times AB_1$，\n\n即 $\\sqrt{6-1}\\times2=h\\times\\sqrt6$，解得 $h=\\frac{\\sqrt{30}}3$。\n\n（2）由题意可得 $AB=8$，因为 $AP=BP$，所以 $S_{\\triangle ABP}=\\frac12\\times8\\times4=16$。\n\n因为 $PC\\perp$ 平面 $ABP$，且 $PC=4$，所以 $V_{\\text{三棱锥 }C-ABP}=\\frac13\\times16\\times4=\\frac{64}{3}$。\n\n因为 $AP=BP=4\\sqrt2$，所以 $AC=BC=4\\sqrt3$，所以 $S_{\\triangle ABC}=\\frac12\\times8\\times\\sqrt{48-16}=16\\sqrt2$。\n\n设点 $P$ 到平面 $ABC$ 的距离为 $d$，则 $V_{\\text{三棱锥 }P-ABC}=V_{\\text{三棱锥 }C-ABP}=\\frac13\\times16\\sqrt2d=\\frac{64}{3}$，解得 $d=2\\sqrt2$。\n\n【答案】（1）D　（2）D\n\n【训练】解析：因为 $OA\\perp$ 平面 $ABCD$，且四边形 $ABCD$ 是正方形，易得 $BA\\perp$ 平面 $AOD$，设 $OD$ 的中点 $P$，连接 $AP$（图略），则 $AP\\subset$ 平面 $AOD$，则 $BA\\perp AP$，又 $BA\\parallel CD$，故 $AP\\perp CD$，又易知 $AP\\perp OD$，$CD,OD\\subset$ 平面 $OCD$，$CD\\cap OD=D$，所以 $AP\\perp$ 平面 $OCD$，易得平面 $MNR\\parallel$ 平面 $OCD$，且 $MR=\\frac12OD$，所以平面 $MNR$ 与平面 $OCD$ 之间的距离为\n\n$$\\frac12AP-\\frac12\\times\\frac12\\sqrt{OA^2+AD^2}-\\frac{\\sqrt2}{2}.$$\n\n答案：$\\frac{\\sqrt2}{2}$\n\n[微拓展] 三余弦定理\n\n【典例】【解析】 方法一（三余弦定理）：如图1，取 $BC$ 的中点 $O$，连接 $AO$，$A_1O$，由三棱柱的性质可知，$CC_1\\parallel AA_1$，则 $\\angle A_1AB$ 或其补角即为异面直线 $AB$ 与 $CC_1$ 所成的角。由三余弦定理可得 $\\cos\\angle A_1AB=\\cos\\angle A_1AO\\cdot\\cos\\angle OAB$。\n\n设三棱柱 $ABC-A_1B_1C_1$ 的棱长为 $2a$，易知 $\\cos\\angle OAB=\\frac{\\sqrt3}{2}$，$AO=\\sqrt3a$，由题意知 $A_1O\\perp$ 平面 $ABC$，则 $\\cos\\angle A_1AO=\\frac{AO}{AA_1}=\\frac{\\sqrt3}{2}$，所以 $\\cos\\angle A_1AB=\\frac{\\sqrt3}{2}\\times\\frac{\\sqrt3}{2}=\\frac34$。\n\n![三余弦定理图1](figure:col2-fig2)\n\n图1\n\n![三余弦定理图2](figure:col2-fig3)\n\n图2\n\n方法二（几何法）：如图 $2$，取 $BC$ 的中点 $O$，连接 $AO$，$A_1O$，$A_1B$。由三棱柱的性质可知，$CC_1\\parallel AA_1$，则 $\\angle A_1AB$ 或其补角即为异面直线 $AB$ 与 $CC_1$ 所成的角。\n设三棱柱 $ABC-A_1B_1C_1$ 的棱长为 $2a$，易知 $OB=a$，$AO=\\sqrt{3}a$，由题意知 $A_1O\\perp$ 平面 $ABC$，则 $A_1O=\\sqrt{AA_1^2-AO^2}=a$，$A_1B=\\sqrt{A_1O^2+OB^2}=\\sqrt{2}a$。\n在 $\\triangle A_1AB$ 中，由余弦定理的推论可得\n$$\n\\cos\\angle A_1AB=\\frac{AA_1^2+AB^2-A_1B^2}{2AA_1\\cdot AB}=\\frac{3}{4}.\n$$\n【答案】 D\n训练]解析：选 A. 设 $H$ 为 $\\triangle OBC$ 的中心，取 $BC$ 的中点 $P$，连接 $OP$，\n![图形说明](figure:col3-fig1)\n则 $AH\\perp$ 平面 $BOC$，$\\angle AOH$ 就是直线 $OA$ 与平面 $OBC$ 所成的角 $\\theta$，在正四面体 $ABOC$ 中，$\\angle AOC=60^\\circ$，$\\angle HOC=30^\\circ$，由三余弦定理可得 $\\cos\\angle AOC=\\cos\\theta\\cdot\\cos\\angle HOC$，即 $\\cos60^\\circ=\\cos\\theta\\cdot\\cos30^\\circ$，所以 $\\cos\\theta=\\frac{\\sqrt{3}}{3}$，从而 $\\sin\\theta=\\frac{\\sqrt{6}}{3}$，即 $\\tan\\theta=\\sqrt{2}$。\n\n第7讲　空间向量的概念与运算\n\n必备知识　自主排查\n\n【知识梳理】\n\n① $a=\\lambda b$　②唯一　③ $xa+yb$　④ $xa+yb+zc$\n⑤ $\\lvert a\\rvert\\lvert b\\rvert\\cos\\langle a,b\\rangle$　⑥ $a_1b_1+a_2b_2+a_3b_3$\n\n【自我诊断】\n\n1. (1)√　(2)×　(3)×　(4)√\n\n2. 解析：选 C. 由已知可得 $\\overrightarrow{AB}=(2,1,-3)$，$\\overrightarrow{CB}=(1,-3,2)$，所以\n$$\n\\cos\\langle\\overrightarrow{AB},\\overrightarrow{CB}\\rangle=\\frac{\\overrightarrow{AB}\\cdot\\overrightarrow{CB}}{\\lvert\\overrightarrow{AB}\\rvert\\lvert\\overrightarrow{CB}\\rvert}=\\frac{-7}{\\sqrt{14}\\times\\sqrt{14}}=-\\frac{1}{2}.\n$$\n又 $\\langle\\overrightarrow{AB},\\overrightarrow{CB}\\rangle\\in[0,\\pi]$，所以 $\\langle\\overrightarrow{AB},\\overrightarrow{CB}\\rangle=\\frac{2\\pi}{3}$。\n\n3. 解析：选 C. 由题意可得\n$$\n\\overrightarrow{NM}=\\overrightarrow{OM}-\\overrightarrow{ON}=\\frac{2}{3}\\overrightarrow{OA}-\\frac{1}{2}(\\overrightarrow{OB}+\\overrightarrow{OC})=\\frac{2}{3}\\overrightarrow{OA}-\\frac{1}{2}\\overrightarrow{OB}-\\frac{1}{2}\\overrightarrow{OC}=\\frac{2}{3}a-\\frac{1}{2}b-\\frac{1}{2}c.\n$$\n\n4. 解析：由题设，$\\overrightarrow{AB}=\\lambda\\overrightarrow{BC}$ 且 $\\lambda\\in\\mathbb{R}$，\n而 $\\overrightarrow{AB}=(1,-1,4)$，$\\overrightarrow{BC}=(a-2,-1,b)$，\n所以 $\\begin{cases}\\lambda(a-2)=1,\\\\-\\lambda=-1,\\\\\\lambda b=4\\end{cases}$，解得 $\\begin{cases}\\lambda=1,\\\\a=3,\\\\b=4\\end{cases}$。\n答案：3　4\n\n5. 解析：因为 $\\overrightarrow{PC}=\\overrightarrow{PA}+\\overrightarrow{AB}+\\overrightarrow{BC}$，\n所以 $\\overrightarrow{PC}^{2}=\\overrightarrow{PA}^{2}+\\overrightarrow{AB}^{2}+\\overrightarrow{BC}^{2}+2\\overrightarrow{AB}\\cdot\\overrightarrow{BC}=36+36+36+2\\times36\\cos60^\\circ=144$，\n所以 $\\lvert\\overrightarrow{PC}\\rvert=12$。\n答案：12\n\n核心考点　师生共研\n\n[考点一]\n\n[例1][解析] (1)\n$$\n\\begin{aligned}\n\\overrightarrow{A_1O}-\\frac{1}{2}\\overrightarrow{AB}-\\frac{1}{2}\\overrightarrow{AD}&=(\\overrightarrow{A_1A}+\\overrightarrow{AO})-\\frac{1}{2}\\overrightarrow{AB}-\\frac{1}{2}\\overrightarrow{AD}\\\\\n&=\\overrightarrow{A_1A}+\\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{AD})-\\frac{1}{2}\\overrightarrow{AB}-\\frac{1}{2}\\overrightarrow{AD}\\\\\n&=\\overrightarrow{A_1A}.\n\\end{aligned}\n$$",
+  "figures": [
+    {
+      "id": "col1-fig1",
+      "src": "book/typeset/answers/figures/057-col1-fig1.svg",
+      "bbox": [
+        242.372,
+        172.231,
+        339.666,
+        263.844
+      ],
+      "caption": "立体几何辅助线示意图",
+      "kind": "source-trace",
+      "width": 169,
+      "height": 225,
+      "sourceDetail": "book/typeset/answers/figures/057-col1-fig1.webp",
+      "cropPixels": [
+        421,
+        423,
+        590,
+        648
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "00893464ba68fcd89c3d134bf94986683ec773d5e0445dd6a09e1c8f5b92840b",
+      "traceVersion": 2
+    },
+    {
+      "id": "col1-fig2",
+      "src": "book/typeset/answers/figures/057-col1-fig2.svg",
+      "bbox": [
+        219.919,
+        414.088,
+        340.818,
+        484.121
+      ],
+      "caption": "正四棱锥 P-ABCD 及辅助线示意图",
+      "kind": "source-trace",
+      "width": 210,
+      "height": 172,
+      "sourceDetail": "book/typeset/answers/figures/057-col1-fig2.webp",
+      "cropPixels": [
+        382,
+        1017,
+        592,
+        1189
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "177f49ec0ee5139d43865d412b6d74a45234e0862f9b8f86befb555799dfecb9",
+      "traceVersion": 2
+    },
+    {
+      "id": "col1-fig3",
+      "src": "book/typeset/answers/figures/057-col1-fig3.svg",
+      "bbox": [
+        259.643,
+        544.381,
+        338.515,
+        621.336
+      ],
+      "caption": "三棱锥及辅助线示意图",
+      "kind": "source-trace",
+      "width": 137,
+      "height": 189,
+      "sourceDetail": "book/typeset/answers/figures/057-col1-fig3.webp",
+      "cropPixels": [
+        451,
+        1337,
+        588,
+        1526
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "5a4c2f41176f90abacd67229df3bd78aa66fb0ed4b7e82b8e706cfab627e722c",
+      "traceVersion": 2
+    },
+    {
+      "id": "col1-fig4",
+      "src": "book/typeset/answers/figures/057-col1-fig4.svg",
+      "bbox": [
+        234.888,
+        824.919,
+        339.09,
+        887.622
+      ],
+      "caption": "正三棱柱及辅助线示意图",
+      "kind": "source-trace",
+      "width": 181,
+      "height": 154,
+      "sourceDetail": "book/typeset/answers/figures/057-col1-fig4.webp",
+      "cropPixels": [
+        408,
+        2026,
+        589,
+        2180
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "7dc323814cf8790cbf6a98ee900c5d4b879d10c877163aa5dffb241040acf827",
+      "traceVersion": 2
+    },
+    {
+      "id": "col2-fig1",
+      "src": "book/typeset/answers/figures/057-col2-fig1.svg",
+      "bbox": [
+        544.041,
+        94.87,
+        635.003,
+        173.86
+      ],
+      "caption": "三棱柱中的辅助线",
+      "kind": "source-trace",
+      "width": 158,
+      "height": 194,
+      "sourceDetail": "book/typeset/answers/figures/057-col2-fig1.webp",
+      "cropPixels": [
+        945,
+        233,
+        1103,
+        427
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "b953865820c01868ab0d995eca782322110fdaca93af81b14f64f39a19e02e3c",
+      "traceVersion": 2
+    },
+    {
+      "id": "col2-fig2",
+      "src": "book/typeset/answers/figures/057-col2-fig2.svg",
+      "bbox": [
+        371.33,
+        882.329,
+        491.077,
+        956.026
+      ],
+      "caption": "三余弦定理图1",
+      "kind": "source-trace",
+      "width": 208,
+      "height": 181,
+      "sourceDetail": "book/typeset/answers/figures/057-col2-fig2.webp",
+      "cropPixels": [
+        645,
+        2167,
+        853,
+        2348
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "ca03c1e6f59001ad0f57b37749e48cc4d4736621c9395a17f782e4d9b6842008",
+      "traceVersion": 2
+    },
+    {
+      "id": "col2-fig3",
+      "src": "book/typeset/answers/figures/057-col2-fig3.svg",
+      "bbox": [
+        504.893,
+        882.329,
+        625.792,
+        956.026
+      ],
+      "caption": "三余弦定理图2",
+      "kind": "source-trace",
+      "width": 210,
+      "height": 181,
+      "sourceDetail": "book/typeset/answers/figures/057-col2-fig3.webp",
+      "cropPixels": [
+        877,
+        2167,
+        1087,
+        2348
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceSourceSha256": "f8141f7d6e073752247aeb895657955b38dca4b0cf753f35c30ff0d23bdd5991",
+      "traceVersion": 2
+    },
+    {
+      "id": "col3-fig1",
+      "src": "book/typeset/answers/figures/057-col3-fig1.svg",
+      "bbox": [
+        814.623,
+        210.912,
+        937.824,
+        298.453
+      ],
+      "caption": "四面体 ABOC 的中点、垂足关系示意图",
+      "kind": "source-trace",
+      "width": 214,
+      "height": 215,
+      "sourceDetail": "book/typeset/answers/figures/057-col3-fig1.webp",
+      "cropPixels": [
+        1415,
+        518,
+        1629,
+        733
+      ],
+      "cropVersion": 3,
+      "sourceRegionReviewed": true,
+      "traceVersion": 2,
+      "traceSourceSha256": "7b01675d40fd8a8b96d4864e28b1067e96cca6f8958988d8eb284ccbcffdf5d3"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/057.webp",
+    "sha256": "16f1dd417b030ac9494a046b4aaf1c3c1073f911af992ee29e75d22237649207"
+  },
+  "provenance": {
+    "method": "vision-transcription-regions",
+    "requestedModel": "group/steady-1",
+    "regions": [
+      {
+        "pixels": [
+          78,
+          49,
+          603,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 16159,
+          "completion_tokens_details": {
+            "reasoning_tokens": 14839
+          },
+          "prompt_tokens": 1633,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 17792
+        }
+      },
+      {
+        "pixels": [
+          603,
+          49,
+          1124,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 15985,
+          "completion_tokens_details": {
+            "reasoning_tokens": 14870
+          },
+          "prompt_tokens": 1633,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 17618
+        }
+      },
+      {
+        "pixels": [
+          1124,
+          49,
+          1650,
+          2350
+        ],
+        "requestedModel": "group/steady-1",
+        "model": "group/steady-1",
+        "usage": {
+          "completion_tokens": 14040,
+          "completion_tokens_details": {
+            "reasoning_tokens": 12709
+          },
+          "prompt_tokens": 1633,
+          "prompt_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 15673
+        }
+      }
+    ]
+  },
+  "review": {
+    "status": "machine-transcribed",
+    "sourceChecks": [
+      "对照原页重新裁剪八幅几何图，保留辅助线、垂足、中点与图号，核对其所在题目。"
+    ]
+  },
+  "formatCorrections": [
+    "对照原页重新裁剪八幅几何图，保留辅助线、垂足、中点与图号，核对其所在题目。"
+  ]
+}

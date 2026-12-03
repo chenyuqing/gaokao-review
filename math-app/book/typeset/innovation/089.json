@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "innovation",
+  "page": 89,
+  "kind": "transcription",
+  "markdown": "【素养小结】 解决此类问题的关键在于“变角”，使相关角具有某种关系.具体步骤如下：\n(1)化简已知或所求三角式；\n(2)从三角函数名称或角入手，寻找所求式子与已知条件之间的联系；\n(3)将已知条件代入所求式子，化简求值.\n\n考向3 给值求角\n\n[例3] （2026·秦皇岛模拟）若 $\\sin 2\\alpha=\\frac{\\sqrt5}{5}$，$\\sin(\\beta-\\alpha)=\\frac{\\sqrt{10}}{10}$，且 $\\alpha\\in[\\frac{\\pi}{4},\\pi]$，$\\beta\\in[\\pi,\\frac{3\\pi}{2}]$，则 $\\alpha+\\beta=$ ______.\n\n【素养小结】 “给值求角”实质上可转化为“给值求值”，即通过求角的某个三角函数值来求角（注意角的范围），在选取函数时，应遵循以下原则：\n(1)已知正切函数值，选正切函数；\n(2)已知正弦、余弦函数值，选正弦或余弦函数.若角的范围是$(0,\\frac{\\pi}{2})$，选正弦、余弦函数皆可；若角的范围是$(0,\\pi)$，选余弦函数；若角的范围为$(-\\frac{\\pi}{2},\\frac{\\pi}{2})$，选正弦函数.\n\n[对点训练] 1. $\\frac{2\\sin 18^\\circ(3\\cos^2 9^\\circ-\\sin^2 9^\\circ-1)}{\\cos 6^\\circ+\\sqrt3\\sin 6^\\circ}=$ （    ）\nA. $\\frac12$        B. $1$\nC. $2\\sin 9^\\circ$        D. $2$\n\n2. 若 $\\alpha,\\beta$ 都是锐角，且 $\\cos\\alpha=\\frac{\\sqrt5}{5}$，$\\sin(\\alpha-\\beta)=\\frac{\\sqrt{10}}{10}$，则 $\\beta=$ ______.\n\n3. 已知 $\\cos(\\frac{\\pi}{3}+\\theta)\\cos(\\frac{\\pi}{6}-\\theta)=\\frac14$，且 $0<\\theta<\\frac{\\pi}{6}$，则 $\\sin^4\\theta-\\cos^4\\theta=$ ______.\n\n题型三 三角恒等变换的综合应用\n\n[例1] 已知函数 $f(x)=2\\cos x\\cos(x-\\frac{\\pi}{6})-\\sqrt3\\sin^2 x+\\sin x\\cos x$.\n(1)求 $f(\\frac{\\pi}{4})$；\n(2)若锐角 $\\alpha,\\beta$ 满足 $f(\\frac{\\alpha}{2}-\\frac{\\pi}{6})=\\frac85$，$\\cos(\\alpha+\\beta)=-\\frac5{13}$，求 $f(\\frac{\\beta}{2}+\\frac{\\pi}{12})$.\n\n【素养小结】 （1）进行三角恒等变换要抓住：变角、变函数名称、变结构，尤其是角之间的关系；注意公式的逆用和变形使用.\n（2）形如 $y=a\\sin x+b\\cos x$ 化为 $y=\\sqrt{a^2+b^2}\\sin(x+\\varphi)$，$\\tan\\varphi=\\frac{b}{a}$，可进一步研究函数的性质.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/innovation/pages/089.webp",
+    "sha256": "652f5dd06d59dd2ff742138a1f2b3cdaae8be7fa54213ee26551129db1824c99"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 4658,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 6009
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

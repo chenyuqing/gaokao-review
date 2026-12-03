@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 44,
+  "kind": "transcription",
+  "markdown": "11.(2026·广东部分学校联考)已知函数 $f(x)=\\sin\\left(\\omega x+\\frac{\\pi}{3}\\right)(\\omega>0)$ 在区间 $\\left(0,\\frac{5\\pi}{12}\\right)$ 上有且仅有1个零点，则 $f(x)$ 的最小正周期的最小值为 $\\underline{\\qquad}$。\n\n四、解答题（本题共3小题，共43分.解答应写出必要的文字说明，证明过程或演算步骤.）\n\n12.(本小题满分13分)已知 $f(x)=\\sin\\omega x+\\sin x+\\cos x(\\omega\\in\\mathbf{R})$。\n\n(1)当 $\\omega=0$ 时，求 $f(x)$ 的最小正周期以及单调递减区间；（6分）\n\n(2)当 $\\omega=2$ 时，求 $f(x)$ 的值域。（7分）\n\n13.(本小题满分15分)已知函数 $f(x)=\\sqrt{3}\\sin\\omega x-\\cos\\omega x,\\omega>0$。\n\n(1)若函数 $f(x)$ 图象的两条相邻对称轴之间的距离为 $\\pi$，求 $f(x)$ 的单调递增区间；（7分）\n\n(2)若函数 $f(x)$ 的图象关于点 $\\left(\\frac{\\pi}{2},0\\right)$ 对称，且函数 $f(x)$ 在 $\\left[0,\\frac{\\pi}{3}\\right]$ 上单调，求 $\\omega$ 的值。（8分）\n\n14.(本小题满分15分)(2026·石家庄模拟)已知函数 $f(x)=\\cos\\left(4x+\\frac{\\pi}{6}\\right)+\\cos\\left(4x-\\frac{\\pi}{6}\\right)+\\sin4x+a$ 的最大值为1。\n\n(1)求常数 $a$ 的值；（4分）\n\n(2)求函数 $f(x)$ 的单调递减区间；（4分）\n\n(3)设 $x_1,x_2$ 为函数 $f(x)$ 的两个相异零点，求 $\\lvert x_1-x_2\\rvert$ 的最小值。（7分）",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/044.webp",
+    "sha256": "611eca43e3d3076ed9b4cb6dcabdc934517982723ef3e797ff0c0dc570c04501"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 2523,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1975
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 3874
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

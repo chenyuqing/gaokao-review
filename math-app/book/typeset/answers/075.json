@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 75,
+  "kind": "transcription",
+  "markdown": "当点 $C$ 的横坐标 $x\\to+\\infty$ 时，点 $C$ 到直线 $y=x$ 的距离不断变小，趋近于 $0$，但不可能为 $0$，此时 $d$ 的值趋近于直线 $y=x$ 与 $y=x+1$ 的距离 $\\frac{\\sqrt{2}}{2}$，则 $S_{\\triangle ABC}\\to\\frac{1}{2}$，但不会等于 $\\frac{1}{2}$，即 $S_{\\triangle ABC}$ 无最小值。\n\n因为 $x\\ge1,y\\ge0$，所以当点 $C$ 位于 $(1,0)$ 处时，$d_{\\max}=\\frac{\\lvert1-0+1\\rvert}{\\sqrt{2}}=\\sqrt{2}$，\n\n此时 $(S_{\\triangle ABC})_{\\max}=\\frac{\\sqrt{2}}{2}\\times\\sqrt{2}=1$。\n\n综上可得 $S_{\\triangle ABC}\\in\\left(\\frac12,1\\right]$。\n\n![坐标示意图](figure:fig1)\n\n(2)由椭圆 $C:\\frac{x^2}{9}+\\frac{y^2}{b^2}=1(0<b<3)$ 可知 $a=3$。结合题意知椭圆 $C$ 的面积为 $\\pi ab$，设椭圆 $C'$ 另外一个焦点为 $F$，则 $\\lvert AF\\rvert+\\lvert AO\\rvert=2a=6$，$\\lvert AO\\rvert=\\sqrt{3^2+4^2}=5$，即 $\\lvert AF\\rvert=1$，所以 $F$ 在以 $A$ 为圆心，$1$ 为半径的圆上，故 $\\lvert OF\\rvert=2c\\ge\\lvert OA\\rvert-1=4$，即 $c\\ge2$。当 $O,F,A$ 三点共线（$F$ 在 $O,A$ 之间）时等号成立，所以 $b=\\sqrt{a^2-c^2}=\\sqrt{9-c^2}\\le\\sqrt5$，所以椭圆 $C$ 面积的最大值为 $3\\sqrt5\\pi$。\n\n![椭圆示意图](figure:fig2)\n\n【答案】（1）A （2）$3\\sqrt5\\pi$\n\n[训练]解析：选 D。由已知得 $F(2,0)$，圆 $A:(x+1)^2+(y+4)^2=1$，所以圆心为 $A(-1,-4)$，半径为1，抛物线 $C$ 的准线为直线 $l:x=-2$，如图，过点 $M$ 作 $ME\\perp l$，垂足为 $E$，点 $F$，则 $\\lvert ME\\rvert=d+2$，连接 $MF,MA,AF$，由抛物线的定义可得 $d+2=\\lvert ME\\rvert=\\lvert MF\\rvert$，所以\n\n$$\n\\lvert MN\\rvert+d=\\lvert MN\\rvert+\\lvert MF\\rvert-2\\ge\\lvert AM\\rvert+\\lvert MF\\rvert-2\\ge\\lvert AF\\rvert-1-2=\\sqrt{(2+1)^2+(0+4)^2}-1-2=2,\n$$\n\n当且仅当 $N,M$ 分别为线段 $AF$ 与圆 $A$、抛物线 $C$ 的交点时，两个等号同时成立，因此 $\\lvert MN\\rvert+d$ 的最小值为2。\n\n![抛物线与圆位置示意图](figure:fig3)\n\n[技法二]\n\n[例2]【解】（1）由题意知\n\n$$\n\\begin{cases}\na^2=b^2+c^2,\\\\\n\\frac{c}{a}=\\frac{\\sqrt2}{2},\\\\\nb=1,\n\\end{cases}\n$$\n\n所以\n\n$$\n\\begin{cases}\na=\\sqrt2,\\\\\nb=1,\\\\\nc=1,\n\\end{cases}\n$$\n\n所以椭圆 $E$ 的方程为 $\\frac{x^2}{2}+y^2=1$。\n\n(2)设 $M(x_0,y_0)$，$x_0\\ne0,y_0\\ne0$，则\n\n$$\nS_1=S_{\\triangle MF_1F_2}=\\frac12\\times\\lvert F_1F_2\\rvert\\times\\lvert y_0\\rvert=\\frac12\\times2\\times\\lvert y_0\\rvert=\\lvert y_0\\rvert,\n$$\n\n$$\nS_2=S_{\\triangle MAB}=\\frac12\\times\\lvert AB\\rvert\\times\\lvert x_0\\rvert=\\frac12\\times2\\times\\lvert x_0\\rvert=\\lvert x_0\\rvert,\n$$\n\n因为 $S_1\\le S_2$，所以 $\\lvert y_0\\rvert\\le\\lvert x_0\\rvert$。\n\n所以 $y_0^2\\le x_0^2$，\n\n又因为 $M(x_0,y_0)$ 在椭圆 $E$ 上，\n\n所以 $\\frac{x_0^2}{2}+y_0^2=1$，\n\n所以 $x_0^2=2-2y_0^2$，所以 $y_0^2\\le2-2y_0^2$，\n\n即 $y_0^2\\le\\frac23$，\n\n因为\n\n$$\n\\lvert AM\\rvert^2=x_0^2+(y_0-1)^2\n=2-2y_0^2+y_0^2-2y_0+1\n=-y_0^2-2y_0+3=-(y_0+1)^2+4,\n$$\n\n$y_0\\in\\left[-\\frac{\\sqrt6}{3},0\\right)\\cup\\left(0,\\frac{\\sqrt6}{3}\\right]$。\n\n所以\n\n$$\n\\lvert AM\\rvert^2_{\\max}=-\\left(-\\frac{\\sqrt6}{3}+1\\right)^2+4\n=\\frac{21+6\\sqrt6}{9}=\\frac{(\\sqrt6+1)^2}{3},\n$$\n\n所以 $\\lvert AM\\rvert$ 的最大值为 $\\frac{3\\sqrt2+\\sqrt3}{3}$。\n\n[训练]解析：不妨设点 $A$ 在第一象限，$A(x_1,y_1)$，则 $0<x_1<\\sqrt6$，$0<y_1<1$，$B(x_1,-y_1)$，$S_{\\triangle ABM}=\\frac12(x_1+1)\\times2y_1=(x_1+1)y_1$。\n\n因为点 $A$ 在曲线 $C$ 上，所以 $\\frac{x_1^2}{6}+y_1^2=1$，\n\n所以 $S_{\\triangle ABM}=(x_1+1)\\sqrt{1-\\frac{x_1^2}{6}}$。\n\n令 $f(x)=(x+1)\\sqrt{1-\\frac{x^2}{6}}$，$0<x<\\sqrt6$，\n\n则\n\n$$\nf'(x)=\\frac{-\\frac16(2x^2+x-6)}{\\sqrt{1-\\frac{x^2}{6}}}\n=\\frac{-\\frac16(2x-3)(x+2)}{\\sqrt{1-\\frac{x^2}{6}}},\n$$\n\n由 $f'(x)=0$ 得 $x=\\frac32$，当 $x\\in\\left(0,\\frac32\\right)$ 时，$f'(x)>0$，$f(x)$ 单调递增，\n\n当 $x\\in\\left(\\frac32,\\sqrt6\\right)$ 时，$f'(x)<0$，$f(x)$ 单调递减，\n\n故当 $x=\\frac32$ 时，$f(x)$ 有最大值，\n\n即当 $x_1=\\frac32$ 时，$S_{\\triangle ABM}$ 有最大值，\n\n此时 $y_1=\\frac{\\sqrt{10}}{4}$，\n\n抛物线过点 $\\left(\\frac32,\\frac{\\sqrt{10}}{4}\\right)$，所以 $p=\\frac{5}{24}$。\n\n[技法三]\n\n[例3]【解】（1）由 $e=\\frac ca=\\frac12$，得 $a=2c,b=\\sqrt3c$，又由 $S_{\\triangle AF_1F_2}=bc=\\sqrt3c^2=\\sqrt3$，得 $c^2=1$，\n\n故椭圆 $C$ 的方程为 $\\frac{x^2}{4}+\\frac{y^2}{3}=1$。\n\n(2)①当直线 $OD,OE$ 的斜率一个为0，另一个不存在时，$\\triangle DOE$ 的面积为 $\\frac12ab=\\sqrt3$。\n\n②当直线 $OD,OE$ 的斜率存在且不为零时，设直线 $OD$ 的方程为 $y=kx$，与椭圆方程联立，消去 $y$，得 $3x^2+4(kx)^2=12$，\n\n即 $x^2=\\frac{12}{4k^2+3}$。\n\n所以\n\n$$\n\\lvert OD\\rvert^2=\\frac{12}{4k^2+3}+\\frac{12k^2}{4k^2+3}=\\frac{12(k^2+1)}{4k^2+3},\n$$\n\n同理可知 $\\lvert OE\\rvert^2=\\frac{12(k^2+1)}{3k^2+4}$，故 $\\triangle DOE$ 的面积为\n\n$$\n\\frac12\\times\\lvert OD\\rvert\\times\\lvert OE\\rvert\n=\\frac{6(k^2+1)}{\\sqrt{4k^2+3}\\cdot\\sqrt{3k^2+4}}\n=\\frac{6(k^2+1)}{\\sqrt{12k^4+25k^2+12}}\n=\\frac{6(k^2+1)}{\\sqrt{12(k^4+2k^2+1)+k^2}}\n=\\frac{6}{\\sqrt{12+\\frac{k^2}{(k^2+1)^2}}}\n\\in\\left[\\frac{12}{7},\\sqrt3\\right),\n$$\n\n当且仅当 $k=\\pm1$ 时取最小值。\n\n综上，$\\triangle DOE$ 面积的取值范围为 $\\left[\\frac{12}{7},\\sqrt3\\right)$。\n\n[训练]解析：选 C。令 $A(x_0,y_0)$，则\n\n$$\n\\lvert AB\\rvert=\\sqrt{x_0^2+y_0^2-1}=\\sqrt{y_0^2+2py_0-1},\\quad y_0>0,\n$$\n\n$y=\\frac{x^2}{2p}$，$y'=\\frac{x}{p}$，则切线斜率 $k=\\frac{x_0}{p}$，切线方程为 $y-y_0=\\frac{x_0}{p}(x-x_0)$，即 $2x_0x-2py-x_0^2=0$，又直线与单位圆相切，则 $\\frac{x_0^2}{\\sqrt{4x_0^2+4p^2}}=1$，即 $p=\\frac{2y_0}{y_0^2-1}$，又 $p>0$，则 $y_0^2-1>0$，则\n\n$$\n\\lvert AB\\rvert=\\sqrt{y_0^2+\\frac{4y_0^2}{y_0^2-1}-1}\n=\\sqrt{y_0^2-1+\\frac{4}{y_0^2-1}+4}\\ge\\sqrt{4+4}=2\\sqrt2,\n$$\n\n当且仅当 $y_0^2-1=\\frac{4}{y_0^2-1}$，即 $y_0^2=3$，即 $y_0=\\sqrt3,p=\\sqrt3$ 时等号成立。\n\n[技法四]\n\n[例4]【解】（1）由已知得 $a^2-5=2^2$，所以 $a^2=9$，所以 $a=3$，又 $c=2$，所以 $e=\\frac23$。\n\n(2)设 $C(x_1,y_1),D(x_2,y_2)$，由题知 $A(a,0),M(0,m)(m>0)$，则 $k_{AM}=-\\frac ma$，故 $k_l=\\frac am=2$，即 $a=2m$。\n\n直线 $l$ 过线段 $AM$ 的中点 $\\left(\\frac a2,\\frac m2\\right)$，\n\n即 $\\left(m,\\frac m2\\right)$，则 $l:y-\\frac m2=2(x-m)$，\n\n即 $l:y=2x-\\frac32m$，联立\n\n$$\n\\begin{cases}\ny=2x-\\frac32m,\\\\\n\\frac{x^2}{a^2}+\\frac{y^2}{5}=1,\n\\end{cases}\n$$\n\n消去 $y$ 得 $(5+16m^2)x^2-24m^2x+9m^4-20m^2=0$，\n\n消去 $x$ 得 $4(5+16m^2)y^2+60my-275m^2=0$，由 $\\angle CMD$ 为钝角，又 $C,M,D$ 三点不共线，则\n\n$$\n\\overrightarrow{MC}\\cdot\\overrightarrow{MD}=(x_1,y_1-m)\\cdot(x_2,y_2-m)=x_1x_2+(y_1-m)(y_2-m)=x_1x_2+\n$$\n\n【待核对】",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        78,
+        14,
+        220,
+        78
+      ],
+      "caption": "直线与点 $C$ 的距离示意图",
+      "src": "book/typeset/answers/figures/075-fig1.webp",
+      "kind": "source-detail",
+      "width": 247,
+      "height": 158
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        216,
+        255,
+        320,
+        335
+      ],
+      "caption": "椭圆示意图",
+      "src": "book/typeset/answers/figures/075-fig2.webp",
+      "kind": "source-detail",
+      "width": 181,
+      "height": 197
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        87,
+        536,
+        210,
+        660
+      ],
+      "caption": "抛物线与圆位置示意图",
+      "src": "book/typeset/answers/figures/075-fig3.webp",
+      "kind": "source-detail",
+      "width": 214,
+      "height": 305
+    }
+  ],
+  "uncertain": [
+    "左栏“垂足为 $E$，点 $F$”处字迹较密，句读待核对。",
+    "右栏末尾公式被页面底部截断，仅识别至 $=x_1x_2+$。"
+  ],
+  "source": {
+    "asset": "book/answers/pages/075.webp",
+    "sha256": "731d834a97d775907c54da5b8654c9031643b9964cad1ac91c53cef8914af1f9"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 19474,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 20825
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

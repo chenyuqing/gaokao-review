@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 136,
+  "kind": "transcription",
+  "markdown": "**训练**\n\n1. (2026·合肥模拟)意大利数学家斐波那契以兔子繁殖为例,引入“兔子数列”:$1,1,2,3,5,8,13,21,34,55,\\cdots$,即$F(1)=F(2)=1$,$F(n)=F(n-1)+F(n-2)(n\\ge3,n\\in\\mathbf N^*)$,此数列在现代物理、化学等领域都有着广泛的应用.若此数列被2除后的余数构成一个新数列$\\{a_n\\}$,则数列$\\{a_n\\}$的前$2\\,025$项的和为 ( )\nA. $674$\\quad B. $675$\\quad C. $1\\,348$\\quad D. $1\\,350$\n\n2. (2024·新课标Ⅰ卷)已知函数$f(x)$的定义域为$\\mathbf R$,$f(x)>f(x-1)+f(x-2)$,且当$x<3$时$f(x)=x$,则下列结论中一定正确的是 ( )\nA. $f(10)>100$\nB. $f(20)>1\\,000$\nC. $f(10)<1\\,000$\nD. $f(20)<10\\,000$\n\n# 第2讲 等差数列\n\n**课标要求** 1.理解等差数列的概念. 2.掌握等差数列的通项公式与前$n$项和公式. 3.能在具体的问题情境中,发现数列的等差关系,并能用等差数列的有关知识解决相应的问题. 4.体会等差数列与一次函数、二次函数的关系.\n\n## 必备知识 · 自主排查\n\n### 知识梳理\n\n1. 等差数列的有关概念\n(1)定义:如果一个数列从①$\\underline{\\qquad}$起,每一项与它的前一项的②$\\underline{\\qquad}$都等于同一个常数,那么这个数列就叫做等差数列.符号表示为③$\\underline{\\qquad}$($n\\in\\mathbf N^*$,$d$为常数).\n(2)等差中项:数列$a,A,b$成等差数列的充要条件是④$\\underline{\\qquad}$,其中$A$叫做$a$与$b$的⑤$\\underline{\\qquad}$.\n**提醒** 理解定义要注意三个关键词:“从第2项起”“每一项与它的前一项的差”“同一个常数”.\n\n2. 等差数列的基本公式\n(1)通项公式:$a_n=$⑥$\\underline{\\qquad}$.\n(2)前$n$项和公式:$S_n=na_1+\\frac{n(n-1)}{2}d=$⑦$\\underline{\\qquad}$.\n\n3. 等差数列的常用性质\n已知$\\{a_n\\}$为等差数列,$d$为公差,$S_n$为该数列的前$n$项和.\n(1)通项公式的推广:$a_n=a_m+(n-m)d$($n,m\\in\\mathbf N^*$);\n(2)在等差数列$\\{a_n\\}$中,当$m+n=p+q$时,$a_m+a_n=a_p+a_q$($m,n,p,q\\in\\mathbf N^*$).特别地,若$m+n=2p$,则$2a_p=a_m+a_n$($m,n,p\\in\\mathbf N^*$);\n(3)$a_k,a_{k+m},a_{k+2m},\\cdots$仍是等差数列,公差为$md$($k,m\\in\\mathbf N^*$);\n(4)$S_n,S_{2n}-S_n,S_{3n}-S_{2n},\\cdots$也成等差数列,公差为$n^2d$;\n(5)若$\\{a_n\\}$,$\\{b_n\\}$(项数相同)都是等差数列,则$\\{pa_n+qb_n\\}$也是等差数列;\n(6)若$\\{a_n\\}$是等差数列,则$\\left\\{\\frac{S_n}{n}\\right\\}$也是等差数列,其首项与$\\{a_n\\}$首项相同,公差是$\\{a_n\\}$公差的$\\frac12$.\n\n**常用结论**\n\n1. 等差数列的函数性质\n(1)等差数列$\\{a_n\\}$的单调性:当$d>0$时,$\\{a_n\\}$是递增数列;当$d<0$时,$\\{a_n\\}$是递减数列;当$d=0$时,$\\{a_n\\}$是常数列.\n(2)在等差数列$\\{a_n\\}$中,$a_1>0,d<0$,则$S_n$存在最大值;若$a_1<0,d>0$,则$S_n$存在最小值.\n\n2. 两个常用结论\n(1)关于等差数列奇数项和与偶数项和的性质\n①若项数为$2n$($n\\in\\mathbf N^*$),则$S_{\\text{奇}}-S_{\\text{偶}}=nd$,$\\frac{S_{\\text{奇}}}{S_{\\text{偶}}}=\\frac{a_n}{a_{n+1}}$;\n②若项数为$2n-1$($n\\in\\mathbf N^*$),则$S_{\\text{奇}}=(n-1)a_n$,$S_{\\text{偶}}=na_n$,$S_{\\text{奇}}-S_{\\text{偶}}=a_n$,$\\frac{S_{\\text{奇}}}{S_{\\text{偶}}}=\\frac{n}{n-1}$.\n(2)两个等差数列$\\{a_n\\}$,$\\{b_n\\}$的前$n$项和$S_n,T_n$之间的关系为$\\frac{S_{2n-1}}{T_{2n-1}}=\\frac{a_n}{b_n}$.",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/136.webp",
+    "sha256": "f77592e73e7a4df38b9eed89546d5d8b8530ce31fc495b3f97e43aeaeabf5b36"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 9662,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11013
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

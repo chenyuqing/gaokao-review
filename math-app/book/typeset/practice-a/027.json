@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 27,
+  "kind": "transcription",
+  "markdown": "# 第 3 讲　导数与函数单调性的应用\n\n**A 基础达标**\n\n1. 已知函数 $f(x)=e^x-ax$，则“$a<0$”是“函数 $f(x)$ 为增函数”的（　　）\nA. 充分不必要条件\nB. 必要不充分条件\nC. 充要条件\nD. 既不充分也不必要条件\n\n2. 已知函数 $f(x)=2x-\\sin x$，则下列结论正确的是（　　）\nA. $f(2.7)<f(\\pi)<f(e)$\nB. $f(\\pi)<f(e)<f(2.7)$\nC. $f(e)<f(2.7)<f(\\pi)$\nD. $f(2.7)<f(e)<f(\\pi)$\n\n3. 关于 $x$ 的不等式 $\\frac{e}{x}-\\ln x>0$ 的解集是（　　）\nA. $(0,1)$\nB. $(-\\infty,e)$\nC. $(e,+\\infty)$\nD. $(0,e)$\n\n4. （2026·聊城模拟）已知函数 $f(x)$ 是定义域为 $\\mathbf{R}$ 的奇函数，当 $x>0$ 时，$f(x)=x^3+ax^2+(6-a)x+2a$，若 $f(x)$ 是增函数，则实数 $a$ 的取值范围为（　　）\nA. $[0,+\\infty)$\nB. $[0,6]$\nC. $[-6,3]$\nD. $[0,3]$\n\n5. 若函数 $f(x)=2x^2-\\ln x$ 在定义域内的一个子区间 $(k-1,k+1)$ 上不是单调函数，则实数 $k$ 的取值范围是（　　）\nA. $\\left[1,\\frac{3}{2}\\right)$\nB. $\\left(1,\\frac{3}{2}\\right]$\nC. $(1,2]$\nD. $[1,2)$\n\n6. （多选）已知函数 $f(x)=\\frac{\\ln x}{x}$，$e$ 为自然对数的底数，则（　　）\nA. $f(2)<f(\\sqrt{11})$\nB. $f(\\sqrt{e})<f(\\sqrt{\\pi})$\nC. $f(8)<f(e^2)$\nD. $f(2\\sqrt{2})>\\frac{1}{e}$\n\n7. 若函数 $f(x)=ax^3+3x^2-x+1$ 恰好有三个单调区间，则实数 $a$ 的取值范围为______.\n\n8. 若函数 $f(x)=\\frac{1}{2}x^2-16\\ln(2x)$ 在区间 $\\left[a-\\frac{1}{2},a+\\frac{1}{2}\\right]$ 上单调递减，则实数 $a$ 的取值范围是______.\n\n9. （13分）已知函数 $f(x)=x^2-4x+(2-a)\\ln x$，$a\\in\\mathbf{R}$.\n（1）若 $f(x)$ 在区间 $[2,+\\infty)$ 上单调递增，求实数 $a$ 的取值范围；（6分）\n（2）若 $f(x)$ 存在单调递减区间，求实数 $a$ 的取值范围.（7分）",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/027.webp",
+    "sha256": "52d0ef4846c5b7af7021452c42d9021ccb2a80493ea0fb91381569d9bae3d3af"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 8913,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 10264
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "volume": "main",
+  "page": 238,
+  "kind": "transcription",
+  "markdown": "# 第3讲　二项式定理\n\n**课标要求**　1. 能用多项式运算法则和计数原理证明二项式定理. 2. 会利用二项式定理解决与二项展开式有关的简单问题.\n\n**必备知识 · 自主排查**\n\n### 知识梳理\n\n**1. 二项式定理**\n\n|  |  |\n|---|---|\n| 二项式定理 | $(a+b)^n=$①<br>$(n\\in\\mathbf{N}^{*})$ |\n| 二项展开式的通项 | $T_{k+1}=$②，<br>它表示第③项 |\n| 二项式系数 | ④ $(k=0,1,2,\\cdots,n)$ |\n\n**2. 二项式系数的性质**\n\n![二项式系数的性质结构示意图](figure:fig1)\n\n- **性质**\n  - **对称性**：与首末两端“等距离”的两个二项式系数相等，即 $C_n^k=C_n^{n-k}$\n  - **增减性与最大值**\n    - 当 $k<\\frac{n+1}{2}$ 时，二项式系数是递增的\n    - 当 $k>\\frac{n+1}{2}$ 时，二项式系数是递减的\n    - 当 $n$ 为偶数时，中间一项的二项式系数最大\n    - 当 $n$ 为奇数时，中间两项的二项式系数相等且最大\n  - **二项式系数的和**\n    - $C_n^0+C_n^1+C_n^2+\\cdots+C_n^n=2^n$\n    - $C_n^0+C_n^2+C_n^4+\\cdots=C_n^1+C_n^3+C_n^5+\\cdots=2^{n-1}$\n\n### 常用结论\n\n若二项展开式的通项为 $T_{r+1}=g(r)\\cdot x^{h(r)}$ $(r=0,1,2,\\cdots,n),g(r)\\ne0$，则有以下常见结论：\n\n(1) $h(r)=0\\Leftrightarrow T_{r+1}$ 是常数项；\n\n(2) $h(r)$ 是非负整数 $\\Leftrightarrow T_{r+1}$ 是整式项；\n\n(3) $h(r)$ 是负整数 $\\Leftrightarrow T_{r+1}$ 是分式项；\n\n(4) $h(r)$ 是整数 $\\Leftrightarrow T_{r+1}$ 是有理项.\n\n### 自我诊断\n\n1. 判断正误(正确的打“√”，错误的打“×”)\n\n(1) $C_n^k a^{n-k}b^k$ 是二项展开式的第 $k$ 项.　（ ）\n\n(2) 二项展开式中，二项式系数最大的项为中间一项.　（ ）\n\n(3) 在 $(a+b)^n$ 的展开式中，每一项的二项式系数与 $a,b$ 无关.　（ ）\n\n(4) 在 $(a+b)^n$ 展开式的通项 $T_{r+1}=C_n^r a^{n-r}b^r$ 中，$a$ 和 $b$ 不能互换.　（ ）\n\n2. 二项式 $(a+b)^5$ 的展开式的第 3 项是（ ）\n\nA. $C_5^2a^3b^2$\n\nB. $C_5^2a^2b^3$\n\nC. $C_5^3a^4b$\n\nD. $C_5^3ab^4$\n\n3. 在二项式 $\\left(x^2-\\frac{2}{x}\\right)^n$ 的展开式中，二项式系数的和是 32，则展开式中各项系数的和为（ ）\n\nA. $-32$\n\nB. $-1$\n\nC. $1$\n\nD. $32$\n\n4. (2025·天津卷) 在 $(x-1)^6$ 的展开式中，$x^3$ 项的系数为 ______.\n\n5. (选择性必修第三册 $P_{35}T_{6(2)}$ 改编) 在 $\\left(x+\\frac{2}{x}\\right)^8$ 的二项展开式中，常数项为 ______.",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        86,
+        443,
+        491,
+        835
+      ],
+      "caption": "原题配图（保留原图结构）",
+      "src": "book/typeset/main/figures/238-fig1.svg",
+      "kind": "source-trace",
+      "width": 716,
+      "height": 1033,
+      "sourceDetail": "book/typeset/main/figures/238-fig1.webp",
+      "cropPixels": [
+        142,
+        1068,
+        858,
+        2101
+      ],
+      "cropVersion": 3,
+      "traceSourceSha256": "e6e4c9033b24979957f92bc1e53f71e029973d53c3378891bcad04fa80a50518"
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/pages/238.webp",
+    "sha256": "0753b4d5382521cbcd1a1ec9af5b00c72a08b788871882d2bd7b7ca8b70cf3a2"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 17080,
+      "completion_tokens_details": {
+        "reasoning_tokens": 16000
+      },
+      "prompt_tokens": 1951,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 768
+      },
+      "total_tokens": 19031
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

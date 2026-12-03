@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "volume": "practice-b",
+  "page": 87,
+  "kind": "transcription",
+  "markdown": "## 第 9 讲 培优课——求值、证明问题\n\n1.(13 分)(2026·长沙适应性考试)已知椭圆 $C$：$\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的左顶点为 $A$,焦距为 $2\\sqrt{3}$,且离心率为 $\\frac{\\sqrt{3}}{2}$.\n\n(1)求椭圆 $C$ 的方程;(5 分)\n\n(2)直线 $l$ 与椭圆 $C$ 交于 $M,N$ 两点,点 $P$ 为 $\\triangle AMN$ 的外心.若 $\\triangle AMN$ 为等边三角形,求点 $P$ 的坐标.(8 分)\n\n2.(15 分)(2026·南昌模拟)已知抛物线 $C:y^2=4x$,过点 $D(4,0)$ 作斜率大于 $0$ 的直线 $l$,与抛物线 $C$ 交于 $A,B$ 两点.原点 $O$ 关于 $AB$ 的对称点记为 $M$ 点.\n\n(1)求证:$OA\\perp OB$;(7 分)\n\n(2)当 $M$ 在抛物线 $C$ 上时,求 $\\triangle ABM$ 的面积.(8 分)",
+  "figures": [],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-b/pages/087.webp",
+    "sha256": "e2ac7972985cd9ec76c6cdf16a0f619707e88e75c88decff757d7f66e04ed824"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "model": "group/auto-deepseek-v4-1-flash",
+    "usage": {
+      "completion_tokens": 3818,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "total_tokens": 5169
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

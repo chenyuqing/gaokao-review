@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "volume": "answers",
+  "page": 152,
+  "kind": "transcription",
+  "markdown": "12. 证明：(1)因为四边形 $ABCD$ 是菱形，所以 $O$ 是 $AC$ 的中点.又 $E,F$ 分别是 $PC,DC$ 的中点，所以 $EF\\parallel PD$.又 $EF\\subset$ 平面 $PAD$，$PD\\subset$ 平面 $PAD$，所以 $EF\\parallel$ 平面 $PAD$，同理可得，$FO\\parallel$ 平面 $PAD$.又 $EF\\cap FO=F$，$EF,FO\\subset$ 平面 $EFO$，所以平面 $EFO\\parallel$ 平面 $PAD$.\n(2)因为平面 $PAD\\perp$ 平面 $ABCD$，$PD\\perp AD$，且平面 $PAD\\cap$ 平面 $ABCD=AD$，$PD\\subset$ 平面 $PAD$，所以 $PD\\perp$ 平面 $ABCD$.\n(3)因为 $PD\\perp$ 平面 $ABCD$，$AC\\subset$ 平面 $ABCD$，所以 $AC\\perp PD$.因为四边形 $ABCD$ 是菱形，所以 $AC\\perp BD$，又 $PD\\cap BD=D$，$PD,BD\\subset$ 平面 $PBD$，所以 $AC\\perp$ 平面 $PBD$，因为 $AC\\subset$ 平面 $PAC$，所以平面 $PAC\\perp$ 平面 $PBD$.\n\n13. 解：(1)证明：因为 $CD\\perp$ 平面 $ADPQ$，$PQ\\subset$ 平面 $ADPQ$，所以 $CD\\perp PQ$，作 $QE\\perp DP$ 于点 $E$，\n\n![第13题立体几何示意图](figure:fig1)\n\n易知四边形 $ADEQ$ 为正方形，设 $AB=AQ=\\frac{1}{2}DP=1$，则 $DQ=PQ=\\sqrt{2}$，$DP=2$，所以 $DQ^2+PQ^2=DP^2$，即 $DQ\\perp PQ$，且 $CD\\cap DQ=D$，$CD,DQ\\subset$ 平面 $DCQ$，所以 $PQ\\perp$ 平面 $DCQ$.\n(2)因为 $CD\\perp$ 平面 $ADPQ$，$AQ\\subset$ 平面 $ADPQ$，所以 $CD\\perp AQ$，又 $AQ\\perp AD$，且 $AD\\cap CD=D$，$AD,CD\\subset$ 平面 $ABCD$，所以 $AQ\\perp$ 平面 $ABCD$，所以 $V_{C-BDQ}=V_{Q-BCD}=\\frac{1}{3}S_{\\triangle BCD}\\cdot AQ=\\frac{1}{3}\\times\\frac{1}{2}\\times2^2\\times2=\\frac{4}{3}$.\n\n14. 证明：(1)如图1，取 $PA$ 的中点 $F$，连接 $EF,BF$，又 $E$ 为 $PD$ 的中点，则 $EF\\parallel AD$，$EF=\\frac{1}{2}AD$，因为 $B,C$ 为半圆 $O$ 圆弧上的两个三等分点，所以 $BC\\parallel AD$，$BC=\\frac{1}{2}AD$，所以 $EF\\parallel BC$，$EF=BC$，所以四边形 $BCEF$ 为平行四边形，所以 $CE\\parallel BF$，又 $BF\\subset$ 平面 $PAB$，$CE\\not\\subset$ 平面 $PAB$，所以 $CE\\parallel$ 平面 $PAB$.\n\n![图1：第14题立体几何示意图](figure:fig2)\n\n(2)如图2，连接 $OC$，则\n\n![图2：第14题立体几何示意图](figure:fig3)\n\n$OA=OC$，由(1)可得 $AO\\parallel BC$，$AO=BC=OC$，所以四边形 $OABC$ 为菱形，则 $OB\\perp AC$，由题意得 $DC\\perp AC$，又 $PC\\perp CD$，$AC\\cap PC=C$，$AC,PC\\subset$ 平面 $PAC$，所以 $CD\\perp$ 平面 $PAC$，又 $PA\\subset$ 平面 $PAC$，所以 $CD\\perp PA$，由 $E$ 为 $PD$ 的中点，$O$ 为 $AD$ 的中点，得 $PA\\parallel OE$，又 $PA\\perp AD$，所以 $OE\\perp CD$，$OE\\perp AD$.又 $AD\\cap CD=D$，$AD,CD\\subset$ 平面 $ACD$，所以 $OE\\perp$ 平面 $ACD$，又 $AC\\subset$ 平面 $ACD$，所以 $OE\\perp AC$，又 $OB\\perp AC$，$OE\\cap OB=O$，$OE\\subset$ 平面 $BOE$，$OB\\subset$ 平面 $BOE$，所以 $AC\\perp$ 平面 $BOE$，又 $AC\\subset$ 平面 $EAC$，所以平面 $BOE\\perp$ 平面 $EAC$.\n\n第 6 讲　几何法求空间角与距离\n\n1. 解析：选 $A$.如图，过点 $A$ 作平面 $\\alpha$ 的垂线，垂足为 $C$，连接 $BC$，所以线段 $BC$ 为斜线段 $AB$ 在平面 $\\alpha$ 上的射影，$\\angle ABC$ 为斜线 $l$ 与平面 $\\alpha$ 所成的角，则 $\\angle ABC=\\frac{\\pi}{6}$，又 $AC=1$，所以 $BC=\\sqrt{3}$，故射影形成的图形为半径为 $\\sqrt{3}$ 的圆面，其面积为 $3\\pi$.\n\n![第1题空间投影示意图](figure:fig4)\n\n2. 解析：选 $B$.如图，连接 $BA_1$，由长方体的性质易知 $BC\\perp BA_1$，且 $BA_1=\\sqrt{10}$，则 $A_1C=\\sqrt{14}$，设点 $B$ 到直线 $A_1C$ 的距离为 $h$，则 $S_{\\triangle BCA_1}=\\frac{1}{2}\\times BC\\times BA_1=\\frac{1}{2}\\times h\\times A_1C$，即 $2\\times\\sqrt{10}=h\\times\\sqrt{14}$，解得 $h=\\frac{2\\sqrt{35}}{7}$.\n\n![第2题长方体示意图](figure:fig5)\n\n3. 解析：选 $B$.如图，连接 $FB$，在正方体 $ABCD-A_1B_1C_1D_1$ 中，$BC\\perp$ 平面 $ABB_1A_1$，棱 $BB_1$ 的中点为 $E$，则 $BE\\perp$ 平面 $ABB_1A_1$，而 $BF\\subset$ 平面 $ABB_1A_1$，故 $BE\\perp BF$，则 $\\angle EFB$ 即为直线 $EF$ 与平面 $ABB_1A_1$ 所成的角.设正方体的棱长为 $2$，则 $BE=1$，$BF=\\sqrt{B_1F^2+B_1B^2}=\\sqrt{1+4}=\\sqrt{5}$，则 $EF=\\sqrt{BF^2+BE^2}=\\sqrt{6}$，故 $\\sin\\angle EFB=\\frac{BE}{EF}=\\frac{1}{\\sqrt{6}}=\\frac{\\sqrt{6}}{6}$.\n\n![第3题正方体示意图](figure:fig6)\n\n4. 解析：选 $B$.由 $SA\\perp SB$，$SB\\perp SC$，$SA\\perp SC$ 以及 $AB=BC=AC$，可得 $\\triangle SAC\\cong\\triangle SBC$，$\\triangle SAC\\cong\\triangle SAB$，故 $SC=SA=SB$，则 $AB=\\sqrt{2}SA$，不妨设 $SA=2$，则 $AB=2\\sqrt{2}$，如图，取 $AB$ 的中点 $M$，连接 $MS,MC$，故 $MS\\perp AB$，$MC\\perp AB$，故 $\\angle SMC$ 即为二面角 $S-AB-C$ 的平面角.因为 $SB\\perp SC$，$SA\\perp SC$，$SA\\cap SB=S$，$SA,SB\\subset$ 平面 $SAB$，所以 $SC\\perp$ 平面 $SAB$.因为 $MS\\subset$ 平面 $SAB$，所以 $SC\\perp MS$，所以 $\\tan\\angle SMC=\\frac{SC}{MS}=\\frac{2}{\\frac{1}{2}AB}=\\sqrt{2}$.\n\n![第4题三棱锥示意图](figure:fig7)\n\n5. 解析：选 $C$.易知 $\\triangle ACD$ 是边长为 $2$ 的等边三角形，故 $S_{\\triangle ACD}=\\frac{1}{2}\\times2\\times2\\times\\frac{\\sqrt{3}}{2}=\\sqrt{3}$，$\\triangle ABC$ 也是边长为 $2$ 的等边三角形，故当平面 $ABC\\perp$ 平面 $ACD$ 时，点 $B$ 到平面 $ACD$ 的距离最大，且最大值为 $BE=\\frac{\\sqrt{3}}{2}AC=\\sqrt{3}$（其中 $E$ 为 $AC$ 的中点），故三棱锥 $A-BCD$ 的体积的最大值为 $\\frac{1}{3}S_{\\triangle ACD}\\cdot BE=\\frac{1}{3}\\times\\sqrt{3}\\times\\sqrt{3}=1$.\n\n![第5题三棱锥示意图](figure:fig8)\n\n6. 解析：选 $AB$.设 $PD=AD=1$，则 $AB=2$.对于 $A$，由余弦定理可得 $BD=\\sqrt{1+4-2\\times1\\times2\\times\\cos\\frac{\\pi}{3}}=\\sqrt{3}$，所以 $AD^2+BD^2=AB^2$，所以 $AD\\perp BD$.因为 $PD\\perp$ 平面 $ABCD$，$BD\\subset$ 平面 $ABCD$，所以 $BD\\perp PD$.又 $AD\\cap PD=D$，$AD,PD\\subset$ 平面 $PAD$，所以 $BD\\perp$ 平面 $PAD$，因为 $PA\\subset$ 平面 $PAD$，所以 $PA\\perp BD$，故 $A$ 正确；对于 $B$，由 $A$ 选项分析易知 $BC\\perp BD$，因为 $PD\\perp$ 平面 $ABCD$，$BC\\subset$ 平面 $ABCD$，所以 $BC\\perp PD$，又 $BD\\cap PD=D$，$BD,PD\\subset$ 平面 $PBD$，所以 $BC\\perp$ 平面 $PBD$，故 $B$ 正确；对于 $C$，因为 $AB\\parallel CD$，所以 $\\angle PCD$ 为异面直线 $AB$ 和 $PC$ 所成的角.因为 $PD=1$，$CD=AB=2$，所以 $PC=\\sqrt{PD^2+CD^2}=\\sqrt{5}$，所以 $\\cos\\angle PCD=\\frac{CD}{PC}=\\frac{2}{\\sqrt{5}}=\\frac{2\\sqrt{5}}{5}$，故 $C$ 错误；对于 $D$，因为 $PD\\perp$ 平面 $ABCD$，所以 $\\angle PBD$ 为 $PB$ 与平面 $ABCD$ 所成的角，所以 $\\tan\\angle PBD=\\frac{PD}{BD}=\\frac{1}{\\sqrt{3}}=\\frac{\\sqrt{3}}{3}$，又 $\\angle PBD\\in\\left(0,\\frac{\\pi}{2}\\right)$，所以 $\\angle PBD=\\frac{\\pi}{6}$，故 $D$ 错误.\n\n7. 解析：如图，因为沿 $AC$ 将此矩形折成一个二面角，作 $DO\\perp$ 平面 $ABC$ 于点 $O$，连接 $AO$，则 $\\angle DAO=60^\\circ$，\n\n![第7题折叠后的二面角示意图](figure:fig9)\n\n在 $\\mathrm{Rt}\\triangle DAC$ 中，$\\tan\\angle DAC=\\frac{DC}{AD}=\\sqrt{3}$，则 $\\angle DAC=60^\\circ$，故点 $O$ 在 $AC$ 上，因为 $DO\\perp$ 平面 $ABC$，$DO\\subset$ 平面 $ACD$，所以平面 $ACD\\perp$ 平面 $ABC$，所以当 $AD$ 与平面 $ABC$ 所成的角为 $60^\\circ$ 时，二面角 $D-AC-B$ 的大小为 $90^\\circ$.\n答案：$90^\\circ$.\n\n8. 解析：过点 $B$ 作 $BE\\perp\\alpha$，垂足为 $E$，过点 $C$ 作 $CF\\perp\\alpha$，垂足为 $F$，连接 $AE,AF,EF$，则 $\\angle BAE=30^\\circ$，$\\angle CAF=45^\\circ$，设 $BC$ 到平面 $\\alpha$ 的距离为 $d$，因为 $BC\\parallel$ 平面 $\\alpha$，所以 $BE=CF=d$，在 $\\mathrm{Rt}\\triangle BEA$ 中，$\\sin30^\\circ=\\frac{d}{AB}$，所以 $AB=\\frac{d}{\\frac{1}{2}}=2d$，在 $\\mathrm{Rt}\\triangle CAF$ 中，$AC=\\sqrt{2}d$，在 $\\mathrm{Rt}\\triangle ABC$ 中，$BC^2=AC^2+AB^2$，即 $36=2d^2+4d^2$，解得 $d=\\sqrt{6}$（负值已舍去）.\n\n![第8题平面投影示意图](figure:fig10)\n\n答案：$\\sqrt{6}$\n\n9. 解：(1)过点 $P$ 向底面作垂线，则垂足为 $O$，$\\angle PAO$ 即为直线 $PA$ 与底面所成的角，所以 $\\angle PAO=\\frac{\\pi}{3}$.在 $\\mathrm{Rt}\\triangle PAO$ 中，$OA=\\frac{1}{2}AB=1$，$\\angle PAO=\\frac{\\pi}{3}$，所以 $PA=2$.圆锥的侧面积 $S=\\pi\\times OA\\times PA=\\pi\\times1\\times2=2\\pi$.\n(2)证明：连接 $OD,CQ,OQ$，因为 $\\widehat{AC}=\\frac{\\pi}{3}$，$CD\\parallel AB$，所以 $\\angle OCD=\\frac{\\pi}{3}$，又 $OC=OD$，所以 $\\triangle OCD$ 为等边三角形，所以 $CD=OD=OB$，又 $CD\\parallel OB$，\n\n![第9题圆锥底面示意图](figure:fig11)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        224,
+        278,
+        337,
+        351
+      ],
+      "caption": "第13题立体几何示意图",
+      "src": "book/typeset/answers/figures/152-fig1.webp",
+      "kind": "source-detail",
+      "width": 196,
+      "height": 179
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        216,
+        540,
+        335,
+        628
+      ],
+      "caption": "图1：第14题立体几何示意图",
+      "src": "book/typeset/answers/figures/152-fig2.webp",
+      "kind": "source-detail",
+      "width": 207,
+      "height": 216
+    },
+    {
+      "id": "fig3",
+      "bbox": [
+        214,
+        707,
+        336,
+        812
+      ],
+      "caption": "图2：第14题立体几何示意图",
+      "src": "book/typeset/answers/figures/152-fig3.webp",
+      "kind": "source-detail",
+      "width": 212,
+      "height": 258
+    },
+    {
+      "id": "fig4",
+      "bbox": [
+        533,
+        80,
+        649,
+        135
+      ],
+      "caption": "第1题空间投影示意图",
+      "src": "book/typeset/answers/figures/152-fig4.webp",
+      "kind": "source-detail",
+      "width": 201,
+      "height": 136
+    },
+    {
+      "id": "fig5",
+      "bbox": [
+        580,
+        201,
+        645,
+        322
+      ],
+      "caption": "第2题长方体示意图",
+      "src": "book/typeset/answers/figures/152-fig5.webp",
+      "kind": "source-detail",
+      "width": 113,
+      "height": 297
+    },
+    {
+      "id": "fig6",
+      "bbox": [
+        546,
+        344,
+        640,
+        440
+      ],
+      "caption": "第3题正方体示意图",
+      "src": "book/typeset/answers/figures/152-fig6.webp",
+      "kind": "source-detail",
+      "width": 164,
+      "height": 236
+    },
+    {
+      "id": "fig7",
+      "bbox": [
+        551,
+        503,
+        641,
+        600
+      ],
+      "caption": "第4题三棱锥示意图",
+      "src": "book/typeset/answers/figures/152-fig7.webp",
+      "kind": "source-detail",
+      "width": 156,
+      "height": 239
+    },
+    {
+      "id": "fig8",
+      "bbox": [
+        570,
+        715,
+        646,
+        791
+      ],
+      "caption": "第5题三棱锥示意图",
+      "src": "book/typeset/answers/figures/152-fig8.webp",
+      "kind": "source-detail",
+      "width": 132,
+      "height": 187
+    },
+    {
+      "id": "fig9",
+      "bbox": [
+        840,
+        344,
+        938,
+        423
+      ],
+      "caption": "第7题折叠后的二面角示意图",
+      "src": "book/typeset/answers/figures/152-fig9.webp",
+      "kind": "source-detail",
+      "width": 170,
+      "height": 194
+    },
+    {
+      "id": "fig10",
+      "bbox": [
+        832,
+        547,
+        961,
+        613
+      ],
+      "caption": "第8题平面投影示意图",
+      "src": "book/typeset/answers/figures/152-fig10.webp",
+      "kind": "source-detail",
+      "width": 224,
+      "height": 163
+    },
+    {
+      "id": "fig11",
+      "bbox": [
+        827,
+        824,
+        955,
+        951
+      ],
+      "caption": "第9题圆锥底面示意图",
+      "src": "book/typeset/answers/figures/152-fig11.webp",
+      "kind": "source-detail",
+      "width": 223,
+      "height": 312
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/answers/pages/152.webp",
+    "sha256": "74907b336f9d39a8072b2ed53145c6667ab5a313eb0cdd901ee980f28cd37ff3"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 18585,
+      "completion_tokens_details": {
+        "reasoning_tokens": 15000
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4352
+      },
+      "total_tokens": 23053
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}

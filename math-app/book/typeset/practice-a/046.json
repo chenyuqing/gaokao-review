@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "volume": "practice-a",
+  "page": 46,
+  "kind": "transcription",
+  "markdown": "11.（多选）(2026·福建联考)已知$\\triangle ABC$的内角$A,B,C$所对的边分别为$a,b,c$,下列四个命题中正确的是（    ）\nA. 若$\\triangle ABC$为锐角三角形,则$\\sin B>\\cos A$\nB. 若$B=\\frac{\\pi}{3},a=2\\sqrt{3}$,且$\\triangle ABC$有一解,则$b$的取值范围是$[2\\sqrt{3},+\\infty)$\nC. 若$b\\cos C+c\\cos B=b$,则$\\triangle ABC$是等腰三角形\nD. 若$\\triangle ABC$为钝角三角形,且$AB=3,AC=5,\\cos C=\\frac{13}{14}$,则$\\triangle ABC$的面积为$\\frac{15\\sqrt{3}}{4}$\n\n12.（文化情境）赵爽是我国古代数学家，大约在公元222年，他为《周髀算经》一书作序时，介绍了“赵爽弦图”——由四个全等的直角三角形与一个小正方形拼成的一个大正方形，如图1所示.类比“赵爽弦图”，可构造如图2所示的图形，它是由3个全等的三角形与中间一个小等边三角形拼成的一个大等边三角形.在$\\triangle ABC$中，若$AF=1,FD=2$,则$AB=$ ________.\n\n![图1](figure:fig1) ![图2](figure:fig2)\n\n13. (15分)(2026·南京模拟)记$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c$.已知$\\frac{\\sin A-\\sin B}{c-b}=\\frac{\\sin C}{a+b}$.\n(1)求$A$;(5分)\n\n(2)若点$D$为$AB$上一点,$\\overrightarrow{BD}=2\\overrightarrow{DA},BC=DC$,求$\\cos B$的值.(10分)\n\n素养提升\n\n14. (15分)(2026·杭州模拟)已知在$\\triangle ABC$中,$\\sin^2 A-\\sin^2 B=\\sin^2 C-\\sqrt{3}\\sin B\\sin C,2\\cos B=\\sin C$.\n(1)判断$\\triangle ABC$的形状,并说明理由;(7分)\n(2)若点$D$在$AB$边上,且$BD=2AD$.若$CD=2$,求$\\triangle ACD$的面积.(8分)",
+  "figures": [
+    {
+      "id": "fig1",
+      "bbox": [
+        150,
+        295,
+        250,
+        380
+      ],
+      "caption": "图1 赵爽弦图",
+      "src": "book/typeset/practice-a/figures/046-fig1.webp",
+      "kind": "source-detail",
+      "width": 173,
+      "height": 208
+    },
+    {
+      "id": "fig2",
+      "bbox": [
+        310,
+        295,
+        430,
+        380
+      ],
+      "caption": "图2 大等边三角形示意图",
+      "src": "book/typeset/practice-a/figures/046-fig2.webp",
+      "kind": "source-detail",
+      "width": 209,
+      "height": 208
+    }
+  ],
+  "uncertain": [],
+  "source": {
+    "asset": "book/practice-a/pages/046.webp",
+    "sha256": "4d935781d297ec995afc87561404e5372eb412f1c45fc785ae04d933a2bdd0de"
+  },
+  "provenance": {
+    "method": "vision-transcription",
+    "requestedModel": "group/steady-1",
+    "model": "group/steady-1",
+    "usage": {
+      "completion_tokens": 9460,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8813
+      },
+      "prompt_tokens": 1351,
+      "prompt_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 128
+      },
+      "total_tokens": 10811
+    }
+  },
+  "review": {
+    "status": "machine-transcribed"
+  }
+}
