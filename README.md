@@ -1,13 +1,15 @@
 <p align="center">
-  <img src="branding/watermelon/assets/xigua-gaokao-banner.png" alt="西瓜高考：把难题拆开，把知识学透。四个独立应用，同一个随身助教。" width="100%">
+  <img src="branding/watermelon/assets/xigua-gaokao-banner.png" alt="西瓜高考：把难题拆开，把知识学透。五个独立应用，同一个随身助教。" width="100%">
 </p>
 
 <h1 align="center">🍉 西瓜高考</h1>
 <p align="center"><strong>先理解，再练习，隔天再想起。</strong></p>
-<p align="center">数学 · 化学 · 英语 · 单词<br>离线学习，随身助教，一次解决一个具体问题。</p>
+<p align="center">数学 · 化学 · 物理 · 英语 · 单词<br>离线学习，随身助教，一次解决一个具体问题。</p>
 <p align="center">
   <a href="https://github.com/chenyuqing/gaokao-review/releases/latest"><strong>下载最新版</strong></a> ·
-  <a href="#选一个应用开始">认识四个应用</a> ·
+  <a href="#选一个应用开始">认识各科应用</a> ·
+  <a href="#应用画面与学习流程">应用截图</a> ·
+  <a href="#每个应用都有两种助教风格">助教风格</a> ·
   <a href="#怎么开始">开始使用</a> ·
   <a href="docs/版本下载.md">按时间找版本</a> ·
   <a href="docs/开发指南.md">开发指南</a> ·
@@ -16,9 +18,9 @@
 
 ---
 
-西瓜高考是一组面向高考复习的独立应用。用方法树串起数学知识，转动图形看清空间关系，在化学模型里观察结构，在英语练习和单词复习中反复提取记忆。助教保留在每个应用里，能带着当前题目或学习内容继续讲解。
+西瓜高考是一组面向高考复习的独立应用。用方法树串起数学知识，转动图形看清空间关系，在化学模型里观察结构，在物理实验里验证规律，在英语练习和单词复习中反复提取记忆。助教保留在每个应用里，能带着当前题目或学习内容继续讲解。
 
-**本次更新：四科学习与复习优化。** 数学增加迁移变式和模拟卷失分跟进，化学加入“判断＋依据”独立检验，英语阅读需要定位原文依据，单词听辨与拼写分别安排复测。同步修复单词入口串跳、数学练习草稿覆盖和英语错题筛选失效。[查看完整更新](docs/发布-2026-12-04-学习优化.md)
+**最新发布：2026年12月4日23:39 · 五科、十个 APK。** 高考物理 0.1.1 新加入知识树、双层检验、公式卡和五个交互实验，并修复复测恢复、文件导入导出与返回逻辑。数学、化学、英语、单词保留本批稳定版本。[本次发布说明](docs/发布-2026-12-04-物理首发.md) · [上批学习优化](docs/发布-2026-12-04-学习优化.md)
 
 ## 选一个应用开始
 
@@ -26,27 +28,31 @@
 |---|---|---|
 | **📐 高考数学** | 找到方法之间的联系，把空间问题转成可计算的问题 | 35 个方法节点、82 道理解与迁移练习、3 个几何模板、19 题模拟卷、706 页打印体与助教 |
 | **🧪 高考化学** | 用知识卡、模型和实验理解结构与反应，再安排复习 | 219 张知识卡、6 道判断与依据题、16 个分子模型、12 项交互实验、436 张关联课件原页与助教 |
+| **🧲 高考物理** | 从研究对象、过程和适用条件出发，用实验与变式建立理解 | 首版32个方法节点、64道原创双层检验题、5个参数化二维实验、间隔复习和助教 |
 | **📖 高考英语** | 练阅读、听力、语法和写作，带着问题找助教 | 原创训练预览：20 个词汇、52 道客观题、3 个写作任务、离线听力与错题；总分口径 150 分 |
 | **🔤 高考单词** | 听发音、回想词义、逐字母拼写，复习到期词汇 | 3,677 个词条及离线发音、间隔复习、听辨、亮绿色下划线拼写、生词本与助教 |
 
-四个应用可以同时安装。各自保存学习记录和模型设置，数据目前不在应用之间自动同步。
+[高考物理 0.1.1](physics-app/README.md) 已加入五科统一发布。以下每个应用都有六张核心页面截图，可直接了解学习流程。
+
+各科应用可以同时安装。各自保存学习记录和模型设置，数据目前不在应用之间自动同步。
 
 ## 下载与安装
 
-**Android 一次发布四科、每科两版，共 8 个 APK。** 下方链接对应本次 `xigua-2026.12.04-1820` 发布。
+**Android 一次发布五科、每科两版，共 10 个 APK。** 下方链接对应本次 `xigua-2026.12.04-2331` 发布。
 
 | 应用 | 版本 | 普通版 | Codex CLI 版 |
 |---|---|---|---|
-| 高考数学 | **0.6.0** | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-1820/gaokao-math-0.6.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-1820/gaokao-math-0.6.0-codex.apk) |
-| 高考化学 | 1.5 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-1820/gaokao-chemistry-1.5-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-1820/gaokao-chemistry-1.5-codex.apk) |
-| 高考英语 | 0.2.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-1820/gaokao-english-0.2.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-1820/gaokao-english-0.2.0-codex.apk) |
-| 高考单词 | 0.2.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-1820/gaokao-english-vocab-0.2.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-1820/gaokao-english-vocab-0.2.0-codex.apk) |
+| 高考数学 | **0.6.0** | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-2331/gaokao-math-0.6.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-2331/gaokao-math-0.6.0-codex.apk) |
+| 高考化学 | 1.5 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-2331/gaokao-chemistry-1.5-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-2331/gaokao-chemistry-1.5-codex.apk) |
+| 高考物理 | **0.1.1** | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-2331/gaokao-physics-0.1.1-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-2331/gaokao-physics-0.1.1-codex.apk) |
+| 高考英语 | 0.2.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-2331/gaokao-english-0.2.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-2331/gaokao-english-0.2.0-codex.apk) |
+| 高考单词 | 0.2.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-2331/gaokao-english-vocab-0.2.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-2331/gaokao-english-vocab-0.2.0-codex.apk) |
 
 - **普通版**：包含离线学习和助教，可使用 Responses / Chat Completions 接口，体积更小。
 - **Codex CLI 版**：额外内置 CLI，适合要求通过 Codex CLI 接入的模型服务商。模型服务仍需自行配置。
 - 同一科的两版使用相同包名与签名，可直接覆盖切换并保留记录，不能同时作为两个应用安装。由 CLI 版切到普通版后，需要改选直接接口。
 
-[按时间查看所有版本](docs/版本下载.md) · [最新 Release 与校验文件](https://github.com/chenyuqing/gaokao-review/releases/latest) · [本次验证范围](docs/发布-2026-12-04-学习优化.md#验证范围)
+[按时间查看所有版本](docs/版本下载.md) · [最新 Release 与校验文件](https://github.com/chenyuqing/gaokao-review/releases/latest) · [本次验证范围](docs/发布-2026-12-04-物理首发.md#验证范围)
 
 **iPhone / iPad**：仓库提供各科 iOS 工程，使用 Xcode 和自己的开发团队签名安装到设备。目前没有 App Store、TestFlight 或通用 IPA 下载。[iOS 构建入口](docs/开发指南.md#ios)
 
@@ -59,18 +65,116 @@
 
 模型问答与在线媒体需要联网。iOS 密钥保存在 Keychain，Android 使用 Keystore 加密保存；网页版密钥仅在当前页面会话中使用。
 
-## 看看数学几何实验室
+## 应用画面与学习流程
 
-| 线面角：找投影 | 异面直线角：平移到同点 |
-|:---:|:---:|
-| <img src="docs/verification/2026-12-04-geometry/line-plane-front.png" alt="正视辅助面，找到侧棱与投影之间的线面角" width="320"> | <img src="docs/verification/2026-12-04-geometry/skew-front.png" alt="平移异面直线到同一点，取不超过90度的角" width="320"> |
+以下为实际运行的应用界面：每科六张核心截图，点击可看原图。截图使用独立演示记录，不含个人作答、模型密钥或私人对话。
 
-以上为实际应用的浏览器验证截图。三个模板支持参数调整、分步解释和离线保存，助教生成的是模板内的参数变式。[实现与检查记录](docs/2026-12-04-几何实验室实现与验证.md)
+截图为390×844窄屏网页版，原生系统状态栏、键盘与版本标签可能不同；发行版本以下载表为准。截图用于介绍界面，不代表iPhone触摸测试已通过。[截图来源与范围](docs/screenshots/README.md)
+
+[数学](#高考数学) · [化学](#高考化学) · [物理](#高考物理) · [英语](#高考英语) · [单词](#高考单词)
+
+### 高考数学
+
+**先选方法，再做变式，把知识连成树与图。**
+
+从知识树找到薄弱方法，先做理解检验，再看条件与推理。学习图显示前置与后续方法；几何实验室可以旋转模型、改变参数；模拟卷把方法放回限时作答中。
+
+| **今日学习** | **方法知识树** | **前置学习图** |
+|:---:|:---:|:---:|
+| <a href="docs/screenshots/math/home.png"><img src="docs/screenshots/math/home.png" alt="今日学习：从推荐方法开始，也可进入模拟考试。" width="240"></a> | <a href="docs/screenshots/math/tree.png"><img src="docs/screenshots/math/tree.png" alt="方法知识树：按十章定位方法，不把复习停留在目录上。" width="240"></a> | <a href="docs/screenshots/math/graph.png"><img src="docs/screenshots/math/graph.png" alt="前置学习图：看懂先补什么，以及这个方法后面会用在哪里。" width="240"></a> |
+| 从推荐方法开始，也可进入模拟考试。 | 按十章定位方法，不把复习停留在目录上。 | 看懂先补什么，以及这个方法后面会用在哪里。 |
+
+| **理解与迁移检验** | **三维几何实验** | **19题模拟卷** |
+|:---:|:---:|:---:|
+| <a href="docs/screenshots/math/method.png"><img src="docs/screenshots/math/method.png" alt="理解与迁移检验：先判断结论，再检查适用条件与等号。" width="240"></a> | <a href="docs/screenshots/math/geometry.png"><img src="docs/screenshots/math/geometry.png" alt="三维几何实验：旋转图形、寻找投影和辅助线，验证角度关系。" width="240"></a> | <a href="docs/screenshots/math/mock.png"><img src="docs/screenshots/math/mock.png" alt="19题模拟卷：150分、120分钟；支持内置原创卷及助教出卷。" width="240"></a> |
+| 先判断结论，再检查适用条件与等号。 | 旋转图形、寻找投影和辅助线，验证角度关系。 | 150分、120分钟；支持内置原创卷及助教出卷。 |
+
+### 高考化学
+
+**先回忆，再解释；把微观结构和实验操作看清楚。**
+
+知识卡从具体问题切入，揭晓后给出判断依据与相关课件。分子模型帮助理解空间构型，交互实验呈现操作条件和现象；记忆记录把学过的内容带回后续复习。
+
+| **复习首页** | **问题知识卡** | **答案与判断依据** |
+|:---:|:---:|:---:|
+| <a href="docs/screenshots/chemistry/home.png"><img src="docs/screenshots/chemistry/home.png" alt="复习首页：今日复习、专题、分子模型与独立检验集中进入。" width="240"></a> | <a href="docs/screenshots/chemistry/card.png"><img src="docs/screenshots/chemistry/card.png" alt="问题知识卡：先看题设数据，独立判断，不急着打开答案。" width="240"></a> | <a href="docs/screenshots/chemistry/answer.png"><img src="docs/screenshots/chemistry/answer.png" alt="答案与判断依据：用具体范围和分步解释，连接反应与条件。" width="240"></a> |
+| 今日复习、专题、分子模型与独立检验集中进入。 | 先看题设数据，独立判断，不急着打开答案。 | 用具体范围和分步解释，连接反应与条件。 |
+
+| **可旋转分子** | **交互化学实验** | **记忆与复习记录** |
+|:---:|:---:|:---:|
+| <a href="docs/screenshots/chemistry/molecule.png"><img src="docs/screenshots/chemistry/molecule.png" alt="可旋转分子：观察甲烷等模型，辨认构型与成键特点。" width="240"></a> | <a href="docs/screenshots/chemistry/experiment.png"><img src="docs/screenshots/chemistry/experiment.png" alt="交互化学实验：逐滴操作酸碱滴定，观察终点与操作误差。" width="240"></a> | <a href="docs/screenshots/chemistry/review.png"><img src="docs/screenshots/chemistry/review.png" alt="记忆与复习记录：按知识点查看学习情况，安排后续回忆。" width="240"></a> |
+| 观察甲烷等模型，辨认构型与成键特点。 | 逐滴操作酸碱滴定，观察终点与操作误差。 | 按知识点查看学习情况，安排后续回忆。 |
+
+### 高考物理
+
+**研究对象 → 过程 → 规律 → 条件 → 迁移。**
+
+从32个方法节点组织物理理解。每道检验同时要求选择答案和依据；五个二维实验把参数、动画、图表联动起来，公式卡说明符号、单位与适用范围。复习会区分刚看过解析后的订正和跨天独立通过。
+
+| **今日学习路线** | **物理知识树** | **答案与依据双检验** |
+|:---:|:---:|:---:|
+| <a href="docs/screenshots/physics/home.png"><img src="docs/screenshots/physics/home.png" alt="今日学习路线：15或30分钟，优先安排到期复测与基础补强。" width="240"></a> | <a href="docs/screenshots/physics/tree.png"><img src="docs/screenshots/physics/tree.png" alt="物理知识树：七条主线连接32个节点，搜索概念和公式。" width="240"></a> | <a href="docs/screenshots/physics/practice.png"><img src="docs/screenshots/physics/practice.png" alt="答案与依据双检验：不仅选结果，也要说明支持结论的理由。" width="240"></a> |
+| 15或30分钟，优先安排到期复测与基础补强。 | 七条主线连接32个节点，搜索概念和公式。 | 不仅选结果，也要说明支持结论的理由。 |
+
+| **平抛过程动画** | **参数与曲线联动** | **规范公式卡** |
+|:---:|:---:|:---:|
+| <a href="docs/screenshots/physics/projectile.png"><img src="docs/screenshots/physics/projectile.png" alt="平抛过程动画：按真实物理时间播放、暂停，跳到关键时刻。" width="240"></a> | <a href="docs/screenshots/physics/circuit.png"><img src="docs/screenshots/physics/circuit.png" alt="参数与曲线联动：改变外电阻，观察功率、电压与当前状态点。" width="240"></a> | <a href="docs/screenshots/physics/formulas.png"><img src="docs/screenshots/physics/formulas.png" alt="规范公式卡：分式、根号、上下标，配合变量、单位和边界。" width="240"></a> |
+| 按真实物理时间播放、暂停，跳到关键时刻。 | 改变外电阻，观察功率、电压与当前状态点。 | 分式、根号、上下标，配合变量、单位和边界。 |
+
+### 高考英语
+
+**词汇、语法、阅读、听力和写作连起来练。**
+
+以150分科目口径设置学习目标。阅读先定位原文依据，听力支持离线音频和重复精听，写作围绕题目要求留下自己的草稿，再带着内容请助教点评。当前是原创训练预览，内容规模见上方应用表。
+
+| **今日学习计划** | **英语知识地图** | **阅读理解** |
+|:---:|:---:|:---:|
+| <a href="docs/screenshots/english/home.png"><img src="docs/screenshots/english/home.png" alt="今日学习计划：把词汇、阅读、语法与精听拆成短任务。" width="240"></a> | <a href="docs/screenshots/english/map.png"><img src="docs/screenshots/english/map.png" alt="英语知识地图：从知识分类切入，查看各模块练习进度。" width="240"></a> | <a href="docs/screenshots/english/reading.png"><img src="docs/screenshots/english/reading.png" alt="阅读理解：读原文、辨主旨与细节，提交时定位依据。" width="240"></a> |
+| 把词汇、阅读、语法与精听拆成短任务。 | 从知识分类切入，查看各模块练习进度。 | 读原文、辨主旨与细节，提交时定位依据。 |
+
+| **离线精听** | **应用文与续写** | **带上下文的助教** |
+|:---:|:---:|:---:|
+| <a href="docs/screenshots/english/listening.png"><img src="docs/screenshots/english/listening.png" alt="离线精听：先听音频再答题，需要时重听和核对原文。" width="240"></a> | <a href="docs/screenshots/english/writing.png"><img src="docs/screenshots/english/writing.png" alt="应用文与续写：先审题和列要点，再独立完成写作草稿。" width="240"></a> | <a href="docs/screenshots/english/tutor.png"><img src="docs/screenshots/english/tutor.png" alt="带上下文的助教：把当前材料或作文带进对话，追问具体问题。" width="240"></a> |
+| 先听音频再答题，需要时重听和核对原文。 | 先审题和列要点，再独立完成写作草稿。 | 把当前材料或作文带进对话，追问具体问题。 |
+
+### 高考单词
+
+**听清楚、想起来、拼出来，再分别复测。**
+
+3,677个词条配离线发音。背词页用醒目的大按钮重听；拼写直接在亮绿色下划线上逐字母输入。卡片、听辨、拼写分别保存进度和复习安排，切换入口会进入对应练习。
+
+| **每日背词计划** | **醒目的发音按钮** | **词库与生词本** |
+|:---:|:---:|:---:|
+| <a href="docs/screenshots/vocab/home.png"><img src="docs/screenshots/vocab/home.png" alt="每日背词计划：设置新词目标，查看今日已学和到期词汇。" width="240"></a> | <a href="docs/screenshots/vocab/card.png"><img src="docs/screenshots/vocab/card.png" alt="醒目的发音按钮：先听、先回想，再揭晓词义；发音可反复听。" width="240"></a> | <a href="docs/screenshots/vocab/library.png"><img src="docs/screenshots/vocab/library.png" alt="词库与生词本：搜索英文或中文释义，收藏和筛选需要巩固的词。" width="240"></a> |
+| 设置新词目标，查看今日已学和到期词汇。 | 先听、先回想，再揭晓词义；发音可反复听。 | 搜索英文或中文释义，收藏和筛选需要巩固的词。 |
+
+| **听音辨义** | **逐字母下划线拼写** | **分能力复习** |
+|:---:|:---:|:---:|
+| <a href="docs/screenshots/vocab/listening.png"><img src="docs/screenshots/vocab/listening.png" alt="听音辨义：先听本地音频，再辨认词义，单独记录听辨能力。" width="240"></a> | <a href="docs/screenshots/vocab/spelling.png"><img src="docs/screenshots/vocab/spelling.png" alt="逐字母下划线拼写：ability对应7条下划线；图中输入了前三个字母。" width="240"></a> | <a href="docs/screenshots/vocab/review.png"><img src="docs/screenshots/vocab/review.png" alt="分能力复习：听辨和拼写各自安排复测，避免入口串跳。" width="240"></a> |
+| 先听本地音频，再辨认词义，单独记录听辨能力。 | ability对应7条下划线；图中输入了前三个字母。 | 听辨和拼写各自安排复测，避免入口串跳。 |
+
+## 每个应用都有两种助教风格
+
+**统一入口：底部中央「助教」→ 右上角「模型设置」→「选择讲解风格」。** 物理也包含这两种风格。点击即保存，无需修改模型配置；回到对话后，助教头像和底部图标同步切换。回答进行中需等本次回答结束再切换。
+
+| 风格 | 怎样讲解 |
+|---|---|
+| **麻辣一针见血女教师** | 先指出错因与关键条件，再给直接、可执行的解法；评价解题方法，不羞辱学生。 |
+| **温雅耐心男助教** | 把推理拆成容易跟上的小步，用例子解释原因，逐步引导自检。 |
+
+风格只改变讲解方式；知识准确性、上下文和引用要求保持一致。五个应用各自保存所选风格和模型配置。后续语文、生物也沿用这两种风格。
+
+| **在模型设置中切换** | **女教师与底栏同步** | **男助教风格** |
+|:---:|:---:|:---:|
+| <a href="docs/screenshots/physics/personas.png"><img src="docs/screenshots/physics/personas.png" alt="在模型设置中切换：两种风格并列显示，选中后自动保存。" width="240"></a> | <a href="docs/screenshots/physics/tutor-spicy.png"><img src="docs/screenshots/physics/tutor-spicy.png" alt="女教师与底栏同步：物理助教已切到女教师，底栏头像一起更新。" width="240"></a> | <a href="docs/screenshots/physics/tutor.png"><img src="docs/screenshots/physics/tutor.png" alt="男助教风格：同一入口切回温雅耐心男助教。" width="240"></a> |
+| 两种风格并列显示，选中后自动保存。 | 物理助教已切到女教师，底栏头像一起更新。 | 同一入口切回温雅耐心男助教。 |
+
+助教需要你自己的在线模型服务；界面截图没有伪造模型回复。[全科助教一致性检查](docs/verification/2026-12-04-personas.json)。
 
 ## 当前边界
 
 - 英语仍是原创训练预览；数学的正式真题内容和教材配图审校继续完善。应用中的原创模拟卷不是官方预测卷，AI 评分是参考评分。
-- 三维实验室当前支持三个数学几何模板。任意题目自动建模、新化学三维模板及物理应用尚未实现。
+- 三维实验室当前支持三个数学几何模板。任意题目自动建模、新化学三维模板尚未实现。物理已提供首版应用和五个二维交互模型，尚非全课标题库或整套模拟卷。
 - 复习安排基于设备内的作答与自评记录。看过解析、操作过动画，不自动等于已经掌握。
 
 ## 开发与文档
@@ -78,9 +182,10 @@
 | 想做什么 | 从这里进入 |
 |---|---|
 | 本地运行、测试与手机构建 | [开发指南](docs/开发指南.md) |
-| 查看最新变更及八个安装包的验证范围 | [本次发布说明](docs/发布-2026-12-04-学习优化.md) |
+| 查看最新变更及十个安装包的验证范围 | [本次发布说明](docs/发布-2026-12-04-物理首发.md) |
 | 数学 Android / iOS 工程 | [Android](math-app/mobile/android) · [iOS](math-app/mobile/ios) |
 | 化学代码与课程 | [互动复习](chemistry-app/互动复习) · [知识点](chemistry-app/按题型整理的化学知识点) |
+| 物理代码、知识来源与验证 | [高考物理](physics-app) · [来源](physics-app/docs/sources.md) · [验证](physics-app/docs/verification.md) |
 | 英语 / 单词代码及内容说明 | [高考英语](english-app) · [高考单词](english-vocab-app) |
 | 西瓜角色、图标与首页视觉 | [品牌规范与资源](branding/watermelon) |
 

@@ -1,6 +1,6 @@
 # 高考物理验证记录
 
-验证日期：2026年12月4日。版本0.1.0（1）。此前的开发签名iOS Release已安装到用户iPhone 12；下述review修复已包含在0.1.1（2）：Android两版已签名并核验，iPhone已覆盖安装且启动成功；GitHub Release正在准备。此前两项真机原生资源测试通过，触摸自动测试受XCTest连接错误阻断，不能记为通过。
+验证日期：2026年12月4日。版本0.1.0（1）。此前的开发签名iOS Release已安装到用户iPhone 12；下述review修复已包含在0.1.1（2）：Android两版已签名并核验，iPhone已覆盖安装且启动成功；[五科统一Release已发布](https://github.com/chenyuqing/gaokao-review/releases/tag/xigua-2026.12.04-2331)，含10个APK及核验附件。此前两项真机原生资源测试通过，触摸自动测试受XCTest连接错误阻断，不能记为通过。
 
 
 ## Review修复回归（2026年12月4日晚）
@@ -81,4 +81,4 @@ Android使用`mobile/android/app/src/androidTest/java/cn/gaokao/physics/RuntimeP
 
 ## 未验证与未发布
 
-尚未验证用户iPhone上的播放、滑杆拖动、公式展开等触摸操作、键盘、设备旋转与动态字体，未执行真实第三方模型请求，也未在本次验证中向真实服务发送配置密钥。真机安装、启动、截图与资源测试通过不能代替触摸验收。0.1.1（2）的两个APK已签名并核对版本、89项资源及CLI指纹；[Android报告](verification/release-011-android.json)。[iPhone覆盖安装与启动记录](verification/release-011-iphone.json)。GitHub Release正在准备。
+尚未验证用户iPhone上的播放、滑杆拖动、公式展开等触摸操作、键盘、设备旋转与动态字体，未执行真实第三方模型请求，也未在本次验证中向真实服务发送配置密钥。真机安装、启动、截图与资源测试通过不能代替触摸验收。0.1.1（2）的两个APK已签名并核对版本、89项资源及CLI指纹；[Android报告](verification/release-011-android.json)。[iPhone覆盖安装与启动记录](verification/release-011-iphone.json)。[五科统一Release已发布](https://github.com/chenyuqing/gaokao-review/releases/tag/xigua-2026.12.04-2331)，含10个APK及核验附件。

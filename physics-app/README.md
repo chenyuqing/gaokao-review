@@ -43,4 +43,4 @@ python3 physics-app/scripts/stage-web.py /tmp/physics-web-stage
 
 ## 手机工程与验收
 
-[Android构建](mobile/android/README.md) · [iOS构建](mobile/ios/README.md) · [实际验证记录](docs/verification.md)。2026年12月4日已将0.1.0（1）的开发签名Release构建安装到iPhone 12，启动与两项原生资源测试通过；触摸自动测试因XCTest连接错误未能执行。此后0.1.1（2）已完成签名、89项随包资源核对及iPhone覆盖安装，版本与系统启动回执通过；[本次安装记录](docs/verification/release-011-iphone.json)。GitHub Release正在准备。构建和安装通过不能替代真机触摸验证。
+[Android构建](mobile/android/README.md) · [iOS构建](mobile/ios/README.md) · [实际验证记录](docs/verification.md)。2026年12月4日已将0.1.0（1）的开发签名Release构建安装到iPhone 12，启动与两项原生资源测试通过；触摸自动测试因XCTest连接错误未能执行。此后0.1.1（2）已完成签名、89项随包资源核对及iPhone覆盖安装，版本与系统启动回执通过；[本次安装记录](docs/verification/release-011-iphone.json)。[五科统一Release已发布](https://github.com/chenyuqing/gaokao-review/releases/tag/xigua-2026.12.04-2331)，含10个APK及核验附件。构建和安装通过不能替代真机触摸验证。

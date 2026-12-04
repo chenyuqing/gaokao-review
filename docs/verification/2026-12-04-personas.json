@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-04",
+  "scope": "五科真实网页模型设置中的两种风格与底栏头像切换；演示来源，无真实模型请求",
+  "nodeTests": {
+    "passed": 20,
+    "coverage": "五科定义、头像资源、选择持久化；Responses/Chat Completions/CLI每种协议检查两种人格与上下文"
+  },
+  "apps": [
+    {
+      "app": "math",
+      "names": [
+        "麻辣一针见血女教师直指错因，讲透关键一步",
+        "温雅耐心男助教循序引导，每一步都说清"
+      ],
+      "spicy": {
+        "selected": "spicy",
+        "avatar": "assets/icons/tutor-avatar-female.png"
+      },
+      "gentle": {
+        "selected": "gentle",
+        "avatar": "assets/icons/tutor-avatar.png"
+      }
+    },
+    {
+      "app": "chemistry",
+      "names": [
+        "麻辣一针见血女教师直指错因，讲透关键一步",
+        "温雅耐心男助教循序引导，每一步都说清"
+      ],
+      "spicy": {
+        "selected": "spicy",
+        "avatar": "tutor-avatar-female.png"
+      },
+      "gentle": {
+        "selected": "gentle",
+        "avatar": "scientist.png"
+      }
+    },
+    {
+      "app": "physics",
+      "names": [
+        "麻辣一针见血女教师直指错因，讲透关键一步",
+        "温雅耐心男助教循序引导，每一步都说清"
+      ],
+      "spicy": {
+        "selected": "spicy",
+        "avatar": "assets/icons/tutor-avatar-female.png"
+      },
+      "gentle": {
+        "selected": "gentle",
+        "avatar": "assets/icons/tutor-avatar.png"
+      }
+    },
+    {
+      "app": "english",
+      "names": [
+        "麻辣一针见血女教师直指错因，讲透关键一步",
+        "温雅耐心男助教循序引导，每一步都说清"
+      ],
+      "spicy": {
+        "selected": "spicy",
+        "avatar": "assets/icons/tutor-avatar-female.png"
+      },
+      "gentle": {
+        "selected": "gentle",
+        "avatar": "assets/icons/tutor-avatar.png"
+      }
+    },
+    {
+      "app": "vocab",
+      "names": [
+        "麻辣一针见血女教师直指错因，讲透关键一步",
+        "温雅耐心男助教循序引导，每一步都说清"
+      ],
+      "spicy": {
+        "selected": "spicy",
+        "avatar": "assets/icons/tutor-avatar-female.png"
+      },
+      "gentle": {
+        "selected": "gentle",
+        "avatar": "assets/icons/tutor-avatar.png"
+      }
+    }
+  ]
+}

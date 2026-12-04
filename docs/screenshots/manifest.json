@@ -1,0 +1,200 @@
+[
+  {
+    "path": "docs/screenshots/math/home.png",
+    "title": "今日学习",
+    "description": "从推荐方法开始，也可进入模拟考试。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/math/tree.png",
+    "title": "方法知识树",
+    "description": "按十章定位方法，不把复习停留在目录上。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/math/graph.png",
+    "title": "前置学习图",
+    "description": "看懂先补什么，以及这个方法后面会用在哪里。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/math/method.png",
+    "title": "理解与迁移检验",
+    "description": "先判断结论，再检查适用条件与等号。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/math/geometry.png",
+    "title": "三维几何实验",
+    "description": "旋转图形、寻找投影和辅助线，验证角度关系。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/math/mock.png",
+    "title": "19题模拟卷",
+    "description": "150分、120分钟；支持内置原创卷及助教出卷。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/chemistry/home.png",
+    "title": "复习首页",
+    "description": "今日复习、专题、分子模型与独立检验集中进入。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/chemistry/card.png",
+    "title": "问题知识卡",
+    "description": "先看题设数据，独立判断，不急着打开答案。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/chemistry/answer.png",
+    "title": "答案与判断依据",
+    "description": "用具体范围和分步解释，连接反应与条件。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/chemistry/molecule.png",
+    "title": "可旋转分子",
+    "description": "观察甲烷等模型，辨认构型与成键特点。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/chemistry/experiment.png",
+    "title": "交互化学实验",
+    "description": "逐滴操作酸碱滴定，观察终点与操作误差。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/chemistry/review.png",
+    "title": "记忆与复习记录",
+    "description": "按知识点查看学习情况，安排后续回忆。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/physics/home.png",
+    "title": "今日学习路线",
+    "description": "15或30分钟，优先安排到期复测与基础补强。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/physics/tree.png",
+    "title": "物理知识树",
+    "description": "七条主线连接32个节点，搜索概念和公式。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/physics/practice.png",
+    "title": "答案与依据双检验",
+    "description": "不仅选结果，也要说明支持结论的理由。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/physics/projectile.png",
+    "title": "平抛过程动画",
+    "description": "按真实物理时间播放、暂停，跳到关键时刻。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/physics/circuit.png",
+    "title": "参数与曲线联动",
+    "description": "改变外电阻，观察功率、电压与当前状态点。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/physics/formulas.png",
+    "title": "规范公式卡",
+    "description": "分式、根号、上下标，配合变量、单位和边界。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/english/home.png",
+    "title": "今日学习计划",
+    "description": "把词汇、阅读、语法与精听拆成短任务。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/english/map.png",
+    "title": "英语知识地图",
+    "description": "从知识分类切入，查看各模块练习进度。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/english/reading.png",
+    "title": "阅读理解",
+    "description": "读原文、辨主旨与细节，提交时定位依据。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/english/listening.png",
+    "title": "离线精听",
+    "description": "先听音频再答题，需要时重听和核对原文。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/english/writing.png",
+    "title": "应用文与续写",
+    "description": "先审题和列要点，再独立完成写作草稿。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/english/tutor.png",
+    "title": "带上下文的助教",
+    "description": "把当前材料或作文带进对话，追问具体问题。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/vocab/home.png",
+    "title": "每日背词计划",
+    "description": "设置新词目标，查看今日已学和到期词汇。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/vocab/card.png",
+    "title": "醒目的发音按钮",
+    "description": "先听、先回想，再揭晓词义；发音可反复听。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/vocab/library.png",
+    "title": "词库与生词本",
+    "description": "搜索英文或中文释义，收藏和筛选需要巩固的词。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/vocab/listening.png",
+    "title": "听音辨义",
+    "description": "先听本地音频，再辨认词义，单独记录听辨能力。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/vocab/spelling.png",
+    "title": "逐字母下划线拼写",
+    "description": "ability对应7条下划线；图中输入了前三个字母。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/vocab/review.png",
+    "title": "分能力复习",
+    "description": "听辨和拼写各自安排复测，避免入口串跳。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/physics/personas.png",
+    "title": "在模型设置中切换",
+    "description": "两种风格并列显示，选中后自动保存。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/physics/tutor-spicy.png",
+    "title": "女教师与底栏同步",
+    "description": "物理助教已切到女教师，底栏头像一起更新。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "docs/screenshots/physics/tutor.png",
+    "title": "男助教风格",
+    "description": "同一入口切回温雅耐心男助教。",
+    "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  }
+]

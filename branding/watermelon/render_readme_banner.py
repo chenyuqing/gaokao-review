@@ -1,4 +1,4 @@
-"""Compose the repository banner from the four approved application icons."""
+"""Compose the repository banner from the five approved application icons."""
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parents[2]
@@ -23,13 +23,14 @@ for x,label in [(78,'先理解'),(272,'再练习'),(466,'隔天再想起')]:
     w=158 if x<400 else 236
     box((x,412,x+w,470),'#E4EDDA',29)
     text(x+25,425,label,25)
-text(78,549,'四个独立应用，同一个随身助教。',27,'#526A5C')
-icons=[('math-app/assets/icons/gaokao-math-1024.png',1005,44),
-       ('chemistry-app/assets/icons/gaokao-chemistry-1024.png',1292,44),
-       ('english-app/assets/icons/english-1024.png',1005,346),
-       ('english-vocab-app/assets/icons/icon-1024.png',1292,346)]
+text(78,549,'五个独立应用，同一个随身助教。',27,'#526A5C')
+icons=[('math-app/assets/icons/gaokao-math-1024.png',860,50),
+       ('chemistry-app/assets/icons/gaokao-chemistry-1024.png',1100,50),
+       ('physics-app/assets/icons/physics-1024.png',1340,50),
+       ('english-app/assets/icons/english-1024.png',980,354),
+       ('english-vocab-app/assets/icons/icon-1024.png',1220,354)]
 for path,x,y in icons:
-    size=260*SCALE
+    size=210*SCALE
     image=Image.open(ROOT/path).convert('RGB').resize((size,size),Image.Resampling.LANCZOS)
     mask=Image.new('L',(size,size),0);ImageDraw.Draw(mask).rounded_rectangle((0,0,size-1,size-1),radius=36*SCALE,fill=255)
     canvas.paste(image,(x*SCALE,y*SCALE),mask)

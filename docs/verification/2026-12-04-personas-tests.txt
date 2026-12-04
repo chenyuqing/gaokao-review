@@ -1,0 +1,28 @@
+✔ math: exactly two consistent personas, valid bundled avatars and persistent choice (6.299333ms)
+✔ math: responses sends selected persona and current context (2.26225ms)
+✔ math: chat_completions sends selected persona and current context (0.400041ms)
+✔ math: codex_cli sends selected persona and current context (0.684541ms)
+✔ chemistry: exactly two consistent personas, valid bundled avatars and persistent choice (1.002541ms)
+✔ chemistry: responses sends selected persona and current context (0.935042ms)
+✔ chemistry: chat_completions sends selected persona and current context (0.309875ms)
+✔ chemistry: codex_cli sends selected persona and current context (0.286917ms)
+✔ physics: exactly two consistent personas, valid bundled avatars and persistent choice (1.08825ms)
+✔ physics: responses sends selected persona and current context (0.875334ms)
+✔ physics: chat_completions sends selected persona and current context (0.329916ms)
+✔ physics: codex_cli sends selected persona and current context (0.24975ms)
+✔ english: exactly two consistent personas, valid bundled avatars and persistent choice (0.829167ms)
+✔ english: responses sends selected persona and current context (0.63225ms)
+✔ english: chat_completions sends selected persona and current context (0.260875ms)
+✔ english: codex_cli sends selected persona and current context (0.273541ms)
+✔ vocab: exactly two consistent personas, valid bundled avatars and persistent choice (0.984ms)
+✔ vocab: responses sends selected persona and current context (0.755875ms)
+✔ vocab: chat_completions sends selected persona and current context (0.244583ms)
+✔ vocab: codex_cli sends selected persona and current context (0.555417ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 72.574208
