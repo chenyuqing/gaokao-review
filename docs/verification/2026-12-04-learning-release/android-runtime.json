@@ -1,0 +1,151 @@
+[
+  {
+    "app": "math",
+    "flavor": "standard",
+    "version": "0.6.0",
+    "build": "7",
+    "status": "PASS",
+    "checks": [
+      "native-version",
+      "CLI-flavor",
+      "35-methods-82-questions",
+      "check-draft-preserved",
+      "transfer-draft-preserved",
+      "paused-draft-persisted",
+      "offline-typeset",
+      "assistant-present"
+    ],
+    "environment": "Android API 35 emulator; signed release APK; WebView instrumentation (not physical touch/soft-keyboard automation)"
+  },
+  {
+    "app": "math",
+    "flavor": "codex",
+    "version": "0.6.0",
+    "build": "7",
+    "status": "PASS",
+    "checks": [
+      "native-version",
+      "CLI-flavor",
+      "upgrade-preserves-storage",
+      "35-methods-82-questions",
+      "check-draft-preserved",
+      "transfer-draft-preserved",
+      "paused-draft-persisted",
+      "offline-typeset",
+      "assistant-present"
+    ],
+    "environment": "Android API 35 emulator; signed release APK; WebView instrumentation (not physical touch/soft-keyboard automation)"
+  },
+  {
+    "app": "english",
+    "flavor": "standard",
+    "version": "0.2.0",
+    "build": "4",
+    "status": "PASS",
+    "checks": [
+      "native-version",
+      "CLI-flavor",
+      "filtered-review-count",
+      "second-grammar-question",
+      "grammar-round-does-not-continue-into-listening",
+      "separate-reading-evidence",
+      "assistant-present"
+    ],
+    "environment": "Android API 35 emulator; signed release APK; WebView instrumentation (not physical touch/soft-keyboard automation)"
+  },
+  {
+    "app": "english",
+    "flavor": "codex",
+    "version": "0.2.0",
+    "build": "4",
+    "status": "PASS",
+    "checks": [
+      "native-version",
+      "CLI-flavor",
+      "upgrade-preserves-storage",
+      "filtered-review-count",
+      "second-grammar-question",
+      "grammar-round-does-not-continue-into-listening",
+      "separate-reading-evidence",
+      "assistant-present"
+    ],
+    "environment": "Android API 35 emulator; signed release APK; WebView instrumentation (not physical touch/soft-keyboard automation)"
+  },
+  {
+    "app": "vocab",
+    "flavor": "standard",
+    "version": "0.2.0",
+    "build": "9",
+    "status": "PASS",
+    "checks": [
+      "native-version",
+      "CLI-flavor",
+      "listen-entry",
+      "spell-entry-not-old-listen",
+      "resume-listen",
+      "resume-partial-letters",
+      "spell-submit",
+      "next-editable-focus",
+      "independent-saved-sessions",
+      "offline-pronunciation",
+      "assistant-present"
+    ],
+    "environment": "Android API 35 emulator; signed release APK; WebView instrumentation (not physical touch/soft-keyboard automation)"
+  },
+  {
+    "app": "vocab",
+    "flavor": "codex",
+    "version": "0.2.0",
+    "build": "9",
+    "status": "PASS",
+    "checks": [
+      "native-version",
+      "CLI-flavor",
+      "upgrade-preserves-storage",
+      "listen-entry",
+      "spell-entry-not-old-listen",
+      "resume-listen",
+      "resume-partial-letters",
+      "spell-submit",
+      "next-editable-focus",
+      "independent-saved-sessions",
+      "offline-pronunciation",
+      "assistant-present"
+    ],
+    "environment": "Android API 35 emulator; signed release APK; WebView instrumentation (not physical touch/soft-keyboard automation)"
+  },
+  {
+    "app": "chemistry",
+    "flavor": "standard",
+    "status": "PASS",
+    "checks": [
+      "install",
+      "launch",
+      "native-version-visible-1.5-build10",
+      "independent-check-entry-visible"
+    ],
+    "inspection": "screenshot visually inspected",
+    "screenshot": "chemistry-standard.png",
+    "notExecuted": "UIAutomator hierarchy dump exited 137; chemistry exercise interaction not re-run on Android",
+    "version": "1.5",
+    "build": "10",
+    "environment": "Android API 35 emulator; signed release APK; screenshots visually inspected"
+  },
+  {
+    "app": "chemistry",
+    "flavor": "codex",
+    "status": "PASS",
+    "checks": [
+      "install",
+      "launch",
+      "native-version-visible-1.5-build10",
+      "independent-check-entry-visible"
+    ],
+    "inspection": "screenshot visually inspected",
+    "screenshot": "chemistry-codex.png",
+    "notExecuted": "UIAutomator hierarchy dump exited 137; chemistry exercise interaction not re-run on Android",
+    "version": "1.5",
+    "build": "10",
+    "environment": "Android API 35 emulator; signed release APK; screenshots visually inspected"
+  }
+]

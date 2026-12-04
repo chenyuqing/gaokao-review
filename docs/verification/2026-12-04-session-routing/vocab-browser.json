@@ -1,0 +1,17 @@
+{
+  "environment": "Ego Chromium mobile viewport 390x844; actual clicks and keyboard typing; not iPhone touch",
+  "checks": [
+    "unfinished listen -> spell",
+    "partial abi retained across mode switch and reload",
+    "ability typed and submitted",
+    "next question accepts input",
+    "ending spell leaves listening feedback and no duplicate events"
+  ],
+  "state": {
+    "mode": "listen",
+    "index": 0,
+    "events": 2,
+    "paused": [],
+    "feedback": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "app": "高考单词",
+  "version": "0.2.0",
+  "build": "9",
+  "device": "iPhone 12",
+  "osVersion": "27.2.1",
+  "xcodeVersion": "27.2 (27B52)",
+  "test": "VocabUITests.testPracticeModesKeepTheirOwnDrafts",
+  "status": "BLOCKED_BEFORE_TEST_EXECUTION",
+  "passed": false,
+  "reason": "XCTest runner exited with code 74 before establishing connection; dtxproxy XCTestDriverInterface channel refused after about 30 seconds. The assertion code did not execute.",
+  "attempts": [
+    "vocab-mode-test-unlocked.xcresult",
+    "vocab-mode-test-service-restart.xcresult"
+  ],
+  "recoveryAttempt": "Explicit Xcode DEVELOPER_DIR/PATH; restarted device testmanagerd; retry failed identically.",
+  "dataIsolation": "Test configured with --ui-test-isolated using nonpersistent website data store",
+  "notVerified": [
+    "iPhone touch-based mode switch",
+    "iPhone soft keyboard input",
+    "iPhone partial-letter restoration through UI"
+  ],
+  "createdAt": "2026-12-04T09:46:01.984000+00:00",
+  "releaseRestoredAfterAttempt": true,
+  "releaseLaunchConfirmed": true
+}

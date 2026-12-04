@@ -21,6 +21,7 @@ const Tutor = (() => {
   function originFor(screen){
     if(screen==='question'||screen==='answer')return ()=>review(screen==='answer');
     if(screen==='home')return ()=>home();
+    if(screen==='checks')return ()=>ChemChecks.restore();
     if(screen==='list')return ()=>library(origin);
     if(screen==='topics')return ()=>topicsPage();
     if(screen==='topic'){
@@ -52,8 +53,11 @@ const Tutor = (() => {
     if(section!=='tutor'){
       const oldSection=section,title=page.querySelector('h1')?.textContent||page.querySelector('.mast .eyebrow')?.textContent||'';
       const card=queue[index];
+      if(oldSection==='checks')ChemChecks.tutor();
+      if(['question','answer'].includes(oldSection)&&card)ChemChecks.cardExposure(card.id);
       context=visibleContext(oldSection,title);
       contextInfo=null;
+      if(oldSection==='checks'){contextInfo=ChemChecks.context();if(contextInfo){context=contextInfo.text;if(!draft||draft===contextDraft)draft='请先引导我判断关键条件，不直接给答案。';contextDraft=draft;}}
       if(['question','answer'].includes(oldSection)&&card){
         contextInfo=TutorContext.card(card,oldSection==='answer',context);
         context=contextInfo.text;

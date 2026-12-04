@@ -1,0 +1,38 @@
+[
+  {
+    "app": "高考数学",
+    "bundleID": "cn.gaokao.math",
+    "version": "0.6.0",
+    "build": "7",
+    "resources": 3278,
+    "resourcesMatchSource": true,
+    "signed": true
+  },
+  {
+    "app": "高考化学",
+    "bundleID": "cn.gaokao.chemistry",
+    "version": "1.5",
+    "build": "10",
+    "resources": 539,
+    "resourcesMatchSource": true,
+    "signed": true
+  },
+  {
+    "app": "高考英语",
+    "bundleID": "cn.gaokao.english",
+    "version": "0.2.0",
+    "build": "4",
+    "resources": 49,
+    "resourcesMatchSource": true,
+    "signed": true
+  },
+  {
+    "app": "高考单词",
+    "bundleID": "cn.gaokao.vocab",
+    "version": "0.2.0",
+    "build": "9",
+    "resources": 3703,
+    "resourcesMatchSource": true,
+    "signed": true
+  }
+]

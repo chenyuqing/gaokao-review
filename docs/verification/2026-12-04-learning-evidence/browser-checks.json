@@ -1,0 +1,109 @@
+{
+  "testedAt": "2026-12-04T08:17:13.113Z",
+  "environment": {
+    "origin": "http://127.0.0.1:8914",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "platform": "Ego Chromium desktop, narrow viewport; isolated test storage"
+  },
+  "english": {
+    "attemptCount": 13,
+    "grammarAttempts": [
+      {
+        "qid": "grammar-relative-1",
+        "hintUsed": false
+      },
+      {
+        "qid": "grammar-relative-2",
+        "hintUsed": false
+      },
+      {
+        "qid": "grammar-relative-3",
+        "hintUsed": false
+      }
+    ],
+    "latestAttempt": {
+      "qid": "word-abundant",
+      "correct": true,
+      "hintUsed": true
+    },
+    "observedWordIds": [
+      "word-abundant",
+      "word-benefit",
+      "word-contribute",
+      "word-approach",
+      "word-opportunity",
+      "word-preserve",
+      "word-significant"
+    ]
+  },
+  "vocab": {
+    "practiceEvents": [
+      {
+        "kind": "spell",
+        "result": false,
+        "hintUsed": false
+      },
+      {
+        "kind": "listen",
+        "result": true,
+        "hintUsed": true
+      },
+      {
+        "kind": "spell",
+        "result": true,
+        "hintUsed": true
+      }
+    ],
+    "pendingSpellingWords": 1,
+    "pendingListeningWords": 0
+  },
+  "math": {
+    "papers": 1,
+    "followups": [
+      {
+        "nodeId": "range",
+        "number": 1,
+        "source": "local",
+        "score": 0,
+        "practiced": true,
+        "dueNow": false
+      }
+    ],
+    "answers": [
+      {
+        "nodeId": "range",
+        "correct": true,
+        "hint": true
+      }
+    ]
+  },
+  "chemistry": {
+    "persistedSelfRatings": 8,
+    "visibleRecordedCardsAfterReload": 8,
+    "completedRoundSelfRatings": 8
+  },
+  "offlineSmoke": {
+    "english": {
+      "reload": true,
+      "grammarQuestionVisible": true,
+      "networkOffline": true
+    },
+    "vocab": {
+      "reload": true,
+      "separateReviewQueuesVisible": true,
+      "networkOffline": true
+    }
+  },
+  "interactionChecks": {
+    "englishDailyVocabularyBatchCompleted": true,
+    "englishDailyGrammarBatchCompleted": true,
+    "englishEarlyCorrectionReturnedToMistakes": true,
+    "chemistryEightSelfRatingsCompleted": true,
+    "chemistryEightRecordsPersistedAfterReload": true,
+    "vocabNarrowLayoutSingleColumn": true,
+    "vocabSearchExposureRecorded": true
+  }
+}

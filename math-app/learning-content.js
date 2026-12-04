@@ -227,6 +227,35 @@ const worked={
 };
 for(const [id,w] of Object.entries(worked))byId[id].worked=w;
 
+// Conditions, representations and failure cases vary; these are not numeric clones.
+function variant(nodeId,key,focus,prompt,formula,options,answer,reason){
+ byId[nodeId].checks.push({...q(prompt,formula,options,answer,reason),id:nodeId+'-'+key,kind:'transfer',version:1,focus});
+}
+variant('range','finite-complement','先定全集','全集改成有限集合，补集还包含其他实数吗？',tex`U=\{-2,-1,0,1,2\},\quad A=\{x\in U\mid x^2\ge1\}`,
+ ['{0}','(−1,1)','{−2,2}','∅'],0,'补集只能在U中取。A包含−2、−1、1、2，U中剩下的只有0；不能把其他实数补进来。');
+variant('range','empty-boundary','边界能否取到','两个区间没有公共点，参数必须满足什么？',tex`A=(-\infty,a],\quad B=[2,+\infty),\quad A\cap B=\varnothing`,
+ ['a≤2','a<2','a>2','a≥2'],1,'a=2时，2同时属于两集合，交集不空。只有a<2时两段之间没有公共点。');
+variant('amgm','fixed-sum','由定和求积','已知和固定，怎样求乘积的上界并检查等号？',tex`x>0,\quad y>0,\quad x+y=6`,
+ ['xy最大为6','xy最大为9，在x=y=3取到','xy最小为9','xy没有最大值'],1,'由(x−y)²≥0可得4xy≤(x+y)²=36。x=y=3符合正数条件，所以最大值9能取到。');
+variant('amgm','open-equality','下界与最小值','等号点被严格范围排除，还能称为最小值吗？',tex`x>2,\quad f(x)=x+\frac4x`,
+ ['最小值4，在x=2取到','最小值5','下确界4，但没有最小值','没有下界'],2,'f(x)−4=(x−2)²/x>0；x从右侧趋近2时函数值趋近4，但x=2不合法，所以4只是下确界。');
+variant('quadratic','downward','开口方向改变','开口向下时，应怎样确定区间内最小值？',tex`f(x)=-(x-1)^2+4,\quad x\in[0,3]`,
+ ['最小值4，在x=1','最小值3，在x=0','最小值0，在x=3','没有最小值'],2,'开口向下时，离对称轴最远的点使函数最小。两端距离分别为1和2，所以取x=3，函数值为0。');
+variant('quadratic','excluded-endpoint','开区间的边界','顶点和区间左端重合，但左端不允许取，哪项正确？',tex`f(x)=x^2,\quad x\in(0,2]`,
+ ['最小值0，最大值4','没有最小值，最大值4','最小值0，没有最大值','没有最小值，也没有最大值'],1,'每个允许的x都使x²>0，且可通过更小的正x取得更小值，故没有最小值；右端2允许取，最大值为4。');
+variant('parameter','strict-infimum','严格不等式与不可取的界','所有正数都满足严格不等式时，参数能取到0吗？',tex`\forall x>0,\quad a<\frac1x`,
+ ['a<0','a≤0','a≤1','任意实数a'],1,'1/x始终大于0，所以a=0也合法。若a>0，取x=2/a就有1/x=a/2<a，不满足恒成立。');
+variant('parameter','exists-upper','存在性看上界','把“所有”改成“至少一个”，该比较哪一端？',tex`\exists x\in[0,2],\quad (x-1)^2\ge a`,
+ ['a≤0','a≥0','a≤1','a≥1'],2,'(x−1)²在[0,2]上的最大值为1且两端可取。a≤1时取x=0即可；a>1时所有函数值都不够大。');
+variant('conditional','without-replacement','条件改变剩余组成','袋内有2个红球、1个蓝球，随机不放回取两次。已知第一次红，第二次红的概率？',tex`P(\text{第二次红}\mid\text{第一次红})`,
+ ['2/3','1/3','1/2','1'],2,'已知第一球为红后，袋中只剩1红1蓝；第二次抽取只在这两个球中比较。不能沿用原来的2/3。');
+variant('conditional','dice-sum','先列条件内等可能结果','两颗均匀骰子独立掷出。已知点数和为6，第一颗为2的概率？',tex`P(X=2\mid X+Y=6)`,
+ ['1/6','1/5','1/3','1/36'],1,'满足和为6的有序结果为(1,5)、(2,4)、(3,3)、(4,2)、(5,1)，条件内仍等可能。第一颗为2只对应(2,4)，故为1/5。');
+variant('angle','parallel-case','检查角度极端情形','直线方向垂直于平面法向时，线面角是多少？',tex`\mathbf v=(1,2,0),\quad \mathbf n=(0,0,1)`,
+ ['90°','60°','45°','0°'],3,'数量积为0，方向向量与法向垂直，直线方向平行于平面。线面角的正弦为0，所以角为0°。');
+variant('angle','plane-angle','区分线面角与面面角','两平面的法向如下，平面所成的锐角是多少？',tex`\mathbf n_1=(1,0,0),\quad \mathbf n_2=(1,1,0)`,
+ ['30°','45°','60°','90°'],1,'两平面所成锐角的余弦为法向数量积绝对值除以模长积，即1/√2，所以是45°。这里用余弦，与线面角用正弦区分。');
+
 // A prerequisite arrow means "helps explain", not a hard lock on study order.
 return {version:1,nodes,byId,byCheck:Object.fromEntries(nodes.flatMap(n=>n.checks.map(q=>[q.id,{...q,nodeId:n.id}]))) };
 });

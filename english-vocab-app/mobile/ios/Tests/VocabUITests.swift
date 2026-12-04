@@ -1,5 +1,30 @@
 import XCTest
 final class VocabUITests: XCTestCase {
+ func testPracticeModesKeepTheirOwnDrafts() {
+  continueAfterFailure = false
+  let app = XCUIApplication(); app.launchArguments = ["--ui-test-isolated"]; app.launch()
+  let listen = app.webViews.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "听音辨义")).firstMatch
+  XCTAssertTrue(listen.waitForExistence(timeout: 20)); app.swipeUp(); listen.tap()
+  XCTAssertTrue(app.webViews.staticTexts["听音选义"].waitForExistence(timeout: 5))
+  app.webViews.links["暂停并返回首页"].tap()
+  let spell = app.webViews.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "拼写练习")).firstMatch
+  app.swipeUp(); spell.tap()
+  let fields = app.webViews.textFields.matching(NSPredicate(format: "label BEGINSWITH %@", "第 "))
+  XCTAssertTrue(fields.element(boundBy: 0).waitForExistence(timeout: 5)); XCTAssertEqual(fields.count, 7)
+  fields.element(boundBy: 0).tap(); app.typeText("abi")
+  app.webViews.links["暂停并返回首页"].tap()
+  let resumeListen = app.webViews.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "继续听音辨义")).firstMatch
+  XCTAssertTrue(resumeListen.waitForExistence(timeout: 5)); resumeListen.tap()
+  XCTAssertTrue(app.webViews.staticTexts["听音选义"].waitForExistence(timeout: 5))
+  app.webViews.links["暂停并返回首页"].tap()
+  app.webViews.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "继续拼写练习")).firstMatch.tap()
+  XCTAssertTrue(fields.element(boundBy: 0).waitForExistence(timeout: 5))
+  XCTAssertEqual((0..<3).map { fields.element(boundBy: $0).value as? String ?? "" }.joined(), "abi")
+  fields.element(boundBy: 3).tap(); app.typeText("lity")
+  app.webViews.buttons["检查拼写"].tap()
+  XCTAssertTrue(app.webViews.staticTexts["答对了！"].waitForExistence(timeout: 5))
+  let shot = XCTAttachment(screenshot: app.screenshot()); shot.name = "mode-switch-keeps-spelling"; shot.lifetime = .keepAlways; add(shot)
+ }
  func testLaunchAndVocabulary() {
   let app = XCUIApplication(); app.launchArguments = ["--ui-test-isolated"]; app.launch()
   let begin = app.webViews.buttons.matching(NSPredicate(format: "label CONTAINS %@", "开始背单词")).firstMatch

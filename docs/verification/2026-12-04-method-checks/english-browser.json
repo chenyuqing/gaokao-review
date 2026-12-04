@@ -1,0 +1,97 @@
+{
+  "checks": [
+    "upgrade from existing cache loads fresh evidence content",
+    "missing evidence rejected",
+    "wrong evidence preserves answer score and enters review",
+    "draft and selected evidence restored after reload",
+    "review original has paragraph numbers",
+    "tutor keeps evidence draft and receives numbered original",
+    "offline reload and answer with distractor feedback"
+  ],
+  "offline": true,
+  "records": [
+    {
+      "id": "764fe284-c3e1-4b2d-be79-a106891886a5",
+      "qid": "reading-green-1",
+      "skill": "reading",
+      "selected": 0,
+      "correct": true,
+      "at": "2026-12-04T08:39:06.765Z",
+      "day": "2026-12-04",
+      "evidenceVersion": 1,
+      "evidenceSelected": [
+        2
+      ],
+      "evidenceCorrect": false,
+      "ruleVersion": 2,
+      "hintUsed": true,
+      "exposureAt": 1796370319048
+    },
+    {
+      "id": "e669f4d3-c02a-42b6-b0d3-cee906685f3c",
+      "qid": "reading-green-2",
+      "skill": "reading",
+      "selected": 1,
+      "correct": true,
+      "at": "2026-12-04T08:39:07.323Z",
+      "day": "2026-12-04",
+      "evidenceVersion": 1,
+      "evidenceSelected": [
+        2
+      ],
+      "evidenceCorrect": true,
+      "ruleVersion": 2,
+      "hintUsed": false,
+      "exposureAt": null
+    },
+    {
+      "id": "7bafd150-45c4-4fad-a3fe-7e2dea698513",
+      "qid": "reading-repair-1",
+      "skill": "reading",
+      "selected": 1,
+      "correct": false,
+      "at": "2026-12-04T08:44:30.666Z",
+      "day": "2026-12-04",
+      "evidenceVersion": 1,
+      "evidenceSelected": [
+        2
+      ],
+      "evidenceCorrect": true,
+      "ruleVersion": 2,
+      "hintUsed": false,
+      "exposureAt": null
+    }
+  ],
+  "overflow": false,
+  "narrow": {
+    "overflow": false,
+    "buttonHeights": [
+      48,
+      48,
+      48,
+      48
+    ]
+  },
+  "offlineRun": {
+    "networkProbeBlocked": true,
+    "offline": true,
+    "feedback": "再想一步，看看原文和规则\n\n第二段说明 visitors sit beside the volunteers and take part in the repair。\n\n这个选项的问题：第2段明确否定放下物品就走。\n\n本次有提示或近期看过解析，不计独立复测。\n\n让助教换个方式讲",
+    "record": {
+      "id": "c232c7af-cc50-48a7-9ee9-a4a50ad6488c",
+      "qid": "reading-repair-1",
+      "skill": "reading",
+      "selected": 1,
+      "correct": false,
+      "at": "2026-12-04T08:44:53.249Z",
+      "day": "2026-12-04",
+      "evidenceVersion": 1,
+      "evidenceSelected": [
+        2
+      ],
+      "evidenceCorrect": true,
+      "ruleVersion": 2,
+      "hintUsed": true,
+      "exposureAt": 1796373870666
+    }
+  }
+}

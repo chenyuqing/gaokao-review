@@ -1,0 +1,9 @@
+{
+  "environment": "Ego Chromium mobile viewport; real UI clicks",
+  "checks": [
+    "check and transfer selections independent",
+    "both survive reload",
+    "submitting transfer preserves check selection"
+  ],
+  "check": "B[1,3)"
+}

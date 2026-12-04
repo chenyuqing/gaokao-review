@@ -343,7 +343,7 @@ function curveDetail(id) {
     '<button class="curve-clear" data-clear-curves="'+card.id+'" '+(latest?'':'disabled')+'>清空本题曲线</button></div><p class="clear-feedback" role="status"></p>'+
     '<p class="eyebrow">'+esc(card.group)+' · '+card.id+'</p><h1 class="curve-title">'+esc(card.name)+'</h1>';
   if(latest){
-    content+=memoryChart(history)+'<div class="curve-facts"><div><small>最近自评</small><strong>'+labels[latest.last]+'</strong></div>'+
+    content+='<p class="fine">此处仅展示自评与复习安排，不作为独立作答证据。</p>'+memoryChart(history)+'<div class="curve-facts"><div><small>最近自评</small><strong>'+labels[latest.last]+'</strong></div>'+
       '<div><small>下次复习</small><strong>'+esc(latest.due)+'</strong></div></div>';
   }else{
     content+='<div class="curve-empty-card"><h2>还没有自评记录</h2><p>复习这个知识点并完成首次自评后，这里会出现你的曲线。</p></div>';

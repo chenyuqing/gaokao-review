@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-04",
+  "baseline": "2610fdcfbee412a5eb7714ac45379df732c13e19",
+  "scope": "Second-batch method checks snapshot; includes previously uncommitted first-batch source changes. Desktop browser and Node validation only.",
+  "files": {
+    "chemistry-app/tests/retrieval.test.cjs": "934684c0529e6ecedff5ff1be6fb1041386822a178742b39a877ca9b2b517dc2",
+    "chemistry-app/互动复习/app.js": "7c98cc4165619af5894262c7a233accf5c0a580a3a3f88973c5cea176a6109ed",
+    "chemistry-app/互动复习/index.html": "4c5b01da3d1e1ebded6fdb0c65c09817f212e9a597044667650d86b8dfa8767d",
+    "chemistry-app/互动复习/memory.js": "9c153932092926a479bdefc9a94c7b3e9c6c0ebd411a7ae295efd3091ed305b7",
+    "chemistry-app/互动复习/retrieval-ui.js": "e8510facb8c551b99d92d8172bb7c31b9ccf78cc352fbb52fb37c36cb38d2e58",
+    "chemistry-app/互动复习/retrieval.js": "556251d286d956babc390374e2e68ddbe1ad9f4fe25e8b36f1bc4acad01fb543",
+    "chemistry-app/互动复习/style.css": "d884d07e6fc194a780a1e41273dfba248d8b8d4ae67e9628ac6c090376876547",
+    "chemistry-app/互动复习/syllabus.js": "56fa04cbcd64e79531c0ed0bcbc1c00fd3293014130328665f369f924d1cf660",
+    "chemistry-app/互动复习/tutor.js": "d0bb7eca9d86969bb1e25911388812b8ce1bb79e8854bfb3b945fc96d7a4531c",
+    "english-app/app.js": "c42d28e8fc0d593bb5d16939adf0ef094e362951a8a5be2023447b9cf4a112a1",
+    "english-app/content.js": "999df8c6e914d235e12ef6bbc4aeff029c5235ece7fea9e16011334e1bde3a64",
+    "english-app/progress.js": "785b4fde3c49772f6cd1f37366a49bbc49c1f50eaeacbcef1ee81336b47163f6",
+    "english-app/scripts/build-offline.py": "95221a3ef6b9fe9def6e4b9acded6b1752e20b5ede297f3327bfb050e187d97d",
+    "english-app/style.css": "02dc8a4f94461a2afac4db85475d282770b65bc8276506af0a0fa22dca19bb3d",
+    "english-app/sw.js": "87720f02f9a07240921446002e527c0acb7d79e6696a249f04e4e45012822090",
+    "english-app/tests/offline.test.cjs": "50dc65149ad419ed78c4c0e50703b1020cd7f9b3d7f14d8343da4a4d9307259f",
+    "english-app/tests/progress.test.cjs": "c38bd496d4ddaa2cfe02709dfde4d14b9c23a42a1de27711a8850f3301f5d483",
+    "english-vocab-app/app.js": "23e7320622ba853bce98f22201ab35391af21ff5d90cad77e06943646832e70c",
+    "english-vocab-app/model.js": "13124fdc658a3f8cfaed085f36bd8a5eeac1fc2b691bcfa1b50e7f4b157494fa",
+    "english-vocab-app/style.css": "4374fdb054d6bbcb2897b9ada49329962e9efa417477eb29c8b85bbbbbd946af",
+    "english-vocab-app/sw.js": "e4049166c3f414fbd24ba5741a2288db51a6f4bc4836297b05a58636b8609541",
+    "english-vocab-app/tests/model.test.cjs": "006917297fefafa64c853b1145686479e78fe94354b50406c28f7f6672341892",
+    "math-app/learning-content.js": "dd17e7c165ec11fb94528ac006149bf7daabec6035b8b1ea6e614569e5626c68",
+    "math-app/learning-model.js": "0aff2d45006b7e9ca27e164d621bd386f317aee1d126137110f97b6ea647ae1b",
+    "math-app/learning-ui.js": "4e68c375e3f1eaf3e39a988c2f0fbf10789aea518be4b685d06aa54aba86885f",
+    "math-app/mock-ui.js": "317936ecc5432a519266c6c7ab0dfe9a8a6eb12b04a2435aa19e09483323fad1",
+    "math-app/style.css": "a33469771a47a2357af60f316adc134e95c6d80a46ceefecfa5c4723eb6e53d0",
+    "math-app/sw.js": "c0dbe8c18060bf27b519f3b0c9c9312ccf6b01065d95b0ac4d9ef8eb17389821",
+    "math-app/tests/learning.test.cjs": "5fd3618fb14f2dcaae1852b11ebca3229005420705d5fcb7e6da56081b74feb2"
+  },
+  "tests": {
+    "total": 207,
+    "passed": 207,
+    "failed": 0
+  },
+  "nativeStaging": {
+    "englishAssets": 49,
+    "checked": [
+      "content.js",
+      "app.js",
+      "progress.js",
+      "style.css"
+    ]
+  },
+  "releasePublished": false,
+  "installedOnPhone": false
+}

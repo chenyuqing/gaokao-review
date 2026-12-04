@@ -1,0 +1,12 @@
+{
+  "environment": "Ego Chromium mobile viewport; actual UI clicks",
+  "checks": [
+    "iron -> volume -> iron preserves answer and reason independently",
+    "submit iron then daily opens daily card",
+    "card curve returns to original card",
+    "selecting category card opens requested card instead of unfinished daily round",
+    "volume draft survives leaving independent checks"
+  ],
+  "card": "氧化物分类",
+  "volumeSelected": "0"
+}

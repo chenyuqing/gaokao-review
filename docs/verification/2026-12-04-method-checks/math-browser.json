@@ -1,0 +1,51 @@
+{
+  "checks": [
+    "three scenarios rotate in order",
+    "finite-complement draft and choice restored after reload",
+    "rendered question and graded checkId match",
+    "recent exposure remains assisted across variants",
+    "retry scrolls to new question"
+  ],
+  "events": [
+    {
+      "id": "f0dc771f-8590-479c-b92a-f839e5e6f0a3",
+      "nodeId": "range",
+      "at": 1796373686307,
+      "type": "answer",
+      "checkId": "range-transfer",
+      "kind": "transfer",
+      "selected": 1,
+      "correct": true,
+      "hint": true,
+      "effort": "ok",
+      "questionVersion": 1
+    },
+    {
+      "id": "1db336a5-2fd3-4b32-b9a5-bdf631bc21c3",
+      "nodeId": "range",
+      "at": 1796373698440,
+      "type": "answer",
+      "checkId": "range-finite-complement",
+      "kind": "transfer",
+      "selected": 0,
+      "correct": true,
+      "hint": true,
+      "effort": "ok",
+      "questionVersion": 1
+    },
+    {
+      "id": "99cb3f26-f4b5-44ad-bd26-f55a682ba3b4",
+      "nodeId": "range",
+      "checkId": "range-empty-boundary",
+      "kind": "transfer",
+      "questionVersion": 1,
+      "type": "answer",
+      "at": 1796373746561,
+      "selected": 1,
+      "correct": true,
+      "hint": true,
+      "effort": "ok"
+    }
+  ],
+  "overflow": false
+}

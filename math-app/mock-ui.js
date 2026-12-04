@@ -36,6 +36,7 @@ function create({state,head,btn,section,esc,go,save,announce,refresh,openTutor,o
  function review(){
   const a=report();if(!a){reportId=null;return lobby();}
   const r=M.summary(a),q=a.paper.questions[reviewNumber-1]||a.paper.questions[0],g=a.grades[q.number];
+  if(MathLearningContent.byId[q.nodeId]){MathLearning.exposure(state.learning,q.nodeId);save();}
   const kind={local:'本卷规则判分',pending:'待核分',ai:'AI参考评分',self:'手动核分'}[g.kind];
   const gradingThis=grading?.id===a.id;
   const rubric=q.type==='written'?q.rubric:[{id:'answer',points:q.points,description:'答案数学等价得满分，否则不得分。'}];
@@ -44,7 +45,7 @@ function create({state,head,btn,section,esc,go,save,announce,refresh,openTutor,o
    `<div class="answer-sheet mock-sheet mock-review-sheet" aria-label="选择题目复盘">${a.paper.questions.map(t=>{const grade=a.grades[t.number];return btn('mock-review-index',String(t.number),(q.number===t.number?'current ':'')+(grade.score===null?'pending':grade.score===t.points?'answered':'needs-work'),`data-number="${t.number}" aria-label="第${t.number}题，${grade.score===null?'待核分':grade.score+'分'}"`);}).join('')}</div>`+
    `<article class="mock-question"><div class="card-meta"><span>第${q.number}题 · ${types[q.type]} · ${q.points}分</span><strong>${g.score===null?'待核分':g.score+'分'}</strong></div><div class="mock-stem">${markdown(q.stem)}</div>${q.options?`<ol type="A" class="mock-review-options">${q.options.map(o=>`<li>${markdown(o)}</li>`).join('')}</ol>`:''}<h3>我的作答</h3><pre class="mock-student">${esc(answerText(a,q))}</pre><div class="mock-marking"><strong>${kind}</strong><p>${esc(g.reason)}</p>${g.steps?.length?g.steps.map(step=>`<p><strong>${esc(q.rubric?.find(t=>t.id===step.id)?.description||'答案')} · ${step.score}分</strong><br>${esc(step.reason)}${step.evidence?'<br>原答依据：'+esc(step.evidence):''}</p>`).join(''):''}</div><h3>参考答案</h3><div class="mock-reference">${markdown(q.answer)}</div><h3>完整解题过程</h3><div class="mock-solution">${markdown(q.solution)}</div>`+
    (q.rubric?`<h3>本卷评分点</h3><ol class="mock-rubric">${q.rubric.map(t=>`<li>${esc(t.description)} <strong>${t.points}分</strong></li>`).join('')}</ol>`:'')+
-   `<section class="mock-method"><p class="eyebrow">方法论复盘</p>${[['signal','看到什么，想到这个方法'],['steps','下次怎样组织思路'],['why','为什么有效'],['pitfall','容易错在哪里'],['transfer','换一个条件怎样做']].map(([key,label])=>`<h3>${label}</h3><div>${markdown(q.method[key])}</div>`).join('')}${btn('mock-method','到知识树练这个方法','secondary-button full-button',`data-node="${esc(q.nodeId)}"`)}</section>`+
+   `<section class="mock-method"><p class="eyebrow">方法论复盘</p>${[['signal','看到什么，想到这个方法'],['steps','下次怎样组织思路'],['why','为什么有效'],['pitfall','容易错在哪里'],['transfer','换一个条件怎样做']].map(([key,label])=>`<h3>${label}</h3><div>${markdown(q.method[key])}</div>`).join('')}${btn('mock-method','到知识树练这个方法','secondary-button full-button',`data-node="${esc(q.nodeId)}"`)}<p class="fine-print">已作答的失分题会进入学习计划中的方法复习，评分不会直接改变掌握状态；改分后任务随之更新。</p></section>`+
    (['fill','written'].includes(q.type)?`<details class="mock-self"><summary>对照评分点手动核分</summary><p>按自己实际写出的步骤核分，改分会标为“手动核分”。</p><form id="mock-self-grade" data-number="${q.number}">${rubric.map((t,i)=>`<label>${esc(t.description)}<select name="score-${i}" required aria-label="第${i+1}个评分点"><option value="">选择得分</option>${(q.type==='fill'?[0,q.points]:Array.from({length:t.points+1},(_,n)=>n)).map(n=>`<option value="${n}">${n} / ${t.points}分</option>`).join('')}</select></label>`).join('')}<button class="secondary-button" type="submit">保存核分</button></form></details>`:'')+`${btn('mock-ask','请助教讲清这道题','primary-button full-button')}</article>`+
    `<div class="exam-pagination">${btn('mock-review-prev','上一题','secondary-button',q.number===1?'disabled':'')}${btn('mock-review-next','下一题','primary-button',q.number===19?'disabled':'')}</div>`;
  }
@@ -88,6 +89,7 @@ function create({state,head,btn,section,esc,go,save,announce,refresh,openTutor,o
   else if(a==='mock-flag'&&running()){const n=s.active.index+1;s.active.flags=s.active.flags.includes(n)?s.active.flags.filter(i=>i!==n):[...s.active.flags,n];update();}
   else if(a==='mock-confirm'){confirm=!confirm;refresh();if(confirm)document.querySelector('.confirm-panel')?.scrollIntoView({block:'center',behavior:'smooth'});}
   else if(a==='mock-submit')finish();
+  else if(a==='mock-open-review'){const saved=s.history.find(x=>x.id===t.dataset.id);if(!saved)return true;reportId=saved.id;s.showReport=true;reviewNumber=Math.max(1,Math.min(19,Number(t.dataset.number)||1));error='';save();go('mock');}
   else if(a==='mock-report'){reportId=t.dataset.id;s.showReport=true;reviewNumber=1;error='';update();window.scrollTo(0,0);}
   else if(a==='mock-review-index'||a==='mock-review-next'||a==='mock-review-prev'){reviewNumber=a==='mock-review-index'?Number(t.dataset.number):reviewNumber+(a==='mock-review-next'?1:-1);reviewNumber=Math.max(1,Math.min(19,reviewNumber));update();window.scrollTo(0,0);}
   else if(a==='mock-grade')grade();

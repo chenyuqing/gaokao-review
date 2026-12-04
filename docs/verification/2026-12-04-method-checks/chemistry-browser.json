@@ -1,0 +1,117 @@
+{
+  "checks": [
+    "missing reason rejected",
+    "draft restored after reload",
+    "all six scenarios submitted via UI",
+    "judgment and reason scored separately",
+    "tutor returns to draft and includes options and selected reason",
+    "assisted variants do not become independent passes",
+    "volume lab still opens and records method exposure"
+  ],
+  "events": [
+    {
+      "id": "799f082a-4b96-4255-9f86-24547ddea03c",
+      "qid": "iron-oxidize",
+      "topic": "iron",
+      "at": 1796373412822,
+      "selected": 1,
+      "reason": 0,
+      "answerCorrect": true,
+      "reasonCorrect": false,
+      "correct": false,
+      "hint": false,
+      "exposureAt": null,
+      "version": 1
+    },
+    {
+      "id": "e7d432ef-44aa-4049-b8f4-e07e734cda64",
+      "qid": "iron-boundary",
+      "topic": "iron",
+      "at": 1796373452741,
+      "selected": 2,
+      "reason": 0,
+      "answerCorrect": true,
+      "reasonCorrect": true,
+      "correct": true,
+      "hint": true,
+      "exposureAt": 1796373425116,
+      "version": 1
+    },
+    {
+      "id": "a3f938ee-936d-4283-8815-88c5e82aec66",
+      "qid": "volume-overfill",
+      "topic": "volume",
+      "at": 1796373805357,
+      "selected": 2,
+      "reason": 1,
+      "answerCorrect": true,
+      "reasonCorrect": true,
+      "correct": true,
+      "hint": false,
+      "exposureAt": null,
+      "version": 1
+    },
+    {
+      "id": "79d7dce4-839f-44ac-ad99-ec298c9ca9d6",
+      "qid": "volume-withdraw",
+      "topic": "volume",
+      "at": 1796373821607,
+      "selected": 0,
+      "reason": 2,
+      "answerCorrect": true,
+      "reasonCorrect": true,
+      "correct": true,
+      "hint": true,
+      "exposureAt": 1796373805358,
+      "version": 1
+    },
+    {
+      "id": "c7f9d6af-60e9-403b-b910-e892fe142451",
+      "qid": "titration-early",
+      "topic": "titration",
+      "at": 1796373822242,
+      "selected": 0,
+      "reason": 1,
+      "answerCorrect": true,
+      "reasonCorrect": true,
+      "correct": true,
+      "hint": false,
+      "exposureAt": null,
+      "version": 1
+    },
+    {
+      "id": "e1fdc5bd-7db7-4339-981f-07f6b5321ce9",
+      "qid": "titration-bubble",
+      "topic": "titration",
+      "at": 1796373822541,
+      "selected": 1,
+      "reason": 0,
+      "answerCorrect": true,
+      "reasonCorrect": true,
+      "correct": true,
+      "hint": true,
+      "exposureAt": 1796373822242,
+      "version": 1
+    },
+    {
+      "id": "7a2c5294-d0b8-4707-8197-6e71cb61d08a",
+      "qid": "iron-oxidize",
+      "topic": "iron",
+      "at": 1796373823725,
+      "selected": 1,
+      "reason": 0,
+      "answerCorrect": true,
+      "reasonCorrect": false,
+      "correct": false,
+      "hint": true,
+      "exposureAt": 1796373823091,
+      "version": 1
+    }
+  ],
+  "overflow": false,
+  "narrow": {
+    "width": 320,
+    "overflow": false,
+    "minimumChoiceHeight": 52
+  }
+}

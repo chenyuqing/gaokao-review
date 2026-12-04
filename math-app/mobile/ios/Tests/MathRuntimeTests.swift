@@ -65,7 +65,7 @@ import WebKit
         """, arguments: [:], in: nil, contentWorld: .page)
         let values = try XCTUnwrap(result as? [String: Any])
         let app = try XCTUnwrap(values["app"] as? [String: String])
-        XCTAssertEqual(app["version"], "0.5.0"); XCTAssertEqual(app["build"], "5")
+        XCTAssertEqual(app["version"], "0.6.0"); XCTAssertEqual(app["build"], "6")
         XCTAssertEqual(values["cli"] as? Bool, true)
         XCTAssertEqual(values["loaded"] as? Bool, true)
         XCTAssertEqual(values["status"] as? Int, 200)

@@ -17,14 +17,14 @@
 
 西瓜高考是一组面向高考复习的独立应用。用方法树串起数学知识，转动图形看清空间关系，在化学模型里观察结构，在英语练习和单词复习中反复提取记忆。助教保留在每个应用里，能带着当前题目或学习内容继续讲解。
 
-**本次更新：数学 0.5.0 的几何实验室。** 线面角、二面角、异面直线角可以旋转、缩放、改变参数；先预测，再看辅助线与计算过程。[查看完整更新](docs/发布-2026-12-04-几何实验室.md)
+**本次更新：四科学习与复习优化。** 数学增加迁移变式和模拟卷失分跟进，化学加入“判断＋依据”独立检验，英语阅读需要定位原文依据，单词听辨与拼写分别安排复测。同步修复单词入口串跳、数学练习草稿覆盖和英语错题筛选失效。[查看完整更新](docs/发布-2026-12-04-学习优化.md)
 
 ## 选一个应用开始
 
 | 应用 | 适合怎样复习 | 目前包含 |
 |---|---|---|
-| **📐 高考数学** | 找到方法之间的联系，把空间问题转成可计算的问题 | 35 个方法节点、理解与迁移练习、3 个几何模板、19 题模拟卷、706 页打印体与助教 |
-| **🧪 高考化学** | 用知识卡、模型和实验理解结构与反应，再安排复习 | 219 张知识卡、16 个分子模型、12 项交互实验、436 张关联课件原页与助教 |
+| **📐 高考数学** | 找到方法之间的联系，把空间问题转成可计算的问题 | 35 个方法节点、82 道理解与迁移练习、3 个几何模板、19 题模拟卷、706 页打印体与助教 |
+| **🧪 高考化学** | 用知识卡、模型和实验理解结构与反应，再安排复习 | 219 张知识卡、6 道判断与依据题、16 个分子模型、12 项交互实验、436 张关联课件原页与助教 |
 | **📖 高考英语** | 练阅读、听力、语法和写作，带着问题找助教 | 原创训练预览：20 个词汇、52 道客观题、3 个写作任务、离线听力与错题；总分口径 150 分 |
 | **🔤 高考单词** | 听发音、回想词义、逐字母拼写，复习到期词汇 | 3,677 个词条及离线发音、间隔复习、听辨、亮绿色下划线拼写、生词本与助教 |
 
@@ -32,20 +32,20 @@
 
 ## 下载与安装
 
-**Android 一次发布四科、每科两版，共 8 个 APK。** 下方链接对应本次 `suite-2026.12.04-geometry` 发布。
+**Android 一次发布四科、每科两版，共 8 个 APK。** 下方链接对应本次 `suite-2026.12.04-learning` 发布。
 
 | 应用 | 版本 | 普通版 | Codex CLI 版 |
 |---|---|---|---|
-| 高考数学 | **0.5.0** | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-geometry/gaokao-math-0.5.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-geometry/gaokao-math-0.5.0-codex.apk) |
-| 高考化学 | 1.4 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-geometry/gaokao-chemistry-1.4-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-geometry/gaokao-chemistry-1.4-codex.apk) |
-| 高考英语 | 0.1.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-geometry/gaokao-english-0.1.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-geometry/gaokao-english-0.1.0-codex.apk) |
-| 高考单词 | 0.1.1 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-geometry/gaokao-english-vocab-0.1.1-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-geometry/gaokao-english-vocab-0.1.1-codex.apk) |
+| 高考数学 | **0.6.0** | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-learning/gaokao-math-0.6.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-learning/gaokao-math-0.6.0-codex.apk) |
+| 高考化学 | 1.5 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-learning/gaokao-chemistry-1.5-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-learning/gaokao-chemistry-1.5-codex.apk) |
+| 高考英语 | 0.2.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-learning/gaokao-english-0.2.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-learning/gaokao-english-0.2.0-codex.apk) |
+| 高考单词 | 0.2.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-learning/gaokao-english-vocab-0.2.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-learning/gaokao-english-vocab-0.2.0-codex.apk) |
 
 - **普通版**：包含离线学习和助教，可使用 Responses / Chat Completions 接口，体积更小。
 - **Codex CLI 版**：额外内置 CLI，适合要求通过 Codex CLI 接入的模型服务商。模型服务仍需自行配置。
 - 同一科的两版使用相同包名与签名，可直接覆盖切换并保留记录，不能同时作为两个应用安装。由 CLI 版切到普通版后，需要改选直接接口。
 
-[全部 Release 与校验文件](https://github.com/chenyuqing/gaokao-review/releases) · [本次验证范围](docs/发布-2026-12-04-几何实验室.md#验证范围)
+[全部 Release 与校验文件](https://github.com/chenyuqing/gaokao-review/releases) · [本次验证范围](docs/发布-2026-12-04-学习优化.md#验证范围)
 
 **iPhone / iPad**：仓库提供各科 iOS 工程，使用 Xcode 和自己的开发团队签名安装到设备。目前没有 App Store、TestFlight 或通用 IPA 下载。[iOS 构建入口](docs/开发指南.md#ios)
 
@@ -77,7 +77,7 @@
 | 想做什么 | 从这里进入 |
 |---|---|
 | 本地运行、测试与手机构建 | [开发指南](docs/开发指南.md) |
-| 查看最新变更及八个安装包的验证范围 | [本次发布说明](docs/发布-2026-12-04-几何实验室.md) |
+| 查看最新变更及八个安装包的验证范围 | [本次发布说明](docs/发布-2026-12-04-学习优化.md) |
 | 数学 Android / iOS 工程 | [Android](math-app/mobile/android) · [iOS](math-app/mobile/ios) |
 | 化学代码与课程 | [互动复习](chemistry-app/互动复习) · [知识点](chemistry-app/按题型整理的化学知识点) |
 | 英语 / 单词代码及内容说明 | [高考英语](english-app) · [高考单词](english-vocab-app) |

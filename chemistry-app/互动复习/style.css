@@ -266,3 +266,5 @@ main :is(button,input,select,textarea) {scroll-margin-block:24px;}
 @media(max-width:350px) { .tutor-persona-options { grid-template-columns:1fr; } .tutor-persona-options button { min-height:64px; } }
 
 .tutor-persona-name { margin-top:4px; font-size:12px; line-height:1.5; color:#536580; }
+
+.check-entry{margin:18px 0;padding:20px;border:1px solid #ccd9e9;border-radius:16px;background:#eef4fb}.check-entry h2{margin:6px 0;font-size:23px}.check-entry p{font-size:14px;margin-bottom:14px}.check-topic{min-height:76px}.check-topic small{display:block;font-size:12px;line-height:1.6;color:var(--mute);margin-top:6px}.check-step{margin:22px 0}.check-step h2{font-size:19px;line-height:1.5}.options.check-options{display:grid;gap:9px}.check-options button{min-height:52px;display:flex;align-items:center;gap:12px;text-align:left;line-height:1.6}.check-options b{flex:0 0 22px}.check-options button:disabled{opacity:1}.options.check-options button.check-correct{border-color:#327c63;background:#e3f3e9}.options.check-options button.check-wrong{border-color:#b35645;background:#fff1ed}.check-result{margin-bottom:18px}.check-error{margin:12px 0;color:#a33d2d;line-height:1.5}

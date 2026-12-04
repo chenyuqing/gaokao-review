@@ -97,7 +97,7 @@ function topicPage(topic,active=null){
   const units=topicUnits.get(topic);
   if(!units)return topicsPage();
   show('topic','<button class="back activity-back" data-go="topics">‹　全部专题</button>'+mast('专题 '+topic,topicNames[topic],[String(units.length),'组'])+
-    units.map((u,i)=>'<details class="teach-unit" '+(i===(active??0)?'open':'')+'><summary>'+esc(u.name)+'<small>'+u.ids.length+' 个知识点</small></summary>'+
+    units.map((u,i)=>'<details class="teach-unit" data-check-cards="'+u.ids.join(',')+'" '+(i===(active??0)?'open':'')+'><summary>'+esc(u.name)+'<small>'+u.ids.length+' 个知识点</small></summary>'+
       teachingNote(u)+'<button class="secondary" data-unit="'+topic+'/'+i+'">练习这组知识点　→</button>'+
       u.ids.map(id=>'<button class="row activity-card" data-unit="'+topic+'/'+i+'" data-start-id="'+id+'">'+esc(byId.get(id).name)+'　›</button>').join('')+'</details>').join('')+paperIndex(topic));
 }

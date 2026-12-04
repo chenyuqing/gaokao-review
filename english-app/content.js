@@ -105,5 +105,19 @@ vocabulary.forEach((w,i)=>{const options=[w.meaning,...[1,5,9].map(n=>vocabulary
  '小小的成功带来了信心，与后文获得的成长相呼应。',
  '全文强调持续练习带来的进步，regular effort 意为持续的努力。'
 ][i],'上下文衔接'));
-return {version:'0.1.0',vocabulary,grammar,readings,listening,writing,cloze,questions,skills:[{id:'vocabulary',name:'词汇',icon:'book',color:'#00a587'},{id:'grammar',name:'语法',icon:'layers',color:'#3277fa'},{id:'reading',name:'阅读',icon:'read',color:'#9a69dc'},{id:'listening',name:'听力',icon:'headphones',color:'#eda83b'},{id:'cloze',name:'完形',icon:'puzzle',color:'#f18a52'}]};
+// Paragraph numbers are one-based. Accept a directly supporting paragraph or both
+// supporting paragraphs for the main-idea question, but not unrelated additions.
+const readingEvidence={
+ 'reading-green-1':{sets:[[3],[4],[3,4]],note:'第3段写互助的实际变化，第4段归纳照料共享空间与彼此的关系；任一段均能直接支持主旨。',traps:['','与第2段借用工具相反，且 expensive / essential 扩大了原文含义。','原文没有评价所有城市生活是否健康，always 属于无依据的绝对化。','建网站只是互助的一个例子，不能替代全文主旨。']},
+ 'reading-green-2':{sets:[[2]],note:'第2段 borrowed them from a local community centre 与答案同义。',traps:['原文是借用，不是网购。','','原文没有说自己制造工具。','借出工具的是 community centre，不是 school。']},
+ 'reading-green-3':{sets:[[4]],note:'第4段 Start with something small 直接对应 beginning with a small action。',traps:['原文说不总需要昂贵科技，没有让大家等待。','文中没有建议搬到乡下。','','共享花园强调共同参与，不是独自种菜。']},
+ 'reading-repair-1':{sets:[[2]],note:'第2段明确要求 visitors … take part in the repair。',traps:['咖啡馆修理旧物，没有要求购买新设备。','第2段明确否定放下物品就走。','第1段说 no charge；自愿捐款不是每次收费。','']},
+ 'reading-repair-2':{sets:[[3]],note:'第3段 dangerous repairs are refused 直接给出拒修条件。',traps:['原文没有年龄限制。','','台灯是可带来的物品示例，不是拒修理由。','原文没有提到缺少桌子。']},
+ 'reading-repair-3':{sets:[[4]],note:'第4段 most valuable result is confidence 指明 Ben 最重视的收获。',traps:['','文中没有销售工具的情节。','all / forever 扩大了原意，且有些物品无法修复。','图书馆只是活动场地，并未被替代。']},
+ 'reading-birds-1':{sets:[[2]],note:'第2段 write down what he observed before trying to name the bird 指出先记录再命名。',traps:['老师没有要求拍照。','看手机是之前的习惯，不是老师的要求。','','原文没有喂鸟的要求。']},
+ 'reading-birds-2':{sets:[[3]],note:'第3段 patient observation could be more useful than a quick answer 对应耐心观察有价值。',traps:['some days he saw few birds，不支持 everywhere / every day。','','原文强调观察，不支持快答案总正确。','他也记录天气和树木变化，only birds 排除了这些信息。']},
+ 'reading-birds-3':{sets:[[4]],note:'第4段 What has changed is the way I look at it 点明改变在于观察方式。',traps:['公园没有很大变化，未说面积变化。','变化的是 Leo 的上学路线，未说交通路线变化。','原文未比较社团数量。','']}
+};
+for(const q of questions.filter(q=>q.skill==='reading')){const e=readingEvidence[q.id];q.evidence={version:1,sets:e.sets,paragraphs:readings.find(r=>r.id===q.unit).paragraphs.length,note:e.note};q.distractors=e.traps;}
+return {version:'0.2.0',vocabulary,grammar,readings,listening,writing,cloze,questions,skills:[{id:'vocabulary',name:'词汇',icon:'book',color:'#00a587'},{id:'grammar',name:'语法',icon:'layers',color:'#3277fa'},{id:'reading',name:'阅读',icon:'read',color:'#9a69dc'},{id:'listening',name:'听力',icon:'headphones',color:'#eda83b'},{id:'cloze',name:'完形',icon:'puzzle',color:'#f18a52'}]};
 });

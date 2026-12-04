@@ -1,5 +1,9 @@
 # 高考英语 Android
 
+当前发布 **0.2.0（构建 4）**，包含本轮学习与独立复测优化。四科普通版和 CLI 版共 8 个 APK 见 `suite-2026.12.04-learning`。更新、安装与验证范围见 [统一发布说明](../../../docs/发布-2026-12-04-学习优化.md)。
+
+以下保留工程说明与历史验证记录。
+
 版本 0.1.0（versionCode 2），应用标识 `cn.gaokao.english`，Android 8.0 及以上。
 
 - `standard`：离线学习和 Responses / Chat Completions 助教，不含 CLI。

@@ -1,0 +1,9 @@
+{
+  "environment": "Ego Chromium mobile viewport; imported synthetic due grammar and listening records, then actual clicks",
+  "checks": [
+    "grammar filter produces only two grammar questions",
+    "after two submissions returns to mistakes without starting due listening"
+  ],
+  "second": "2 / 2 · 先独立作答，再回看解析错题重练",
+  "route": "mistakes"
+}

@@ -1,0 +1,21 @@
+{
+  "chemistry-app/互动复习/app.js": "4d84050660664009368b981bb0ed1f37ea1899d0669b647945b04106de3c651d",
+  "chemistry-app/互动复习/index.html": "04efc44726cd75d641abf6c20661d62868c173b282b908714017cb0d5e43e4af",
+  "chemistry-app/互动复习/memory.js": "d13ab5ea91dc7d2ceb6e98b1d8263dc9143ee0bfaa822fcf240d7a736d0cf774",
+  "english-app/README.md": "2a632ebc81309a6683d5073959fc0af64d78a03a2025790bb3820da7565f8ecf",
+  "english-app/app.js": "fabb985cec87dec7c46d9815625edd177fa9c5584225c6a41dffad600a6154d3",
+  "english-app/progress.js": "3b0c6156407cda74fabadb5d57df24c8b1a346dbeaa08b9e2bb6063b025cd6b5",
+  "english-app/sw.js": "8b590aaac4955346ab74cd7b71c6bbb001b9c455703a8227c21d00a568adfdca",
+  "english-app/tests/progress.test.cjs": "2efbcec5d50dd678c021fa7ceea2f205f2a83dde52d1baa5a7fa5cbcfac9d619",
+  "english-vocab-app/README.md": "33baef6aa1a3bbb85675c8d1c131fcf8d137ae37dc20e86db2bf63868d60fbb8",
+  "english-vocab-app/app.js": "23e7320622ba853bce98f22201ab35391af21ff5d90cad77e06943646832e70c",
+  "english-vocab-app/model.js": "13124fdc658a3f8cfaed085f36bd8a5eeac1fc2b691bcfa1b50e7f4b157494fa",
+  "english-vocab-app/style.css": "4374fdb054d6bbcb2897b9ada49329962e9efa417477eb29c8b85bbbbbd946af",
+  "english-vocab-app/sw.js": "e4049166c3f414fbd24ba5741a2288db51a6f4bc4836297b05a58636b8609541",
+  "english-vocab-app/tests/model.test.cjs": "006917297fefafa64c853b1145686479e78fe94354b50406c28f7f6672341892",
+  "math-app/learning-model.js": "1cf540de85f62e2f7bcdc2bae2dcd2de1f67f75a665cc459bf2781b3b264460b",
+  "math-app/learning-ui.js": "71e745d4616b93befdbfb824e5709d39aa2446dfd74c7eeabb4533c8e3094c50",
+  "math-app/mock-ui.js": "317936ecc5432a519266c6c7ab0dfe9a8a6eb12b04a2435aa19e09483323fad1",
+  "math-app/sw.js": "48c698e20c635d33ea69e5fda8ddf2b94463d8fb6c4fd0940aea081f7e839013",
+  "math-app/tests/learning.test.cjs": "241969070ac6eb5994ffffdf5a3accb9eb0d8c305655597695856bacee6c8b01"
+}

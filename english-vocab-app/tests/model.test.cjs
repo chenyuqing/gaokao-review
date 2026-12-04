@@ -16,7 +16,7 @@ test('again becomes due in ten minutes; recall intervals advance and hard regres
  assert.equal(M.due(s,words,t+599999).length,0);assert.equal(M.due(s,words,t+600000)[0].id,id);
  let now=t+600000;
  for(const days of [1,3,7,15]){M.start(s,words,'review',now);rate(s,'known',now);assert.equal(s.records[id].due,M.addDays(now,days));now=s.records[id].due;s.session=null;}
- assert.equal(M.mastery(s.records[id]),true);M.start(s,words,'review',now);rate(s,'hard',now);assert.equal(s.records[id].stage,3);assert.equal(s.records[id].due,M.addDays(now,1));assert.equal(M.mastery(s.records[id]),false);
+ assert.equal(s.records[id].stage,4);assert.equal(M.mastery(s.records[id]),false);M.start(s,words,'review',now);rate(s,'hard',now);assert.equal(s.records[id].stage,3);assert.equal(s.records[id].due,M.addDays(now,1));assert.equal(M.mastery(s.records[id]),false);
 });
 test('refresh preserves both an answered card and an unfinished card without double scoring',()=>{
  const s=M.fresh();M.start(s,words,'learn',t);rate(s,'known');const restored=M.validate(JSON.parse(JSON.stringify(s)),words);
@@ -63,4 +63,97 @@ test('all listen prompts have four distinct options and exactly one correct word
 test('all words have stable distinct ids, meaningful entries and bundled pronunciation',()=>{
  const fs=require('node:fs'),path=require('node:path');assert.equal(words.length,3677);assert.equal(new Set(words.map(w=>w.id)).size,3677);
  for(const w of words){assert.ok(w.word&&w.meaning);assert.ok(fs.statSync(path.join(__dirname,'../assets/audio',w.id+'.m4a')).size>1000);}
+});
+
+function practice(s,mode,result,at,hint=false){s.session=null;M.start(s,[words[0]],mode,at);s.session.hintUsed=hint;M.grade(s,result,at,mode==='spell'?'abilty':undefined);return M.get(s,words[0].id);}
+test('listening success cannot erase a spelling failure, even after reload',()=>{
+ const s=M.fresh(),id=words[0].id;s.records[id]={...M.record(),seen:4,stage:4,due:t+15*M.DAY};
+ practice(s,'spell',false,t);practice(s,'listen',true,t+1000);
+ assert.equal(M.mastery(s.records[id]),false);assert.equal(M.skill(s.records[id],'spell').pending,true);assert.equal(M.weak(s.records[id]),true);
+ const copy=M.validate(JSON.parse(JSON.stringify(s)),words);assert.equal(M.skill(copy.records[id],'spell').pending,true);
+ assert.deepEqual(M.queue(copy,words,'spell',t+600001,'due'),[id]);assert.equal(M.queue(copy,words,'listen',t+600001,'weak').length,0);
+ assert.equal(copy.records[id].due,t+15*M.DAY);
+});
+test('instant correction retains weakness; only a delayed same-skill answer resolves it',()=>{
+ const s=M.fresh(),id=words[0].id;practice(s,'spell',false,t);practice(s,'spell',true,t+1000);
+ assert.equal(M.skill(s.records[id],'spell').pending,true);assert.equal(M.skill(s.records[id],'spell').streak,0);
+ practice(s,'listen',true,t+M.DAY);assert.equal(M.skill(s.records[id],'spell').pending,true);
+ practice(s,'spell',true,t+2*M.DAY+1000);assert.equal(M.skill(s.records[id],'spell').pending,false);assert.equal(M.skill(s.records[id],'spell').streak,1);
+});
+test('two delayed checks are required in each mode, with hints resetting only that mode',()=>{
+ const s=M.fresh(),id=words[0].id;s.records[id]={...M.record(),seen:1};
+ for(const [mode,offset] of [['listen',0],['spell',5]])for(const d of [0,1,4])practice(s,mode,true,t+(d+offset)*M.DAY);
+ assert.equal(M.mastery(s.records[id]),true);
+ practice(s,'spell',true,t+12*M.DAY,true);assert.equal(M.mastery(s.records[id]),false);assert.equal(M.skill(s.records[id],'spell').streak,0);assert.equal(M.skill(s.records[id],'listen').streak,2);
+});
+test('legacy evidence is preserved and a later listening result cannot hide a historical spelling error',()=>{
+ const s=M.fresh(),id=words[0].id;practice(s,'spell',false,t);practice(s,'listen',true,t+1000);
+ delete s.skillsVersion;for(const e of s.events){delete e.evidenceVersion;delete e.hintUsed;}
+ s.records[id].quizPending=false;s.records[id].note='original note';
+ const restored=M.validate(s,words);assert.equal(restored.records[id].note,'original note');assert.equal(restored.events.length,2);assert.equal(M.skill(restored.records[id],'spell').pending,true);assert.equal(M.skill(restored.records[id],'listen').streak,0);
+ assert.deepEqual(M.validate(restored,words),restored);
+});
+test('merging rebuilds each ability from all events instead of trusting the newer aggregate flag',()=>{
+ const a=M.fresh(),b=M.fresh(),id=words[0].id;practice(a,'spell',false,t);practice(b,'listen',true,t+2000);
+ const merged=M.merge(a,b,words);assert.equal(M.skill(merged.records[id],'spell').pending,true);assert.equal(M.skill(merged.records[id],'listen').attempts,1);assert.equal(merged.events.length,2);
+ assert.deepEqual(M.merge(merged,b,words),merged);
+});
+test('unknown legacy quiz flags remain pending and exercise hints survive resumed sessions',()=>{
+ const s=M.fresh(),id=words[0].id;delete s.skillsVersion;s.records[id]={...M.record(),quizPending:true};
+ let copy=M.validate(s,words);assert.equal(M.skill(copy.records[id],'spell').pending,true);assert.equal(M.skill(copy.records[id],'listen').pending,true);
+ M.start(copy,[words[0]],'spell',t);copy.session.hintUsed=true;copy=M.validate(copy,words);assert.equal(copy.session.hintUsed,true);
+ M.grade(copy,true,t+M.DAY,'ability');assert.equal(M.skill(copy.records[id],'spell').pending,true);
+});
+
+test('recent card/answer exposure survives reload and cannot be bypassed by starting a new practice',()=>{
+ const s=M.fresh(),id=words[0].id;practice(s,'spell',false,t);M.expose(s,id,['spell'],t+M.DAY-1000);
+ const copy=M.validate(s,words);practice(copy,'spell',true,t+M.DAY);assert.equal(M.skill(copy.records[id],'spell').streak,0);assert.equal(M.skill(copy.records[id],'spell').pending,true);
+ practice(copy,'listen',true,t+2*M.DAY);practice(copy,'spell',true,t+2*M.DAY+1000);assert.equal(M.skill(copy.records[id],'spell').streak,0);
+});
+
+test('clicking spelling switches from unfinished listening and resumes each mode independently',()=>{
+ const s=M.fresh();const listen=M.start(s,words,'listen',t);M.grade(s,true,t);M.next(s);
+ const spell=M.start(s,words,'spell',t+1);assert.equal(spell.mode,'spell');assert.notEqual(spell.id,listen.id);assert.equal(spell.index,0);
+ assert.equal(s.pausedSessions.listen.id,listen.id);assert.equal(s.pausedSessions.listen.index,1);
+ M.grade(s,false,t+2,'abiliti');const count=s.events.length;
+ const restored=M.validate(JSON.parse(JSON.stringify(s)),words);M.start(restored,words,'listen',t+3);
+ assert.equal(restored.session.id,listen.id);assert.equal(restored.session.index,1);assert.equal(restored.session.feedback,null);
+ M.start(restored,words,'spell',t+4);assert.equal(restored.session.id,spell.id);assert.equal(restored.session.feedback.answer,'abiliti');assert.equal(M.grade(restored,true,t+5),false);assert.equal(restored.events.length,count);
+});
+test('legacy single listening session survives switching without changing settings, records or events',()=>{
+ const old=M.fresh();delete old.pausedSessions;M.start(old,words,'listen',t);M.grade(old,false,t);const before=JSON.stringify({settings:old.settings,records:old.records,events:old.events});
+ const s=M.validate(old,words);M.start(s,words,'spell',t+1);assert.equal(s.session.mode,'spell');assert.equal(s.pausedSessions.listen.feedback.result,false);
+ assert.equal(JSON.stringify({settings:s.settings,records:s.records,events:s.events}),before);M.start(s,words,'listen',t+2);assert.equal(s.session.feedback.result,false);
+});
+test('partial spelling letters and hints survive pause, reload, merge and return',()=>{
+ const s=M.fresh();M.start(s,words,'spell',t);s.session.letters=['a','b','','l'];s.session.hintUsed=true;const id=s.session.id;
+ M.start(s,words,'listen',t+1);let restored=M.validate(JSON.parse(JSON.stringify(s)),words);restored=M.merge(restored,M.fresh(),words);
+ M.start(restored,words,'spell',t+2);assert.equal(restored.session.id,id);assert.deepEqual(restored.session.letters,['a','b','','l']);assert.equal(restored.session.hintUsed,true);
+ M.grade(restored,true,t+3,'ability');M.next(restored);assert.deepEqual(restored.session.letters,[]);assert.equal(restored.session.hintUsed,false);
+});
+test('ending one mode leaves the other paused modes available and empty queues do not switch',()=>{
+ const s=M.fresh();M.start(s,words,'listen',t);const id=s.session.id;M.start(s,words,'spell',t+1);s.session=null;
+ assert.equal(M.sessions(s).length,1);M.start(s,words,'listen',t+2);assert.equal(s.session.id,id);
+ assert.equal(M.start(s,words,'review',t),null);assert.equal(s.session.id,id);assert.throws(()=>M.start(s,words,'invalid',t));
+});
+test('paused sessions validate by mode, active mode wins duplicate data, and malformed drafts are sanitized',()=>{
+ const s=M.fresh();M.start(s,words,'spell',t);s.session.letters=['a','<script>',null,''];s.pausedSessions.listen={...s.session};s.pausedSessions.spell={...s.session,id:'stale'};
+ const restored=M.validate(s,words);assert.deepEqual(restored.session.letters,['a','','','']);assert.equal(M.sessions(restored).length,1);assert.deepEqual(restored.pausedSessions,{});assert.deepEqual(M.validate(restored,words),restored);
+});
+test('ordinary, starred, weak and due practice do not resume a different scope',()=>{
+ const s=M.fresh(),all=M.start(s,words,'spell',t);all.letters=['a','b'];
+ const star=words[12].id;s.records[star]={...M.record(),starred:true};
+ const starred=M.start(s,words,'spell',t+1,'starred');assert.deepEqual(starred.ids,[star]);assert.notEqual(starred.id,all.id);
+ M.grade(s,false,t+2,'x');const weak=M.start(s,words,'spell',t+3,'weak');assert.deepEqual(weak.ids,[star]);
+ const due=M.start(s,words,'spell',t+600003,'due');assert.deepEqual(due.ids,[star]);assert.notEqual(due.id,weak.id);
+ const restored=M.validate(JSON.parse(JSON.stringify(s)),words);assert.equal(M.sessions(restored).length,4);
+ M.start(restored,words,'spell',t+600004);assert.equal(restored.session.id,all.id);assert.deepEqual(restored.session.letters,['a','b']);
+ M.start(restored,words,'spell',t+600005,'starred');assert.equal(restored.session.id,starred.id);assert.equal(restored.session.feedback.result,false);
+ assert.deepEqual(M.validate(restored,words),restored);
+});
+test('empty scoped queue preserves the active practice and rejects unknown scope',()=>{
+ const s=M.fresh(),q=M.start(s,words,'spell',t);
+ assert.equal(M.start(s,words,'spell',t,'starred'),null);assert.equal(s.session.id,q.id);
+ assert.equal(M.start(s,words,'spell',t,'due'),null);assert.equal(s.session.id,q.id);
+ assert.throws(()=>M.start(s,words,'spell',t,'unknown'));
 });

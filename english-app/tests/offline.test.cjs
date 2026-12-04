@@ -21,3 +21,9 @@ test('offline manifest includes all playable media and no developer or credentia
  assert.ok(!w.files.some(f=>/^mobile\/|^tests\/|^scripts\/|\.env|\.key/.test(f)));
  for(const f of w.files)assert.ok(f==='./'||fs.existsSync(path.join(__dirname,'..',f)),f);
 });
+test('install refreshes every asset instead of mixing fresh shell with old HTTP cache',async()=>{
+ const source=fs.readFileSync(path.join(__dirname,'../sw.js'),'utf8'),handlers={},captured=[];
+ const ctx={URL,Request,self:{registration:{scope:'https://english.test/'},addEventListener:(name,fn)=>handlers[name]=fn,skipWaiting:()=>{}},caches:{open:async()=>({addAll:async requests=>captured.push(...requests)})}};
+ vm.runInNewContext(source,ctx);let work;handlers.install({waitUntil:p=>work=p});await work;
+ assert.ok(captured.some(r=>r.url==='https://english.test/content.js'));assert.ok(captured.every(r=>r.cache==='reload'));
+});

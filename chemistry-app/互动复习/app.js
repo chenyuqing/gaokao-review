@@ -3,7 +3,7 @@ const nav = document.querySelector("nav");
 const byId = new Map(cards.map(card=>[card.id,card]));
 const categories = [...new Set(cards.map(card=>card.group))];
 const categoryIcons = ["◇","⇄","⌬","Δ","⇌"];
-const labels=["没想起","漏了要点","能独立答出"];
+const labels=["没想起","漏了要点","自评能答出"];
 const specialOrder=["02-12","01-23","03-32","04-01","05-01","01-01","02-01","03-01"];
 const ordered=[...specialOrder.map(id=>byId.get(id)),...cards.filter(c=>!specialOrder.includes(c.id))];
 let records={},persistError="",queue=[],index=0,origin="home",section="",modelKey="lac",viewer=null,lab,returnToReview=false;
@@ -27,11 +27,13 @@ function show(screen,markup){
   section=screen;
   page.classList.toggle("review-card",screen==="question" || screen==="answer");
   page.innerHTML=(returnToReview&&(screen==="lab"||screen==="mol")?'<div class="top"><button class="back" data-return-review>‹　返回本题解析</button></div>':"")+markup;
+  if(screen==='lab'&&page.querySelector('.bench-controls,.bench-actions,[data-sight]')){for(const id of (interactiveSources[benchKey]?.cardIds||[]))ChemChecks.cardExposure(id);}
   if(!['home','tutor','about'].includes(screen))page.insertAdjacentHTML("beforeend",'<button class="tutor-help" data-go="tutor" aria-label="疑问：就当前内容询问化学助教" title="问助教">?</button>');
   const activeTab=["curve","mol","lab","tutor"].includes(screen)?screen:"home";
   nav.innerHTML = [["home","复习"],["mol","分子"],["tutor","助教"],["lab","实验"],["curve","记忆曲线"]].map(([id,title]) =>
     '<button data-go="'+id+'" '+(id===activeTab?'aria-current="page"':'')+'>'+studyIcon(id)+title+'</button>'
   ).join("");
+  page.querySelectorAll('.teach-unit[open][data-check-cards]').forEach(el=>el.dataset.checkCards.split(',').forEach(id=>ChemChecks.cardExposure(id)));
   page.scrollTop=0;
   window.scrollTo(0,0);
 }
@@ -59,7 +61,7 @@ function home(){
     '<span class="label">'+esc(name)+'</span><span class="num">'+cards.filter(c=>c.group===name).length+' 题</span><span class="chev">›</span></button>'
   ).join("");
   show("home",mast(date,"化学复习",["06","C"])+
-    '<button class="app-version" data-go="about" data-app-version aria-label="查看版本与关于">'+esc(AppInfo.label())+'　›</button>'+hero+studyShortcuts()+
+    '<button class="app-version" data-go="about" data-app-version aria-label="查看版本与关于">'+esc(AppInfo.label())+'　›</button>'+hero+studyShortcuts()+ChemChecks.entry()+
     '<div class="sectionhead" id="topics"><h2>按题型练习</h2><span>共 '+cards.length+' 题</span></div>'+
     '<div class="group-list">'+groups+'</div>'+resources(galleryLink()+equationLink())+
     (persistError?'<p class="fine spacer">'+esc(persistError)+'</p>':''));
@@ -111,7 +113,7 @@ page.addEventListener("touchend",event=>{
 },{passive:false});
 function review(revealed){
   const c=queue[index];if(!c)return home();
-  if(revealed)revealedCards.add(c.id);
+  if(revealed){revealedCards.add(c.id);ChemChecks.cardExposure(c.id);}
   const special=c.id==="02-12";
   const top='<div class="top"><button data-back class="back">‹　'+(origin==="home"?'今日复习':origin==="curve"?'记忆曲线':origin==="unit"?'本组考点':origin==="activity"?'返回互动练习':esc(c.group))+'</button>'+
     '<div class="card-pager" role="group" aria-label="切换题目">'+
@@ -129,9 +131,9 @@ function review(revealed){
   }else{
     body='<div class="eyebrow">答案解析</div>'+(special?'<div class="paper"><h2>先氧化，再调 pH</h2><p class="formula">2.8 ≤ pH &lt; 7.4</p><div class="interval"></div><div class="endpoints"><span>2.8</span><span>7.4</span></div></div><div class="reason"><h3>先除铁</h3><p>Fe²⁺ 氧化为 Fe³⁺ 后，pH 达到 2.8 即可使 Fe³⁺ 沉淀完全。</p><hr><h3>再保钴</h3><p>pH 低于 7.4 时，Co²⁺ 留在溶液中。</p></div>':'<h1 class="question">'+esc(c.name)+'</h1><div class="paper bigpara">'+esc(c.a)+'</div>') +sourceLinks(c.id);
     body+=cardTeachingNote(c)+activityLinks(c.id)+resources(pastPapers(unitsByCard.get(c.id).topic));
-    body+=curveLink+(ratedCards.has(c.id)
+    body+=ChemChecks.link(c.id)+curveLink+(ratedCards.has(c.id)
       ? '<div class="actions"><p class="fine">本轮已自评 · '+esc(labels[records[c.id]?.last]||"已记录")+'</p><button class="primary" data-continue-round>继续本轮</button></div>'
-      : '<div class="actions"><h3>这题掌握得怎样？</h3><div class="rate">'+buttons(labels,"rate")+'</div><p role="status" data-save-status></p></div>');
+      : '<div class="actions"><h3>回想看答案前，你答出了多少？</h3><p class="fine">这是你的自评，用于安排卡片复习；独立检验另行记录。</p><div class="rate">'+buttons(labels,"rate")+'</div><p role="status" data-save-status></p></div>');
   }
   show(revealed?'answer':'question',top+body);
 }
@@ -142,7 +144,7 @@ function continueRound() {
   }
   const weak = queue.filter(card=>records[card.id]?.last < 2);
   show("done",mast("本轮结束","复习完成",["✓","·"])+
-    '<div class="paper"><h2>已自评 '+ratedCards.size+' 题</h2><p class="prompt">能独立答出 '+(queue.length-weak.length)+' 题 · 还需巩固 '+weak.length+' 题</p></div>'+
+    '<div class="paper"><h2>已自评 '+ratedCards.size+' 题</h2><p class="prompt">自评能答出 '+(queue.length-weak.length)+' 题 · 还需巩固 '+weak.length+' 题</p><p class="fine">本轮结果来自自评，不作为独立检验通过的记录。</p></div>'+
     '<div class="actions">'+(weak.length?'<button class="primary" data-retry-weak>再练这 '+weak.length+' 道薄弱题</button>':'')+
     '<button class="secondary" data-go="home">回到首页</button>'+(origin==="unit"?'<button class="secondary" data-back-to-unit>返回本组考点</button>':'')+'</div>');
 }
@@ -215,10 +217,12 @@ function molPage(){
   });
 }
 function molFeedback(ok,message){document.querySelector('#molfeedback').innerHTML='<h3>'+(ok?'答对了':'再转一转模型')+'</h3><p>'+esc(message)+'</p>'}
-function go(id){const [kind,key]=id.split('/');if(key && ((kind==='lab'&&Object.hasOwn(experiments,key))||(kind==='mol'&&Object.hasOwn(molecules,key))))return openActivity(key);if(id==='about')return AppInfo.open();if(id==='tutor')return Tutor.open();if(id==='topics')return topicsPage();if(/^topic-\d{2}$/.test(id))return topicPage(id.slice(6));if(id==="curve")return curveList(true);if(id==='lab'||id==='mol')return activityCatalog(id);home()}
+function go(id){const [kind,key]=id.split('/');if(key && ((kind==='lab'&&Object.hasOwn(experiments,key))||(kind==='mol'&&Object.hasOwn(molecules,key))))return openActivity(key);if(id==='checks')return ChemChecks.list();if(id==='about')return AppInfo.open();if(id==='tutor')return Tutor.open();if(id==='topics')return topicsPage();if(/^topic-\d{2}$/.test(id))return topicPage(id.slice(6));if(id==="curve")return curveList(true);if(id==='lab'||id==='mol')return activityCatalog(id);home()}
+document.addEventListener('toggle',e=>{if(e.target.open&&e.target.dataset.checkCards)e.target.dataset.checkCards.split(',').forEach(id=>ChemChecks.cardExposure(id));},true);
 document.addEventListener('click',async e=>{
   const b=e.target.closest('button');if(!b||b.disabled)return;
   const d=b.dataset;
+  if(ChemChecks.action(d))return;
   if(d.go==='tutor')return Tutor.open();
   if(d.go){returnToReview=b.hasAttribute('data-related');return go(d.go)}
   if('topic' in d)return topicPage(d.topic);

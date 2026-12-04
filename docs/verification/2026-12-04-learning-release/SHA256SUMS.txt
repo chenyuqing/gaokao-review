@@ -1,0 +1,8 @@
+4f74a1fd4daa364d2ca1e156fc0f7924c91b76dd7739f09bd3f23a1e3d0a1de8  gaokao-chemistry-1.5-codex.apk
+8c137adf5970daa32825672d8434ab85c0fb798f846a0e184a831aa0fcd64f67  gaokao-chemistry-1.5-standard.apk
+f360121eb425129393fcd7c44f7ab81a001359ca553c575e4a485812baa02ba3  gaokao-english-0.2.0-codex.apk
+92885042b37ccafbe027a729882f5743293dbd65e55f3815ea3809dfc7f5fc1c  gaokao-english-0.2.0-standard.apk
+1d6e16c65e3384cb677c70b6f104075f7184dd8e32d0b15e68a0a05280fbfa3a  gaokao-english-vocab-0.2.0-codex.apk
+8b0adf165bb2aaf8e461804083f2f097080681c13286db87ff724d552a2144bd  gaokao-english-vocab-0.2.0-standard.apk
+5f4a31a1953b5a23c7ab5f91eaedd3bcb9e39295510d5cffdf21b39a392cb3a7  gaokao-math-0.6.0-codex.apk
+d892e12cb8f649b3db9ba6e90fe80010c2a5e834ae957cbdfe7e014d98b1b94d  gaokao-math-0.6.0-standard.apk
