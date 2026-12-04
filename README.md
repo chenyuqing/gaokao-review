@@ -9,6 +9,7 @@
   <a href="https://github.com/chenyuqing/gaokao-review/releases/latest"><strong>下载最新版</strong></a> ·
   <a href="#选一个应用开始">认识四个应用</a> ·
   <a href="#怎么开始">开始使用</a> ·
+  <a href="docs/版本下载.md">按时间找版本</a> ·
   <a href="docs/开发指南.md">开发指南</a> ·
   <a href="https://github.com/chenyuqing/gaokao-review/issues">反馈问题</a>
 </p>
@@ -45,7 +46,7 @@
 - **Codex CLI 版**：额外内置 CLI，适合要求通过 Codex CLI 接入的模型服务商。模型服务仍需自行配置。
 - 同一科的两版使用相同包名与签名，可直接覆盖切换并保留记录，不能同时作为两个应用安装。由 CLI 版切到普通版后，需要改选直接接口。
 
-[全部 Release 与校验文件](https://github.com/chenyuqing/gaokao-review/releases) · [本次验证范围](docs/发布-2026-12-04-学习优化.md#验证范围)
+[按时间查看所有版本](docs/版本下载.md) · [最新 Release 与校验文件](https://github.com/chenyuqing/gaokao-review/releases/latest) · [本次验证范围](docs/发布-2026-12-04-学习优化.md#验证范围)
 
 **iPhone / iPad**：仓库提供各科 iOS 工程，使用 Xcode 和自己的开发团队签名安装到设备。目前没有 App Store、TestFlight 或通用 IPA 下载。[iOS 构建入口](docs/开发指南.md#ios)
 
