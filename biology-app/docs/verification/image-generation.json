@@ -1,0 +1,60 @@
+{
+  "endpoint": "https://image.mlgb7.com/v1",
+  "model": "image-2.6",
+  "startedAt": "2026-12-04T17:22:26.802Z",
+  "width": 1536,
+  "height": 1024,
+  "mime": "image/png",
+  "persistentStorageHasKey": false,
+  "requests": [
+    {
+      "url": "https://image.mlgb7.com/v1/models",
+      "durationMs": 1861,
+      "status": 200
+    },
+    {
+      "url": "https://image.mlgb7.com/v1/images/generations",
+      "durationMs": 44770,
+      "status": 200
+    },
+    {
+      "url": "https://image.mlgb7.com/images/2026/12/05/1796404988_72cf304a2e13f788f42375a3817ca2f2.png",
+      "durationMs": 1502,
+      "status": 200
+    }
+  ],
+  "prompt": "生成一张专业高中生物教学示意图，横向排版，主题“减数分裂：同源先分，姐妹后分”。用教学简化模型2n=2、仅一对同源染色体，已经完成DNA复制，忽略交叉互换。严格三列：左列一个细胞内恰好两条X形染色体，一条蓝色、一条金色；中列减数第一次分裂结束，上下两个细胞，每个细胞恰好一条X形染色体，上蓝下金，说明“同源染色体分离”；右列减数第二次分裂结束，四个独立细胞，每个细胞只有一条单棒状染色体，上面两个各一条蓝色，下面两个各一条金色，说明“姐妹染色单体分离”。箭头表达一个细胞到两个到四个的关系，不多画染色体。细胞膜半透明、染色体形状清晰，用克制的立体质感、蓝金配色、奶油白底，科学教材质量，清楚的简体中文标注。不要人物、装饰、卡通表情或水印。底部小字“2n=2教学简化示意，非真实显微照片”。",
+  "availableModels": [
+    "gpt-5.6",
+    "auto",
+    "image-2.6"
+  ],
+  "checks": {
+    "imageDisplayed": true,
+    "lightboxOpened": true,
+    "lightboxClosed": true,
+    "downloadSaved": true,
+    "mobileHorizontalOverflow": false
+  },
+  "imageFile": "../screenshots/meiosis-generated-live.png",
+  "bytes": 1743039,
+  "sha256": "3f8786ed6e029c9932a6d1e2698214a86150eaba9aeaf20376acaaa50fd8b02d",
+  "requestParameters": {
+    "model": "image-2.6",
+    "n": 1,
+    "size": "service default",
+    "response_format": "service default"
+  },
+  "actualResponseFormat": "url",
+  "visualReview": {
+    "simplifiedModel": "2n=2; one homologous pair; DNA already replicated; crossing over omitted",
+    "cellCounts": [
+      1,
+      2,
+      4
+    ],
+    "firstDivision": "one duplicated blue chromosome in one cell and one duplicated gold chromosome in the other",
+    "secondDivision": "four cells, each containing one single-chromatid chromosome; two blue and two gold",
+    "chineseLabelsReadable": true
+  }
+}

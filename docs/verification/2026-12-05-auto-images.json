@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-05",
+  "scope": [
+    "chemistry-app",
+    "math-app",
+    "english-app",
+    "english-vocab-app",
+    "physics-app",
+    "biology-app"
+  ],
+  "tests": {
+    "passed": 109,
+    "failed": 0,
+    "log": "/tmp/gaokao-auto-image-tests.log",
+    "logSha256": "f5d3e0cc0984d7d2b0b1b78e8296e3a8c4a84cd3a116e7aee9f56fe8278b6953",
+    "simulatedQueueImages": 35,
+    "parsedImageRequests": 420
+  },
+  "builds": [
+    {
+      "app": "chemistry-app",
+      "platform": "android",
+      "result": "passed",
+      "variants": [
+        "standard",
+        "codex"
+      ],
+      "log": "/tmp/chemistry-app-auto-image-android.log",
+      "logSha256": "38c6cc6a5e2975b86bf244e62f0f196acbee455ea2c4b539c60410149c33ec33"
+    },
+    {
+      "app": "chemistry-app",
+      "platform": "ios-arm64",
+      "result": "passed",
+      "variants": [
+        "arm64-simulator"
+      ],
+      "log": "/tmp/chemistry-app-auto-image-ios-arm64.log",
+      "logSha256": "e30b1e0cb296af8b7cf8f17dcbb6d69202d46211f30fdae51bb1b5d92b1f6b8f"
+    },
+    {
+      "app": "math-app",
+      "platform": "android",
+      "result": "passed",
+      "variants": [
+        "standard",
+        "codex"
+      ],
+      "log": "/tmp/math-app-auto-image-android.log",
+      "logSha256": "5950ca0b51278c46a9ffdcfcc4aa88e990a35d1178121858d47170fdd8108a8e"
+    },
+    {
+      "app": "math-app",
+      "platform": "ios-arm64",
+      "result": "passed",
+      "variants": [
+        "arm64-simulator"
+      ],
+      "log": "/tmp/math-app-auto-image-ios-arm64.log",
+      "logSha256": "794e45223bdd4fcf12a542836c28f54f171b48c7e43c31e01f964b39e63793c3"
+    },
+    {
+      "app": "english-app",
+      "platform": "android",
+      "result": "passed",
+      "variants": [
+        "standard",
+        "codex"
+      ],
+      "log": "/tmp/english-app-auto-image-android.log",
+      "logSha256": "015ec8d776792ac39720b872dd7f669542673bfc33dfbf4638343e126d3079a4"
+    },
+    {
+      "app": "english-app",
+      "platform": "ios-arm64",
+      "result": "passed",
+      "variants": [
+        "arm64-simulator"
+      ],
+      "log": "/tmp/english-app-auto-image-ios-arm64.log",
+      "logSha256": "049b2e61ef01339ed462a5229bbd810c00e995ee315c21b56b7bf9e13d812946"
+    },
+    {
+      "app": "english-vocab-app",
+      "platform": "android",
+      "result": "passed",
+      "variants": [
+        "standard",
+        "codex"
+      ],
+      "log": "/tmp/english-vocab-app-auto-image-android.log",
+      "logSha256": "079fd95b0033ea0e5277c8bb9846f614e04840bb5b0edda77aa81682c63c0abb"
+    },
+    {
+      "app": "english-vocab-app",
+      "platform": "ios-arm64",
+      "result": "passed",
+      "variants": [
+        "arm64-simulator"
+      ],
+      "log": "/tmp/english-vocab-app-auto-image-ios-arm64.log",
+      "logSha256": "c63772e594a2faa01c4d06deffb4aee907fa864c6e3001f866de47e40ea49569"
+    },
+    {
+      "app": "physics-app",
+      "platform": "android",
+      "result": "passed",
+      "variants": [
+        "standard",
+        "codex"
+      ],
+      "log": "/tmp/physics-app-auto-image-android.log",
+      "logSha256": "bf3594d227544a3dca2b02a37e99e5fbb5a7d6f78488e0aa650d254d489b2677"
+    },
+    {
+      "app": "physics-app",
+      "platform": "ios-arm64",
+      "result": "passed",
+      "variants": [
+        "arm64-simulator"
+      ],
+      "log": "/tmp/physics-app-auto-image-ios-arm64.log",
+      "logSha256": "afe1470f63a06ed9a77b5a00f70256103f24e3af77608f055796af93fa81944f"
+    },
+    {
+      "app": "biology-app",
+      "platform": "android",
+      "result": "passed",
+      "variants": [
+        "standard",
+        "codex"
+      ],
+      "log": "/tmp/biology-app-auto-image-android.log",
+      "logSha256": "2e46b1dd16e3e8b4c4f42521cc61c0a199fb96647dad23377ac461234ecbf368"
+    },
+    {
+      "app": "biology-app",
+      "platform": "ios-arm64",
+      "result": "passed",
+      "variants": [
+        "arm64-simulator"
+      ],
+      "log": "/tmp/biology-app-auto-image-ios-arm64.log",
+      "logSha256": "37744dded5df418162ba19e241ae2891a5a1f09f43974fdf2cfd4f6481ae4b56"
+    }
+  ],
+  "sourceSha256": {
+    "chemistry-app": {
+      "tutor-images.js": "553604d507e445e53935537beb078453c249f40ed630076a71668656c6ea05c3",
+      "tutor-images.css": "f102a0232887cda40d458f6388cfb5108b0e69d100303e8bf0cecb73734e9951",
+      "tutor-model.js": "a03bf70638b3e9340f7a4d40762e0a8f6607a54e3fd19c08a42e1448cae3570a"
+    },
+    "math-app": {
+      "tutor-images.js": "553604d507e445e53935537beb078453c249f40ed630076a71668656c6ea05c3",
+      "tutor-images.css": "f102a0232887cda40d458f6388cfb5108b0e69d100303e8bf0cecb73734e9951",
+      "tutor-model.js": "17d2794fdc1647e1b234187a121d64946e01638215c539a80f712179819b4060"
+    },
+    "english-app": {
+      "tutor-images.js": "553604d507e445e53935537beb078453c249f40ed630076a71668656c6ea05c3",
+      "tutor-images.css": "f102a0232887cda40d458f6388cfb5108b0e69d100303e8bf0cecb73734e9951",
+      "tutor-model.js": "d7c526f56dd272a196fb1b1b6afbefe428fd25a6f82b23a4005b8664b8fe9c48"
+    },
+    "english-vocab-app": {
+      "tutor-images.js": "553604d507e445e53935537beb078453c249f40ed630076a71668656c6ea05c3",
+      "tutor-images.css": "f102a0232887cda40d458f6388cfb5108b0e69d100303e8bf0cecb73734e9951",
+      "tutor-model.js": "72721d6507439333f39c528c2668334c123003ad157acdbf28a5094af713283d"
+    },
+    "physics-app": {
+      "tutor-images.js": "553604d507e445e53935537beb078453c249f40ed630076a71668656c6ea05c3",
+      "tutor-images.css": "f102a0232887cda40d458f6388cfb5108b0e69d100303e8bf0cecb73734e9951",
+      "tutor-model.js": "0ee457933e3216ee7e77481a4e13392b2c66e5c1fd9519e96d86d52f13290e14"
+    },
+    "biology-app": {
+      "tutor-images.js": "553604d507e445e53935537beb078453c249f40ed630076a71668656c6ea05c3",
+      "tutor-images.css": "f102a0232887cda40d458f6388cfb5108b0e69d100303e8bf0cecb73734e9951",
+      "tutor-model.js": "01f117cb997d3ead8ff1d4ea7f4e2d64ef31f9157b6292347020ec011064dceb"
+    }
+  },
+  "bundledWebFilesMatchSource": {
+    "androidVariants": 12,
+    "iosArm64SimulatorApps": 6
+  },
+  "browser": {
+    "viewport": [
+      390,
+      844
+    ],
+    "fixtureRequests": [
+      {
+        "path": "/v1/chat/completions",
+        "model": "fixture-auto",
+        "tools": [
+          "generate_learning_images"
+        ]
+      },
+      {
+        "path": "/v1/chat/completions",
+        "model": "fixture-auto",
+        "tools": [
+          "generate_learning_images"
+        ]
+      },
+      {
+        "path": "/v1/images/generations",
+        "model": "fixture-image",
+        "tools": []
+      },
+      {
+        "path": "/v1/images/generations",
+        "model": "fixture-image",
+        "tools": []
+      },
+      {
+        "path": "/v1/images/generations",
+        "model": "fixture-image",
+        "tools": []
+      },
+      {
+        "path": "/v1/chat/completions",
+        "model": "fixture-auto",
+        "tools": [
+          "generate_learning_images"
+        ]
+      },
+      {
+        "path": "/v1/images/generations",
+        "model": "fixture-image",
+        "tools": []
+      },
+      {
+        "path": "/v1/images/generations",
+        "model": "fixture-image",
+        "tools": []
+      }
+    ],
+    "normalQuestionImages": 0,
+    "successfulBatchImages": 3,
+    "failureAtImage": 2,
+    "successfulImagesRetainedAfterFailure": 1,
+    "remainingImagesRequestedAfterFailure": 0,
+    "automaticRetries": 0,
+    "imageRetryControls": 0,
+    "autoImageSwitches": 0,
+    "imageDataSource": "Existing real image reused as a local mock response; not newly cloud-generated"
+  },
+  "cloud": {
+    "manualImagesApi": "passed; see biology-app/docs/verification/image-generation.json",
+    "automaticChain": "not verified successfully",
+    "textProtocol": "chat_completions",
+    "textModel": "gpt-5.6",
+    "textHttpStatus": 403,
+    "automaticRetries": 0,
+    "imageRequestsAfterTextFailure": 0
+  },
+  "releasePublished": false,
+  "installedOnIPhone": false
+}

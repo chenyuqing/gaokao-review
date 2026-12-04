@@ -1,0 +1,54 @@
+.bio-model:has(.division-lab){padding:0;border:0;background:transparent;overflow:visible}
+.division-lab{--cell-blue:#377a9e;--cell-gold:#b98c43;color:#244455}
+.division-topline{display:flex;justify-content:space-between;gap:10px;font-size:10px;letter-spacing:1px;margin-bottom:12px;color:#65828e}
+.division-topline>span:last-child{font-size:9px;letter-spacing:.5px}
+.division-viewport{position:relative;margin:0 -16px;background:radial-gradient(ellipse at 28% 15%,#fbfdff,#e3eff1 60%,#f4ead3);border-radius:24px;border:1px solid #fff;box-shadow:0 12px 35px #527d8b0b;overflow:hidden}
+#division-scene{display:block;width:100%;height:auto;overflow:visible}
+.cell-rim{fill:url(#cytoplasm);stroke:#79a8b7;stroke-width:5;stroke-opacity:.6}
+.cell-inner{fill:none;stroke:#fff;stroke-width:1.8;stroke-opacity:.85}
+#cell-1 .cell-rim,#cell-3 .cell-rim{stroke:#3e8098;stroke-opacity:.95;stroke-width:5.5}
+body:has(.division-lab) .page-intro{margin:4px 0 16px}
+body:has(.division-lab) .page-intro .eyebrow{display:none}
+body:has(.division-lab) .page-intro h1{font-size:28px;margin:0 0 5px}
+body:has(.division-lab) .page-intro p{font-size:12px;margin:0}
+#nuclei ellipse{fill:url(#nucleoplasm);stroke:#8399b7;stroke-width:2;stroke-dasharray:5 4}
+#equators path{fill:none;stroke:#8faaa9;stroke-width:1.5;stroke-dasharray:6 7}
+.spindle-fiber{fill:none;stroke:#beab71;stroke-width:2;stroke-linecap:round}
+.spindle-pole circle{fill:#e6d9b5;stroke:#b59a58;stroke-width:1.5}
+.spindle-pole path{stroke:#fff8df;stroke-width:2}
+.chromatid-shadow{fill:none;stroke:#46788c;stroke-width:19;stroke-opacity:.1;stroke-linecap:round;transform:translate(1px,3px)}
+.chromatid-body{fill:none;stroke-width:13;stroke-linecap:round;stroke-linejoin:round}
+.chromatid-shine{fill:none;stroke:#fff;stroke-width:3;stroke-opacity:.45;stroke-linecap:round;transform:translate(-2px,-1px)}
+.kinetochore{fill:#fff6d7;stroke:#6a7990;stroke-width:1.5}
+.allele-label{font:500 18px 'Avenir Next',sans-serif;fill:#36566a;paint-order:stroke;stroke:#f5faf9;stroke-width:4px;stroke-linejoin:round}
+#division-callout{pointer-events:none}
+#division-callout path{fill:none;stroke:#6a8b99;stroke-width:1.3}
+#division-callout circle{fill:#6a8b99}
+#division-callout text{font:18px -apple-system,'PingFang SC',sans-serif;fill:#426476;paint-order:stroke;stroke:#edf5f5;stroke-width:5px;stroke-linejoin:round}
+#cell-scope-label{font:16px -apple-system,'PingFang SC',sans-serif;fill:#577986;letter-spacing:.3px}
+.division-key{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:0 16px 14px;font-size:10px;color:#557383}
+.division-key>span{display:flex;align-items:center;gap:5px;white-space:nowrap}
+.division-key i{display:block;width:7px;height:7px;border-radius:50%}
+.division-key .maternal{background:#3d92bf}.division-key .paternal{background:#d79c51}
+.division-key button{min-height:44px;padding:4px 9px;color:#466f83;border-radius:8px;background:#f8fbf77d;font-size:11px}
+.division-phase{padding:22px 0 17px;position:relative}
+.division-phase>span{font-size:10px;letter-spacing:1px;color:#6b8791;float:right;padding-top:7px;font-variant-numeric:tabular-nums}
+.division-phase h2{font-size:25px;font-weight:500;letter-spacing:-.6px;padding-right:60px;line-height:1.3;margin:0 0 9px}
+.division-phase p{font-size:13px;line-height:1.8;color:#506e7a;margin:0;min-height:24px}
+.division-counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:14px 0;border-top:1px solid #cfdfe1;border-bottom:1px solid #cfdfe1;background:none}
+.division-counts>div{display:flex;flex-direction:column;align-items:center;border-right:1px solid #dce3df;gap:6px}.division-counts>div:last-child{border:0}
+.division-counts strong{font-size:33px;font-weight:450;line-height:1.1;font-variant-numeric:tabular-nums}
+.division-counts span{font-size:10px;color:#63808a}.division-count-note{font-size:10px;color:#6d8186;line-height:1.8;margin:11px 0 16px;min-height:36px}
+.division-controls{display:grid;grid-template-columns:44px 1fr 44px 44px;gap:8px;margin-top:14px}
+.division-controls button{min-height:48px;border:1px solid #cddcdf;border-radius:12px;color:#386781;background:#fffdf8;font-size:18px}
+.division-controls .division-play{background:#306d8d;color:#fff;border-color:#306d8d;font-size:13px;font-weight:550}
+.division-controls button:last-child{font-size:12px}.division-controls button:disabled{opacity:.4}
+.division-timeline-label{display:flex;justify-content:space-between;font-size:10px;color:#64818e;line-height:1.7;margin-top:20px}
+#division-timeline{display:block;width:100%;height:44px;accent-color:#4c92ba;cursor:ew-resize;margin:1px 0;touch-action:pan-y}
+.division-chapters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:22px}
+.division-chapters button{flex:1 0 21%;min-height:44px;padding:5px 7px;border:1px solid #d8e2e2;border-radius:9px;font-size:11px;color:#5d7b89;background:#ffffff7a;white-space:nowrap}
+.division-chapters button[aria-current=step]{background:#e1edf0;border-color:#7ba5b7;color:#2c607b}
+.division-notes{border-top:1px solid #d5e0dd;padding-top:5px}.division-notes summary{min-height:48px;padding:12px 0;color:#416a7f;font-size:13px;cursor:pointer}
+.division-notes p{font-size:12px;line-height:1.9;color:#607883}.division-notes button{min-height:44px;border:1px solid #ccd9dd;border-radius:10px;padding:8px 12px;color:#3a7088;background:#fffdf5;font-size:12px;margin:8px 0}
+@media(max-width:370px){.division-viewport{margin:0 -10px}.division-topline{letter-spacing:0}.division-controls{grid-template-columns:44px 1fr 44px 44px;gap:5px}.division-phase h2{font-size:23px}.division-key{padding:0 10px 10px;gap:5px}}
+@media(prefers-reduced-motion:reduce){.division-lab *{transition:none!important}}

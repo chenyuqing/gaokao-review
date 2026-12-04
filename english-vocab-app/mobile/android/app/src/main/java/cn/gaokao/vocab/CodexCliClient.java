@@ -53,7 +53,7 @@ final class CodexCliClient {
     public JSONObject chat(JSONArray messages, JSONArray tools) throws Exception {
         if (!BuildConfig.INCLUDES_CODEX) throw new IOException("Codex CLI 未包含在普通版中，请安装含 CLI 的完整版，或在模型设置中选择 Responses / Chat Completions");
         if (!available(context)) throw new IOException("Codex CLI 不支持当前设备架构，请使用含对应 64 位组件的版本");
-        if (tools.length() != 0) throw new IOException("Codex CLI 英语助教不开放应用工具");
+        for (int i = 0; i < tools.length(); i++) if (!"generate_learning_images".equals(tools.getJSONObject(i).getJSONObject("function").getString("name"))) throw new IOException("Codex CLI requested an unsupported application tool");
         if (cancelled) throw new InterruptedException();
         File root = Files.createTempDirectory(context.getCacheDir().toPath(), "codex-").toFile();
         try {

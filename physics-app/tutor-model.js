@@ -73,11 +73,13 @@ const PhysicsTutorModel = (() => {
     if(new TextEncoder().encode(JSON.stringify(body)).length>8*1024*1024)throw Error('本次上下文过大，请减少附带内容。');
     return body;
   }
-  async function run(profile,messages,context,signal){
+  async function run(profile,messages,context,signal,imageTools=false){
     const body=await buildBody(profile,messages,context,signal);
     if(signal.aborted)throw Error('已停止');
-    const result=await TutorTransport.request(profile,body,signal);
+    const result=await TutorTransport.request(profile,imageTools?TutorImages.toolBody(body,profile.protocol):body,signal);
     if(signal.aborted)throw Error('已停止');
+    const imageReply=imageTools?TutorImages.toolReply(result,profile.protocol):null;
+    if(imageReply){if(imageReply.otherCalls.length)throw Error('模型请求了未知工具');return imageReply;}
     return parse(result.raw,result.format,profile.protocol);
   }
   return {run,buildBody};

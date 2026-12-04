@@ -31,6 +31,8 @@ public final class ReviewActivity extends Activity {
     private static final String START = "https://" + HOST + "/index.html";
     private WebView review;
     private TutorBridge tutor;
+    private ImageExport imageExport;
+    void saveImage(String data, java.util.function.BiConsumer<Boolean,String> reply){runOnUiThread(()->{if(imageExport==null)imageExport=new ImageExport(this);imageExport.start(data,reply);});}
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
@@ -137,10 +139,15 @@ public final class ReviewActivity extends Activity {
         });
     }
 
+    @Override protected void onActivityResult(int request,int result,android.content.Intent data){
+        super.onActivityResult(request,result,data);
+        if(request==ImageExport.REQUEST&&imageExport!=null)imageExport.result(result,data);
+    }
     @Override public void onDestroy() {
         ((FrameLayout) review.getParent()).removeView(review);
         tutor.close();
         review.destroy();
+        if(imageExport!=null)imageExport.close();
         super.onDestroy();
     }
 }

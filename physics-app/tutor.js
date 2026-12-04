@@ -26,13 +26,16 @@ const PhysicsTutor = (() => {
     config = value;
   }
 
+  const images = typeof TutorImages === 'undefined' ? null : TutorImages.create({storage, chatProtocol:()=>current()?.protocol, textBusy:()=>Boolean(active), draft:()=>draft, clearDraft:()=>{draft='';}, context:()=>[context.text,chat.filter(m=>m.role==='assistant'&&!m.generatedImage).at(-1)?.content].filter(Boolean).join('\n'), append:m=>{chat.push(m);}, messages:()=>chat, persona:()=>persona, refresh:()=>redraw(), settings:()=>showSettings()});
+  function modelSwitch() {const p=current();return '<div class="tutor-model-switch"><label for="tutor-chat-group">对话模型组<select id="tutor-chat-group">'+(!p?option('','选择或配置对话端点',true):'')+config.profiles.map(x=>option(x.id,x.name+' · '+x.model+' · '+new URL(x.baseUrl).host,x.id===config.active)).join('')+'</select></label><small class="model-endpoint">'+esc(p?.baseUrl||'在模型设置中添加不同端点的模型组')+'</small></div>';}
+
   function header() {
     return '<header class="tutor-head"><span class="tutor-avatar' + (active ? ' is-thinking' : '') + '">' +
       '<img class="scientist" src="' + TutorPersonas.avatar(visiblePersona(), 'physics') + '" alt="" aria-hidden="true">' +
       (active ? '<span class="thinking-dots" aria-hidden="true"><i></i><i></i><i></i></span>' : '') +
       '</span><div class="tutor-head-copy"><p class="eyebrow">物理学习助手</p><h1>高考物理助教</h1>' +
       '<p class="tutor-persona-name">' + TutorPersonas.get(visiblePersona()).name + '</p>' +
-      '<p role="status">' + esc(active ? '助教正在思考…' : current()?.name || '先配置你的模型') + '</p></div>' +
+      '<p role="status">' + esc(active ? (images?.busy() ? '正在生成图片…' : '助教正在思考…') : current()?.name || '先配置你的模型') + '</p></div>' +
       '<button type="button" data-tutor="settings">模型设置</button></header>';
   }
 
@@ -46,11 +49,11 @@ const PhysicsTutor = (() => {
   }
 
   function conversation() {
-    const rows = chat.map(message => '<article class="tutor-bubble ' + message.role + '"><small>' +
+    const rows = chat.map((message, messageIndex) => '<article class="tutor-bubble ' + message.role + '"><small>' +
       (message.role === 'user' ? '我' : TutorPersonas.get(message.persona).name) + '</small>' +
       (message.context ? '<details class="tutor-message-context"><summary>附带页面：' + esc(message.contextTitle) +
         '</summary><div class="tutor-context-detail">' + esc(message.context) + '</div></details>' : '') +
-      '<div class="tutor-bubble-content">' + TutorRender.render(message.content) + '</div></article>').join('');
+      '<div class="tutor-bubble-content">' + TutorRender.render(message.content) + '</div>' + (images?.message(message,messageIndex)||'') + '</article>').join('');
     return '<div class="tutor-thread" aria-busy="' + Boolean(active) + '">' + (rows ||
       '<div class="tutor-empty"><h2>卡住的这一步，一起想。</h2><p>' +
       (context.text ? '当前页面的内容已经带过来了。告诉我哪里没懂，我们从那里开始。' : '从一个概念、一个过程，或一道题开始。') + '</p>' +
@@ -58,10 +61,10 @@ const PhysicsTutor = (() => {
         '<button type="button" data-tutor="prompt" data-prompt="' + esc(prompt) + '">' + esc(prompt) + '</button>').join('') + '</div></div>') +
       '</div><p class="tutor-status" role="status">' + esc(active ? '' : status) + '</p>' +
       (failed && !active ? '<button type="button" class="secondary-button tutor-retry" data-tutor="retry">重试这次提问</button>' : '') +
-      '<form id="tutor-compose"><label for="tutor-question">你的问题</label>' +
+      '<form id="tutor-compose"><div class="tutor-compose-models">' + modelSwitch() + (images?.selector()||'') + '</div><label for="tutor-question">你的问题</label>' +
       '<textarea id="tutor-question" maxlength="8000" rows="3" placeholder="例如：这个过程该选哪个研究对象？">' + esc(draft) + '</textarea>' +
       (active ? '<button type="button" class="primary-button" data-tutor="stop">停止回答</button>' :
-        '<button type="submit" class="primary-button">' + (current() ? '发送问题' : '配置模型') + '</button>') + '</form>';
+        '<button type="submit" class="primary-button">' + (current() ? '发送问题' : '配置模型') + '</button>') + (images?.controls()||'') + '</form>';
   }
 
   function option(value, label, selected, disabled = false) {
@@ -93,7 +96,7 @@ const PhysicsTutor = (() => {
       '<p class="tutor-settings-note">' + (TutorTransport.native ? '密钥保存在本机安全存储中。' :
         '网页版密钥只在本次打开期间有效，服务商需允许跨域请求。') + '</p>' +
       '<p role="status"></p><button type="submit" class="primary-button">保存并使用</button>' +
-      (profile ? '<button type="button" class="secondary-button" data-tutor="delete">删除这组配置</button>' : '') + '</form>';
+      (profile ? '<button type="button" class="secondary-button" data-tutor="delete">删除这组配置</button>' : '') + '</form>' + (images?.settings()||'');
   }
 
   function view() {
@@ -106,12 +109,14 @@ const PhysicsTutor = (() => {
     back = goBack;
     if (bound) return;
     bound = true;
+    images?.bind(root);
     TutorSettings.bind(root,()=>config.profiles);
     TutorRender.bind(root);
     root.addEventListener('input', event => {
       if (event.target.id === 'tutor-question') draft = event.target.value;
     });
     root.addEventListener('change', event => {
+      if (event.target.id === 'tutor-chat-group') {try {save({...config,active:event.target.value});selectedProfile=event.target.value;status='已切换对话模型组，下次发送使用新端点';}catch(_){status='切换未保存，请检查存储';}redraw();return;}
       if (event.target.id === 'tutor-pick') { selectedProfile = event.target.value; redraw(); }
     });
     root.addEventListener('submit', async event => {
@@ -188,7 +193,8 @@ const PhysicsTutor = (() => {
       if (key) await TutorTransport.deleteKey(profile);
       throw error;
     }
-    if (key && old) await TutorTransport.deleteKey(old);
+    if (old && old.keyRef !== profile.keyRef) await TutorTransport.deleteKey(old);
+    if (failed?.profile.id === old?.id) failed = null;
     selectedProfile = profile.id;
     settings = false;
     status = '';
@@ -198,6 +204,7 @@ const PhysicsTutor = (() => {
   async function deleteProfile() {
     const profile = config.profiles.find(item => item.id === document.querySelector('#tutor-pick')?.value);
     if (!profile) return;
+    if (failed?.profile.id === profile.id) failed = null;
     try {
       await TutorTransport.deleteKey(profile);
       const remaining = config.profiles.filter(item => item.id !== profile.id);
@@ -210,16 +217,16 @@ const PhysicsTutor = (() => {
   }
 
   async function ask(retry) {
-    if (active) return;
+    if (active || images?.busy()) return;
     const profile = current();
-    if (!profile) return showSettings();
+    if (!profile && !retry) return showSettings();
     if (!retry) {
       const question = draft.trim();
       if (!question) return;
       failed = null;
       chat.push({role: 'user', content: question, context: context.text, contextTitle: context.title, image:context.image?{...context.image}:null});
       draft = '';
-      failed = {messages: chat.slice(-30), context: context.text, persona};
+      failed = {messages: chat.slice(-30), context: context.text, persona, profile:{...profile}, imageProfile:images?.snapshot()};
     }
     const turn = failed;
     if (!turn) return;
@@ -228,9 +235,11 @@ const PhysicsTutor = (() => {
     status = '助教正在思考…';
     redraw();
     try {
-      const answer = await PhysicsTutorModel.run({...profile, persona: turn.persona}, turn.messages, turn.context, controller.signal);
-      chat.push({role: 'assistant', content: answer, persona: turn.persona});
-      if(chat.length>30)chat=chat.slice(-30);
+      const answer = await PhysicsTutorModel.run({...turn.profile, persona: turn.persona}, turn.messages, turn.context, controller.signal, Boolean(turn.imageProfile));
+      if (answer?.imageRequests) {
+        failed = null;
+        await images.fromAssistant(turn.imageProfile, answer.imageRequests, controller.signal);
+      } else chat.push({role: 'assistant', content: answer, persona: turn.persona});
       failed = null;
       status = '';
     } catch (error) {

@@ -38,6 +38,8 @@ public final class ReviewActivity extends Activity {
     private WebView review;
     private android.webkit.ValueCallback<Uri[]> fileReply;
     private TutorBridge tutor;
+    private ImageExport imageExport;
+    void saveImage(String data, java.util.function.BiConsumer<Boolean,String> reply){runOnUiThread(()->{if(imageExport==null)imageExport=new ImageExport(this);imageExport.start(data,reply);});}
     private ProgressExport progressExport;
     private boolean preparingExport;
     private java.util.function.BiConsumer<Boolean, String> exportReply;
@@ -157,6 +159,7 @@ public final class ReviewActivity extends Activity {
 
     @Override protected void onActivityResult(int request, int result, Intent data) {
         super.onActivityResult(request, result, data);
+        if(request==ImageExport.REQUEST){if(imageExport!=null)imageExport.result(result,data);return;}
         if (request == 702) {
             if (fileReply != null) {
                 fileReply.onReceiveValue(result == RESULT_OK && data != null && data.getData() != null ? new Uri[]{data.getData()} : null);
@@ -288,6 +291,7 @@ public final class ReviewActivity extends Activity {
         if (fileReply != null) { fileReply.onReceiveValue(null); fileReply = null; }
         exportReply = null;
         review.destroy();
+        if(imageExport!=null)imageExport.close();
         super.onDestroy();
     }
 }

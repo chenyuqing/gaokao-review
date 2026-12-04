@@ -29,9 +29,9 @@ def digest(file):
 report = []
 certificates = set()
 for flavor in ("standard", "codex"):
-    apk = args.packages / f"gaokao-physics-0.1.1-{flavor}.apk"
+    apk = args.packages / f"gaokao-physics-0.2.0-{flavor}.apk"
     metadata = subprocess.check_output([str(tools / "aapt"), "dump", "badging", str(apk)], text=True)
-    assert "name='cn.gaokao.physics' versionCode='2' versionName='0.1.1'" in metadata
+    assert "name='cn.gaokao.physics' versionCode='3' versionName='0.2.0'" in metadata
     assert "application-label:'高考物理'" in metadata and "sdkVersion:'26'" in metadata
     signature = subprocess.check_output([str(tools / "apksigner"), "verify", "--print-certs", str(apk)], text=True)
     cert = re.search(r"certificate SHA-256 digest: ([0-9a-f]+)", signature).group(1)

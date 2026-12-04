@@ -37,7 +37,7 @@ class Server(SimpleHTTPRequestHandler):
             if not 0<length<=8388608:raise ValueError('请求大小不正确')
             request=json.loads(self.rfile.read(length));base=request['baseUrl'];url=urlsplit(base)
             if url.scheme not in ('http','https')or not local_host(url.hostname)or url.username or url.password or url.query or url.fragment:raise ValueError('预览中转仅支持本机或局域网地址')
-            op=request.get('op');suffix='/models' if op=='models' else '/responses' if request.get('protocol')=='responses' else '/chat/completions'
+            op=request.get('op');suffix='/models' if op=='models' else '/images/generations' if request.get('protocol')=='images' else '/responses' if request.get('protocol')=='responses' else '/chat/completions'
             if op not in ('models','request'):raise ValueError('未知请求')
             headers={'Accept':'application/json, text/event-stream'};key=request.get('key','')
             if key:
@@ -48,8 +48,9 @@ class Server(SimpleHTTPRequestHandler):
             req=urllib.request.Request(base.rstrip('/')+suffix,data=data,headers=headers,method='GET' if op=='models' else 'POST')
             opener=urllib.request.build_opener(NoRedirect,urllib.request.ProxyHandler({}))
             with opener.open(req,timeout=25 if op=='models' else 240) as response:
-                data=response.read(8388609)
-                if len(data)>8388608:raise ValueError('服务响应过大')
+                limit=33554432 if request.get('protocol')=='images' else 8388608
+                data=response.read(limit+1)
+                if len(data)>limit:raise ValueError('服务响应过大')
                 self.send_bytes(response.status,data,response.headers.get('Content-Type','application/json'))
         except urllib.error.HTTPError as e:self.send_bytes(e.code,json.dumps({'error':f'模型服务 HTTP {e.code}'},ensure_ascii=False).encode())
         except (ValueError,KeyError):self.send_bytes(400,b'{"error":"Invalid local gateway request"}')

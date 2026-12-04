@@ -32,6 +32,7 @@ final class TutorBridge {
     }
     static final class Job {
         volatile boolean stopped;
+        int responseLimit=8_388_608;
         volatile HttpURLConnection http;
         volatile CodexCliClient cli;
         void cancel(){stopped=true;if(http!=null)http.disconnect();if(cli!=null)cli.cancel();}
@@ -69,7 +70,7 @@ final class TutorBridge {
         try {
             JSONObject m=new JSONObject(raw);String id=m.getString("id");
             if(!id.matches("[0-9a-f]{32}"))return;
-            if(raw.length()>12_582_912){reply(id,null,"本次上下文过大，请减少附带内容");return;}
+            if(raw.length()>("saveImage".equals(m.optString("op"))?23_000_000:12_582_912)){reply(id,null,"本次上下文过大，请减少附带内容");return;}
             if("cancel".equals(m.optString("op"))){Job job=jobs.get(m.optString("target"));if(job!=null)job.cancel();return;}
             if("shareProgress".equals(m.optString("op"))||"shareRawProgress".equals(m.optString("op"))){
                 String json=m.getString("json");
@@ -78,6 +79,9 @@ final class TutorBridge {
                 catch(IOException error){reply(id,null,error.getMessage());return;}
                 context.shareProgress(json,rawExport,(saved,error)->{try{reply(id,new JSONObject().put("shared",saved),error);}catch(Exception ignored){}});
                 return;
+            }
+            if("saveImage".equals(m.optString("op"))){
+                context.saveImage(m.getString("dataUrl"),(saved,error)->{try{reply(id,new JSONObject().put("shared",saved),error);}catch(Exception ignored){}});return;
             }
             Job job=new Job();jobs.put(id,job);
             workers.execute(()->{
@@ -97,6 +101,17 @@ final class TutorBridge {
             return new JSONObject().put("version",info.versionName).put("build",String.valueOf(build)).put("platform","Android");
         }
         if("capabilities".equals(op))return new JSONObject().put("cli",CodexCliClient.available(context));
+        if("downloadImage".equals(op)){
+            URL imageURL=new URL(m.getString("url"));if(!"https".equals(imageURL.getProtocol())||imageURL.getUserInfo()!=null)throw new IOException("图片下载地址无效");
+            HttpURLConnection conn=(HttpURLConnection)imageURL.openConnection();job.http=conn;
+            conn.setInstanceFollowRedirects(false);conn.setConnectTimeout(20000);conn.setReadTimeout(60000);
+            if(job.stopped)throw new InterruptedException();
+            int code=conn.getResponseCode();if(code<200||code>=300)throw new IOException("图片下载失败 HTTP "+code);
+            if(conn.getContentLengthLong()>16_777_216)throw new IOException("图片超过16 MB");
+            ByteArrayOutputStream out=new ByteArrayOutputStream();
+            try(InputStream in=conn.getInputStream()){byte[] buffer=new byte[8192];int n;while((n=in.read(buffer))!=-1){if(job.stopped)throw new IOException("已停止");if(out.size()+n>16_777_216)throw new IOException("图片超过16 MB");out.write(buffer,0,n);}}
+            return new JSONObject().put("base64",Base64.encodeToString(out.toByteArray(),Base64.NO_WRAP));
+        }
         JSONObject p=m.getJSONObject("profile");
         String ref=p.getString("keyRef"),base=Endpoint.base(p.getString("baseUrl"));
         if(!ref.matches("[a-f0-9]{32}")||job.stopped)throw new IOException();
@@ -126,11 +141,12 @@ final class TutorBridge {
             JSONObject result=job.cli.chat(body.getJSONArray("messages"),body.getJSONArray("tools"));
             return new JSONObject().put("raw",result.toString()).put("format","cli");
         }
-        if(!"responses".equals(protocol)&&!"chat_completions".equals(protocol))throw new IOException();
-        HttpURLConnection conn=(HttpURLConnection)new URL(base+("responses".equals(protocol)?"/responses":"/chat/completions")).openConnection();
+        if(!"responses".equals(protocol)&&!"chat_completions".equals(protocol)&&!"images".equals(protocol))throw new IOException();
+        HttpURLConnection conn=(HttpURLConnection)new URL(base+("images".equals(protocol)?"/images/generations":"responses".equals(protocol)?"/responses":"/chat/completions")).openConnection();
         job.http=conn;
         if(job.stopped)throw new InterruptedException();
-        conn.setInstanceFollowRedirects(false);conn.setConnectTimeout(20000);conn.setReadTimeout(120000);
+        conn.setInstanceFollowRedirects(false);conn.setConnectTimeout(20000);conn.setReadTimeout("images".equals(protocol)?300000:120000);
+        job.responseLimit="images".equals(protocol)?33_554_432:8_388_608;
         conn.setDoOutput(true);conn.setRequestMethod("POST");
         if(!token.isEmpty())conn.setRequestProperty("Authorization","Bearer "+token);conn.setRequestProperty("Content-Type","application/json");
         conn.setRequestProperty("Accept","text/event-stream, application/json");
@@ -159,7 +175,7 @@ final class TutorBridge {
         ByteArrayOutputStream out=new ByteArrayOutputStream();
         try(InputStream in=conn.getInputStream()){
             byte[] bytes=new byte[8192];int n;
-            while((n=in.read(bytes))!=-1){if(job.stopped)throw new IOException("已停止");if(out.size()+n>8_388_608)throw new IOException("模型回答超过 8 MB，请缩小提问范围");out.write(bytes,0,n);}
+            while((n=in.read(bytes))!=-1){if(job.stopped)throw new IOException("已停止");if(out.size()+n>job.responseLimit)throw new IOException("模型响应过大，请减小输出");out.write(bytes,0,n);}
         }
         return out.toString("UTF-8");
     }

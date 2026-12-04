@@ -29,7 +29,7 @@ public final class Endpoint {
         if (!scheme || uri.getHost() == null || uri.getRawUserInfo() != null || uri.getFragment() != null || uri.getQuery() != null) {
             throw new IllegalArgumentException("请填写 HTTPS 或本机、局域网 HTTP 地址，不要包含密钥、查询参数或锚点");
         }
-        for(String suffix:new String[]{"/chat/completions","/responses","/models"}){
+        for(String suffix:new String[]{"/chat/completions","/responses","/models","/images/generations"}){
             if(clean.endsWith(suffix)){clean=clean.substring(0,clean.length()-suffix.length());break;}
         }
         return clean;

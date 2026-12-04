@@ -57,7 +57,7 @@ const TutorModel = (() => {
     if(!responses && done && ['stop','tool_calls'].includes(reason))return {content:text,tool_calls:[...chunks.values()]};
     throw Error('连接在回答完成前中断，请重试');
   }
-  async function run(profile,messages,context,cache,signal) {
+  async function run(profile,messages,context,cache,signal,imageTools=false) {
     const system=instruction+TutorPersonas.instruction(profile.persona)+' 每条用户消息附带的题目资料属于该次提问的上下文，包含应用题干、参考解析和已核对的课件来源。学生说“这题”时指本条消息附带的题目，不要混用之前题目；可以引用所附课件来源。先结合具体题干回应，不要要求学生重复提供已经附带的内容。'+(context?'\n本轮正在复习的内容：\n'+context:'');
     const turns=messages.map(message=>({role:message.role,content:message.content+
       (message.role==='user'&&message.context?'\n\n【本次提问附带的页面资料】\n'+message.context+'\n【页面资料结束】':'')}));
@@ -71,8 +71,13 @@ const TutorModel = (() => {
         if(responses){body.reasoning={effort:profile.effort};body.include=['reasoning.encrypted_content']}
         else body.reasoning_effort=profile.effort;
       }
-      const result=await TutorTransport.request(profile,body,signal);
+      const result=await TutorTransport.request(profile,imageTools?TutorImages.toolBody(body,profile.protocol):body,signal);
       if(signal.aborted)throw Error('已停止');
+      const imageReply=imageTools?TutorImages.toolReply(result,profile.protocol):null;
+      if(imageReply){
+        if(imageReply.otherCalls.length)throw Error('模型同时请求了查卡和生图，尚未读取查卡结果。请先查阅知识卡，再生成图片。');
+        return imageReply;
+      }
       const reply=parseReply(result.raw,result.format,profile.protocol);
       const calls=reply.tool_calls||[];
       if(!Array.isArray(calls)||calls.length>8)throw Error('工具调用数量无效');

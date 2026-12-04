@@ -39,6 +39,8 @@ public final class ReviewActivity extends Activity {
     private static final String START = "https://" + HOST + "/index.html";
     private WebView review;
     private TutorBridge tutor;
+    private ImageExport imageExport;
+    void saveImage(String data, java.util.function.BiConsumer<Boolean,String> reply){runOnUiThread(()->{if(imageExport==null)imageExport=new ImageExport(this);imageExport.start(data,reply);});}
     private ProgressExport progressExport;
     private boolean preparingExport;
     private java.util.function.BiConsumer<Boolean, String> exportReply;
@@ -158,6 +160,7 @@ public final class ReviewActivity extends Activity {
 
     @Override protected void onActivityResult(int request, int result, Intent data) {
         super.onActivityResult(request, result, data);
+        if(request==ImageExport.REQUEST){if(imageExport!=null)imageExport.result(result,data);return;}
         if (request == 702) {
             ValueCallback<Uri[]> reply = importReply; importReply = null;
             if (reply != null) {
@@ -292,6 +295,7 @@ public final class ReviewActivity extends Activity {
         tutor.close();
         exportReply = null;
         review.destroy();
+        if(imageExport!=null)imageExport.close();
         super.onDestroy();
     }
 }

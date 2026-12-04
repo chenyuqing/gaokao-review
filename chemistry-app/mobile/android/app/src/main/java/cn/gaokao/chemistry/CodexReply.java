@@ -32,7 +32,9 @@ final class CodexReply {
         Set<String> allowed = new HashSet<>();
         for (int i = 0; i < tools.length(); i++) allowed.add(tools.getJSONObject(i).getJSONObject("function").getString("name"));
         JSONArray normalized = new JSONArray(), calls = value.getJSONArray("tool_calls");
-        if (calls.length() > 8) throw new IOException("Codex CLI 单次请求过多工具，请缩小任务");
+        int otherCalls = 0;
+        for (int i = 0; i < calls.length(); i++) if (!"generate_learning_images".equals(calls.getJSONObject(i).optString("name"))) otherCalls++;
+        if (otherCalls > 8) throw new IOException("Codex CLI 单次查询过多，请缩小任务");
         for (int i = 0; i < calls.length(); i++) {
             JSONObject call = calls.getJSONObject(i);
             if (!(call.opt("name") instanceof String) || !allowed.contains(call.getString("name"))

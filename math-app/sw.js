@@ -1,4 +1,4 @@
-const CACHE_NAME = "gaokao-math-shell-v31";
+const CACHE_NAME = "gaokao-math-shell-v33";
 const APP_FILES = [
   "./",
   "index.html",
@@ -37,6 +37,8 @@ const APP_FILES = [
   "tutor-render.js",
   "tutor.js",
   "tutor-settings.js",
+  "tutor-images.js",
+  "tutor-images.css",
   "vendor/katex-0.19.1/fonts/KaTeX_AMS-Regular.woff2",
   "vendor/katex-0.19.1/fonts/KaTeX_Caligraphic-Bold.woff2",
   "vendor/katex-0.19.1/fonts/KaTeX_Caligraphic-Regular.woff2",

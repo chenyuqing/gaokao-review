@@ -1,6 +1,7 @@
 import Foundation
 import Security
 import WebKit
+import UIKit
 
 private final class NoRedirect: NSObject, URLSessionTaskDelegate {
     func urlSession(_ session: URLSession, task: URLSessionTask,
@@ -77,7 +78,7 @@ private final class NoRedirect: NSObject, URLSessionTaskDelegate {
     private var cliTasks = [String: Task<Void, Never>]()
     private lazy var session: URLSession = {
         let config = URLSessionConfiguration.ephemeral
-        config.timeoutIntervalForResource = 180
+        config.timeoutIntervalForResource = 300
         config.httpShouldSetCookies = false
         config.urlCredentialStorage = nil
         return URLSession(configuration: config, delegate: NoRedirect(), delegateQueue: nil)
@@ -93,6 +94,41 @@ private final class NoRedirect: NSObject, URLSessionTaskDelegate {
             var reply: [String: Any] = ["id": id, "result": result]
             reply["error"] = error
             frame.callAsyncJavaScript("window.tutorNativeEvent(reply)", arguments: ["reply": reply], in: nil, in: .page, completionHandler: nil)
+        }
+
+        if op == "downloadImage" {
+            guard let text = payload["url"] as? String, let imageURL = URL(string: text), imageURL.scheme == "https", imageURL.user == nil, imageURL.password == nil else { send(error: "图片地址无效"); return }
+            var request = URLRequest(url: imageURL); request.timeoutInterval = 60
+            // Deliberately no model credentials, cookies or referrer on image downloads.
+            let task = session.dataTask(with: request) { [weak self] data, response, error in
+                DispatchQueue.main.async {
+                    guard self?.requests.removeValue(forKey: id) != nil else { return }
+                    guard error == nil, let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode), let data, data.count <= 16_777_216,
+                          let image = UIImage(data: data), image.size.width * image.size.height <= 40_000_000 else { send(error: "图片下载失败、格式无效或超过16 MB"); return }
+                    send(["base64": data.base64EncodedString()])
+                }
+            }
+            requests[id] = task; task.resume(); return
+        }
+        if op == "saveImage" {
+            guard let text = payload["dataUrl"] as? String, text.count <= 22_369_700,
+                  let comma = text.firstIndex(of: ","), ["data:image/png;base64", "data:image/jpeg;base64", "data:image/webp;base64"].contains(String(text[..<comma])),
+                  let data = Data(base64Encoded: String(text[text.index(after: comma)...])), data.count <= 16_777_216,
+                  let image = UIImage(data: data), image.size.width * image.size.height <= 40_000_000,
+                  var presenter = frame.window?.rootViewController else { send(error: "无法保存这张图片"); return }
+            while let shown = presenter.presentedViewController { presenter = shown }
+            let ext = text.hasPrefix("data:image/jpeg") ? "jpg" : text.hasPrefix("data:image/webp") ? "webp" : "png"
+            let file = FileManager.default.temporaryDirectory.appendingPathComponent("西瓜助教-" + UUID().uuidString + "." + ext)
+            do { try data.write(to: file, options: .atomic) } catch { send(error: "图片保存准备失败"); return }
+            let share = UIActivityViewController(activityItems: [file], applicationActivities: nil)
+            share.excludedActivityTypes = [.saveToCameraRoll]
+            share.popoverPresentationController?.sourceView = frame
+            share.popoverPresentationController?.sourceRect = CGRect(x: frame.bounds.midX, y: frame.bounds.midY, width: 1, height: 1)
+            share.completionWithItemsHandler = { _, completed, _, error in
+                try? FileManager.default.removeItem(at: file)
+                send(["shared": completed], error: error == nil ? nil : "图片分享未完成")
+            }
+            presenter.present(share, animated: true); return
         }
         if op == "appInfo" {
             send(["version": Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "未知",
@@ -168,7 +204,7 @@ private final class NoRedirect: NSObject, URLSessionTaskDelegate {
             requests[id] = task; task.resume(); return
         }
         guard op == "request", let proto = profile["protocol"] as? String,
-              ["responses", "chat_completions", "codex_cli"].contains(proto), let body = payload["body"] as? [String: Any],
+              ["responses", "chat_completions", "codex_cli", "images"].contains(proto), let body = payload["body"] as? [String: Any],
               let bytes = try? JSONSerialization.data(withJSONObject: body), bytes.count <= 8_388_608 else {
             send(error: "模型请求格式无效或上下文超过 8 MB"); return
         }
@@ -177,7 +213,7 @@ private final class NoRedirect: NSObject, URLSessionTaskDelegate {
                 send(error: "Codex CLI 需要 HTTPS 和密钥；本地无密钥网关请选择 Chat Completions 或 Responses"); return
             }
             guard let model = profile["model"] as? String, let input = try? JSONValue(data: bytes),
-                  case .array(let messages) = input["messages"], case .array(let tools) = input["tools"], tools.isEmpty else {
+                  case .array(let messages) = input["messages"], case .array(let tools) = input["tools"], tools.allSatisfy({ $0["function"]["name"].string == "generate_learning_images" }) else {
                 send(error: "CLI 对话格式无效"); return
             }
             cliTasks[id] = Task { [weak self] in
@@ -193,8 +229,9 @@ private final class NoRedirect: NSObject, URLSessionTaskDelegate {
             return
         }
 
-        let endpoint = url.appendingPathComponent(proto == "responses" ? "responses" : "chat/completions")
+        let endpoint = url.appendingPathComponent(proto == "images" ? "images/generations" : proto == "responses" ? "responses" : "chat/completions")
         var request = URLRequest(url: endpoint)
+        request.timeoutInterval = proto == "images" ? 300 : 180
         request.httpMethod = "POST"
         request.httpBody = bytes
         if !key.isEmpty { request.setValue("Bearer " + key, forHTTPHeaderField: "Authorization") }
@@ -209,7 +246,7 @@ private final class NoRedirect: NSObject, URLSessionTaskDelegate {
                     Self.recordFailure(status: http.statusCode, message: message, profile: profile, body: body)
                     send(error: message); return
                 }
-                guard let data = data, data.count <= 4_194_304, let raw = String(data: data, encoding: .utf8) else {
+                guard let data = data, data.count <= (proto == "images" ? 33_554_432 : 4_194_304), let raw = String(data: data, encoding: .utf8) else {
                     send(error: "响应过大或格式无效"); return
                 }
                 send(["raw": raw, "format": http.mimeType == "text/event-stream" ? "sse" : "json"])

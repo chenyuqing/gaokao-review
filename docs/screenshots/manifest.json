@@ -196,5 +196,53 @@
     "title": "男助教风格",
     "description": "同一入口切回温雅耐心男助教。",
     "capture": "Chromium 390×844 窄屏网页，独立演示记录"
+  },
+  {
+    "path": "biology-app/docs/screenshots/home-sky.png",
+    "title": "今日学习",
+    "description": "从15分钟学习路线开始，优先安排到期复测与基础补强。",
+    "capture": "Chromium 390×844 窄屏网页，独立测试记录；2026-12-05"
+  },
+  {
+    "path": "biology-app/docs/screenshots/tree.png",
+    "title": "生物知识树",
+    "description": "9条主线连接36个方法节点，沿前置关系补齐理解。",
+    "capture": "Chromium 390×844 窄屏网页，独立测试记录；2026-12-05"
+  },
+  {
+    "path": "biology-app/docs/screenshots/practice.png",
+    "title": "答案与依据双检验",
+    "description": "先选结论，再说明依据；基础检验与迁移变式分别练习。",
+    "capture": "Chromium 390×844 窄屏网页，独立测试记录；2026-12-05"
+  },
+  {
+    "path": "biology-app/docs/screenshots/meiosis.png",
+    "title": "连续减数分裂",
+    "description": "观察同源与姐妹的分离，切换阶段并核对染色体和DNA计数。",
+    "capture": "Chromium 390×844 窄屏网页，独立测试记录；2026-12-05"
+  },
+  {
+    "path": "biology-app/docs/screenshots/photosynthesis.png",
+    "title": "光合与呼吸曲线",
+    "description": "拖动光强和呼吸参数，理解总光合、呼吸与净光合的关系。",
+    "capture": "Chromium 390×844 窄屏网页，独立测试记录；2026-12-05"
+  },
+  {
+    "path": "biology-app/docs/screenshots/review.png",
+    "title": "跨天复习与错因",
+    "description": "订正后隔天独立回忆，根据实际表现调整后续复习间隔。",
+    "capture": "Chromium 390×844 窄屏网页，独立测试记录；2026-12-05"
+  },
+  {
+    "path": "biology-app/docs/screenshots/model-switch.png",
+    "title": "输入框旁切换模型",
+    "description": "独立选择对话组与生图组，下一次提问使用新配置。",
+    "capture": "Chromium 390×844 窄屏网页，独立测试记录；2026-12-05"
+  },
+  {
+    "path": "biology-app/docs/screenshots/image-reply-live.png",
+    "title": "对话内生成学习图",
+    "description": "真实云生图结果可放大和保存；截图记录手动生图验证。",
+    "capture": "Chromium 390×844 窄屏网页，独立测试记录；2026-12-05"
   }
 ]

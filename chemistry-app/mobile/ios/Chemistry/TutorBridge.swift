@@ -1,6 +1,7 @@
 import Foundation
 import Security
 import WebKit
+import UIKit
 
 private final class NoRedirect: NSObject, URLSessionTaskDelegate {
     func urlSession(_ session: URLSession, task: URLSessionTask,
@@ -49,7 +50,7 @@ private final class NoRedirect: NSObject, URLSessionTaskDelegate {
     private var requests = [String: URLSessionDataTask]()
     private lazy var session: URLSession = {
         let config = URLSessionConfiguration.ephemeral
-        config.timeoutIntervalForResource = 180
+        config.timeoutIntervalForResource = 300
         config.httpShouldSetCookies = false
         config.urlCredentialStorage = nil
         return URLSession(configuration: config, delegate: NoRedirect(), delegateQueue: nil)
@@ -71,6 +72,41 @@ private final class NoRedirect: NSObject, URLSessionTaskDelegate {
             var reply: [String: Any] = ["id": id, "result": result]
             reply["error"] = error
             frame.callAsyncJavaScript("window.tutorNativeEvent(reply)", arguments: ["reply": reply], in: nil, in: .page, completionHandler: nil)
+        }
+
+        if op == "downloadImage" {
+            guard let text = m["url"] as? String, let imageURL = URL(string: text), imageURL.scheme == "https", imageURL.user == nil, imageURL.password == nil else { send(error: "图片地址无效"); return }
+            var request = URLRequest(url: imageURL); request.timeoutInterval = 60
+            // Deliberately no model credentials, cookies or referrer on image downloads.
+            let task = session.dataTask(with: request) { [weak self] data, response, error in
+                DispatchQueue.main.async {
+                    guard self?.requests.removeValue(forKey: id) != nil else { return }
+                    guard error == nil, let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode), let data, data.count <= 16_777_216,
+                          let image = UIImage(data: data), image.size.width * image.size.height <= 40_000_000 else { send(error: "图片下载失败、格式无效或超过16 MB"); return }
+                    send(["base64": data.base64EncodedString()])
+                }
+            }
+            requests[id] = task; task.resume(); return
+        }
+        if op == "saveImage" {
+            guard let text = m["dataUrl"] as? String, text.count <= 22_369_700,
+                  let comma = text.firstIndex(of: ","), ["data:image/png;base64", "data:image/jpeg;base64", "data:image/webp;base64"].contains(String(text[..<comma])),
+                  let data = Data(base64Encoded: String(text[text.index(after: comma)...])), data.count <= 16_777_216,
+                  let image = UIImage(data: data), image.size.width * image.size.height <= 40_000_000,
+                  var presenter = frame.window?.rootViewController else { send(error: "无法保存这张图片"); return }
+            while let shown = presenter.presentedViewController { presenter = shown }
+            let ext = text.hasPrefix("data:image/jpeg") ? "jpg" : text.hasPrefix("data:image/webp") ? "webp" : "png"
+            let file = FileManager.default.temporaryDirectory.appendingPathComponent("西瓜助教-" + UUID().uuidString + "." + ext)
+            do { try data.write(to: file, options: .atomic) } catch { send(error: "图片保存准备失败"); return }
+            let share = UIActivityViewController(activityItems: [file], applicationActivities: nil)
+            share.excludedActivityTypes = [.saveToCameraRoll]
+            share.popoverPresentationController?.sourceView = frame
+            share.popoverPresentationController?.sourceRect = CGRect(x: frame.bounds.midX, y: frame.bounds.midY, width: 1, height: 1)
+            share.completionWithItemsHandler = { _, completed, _, error in
+                try? FileManager.default.removeItem(at: file)
+                send(["shared": completed], error: error == nil ? nil : "图片分享未完成")
+            }
+            presenter.present(share, animated: true); return
         }
         if op == "appInfo" {
             send(["version": Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "未知",
@@ -132,7 +168,7 @@ private final class NoRedirect: NSObject, URLSessionTaskDelegate {
             }
             requests[id] = task; task.resume(); return
         }
-        guard op == "request", let proto = p["protocol"] as? String, ["responses","chat_completions","codex_cli"].contains(proto),
+        guard op == "request", let proto = p["protocol"] as? String, ["responses","chat_completions","codex_cli","images"].contains(proto),
               let body = m["body"] as? [String: Any], let bytes = try? JSONSerialization.data(withJSONObject: body)
         else { send(error: "无法识别该模型请求"); return }
 
@@ -154,8 +190,9 @@ private final class NoRedirect: NSObject, URLSessionTaskDelegate {
             }
             return
         }
-        let endpoint = url.appendingPathComponent(proto == "responses" ? "responses" : "chat/completions")
+        let endpoint = url.appendingPathComponent(proto == "images" ? "images/generations" : proto == "responses" ? "responses" : "chat/completions")
         var req = URLRequest(url: endpoint)
+        req.timeoutInterval = proto == "images" ? 300 : 180
         req.httpMethod = "POST"; req.httpBody = bytes
         if !key.isEmpty { req.setValue("Bearer " + key, forHTTPHeaderField: "Authorization") }
         req.setValue("application/json", forHTTPHeaderField: "Content-Type")
@@ -165,7 +202,7 @@ private final class NoRedirect: NSObject, URLSessionTaskDelegate {
                 guard self?.requests.removeValue(forKey: id) != nil else { return }
                 guard error == nil, let http = response as? HTTPURLResponse else { send(error: "网络连接失败或超时"); return }
                 guard (200..<300).contains(http.statusCode) else { send(error: Self.serviceError(status: http.statusCode, data: data, key: key)); return }
-                guard let data = data, data.count <= 4194304, let raw = String(data: data, encoding: .utf8) else { send(error: "响应过大或格式无效"); return }
+                guard let data = data, data.count <= (proto == "images" ? 33_554_432 : 4_194_304), let raw = String(data: data, encoding: .utf8) else { send(error: "响应过大或格式无效"); return }
                 send(["raw": raw, "format": http.mimeType == "text/event-stream" ? "sse" : "json"])
             }
         }

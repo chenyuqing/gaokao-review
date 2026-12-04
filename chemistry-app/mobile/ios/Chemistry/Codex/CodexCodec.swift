@@ -22,7 +22,7 @@ enum CodexCodec {
         guard raw.utf8.count <= 2_097_152 else { throw FAError("Codex CLI 回答超过 2 MB") }
         let value: JSONValue
         do { value = try JSONValue(json: raw) } catch { throw FAError("Codex CLI 没有返回有效结构化回答，请确认模型支持 JSON Schema") }
-        guard case .string(let text) = value["content"], case .array(let requested) = value["tool_calls"], requested.count <= 8 else { throw FAError("Codex CLI 返回的回答或工具格式不完整") }
+        guard case .string(let text) = value["content"], case .array(let requested) = value["tool_calls"], requested.filter({ $0["name"].string != "generate_learning_images" }).count <= 8 else { throw FAError("Codex CLI 返回的回答或工具格式不完整") }
         let allowed = Set(tools.map { $0["function"]["name"].string })
         let calls = try requested.map { item -> JSONValue in
             guard case .string(let name) = item["name"], allowed.contains(name),

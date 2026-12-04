@@ -1,0 +1,302 @@
+// !$*UTF8*$!
+{
+  "archiveVersion" = 1;
+  "classes" = {
+  };
+  "objectVersion" = 56;
+  "objects" = {
+    "000000000000000000000080" = {isa = PBXNativeTarget; buildConfigurationList = "000000000000000000000082"; buildPhases = ("000000000000000000000085"); buildRules = (); dependencies = ("000000000000000000000088"); name = BiologyRuntimeTests; productName = BiologyRuntimeTests; productReference = "000000000000000000000081"; productType = "com.apple.product-type.bundle.unit-test";};
+    "000000000000000000000081" = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BiologyRuntimeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR;};
+    "000000000000000000000082" = {isa = XCConfigurationList; buildConfigurations = ("000000000000000000000083", "000000000000000000000084"); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+    "000000000000000000000085" = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = ("000000000000000000000087"); runOnlyForDeploymentPostprocessing = 0;};
+    "000000000000000000000086" = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/BiologyRuntimeTests.swift; sourceTree = SOURCE_ROOT;};
+    "000000000000000000000087" = {isa = PBXBuildFile; fileRef = "000000000000000000000086";};
+    "000000000000000000000088" = {isa = PBXTargetDependency; target = "000000000000000000000004"; targetProxy = "000000000000000000000089";};
+    "000000000000000000000089" = {isa = PBXContainerItemProxy; containerPortal = "000000000000000000000001"; proxyType = 1; remoteGlobalIDString = "000000000000000000000004"; remoteInfo = BiologyReview;};
+    "000000000000000000000083" = {isa = XCBuildConfiguration; buildSettings = { BUNDLE_LOADER = "$(TEST_HOST)"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BiologyReview.app/BiologyReview"; PRODUCT_BUNDLE_IDENTIFIER = cn.gaokao.biology.tests; PRODUCT_NAME = BiologyRuntimeTests; GENERATE_INFOPLIST_FILE = YES; CODE_SIGN_STYLE = Automatic; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Debug;};
+    "000000000000000000000084" = {isa = XCBuildConfiguration; buildSettings = { BUNDLE_LOADER = "$(TEST_HOST)"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BiologyReview.app/BiologyReview"; PRODUCT_BUNDLE_IDENTIFIER = cn.gaokao.biology.tests; PRODUCT_NAME = BiologyRuntimeTests; GENERATE_INFOPLIST_FILE = YES; CODE_SIGN_STYLE = Automatic; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Release;};
+
+    "000000000000000000000001" = {
+      "isa" = "PBXProject";
+      "attributes" = {
+        "LastUpgradeCheck" = "2700";
+        "TargetAttributes" = {
+          "000000000000000000000004" = {
+            "CreatedOnToolsVersion" = "27.2";
+          };
+          "000000000000000000000050" = {
+            "CreatedOnToolsVersion" = "27.2";
+            "TestTargetID" = "000000000000000000000004";
+          };
+        };
+      };
+      "buildConfigurationList" = "000000000000000000000015";
+      "compatibilityVersion" = "Xcode 14.0";
+      "developmentRegion" = "zh-Hans";
+      "hasScannedForEncodings" = 0;
+      "knownRegions" = ("zh-Hans", "Base", "en");
+      "mainGroup" = "000000000000000000000002";
+      "productRefGroup" = "000000000000000000000003";
+      "projectDirPath" = "";
+      "projectRoot" = "";
+      "targets" = ("000000000000000000000004", "000000000000000000000050", "000000000000000000000080");
+    };
+    "000000000000000000000002" = {
+      "isa" = "PBXGroup";
+      "children" = ("000000000000000000000086", "000000000000000000000005", "000000000000000000000100", "00000000000000000000001B", "000000000000000000000056", "000000000000000000000003");
+      "sourceTree" = "<group>";
+    };
+    "000000000000000000000003" = {
+      "isa" = "PBXGroup";
+      "children" = ("000000000000000000000006", "000000000000000000000051", "000000000000000000000081");
+      "name" = "Products";
+      "sourceTree" = "<group>";
+    };
+    "000000000000000000000004" = {
+      "isa" = "PBXNativeTarget";
+      "buildConfigurationList" = "000000000000000000000016";
+      "buildPhases" = ("000000000000000000000011", "000000000000000000000012", "000000000000000000000013", "000000000000000000000014");
+      "buildRules" = ();
+      "dependencies" = ();
+      "name" = "BiologyReview";
+      "productName" = "BiologyReview";
+      "productReference" = "000000000000000000000006";
+      "productType" = "com.apple.product-type.application";
+    };
+    "000000000000000000000005" = {
+      "isa" = "PBXGroup";
+      "children" = ("000000000000000000000007", "000000000000000000000008", "000000000000000000000009", "00000000000000000000000A");
+      "path" = "BiologyReview";
+      "sourceTree" = "<group>";
+    };
+    "000000000000000000000006" = {
+      "isa" = "PBXFileReference";
+      "explicitFileType" = "wrapper.application";
+      "includeInIndex" = 0;
+      "path" = "BiologyReview.app";
+      "sourceTree" = "BUILT_PRODUCTS_DIR";
+    };
+    "000000000000000000000007" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "BiologyReviewApp.swift";
+      "sourceTree" = "<group>";
+    };
+    "00000000000000000000000D" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "000000000000000000000007";
+    };
+    "000000000000000000000008" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "LocalCourseware.swift";
+      "sourceTree" = "<group>";
+    };
+    "00000000000000000000000E" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "000000000000000000000008";
+    };
+    "000000000000000000000009" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "TutorBridge.swift";
+      "sourceTree" = "<group>";
+    };
+    "00000000000000000000000F" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "000000000000000000000009";
+    };
+    "00000000000000000000000A" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "folder.assetcatalog";
+      "path" = "Assets.xcassets";
+      "sourceTree" = "<group>";
+    };
+    "000000000000000000000010" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "00000000000000000000000A";
+    };
+    "000000000000000000000011" = {
+      "isa" = "PBXSourcesBuildPhase";
+      "buildActionMask" = 2147483647;
+      "files" = ("00000000000000000000000D", "00000000000000000000000E", "00000000000000000000000F", "000000000000000000000102", "000000000000000000000104", "000000000000000000000106", "000000000000000000000108");
+      "runOnlyForDeploymentPostprocessing" = 0;
+    };
+    "000000000000000000000012" = {
+      "isa" = "PBXFrameworksBuildPhase";
+      "buildActionMask" = 2147483647;
+      "files" = ("00000000000000000000010C");
+      "runOnlyForDeploymentPostprocessing" = 0;
+    };
+    "000000000000000000000013" = {
+      "isa" = "PBXResourcesBuildPhase";
+      "buildActionMask" = 2147483647;
+      "files" = ("000000000000000000000010", "00000000000000000000010A");
+      "runOnlyForDeploymentPostprocessing" = 0;
+    };
+    "000000000000000000000014" = {
+      "isa" = "PBXShellScriptBuildPhase";
+      "alwaysOutOfDate" = 1;
+      "buildActionMask" = 2147483647;
+      "files" = ();
+      "inputPaths" = ("$(SRCROOT)/Scripts/copy-web.sh");
+      "name" = "Bundle offline biology course";
+      "outputPaths" = ("$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/Web");
+      "runOnlyForDeploymentPostprocessing" = 0;
+      "shellPath" = "/bin/sh";
+      "shellScript" = "/bin/sh \"$SRCROOT/Scripts/copy-web.sh\"";
+    };
+    "000000000000000000000015" = {
+      "isa" = "XCConfigurationList";
+      "buildConfigurations" = ("000000000000000000000017", "000000000000000000000018");
+      "defaultConfigurationIsVisible" = 0;
+      "defaultConfigurationName" = "Release";
+    };
+    "000000000000000000000016" = {
+      "isa" = "XCConfigurationList";
+      "buildConfigurations" = ("000000000000000000000019", "00000000000000000000001A");
+      "defaultConfigurationIsVisible" = 0;
+      "defaultConfigurationName" = "Release";
+    };
+    "000000000000000000000017" = {
+      "isa" = "XCBuildConfiguration";
+      "buildSettings" = {
+        "SDKROOT" = "iphoneos";
+        "IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+        "SWIFT_VERSION" = "5.0";
+        "CLANG_ENABLE_MODULES" = "YES";
+        "SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+        "ENABLE_TESTABILITY" = "YES";
+        "DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+        "SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+      };
+      "name" = "Debug";
+    };
+    "000000000000000000000018" = {
+      "isa" = "XCBuildConfiguration";
+      "buildSettings" = {
+        "SDKROOT" = "iphoneos";
+        "IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+        "SWIFT_VERSION" = "5.0";
+        "CLANG_ENABLE_MODULES" = "YES";
+        "SWIFT_OPTIMIZATION_LEVEL" = "-O";
+        "ENABLE_TESTABILITY" = "NO";
+        "DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+      };
+      "name" = "Release";
+    };
+    "000000000000000000000019" = {
+      "isa" = "XCBuildConfiguration";
+      "baseConfigurationReference" = "00000000000000000000001B";
+      "buildSettings" = {
+      };
+      "name" = "Debug";
+    };
+    "00000000000000000000001A" = {
+      "isa" = "XCBuildConfiguration";
+      "baseConfigurationReference" = "00000000000000000000001B";
+      "buildSettings" = {
+      };
+      "name" = "Release";
+    };
+    "00000000000000000000001B" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "text.xcconfig";
+      "path" = "BiologyReview.xcconfig";
+      "sourceTree" = "SOURCE_ROOT";
+    };
+    "000000000000000000000100" = {
+      isa = PBXGroup; name = "Codex CLI"; sourceTree = "<group>";
+      children = ("000000000000000000000101", "000000000000000000000103", "000000000000000000000105", "000000000000000000000107", "000000000000000000000109", "00000000000000000000010B");
+    };
+    "000000000000000000000101" = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BiologyReview/Codex/JSONValue.swift"; sourceTree = SOURCE_ROOT;};
+    "000000000000000000000102" = {isa = PBXBuildFile; fileRef = "000000000000000000000101";};
+    "000000000000000000000103" = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BiologyReview/Codex/CodexCodec.swift"; sourceTree = SOURCE_ROOT;};
+    "000000000000000000000104" = {isa = PBXBuildFile; fileRef = "000000000000000000000103";};
+    "000000000000000000000105" = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BiologyReview/Codex/EmbeddedCodex.swift"; sourceTree = SOURCE_ROOT;};
+    "000000000000000000000106" = {isa = PBXBuildFile; fileRef = "000000000000000000000105";};
+    "000000000000000000000107" = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BiologyReview/Codex/LoopbackRelay.swift"; sourceTree = SOURCE_ROOT;};
+    "000000000000000000000108" = {isa = PBXBuildFile; fileRef = "000000000000000000000107";};
+    "000000000000000000000109" = {isa = PBXFileReference; lastKnownFileType = folder; path = "../../../chemistry-app/mobile/ios/Generated/CodexRuntime"; sourceTree = SOURCE_ROOT;};
+    "00000000000000000000010A" = {isa = PBXBuildFile; fileRef = "000000000000000000000109";};
+    "00000000000000000000010B" = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = "../../../chemistry-app/mobile/ios/Runtime/FAIsh.xcframework"; sourceTree = SOURCE_ROOT;};
+    "00000000000000000000010C" = {isa = PBXBuildFile; fileRef = "00000000000000000000010B";};
+    "000000000000000000000050" = {
+      "isa" = "PBXNativeTarget";
+      "buildConfigurationList" = "000000000000000000000052";
+      "buildPhases" = ("000000000000000000000055");
+      "buildRules" = ();
+      "dependencies" = ("000000000000000000000058");
+      "name" = "BiologyUITests";
+      "productName" = "BiologyUITests";
+      "productReference" = "000000000000000000000051";
+      "productType" = "com.apple.product-type.bundle.ui-testing";
+    };
+    "000000000000000000000051" = {
+      "isa" = "PBXFileReference";
+      "explicitFileType" = "wrapper.cfbundle";
+      "includeInIndex" = 0;
+      "path" = "BiologyUITests.xctest";
+      "sourceTree" = "BUILT_PRODUCTS_DIR";
+    };
+    "000000000000000000000052" = {
+      "isa" = "XCConfigurationList";
+      "buildConfigurations" = ("000000000000000000000053", "000000000000000000000054");
+      "defaultConfigurationIsVisible" = 0;
+      "defaultConfigurationName" = "Release";
+    };
+    "000000000000000000000053" = {
+      "isa" = "XCBuildConfiguration";
+      "buildSettings" = {
+        "PRODUCT_BUNDLE_IDENTIFIER" = "cn.gaokao.biology.uitests";
+        "PRODUCT_NAME" = "BiologyUITests";
+        "GENERATE_INFOPLIST_FILE" = "YES";
+        "CODE_SIGN_STYLE" = "Automatic";
+        "TARGETED_DEVICE_FAMILY" = "1,2";
+        "TEST_TARGET_NAME" = "BiologyReview";
+      };
+      "name" = "Debug";
+    };
+    "000000000000000000000054" = {
+      "isa" = "XCBuildConfiguration";
+      "buildSettings" = {
+        "PRODUCT_BUNDLE_IDENTIFIER" = "cn.gaokao.biology.uitests";
+        "PRODUCT_NAME" = "BiologyUITests";
+        "GENERATE_INFOPLIST_FILE" = "YES";
+        "CODE_SIGN_STYLE" = "Automatic";
+        "TARGETED_DEVICE_FAMILY" = "1,2";
+        "TEST_TARGET_NAME" = "BiologyReview";
+      };
+      "name" = "Release";
+    };
+    "000000000000000000000055" = {
+      "isa" = "PBXSourcesBuildPhase";
+      "buildActionMask" = 2147483647;
+      "files" = ("000000000000000000000057");
+      "runOnlyForDeploymentPostprocessing" = 0;
+    };
+    "000000000000000000000056" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "Tests/BiologyUITests.swift";
+      "sourceTree" = "SOURCE_ROOT";
+    };
+    "000000000000000000000057" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "000000000000000000000056";
+    };
+    "000000000000000000000058" = {
+      "isa" = "PBXTargetDependency";
+      "target" = "000000000000000000000004";
+      "targetProxy" = "000000000000000000000059";
+    };
+    "000000000000000000000059" = {
+      "isa" = "PBXContainerItemProxy";
+      "containerPortal" = "000000000000000000000001";
+      "proxyType" = 1;
+      "remoteGlobalIDString" = "000000000000000000000004";
+      "remoteInfo" = "BiologyReview";
+    };
+  };
+  "rootObject" = "000000000000000000000001";
+}

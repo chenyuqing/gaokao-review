@@ -1,6 +1,7 @@
 const Tutor = (() => {
-  const storage='chem.tutor.profiles.v1';
-  const personaStorage='chem.tutor.persona.v1';
+  const testSuffix=new URLSearchParams(location.search).get('test')==='1'?'.test':'';
+  const storage='chem.tutor.profiles.v1'+testSuffix;
+  const personaStorage='chem.tutor.persona.v1'+testSuffix;
   let persona=TutorPersonas.load(personaStorage);
   function load(){
     try { const config=JSON.parse(localStorage.getItem(storage)); if(Array.isArray(config?.profiles))return config }catch{}
@@ -90,17 +91,19 @@ const Tutor = (() => {
       (contextInfo.question?'<p class="tutor-context-question">'+esc(contextInfo.question)+'</p>':'')+
       '<details><summary>查看完整上下文</summary><div class="tutor-context-detail">'+esc(contextInfo.text)+'</div></details></section>';
   }
+  const images=typeof TutorImages==='undefined'?null:TutorImages.create({storage,chatProtocol:()=>current()?.protocol,textBusy:()=>Boolean(active),draft:()=>draft,clearDraft:()=>{draft='';},context:()=>[context,chat.filter(m=>m.role==='assistant'&&!m.generatedImage).at(-1)?.content].filter(Boolean).join('\n'),append:m=>chat.push(m),messages:()=>chat,persona:()=>persona,refresh:()=>{if(section==='tutor')draw();},settings:()=>settingsPage()});
+  function modelSwitch(){const p=current();return '<div class="tutor-model-switch"><label for="tutor-chat-group">对话模型组<select id="tutor-chat-group">'+(!p?'<option value="">选择或配置对话端点</option>':'')+config.profiles.map(x=>'<option value="'+esc(x.id)+'" '+(x.id===config.active?'selected':'')+'>'+esc(x.name+' · '+x.model+' · '+new URL(x.baseUrl).host)+'</option>').join('')+'</select></label><small class="model-endpoint">'+esc(p?.baseUrl||'在模型设置中添加不同端点的模型组')+'</small></div>';}
   function draw(){
     if(settings)return edit();
-    const rows=chat.map(m=>'<article class="bubble '+m.role+'"><small>'+(m.role==='user'?'我':TutorPersonas.get(m.persona).name)+'</small>'+
+    const rows=chat.map((m,messageIndex)=>'<article class="bubble '+m.role+'"><small>'+(m.role==='user'?'我':TutorPersonas.get(m.persona).name)+'</small>'+
       (m.context?'<details class="tutor-message-context"><summary>附带题目：'+esc(m.contextTitle)+'</summary><div class="tutor-context-detail">'+esc(m.context)+'</div></details>':'')+
-      '<div class="bubble-content">'+TutorRender.render(m.content)+'</div></article>').join('');
+      '<div class="bubble-content">'+TutorRender.render(m.content)+'</div>'+(images?.message(m,messageIndex)||'')+'</article>').join('');
     show('tutor',head()+contextPanel()+
       '<div class="tutor-thread" aria-busy="'+Boolean(active)+'">'+(rows||'<div class="tutor-empty"><h2>'+(contextInfo?.question?'题目已带过来了':'想问哪道题？')+'</h2><p>'+(contextInfo?.question?'可以直接发送，也可以补充你不理解的地方。':'可以问解题思路、分子构型或实验现象。')+'</p></div>')+'</div>'+
       '<p class="tutor-status" role="status">'+esc(active?'':status)+'</p>'+
       (failed&&!active?'<button class="secondary" data-tutor="retry">重试这次提问</button>':'')+
-      '<form id="tutor-compose"><label for="tutor-question">你的问题</label><textarea id="tutor-question" maxlength="8000" rows="3" placeholder="例如，为什么甲烷呈正四面体形？">'+esc(draft)+'</textarea>'+
-      (active?'<button type="button" class="primary" data-tutor="stop">停止回答</button>':'<button class="primary">'+(current()?'发送问题':'配置模型')+'</button>')+'</form>');
+      '<form id="tutor-compose"><div class="tutor-compose-models">'+modelSwitch()+(images?.selector()||'')+'</div><label for="tutor-question">你的问题</label><textarea id="tutor-question" maxlength="8000" rows="3" placeholder="例如，为什么甲烷呈正四面体形？">'+esc(draft)+'</textarea>'+
+      (active?'<button type="button" class="primary" data-tutor="stop">停止回答</button>':'<button class="primary">'+(current()?'发送问题':'配置模型')+'</button>')+(images?.controls()||'')+'</form>');
     TutorRender.bind(page.querySelector('.tutor-thread'));
   }
   function edit(id=config.active){
@@ -117,7 +120,7 @@ const Tutor = (() => {
       '<label>推理强度<select name="effort">'+['','low','medium','high','xhigh'].map(v=>opt(v,v||'服务商默认',v===(p?.effort||''))).join('')+'</select></label>'+
       '<label>API 密钥<input type="password" name="key" autocomplete="new-password" placeholder="'+(p?'留空沿用已保存的密钥':'服务商密钥；无密钥本地网关可留空')+'"></label>'+
       '<p class="fine">'+(TutorTransport.native?'密钥保存在本机安全存储中。':'网页版密钥仅在本次打开期间有效，服务商需允许跨域请求。')+'</p>'+
-      '<p role="status"></p><button class="primary">保存并使用</button>'+(p?'<button class="secondary" type="button" data-tutor="delete">删除这组配置</button>':'')+'</form>');
+      '<p role="status"></p><button class="primary">保存并使用</button>'+(p?'<button class="secondary" type="button" data-tutor="delete">删除这组配置</button>':'')+'</form>'+(images?.settings()||''));
   }
   async function settingsPage(){
     if(active)return;
@@ -135,30 +138,33 @@ const Tutor = (() => {
     if(key)await TutorTransport.saveKey(p,key);
     try{save({profiles:[...config.profiles.filter(x=>x.id!==p.id),p],active:p.id})}
     catch(e){if(key)await TutorTransport.deleteKey(p);throw e}
-    if(key&&old)await TutorTransport.deleteKey(old);
+    if(old&&old.keyRef!==p.keyRef)await TutorTransport.deleteKey(old);
+    if(failed?.profile.id===old?.id)failed=null;
     settings=false;status='';draw();
   }
   async function ask(retry){
-    if(active)return;
+    if(active||images?.busy())return;
     const profile=current();
-    if(!profile)return settingsPage();
+    if(!profile&&!retry)return settingsPage();
     if(!retry){
       const question=draft.trim();if(!question)return;
       if(failed)failed=null;
       chat.push({role:'user',content:question,context,contextTitle:contextInfo?.title||''});draft='';
-      failed={messages:chat.slice(-30),context,cache:new Map(),persona};
+      failed={messages:chat.slice(-30),context,cache:new Map(),persona,profile:{...profile},imageProfile:images?.snapshot()};
     }
     const turn=failed;if(!turn)return;
     const controller=new AbortController();active=controller;status='助教正在思考…';draw();
     try{
-      const answer=await TutorModel.run({...profile,persona:turn.persona},turn.messages,turn.context,turn.cache,controller.signal);
-      chat.push({role:'assistant',content:answer,persona:turn.persona});failed=null;status='';
+      const answer=await TutorModel.run({...turn.profile,persona:turn.persona},turn.messages,turn.context,turn.cache,controller.signal,Boolean(turn.imageProfile));
+      if(answer?.imageRequests){failed=null;await images.fromAssistant(turn.imageProfile,answer.imageRequests,controller.signal);}
+      else chat.push({role:'assistant',content:answer,persona:turn.persona});failed=null;status='';
     }catch(e){status=controller.signal.aborted?'已停止回答。':e.message||'请求失败，请检查模型设置。'}
     finally{active=null;if(section==='tutor'&&!settings){draw();page.querySelector('.bubble:last-child')?.scrollIntoView({block:'nearest'})}}
   }
+  images?.bind(document);
   TutorSettings.bind(document,()=>config.profiles);
   document.addEventListener('input',e=>{if(e.target.id==='tutor-question')draft=e.target.value});
-  document.addEventListener('change',e=>{if(e.target.id==='tutor-pick')edit(e.target.value)});
+  document.addEventListener('change',e=>{if(e.target.id==='tutor-chat-group'){try{save({...config,active:e.target.value});status='已切换对话模型组，下次发送使用新端点';}catch(_){status='切换未保存';}draw();return;}if(e.target.id==='tutor-pick')edit(e.target.value)});
   document.addEventListener('submit',async e=>{
     const form=e.target;
     if(form.id==='tutor-compose'){e.preventDefault();return ask(false)}
@@ -185,6 +191,7 @@ const Tutor = (() => {
     if(action==='delete'){
       const p=config.profiles.find(x=>x.id===document.querySelector('#tutor-pick').value);
       if(!p)return;
+      if(failed?.profile.id===p.id)failed=null;
       try{
         await TutorTransport.deleteKey(p);
         const remaining=config.profiles.filter(x=>x.id!==p.id);

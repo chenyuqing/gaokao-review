@@ -18,7 +18,7 @@ const TutorTransport = (() => {
       function stop(message){try{post({id:uid(),op:'cancel',target:id})}finally{reject(Error(message))}}
       function cancel(){stop('已停止')}
       // A first CLI call also installs its bundled runtime before inference starts.
-      const timeout=op==='request'?(params.profile?.protocol==='codex_cli'?330000:250000):op==='shareProgress'?600000:op==='models'?35000:15000;
+      const timeout=op==='saveImage'?600000:op==='downloadImage'?65000:op==='request'?(params.profile?.protocol==='images'?310000:params.profile?.protocol==='codex_cli'?330000:250000):op==='shareProgress'?600000:op==='models'?35000:15000;
       const timer=setTimeout(()=>{stop('等待模型服务超时，请检查网络后重试这次提问')},timeout);
       function cleanup(){clearTimeout(timer);signal?.removeEventListener('abort',cancel);pending.delete(id)}
       pending.set(id,{resolve:v=>{cleanup();resolve(v)},reject:e=>{cleanup();reject(e)}});
@@ -38,7 +38,7 @@ const TutorTransport = (() => {
     let u;try{u=new URL(value.trim());}catch(_){throw Error('请输入完整接口地址，例如 http://127.0.0.1:3425/v1');}
     if(!['https:','http:'].includes(u.protocol)||u.username||u.password||u.search||u.hash)throw Error('接口地址需为 HTTP 或 HTTPS，且不含认证信息、查询参数或锚点');
     if(u.protocol==='http:'&&!localHost(u.hostname))throw Error('HTTP 仅用于本机或局域网网关，公网服务请使用 HTTPS');
-    return u.href.replace(/\/+$/,'').replace(/\/(chat\/completions|responses|models)$/,'');
+    return u.href.replace(/\/+$/,'').replace(/\/(chat\/completions|responses|models|images\/generations)$/,'');
   }
   function localBase(value){try{return localHost(new URL(baseUrl(value)).hostname);}catch(_){return false;}}
   function headers(profile,key){const h={Accept:'application/json'};if(key)h.Authorization='Bearer '+key;return h;}
@@ -56,7 +56,7 @@ const TutorTransport = (() => {
   }
   async function webRequest(profile,key,op,body,signal){
     const local=localBase(profile.baseUrl)&&await relayAvailable();
-    const suffix=op==='models'?'/models':profile.protocol==='responses'?'/responses':'/chat/completions';
+    const suffix=op==='models'?'/models':profile.protocol==='images'?'/images/generations':profile.protocol==='responses'?'/responses':'/chat/completions';
     const url=local?'api/local-gateway':baseUrl(profile.baseUrl)+suffix;
     const requestBody=local?JSON.stringify({op,baseUrl:baseUrl(profile.baseUrl),protocol:profile.protocol,key,...(body?{body}:{})}):body?JSON.stringify(body):undefined;
     const h=local?{Accept:'application/json, text/event-stream'}:headers(profile,key);
@@ -85,5 +85,16 @@ const TutorTransport = (() => {
     if(!res.ok)throw Error('模型服务返回 HTTP '+res.status+(res.status===401?'，请核对密钥':''));
     return {raw:await res.text(),format:res.headers.get('content-type')?.includes('text/event-stream')?'sse':'json'};
   }
-  return {localBase,listModels,parseModels,uid,native,baseUrl,saveKey,deleteKey,request,shareProgress:json=>rpc('shareProgress',{json}),appInfo:()=>rpc('appInfo'),cliAvailable:async()=>native && (await rpc('capabilities')).cli};
+
+  async function downloadImage(url,signal){
+    const u=new URL(url);if(u.protocol!=='https:'||u.username||u.password)throw Error('图片下载地址无效');
+    if(native)return rpc('downloadImage',{url:u.href},signal);
+    let response;try{response=await fetch(u.href,{signal,credentials:'omit',redirect:'error',referrerPolicy:'no-referrer'});}catch{throw Error('无法下载图片，服务需允许跨域；可将生图返回格式改为Base64');}
+    if(!response.ok)throw Error('图片下载失败：HTTP '+response.status);
+    if(Number(response.headers.get('content-length'))>16777216)throw Error('图片超过16 MB');
+    const reader=response.body.getReader(),chunks=[];let total=0;
+    try{while(true){const {done,value}=await reader.read();if(done)break;total+=value.length;if(total>16777216){await reader.cancel();throw Error('图片超过16 MB');}chunks.push(value);}}finally{reader.releaseLock();}
+    const blob=new Blob(chunks);const data=await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=()=>reject(Error('图片读取失败'));r.readAsDataURL(blob);});return {base64:String(data).split(',')[1]};
+  }
+  return {downloadImage,saveImage:dataUrl=>rpc('saveImage',{dataUrl}),localBase,listModels,parseModels,uid,native,baseUrl,saveKey,deleteKey,request,shareProgress:json=>rpc('shareProgress',{json}),appInfo:()=>rpc('appInfo'),cliAvailable:async()=>native && (await rpc('capabilities')).cli};
 })();
