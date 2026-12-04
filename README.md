@@ -33,14 +33,14 @@
 
 ## 下载与安装
 
-**Android 一次发布四科、每科两版，共 8 个 APK。** 下方链接对应本次 `suite-2026.12.04-learning` 发布。
+**Android 一次发布四科、每科两版，共 8 个 APK。** 下方链接对应本次 `xigua-2026.12.04-1820` 发布。
 
 | 应用 | 版本 | 普通版 | Codex CLI 版 |
 |---|---|---|---|
-| 高考数学 | **0.6.0** | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-learning/gaokao-math-0.6.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-learning/gaokao-math-0.6.0-codex.apk) |
-| 高考化学 | 1.5 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-learning/gaokao-chemistry-1.5-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-learning/gaokao-chemistry-1.5-codex.apk) |
-| 高考英语 | 0.2.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-learning/gaokao-english-0.2.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-learning/gaokao-english-0.2.0-codex.apk) |
-| 高考单词 | 0.2.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-learning/gaokao-english-vocab-0.2.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/suite-2026.12.04-learning/gaokao-english-vocab-0.2.0-codex.apk) |
+| 高考数学 | **0.6.0** | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-1820/gaokao-math-0.6.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-1820/gaokao-math-0.6.0-codex.apk) |
+| 高考化学 | 1.5 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-1820/gaokao-chemistry-1.5-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-1820/gaokao-chemistry-1.5-codex.apk) |
+| 高考英语 | 0.2.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-1820/gaokao-english-0.2.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-1820/gaokao-english-0.2.0-codex.apk) |
+| 高考单词 | 0.2.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-1820/gaokao-english-vocab-0.2.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.04-1820/gaokao-english-vocab-0.2.0-codex.apk) |
 
 - **普通版**：包含离线学习和助教，可使用 Responses / Chat Completions 接口，体积更小。
 - **Codex CLI 版**：额外内置 CLI，适合要求通过 Codex CLI 接入的模型服务商。模型服务仍需自行配置。
