@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "verifiedAt": "2026-12-05",
+  "targetYear": 2027,
+  "sources": [
+    {
+      "id": "gd-2027-registration",
+      "title": "深圳市2027年高考报名手册",
+      "publisher": "深圳市教育局／深圳市招生考试办公室",
+      "published": "2026-10-26",
+      "url": "https://szeb.sz.gov.cn/szzkw/zkgg/gkxx/content/post_13039882.html",
+      "status": "read",
+      "supports": [
+        "所载《广东省2027年普通高校招生统一考试报名实施细则》第四条明确3+1+2及各科组成"
+      ],
+      "doesNotEstablish": [
+        "2027六月具体日程、分值细目、卷种名称、题量与全部知识范围"
+      ]
+    },
+    {
+      "id": "gd-2027-qualifying",
+      "title": "关于做好2027年第一次广东省普通高中学业水平合格性考试报名工作的通知",
+      "publisher": "广东省教育考试院",
+      "published": "2026-10-20",
+      "url": "https://eea.gd.gov.cn/gzxk/content/post_4968382.html",
+      "status": "read-excluded-from-gaokao-blueprint",
+      "supports": [
+        "2027年一月合格性考试；用于排除混淆"
+      ],
+      "doesNotEstablish": [
+        "六月高考语文和选择性考试生物的时间与范围"
+      ]
+    },
+    {
+      "id": "gd-2026-exam",
+      "title": "广东省招生委员会关于做好广东省2026年普通高校招生工作的通知及附件",
+      "publisher": "深圳市教育局转载，来源广东省教育考试院",
+      "published": "2026-05-15",
+      "url": "https://szeb.sz.gov.cn/home/jyfw/ksfw/zkgg/content/post_12781790.html",
+      "attachment": "https://szeb.sz.gov.cn/attachment/1/1713/1713627/12781790.pdf",
+      "status": "read-historical",
+      "supports": [
+        "附件印刷页13：2026语文150分钟、生物75分钟及命题安排",
+        "附件印刷页15：2026语文150分，生物卷面100分且等级赋分"
+      ],
+      "doesNotEstablish": [
+        "2027年度时长、分值和题型已经确认"
+      ]
+    },
+    {
+      "id": "chinese-2020-curriculum",
+      "title": "普通高中语文课程标准（2017年版2020年修订）",
+      "publisher": "教育部制定／人民教育出版社公开电子版",
+      "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517522412911080.pdf",
+      "status": "read-structure-historical",
+      "supports": [
+        "课程结构、学习任务群与能力组织的历史基线"
+      ],
+      "doesNotEstablish": [
+        "这就是最新版",
+        "2027广东背诵篇目已经全部核验",
+        "产品八个分组就是课标原有章节"
+      ]
+    },
+    {
+      "id": "biology-2020-curriculum",
+      "title": "普通高中生物学课程标准（2017年版2020年修订）",
+      "publisher": "教育部制定／人民教育出版社公开电子版",
+      "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517519140545267.pdf",
+      "status": "read-structure-historical",
+      "supports": [
+        "必修分子与细胞、遗传与进化；选择性必修稳态与调节、生物与环境、生物技术与工程"
+      ],
+      "doesNotEstablish": [
+        "2025全部修订条文已经映射",
+        "2027广东完整试卷蓝图"
+      ]
+    },
+    {
+      "id": "chinese-2025-interpretation",
+      "title": "普通高中语文课程标准日常修订版变化阐释与实施要义",
+      "authors": [
+        "荣维东",
+        "刘畅"
+      ],
+      "publisher": "课程·教材·教法／人民教育出版社官网",
+      "published": "2026-05",
+      "url": "https://www.pep.com.cn/bks/kcjcjf/xszh/202606/W020260616573554792842.pdf",
+      "status": "downloaded-and-read-key-sections",
+      "supports": [
+        "2025日常修订版已经存在，不能把2020版称为最新",
+        "语文课程实践、学业质量评价和教学评价关系的修订方向"
+      ],
+      "doesNotEstablish": [
+        "本文等于课标全文或2027考试说明",
+        "已完成全部背诵篇目逐条复核"
+      ]
+    },
+    {
+      "id": "biology-2025-interpretation",
+      "title": "《普通高中生物学课程标准（2017年版2025年修订）》解读",
+      "publisher": "生物学教学／华东师范大学",
+      "url": "https://swxjx.ecnu.edu.cn/CN/Y2026/V51/I3/9",
+      "status": "bibliographic-lead-only; publisher page returned 502",
+      "supports": [
+        "为后续2025课标修订核对提供出版线索"
+      ],
+      "doesNotEstablish": [
+        "已经读取论文全文",
+        "可以由摘要推断全部知识点变更"
+      ]
+    }
+  ],
+  "openChecks": [
+    "取得两科2025课标全文并逐项对照，必要时使用合法纸本；不把搜索摘要当正文",
+    "2027广东六月考试时长、满分与题型细目",
+    "语文适用背诵篇目和教材版本",
+    "完整内容与题库学科复核"
+  ]
+}

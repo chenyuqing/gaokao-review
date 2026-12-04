@@ -1,0 +1,859 @@
+{
+  "schemaVersion": 1,
+  "subject": "biology",
+  "appTitle": "高考生物",
+  "targetYear": 2027,
+  "region": "广东",
+  "updatedAt": "2026-12-05",
+  "status": "content-blueprint",
+  "coverage": "方法训练初稿；不是完整课标、官方考纲或已发布App",
+  "groups": [
+    {
+      "id": "molecules",
+      "title": "分子与结构",
+      "curriculumBasis": "必修：分子与细胞"
+    },
+    {
+      "id": "cells",
+      "title": "细胞与运输",
+      "curriculumBasis": "必修：分子与细胞"
+    },
+    {
+      "id": "metabolism",
+      "title": "代谢与能量",
+      "curriculumBasis": "必修：分子与细胞"
+    },
+    {
+      "id": "heredity",
+      "title": "分裂与遗传",
+      "curriculumBasis": "必修：遗传与进化"
+    },
+    {
+      "id": "information",
+      "title": "信息、变异与进化",
+      "curriculumBasis": "必修：遗传与进化"
+    },
+    {
+      "id": "regulation",
+      "title": "稳态与调节",
+      "curriculumBasis": "选择性必修：稳态与调节"
+    },
+    {
+      "id": "ecology",
+      "title": "生态系统",
+      "curriculumBasis": "选择性必修：生物与环境"
+    },
+    {
+      "id": "biotech",
+      "title": "生物技术与工程",
+      "curriculumBasis": "选择性必修：生物技术与工程"
+    },
+    {
+      "id": "experiment",
+      "title": "实验与数据",
+      "curriculumBasis": "必修与选择性必修贯穿"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "chemical-basis",
+      "group": "molecules",
+      "title": "水、无机盐与有机物",
+      "prerequisites": [],
+      "cue": "比较细胞成分与功能",
+      "method": [
+        "区分元素和化合物",
+        "联系化学性质与作用",
+        "检查题设限定的细胞和状态"
+      ],
+      "misconception": "把含量最高的元素与化合物混为一谈",
+      "transferTask": "解释新的生理情境中水或无机盐的作用",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "protein",
+      "group": "molecules",
+      "title": "蛋白质结构与功能",
+      "prerequisites": [
+        "chemical-basis"
+      ],
+      "cue": "氨基酸、肽链和功能变化",
+      "method": [
+        "辨单体及连接方式",
+        "追踪空间结构变化",
+        "说明结构变化如何影响功能"
+      ],
+      "misconception": "变性必然把全部肽键切断",
+      "transferTask": "比较高温和水解对蛋白质的不同影响",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "nucleic-acid",
+      "group": "molecules",
+      "title": "核酸、单体与信息",
+      "prerequisites": [
+        "chemical-basis"
+      ],
+      "cue": "DNA、RNA及遗传信息比较",
+      "method": [
+        "区分核苷酸组成",
+        "辨DNA与RNA结构特点",
+        "联系序列与信息储存"
+      ],
+      "misconception": "所有生物遗传物质都一定是DNA",
+      "transferTask": "在给定对象中判断核酸类型并说明依据",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "identification",
+      "group": "molecules",
+      "title": "物质鉴定与证据边界",
+      "prerequisites": [
+        "protein",
+        "chemical-basis"
+      ],
+      "cue": "根据显色或染色判断物质",
+      "method": [
+        "明确试剂与条件",
+        "设置已知阳性和阴性参照",
+        "用现象支持有限结论"
+      ],
+      "misconception": "显色深就直接认定含量精确倍增",
+      "transferTask": "为新样品选择检测流程并说明不能推出什么",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "cell-types",
+      "group": "cells",
+      "title": "原核、真核与细胞器",
+      "prerequisites": [
+        "protein",
+        "nucleic-acid"
+      ],
+      "cue": "判断结构图或物质合成位置",
+      "method": [
+        "辨有无核膜及细胞结构",
+        "定位细胞器",
+        "用结构解释功能"
+      ],
+      "misconception": "原核细胞没有线粒体就不能有氧呼吸",
+      "transferTask": "解释新细胞材料的结构和代谢能力",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "membrane",
+      "group": "cells",
+      "title": "膜结构与物质运输",
+      "prerequisites": [
+        "cell-types"
+      ],
+      "cue": "物质跨膜或浓度差变化",
+      "method": [
+        "判断物质及方向",
+        "核对转运蛋白与能量条件",
+        "区分运输方式"
+      ],
+      "misconception": "所有经蛋白运输都需要ATP直接供能",
+      "transferTask": "给出不同浓度条件，预测同一物质的运输情况",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "osmosis",
+      "group": "cells",
+      "title": "渗透、水势与细胞状态",
+      "prerequisites": [
+        "membrane"
+      ],
+      "cue": "细胞体积或质壁分离变化",
+      "method": [
+        "确定膜两侧条件",
+        "判断水的净移动",
+        "结合细胞壁和时间解释现象"
+      ],
+      "misconception": "认为水只向一个方向移动，或把质壁分离当细胞死亡",
+      "transferTask": "改变外液条件，预测复原并说明限制",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "cell-life",
+      "group": "cells",
+      "title": "增殖、分化与细胞命运",
+      "prerequisites": [
+        "cell-types",
+        "nucleic-acid"
+      ],
+      "cue": "比较不同细胞的基因与功能",
+      "method": [
+        "区分细胞数和种类变化",
+        "判断基因表达与遗传物质是否改变",
+        "结合条件区分凋亡与其他死亡"
+      ],
+      "misconception": "分化总是因为细胞丢掉了无用基因",
+      "transferTask": "解释同一个体不同细胞功能差异的主要原因",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "enzyme",
+      "group": "metabolism",
+      "title": "酶的作用与条件",
+      "prerequisites": [
+        "protein"
+      ],
+      "cue": "温度、pH或底物影响速率",
+      "method": [
+        "定位自变量",
+        "固定其他条件",
+        "从活性及反应限制解释结果"
+      ],
+      "misconception": "酶提供反应能量或低温一定使酶永久失活",
+      "transferTask": "设计新条件下比较酶活性的对照",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "atp",
+      "group": "metabolism",
+      "title": "ATP与能量耦联",
+      "prerequisites": [
+        "chemical-basis"
+      ],
+      "cue": "追问生命活动能量从哪里来",
+      "method": [
+        "区分能源物质与直接供能",
+        "连接ATP形成和利用",
+        "核对细胞过程"
+      ],
+      "misconception": "ATP可以在细胞中无限大量储存",
+      "transferTask": "解释一个耗能过程与细胞代谢的联系",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "respiration",
+      "group": "metabolism",
+      "title": "呼吸的物质与能量去向",
+      "prerequisites": [
+        "cell-types",
+        "atp",
+        "enzyme"
+      ],
+      "cue": "有氧无氧或气体变化",
+      "method": [
+        "列场所与主要物质去向",
+        "核对题设是否有氧",
+        "区分ATP生成与热散失"
+      ],
+      "misconception": "无氧呼吸一定产生二氧化碳",
+      "transferTask": "用新实验中的耗氧和产气信息限定可能途径",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "photosynthesis",
+      "group": "metabolism",
+      "title": "光合作用：净量、总量与限制",
+      "prerequisites": [
+        "respiration"
+      ],
+      "cue": "光照曲线或气体交换数据",
+      "method": [
+        "区分光合与呼吸指标",
+        "在明确假设下写净总关系",
+        "分析限制因素"
+      ],
+      "misconception": "把测得净释放直接等同总光合，或忽略呼吸变化",
+      "transferTask": "改变光强或二氧化碳条件后解释新曲线",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "meiosis",
+      "group": "heredity",
+      "title": "减数分裂追踪染色体",
+      "prerequisites": [
+        "cell-life",
+        "nucleic-acid"
+      ],
+      "cue": "染色体、DNA与细胞数图示",
+      "method": [
+        "先定观察单位及分裂时期",
+        "区分同源与姐妹染色单体",
+        "追踪分离及数量"
+      ],
+      "misconception": "把DNA分子数始终当染色体数",
+      "transferTask": "换一个时期或异常分离情境，解释配子组成",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "segregation",
+      "group": "heredity",
+      "title": "分离定律从配子推后代",
+      "prerequisites": [
+        "meiosis"
+      ],
+      "cue": "单对等位基因杂交",
+      "method": [
+        "列亲本可能基因型",
+        "写配子及概率",
+        "组合后代并回到表型条件"
+      ],
+      "misconception": "看到显性表型就认定纯合",
+      "transferTask": "用新测交结果反推亲本并说明不确定性",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "assortment",
+      "group": "heredity",
+      "title": "自由组合先核对条件",
+      "prerequisites": [
+        "segregation"
+      ],
+      "cue": "两对或多对基因遗传",
+      "method": [
+        "确认基因位置和题设假设",
+        "分别求配子或各事件概率",
+        "在独立时相乘"
+      ],
+      "misconception": "任意两对基因都能套9∶3∶3∶1",
+      "transferTask": "对比连锁与独立情境，说明何时不能直接相乘",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "pedigree",
+      "group": "heredity",
+      "title": "系谱、性别与条件概率",
+      "prerequisites": [
+        "segregation"
+      ],
+      "cue": "家系图要求判断遗传方式",
+      "method": [
+        "找能排除假设的亲子关系",
+        "列仍可能的基因型",
+        "按题干条件筛选分母"
+      ],
+      "misconception": "未患病就一定不携带隐性等位基因",
+      "transferTask": "对新系谱写出确定结论与尚不能确定的信息",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "dna-evidence",
+      "group": "information",
+      "title": "遗传物质的实验证据",
+      "prerequisites": [
+        "nucleic-acid"
+      ],
+      "cue": "追问一个实验能证明什么",
+      "method": [
+        "列操作及对照",
+        "连接结果与候选解释",
+        "明确研究对象限制"
+      ],
+      "misconception": "一个实验就能证明所有生物遗传物质完全相同",
+      "transferTask": "改变处理步骤，判断结论还是否成立",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "gene-expression",
+      "group": "information",
+      "title": "复制、转录与翻译",
+      "prerequisites": [
+        "nucleic-acid",
+        "protein"
+      ],
+      "cue": "追踪模板、产物及方向",
+      "method": [
+        "区分过程的模板与原料",
+        "核对产物及配对规则",
+        "连接基因表达和功能"
+      ],
+      "misconception": "直接把DNA任一条链当作mRNA序列",
+      "transferTask": "给出明确模板方向的新序列，推断相应产物",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "variation",
+      "group": "information",
+      "title": "变异层次与可遗传性",
+      "prerequisites": [
+        "meiosis",
+        "gene-expression"
+      ],
+      "cue": "基因或染色体变化",
+      "method": [
+        "先判断变化发生的层次",
+        "看发生细胞与传递途径",
+        "区分变异与选择"
+      ],
+      "misconception": "所有表型改变都是遗传物质改变",
+      "transferTask": "根据新材料区分基因突变、重组和染色体变异",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "evolution",
+      "group": "information",
+      "title": "从群体频率理解进化",
+      "prerequisites": [
+        "variation",
+        "segregation"
+      ],
+      "cue": "抗性、适应与物种变化",
+      "method": [
+        "确定研究群体与代际",
+        "区分变异来源和选择作用",
+        "计算或解释频率变化"
+      ],
+      "misconception": "生物为了适应环境才定向产生所需突变",
+      "transferTask": "用选择前后的新数据解释抗性比例变化",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "feedback",
+      "group": "regulation",
+      "title": "内环境与反馈稳态",
+      "prerequisites": [
+        "membrane"
+      ],
+      "cue": "某指标偏离正常范围",
+      "method": [
+        "识别受调节变量",
+        "画出检测、调节和效应环节",
+        "判断反馈方向"
+      ],
+      "misconception": "稳态表示所有指标恒定不变",
+      "transferTask": "人为阻断一个环节，预测调节后果",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "neural-humoral",
+      "group": "regulation",
+      "title": "神经与体液调节的因果链",
+      "prerequisites": [
+        "feedback"
+      ],
+      "cue": "反射、激素或水盐血糖变化",
+      "method": [
+        "定位信号产生和靶部位",
+        "追踪传递及效应",
+        "区分局部机制和整体反馈"
+      ],
+      "misconception": "神经信号与激素在任何位置都等同处理",
+      "transferTask": "分析给定阻断实验，解释哪条通路受到影响",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "immunity",
+      "group": "regulation",
+      "title": "免疫：对象、细胞与记忆",
+      "prerequisites": [
+        "cell-types",
+        "gene-expression"
+      ],
+      "cue": "感染、疫苗与再次接触",
+      "method": [
+        "识别抗原与免疫环节",
+        "区分细胞和产物的作用",
+        "比较初次和再次反应"
+      ],
+      "misconception": "抗体可直接进入细胞清除所有胞内病原体",
+      "transferTask": "对新感染情境说明不同免疫环节怎样协作",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "plant-regulation",
+      "group": "regulation",
+      "title": "植物调节与实验推理",
+      "prerequisites": [
+        "enzyme",
+        "feedback"
+      ],
+      "cue": "向性、激素浓度与生长",
+      "method": [
+        "定位感受和效应部位",
+        "结合对照判断运输或作用",
+        "根据器官与浓度解释反应"
+      ],
+      "misconception": "同一种激素对所有器官和浓度作用完全相同",
+      "transferTask": "解释遮光、切除或不同浓度处理的新结果",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "population",
+      "group": "ecology",
+      "title": "种群数量与调查",
+      "prerequisites": [
+        "experiment-sampling"
+      ],
+      "cue": "需要估计数量或读增长曲线",
+      "method": [
+        "明确种群及空间范围",
+        "选择调查方法",
+        "分析数量、增长量与增长率"
+      ],
+      "misconception": "把增长率下降等同数量立即下降",
+      "transferTask": "根据新曲线指出数量最高与增长最快的不同时间",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "community",
+      "group": "ecology",
+      "title": "群落关系与演替",
+      "prerequisites": [
+        "population"
+      ],
+      "cue": "比较群落组成和环境变化",
+      "method": [
+        "辨种间关系与空间结构",
+        "追踪不同阶段的变化",
+        "解释环境与生物相互影响"
+      ],
+      "misconception": "演替过程中旧物种必然全部消失",
+      "transferTask": "分析新扰动后群落变化及其条件",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "energy-flow",
+      "group": "ecology",
+      "title": "能量账本先确定分母",
+      "prerequisites": [
+        "respiration",
+        "population"
+      ],
+      "cue": "食物链能量和传递效率",
+      "method": [
+        "区分摄入与同化",
+        "追踪呼吸和其他去向",
+        "用相邻营养级同化量计算"
+      ],
+      "misconception": "把摄入量当同化量，或认为能量像物质一样循环",
+      "transferTask": "用新能量数据列账并解释无法确定的去向",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "cycles-stability",
+      "group": "ecology",
+      "title": "物质循环与生态稳定性",
+      "prerequisites": [
+        "community",
+        "energy-flow"
+      ],
+      "cue": "碳循环、生态修复或多样性",
+      "method": [
+        "追踪物质形式和流向",
+        "区分能量单向与物质循环",
+        "分析反馈及扰动条件"
+      ],
+      "misconception": "物种越多就能抵御任何干扰",
+      "transferTask": "提出一个修复措施并解释机制和边界",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "culture-fermentation",
+      "group": "biotech",
+      "title": "微生物培养与发酵",
+      "prerequisites": [
+        "enzyme",
+        "respiration",
+        "identification"
+      ],
+      "cue": "培养、分离或生产流程",
+      "method": [
+        "明确目的与菌种条件",
+        "区分灭菌消毒及无菌操作",
+        "解释培养基和氧条件"
+      ],
+      "misconception": "发酵全部必须无氧，或无菌操作等同绝对无微生物",
+      "transferTask": "根据新目标选择培养条件并指出污染对照",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "gene-engineering",
+      "group": "biotech",
+      "title": "基因工程按目的串步骤",
+      "prerequisites": [
+        "gene-expression",
+        "dna-evidence"
+      ],
+      "cue": "从目的基因到表达产物",
+      "method": [
+        "获取与扩增目的片段",
+        "构建并导入表达载体",
+        "分别检验导入、表达与功能"
+      ],
+      "misconception": "检出DNA就等于目标蛋白必然正确表达",
+      "transferTask": "设计检查某一步失败的证据和对照",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "cell-engineering",
+      "group": "biotech",
+      "title": "细胞工程与发育潜能",
+      "prerequisites": [
+        "cell-life",
+        "culture-fermentation"
+      ],
+      "cue": "组织培养、细胞融合或克隆",
+      "method": [
+        "辨材料和目的",
+        "连接操作与细胞原理",
+        "检查分化条件及结果"
+      ],
+      "misconception": "有全套遗传信息就表示任何细胞都能在任意条件成完整个体",
+      "transferTask": "比较新案例中植物组织培养和动物细胞培养目标",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "biosafety",
+      "group": "biotech",
+      "title": "生物技术的证据与责任",
+      "prerequisites": [
+        "gene-engineering",
+        "cell-engineering"
+      ],
+      "cue": "评价技术收益和风险",
+      "method": [
+        "明确技术用途及利益相关者",
+        "比较证据与不确定性",
+        "提出可实施的风险控制"
+      ],
+      "misconception": "仅因技术新就判断完全安全或一概有害",
+      "transferTask": "对一个新应用写出支持证据、风险与评估条件",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "experiment-variables",
+      "group": "experiment",
+      "title": "自变量、因变量与无关变量",
+      "prerequisites": [],
+      "cue": "面对陌生实验题",
+      "method": [
+        "将问题改写成变量关系",
+        "确定测量指标",
+        "列出需控制的条件"
+      ],
+      "misconception": "把研究目的直接写成实验结果",
+      "transferTask": "为新问题列出变量、指标和控制条件",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "experiment-control",
+      "group": "experiment",
+      "title": "对照与重复支持因果",
+      "prerequisites": [
+        "experiment-variables"
+      ],
+      "cue": "比较处理组与对照组",
+      "method": [
+        "只改变研究因素或按方案设置组合",
+        "控制背景和随机差异",
+        "用重复结果评价可信度"
+      ],
+      "misconception": "两组差异越多越容易证明想要结论",
+      "transferTask": "修正一个混杂实验并写出可支持的结论",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "experiment-sampling",
+      "group": "experiment",
+      "title": "数据、误差与样本范围",
+      "prerequisites": [
+        "experiment-control"
+      ],
+      "cue": "统计、显微计数或图表",
+      "method": [
+        "核对单位与抽样对象",
+        "区分重复与样本独立性",
+        "据变异和范围限制结论"
+      ],
+      "misconception": "大量重复同一个样品就等于很多独立样本",
+      "transferTask": "比较两种采样方案的偏差与代表性",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "experiment-expression",
+      "group": "experiment",
+      "title": "非选择题写出完整机制",
+      "prerequisites": [
+        "experiment-sampling"
+      ],
+      "cue": "答案只有名词没有解释",
+      "method": [
+        "回到题设处理",
+        "补充作用机制",
+        "落到可观测结果并保留条件"
+      ],
+      "misconception": "堆专业名词代替因果关系",
+      "transferTask": "对一组新实验写出处理、机制、结果的完整说明",
+      "status": "blueprint",
+      "sourceMapping": "module-level; 2025 clause mapping pending"
+    }
+  ],
+  "sourceIds": [
+    "gd-2027-registration",
+    "gd-2026-exam",
+    "biology-2020-curriculum",
+    "biology-2025-interpretation"
+  ],
+  "official2027Exam": {
+    "durationMinutes": null,
+    "maxScore": null,
+    "questionCount": null,
+    "recitationList": null,
+    "verification": "pending"
+  },
+  "historicalExamReference": {
+    "year": 2026,
+    "maxScore": 100,
+    "durationMinutes": 75,
+    "scoring": "grade-converted; practice raw scores are not official converted scores",
+    "sourceId": "gd-2026-exam"
+  },
+  "appContract": {
+    "personas": [
+      "gentle",
+      "spicy"
+    ],
+    "personaLocation": "model-settings",
+    "tutorTab": "raised-center",
+    "androidVariants": [
+      "standard",
+      "codex"
+    ],
+    "draftIdentity": [
+      "app",
+      "node",
+      "skill",
+      "questionVersion"
+    ],
+    "automaticCrossModeResume": false,
+    "independentReviewMinHours": 24,
+    "aiFeedbackCountsAsIndependentPass": false
+  },
+  "examples": [
+    {
+      "id": "bio-genetics-001",
+      "nodeId": "assortment",
+      "skill": "probability",
+      "mode": "basic",
+      "kind": "choice-with-reason",
+      "provenance": "原创练习；非真题",
+      "stem": "某二倍体生物的两对等位基因A/a和B/b分别位于两对同源染色体上。忽略突变等异常，AaBb个体产生的大量配子中，Ab配子的理论比例为多少？",
+      "options": [
+        "1/2",
+        "1/4",
+        "3/4",
+        "1"
+      ],
+      "answer": 1,
+      "reasons": [
+        "两对基因独立分配，A和b进入同一配子的概率为1/2×1/2",
+        "只要显性基因存在，它就必然进入每个配子",
+        "来自一个初级精母细胞的配子一定包含全部四种类型"
+      ],
+      "reasonAnswer": 0,
+      "solution": [
+        "先核对两对基因位于不同同源染色体对这一前提。",
+        "在大量配子的理论比例中，P(Ab)=P(A)×P(b)=1/4；不能把群体比例直接套到一个初级精母细胞。"
+      ]
+    },
+    {
+      "id": "bio-photo-001",
+      "nodeId": "photosynthesis",
+      "skill": "data",
+      "mode": "transfer",
+      "kind": "choice-with-reason",
+      "provenance": "原创练习；非真题",
+      "stem": "在规定测量条件下，某植物单位叶面积每小时净释放氧气8个单位。题目明确假定光照下呼吸耗氧速率与黑暗测量值相同，均为每小时5个单位。总光合产氧速率为多少？",
+      "options": [
+        "3",
+        "5",
+        "8",
+        "13"
+      ],
+      "answer": 3,
+      "reasons": [
+        "净释放等于总产生减去呼吸消耗，故总产生为8+5",
+        "光照时植物完全停止呼吸",
+        "任何条件下都能把不同时间的呼吸值直接相加"
+      ],
+      "reasonAnswer": 0,
+      "solution": [
+        "总产氧=净释放+同条件下呼吸耗氧=8+5=13。",
+        "这个换算依赖题目给出的呼吸速率不变假设；不能任意跨条件使用。"
+      ]
+    },
+    {
+      "id": "bio-experiment-001",
+      "nodeId": "experiment-control",
+      "skill": "experiment",
+      "mode": "transfer",
+      "kind": "constructed-response",
+      "provenance": "原创练习；非真题",
+      "stem": "研究温度对某淀粉酶活性的影响：甲组用20℃、pH7的体系，乙组用40℃、pH5的体系。其他条件相同。能否把速率差只归因于温度？怎样修改？",
+      "referenceAnswer": "不能。温度与pH同时变化，无法排除pH的影响。可把两组pH设为同一个适宜值，保持酶量、底物量、体系体积和测量方法一致，在各自温度平衡后启动反应并比较相同测量区间，同时安排独立重复。",
+      "rubric": [
+        "指出温度与pH同时变化造成混杂",
+        "保持pH等其他条件一致，温度作为比较因素",
+        "说明可比较的反应启动与测量方式，安排重复",
+        "只对本实验温度和条件下的差异下结论"
+      ],
+      "assessment": "self-review-or-reviewed-feedback; no keyword-only automatic pass"
+    },
+    {
+      "id": "bio-energy-001",
+      "nodeId": "energy-flow",
+      "skill": "data",
+      "mode": "basic",
+      "kind": "choice-with-reason",
+      "provenance": "原创练习；非真题",
+      "stem": "某简化生态系统在相同统计时段内，生产者同化能量为1000 kJ，初级消费者从这些生产者获得并同化200 kJ；不考虑其他能量输入。两个营养级间的能量传递效率为多少？",
+      "options": [
+        "10%",
+        "20%",
+        "50%",
+        "80%"
+      ],
+      "answer": 1,
+      "reasons": [
+        "用下一营养级同化量除以上一营养级同化量，200/1000",
+        "用初级消费者摄入量代替其同化量",
+        "生态系统中的能量最终都会循环回到生产者"
+      ],
+      "reasonAnswer": 0,
+      "solution": [
+        "明确分子、分母分别是相邻营养级的同化能量。",
+        "效率=200/1000×100%=20%；题目没有给出消费者摄入量，不能自行替换。"
+      ]
+    }
+  ]
+}
