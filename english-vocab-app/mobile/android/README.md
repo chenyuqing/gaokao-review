@@ -1,0 +1,36 @@
+# 高考英语词汇 Android
+
+应用标识 `cn.gaokao.vocab`，桌面名称「高考英语词汇」，版本 0.1.0（1），最低 Android 8。两种构建均保留词库、离线发音、学习记录及助教。
+
+| 版本 | 模型连接 | 发布 APK |
+| --- | --- | --- |
+| standard | Responses / Chat Completions | 22,934,494 字节，约 21.9 MiB |
+| codex | 直接接口及内置 ARM64 / x86_64 Codex CLI | 367,658,605 字节，约 350.6 MiB |
+
+两版已使用相同发布证书签名，可覆盖切换并保留数据，不能同时安装为两个应用。普通版不包含 CLI 二进制，已有 CLI 配置需切换直接接口或使用完整版。下载：[vocab-v0.1.0 Release](https://github.com/chenyuqing/gaokao-review/releases/tag/vocab-v0.1.0)。
+
+## 构建
+
+使用 JDK 17、Android SDK 35。在本目录运行：
+
+```sh
+./gradlew assembleStandardRelease assembleCodexRelease
+```
+
+输出为：
+
+- `app/build/outputs/apk/standard/release/app-standard-release-unsigned.apk`
+- `app/build/outputs/apk/codex/release/app-codex-release-unsigned.apk`
+
+上面的构建产物未签名，发布时使用持久证书执行以下脚本。本轮两个发布 APK 已完成签名、16 KB 对齐、3,702 个资源逐项比对及两种架构 CLI 哈希校验；未进行 Android 真机运行验收。调试安装可构建 `assembleStandardDebug` 或 `assembleCodexDebug`。
+
+```sh
+python3 release-apks.py --sdk "$ANDROID_HOME" \
+  --keystore /private/path/release.p12 --pass-file /private/path/release.pass \
+  --output /private/path/release-output
+python3 verify-apks.py --sdk "$ANDROID_HOME" --packages /private/path/release-output
+```
+
+签名密码从私密文件读取，不进入命令参数或仓库。两个版本必须使用同一证书，以便后续升级。
+
+`stage-web.py` 调用共用词汇资源复制脚本；增量构建输入包括词库、音频和许可。`prepare-codex.py` 复用仓库化学 App 的固定版本下载与校验流程，普通版不执行 CLI 准备。CLI 组件许可随包提供。

@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | 化学 | 219 张知识卡、11 个专题、36 组考点、16 个分子模型、12 项交互实验、436 张关联课件原页 | [Android 安装包及版本记录](https://github.com/chenyuqing/gaokao-review/releases) · [iOS 工程](chemistry-app/mobile/ios) |
 | 数学 | 广东 2027 届内容预览：706 页打印体、79 组补充解答、基础练习、错题与复习计划、内置 CLI 助教 | [Android 安装包](https://github.com/chenyuqing/gaokao-review/releases/tag/math-v0.3.4) · [数学应用](math-app) · [iOS 工程与安装说明](math-app/mobile/ios) · [设计调研](math-app/docs/广东高考数学产品设计调研.md) |
+| 英语词汇 | 独立 0.1.0 背词 App：3,677 个高考标签词条及离线发音、间隔复习、听辨、拼写、生词本与助教 | [Android 双版本下载](https://github.com/chenyuqing/gaokao-review/releases/tag/vocab-v0.1.0) · [词汇应用与本地预览](english-vocab-app) · [iOS 工程](english-vocab-app/mobile/ios) |
 
 ## 化学怎么用
 

@@ -1,0 +1,12 @@
+{
+  "bundle": "cn.gaokao.vocab",
+  "version": "0.1.0",
+  "build": "1",
+  "webResources": 3702,
+  "signature": "codesign --verify --deep --strict passed",
+  "resourceMatch": "all bundled web resources match source",
+  "deviceInstallation": "iPhone 12 version 0.1.0 (1) installed and launched",
+  "codexVersion": "0.130.0",
+  "codexBinarySHA256": "9ad3a08438a8c849a9c391a896526c3f973240c3c568c2341a32b95416429c87",
+  "verificationScope": "Package signature, resources, installed version and launch receipt; no live provider inference check."
+}

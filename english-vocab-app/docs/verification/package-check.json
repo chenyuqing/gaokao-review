@@ -1,0 +1,23 @@
+{
+  "ios": {
+    "matched_files": 3702
+  },
+  "android_staged": {
+    "matched_files": 3702
+  },
+  "standard": {
+    "matched_files": 3702,
+    "bytes": 22576435,
+    "sha256": "2ed43824cbac51b29187a24528baed27521fa2591d05e5c3dff7861a1173784d",
+    "cli_libraries": []
+  },
+  "codex": {
+    "matched_files": 3702,
+    "bytes": 367297494,
+    "sha256": "9ee8fab283975f333ef4d917568d74c50cdd3e9dc295653350454c7debf9c115",
+    "cli_libraries": [
+      "lib/arm64-v8a/libcodex.so",
+      "lib/x86_64/libcodex.so"
+    ]
+  }
+}

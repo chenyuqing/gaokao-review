@@ -1,0 +1,1 @@
+const TutorRender=(()=>{const md=markdownit({html:false,breaks:true,linkify:true});md.validateLink=value=>/^https?:\/\//i.test(value)&&!/[\u0000-\u0020]/.test(value);md.renderer.rules.image=(tokens,i)=>md.utils.escapeHtml(tokens[i].content||'图片');return {render:text=>md.render(String(text||''))};})();

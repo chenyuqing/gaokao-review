@@ -1,0 +1,28 @@
+✔ today starts at zero and next-day new-word plan respects the local calendar (3.487375ms)
+✔ a word must be revealed before a rating, and duplicate clicks never duplicate progress (0.372875ms)
+✔ again becomes due in ten minutes; recall intervals advance and hard regresses (4.041291ms)
+✔ refresh preserves both an answered card and an unfinished card without double scoring (1.043416ms)
+✔ practice tracks errors separately, never counts as learning or postpones review (1.12ms)
+✔ import merges newer per-word records and deduplicates events, preserving local plan and session (2.500792ms)
+✔ foreign, oversized, malformed and unknown-word imports are rejected (0.803583ms)
+✔ spelling handles case, apostrophes and whitespace without accepting missing letters (0.439208ms)
+✔ all listen prompts have four distinct options and exactly one correct word (79.311917ms)
+✔ all words have stable distinct ids, meaningful entries and bundled pronunciation (9.956167ms)
+✔ range parser supports start/end, open end and suffix while rejecting invalid ranges (0.466125ms)
+✔ offline pack is complete and excludes private config, build products and remote requests (16.812334ms)
+✔ service worker leaves model POST requests entirely outside cache handling (0.133917ms)
+✔ offline reload serves the cached shell when navigation has a hash route (0.635542ms)
+✔ Responses carries English instructions, current persona and each question context without unsupported parameters (1.871666ms)
+✔ Chat Completions and CLI use the intended envelopes and reject unfinished answers (1.893458ms)
+✔ a disconnected Responses stream is not mistaken for a complete answer (0.814417ms)
+✔ both English persona avatars point to bundled resources (0.595209ms)
+✔ assistant Markdown escapes HTML and rejects executable links (13.400084ms)
+✔ web transport reports HTTP 400 details and redacts keys (22.272375ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 165.825167

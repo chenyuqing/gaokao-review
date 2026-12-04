@@ -1,0 +1,25 @@
+{
+  "reload": {
+    "online": false,
+    "title": "高考英语词汇",
+    "route": "#session",
+    "word": "achieve"
+  },
+  "uncachedRequestBlocked": true,
+  "audio": {
+    "time": 0.063362,
+    "duration": 0.734,
+    "error": null
+  },
+  "range": {
+    "status": 206,
+    "length": 32,
+    "range": "bytes 0-31/5066"
+  },
+  "reveal": true,
+  "home": true,
+  "library": {
+    "rows": 40,
+    "online": false
+  }
+}
