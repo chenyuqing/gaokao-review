@@ -3,7 +3,7 @@ const FILES=__FILES__;
 const URLS=FILES.map(f=>new URL(f,self.registration.scope).href);
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);
- for(let i=0;i<FILES.length;i+=40) await cache.addAll(FILES.slice(i,i+40));
+ for(let i=0;i<FILES.length;i+=40) await cache.addAll(FILES.slice(i,i+40).map(file=>new Request(new URL(file,self.registration.scope),{cache:'reload'})));
  await self.skipWaiting();
 })()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{

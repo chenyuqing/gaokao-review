@@ -32,6 +32,12 @@ final class MathViewController: UIViewController, WKNavigationDelegate {
         let config = WKWebViewConfiguration()
         config.allowsInlineMediaPlayback = true
         config.websiteDataStore = .default()
+        #if DEBUG
+        // Isolated UI tests must never create exam attempts in the student's history.
+        if ProcessInfo.processInfo.arguments.contains("--isolated-math-ui-test") {
+            config.websiteDataStore = .nonPersistent()
+        }
+        #endif
         let assets = Bundle.main.bundleURL.appendingPathComponent("Web", isDirectory: true)
         config.setURLSchemeHandler(LocalCourseware(root: assets), forURLScheme: LocalCourseware.scheme)
         config.userContentController.add(tutor, name: "tutor")

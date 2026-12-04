@@ -10,10 +10,18 @@ test('migration retains legacy counts without inventing attempts and deduplicate
 test('selection is not a submission; repeated submissions reuse the same attempt',()=>{
  const s=P.empty(),d=draft('a',1);s.drafts[q.id]=d;assert.equal(P.summary(s).total,0);d.selected=0;const a=P.submit(s,q,d,{now});P.submit(s,q,{...d,selected:1},{now:now+100});assert.equal(s.records.length,1);assert.equal(a.correct,true);assert.equal(a.selected,0);assert.equal(s.records[0].elapsedMs,12000);
 });
-test('mistakes consolidate after two independent correct tries; assistance resets streak',()=>{
+test('mistakes require delayed independent retrieval; assistance and same-day repeats do not consolidate',()=>{
  const s=P.empty();P.submit(s,q,draft('wrong',1),{now});P.setError(s,'wrong','条件漏看');assert.equal(s.mistakes[q.id].error,'条件漏看');assert.equal(s.mistakes[q.id].due,'2026-12-04');
- P.submit(s,q,draft('right',0),{now});assert.equal(s.mistakes[q.id].streak,1);P.submit(s,q,draft('hint',0,true),{now});assert.equal(s.mistakes[q.id].streak,0);
- P.submit(s,q,draft('ind1',0),{now});P.submit(s,q,draft('ind2',0),{now});assert.equal(s.mistakes[q.id].status,'consolidated');assert.equal(s.mistakes[q.id].due,'2026-12-10');P.submit(s,q,draft('wrong2',1),{now});assert.equal(s.mistakes[q.id].status,'pending');assert.equal(Object.keys(s.mistakes).length,1);
+ P.submit(s,q,draft('right',0),{now:now+60000});assert.equal(s.mistakes[q.id].streak,0);
+ P.submit(s,q,draft('ind1',0),{now:now+86400000+60000});assert.equal(s.mistakes[q.id].streak,1);
+ P.submit(s,q,draft('hint',0,true),{now:now+2*86400000+60000});assert.equal(s.mistakes[q.id].streak,0);
+ P.submit(s,q,draft('ind2',0),{now:now+3*86400000+60000});P.submit(s,q,draft('ind3',0),{now:now+4*86400000+60000});assert.equal(s.mistakes[q.id].status,'consolidated');
+ P.submit(s,q,draft('wrong2',1),{now:now+5*86400000});assert.equal(s.mistakes[q.id].status,'pending');assert.equal(Object.keys(s.mistakes).length,1);
+});
+test('migration rechecks old same-day consolidated claims without losing attempts',()=>{
+ const s=P.empty();for(const [i,selected] of [1,0,0].entries())P.submit(s,q,draft('old'+i,selected),{now:now+i*60000});
+ s.mistakes[q.id].status='consolidated';s.mistakes[q.id].streak=2;delete s.mistakes[q.id].ruleVersion;
+ const restored=P.normalize(s);assert.equal(restored.records.length,3);assert.equal(restored.mistakes[q.id].status,'pending');assert.equal(restored.mistakes[q.id].streak,0);
 });
 test('date arithmetic uses calendar days across month and year',()=>{assert.equal(P.addDays('2026-12-31',1),'2027-01-01');assert.equal(P.addDays('2028-02-28',1),'2028-02-29');assert.equal(P.day(new Date(2026,11,3,23,59)),'2026-12-03');});
 test('exam deadline and answers survive reloading; finish is idempotent and unanswered is incorrect',()=>{
@@ -67,4 +75,9 @@ test('existing daily plans stay stable after changing daily minutes',()=>{
  s.settings.dailyMinutes=30;
  assert.deepEqual(P.planTasks(s,planCatalog,'2026-12-03').tasks,before);
  assert.equal(P.planTasks(s,planCatalog,'2026-12-04').tasks.length,3);
+});
+
+test('reopening an old answer counts as recent assistance and survives reload',()=>{
+ const s=P.empty();P.submit(s,q,draft('wrong',1),{now});s.answerSeenAt[q.id]=now+2*86400000;const restored=P.normalize(s);
+ const r=P.submit(restored,q,draft('after-view',0),{now:now+2*86400000+60000});assert.equal(r.hintUsed,true);assert.equal(restored.mistakes[q.id].streak,0);
 });

@@ -68,6 +68,29 @@ import WebKit
         assert(document.querySelector('[data-action="next"]'),'return-to-answered-card');
         assert(document.documentElement.scrollWidth<=390,'phone-width-no-overflow');
         audio.pause();
+        const confirm=window.confirm;window.confirm=()=>true;
+        document.querySelector('[data-action="end-session"]').click();
+        window.confirm=confirm;
+        await new Promise(resolve=>setTimeout(resolve,80));
+        document.querySelector('[data-action="start"][data-mode="spell"]').click();
+        await new Promise(resolve=>setTimeout(resolve,80));
+        let fields=[...document.querySelectorAll('.spelling-letter')];
+        assert(fields.length===7&&!document.querySelector('#spell-answer'),'ability-seven-editable-underlines');
+        assert(getComputedStyle(fields[0]).borderBottomColor==='rgb(82, 216, 60)','bright-green-underlines');
+        const type=(input,text)=>{input.value=text;input.dispatchEvent(new Event('input',{bubbles:true}));};
+        fields[0].focus();type(fields[0],'a');type(fields[1],'b');type(fields[2],'i');
+        assert(document.activeElement===fields[3],'letters-auto-advance');
+        fields[3].dispatchEvent(new KeyboardEvent('keydown',{key:'Backspace',bubbles:true,cancelable:true}));
+        assert(fields[2].value===''&&document.activeElement===fields[2],'backspace-returns-to-previous-letter');
+        document.querySelector('#spell-form').requestSubmit();
+        assert(!document.querySelector('.feedback')&&document.activeElement===fields[2],'incomplete-answer-not-graded');
+        'ility'.split('').forEach((letter,i)=>type(fields[i+2],letter));
+        document.querySelector('[data-action="star"]').click();
+        fields=[...document.querySelectorAll('.spelling-letter')];
+        assert(fields.map(x=>x.value).join('')==='ability','spelling-survives-card-render');
+        document.querySelector('#spell-form').requestSubmit();
+        assert(document.querySelector('.feedback').textContent.includes('答对了'),'inline-answer-graded');
+        assert([...document.querySelectorAll('.spelling-letter')].map(x=>x.value).join('')==='ability','submitted-letters-remain-visible');
         return {status:'PASS',checks,duration:audio.duration,origin:location.href};
         """, arguments: [:], in: nil, in: .page) { result in
             switch result {

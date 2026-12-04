@@ -1,6 +1,6 @@
-# 高考英语词汇
+# 高考单词
 
-独立的背词 App，当前为 **0.1.0（构建 1）**。采用浅蓝背景、白色卡片与橙色操作按钮，保留中央助教入口。学习记录、模型配置和应用标识均与综合「高考英语」分开。Android 普通版和 CLI 版可在 [GitHub Release](https://github.com/chenyuqing/gaokao-review/releases/tag/vocab-v0.1.0) 下载。
+独立的背词 App，当前 Android 发布为 **0.1.1（构建 7）**，iOS 工程版本同步；已安装的 iPhone 仍以设备显示版本为准，应用名称为「高考单词」。采用浅蓝背景、白色卡片与橙色操作按钮，保留中央助教入口。学习记录、模型配置和应用标识均与综合「高考英语」分开。Android 普通版和 CLI 版可在 [GitHub Release](https://github.com/chenyuqing/gaokao-review/releases/tag/suite-2026.12.04) 下载。
 
 ## 功能
 
@@ -57,4 +57,4 @@ python3 english-vocab-app/scripts/build-offline.py
 
 [iOS 工程与构建说明](mobile/ios/README.md) · [Android 普通版与 CLI 版](mobile/android/README.md)
 
-本轮完成 Android 双版本签名、包内资源与 CLI 哈希校验，iOS 0.1.0（1）已安装到配对 iPhone 12 并成功启动。真实服务商问答和原生 CLI 推理尚未在这个独立 App 中验收。详见[发布记录](docs/发布-0.1.0.md)。
+本轮完成 Android 双版本签名、包内资源与 CLI 哈希校验，iOS 首版 0.1.0（1）已安装到配对 iPhone 12 并成功启动；后续 iOS 构建及验证见 iOS 工程说明。真实服务商问答和原生 CLI 推理尚未在这个独立 App 中验收。详见[发布记录](docs/发布-0.1.0.md)。

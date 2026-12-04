@@ -30,7 +30,7 @@
     s.session = { id: `s${now}-${Math.random().toString(36).slice(2, 9)}`, mode, ids, index: 0, revealed: false, feedback: null, correct: 0, created: now };
     return s.session;
   }
-  function grade(s, result, now = Date.now()) {
+  function grade(s, result, now = Date.now(), answer) {
     const q = s.session; if (!q || q.index >= q.ids.length || q.feedback) return false;
     const isCard = ['learn', 'review'].includes(q.mode);
     if (isCard && (!q.revealed || !['again', 'hard', 'known'].includes(result))) return false;
@@ -46,8 +46,9 @@
       else { r.stage = Math.min(6, r.stage + 1); r.due = addDays(now, INTERVALS[r.stage]); }
     } else r.quizPending = !result;
     r.updated = now; s.records[wordId] = r;
-    s.events.push({ id: eventId, wordId, kind: q.mode, at: now, day: dateKey(now), result, newWord });
-    q.feedback = { result, due: isCard ? r.due : null };
+    const submitted = q.mode === 'spell' && typeof answer === 'string' ? { answer: answer.slice(0, 200) } : {};
+    s.events.push({ id: eventId, wordId, kind: q.mode, at: now, day: dateKey(now), result, newWord, ...submitted });
+    q.feedback = { result, due: isCard ? r.due : null, ...submitted };
     if (result === true || result === 'known') q.correct += 1;
     return true;
   }
@@ -79,12 +80,13 @@
     const ids = new Set();
     for (const e of raw.events) {
       if (!e || typeof e.id !== 'string' || e.id.length > 150 || !allowed.has(e.wordId) || !MODES.includes(e.kind) || !finite(e.at, 0, 8640000000000000) || !/^\d{4}-\d{2}-\d{2}$/.test(e.day) || ![true, false, 'again', 'hard', 'known'].includes(e.result)) throw Error('学习日志格式不正确');
-      if (!ids.has(e.id)) { ids.add(e.id); s.events.push({ id: e.id, wordId: e.wordId, kind: e.kind, at: e.at, day: e.day, result: e.result, newWord: e.newWord === true }); }
+      const submitted = e.kind === 'spell' && typeof e.answer === 'string' ? { answer: e.answer.slice(0, 200) } : {};
+      if (!ids.has(e.id)) { ids.add(e.id); s.events.push({ id: e.id, wordId: e.wordId, kind: e.kind, at: e.at, day: e.day, result: e.result, newWord: e.newWord === true, ...submitted }); }
     }
     const q = raw.session;
     if (q && typeof q.id === 'string' && q.id.length < 100 && MODES.includes(q.mode) && Array.isArray(q.ids) && q.ids.length > 0 && q.ids.length <= 100 && new Set(q.ids).size === q.ids.length && q.ids.every(id => allowed.has(id)) && Number.isInteger(q.index) && q.index >= 0 && q.index <= q.ids.length && finite(q.created, 0, 8640000000000000)) {
       const event = s.events.find(e => e.id === `${q.id}-${q.index}`);
-      s.session = { id: q.id, mode: q.mode, ids: q.ids, index: q.index, revealed: q.revealed === true, feedback: event ? { result: event.result, due: get(s, event.wordId).due } : null, correct: s.events.filter(e => e.id.startsWith(q.id + '-') && (e.result === true || e.result === 'known')).length, created: q.created };
+      s.session = { id: q.id, mode: q.mode, ids: q.ids, index: q.index, revealed: q.revealed === true, feedback: event ? { result: event.result, due: get(s, event.wordId).due, ...(typeof event.answer === 'string' ? { answer: event.answer } : {}) } : null, correct: s.events.filter(e => e.id.startsWith(q.id + '-') && (e.result === true || e.result === 'known')).length, created: q.created };
     }
     return s;
   }

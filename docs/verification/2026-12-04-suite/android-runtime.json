@@ -1,0 +1,108 @@
+[
+  {
+    "app": "math",
+    "flavor": "standard",
+    "status": "PASS",
+    "info": {
+      "version": "0.4.0",
+      "build": "4",
+      "platform": "Android"
+    },
+    "cli": false,
+    "details": {
+      "learning": {
+        "width": 412,
+        "nodes": 35,
+        "checks": 299,
+        "failures": []
+      },
+      "mock": {
+        "width": 412,
+        "checks": 122,
+        "failures": []
+      },
+      "longSSEBytes": 9437201
+    }
+  },
+  {
+    "app": "math",
+    "flavor": "codex",
+    "status": "PASS",
+    "info": {
+      "version": "0.4.0",
+      "build": "4",
+      "platform": "Android"
+    },
+    "cli": true,
+    "details": {}
+  },
+  {
+    "app": "english",
+    "flavor": "standard",
+    "status": "PASS",
+    "info": {
+      "version": "0.1.0",
+      "build": "2",
+      "platform": "Android"
+    },
+    "cli": false,
+    "details": {
+      "home": true,
+      "content": true,
+      "icon": true
+    }
+  },
+  {
+    "app": "english",
+    "flavor": "codex",
+    "status": "PASS",
+    "info": {
+      "version": "0.1.0",
+      "build": "2",
+      "platform": "Android"
+    },
+    "cli": true,
+    "details": {}
+  },
+  {
+    "app": "vocab",
+    "flavor": "standard",
+    "status": "PASS",
+    "info": {
+      "version": "0.1.1",
+      "build": "7",
+      "platform": "Android"
+    },
+    "cli": false,
+    "details": {
+      "slots": 7,
+      "answer": true,
+      "nextFocus": true,
+      "audio": true
+    }
+  },
+  {
+    "app": "vocab",
+    "flavor": "codex",
+    "status": "PASS",
+    "info": {
+      "version": "0.1.1",
+      "build": "7",
+      "platform": "Android"
+    },
+    "cli": true,
+    "details": {}
+  },
+  {
+    "app": "chemistry",
+    "flavor": "standard",
+    "status": "PASS",
+    "scope": "install and launch"
+  },
+  {
+    "app": "chemistry",
+    "flavor": "codex",
+    "status": "PASS",
+    "scope": "install and launch"
+  }
+]

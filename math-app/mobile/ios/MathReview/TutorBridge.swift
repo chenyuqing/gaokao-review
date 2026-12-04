@@ -34,6 +34,22 @@ private final class NoRedirect: NSObject, URLSessionTaskDelegate {
         return detail.isEmpty ? prefix : prefix + "：" + String(detail.prefix(700))
     }
 
+    static func inferenceResponse(data: Data?, mimeType: String?) throws -> [String: String] {
+        // Streaming envelopes and reasoning events can be much larger than the final answer.
+        // Keep the ordinary JSON limit and give SSE its own bounded allowance.
+        let streaming = mimeType?.lowercased().split(separator: ";").first?
+            .trimmingCharacters(in: .whitespacesAndNewlines) == "text/event-stream"
+        let limit = streaming ? 33_554_432 : 4_194_304
+        guard let data, !data.isEmpty else { throw FAError("模型返回了空响应，请重试") }
+        guard data.count <= limit else {
+            throw FAError("模型响应超过 \(limit / 1_048_576) MB（收到 \(data.count) 字节），请缩短本次任务后重试")
+        }
+        guard let raw = String(data: data, encoding: .utf8) else {
+            throw FAError("模型响应不是有效的 UTF-8 文本，请检查服务商接口")
+        }
+        return ["raw": raw, "format": streaming ? "sse" : "json"]
+    }
+
     private static func recordFailure(status: Int, message: String, profile: [String: Any], body: [String: Any]) {
         // Only connection metadata and content types are retained; no question,
         // page contents, image bytes, key reference or credential is written.
@@ -211,10 +227,16 @@ private final class NoRedirect: NSObject, URLSessionTaskDelegate {
                     Self.recordFailure(status: http.statusCode, message: message, profile: profile, body: body)
                     send(error: message); return
                 }
-                guard let data = data, data.count <= 4_194_304, let raw = String(data: data, encoding: .utf8) else {
-                    send(error: "响应过大或格式无效"); return
+                #if DEBUG
+                print("Model response metadata:", data?.count ?? 0, "bytes;", http.mimeType ?? "unknown")
+                #endif
+                do {
+                    send(try Self.inferenceResponse(data: data, mimeType: http.mimeType))
+                } catch {
+                    let message = (error as? FAError)?.message ?? "模型响应处理失败"
+                    Self.recordFailure(status: http.statusCode, message: message, profile: profile, body: body)
+                    send(error: message)
                 }
-                send(["raw": raw, "format": http.mimeType == "text/event-stream" ? "sse" : "json"])
             }
         }
         requests[id] = task

@@ -34,6 +34,11 @@ final class VocabViewController: UIViewController, WKNavigationDelegate, WKUIDel
         let config = WKWebViewConfiguration()
         config.allowsInlineMediaPlayback = true
         config.websiteDataStore = .default()
+        #if DEBUG
+        if ProcessInfo.processInfo.arguments.contains("--ui-test-isolated") {
+            config.websiteDataStore = .nonPersistent()
+        }
+        #endif
         let assets = Bundle.main.bundleURL.appendingPathComponent("Web", isDirectory: true)
         config.setURLSchemeHandler(LocalCourseware(root: assets), forURLScheme: LocalCourseware.scheme)
         config.userContentController.add(tutor, name: "tutor")
@@ -125,7 +130,7 @@ final class VocabViewController: UIViewController, WKNavigationDelegate, WKUIDel
         do {
             let folder = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true)
             try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
-            let file = folder.appendingPathComponent("高考英语词汇-学习记录.json")
+            let file = folder.appendingPathComponent("高考单词-学习记录.json")
             try Data(text.utf8).write(to: file, options: [.atomic, .completeFileProtection])
             sharingFile = folder
             let sheet = UIActivityViewController(activityItems: [file], applicationActivities: nil)
@@ -142,7 +147,7 @@ final class VocabViewController: UIViewController, WKNavigationDelegate, WKUIDel
 
     func webView(_ webView: WKWebView, runJavaScriptConfirmPanelWithMessage message: String, initiatedByFrame frame: WKFrameInfo, completionHandler: @escaping (Bool) -> Void) {
         guard frame.isMainFrame, frame.request.url?.scheme == LocalCourseware.scheme, presentedViewController == nil else { completionHandler(false); return }
-        let alert = UIAlertController(title: "高考英语词汇", message: message, preferredStyle: .alert)
+        let alert = UIAlertController(title: "高考单词", message: message, preferredStyle: .alert)
         alert.addAction(UIAlertAction(title: "取消", style: .cancel) { _ in completionHandler(false) })
         alert.addAction(UIAlertAction(title: "确定", style: .default) { _ in completionHandler(true) })
         present(alert, animated: true)

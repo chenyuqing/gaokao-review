@@ -29,7 +29,7 @@ const VocabTutor = (() => {
     return '<header class="tutor-head"><span class="tutor-avatar' + (active ? ' is-thinking' : '') + '">' +
       '<img class="scientist" src="' + TutorPersonas.avatar(visiblePersona(), 'english') + '" alt="" aria-hidden="true">' +
       (active ? '<span class="thinking-dots" aria-hidden="true"><i></i><i></i><i></i></span>' : '') +
-      '</span><div class="tutor-head-copy"><p class="eyebrow">高考英语词汇</p><h1>词汇助教</h1>' +
+      '</span><div class="tutor-head-copy"><p class="eyebrow">高考单词</p><h1>词汇助教</h1>' +
       '<p class="tutor-persona-name">' + TutorPersonas.get(visiblePersona()).name + '</p>' +
       '<p role="status">' + esc(active ? '助教正在思考…' : current()?.name || '先配置你的模型') + '</p></div>' +
       '<button type="button" data-tutor="settings">模型设置</button></header>';

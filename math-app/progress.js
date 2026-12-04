@@ -5,6 +5,8 @@
   else root.MathProgress = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   'use strict';
+  const Learning = typeof module === 'object' && module.exports ? require('./learning-model.js') : globalThis.MathLearning;
+  const Mock = typeof module === 'object' && module.exports ? require('./mock-model.js') : globalThis.MathMock;
   const KEY = 'gaokao-math-progress-v2', LEGACY_KEY = 'gaokao-math-progress-v1';
   const object = v => v && typeof v === 'object' && !Array.isArray(v) ? v : {};
   const number = v => Math.max(0, Number.isFinite(Number(v)) ? Number(v) : 0);
@@ -12,7 +14,7 @@
   const addDays = (value, n) => { const d = new Date(value + 'T12:00:00'); d.setDate(d.getDate()+n); return day(d); };
   const uid = () => typeof crypto !== 'undefined' && crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
   function empty() {
-    return {schema:2,records:[],mistakes:{},completed:{},lessonProgress:{},drafts:{},lastLesson:'sets-operations',book:{lastUnit:null,lastVolume:'main',lastPage:7,mode:'full',view:'typeset',positionVolumes:{},positions:{},completed:{},notes:{},bookmarks:[]},settings:{dailyMinutes:20,targetScore:null},deferred:{},plans:{},activeExam:null,examHistory:[],legacy:{attempts:0,correct:0,wrong:0,mistakes:[],completed:{}},session:null};
+    return {schema:2,learning:Learning.fresh(),mock:Mock.fresh(),answerSeenAt:{},records:[],mistakes:{},completed:{},lessonProgress:{},drafts:{},lastLesson:'sets-operations',book:{lastUnit:null,lastVolume:'main',lastPage:7,mode:'full',view:'typeset',positionVolumes:{},positions:{},completed:{},notes:{},bookmarks:[]},settings:{dailyMinutes:20,targetScore:null},deferred:{},plans:{},activeExam:null,examHistory:[],legacy:{attempts:0,correct:0,wrong:0,mistakes:[],completed:{}},session:null};
   }
   function validRecord(r) {
     return r && typeof r.id === 'string' && typeof r.questionId === 'string' && typeof r.chapterId === 'string' &&
@@ -21,8 +23,10 @@
   function normalize(value) {
     const input = object(value), s = empty();
     if (input.schema !== 2) throw Error('不支持的学习记录格式');
+    s.learning=Learning.normalize(input.learning);
+    s.mock=Mock.normalize(input.mock);
     const ids = new Set();
-    s.records = (Array.isArray(input.records) ? input.records : []).filter(validRecord).filter(r => !ids.has(r.id) && ids.add(r.id)).map(r => ({...r,elapsedMs:number(r.elapsedMs),day:day(r.submittedAt),hintUsed:Boolean(r.hintUsed),error:String(r.error||'')}));
+    s.records = (Array.isArray(input.records) ? input.records : []).filter(validRecord).filter(r => !ids.has(r.id) && ids.add(r.id)).map(r => ({...r,elapsedMs:number(r.elapsedMs),day:day(r.submittedAt),hintUsed:r.hintUsed!==false,error:String(r.error||'')}));
     s.completed = {...object(input.completed)};
     for (const [id,progress] of Object.entries(object(input.lessonProgress))) {
       const p=object(progress);
@@ -44,6 +48,8 @@
     for(const [id,v] of Object.entries(object(book.positionVolumes)))if(Object.hasOwn(volumePages,v))s.book.positionVolumes[id]=v;
     for(const [id,note] of Object.entries(object(book.notes)))if(typeof note==='string')s.book.notes[id]=note.slice(0,4000);
     s.lastLesson = typeof input.lastLesson === 'string' ? input.lastLesson : s.lastLesson;
+    s.answerSeenAt={};
+    for(const [id,at] of Object.entries(object(input.answerSeenAt)))if(typeof at==='number'&&Number.isFinite(at)&&at>=0)s.answerSeenAt[id]=at;
     const settings = object(input.settings);
     s.settings = {dailyMinutes:[10,20,30,45,60].includes(settings.dailyMinutes) ? settings.dailyMinutes : 20,
       targetScore:Number.isInteger(settings.targetScore) && settings.targetScore>0 && settings.targetScore<=150 ? settings.targetScore : null};
@@ -53,6 +59,13 @@
     for (const [id,m] of Object.entries(object(input.mistakes))) {
       if (!m || typeof m !== 'object' || m.questionId !== id) continue;
       s.mistakes[id] = {...m,error:String(m.error||''),streak:number(m.streak),status:m.status==='consolidated'?'consolidated':'pending',attemptIds:Array.isArray(m.attemptIds)?m.attemptIds:[],due:/^\d{4}-\d{2}-\d{2}$/.test(m.due)?m.due:day()};
+      if(m.ruleVersion!==2){
+        const history=s.records.filter(r=>r.questionId===id).sort((a,b)=>Date.parse(a.submittedAt)-Date.parse(b.submittedAt));
+        let streak=0,previous=null;
+        for(const r of history){if(!r.correct||r.hintUsed)streak=0;else if(previous&&Date.parse(r.submittedAt)-Date.parse(previous.submittedAt)>=86400000)streak++;previous=r;}
+        Object.assign(s.mistakes[id],{ruleVersion:2,streak,status:streak>=2?'consolidated':'pending'});
+        if(m.status==='consolidated'&&streak<2)s.mistakes[id].due=day();
+      }
     }
     for (const [id,d] of Object.entries(object(input.drafts))) {
       if (!d || typeof d.id!=='string' || d.questionId!==id) continue;
@@ -101,17 +114,20 @@
     const existing=s.records.find(r=>r.id===d.id);if(existing)return existing;
     const selected=Number.isInteger(d.selected)&&d.selected>=0&&d.selected<q.options.length?d.selected:null;
     const r={id:d.id,questionId:q.id,lessonId:q.lessonId,chapterId:q.chapterId,selected,correct:selected!==null&&q.options[selected].correct===true,
-      submittedAt:new Date(now).toISOString(),day:day(now),elapsedMs:number(d.elapsedMs),hintUsed:Boolean(d.hintUsed),error:'',mode,examId};
+      submittedAt:new Date(now).toISOString(),day:day(now),elapsedMs:number(d.elapsedMs),hintUsed:Boolean(d.hintUsed)||(s.answerSeenAt?.[q.id]!==undefined&&now-s.answerSeenAt[q.id]<86400000),error:'',mode,examId};
+    const previous=s.records.filter(a=>a.questionId===q.id).at(-1);
     s.records.push(r);
     let m=s.mistakes[q.id];
     if(!r.correct) {
       m=m||{questionId:q.id,firstAt:r.submittedAt,attemptIds:[]};
-      Object.assign(m,{lastAt:r.submittedAt,error:m.error||'',due:addDays(r.day,1),streak:0,status:'pending'});
+      Object.assign(m,{lastAt:r.submittedAt,error:m.error||'',due:addDays(r.day,1),streak:0,status:'pending',ruleVersion:2});
       s.mistakes[q.id]=m;
     } else if(m) {
-      m.streak=r.hintUsed?0:number(m.streak)+1;
+      const delayed=previous&&now-Date.parse(previous.submittedAt)>=86400000;
+      m.streak=r.hintUsed?0:number(m.streak)+(delayed?1:0);
       m.status=m.streak>=2?'consolidated':'pending';
-      m.due=addDays(r.day,m.streak>=2?7:2);
+      if(delayed||r.hintUsed||m.due<=r.day)m.due=addDays(r.day,m.streak>=2?7:1);
+      m.ruleVersion=2;
     }
     if(m)m.attemptIds.push(r.id);
     return r;

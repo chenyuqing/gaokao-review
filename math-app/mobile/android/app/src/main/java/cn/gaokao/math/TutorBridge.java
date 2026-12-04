@@ -144,7 +144,7 @@ final class TutorBridge {
         conn.setRequestProperty("Accept","text/event-stream, application/json");
         try(OutputStream out=conn.getOutputStream()){out.write(body.toString().getBytes(StandardCharsets.UTF_8));}
         int code=conn.getResponseCode();if(code<200||code>=300)throw new IOException(serviceError(conn,code,token));
-        return new JSONObject().put("raw",read(conn,job)).put("format",String.valueOf(conn.getContentType()).contains("text/event-stream")?"sse":"json");
+        return new JSONObject().put("raw",read(conn,job)).put("format",ResponseBody.isEventStream(conn.getContentType())?"sse":"json");
     }
     private static String serviceError(HttpURLConnection conn,int code,String token) {
         String prefix="模型服务 HTTP "+code;
@@ -164,12 +164,9 @@ final class TutorBridge {
         }catch(Exception ignored){return prefix;}
     }
     private static String read(HttpURLConnection conn,Job job)throws IOException {
-        ByteArrayOutputStream out=new ByteArrayOutputStream();
         try(InputStream in=conn.getInputStream()){
-            byte[] bytes=new byte[8192];int n;
-            while((n=in.read(bytes))!=-1){if(job.stopped)throw new IOException("已停止");if(out.size()+n>8_388_608)throw new IOException("模型回答超过 8 MB，请缩小提问范围");out.write(bytes,0,n);}
+            return ResponseBody.read(in,ResponseBody.isEventStream(conn.getContentType()),()->job.stopped);
         }
-        return out.toString("UTF-8");
     }
     private void reply(String id,JSONObject result,String error){
         try{

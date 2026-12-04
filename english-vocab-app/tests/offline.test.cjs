@@ -1,5 +1,5 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
-const listeners={};const ctx={self:{registration:{scope:'http://127.0.0.1:8802/'},location:{origin:'http://127.0.0.1:8802'},addEventListener:(n,fn)=>listeners[n]=fn},URL};
+const listeners={};const ctx={self:{registration:{scope:'http://127.0.0.1:8802/'},location:{origin:'http://127.0.0.1:8802'},addEventListener:(n,fn)=>listeners[n]=fn},URL,Request};
 vm.createContext(ctx);vm.runInContext(fs.readFileSync(require.resolve('../sw.js'),'utf8')+';globalThis.inspect={range:byteRange,FILES,URLS};',ctx);
 test('range parser supports start/end, open end and suffix while rejecting invalid ranges',()=>{
  const range=ctx.inspect.range;
@@ -16,6 +16,15 @@ test('offline pack is complete and excludes private config, build products and r
 });
 test('service worker leaves model POST requests entirely outside cache handling',()=>{
  let handled=false;listeners.fetch({request:{method:'POST',url:'http://127.0.0.1:8802/api/local-gateway'},respondWith:()=>{handled=true;}});assert.equal(handled,false);
+});
+test('a new offline revision reloads every asset instead of reusing stale HTTP cache',async()=>{
+ const requests=[];let installed;
+ ctx.caches={open:async()=>({addAll:async batch=>requests.push(...batch)})};
+ ctx.self.skipWaiting=async()=>{};
+ listeners.install({waitUntil:p=>{installed=p;}});await installed;
+ assert.equal(requests.length,ctx.inspect.FILES.length);
+ assert.ok(requests.every(r=>r.cache==='reload'));
+ assert.ok(requests.some(r=>r.url==='http://127.0.0.1:8802/model.js'));
 });
 test('offline reload serves the cached shell when navigation has a hash route',async()=>{
  const cached={body:'offline app shell'},matches=[];

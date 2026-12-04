@@ -1,0 +1,67 @@
+plugins {
+    id 'com.android.application' version '8.8.2'
+}
+
+android {
+    buildFeatures { buildConfig = true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    packagingOptions.jniLibs {
+        useLegacyPackaging = true
+        keepDebugSymbols += ['**/libcodex.so']
+    }
+    namespace 'cn.gaokao.english'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'cn.gaokao.english'
+        minSdk 26
+        targetSdk 35
+        versionCode 2
+        versionName '0.1.0'
+        testInstrumentationRunner 'cn.gaokao.english.RuntimeProbe'
+    }
+    flavorDimensions += 'distribution'
+    productFlavors {
+        standard {
+            dimension 'distribution'
+            buildConfigField 'boolean', 'INCLUDES_CODEX', 'false'
+        }
+        codex {
+            dimension 'distribution'
+            buildConfigField 'boolean', 'INCLUDES_CODEX', 'true'
+        }
+    }
+    sourceSets {
+        main {
+            assets.srcDirs = [rootProject.file('build/generated/web')]
+            jniLibs.srcDirs = []
+        }
+        codex {
+            assets.srcDirs = ['src/codex/assets', rootProject.file('build/generated/codexAssets')]
+            jniLibs.srcDirs = ['src/main/jniLibs']
+        }
+    }
+}
+
+def codexStage = tasks.register('stageCodex', Exec) {
+    inputs.files(rootProject.file('prepare-codex.py'), rootProject.file('../../../chemistry-app/mobile/android/prepare-codex.py'))
+    outputs.files(['arm64-v8a','x86_64'].collectMany { abi -> [
+        file("src/main/jniLibs/${abi}/libcodex.so"),
+        rootProject.file("build/generated/codexAssets/codex/${abi}-support.tar")
+    ] })
+    commandLine 'python3', rootProject.file('prepare-codex.py')
+}
+def webStage = tasks.register('stageWeb', Exec) {
+    inputs.files(fileTree(rootProject.file('../..')) {
+        include '*.html', '*.css', '*.js', '*.webmanifest', 'assets/icons/*.png', 'vendor/**', 'assets/**'
+    })
+    inputs.files(rootProject.file('stage-web.py'), rootProject.file('../../scripts/stage-web.py'))
+    outputs.dir(rootProject.file('build/generated/web'))
+    commandLine 'python3', rootProject.file('stage-web.py')
+}
+tasks.configureEach {
+    if (name == 'preBuild') dependsOn webStage
+    if (name.startsWith('preCodex') && name.endsWith('Build')) dependsOn codexStage
+}

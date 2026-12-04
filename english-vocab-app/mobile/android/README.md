@@ -1,13 +1,13 @@
-# 高考英语词汇 Android
+# 高考单词 Android
 
-应用标识 `cn.gaokao.vocab`，桌面名称「高考英语词汇」，版本 0.1.0（1），最低 Android 8。两种构建均保留词库、离线发音、学习记录及助教。
+应用标识 `cn.gaokao.vocab`，当前源码桌面名称「高考单词」，版本 0.1.1（7），最低 Android 8。两种构建均保留词库、离线发音、学习记录及助教。
 
 | 版本 | 模型连接 | 发布 APK |
 | --- | --- | --- |
-| standard | Responses / Chat Completions | 22,934,494 字节，约 21.9 MiB |
-| codex | 直接接口及内置 ARM64 / x86_64 Codex CLI | 367,658,605 字节，约 350.6 MiB |
+| standard | Responses / Chat Completions | 24,912,949 字节，约 23.8 MiB |
+| codex | 直接接口及内置 ARM64 / x86_64 Codex CLI | 369,637,060 字节，约 352.5 MiB |
 
-两版已使用相同发布证书签名，可覆盖切换并保留数据，不能同时安装为两个应用。普通版不包含 CLI 二进制，已有 CLI 配置需切换直接接口或使用完整版。下载：[vocab-v0.1.0 Release](https://github.com/chenyuqing/gaokao-review/releases/tag/vocab-v0.1.0)。
+两版已使用相同发布证书签名，可覆盖切换并保留数据，不能同时安装为两个应用。普通版不包含 CLI 二进制，已有 CLI 配置需切换直接接口或使用完整版。本版同步四字名称、西瓜图标、突出发音按钮和逐格拼写。下载：[suite-2026.12.04 Release](https://github.com/chenyuqing/gaokao-review/releases/tag/suite-2026.12.04)。
 
 ## 构建
 
@@ -22,7 +22,7 @@
 - `app/build/outputs/apk/standard/release/app-standard-release-unsigned.apk`
 - `app/build/outputs/apk/codex/release/app-codex-release-unsigned.apk`
 
-上面的构建产物未签名，发布时使用持久证书执行以下脚本。本轮两个发布 APK 已完成签名、16 KB 对齐、3,702 个资源逐项比对及两种架构 CLI 哈希校验；未进行 Android 真机运行验收。调试安装可构建 `assembleStandardDebug` 或 `assembleCodexDebug`。
+上面的构建产物未签名，发布时使用持久证书执行以下脚本。本轮两个发布 APK 已完成签名、16 KB 对齐、3,703 个资源逐项比对及两种架构 CLI 哈希校验；未进行 Android 真机运行验收。调试安装可构建 `assembleStandardDebug` 或 `assembleCodexDebug`。
 
 ```sh
 python3 release-apks.py --sdk "$ANDROID_HOME" \

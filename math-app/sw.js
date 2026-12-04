@@ -1,9 +1,15 @@
-const CACHE_NAME = "gaokao-math-shell-v20";
+const CACHE_NAME = "gaokao-math-shell-v24";
 const APP_FILES = [
   "./",
   "index.html",
   "style.css",
   "content.js",
+  "learning-content.js",
+  "learning-model.js",
+  "learning-ui.js",
+  "mock-content.js",
+  "mock-model.js",
+  "mock-ui.js",
   "book.js",
   "book-ui.js",
   "book-text-index.js",
@@ -49,7 +55,7 @@ const APP_FILES = [
 ];
 
 self.addEventListener("install", event => {
-  event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)));
+  event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES.map(path=>new Request(path,{cache:"reload"})))));
   self.skipWaiting();
 });
 

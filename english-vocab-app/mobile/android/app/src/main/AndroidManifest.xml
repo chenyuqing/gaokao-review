@@ -1,7 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.INTERNET"/>
     <queries><package android:name="com.pryfox.home"/></queries>
-    <application android:label="高考英语词汇" android:icon="@mipmap/ic_launcher"
+    <application android:label="高考单词" android:icon="@mipmap/ic_launcher"
         android:allowBackup="false" android:usesCleartextTraffic="true"
         android:theme="@android:style/Theme.Material.NoActionBar">
         <activity android:name=".ReviewActivity" android:exported="true"

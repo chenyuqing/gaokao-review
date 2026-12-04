@@ -90,7 +90,7 @@ public final class ReviewActivity extends Activity {
                 return true;
             }
             @Override public boolean onJsConfirm(WebView view, String url, String message, android.webkit.JsResult result) {
-                new AlertDialog.Builder(ReviewActivity.this).setTitle("高考英语词汇").setMessage(message)
+                new AlertDialog.Builder(ReviewActivity.this).setTitle("高考单词").setMessage(message)
                     .setPositiveButton("确定", (d, w) -> result.confirm()).setNegativeButton("取消", (d, w) -> result.cancel())
                     .setOnCancelListener(d -> result.cancel()).show();
                 return true;
@@ -113,7 +113,7 @@ public final class ReviewActivity extends Activity {
                         if (isDestroyed() || isFinishing()) { ProgressExport.WORKER.execute(pending::discard); return; }
                         progressExport = pending; exportReply = reply;
                         Intent intent = new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE)
-                                .setType("application/json").putExtra(Intent.EXTRA_TITLE, "高考英语词汇-学习记录.json");
+                                .setType("application/json").putExtra(Intent.EXTRA_TITLE, "高考单词-学习记录.json");
                         try { startActivityForResult(intent, 701); }
                         catch (ActivityNotFoundException error) {
                             ProgressExport.WORKER.execute(pending::cancel);

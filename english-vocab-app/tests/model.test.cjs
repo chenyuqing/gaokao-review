@@ -41,6 +41,22 @@ test('foreign, oversized, malformed and unknown-word imports are rejected',()=>{
 test('spelling handles case, apostrophes and whitespace without accepting missing letters',()=>{
  assert.equal(M.normalizeAnswer('  Actually  '),'actually');assert.equal(M.normalizeAnswer(' don’t '),"don't");assert.notEqual(M.normalizeAnswer('actualy'),'actually');
 });
+test('submitted spelling survives reload and merge without allowing a second score',()=>{
+ for(const [answer,correct] of [['ability',true],['abiliti',false]]){
+  const s=M.fresh();M.start(s,words,'spell',t);assert.equal(M.grade(s,correct,t,answer),true);
+  let restored=M.validate(JSON.parse(JSON.stringify(s)),words);
+  assert.equal(restored.session.feedback.answer,answer);assert.equal(restored.session.feedback.result,correct);
+  assert.equal(M.grade(restored,!correct,t+1,'changed'),false);
+  restored=M.merge(restored,s,words);assert.equal(restored.session.feedback.answer,answer);assert.equal(restored.events.length,1);
+  M.next(restored);assert.equal(M.validate(restored,words).session.feedback,null);
+ }
+});
+test('legacy spelling results remain completed without inventing a submitted answer',()=>{
+ const s=M.fresh();M.start(s,words,'spell',t);M.grade(s,false,t);
+ const restored=M.validate(JSON.parse(JSON.stringify(s)),words);
+ assert.equal(restored.session.feedback.result,false);assert.equal(restored.session.feedback.answer,undefined);
+ assert.equal(M.grade(restored,true,t),false);assert.equal(M.next(restored),true);assert.equal(restored.session.feedback,null);
+});
 test('all listen prompts have four distinct options and exactly one correct word',()=>{
  for(let i=0;i<words.length;i++){const opts=M.options(words[i],words,i);assert.equal(opts.length,4);assert.equal(new Set(opts.map(w=>w.meaning)).size,4);assert.equal(opts.filter(w=>w.id===words[i].id).length,1);}
 });

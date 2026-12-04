@@ -10,6 +10,45 @@ final class MathUITests: XCTestCase {
         add(attachment)
     }
 
+    func testMockExamKeyboardAndNavigation() {
+        continueAfterFailure = false
+        app.launchArguments = ["--isolated-math-ui-test"]
+        app.launch()
+        XCTAssertTrue(app.buttons["进入模拟考试"].waitForExistence(timeout: 20))
+        app.buttons["进入模拟考试"].tap()
+        app.buttons["直接开始内置原创卷"].tap()
+        let question = app.buttons["第15题，未答"]
+        for _ in 0..<5 {
+            if question.isHittable { break }
+            app.swipeUp()
+        }
+        XCTAssertTrue(question.exists)
+        question.tap()
+        let input = app.textViews.firstMatch
+        XCTAssertTrue(input.waitForExistence(timeout: 5))
+        input.tap()
+        XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout: 5))
+        input.typeText("c=sqrt(19)")
+        XCTAssertTrue((input.value as? String)?.contains("sqrt(19)") == true)
+        capture("mock-written-keyboard")
+        if app.buttons["收起键盘"].exists { app.buttons["收起键盘"].tap() }
+        let next = app.buttons["下一题"]
+        for _ in 0..<3 { if next.isHittable { break }; app.swipeUp() }
+        next.tap()
+        let previous = app.buttons["上一题"]
+        for _ in 0..<3 { if previous.isHittable { break }; app.swipeUp() }
+        previous.tap()
+        XCTAssertTrue((app.textViews.firstMatch.value as? String)?.contains("sqrt(19)") == true)
+        app.buttons["交卷"].tap()
+        let submit = app.buttons["确认交卷"]
+        for _ in 0..<5 { if submit.isHittable { break }; app.swipeUp() }
+        submit.tap()
+        XCTAssertTrue(app.staticTexts["模拟卷复盘"].waitForExistence(timeout: 8))
+        capture("mock-submitted-phone")
+        app.terminate()
+        app.launchArguments = []
+    }
+
     func testPhoneLearningAndKeyboard() {
         continueAfterFailure = false
         app.launch()

@@ -5,7 +5,7 @@ import shutil
 ROOT = Path(__file__).resolve().parent
 COURSE = ROOT.parent.parent
 OUTPUT = ROOT / "build/generated/web"
-FILES = "index.html style.css content.js book.js book-text-index.js book-render.js book-text.js book-ui.js book-offline.js progress.js app.js ios.js tutor.js tutor-personas.js tutor-model.js tutor-render.js tutor-transport.js tutor-settings.js manifest.webmanifest".split()
+FILES = "index.html style.css content.js learning-content.js learning-model.js learning-ui.js mock-content.js mock-model.js mock-ui.js book.js book-text-index.js book-render.js book-text.js book-ui.js book-offline.js progress.js app.js ios.js tutor.js tutor-personas.js tutor-model.js tutor-render.js tutor-transport.js tutor-settings.js manifest.webmanifest".split()
 ICONS = "gaokao-math-1024.png tutor-avatar.png tutor-avatar-female.png".split()
 
 if OUTPUT.exists():
