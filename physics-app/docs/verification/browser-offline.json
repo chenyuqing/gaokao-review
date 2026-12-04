@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "exportImport": true,
+  "online": false,
+  "route": "lab",
+  "lab": "波形与质点",
+  "values": "传播速度2.2 m/s振动周期0.91 s",
+  "icon": 1024,
+  "math": true,
+  "draft": "UI回归：先看斜率",
+  "backedUp": true,
+  "caches": [
+    "gaokao-physics-50db8e7b990d"
+  ],
+  "theme": "#4b2145"
+}

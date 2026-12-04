@@ -1,0 +1,37 @@
+✔ all 32 method cards and symbols parse as trusted-off offline TeX (24.459792ms)
+✔ every authored inline equation renders and ordinary text remains escaped (11.055292ms)
+✔ physical clock honors 0.25x, 0.5x and 1x independently of flight duration (0.227041ms)
+✔ all curves and cursor states stay finite and inside axes at parameter extremes (2.189167ms)
+✔ projectile chart and diagram use the same time, slope and landing boundary (0.147042ms)
+✔ force graph crosses a=0 at friction and does not turn deceleration into leftward velocity (0.06275ms)
+✔ circuit graph exposes exact maximum at R=r with conserved power (0.100708ms)
+✔ positive charge orbit turns against a field into the page and speed leaves period unchanged (0.11525ms)
+✔ fixed-particle temporal graph matches spatial wave at x=3m; displacement is normalized (0.084042ms)
+✔ curriculum graph and original exercises are internally valid (0.886042ms)
+✔ answer correct but reasoning wrong remains a correction task (4.360583ms)
+✔ same-day repetitions cannot increase mastery or postponement (0.149875ms)
+✔ 24h boundary, multiple variants and transfer are required (0.334667ms)
+✔ reading methods or assistant within 24h prevents independent credit (0.164334ms)
+✔ exactly 24h since both exposure and previous answer is independent (0.061167ms)
+✔ wrong answer resets verified status and interval (0.072125ms)
+✔ mode and node drafts are isolated and survive JSON restoration (0.76825ms)
+✔ repeated submit is idempotent, incomplete submit has no event (0.141833ms)
+✔ imports reject other apps, invalid answers, duplicates and prototype IDs (0.210833ms)
+✔ due queues and recommendations respect schedule and prerequisites (0.227291ms)
+✔ projectile invariant: speed changes range, not flight time (0.080167ms)
+✔ instantaneous sliding-force model supports deceleration (0.049875ms)
+✔ electric circuit energy conservation and maximum output (0.051583ms)
+✔ magnetic radius and period; wave phase and velocity (0.231666ms)
+✔ later reading keeps independent review at least 24h after exposure (0.639084ms)
+✔ assistant responses uses the established request contract (21.470459ms)
+✔ assistant chat_completions uses the established request contract (0.449833ms)
+✔ assistant codex_cli uses the established request contract (0.3175ms)
+✔ offline assistant renderer typesets math and escapes HTML (23.771584ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 115.115459

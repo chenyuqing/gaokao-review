@@ -1,0 +1,29 @@
+{
+  "recordedAt": "2026-12-04T22:37:37+08:00",
+  "app": "高考物理",
+  "bundleID": "cn.gaokao.physics",
+  "version": "0.1.0",
+  "build": "1",
+  "device": "iPhone 12",
+  "osVersion": "27.2.1",
+  "finalBuildConfiguration": "Release",
+  "developerSigned": true,
+  "installation": "success",
+  "launch": "success",
+  "normalLaunchArguments": [],
+  "finalInstallTransport": "USB",
+  "debugBuildReplacedByRelease": true,
+  "uninstalledApp": false,
+  "screenInspection": {
+    "result": "知识树、中文内容、主题配色和中央凸出助教入口正常显示",
+    "screenshot": "../screenshots/iphone-release-knowledge-tree.png",
+    "sha256": "258ee76772a200da45de2cbd5923b7df6601fb9efe63ad32bca30185fa9b483d"
+  },
+  "executableSHA256": "150fd2808f31d83dacdd257b83415ab17bea36d7dca79ec9566e50732311edf5",
+  "githubReleasePublished": false,
+  "limitations": [
+    "真机触摸用例未执行：XCTest Runner在建立连接前退出code 74",
+    "未验证键盘、旋转与动态字体",
+    "未发起真实第三方模型请求"
+  ]
+}

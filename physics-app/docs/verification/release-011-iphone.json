@@ -1,0 +1,13 @@
+{
+  "app": "高考物理",
+  "version": "0.1.1",
+  "build": "2",
+  "bundleIdentifier": "cn.gaokao.physics",
+  "configuration": "Release",
+  "signatureVerified": true,
+  "resourcesMatched": 89,
+  "installedVersionMatched": true,
+  "systemLaunchSucceeded": true,
+  "installMethod": "覆盖安装；未卸载或清除数据",
+  "touchVerification": "本轮未执行；此前XCTest UI Runner在用例执行前断开，不能记为通过"
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-04",
+  "results": [
+    {
+      "platform": "Android standard",
+      "assetsMatch": 89,
+      "signed": false
+    },
+    {
+      "platform": "Android codex",
+      "assetsMatch": 89,
+      "signed": false
+    },
+    {
+      "platform": "iOS Simulator Debug",
+      "assetsMatch": 89,
+      "buildForTesting": "passed",
+      "runtimeTestsExecuted": false
+    }
+  ],
+  "sourceSha256": {
+    "app.js": "56001b83c119d5a94ea331555d3e7cce51260a41abf22ced7d0fb0780d1749a9",
+    "tutor.js": "7bd1e9746e58e4da6a8c9e7ae6289d54e51f60518d989b5e59dbbcc7b47b3a2b",
+    "tutor-transport.js": "d63992c033c73afefdee5c0e9bcafd04a304dcb1a5774c7a81210544c1ab4d45"
+  }
+}

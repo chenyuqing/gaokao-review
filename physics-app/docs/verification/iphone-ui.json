@@ -1,0 +1,79 @@
+{
+  "recordedAt": "2026-12-04T22:37:37+08:00",
+  "device": "iPhone 12",
+  "osVersion": "27.2.1",
+  "xcode": "27.2 (27B52)",
+  "buildForTesting": "success",
+  "runtimeTests": {
+    "status": "passed",
+    "count": 2,
+    "tests": [
+      "PhysicsRuntimeTests/testByteRanges",
+      "PhysicsRuntimeTests/testBundledIconAndRangeResponse"
+    ]
+  },
+  "uiTests": {
+    "status": "blocked before execution",
+    "executed": 0,
+    "passed": 0,
+    "tests": [
+      "PhysicsUITests/testLaunchAndStudyMap",
+      "PhysicsUITests/testPhysicalTimeChartAndFormulaOnPhone"
+    ],
+    "error": "XCTest Runner exited with code 74 before establishing connection; XCTestDriverInterface channel refused"
+  },
+  "attempts": [
+    {
+      "transport": "wireless",
+      "result": "Failed",
+      "passedTests": 0,
+      "runnerErrors": [
+        {
+          "target": "PhysicsRuntimeTests",
+          "reason": "The test runner exited with code 74 before establishing connection."
+        },
+        {
+          "target": "PhysicsUITests",
+          "reason": "The test runner exited with code 74 before establishing connection."
+        }
+      ],
+      "startedAt": "2026-12-04T14:25:18.083000+00:00",
+      "finishedAt": "2026-12-04T14:26:05.449000+00:00"
+    },
+    {
+      "transport": "USB",
+      "result": "Failed",
+      "passedTests": 2,
+      "runnerErrors": [
+        {
+          "target": "PhysicsUITests",
+          "reason": "The test runner exited with code 74 before establishing connection."
+        }
+      ],
+      "startedAt": "2026-12-04T14:34:13.775000+00:00",
+      "finishedAt": "2026-12-04T14:34:50.368000+00:00"
+    },
+    {
+      "transport": "USB",
+      "result": "Failed",
+      "passedTests": 0,
+      "runnerErrors": [
+        {
+          "target": "PhysicsUITests",
+          "reason": "The test runner exited with code 74 before establishing connection."
+        }
+      ],
+      "startedAt": "2026-12-04T14:35:18.260000+00:00",
+      "finishedAt": "2026-12-04T14:35:40.774000+00:00"
+    }
+  ],
+  "recovery": "用户解锁并接USB；已确认transportType=wired。USB运行通过两项原生测试，随后单独重试UI仍连接失败。未继续重复同一失败。",
+  "screenViewer": {
+    "visible": true,
+    "directInputSucceeded": false,
+    "reason": "Device Hub可看屏幕，但控制工具点击返回windowNotFoundAtPosition"
+  },
+  "screenshotsFromXCTest": 0,
+  "finalBuildRestored": "Release 0.1.0 (1)",
+  "scope": "系统安装/启动回执、屏幕截图检查与两项原生测试通过；播放、滑杆和公式展开的触摸操作未验收。"
+}

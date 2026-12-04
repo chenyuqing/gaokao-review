@@ -1,0 +1,26 @@
+[
+  {
+    "platform": "Android",
+    "flavor": "standard",
+    "signature": "unsigned release build",
+    "bytes": 3184180,
+    "sha256": "776f584479bea2f8ddbf3f861cb867c60eb60a659fd095dd1bd8776658eb55af",
+    "verifiedAssets": 89,
+    "cliFiles": 0
+  },
+  {
+    "platform": "Android",
+    "flavor": "codex",
+    "signature": "unsigned release build",
+    "bytes": 347905227,
+    "sha256": "ba03aa4a9bb73f69d37dc53222da7496e15e824dec7522764fbab9f6c0b01f86",
+    "verifiedAssets": 89,
+    "cliFiles": 9
+  },
+  {
+    "platform": "iOS Simulator arm64",
+    "verifiedAssets": 89,
+    "build": "Debug unsigned",
+    "runtimeExecuted": false
+  }
+]

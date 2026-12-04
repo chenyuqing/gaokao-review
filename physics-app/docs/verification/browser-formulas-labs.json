@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "checks": [
+    "half-flight-is-quarter-height",
+    "horizontal-speed-keeps-fall-time",
+    "horizontal-plot-updates",
+    "height-change-preserves-physical-time",
+    "landing-boundary",
+    "end-offers-replay",
+    "quarter-speed-follows-physical-seconds",
+    "animation-updates-existing-svg",
+    "pause-freezes-time-and-chart",
+    "parameter-input-pauses",
+    "deceleration-chart-negative",
+    "velocity-and-acceleration-directions-distinct",
+    "no-fictitious-force-time-animation",
+    "load-matches-maximum-power",
+    "voltage-curve-matches-current-load",
+    "speed-does-not-change-period",
+    "positive-charge-orbit-quarter-turn",
+    "fixed-wave-particle-temporal-curve",
+    "normalized-wave-axis",
+    "wave-particle-stays-at-fixed-x",
+    "leaving-lab-stops-animation",
+    "methods-stay-collapsed-before-recall",
+    "method-card-typeset",
+    "formula-reveal-marks-exposure",
+    "no-formula-errors",
+    "formula-exposure-persisted"
+  ],
+  "clock": {
+    "elapsed": 1.4364000000059605,
+    "physicalTime": 0.362,
+    "speed": 0.25
+  },
+  "engine": "Chromium desktop, test=1 isolated storage"
+}

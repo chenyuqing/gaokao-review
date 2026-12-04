@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "pointerDrag": {
+    "phase": 0.764,
+    "chartPhase": 0.764,
+    "y": 2.91848
+  },
+  "offline": {
+    "blockedNetwork": true,
+    "cache": [
+      "gaokao-physics-bd639d75dbb3"
+    ],
+    "math": 9,
+    "point": "1",
+    "readout": "当前时刻 0.25 s → y/A = 1",
+    "fonts": true
+  }
+}

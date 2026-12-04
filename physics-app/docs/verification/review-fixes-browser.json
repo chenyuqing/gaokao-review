@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "checks": [
+    "isolated test storage",
+    "fixture has due completed exercises",
+    "tree entry hides previous solution",
+    "tree entry allows a new answer",
+    "opening due node does not change review schedule",
+    "node back goes to knowledge tree",
+    "unfinished draft survives leaving and re-entering",
+    "unfinished answer restored",
+    "switching to a completed variant starts a new attempt",
+    "switching variants reveals no answers",
+    "variant switching preserves other draft",
+    "unanswered task remains in due queue",
+    "explicit record entry reveals submitted answer",
+    "viewing old record does not replace unfinished draft",
+    "record schedule matches new exposure",
+    "return from record resumes unfinished exercise",
+    "lab back returns to experiment list",
+    "lab list back returns home",
+    "sources back returns settings",
+    "model settings back returns conversation",
+    "assistant back returns invoking page",
+    "settings back returns home",
+    "home allows native system back"
+  ],
+  "engine": "Chromium",
+  "testStorageOnly": true
+}

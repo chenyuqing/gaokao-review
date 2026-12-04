@@ -1,0 +1,10 @@
+<resources>
+    <style name="PhysicsTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#fff2e8</item>
+        <item name="android:statusBarColor">#fff2e8</item>
+        <item name="android:navigationBarColor">#fdf7f3</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:colorAccent">#4b2145</item>
+    </style>
+</resources>

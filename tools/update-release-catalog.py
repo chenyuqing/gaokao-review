@@ -29,7 +29,7 @@ stable = next(r for r in releases if not r["prerelease"])
 timezone = dt.timezone(dt.timedelta(hours=8))
 apps = [
     ("高考数学", "gaokao-math"), ("高考化学", "gaokao-chemistry"),
-    ("高考英语", "gaokao-english"), ("高考单词", "gaokao-english-vocab"),
+    ("高考物理", "gaokao-physics"), ("高考英语", "gaokao-english"), ("高考单词", "gaokao-english-vocab"),
 ]
 
 

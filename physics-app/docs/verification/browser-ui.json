@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "labs-mint",
+      "route": "lab",
+      "width": 375,
+      "scroll": 375
+    },
+    {
+      "name": "projectile-mint",
+      "route": "lab",
+      "width": 375,
+      "scroll": 375
+    },
+    {
+      "name": "all-experiments-opens-list",
+      "pass": true
+    },
+    {
+      "name": "draft-isolated-and-reloads",
+      "pass": true
+    },
+    {
+      "name": "practice-mint",
+      "route": "node",
+      "width": 375,
+      "scroll": 375
+    },
+    {
+      "name": "practice-320",
+      "route": "node",
+      "width": 305,
+      "scroll": 305
+    },
+    {
+      "name": "repeated-assistant-keeps-context",
+      "pass": true
+    },
+    {
+      "name": "model-settings-mint",
+      "route": "tutor",
+      "width": 375,
+      "scroll": 375
+    },
+    {
+      "name": "model-settings-320",
+      "route": "tutor",
+      "width": 305,
+      "scroll": 305
+    },
+    {
+      "name": "persona-icon-sync",
+      "pass": true
+    },
+    {
+      "name": "review-mint",
+      "route": "review",
+      "width": 375,
+      "scroll": 375
+    },
+    {
+      "name": "review-320",
+      "route": "review",
+      "width": 305,
+      "scroll": 305
+    },
+    {
+      "name": "home-mint",
+      "route": "today",
+      "width": 375,
+      "scroll": 375
+    },
+    {
+      "name": "home-320",
+      "route": "today",
+      "width": 305,
+      "scroll": 305
+    },
+    {
+      "name": "settings-mint",
+      "route": "settings",
+      "width": 375,
+      "scroll": 375
+    }
+  ]
+}

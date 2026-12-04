@@ -1,0 +1,456 @@
+[
+  {
+    "viewport": 320,
+    "pages": [
+      {
+        "page": "kinematics",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "graphs",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "freebody",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "newton",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "friction",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "connected",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "projectile",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "circular",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "gravitation",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "workenergy",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "conservation",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "momentum",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "collisions",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "field",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "potential",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "capacitor",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "circuit",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "circuit-experiment",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "magnetic",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "induction",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "lenz",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "ac",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "oscillation",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "waves",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "optics",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "gas",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "thermo",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "quantum",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "nuclear",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "measurement",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "motion-experiment",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "energy-experiment",
+        "width": 305,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "lab-projectile",
+        "width": 305,
+        "overflow": false,
+        "smallButtons": 0
+      },
+      {
+        "page": "lab-force",
+        "width": 305,
+        "overflow": false,
+        "smallButtons": 0
+      },
+      {
+        "page": "lab-circuit",
+        "width": 305,
+        "overflow": false,
+        "smallButtons": 0
+      },
+      {
+        "page": "lab-magnetic",
+        "width": 305,
+        "overflow": false,
+        "smallButtons": 0
+      },
+      {
+        "page": "lab-wave",
+        "width": 305,
+        "overflow": false,
+        "smallButtons": 0
+      }
+    ]
+  },
+  {
+    "viewport": 390,
+    "pages": [
+      {
+        "page": "kinematics",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "graphs",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "freebody",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "newton",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "friction",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "connected",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "projectile",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "circular",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "gravitation",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "workenergy",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "conservation",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "momentum",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "collisions",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "field",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "potential",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "capacitor",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "circuit",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "circuit-experiment",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "magnetic",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "induction",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "lenz",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "ac",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "oscillation",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "waves",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "optics",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "gas",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "thermo",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "quantum",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "nuclear",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "measurement",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "motion-experiment",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "energy-experiment",
+        "width": 375,
+        "overflow": false,
+        "error": false
+      },
+      {
+        "page": "lab-projectile",
+        "width": 375,
+        "overflow": false,
+        "smallButtons": 0
+      },
+      {
+        "page": "lab-force",
+        "width": 375,
+        "overflow": false,
+        "smallButtons": 0
+      },
+      {
+        "page": "lab-circuit",
+        "width": 375,
+        "overflow": false,
+        "smallButtons": 0
+      },
+      {
+        "page": "lab-magnetic",
+        "width": 375,
+        "overflow": false,
+        "smallButtons": 0
+      },
+      {
+        "page": "lab-wave",
+        "width": 375,
+        "overflow": false,
+        "smallButtons": 0
+      }
+    ]
+  }
+]

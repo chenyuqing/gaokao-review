@@ -1,0 +1,13 @@
+{
+  "app": "高考物理",
+  "bundleID": "cn.gaokao.physics",
+  "version": "0.1.0",
+  "build": "1",
+  "signatureVerified": true,
+  "verifiedAssets": 89,
+  "platform": "physical iPhone arm64",
+  "installed": true,
+  "buildConfiguration": "Release",
+  "installationEvidence": "iphone-installation.json",
+  "uiEvidence": "iphone-ui.json"
+}

@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "labs-sunset",
+      "route": "lab",
+      "width": 375,
+      "scroll": 375,
+      "ink": "#4b2145"
+    },
+    {
+      "name": "projectile-sunset",
+      "route": "lab",
+      "width": 375,
+      "scroll": 375,
+      "ink": "#4b2145"
+    },
+    {
+      "name": "tree-sunset",
+      "route": "tree",
+      "width": 375,
+      "scroll": 375,
+      "ink": "#4b2145"
+    },
+    {
+      "name": "tree-sunset-320",
+      "route": "tree",
+      "width": 305,
+      "scroll": 305,
+      "ink": "#4b2145"
+    },
+    {
+      "name": "practice-sunset",
+      "route": "node",
+      "width": 375,
+      "scroll": 375,
+      "ink": "#4b2145"
+    },
+    {
+      "name": "practice-sunset-320",
+      "route": "node",
+      "width": 305,
+      "scroll": 305,
+      "ink": "#4b2145"
+    },
+    {
+      "name": "model-settings-sunset",
+      "route": "tutor",
+      "width": 375,
+      "scroll": 375,
+      "ink": "#4b2145"
+    },
+    {
+      "name": "model-settings-sunset-320",
+      "route": "tutor",
+      "width": 305,
+      "scroll": 305,
+      "ink": "#4b2145"
+    },
+    {
+      "name": "review-sunset",
+      "route": "review",
+      "width": 375,
+      "scroll": 375,
+      "ink": "#4b2145"
+    },
+    {
+      "name": "home-sunset-320",
+      "route": "today",
+      "width": 305,
+      "scroll": 305,
+      "ink": "#4b2145"
+    },
+    {
+      "name": "home-sunset",
+      "route": "today",
+      "width": 375,
+      "scroll": 375,
+      "ink": "#4b2145"
+    }
+  ]
+}
