@@ -1,0 +1,338 @@
+{
+  "tag": "xigua-2026.12.05-0214",
+  "sourceCommit": "93ff44c469159863582c981095f7d2846b482088",
+  "apps": [
+    {
+      "app": {
+        "directory": "chemistry-app",
+        "prefix": "chemistry",
+        "label": "高考化学",
+        "version": "1.6",
+        "code": 11
+      },
+      "packages": [
+        {
+          "flavor": "standard",
+          "bytes": 30081017,
+          "resources": 541,
+          "cliFiles": 0,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "51fc1b2968c656e01b7dece507882eb6afb0c6bca9aa6a719c95db75b73b733e"
+        },
+        {
+          "flavor": "codex",
+          "bytes": 374805128,
+          "resources": 541,
+          "cliFiles": 9,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "8a9b1df3393a3c7babd0c747debbc990107dfed970e460fc3768d2fa76570199"
+        }
+      ]
+    },
+    {
+      "app": {
+        "directory": "math-app",
+        "prefix": "math",
+        "label": "高考数学",
+        "version": "0.7.0",
+        "code": 8
+      },
+      "packages": [
+        {
+          "flavor": "standard",
+          "bytes": 218531370,
+          "resources": 3280,
+          "cliFiles": 0,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "ec30a4ebd65b0de0d847b22f30793d9216f83b3d33d385d5c1ba6d2b8b5e3796"
+        },
+        {
+          "flavor": "codex",
+          "bytes": 563251385,
+          "resources": 3280,
+          "cliFiles": 9,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "40fb02eefb64c051a0f32f3e19026eb923c4ed2a3c4b68943a277e2dc8f4c254"
+        }
+      ]
+    },
+    {
+      "app": {
+        "directory": "english-app",
+        "prefix": "english",
+        "label": "高考英语",
+        "version": "0.3.0",
+        "code": 5
+      },
+      "packages": [
+        {
+          "flavor": "standard",
+          "bytes": 3085275,
+          "resources": 51,
+          "cliFiles": 0,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "2c818e0df3ba077535b3cad1c50f937115f01da6ff71a196db133783b2e3477a"
+        },
+        {
+          "flavor": "codex",
+          "bytes": 347809386,
+          "resources": 51,
+          "cliFiles": 9,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "8bd6b5e09d9aec6fe80ca3338d015f720de46cff2333f8857045d1e34e3c7077"
+        }
+      ]
+    },
+    {
+      "app": {
+        "directory": "english-vocab-app",
+        "prefix": "english-vocab",
+        "label": "高考单词",
+        "version": "0.3.0",
+        "code": 10
+      },
+      "packages": [
+        {
+          "flavor": "standard",
+          "bytes": 24929470,
+          "resources": 3705,
+          "cliFiles": 0,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "e3fd61b27bf3534d34adf9d1558e61544983d1dc65543f1f5e0dd6ec6563e9d4"
+        },
+        {
+          "flavor": "codex",
+          "bytes": 369653581,
+          "resources": 3705,
+          "cliFiles": 9,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "8521c738aee8ae6aec40e47e6b7cf266aa3d2c9df3c77d2c5ac333f299ae1b57"
+        }
+      ]
+    },
+    {
+      "app": {
+        "directory": "physics-app",
+        "prefix": "physics",
+        "label": "高考物理",
+        "version": "0.2.0",
+        "code": 3
+      },
+      "packages": [
+        {
+          "flavor": "standard",
+          "bytes": 3216848,
+          "resources": 91,
+          "cliFiles": 0,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "ab8d8fe23a39ed35bdb9c77fa486a31223809ed4014e65776c2c82ff98ed978a"
+        },
+        {
+          "flavor": "codex",
+          "bytes": 347936863,
+          "resources": 91,
+          "cliFiles": 9,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "df358346ffa2e0d0a09588525f67c11aafe1032bc7d3faaa286aee350bcb4776"
+        }
+      ]
+    },
+    {
+      "app": {
+        "directory": "biology-app",
+        "prefix": "biology",
+        "label": "高考生物",
+        "version": "0.1.1",
+        "code": 2
+      },
+      "packages": [
+        {
+          "flavor": "standard",
+          "bytes": 3737318,
+          "resources": 95,
+          "cliFiles": 0,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "21474659655b84e1b3c0b742e0829e7b403455137d61d7cf9a263e6a1ae64525"
+        },
+        {
+          "flavor": "codex",
+          "bytes": 348457333,
+          "resources": 95,
+          "cliFiles": 9,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "d05dae24a0b138e603e881dc3d0780fdfae906be07f9ac4f0e775f7527fba296"
+        }
+      ]
+    }
+  ],
+  "tests": {
+    "passed": 295,
+    "failed": 0
+  },
+  "iosSimulatorBuilds": [
+    {
+      "app": "chemistry-app",
+      "arm64SimulatorBuild": "passed"
+    },
+    {
+      "app": "math-app",
+      "arm64SimulatorBuild": "passed"
+    },
+    {
+      "app": "english-app",
+      "arm64SimulatorBuild": "passed"
+    },
+    {
+      "app": "english-vocab-app",
+      "arm64SimulatorBuild": "passed"
+    },
+    {
+      "app": "physics-app",
+      "arm64SimulatorBuild": "passed"
+    },
+    {
+      "app": "biology-app",
+      "arm64SimulatorBuild": "passed"
+    }
+  ],
+  "biologyAndroidEmulator": {
+    "standard": {
+      "install": "passed",
+      "coldLaunch": "passed",
+      "version": "0.1.1",
+      "versionCode": 2,
+      "launchMs": 629
+    },
+    "codex": {
+      "overwriteInstall": "passed",
+      "coldLaunch": "passed",
+      "version": "0.1.1",
+      "versionCode": 2,
+      "launchMs": 324
+    },
+    "device": "Android emulator",
+    "scope": "installation and launch only; not full interaction or cloud model validation"
+  },
+  "cloud": {
+    "manualImageGeneration": "passed",
+    "automaticTextToImage": "not verified successfully; text endpoint returned HTTP 403",
+    "mockBrowserFlow": "passed normal text, 3 images, stop on second-image failure"
+  },
+  "iPhoneInstalled": false,
+  "publication": {
+    "publishedAt": "2026-12-04T18:31:29Z",
+    "publishedAtBeijing": "2026-12-05T02:31:29+08:00",
+    "url": "https://github.com/chenyuqing/gaokao-review/releases/tag/xigua-2026.12.05-0214",
+    "latest": true,
+    "assetCount": 21,
+    "apkCount": 12,
+    "remoteAssetSizesAndSHA256Match": true
+  },
+  "verifiedAssets": [
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 1188,
+      "sha256": "77dd9c4bd61aca646cd599bc557ecbfe6582a994966ddbee90f7dab69bb3e382"
+    },
+    {
+      "name": "biology-package-verification.json",
+      "bytes": 736,
+      "sha256": "ca52a141551b3febd675ed390a5c09bbcb043294a2f0dfa298dae33c91b10b07"
+    },
+    {
+      "name": "chemistry-package-verification.json",
+      "bytes": 742,
+      "sha256": "f0f77c3eec04c22ffca093da60cd60e8dba8e50cd83da33c29cba62d9e6db465"
+    },
+    {
+      "name": "english-package-verification.json",
+      "bytes": 736,
+      "sha256": "d856ee89132b688bc6eabb440ac9e381a87385b66694cc73d6f98cf7e16e7bf9"
+    },
+    {
+      "name": "english-vocab-package-verification.json",
+      "bytes": 754,
+      "sha256": "9a3cf465ea28ae15d57303c002eaae52396fd31cca66c5549c864ed70e71f982"
+    },
+    {
+      "name": "gaokao-biology-0.1.1-codex.apk",
+      "bytes": 348457333,
+      "sha256": "d05dae24a0b138e603e881dc3d0780fdfae906be07f9ac4f0e775f7527fba296"
+    },
+    {
+      "name": "gaokao-biology-0.1.1-standard.apk",
+      "bytes": 3737318,
+      "sha256": "21474659655b84e1b3c0b742e0829e7b403455137d61d7cf9a263e6a1ae64525"
+    },
+    {
+      "name": "gaokao-chemistry-1.6-codex.apk",
+      "bytes": 374805128,
+      "sha256": "8a9b1df3393a3c7babd0c747debbc990107dfed970e460fc3768d2fa76570199"
+    },
+    {
+      "name": "gaokao-chemistry-1.6-standard.apk",
+      "bytes": 30081017,
+      "sha256": "51fc1b2968c656e01b7dece507882eb6afb0c6bca9aa6a719c95db75b73b733e"
+    },
+    {
+      "name": "gaokao-english-0.3.0-codex.apk",
+      "bytes": 347809386,
+      "sha256": "8bd6b5e09d9aec6fe80ca3338d015f720de46cff2333f8857045d1e34e3c7077"
+    },
+    {
+      "name": "gaokao-english-0.3.0-standard.apk",
+      "bytes": 3085275,
+      "sha256": "2c818e0df3ba077535b3cad1c50f937115f01da6ff71a196db133783b2e3477a"
+    },
+    {
+      "name": "gaokao-english-vocab-0.3.0-codex.apk",
+      "bytes": 369653581,
+      "sha256": "8521c738aee8ae6aec40e47e6b7cf266aa3d2c9df3c77d2c5ac333f299ae1b57"
+    },
+    {
+      "name": "gaokao-english-vocab-0.3.0-standard.apk",
+      "bytes": 24929470,
+      "sha256": "e3fd61b27bf3534d34adf9d1558e61544983d1dc65543f1f5e0dd6ec6563e9d4"
+    },
+    {
+      "name": "gaokao-math-0.7.0-codex.apk",
+      "bytes": 563251385,
+      "sha256": "40fb02eefb64c051a0f32f3e19026eb923c4ed2a3c4b68943a277e2dc8f4c254"
+    },
+    {
+      "name": "gaokao-math-0.7.0-standard.apk",
+      "bytes": 218531370,
+      "sha256": "ec30a4ebd65b0de0d847b22f30793d9216f83b3d33d385d5c1ba6d2b8b5e3796"
+    },
+    {
+      "name": "gaokao-physics-0.2.0-codex.apk",
+      "bytes": 347936863,
+      "sha256": "df358346ffa2e0d0a09588525f67c11aafe1032bc7d3faaa286aee350bcb4776"
+    },
+    {
+      "name": "gaokao-physics-0.2.0-standard.apk",
+      "bytes": 3216848,
+      "sha256": "ab8d8fe23a39ed35bdb9c77fa486a31223809ed4014e65776c2c82ff98ed978a"
+    },
+    {
+      "name": "math-package-verification.json",
+      "bytes": 736,
+      "sha256": "122a7c66ee2306a1d6953b9311d0aa8271005c73f0a23c33e337ef4b5d83eee4"
+    },
+    {
+      "name": "node-tests.txt",
+      "bytes": 27314,
+      "sha256": "80181c5f2f4cbd7a048daf8a79f292cb19b304e339732a6148425a0294628de2"
+    },
+    {
+      "name": "physics-package-verification.json",
+      "bytes": 736,
+      "sha256": "2e55b559192f9417bdf418f2d07bbf64fc157003b24c54ea81bc92b97b30cf4a"
+    },
+    {
+      "name": "release-manifest.json",
+      "bytes": 6505,
+      "sha256": "672666ab60dd3226b5582eb4291a8fcc529e37bd760713144c9cd286efcd2ac0"
+    }
+  ]
+}
