@@ -1,0 +1,20 @@
+{
+  "iosSimulator": {
+    "architecture": "arm64",
+    "build": "passed",
+    "physicalDeviceTested": false
+  },
+  "browser": {
+    "width": 390,
+    "offlineReload": true,
+    "renderer": "webgl2",
+    "restoredOpening": 125,
+    "savedSceneRestored": true
+  },
+  "dependencies": {
+    "three": "0.187.0",
+    "esbuild": "0.28.2"
+  },
+  "engineSHA256": "6202a8bcc48ad93f49c7284fdb4654f1fa46b9c0e70b30073a4a129791049222",
+  "publicReleaseIncludesGeometry": false
+}

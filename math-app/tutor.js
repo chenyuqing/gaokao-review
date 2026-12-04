@@ -247,12 +247,12 @@ const MathTutor = (() => {
     selectedProfile = config.active;
   }
 
-  function taskRunner() {
+  function taskRunner(kind='mock') {
     const profile=current();
-    if(!profile)throw Error('请先在助教的模型设置中配置模型；也可以先使用内置原创卷。');
+    if(!profile)throw Error(kind==='visual'?'请先在模型设置中配置模型；内置几何场景可以离线使用。':'请先在助教的模型设置中配置模型；也可以先使用内置原创卷。');
     if(active)throw Error('助教正在回答，请先完成或停止当前回答。');
     const snapshot={...profile,persona};
-    return {model:snapshot.model,concurrency:snapshot.protocol==='codex_cli'?1:2,run:(prompt,signal)=>MathTutorModel.run(snapshot,[{role:'user',content:prompt}],'当前任务为结构化模拟卷出题或阅卷。严格遵循本轮JSON输出格式，勿额外附加对话。',signal)};
+    return {model:snapshot.model,concurrency:snapshot.protocol==='codex_cli'?1:2,run:(prompt,signal)=>MathTutorModel.run(snapshot,[{role:'user',content:prompt}],(kind==='visual'?'当前任务为受约束的几何场景参数化。不得生成代码或擅自补充题设。':'当前任务为结构化模拟卷出题或阅卷。')+'严格遵循本轮JSON输出格式，勿额外附加对话。',signal)};
   }
   return {open, view, mount, showSettings, taskRunner, avatar: () => TutorPersonas.avatar(visiblePersona(), 'math'), returnRoute: () => returnRoute};
 })();

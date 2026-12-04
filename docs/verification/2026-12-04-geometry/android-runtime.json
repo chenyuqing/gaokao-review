@@ -1,0 +1,22 @@
+[
+  {
+    "flavor": "standard",
+    "status": "PASS",
+    "cli": false,
+    "width": 412,
+    "checks": 60,
+    "failures": [],
+    "mounts": 22,
+    "disposes": 22
+  },
+  {
+    "flavor": "codex",
+    "status": "PASS",
+    "cli": true,
+    "width": 412,
+    "checks": 60,
+    "failures": [],
+    "mounts": 22,
+    "disposes": 22
+  }
+]

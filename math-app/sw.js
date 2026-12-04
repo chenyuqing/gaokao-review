@@ -1,8 +1,13 @@
-const CACHE_NAME = "gaokao-math-shell-v24";
+const CACHE_NAME = "gaokao-math-shell-v26";
 const APP_FILES = [
   "./",
   "index.html",
   "style.css",
+  "visual.css",
+  "visual-model.js",
+  "visual-ui.js",
+  "vendor/science-visual/science-3d.js",
+  "vendor/science-visual/THREE-LICENSE.txt",
   "content.js",
   "learning-content.js",
   "learning-model.js",

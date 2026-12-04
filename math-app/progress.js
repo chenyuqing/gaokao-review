@@ -7,6 +7,7 @@
   'use strict';
   const Learning = typeof module === 'object' && module.exports ? require('./learning-model.js') : globalThis.MathLearning;
   const Mock = typeof module === 'object' && module.exports ? require('./mock-model.js') : globalThis.MathMock;
+  const Visual = typeof module === 'object' && module.exports ? require('./visual-model.js') : globalThis.MathVisual;
   const KEY = 'gaokao-math-progress-v2', LEGACY_KEY = 'gaokao-math-progress-v1';
   const object = v => v && typeof v === 'object' && !Array.isArray(v) ? v : {};
   const number = v => Math.max(0, Number.isFinite(Number(v)) ? Number(v) : 0);
@@ -14,7 +15,7 @@
   const addDays = (value, n) => { const d = new Date(value + 'T12:00:00'); d.setDate(d.getDate()+n); return day(d); };
   const uid = () => typeof crypto !== 'undefined' && crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
   function empty() {
-    return {schema:2,learning:Learning.fresh(),mock:Mock.fresh(),answerSeenAt:{},records:[],mistakes:{},completed:{},lessonProgress:{},drafts:{},lastLesson:'sets-operations',book:{lastUnit:null,lastVolume:'main',lastPage:7,mode:'full',view:'typeset',positionVolumes:{},positions:{},completed:{},notes:{},bookmarks:[]},settings:{dailyMinutes:20,targetScore:null},deferred:{},plans:{},activeExam:null,examHistory:[],legacy:{attempts:0,correct:0,wrong:0,mistakes:[],completed:{}},session:null};
+    return {schema:2,learning:Learning.fresh(),mock:Mock.fresh(),visual:Visual.fresh(),answerSeenAt:{},records:[],mistakes:{},completed:{},lessonProgress:{},drafts:{},lastLesson:'sets-operations',book:{lastUnit:null,lastVolume:'main',lastPage:7,mode:'full',view:'typeset',positionVolumes:{},positions:{},completed:{},notes:{},bookmarks:[]},settings:{dailyMinutes:20,targetScore:null},deferred:{},plans:{},activeExam:null,examHistory:[],legacy:{attempts:0,correct:0,wrong:0,mistakes:[],completed:{}},session:null};
   }
   function validRecord(r) {
     return r && typeof r.id === 'string' && typeof r.questionId === 'string' && typeof r.chapterId === 'string' &&
@@ -25,6 +26,7 @@
     if (input.schema !== 2) throw Error('不支持的学习记录格式');
     s.learning=Learning.normalize(input.learning);
     s.mock=Mock.normalize(input.mock);
+    s.visual=Visual.normalize(input.visual);
     const ids = new Set();
     s.records = (Array.isArray(input.records) ? input.records : []).filter(validRecord).filter(r => !ids.has(r.id) && ids.add(r.id)).map(r => ({...r,elapsedMs:number(r.elapsedMs),day:day(r.submittedAt),hintUsed:r.hintUsed!==false,error:String(r.error||'')}));
     s.completed = {...object(input.completed)};

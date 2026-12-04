@@ -1,0 +1,7 @@
+{
+  "name": "gaokao-science-visual-build",
+  "private": true,
+  "type": "module",
+  "scripts": {"build": "node build.mjs"},
+  "devDependencies": {"three": "0.187.0", "esbuild": "0.28.2"}
+}

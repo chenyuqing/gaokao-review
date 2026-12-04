@@ -15,9 +15,10 @@
   const learning=MathLearningUI.create({state,chapters,book:B,head,btn,section,stat,formula,esc,go,save,announce,openBook,openTutor});
   state.mock=state.mock||MathMock.fresh();
   const mock=MathMockUI.create({state,head,btn,section,esc,go,save,announce,openTutor,openMethod:learning.open,refresh:()=>{if(route==='mock')render({preserve:true});}});
+  const visual=MathVisualUI.create({state,head,btn,formula,esc,save,go,announce,refresh:()=>{if(route==='visual')render({preserve:true});},openTutor,openMethod:learning.open,taskRunner:kind=>MathTutor.taskRunner(kind)});
   function snapshot(){return {route,chapterId,lessonId,qid,attemptId,reportId,origin,bookUnit,bookVolume,bookPage};}
   function restore(s){
-    if(!s||!['today','map','chapter','lesson','practice','question','answer','review','analysis','plan','me','exam','report','book','library','learning','resources','mock'].includes(s.route))return;
+    if(!s||!['today','map','chapter','lesson','practice','question','answer','review','analysis','plan','me','exam','report','book','library','learning','resources','mock','visual'].includes(s.route))return;
     const unit=B.unit(s.bookUnit),reading=unit?B.reading(unit):null;
     bookUnit=unit?.id||null;bookVolume=B.volume(reading?.volumeId||s.bookVolume||state.book.lastVolume).id;
     bookPage=unit?.reading&&s.bookVolume!==bookVolume?reading.start:Number(s.bookPage)||state.book.lastPage||1;
@@ -46,7 +47,7 @@
   function nav(){
     const focused=route==='exam'&&state.activeExam&&!state.activeExam.submittedAt||mock.running();
     document.documentElement.classList.toggle('exam-focus',Boolean(focused));
-    let current=({learning:'map',resources:'map',chapter:'map',lesson:'map',book:'map',library:'map',question:origin==='review'?'review':origin==='lesson'?'map':'practice',answer:origin==='review'?'review':origin==='lesson'?'map':'practice',mock:'practice',exam:'practice',report:'practice',analysis:'today',plan:'today',me:'today'})[route]||route;
+    let current=({visual:'map',learning:'map',resources:'map',chapter:'map',lesson:'map',book:'map',library:'map',question:origin==='review'?'review':origin==='lesson'?'map':'practice',answer:origin==='review'?'review':origin==='lesson'?'map':'practice',mock:'practice',exam:'practice',report:'practice',analysis:'today',plan:'today',me:'today'})[route]||route;
     tabbar.innerHTML=[['today','首页'],['map','知识'],['tutor','助教'],['practice','练习'],['review','错题']].map(([id,label])=>`<button type="button" data-route="${id}" aria-label="${label}" aria-current="${id===current?'page':'false'}">${id==='tutor'?'<img class="tutor-tab-avatar" src="'+MathTutor.avatar()+'" alt="" aria-hidden="true">':icon(id)}<span>${label}</span></button>`).join('');
   }
   function viewKey(){return route+':'+(route==='learning'?state.learning.view.nodeId+':'+state.learning.view.tab:route==='book'?bookVolume+':'+bookUnit+':'+bookPage:route==='library'?bookVolume:route==='lesson'?lessonId:route==='chapter'?chapterId:['question','answer'].includes(route)?qid:route==='report'?reportId:'');}
@@ -125,7 +126,7 @@
   function finishExam(auto=false){const e=state.activeExam;if(!e||e.submittedAt)return;const p=papers.find(p=>p.id===e.paperId);if(!p)return;const result=P.finishExam(state,p,questions);reportId=result.id;confirmExam=false;go('report');if(auto)announce('自测时间已到，答案已自动保存并交卷。');}
   function reportPage(){const h=state.examHistory.find(h=>h.id===reportId),p=papers.find(p=>p.id===h?.paperId);if(!h||!p){go('exam');return;}page.innerHTML=head('自测结果 · '+P.day(h.finishedAt),p.title,'go-exam')+`<section class="score-card"><p>基础自测得分</p><strong>${h.score}<small> / ${h.maxScore}</small></strong><p>${h.correct}/${h.total} 题答对 · 用时 ${timeLabel(h.durationMs)}</p><span>原创基础自测，不换算高考估分</span></section>`+section('逐题复盘',h.attemptIds.map(id=>{const r=state.records.find(r=>r.id===id),q=questionBy(r?.questionId);return q?btn('view-attempt',q.title,'history-row',`data-id="${r.id}"`,`<span>${qCode(q)} · ${esc(q.title)}</span><strong class="${r.correct?'text-green':'text-red'}">${r.correct?'答对':r.selected===null?'未答':'答错'}</strong>${icon('arrow')}`):'';}).join(''))+btn('go-review','去错题中心巩固','primary-button full-button');}
   function profilePage(){page.innerHTML=head('广东 · 本机学习数据','我的与设置','go-today')+`<section class="profile-card"><div class="profile-mark"><img src="assets/icons/gaokao-math-1024.png" alt="高考数学"></div><div><p class="eyebrow">高考数学</p><h2>按自己的节奏</h2><p class="muted">学习记录保存在当前设备</p></div></section><form id="learning-settings" class="settings-form"><label>每日学习时长<select name="dailyMinutes">${[10,20,30,45,60].map(v=>`<option value="${v}" ${state.settings.dailyMinutes===v?'selected':''}>${v} 分钟</option>`).join('')}</select></label><label>目标分数（可选）<input name="targetScore" type="number" inputmode="numeric" min="1" max="150" step="1" placeholder="按自己的目标填写" value="${state.settings.targetScore??''}"></label><p class="fine-print">目标仅用于个人计划，不代表当前估分。保存后更新方法学习的建议任务数量。</p><button type="submit" class="primary-button">保存偏好</button></form><div class="settings-list"><div class="setting-row"><span><strong>考试地区</strong><small>广东 · 2027 届</small></span></div><div class="setting-row"><span><strong>当前内容</strong><small>35 个方法 · 70 道理解与迁移题 · 80 讲参考教材</small></span><span class="setting-value">教材与练习</span></div><div class="setting-row"><span><strong>应用版本</strong><small>${TutorTransport.native?'高考数学 · '+esc(installedInfo?.platform||'手机'):'高考数学 · 网页'}</small></span><span class="setting-value">${installedInfo?esc(installedInfo.version+' ('+installedInfo.build+')'):version}</span></div></div><div class="settings-actions">${btn('model-settings','助教模型设置','secondary-button')}${btn('export-progress','导出学习记录','secondary-button','',icon('export')+' 导出学习记录')}</div><p class="fine-print section-note">导出包含学习与作答记录，不包含模型密钥。旧版累计数据也会保留。</p>`;}
-  function tutorContext(){if(route==='mock')return mock.context();
+  function tutorContext(){if(route==='visual')return visual.context();if(route==='mock')return mock.context();
     if(route==='learning')return learning.context();
     if(route==='book'){
       const u=B.unit(bookUnit),v=B.volume(bookVolume);
@@ -158,6 +159,7 @@
     }
     stopTimer();tutorReturn={view:snapshot(),scroll:window.scrollY};
     if(route==='learning')learning.exposure();
+    if(route==='visual')visual.exposure();
     if(route==='question'&&state.drafts[qid])state.drafts[qid].hintUsed=true;
     MathTutor.open(tutorContext(),route);go('tutor');
     if(settings)MathTutor.showSettings();
@@ -170,8 +172,9 @@
   function clock(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
   function fitMath(){page.querySelectorAll('.question-math,.step-math,.preview-math').forEach(el=>{const k=el.querySelector('.katex-display');if(!k)return;k.style.fontSize='';const available=el.clientWidth-parseFloat(getComputedStyle(el).paddingLeft)-parseFloat(getComputedStyle(el).paddingRight),width=k.querySelector('.katex')?.getBoundingClientRect().width;if(width>available&&width<=available*1.3)k.style.fontSize=available/width+'em';});}
   function render({preserve=false,scroll}={}){
+    visual.unmount();if(route!=='visual')visual.cancel();
     stopTimer();nav();page.dataset.route=route;page.dataset.view=viewKey();
-    const views={mock:()=>{page.innerHTML=mock.page();},learning:learningPage,resources:resourcesPage,book:bookPageView,library:libraryPage,today:todayPage,map:mapPage,chapter:chapterPage,lesson:lessonPage,practice:practicePage,question:questionPage,answer:answerPage,review:reviewPage,analysis:analysisPage,plan:()=>{page.innerHTML=learning.plan();},exam:examPage,report:reportPage,me:profilePage};
+    const views={visual:()=>{page.innerHTML=visual.page();visual.mount();},mock:()=>{page.innerHTML=mock.page();},learning:learningPage,resources:resourcesPage,book:bookPageView,library:libraryPage,today:todayPage,map:mapPage,chapter:chapterPage,lesson:lessonPage,practice:practicePage,question:questionPage,answer:answerPage,review:reviewPage,analysis:analysisPage,plan:()=>{page.innerHTML=learning.plan();},exam:examPage,report:reportPage,me:profilePage};
     if(route==='tutor'){page.innerHTML=MathTutor.view();MathTutor.mount(page,()=>{if(route==='tutor')render({preserve:true});},()=>{if(tutorReturn){restore(tutorReturn.view);render({scroll:tutorReturn.scroll});save();}else go('today');});}
     else (views[route]||todayPage)();
     if(scroll!==undefined)window.scrollTo({top:scroll,behavior:'instant'});else if(!preserve&&lastView!==viewKey())window.scrollTo({top:0,behavior:'instant'});
@@ -180,9 +183,10 @@
   tabbar.addEventListener('click',e=>{const t=e.target.closest('[data-route]');if(!t)return;if(t.dataset.route==='tutor')openTutor();else go(t.dataset.route);});
   page.addEventListener('click',e=>{
     const t=e.target.closest('[data-action]');if(!t||t.disabled)return;const a=t.dataset.action;
+    if(visual.action(t))return;
     if(mock.action(t))return;
     if(learning.action(t))return;
-    if(a.startsWith('go-')){const target={today:'today',map:'map',review:'review',analysis:'analysis',plan:'plan',me:'me',mock:'mock',exam:'exam',practice:'practice'}[a.slice(3)];if(target){confirmExam=false;go(target);return;}}
+    if(a.startsWith('go-')){const target={visual:'visual',today:'today',map:'map',review:'review',analysis:'analysis',plan:'plan',me:'me',mock:'mock',exam:'exam',practice:'practice'}[a.slice(3)];if(target){confirmExam=false;go(target);return;}}
     if(a==='chapter'){chapterId=t.dataset.id;go('chapter');}
     else if(a==='open-book')openBook(t.dataset.id,t.dataset.volume,Number(t.dataset.page));
     else if(a==='continue-book')openBook(state.book.lastUnit||(state.book.lastVolume==='main'&&state.book.lastPage===7?B.units[0].id:null),state.book.lastVolume,state.book.lastPage);
@@ -232,7 +236,7 @@
     else if(a==='view-attempt')openAnswer(t.dataset.id,'practice');
     else if(a==='export-progress')exportProgress();
   });
-  page.addEventListener('input',e=>{mock.input(e.target);learning.input(e.target);if(e.target.id==='book-note'&&bookUnit){state.book.notes[bookUnit]=e.target.value.slice(0,4000);save();}});
+  page.addEventListener('input',e=>{visual.input(e.target);mock.input(e.target);learning.input(e.target);if(e.target.id==='book-note'&&bookUnit){state.book.notes[bookUnit]=e.target.value.slice(0,4000);save();}});
   page.addEventListener('change',e=>{learning.change(e.target);const key={'filter-chapter':'chapter','filter-difficulty':'difficulty','filter-source':'source'}[e.target.id];if(key){filter[key]=e.target.value;render({preserve:true});}});
   page.addEventListener('submit',e=>{
     if(e.target.id==='mock-self-grade'){e.preventDefault();mock.form(e.target);return;}
@@ -244,7 +248,8 @@
     if(e.target.id==='learning-settings'){e.preventDefault();const f=new FormData(e.target),target=f.get('targetScore');state.settings={dailyMinutes:Number(f.get('dailyMinutes')),targetScore:target?Number(target):null};save();announce('偏好已保存，方法学习计划已按新的时长调整。');}});
   page.addEventListener('toggle',e=>{if(e.target.id==='learning-explanation'&&e.target.open)learning.exposure();},true);
   document.addEventListener('visibilitychange',()=>{stopTimer();save();if(!document.hidden){checkExam();startTimer();}});
-  window.addEventListener('pagehide',()=>{stopTimer();save();});
+  window.addEventListener('pagehide',()=>{stopTimer();save();visual.cancel();visual.unmount();});
+  window.addEventListener('pageshow',e=>{if(e.persisted)render({preserve:true});});
   window.addEventListener('resize',()=>requestAnimationFrame(fitMath));
   function checkExam(){mock.tick();if(state.activeExam&&!state.activeExam.submittedAt&&P.examRemaining(state.activeExam)===0)finishExam(true);}
   setInterval(()=>{checkExam();if(route==='exam'&&state.activeExam&&!state.activeExam.submittedAt){const node=document.getElementById('exam-countdown');if(node)node.textContent=clock(P.examRemaining(state.activeExam));}if(route==='question'){const node=document.getElementById('practice-time'),d=state.drafts[qid];if(node&&d)node.textContent=timeLabel(d.elapsedMs+(activeSince===null?0:Date.now()-activeSince));}},1000);
