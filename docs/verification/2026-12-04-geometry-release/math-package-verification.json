@@ -1,0 +1,18 @@
+[
+  {
+    "flavor": "standard",
+    "bytes": 218510753,
+    "resources": 3278,
+    "cliFiles": 0,
+    "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+    "sha256": "925d780672a6a7121c47c8272c583adda983455a0f2a33e4c330d639233707c3"
+  },
+  {
+    "flavor": "codex",
+    "bytes": 563234864,
+    "resources": 3278,
+    "cliFiles": 9,
+    "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+    "sha256": "d589e94362c9846d055dbd05a3da7c5b0009e155f77e3504646ad6580f5500d0"
+  }
+]

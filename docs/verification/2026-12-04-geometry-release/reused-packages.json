@@ -1,0 +1,44 @@
+[
+  {
+    "file": "gaokao-chemistry-1.4-codex.apk",
+    "sha256": "f2d4dd7b993f8b198ffcf4345686b33e08e6b7abfb92ca46e077f51410e9cc08",
+    "bytes": 374780282,
+    "reusedFrom": "suite-2026.12.04",
+    "verifiedAgainstGitHubDigest": true
+  },
+  {
+    "file": "gaokao-chemistry-1.4-standard.apk",
+    "sha256": "2ad02cc5391c70eb835d83d13c25804eec8696a46e974b8081a84054c41d27f3",
+    "bytes": 30060267,
+    "reusedFrom": "suite-2026.12.04",
+    "verifiedAgainstGitHubDigest": true
+  },
+  {
+    "file": "gaokao-english-0.1.0-codex.apk",
+    "sha256": "ecc266bda883c10b6118febbb88a08f014750933a8cf7e855789a2d7edf16e36",
+    "bytes": 347788769,
+    "reusedFrom": "suite-2026.12.04",
+    "verifiedAgainstGitHubDigest": true
+  },
+  {
+    "file": "gaokao-english-0.1.0-standard.apk",
+    "sha256": "b4bafe0aa2ac4e0cdde611c617da40e2a168bf1c6354dd10f1047c8b701d9745",
+    "bytes": 3068754,
+    "reusedFrom": "suite-2026.12.04",
+    "verifiedAgainstGitHubDigest": true
+  },
+  {
+    "file": "gaokao-english-vocab-0.1.1-codex.apk",
+    "sha256": "9be3775ef48c06eedf4c43964db1d554a1568b11d897ede6e34fcf4d434ad5ca",
+    "bytes": 369637060,
+    "reusedFrom": "suite-2026.12.04",
+    "verifiedAgainstGitHubDigest": true
+  },
+  {
+    "file": "gaokao-english-vocab-0.1.1-standard.apk",
+    "sha256": "8b44a5e39add951a22a06e24f798430bd516fbaa10e0cfc8a765ab5b7bc17b2f",
+    "bytes": 24912949,
+    "reusedFrom": "suite-2026.12.04",
+    "verifiedAgainstGitHubDigest": true
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "flavor": "standard",
+    "status": "PASS",
+    "cli": false,
+    "app": {
+      "version": "0.5.0",
+      "build": "5",
+      "platform": "Android"
+    },
+    "width": 412,
+    "checks": 60,
+    "failures": [],
+    "mounts": 22,
+    "disposes": 22
+  },
+  {
+    "flavor": "codex",
+    "status": "PASS",
+    "cli": true,
+    "app": {
+      "version": "0.5.0",
+      "build": "5",
+      "platform": "Android"
+    },
+    "width": 412,
+    "checks": 60,
+    "failures": [],
+    "mounts": 22,
+    "disposes": 22
+  }
+]

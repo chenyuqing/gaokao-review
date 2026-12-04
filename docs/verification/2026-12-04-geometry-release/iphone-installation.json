@@ -1,0 +1,17 @@
+{
+  "app": "高考数学",
+  "bundleIdentifier": "cn.gaokao.math",
+  "version": "0.5.0",
+  "build": "5",
+  "configuration": "Release",
+  "installed": true,
+  "launchConfirmed": true,
+  "installationMethod": "in-place update; no uninstall or data reset",
+  "nativeChecks": {
+    "versionAndOfflineTypeset": "passed on paired iPhone",
+    "genuineBundledCLI": "passed: codex-cli 0.130.0"
+  },
+  "geometryTouchAndBackground": "not executed: XCTest UI runner disconnected before establishing connection; later optional runtime probe stopped at device lock",
+  "geometryRuntime": "Android and macOS WebKit checks only; see linked geometry reports",
+  "liveModelGeneration": "not repeated in this release"
+}

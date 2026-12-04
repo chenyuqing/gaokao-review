@@ -15,7 +15,7 @@ args.output.mkdir(parents=True, exist_ok=True)
 for flavor in ("standard", "codex"):
     unsigned = root / f"app/build/outputs/apk/{flavor}/release/app-{flavor}-release-unsigned.apk"
     aligned = args.output / f"{flavor}-aligned.apk"
-    output = args.output / f"gaokao-math-0.4.0-{flavor}.apk"
+    output = args.output / f"gaokao-math-0.5.0-{flavor}.apk"
     subprocess.run([str(tools / "zipalign"), "-f", "-P", "16", "4", str(unsigned), str(aligned)], check=True)
     subprocess.run([str(tools / "apksigner"), "sign", "--ks", str(args.keystore.resolve()), "--ks-pass", "file:" + str(args.pass_file.resolve()), "--out", str(output), str(aligned)], check=True)
     subprocess.run([str(tools / "apksigner"), "verify", "--verbose", "--print-certs", str(output)], check=True)
