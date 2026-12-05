@@ -134,7 +134,7 @@ function create(options){
   try{
    for(let index=0;index<requests.length;index++){
     if(controller.signal.aborted)throw Error('已停止生成');
-    const turn=requests[index];active.index=index+1;options.refresh();
+    const turn=requests[index];active.index=index+1;options.refresh('generation');
     let timedOut=false;
     const timeout=setTimeout(()=>{timedOut=true;controller.abort();},300000);
     try{
@@ -142,7 +142,7 @@ function create(options){
      const src=await parse(response.raw,controller.signal);
      if(controller.signal.aborted)throw Error('已停止生成');
      options.append({role:'assistant',content:turn.explanation||'根据你的要求生成了这张示意图。',persona:captured.persona,generatedImage:{src,prompt:turn.prompt,name:profile.name,model:profile.model,endpoint:profile.baseUrl}});
-     options.refresh();
+     options.refresh('generation');
     }catch(error){if(timedOut)throw Error('生图等待超时');throw error;}
     finally{clearTimeout(timeout);}
    }
@@ -150,7 +150,7 @@ function create(options){
    const stopped=controller.signal.aborted&&error.message!=='生图等待超时';
    status=stopped?'已停止生成。':('第'+active.index+'张图片生成失败：'+(error.message||'未知错误'));
    options.append({role:'assistant',content:status,persona:captured.persona,imageError:true});
-  }finally{parentSignal?.removeEventListener('abort',cancel);active=null;options.refresh();}
+  }finally{parentSignal?.removeEventListener('abort',cancel);active=null;options.refresh('generation');}
  }
  async function saveForm(form){
   const get=n=>form.elements[n].value.trim(),old=config.profiles.find(p=>p.id===get('imageProfile')),baseUrl=TutorTransport.baseUrl(get('imageBase')),secret=get('imageKey');

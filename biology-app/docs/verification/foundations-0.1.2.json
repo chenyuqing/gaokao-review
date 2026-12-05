@@ -1,0 +1,37 @@
+{
+  "app": "高考生物",
+  "version": "0.1.2",
+  "build": 3,
+  "concepts": 181,
+  "lessons": 36,
+  "nodeTests": {
+    "passed": 84,
+    "failed": 0
+  },
+  "browser": {
+    "viewportWidths": [
+      320,
+      390
+    ],
+    "searchAndAnchors": true,
+    "recallDraftRestored": true,
+    "referenceAndSelfAssessment": true,
+    "methodNavigation": true,
+    "tutorContext": true,
+    "reviewQueue": true,
+    "offlineReloadAndLesson": true
+  },
+  "ios": {
+    "installed": true,
+    "launched": true,
+    "resourcesVerified": 98,
+    "touchAutomation": "not-executed: XCTest runner exit 74 before connection",
+    "simulator": "no installed runtimes"
+  },
+  "android": {
+    "standardAndCodexSigned": true,
+    "sameCertificateAsPrevious": true,
+    "assetsVerified": true
+  },
+  "verifiedAt": "2026-12-05T03:15:26.229773+08:00"
+}

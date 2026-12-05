@@ -1,5 +1,5 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
-const apps=[['chemistry-app/互动复习','TutorModel'],['math-app','MathTutorModel'],['english-app','EnglishTutorModel'],['english-vocab-app','VocabTutorModel'],['physics-app','PhysicsTutorModel'],['biology-app','BiologyTutorModel']];
+const apps=[['chemistry-app/互动复习','TutorModel'],['math-app','MathTutorModel'],['english-app','EnglishTutorModel'],['english-vocab-app','VocabTutorModel'],['physics-app','PhysicsTutorModel'],['biology-app','BiologyTutorModel'],['chinese-app','ChineseTutorModel']];
 const args={prompt:'两条同源染色体，一蓝一金。',explanation:'同源先分，姐妹后分。'};
 const imageCall={id:'call_image',type:'function',function:{name:'generate_learning_images',arguments:JSON.stringify({images:[args]})}};
 const response=(calls=[imageCall])=>({status:'completed',output:calls.map(c=>({type:'function_call',call_id:c.id,name:c.function.name,arguments:c.function.arguments}))});

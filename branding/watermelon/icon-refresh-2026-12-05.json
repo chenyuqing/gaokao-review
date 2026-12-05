@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-05",
+  "tool": "illo",
+  "backend": "mlge",
+  "model": "image-2.6",
+  "checks": [
+    {
+      "app": "biology",
+      "source": "branding/watermelon/assets/biology-icon-illo-2026-12-05.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "sourceSHA256": "3cbd2db0b09bff0093337054c9cfcaf5a9a822695a359c268138d2c1734e07ed",
+      "nativeWebPixelsEqual": true,
+      "webSizes": [
+        192,
+        512,
+        1024
+      ],
+      "androidDensities": 5,
+      "opaque": true
+    },
+    {
+      "app": "chinese",
+      "source": "branding/watermelon/assets/chinese-icon-illo-2026-12-05.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "sourceSHA256": "c70f8d310e8e17cc367fa2e3e52e37245d2f52cf78a724f84a178f7bb5de34d7",
+      "nativeWebPixelsEqual": true,
+      "webSizes": [
+        192,
+        512,
+        1024
+      ],
+      "androidDensities": 5,
+      "opaque": true
+    }
+  ],
+  "buildOrInstallPerformed": true,
+  "releasePublished": false,
+  "visualReview": {
+    "bothGeneratedOriginalsInspected": true,
+    "noWatermelonSliceOrEating": true,
+    "fourChineseCharactersCorrect": true,
+    "sameFamilyAsExistingMathAndChemistry": true,
+    "roundedAndCircularMasksInspected": true,
+    "previewSizes": [
+      144,
+      60
+    ],
+    "deviceScreenshot": false
+  },
+  "builds": [
+    {
+      "subject": "biology",
+      "platform": "ios",
+      "version": "0.1.3",
+      "build": "4",
+      "bundle": "cn.gaokao.biology",
+      "displayName": "高考生物",
+      "signatureVerified": true,
+      "resourcesVerified": 98,
+      "testPluginsAbsent": true,
+      "compiledIcons": [
+        "AppIcon60x60@2x.png",
+        "AppIcon76x76@2x~ipad.png"
+      ],
+      "installedToIPhone": true,
+      "compiledIconVisuallyInspected": true,
+      "installMethod": "in-place update, no uninstall or data reset",
+      "installedVersionConfirmed": true,
+      "launchConfirmed": true,
+      "processObserved": true
+    },
+    {
+      "subject": "chinese",
+      "platform": "ios",
+      "version": "0.1.1",
+      "build": "2",
+      "bundle": "cn.gaokao.chinese",
+      "displayName": "高考语文",
+      "signatureVerified": true,
+      "resourcesVerified": 95,
+      "testPluginsAbsent": true,
+      "compiledIcons": [
+        "AppIcon60x60@2x.png",
+        "AppIcon76x76@2x~ipad.png"
+      ],
+      "installedToIPhone": true,
+      "compiledIconVisuallyInspected": true,
+      "installMethod": "in-place update, no uninstall or data reset",
+      "installedVersionConfirmed": true,
+      "launchConfirmed": true,
+      "processObserved": true
+    },
+    {
+      "subject": "biology",
+      "platform": "android",
+      "version": "0.1.3",
+      "build": "4",
+      "packages": [
+        {
+          "flavor": "standard",
+          "bytes": 4016050,
+          "resources": 98,
+          "cliFiles": 0,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "dab7b459638f9b232f511759d33f3b5e3981adf4f11d7644149fad0d666cf221",
+          "launcherResourcesVerified": 10,
+          "file": "biology-app/安装包/0.1.3/gaokao-biology-0.1.3-standard.apk"
+        },
+        {
+          "flavor": "codex",
+          "bytes": 348736065,
+          "resources": 98,
+          "cliFiles": 9,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "5fb76ed77fbb7ba1a74b22c6b1fb080c9e06dbde0ae72d2b77f7f52caeccaa3f",
+          "launcherResourcesVerified": 10,
+          "file": "biology-app/安装包/0.1.3/gaokao-biology-0.1.3-codex.apk"
+        }
+      ]
+    },
+    {
+      "subject": "chinese",
+      "platform": "android",
+      "version": "0.1.1",
+      "build": "2",
+      "packages": [
+        {
+          "flavor": "standard",
+          "bytes": 3507933,
+          "resources": 95,
+          "cliFiles": 0,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "f9e64de19d528a8ee155b6b6072917947fe7798f331d5cb2e6b9d74b28ba06f9",
+          "launcherResourcesVerified": 10,
+          "file": "chinese-app/安装包/0.1.1/gaokao-chinese-0.1.1-standard.apk"
+        },
+        {
+          "flavor": "codex",
+          "bytes": 348227948,
+          "resources": 95,
+          "cliFiles": 9,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "9471d2d275fc02f394f9ada8b245f209af3e9825d3bcd3320eeb13fda4dc32c5",
+          "launcherResourcesVerified": 10,
+          "file": "chinese-app/安装包/0.1.1/gaokao-chinese-0.1.1-codex.apk"
+        }
+      ]
+    }
+  ]
+}

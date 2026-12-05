@@ -26,7 +26,7 @@ const BiologyTutor = (() => {
     config = value;
   }
 
-  const images = typeof TutorImages === 'undefined' ? null : TutorImages.create({storage, chatProtocol:()=>current()?.protocol, textBusy:()=>Boolean(active), draft:()=>draft, clearDraft:()=>{draft='';}, context:()=>[context.text,chat.filter(m=>m.role==='assistant'&&!m.generatedImage).at(-1)?.content].filter(Boolean).join('\n'), append:m=>{chat.push(m);}, messages:()=>chat, persona:()=>persona, refresh:()=>redraw(), settings:()=>showSettings()});
+  const images = typeof TutorImages === 'undefined' ? null : TutorImages.create({storage, chatProtocol:()=>current()?.protocol, textBusy:()=>Boolean(active), draft:()=>draft, clearDraft:()=>{draft='';}, context:()=>[context.text,chat.filter(m=>m.role==='assistant'&&!m.generatedImage).at(-1)?.content].filter(Boolean).join('\n'), append:m=>{chat.push(m);}, messages:()=>chat, persona:()=>persona, refresh:reason=>{if(reason!=='generation'||!settings)redraw();}, settings:()=>showSettings()});
   function modelSwitch() {const p=current();return '<div class="tutor-model-switch"><label for="tutor-chat-group">对话模型组<select id="tutor-chat-group">'+(!p?option('','选择或配置对话端点',true):'')+config.profiles.map(x=>option(x.id,x.name+' · '+x.model+' · '+new URL(x.baseUrl).host,x.id===config.active)).join('')+'</select></label><small class="model-endpoint">'+esc(p?.baseUrl||'在模型设置中添加不同端点的模型组')+'</small></div>';}
 
   function header() {

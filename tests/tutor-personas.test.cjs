@@ -1,7 +1,7 @@
 const test=require('node:test'),assert=require('node:assert/strict');
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
 const root=path.resolve(__dirname,'..');
-const subjects=[['biology','biology-app','BiologyTutorModel','生物助教'],['math','math-app','MathTutorModel','数学助教'],['chemistry','chemistry-app/互动复习','TutorModel','化学助教'],['physics','physics-app','PhysicsTutorModel','物理助教'],['english','english-app','EnglishTutorModel','英语助教'],['vocab','english-vocab-app','VocabTutorModel','英语词汇助教']];
+const subjects=[['chinese','chinese-app','ChineseTutorModel','语文助教'],['biology','biology-app','BiologyTutorModel','生物助教'],['math','math-app','MathTutorModel','数学助教'],['chemistry','chemistry-app/互动复习','TutorModel','化学助教'],['physics','physics-app','PhysicsTutorModel','物理助教'],['english','english-app','EnglishTutorModel','英语助教'],['vocab','english-vocab-app','VocabTutorModel','英语词汇助教']];
 const source=(folder,name)=>fs.readFileSync(path.join(root,folder,name),'utf8');
 let reference;
 for(const [id,folder,model,title] of subjects){

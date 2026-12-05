@@ -1,0 +1,23 @@
+{
+  "name": "高考语文",
+  "short_name": "高考语文",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf6eb",
+  "theme_color": "#a14d42",
+  "icons": [
+    {
+      "src": "assets/icons/chinese-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/chinese-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "description": "高考语文：概念、阅读、默写、写作与间隔复习"
+}

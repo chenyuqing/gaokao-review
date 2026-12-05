@@ -1,6 +1,6 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const {webcrypto}=require('node:crypto');
-const apps=['chemistry-app/互动复习','math-app','english-app','english-vocab-app','physics-app','biology-app'];
+const apps=['chemistry-app/互动复习','math-app','english-app','english-vocab-app','physics-app','biology-app','chinese-app'];
 const png='iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aEj8AAAAASUVORK5CYII=';
 function harness(){
  const profile=(id)=>({id,name:id,model:'image-'+id,baseUrl:'https://'+id+'.example/v1',keyRef:id,protocol:'images'});
