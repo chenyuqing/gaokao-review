@@ -244,5 +244,59 @@
     "title": "对话内生成学习图",
     "description": "真实云生图结果可放大和保存；截图记录手动生图验证。",
     "capture": "Chromium 390×844 窄屏网页，独立测试记录；2026-12-05"
+  },
+  {
+    "path": "chinese-app/docs/screenshots/home.png",
+    "title": "语文今日学习",
+    "description": "进入默写、练笔与到期复习。",
+    "capture": "390×844 窄屏网页，独立测试记录；2026-12-05，复用已采集截图"
+  },
+  {
+    "path": "chinese-app/docs/screenshots/concepts.png",
+    "title": "语文基本概念",
+    "description": "用具体例子理解概念，再尝试回忆。",
+    "capture": "390×844 窄屏网页，独立测试记录；2026-12-05，复用已采集截图"
+  },
+  {
+    "path": "chinese-app/docs/screenshots/practice.png",
+    "title": "语文方法检验",
+    "description": "先选答案，再说明依据。",
+    "capture": "390×844 窄屏网页，独立测试记录；2026-12-05，复用已采集截图"
+  },
+  {
+    "path": "chinese-app/docs/screenshots/recitation.png",
+    "title": "逐字默写核对",
+    "description": "理解诗文后提取记忆，定位错字。",
+    "capture": "390×844 窄屏网页，独立测试记录；2026-12-05，复用已采集截图"
+  },
+  {
+    "path": "chinese-app/docs/screenshots/writing.png",
+    "title": "限时练笔",
+    "description": "先自己写，保存原稿后查看参考。",
+    "capture": "390×844 窄屏网页，独立测试记录；2026-12-05，复用已采集截图"
+  },
+  {
+    "path": "chinese-app/docs/screenshots/review.png",
+    "title": "语文间隔复习",
+    "description": "区分当天订正与跨天独立通过。",
+    "capture": "390×844 窄屏网页，独立测试记录；2026-12-05，复用已采集截图"
+  },
+  {
+    "path": "biology-app/docs/screenshots/concepts-cells.png",
+    "title": "生物概念入门",
+    "description": "从36节讲解、181条定义入手。",
+    "capture": "390×844 窄屏网页，独立测试记录；2026-12-05，复用已采集截图"
+  },
+  {
+    "path": "biology-app/docs/screenshots/concepts-nucleus.png",
+    "title": "生物定义与例子",
+    "description": "对照易混区别，连接结构与功能。",
+    "capture": "390×844 窄屏网页，独立测试记录；2026-12-05，复用已采集截图"
+  },
+  {
+    "path": "biology-app/docs/screenshots/concepts-recall.png",
+    "title": "生物独立回忆与自评",
+    "description": "自评单独记账，不冒充客观题通过。",
+    "capture": "390×844 窄屏网页，独立测试记录；2026-12-05，复用已采集截图"
   }
 ]

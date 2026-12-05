@@ -1,0 +1,281 @@
+{
+  "tag": "xigua-2026.12.05-1135",
+  "url": "https://github.com/chenyuqing/gaokao-review/releases/tag/xigua-2026.12.05-1135",
+  "publishedAtBeijing": "2026-12-05T11:49:14+08:00",
+  "sourceCommit": "ba7db8f59ed8f5dd0bc8302dc4a5264d4a94d18a",
+  "apkCount": 14,
+  "assetCount": 24,
+  "remoteAssetsVerified": true,
+  "latest": true,
+  "apps": [
+    {
+      "app": {
+        "directory": "chemistry-app",
+        "prefix": "chemistry",
+        "label": "高考化学",
+        "version": "1.6",
+        "code": 11
+      },
+      "packages": [
+        {
+          "flavor": "standard",
+          "bytes": 30081017,
+          "resources": 541,
+          "cliFiles": 0,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "51fc1b2968c656e01b7dece507882eb6afb0c6bca9aa6a719c95db75b73b733e"
+        },
+        {
+          "flavor": "codex",
+          "bytes": 374805128,
+          "resources": 541,
+          "cliFiles": 9,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "8a9b1df3393a3c7babd0c747debbc990107dfed970e460fc3768d2fa76570199"
+        }
+      ],
+      "reusedFrom": {
+        "tag": "xigua-2026.12.05-0214",
+        "sourceCommit": "93ff44c469159863582c981095f7d2846b482088"
+      }
+    },
+    {
+      "app": {
+        "directory": "math-app",
+        "prefix": "math",
+        "label": "高考数学",
+        "version": "0.7.0",
+        "code": 8
+      },
+      "packages": [
+        {
+          "flavor": "standard",
+          "bytes": 218531370,
+          "resources": 3280,
+          "cliFiles": 0,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "ec30a4ebd65b0de0d847b22f30793d9216f83b3d33d385d5c1ba6d2b8b5e3796"
+        },
+        {
+          "flavor": "codex",
+          "bytes": 563251385,
+          "resources": 3280,
+          "cliFiles": 9,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "40fb02eefb64c051a0f32f3e19026eb923c4ed2a3c4b68943a277e2dc8f4c254"
+        }
+      ],
+      "reusedFrom": {
+        "tag": "xigua-2026.12.05-0214",
+        "sourceCommit": "93ff44c469159863582c981095f7d2846b482088"
+      }
+    },
+    {
+      "app": {
+        "directory": "english-app",
+        "prefix": "english",
+        "label": "高考英语",
+        "version": "0.3.0",
+        "code": 5
+      },
+      "packages": [
+        {
+          "flavor": "standard",
+          "bytes": 3085275,
+          "resources": 51,
+          "cliFiles": 0,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "2c818e0df3ba077535b3cad1c50f937115f01da6ff71a196db133783b2e3477a"
+        },
+        {
+          "flavor": "codex",
+          "bytes": 347809386,
+          "resources": 51,
+          "cliFiles": 9,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "8bd6b5e09d9aec6fe80ca3338d015f720de46cff2333f8857045d1e34e3c7077"
+        }
+      ],
+      "reusedFrom": {
+        "tag": "xigua-2026.12.05-0214",
+        "sourceCommit": "93ff44c469159863582c981095f7d2846b482088"
+      }
+    },
+    {
+      "app": {
+        "directory": "english-vocab-app",
+        "prefix": "english-vocab",
+        "label": "高考单词",
+        "version": "0.3.0",
+        "code": 10
+      },
+      "packages": [
+        {
+          "flavor": "standard",
+          "bytes": 24929470,
+          "resources": 3705,
+          "cliFiles": 0,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "e3fd61b27bf3534d34adf9d1558e61544983d1dc65543f1f5e0dd6ec6563e9d4"
+        },
+        {
+          "flavor": "codex",
+          "bytes": 369653581,
+          "resources": 3705,
+          "cliFiles": 9,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "8521c738aee8ae6aec40e47e6b7cf266aa3d2c9df3c77d2c5ac333f299ae1b57"
+        }
+      ],
+      "reusedFrom": {
+        "tag": "xigua-2026.12.05-0214",
+        "sourceCommit": "93ff44c469159863582c981095f7d2846b482088"
+      }
+    },
+    {
+      "app": {
+        "directory": "physics-app",
+        "prefix": "physics",
+        "label": "高考物理",
+        "version": "0.2.0",
+        "code": 3
+      },
+      "packages": [
+        {
+          "flavor": "standard",
+          "bytes": 3216848,
+          "resources": 91,
+          "cliFiles": 0,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "ab8d8fe23a39ed35bdb9c77fa486a31223809ed4014e65776c2c82ff98ed978a"
+        },
+        {
+          "flavor": "codex",
+          "bytes": 347936863,
+          "resources": 91,
+          "cliFiles": 9,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "df358346ffa2e0d0a09588525f67c11aafe1032bc7d3faaa286aee350bcb4776"
+        }
+      ],
+      "reusedFrom": {
+        "tag": "xigua-2026.12.05-0214",
+        "sourceCommit": "93ff44c469159863582c981095f7d2846b482088"
+      }
+    },
+    {
+      "app": {
+        "directory": "biology-app",
+        "prefix": "biology",
+        "label": "高考生物",
+        "version": "0.1.4",
+        "code": 5
+      },
+      "packages": [
+        {
+          "flavor": "standard",
+          "bytes": 4016050,
+          "resources": 98,
+          "cliFiles": 0,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "1e887226c95c560d9021a2ddf6ba5bf48bb8e19f463a62641af95c1d38a05479",
+          "launcherResourcesVerified": 10,
+          "file": "gaokao-biology-0.1.4-standard.apk"
+        },
+        {
+          "flavor": "codex",
+          "bytes": 348736065,
+          "resources": 98,
+          "cliFiles": 9,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "937f4302bd05284c0eb7e23df999446cd57b95c040bc8313b606f29f0042d167",
+          "launcherResourcesVerified": 10,
+          "file": "gaokao-biology-0.1.4-codex.apk"
+        }
+      ]
+    },
+    {
+      "app": {
+        "directory": "chinese-app",
+        "prefix": "chinese",
+        "label": "高考语文",
+        "version": "0.1.2",
+        "code": 3
+      },
+      "packages": [
+        {
+          "flavor": "standard",
+          "bytes": 3507933,
+          "resources": 95,
+          "cliFiles": 0,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "1ea9ec5bf878a66782ae0f00a2dd002ed11a0bbd6565d7337579ba8c8dfbe43d",
+          "launcherResourcesVerified": 10,
+          "file": "gaokao-chinese-0.1.2-standard.apk"
+        },
+        {
+          "flavor": "codex",
+          "bytes": 348227948,
+          "resources": 95,
+          "cliFiles": 9,
+          "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+          "sha256": "84efd13e8ba31429b69b7b86ccb1a034be58df2b3c59ce268da13e8559665eb0",
+          "launcherResourcesVerified": 10,
+          "file": "gaokao-chinese-0.1.2-codex.apk"
+        }
+      ]
+    }
+  ],
+  "tests": {
+    "passed": 132,
+    "failed": 0,
+    "command": "node --test biology-app/tests/*.test.cjs chinese-app/tests/*.test.cjs tests/*.test.cjs"
+  },
+  "ios": [
+    {
+      "subject": "biology",
+      "platform": "ios",
+      "version": "0.1.4",
+      "build": "5",
+      "bundle": "cn.gaokao.biology",
+      "displayName": "高考生物",
+      "signatureVerified": true,
+      "resourcesVerified": 98,
+      "testPluginsAbsent": true,
+      "compiledIcons": [
+        "AppIcon60x60@2x.png",
+        "AppIcon76x76@2x~ipad.png"
+      ],
+      "installedToIPhone": true,
+      "installedVersionConfirmed": true,
+      "launchConfirmed": true,
+      "installMethod": "in-place update; no uninstall or data reset",
+      "fullTouchRegression": false,
+      "processObservedAfterLaunch": true
+    },
+    {
+      "subject": "chinese",
+      "platform": "ios",
+      "version": "0.1.2",
+      "build": "3",
+      "bundle": "cn.gaokao.chinese",
+      "displayName": "高考语文",
+      "signatureVerified": true,
+      "resourcesVerified": 95,
+      "testPluginsAbsent": true,
+      "compiledIcons": [
+        "AppIcon60x60@2x.png",
+        "AppIcon76x76@2x~ipad.png"
+      ],
+      "installedToIPhone": true,
+      "installedVersionConfirmed": true,
+      "launchConfirmed": true,
+      "installMethod": "in-place update; no uninstall or data reset",
+      "fullTouchRegression": false,
+      "processObservedAfterLaunch": true
+    }
+  ],
+  "scope": "New fixes and builds apply to biology/chinese only. Five other apps reuse the exact previous public APK files. Full native touch and real text-to-image service regression not claimed.",
+  "publicReleaseListFirst": "xigua-2026.12.05-1135",
+  "latestRedirect": "https://github.com/chenyuqing/gaokao-review/releases/tag/xigua-2026.12.05-1135"
+}

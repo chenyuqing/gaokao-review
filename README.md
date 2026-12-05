@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="branding/watermelon/assets/xigua-gaokao-banner.png" alt="西瓜高考：把难题拆开，把知识学透。六个独立应用，同一个随身助教。" width="100%">
+  <img src="branding/watermelon/assets/xigua-gaokao-banner.png" alt="西瓜高考：把难题拆开，把知识学透。独立学科应用，同一个随身助教。" width="100%">
 </p>
 
 <h1 align="center">🍉 西瓜高考</h1>
 <p align="center"><strong>先理解，再练习，隔天再想起。</strong></p>
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-4C9BD6.svg" alt="Apache License 2.0"></a></p>
-<p align="center">数学 · 化学 · 物理 · 生物 · 英语 · 单词<br>离线学习，随身助教，一次解决一个具体问题。</p>
+<p align="center">语文 · 数学 · 化学 · 物理 · 生物 · 英语 · 单词<br>离线学习，随身助教，一次解决一个具体问题。</p>
 <p align="center">
   <a href="https://github.com/chenyuqing/gaokao-review/releases/latest"><strong>下载最新版</strong></a> ·
   <a href="#选一个应用开始">认识各科应用</a> ·
@@ -21,43 +21,45 @@
 
 西瓜高考是一组面向高考复习的独立应用。用方法树串起数学知识，转动图形看清空间关系，在化学模型里观察结构，在物理实验里验证规律，在英语练习和单词复习中反复提取记忆。助教保留在每个应用里，能带着当前题目或学习内容继续讲解。
 
-**最新发布：2026年12月5日02:31 · 六科、十二个 APK。** 新增高考生物，六科同步多端点模型切换与按需自动配图；失败直接报错、不自动重试。[本次发布说明](docs/发布-2026-12-05-生物与助教生图.md)
+**最新发布：2026年12月05日 11:49 · 七款应用、十四个 APK。** 高考语文0.1.2首次加入公开合集，生物更新到0.1.4，补充基本概念并修复复习记账、模型设置草稿和大图返回。[本次发布说明](docs/发布-2026-12-05-语文与生物修复.md)
 
 ## 选一个应用开始
 
-**高考生物已加入六科统一发布。** 生物采用蓝金界面，提供连续减数分裂模型；六科可在输入框附近切换不同端点的对话组和生图组。
+**语文、数学、化学、物理、生物、英语、单词统一提供下载。** 每款应用都保留中央助教入口、两种人格，以及输入框附近的对话模型组和生图模型组切换。
 
 | 应用 | 适合怎样复习 | 目前包含 |
 |---|---|---|
+| **📜 高考语文** | 从文本依据出发理解、默写与写作，跨天检验记忆 | 32节讲解、96条概念、64道原创双层题、20组默写片段、10项读写任务与助教 |
 | **📐 高考数学** | 找到方法之间的联系，把空间问题转成可计算的问题 | 35 个方法节点、82 道理解与迁移练习、3 个几何模板、19 题模拟卷、706 页打印体与助教 |
 | **🧪 高考化学** | 用知识卡、模型和实验理解结构与反应，再安排复习 | 219 张知识卡、6 道判断与依据题、16 个分子模型、12 项交互实验、436 张关联课件原页与助教 |
 | **🧲 高考物理** | 从研究对象、过程和适用条件出发，用实验与变式建立理解 | 首版32个方法节点、64道原创双层检验题、5个参数化二维实验、间隔复习和助教 |
-| **🌱 高考生物** | 连接细胞、遗传、稳态、生态与实验，用过程模型解释机制 | 36个方法节点、72道原创双层检验题、3个交互模型、8个开放表达任务与助教 |
+| **🌱 高考生物** | 连接细胞、遗传、稳态、生态与实验，用过程模型解释机制 | 36节讲解、181条概念、36个方法节点、72道原创双层题、3个交互模型、8个开放表达任务与助教 |
 | **📖 高考英语** | 练阅读、听力、语法和写作，带着问题找助教 | 原创训练预览：20 个词汇、52 道客观题、3 个写作任务、离线听力与错题；总分口径 150 分 |
 | **🔤 高考单词** | 听发音、回想词义、逐字母拼写，复习到期词汇 | 3,677 个词条及离线发音、间隔复习、听辨、亮绿色下划线拼写、生词本与助教 |
 
-[高考生物 0.1.1](biology-app/README.md) 已加入六科统一发布。以下每个应用都有六张核心页面截图，可直接了解学习流程。
+[高考语文](chinese-app/README.md)与[高考生物](biology-app/README.md)均已加入统一下载。以下每个应用至少有六张核心页面截图，可直接了解学习流程。
 
 各科应用可以同时安装。各自保存学习记录和模型设置，数据目前不在应用之间自动同步。
 
 ## 下载与安装
 
-**Android 一次发布六科、每科两版，共 12 个 APK。** 下方链接对应本次 xigua-2026.12.05-0214 发布。
+**Android 一次发布七款应用、每款两版，共 14 个 APK。** 下方链接对应本次 `xigua-2026.12.05-1135` 发布。生物、语文为新构建，其余五款复用上一批公开稳定包并核对哈希。
 
 | 应用 | 版本 | 普通版 | Codex CLI 版 |
 |---|---|---|---|
-| 高考数学 | 0.7.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-0214/gaokao-math-0.7.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-0214/gaokao-math-0.7.0-codex.apk) |
-| 高考化学 | 1.6 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-0214/gaokao-chemistry-1.6-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-0214/gaokao-chemistry-1.6-codex.apk) |
-| 高考物理 | 0.2.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-0214/gaokao-physics-0.2.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-0214/gaokao-physics-0.2.0-codex.apk) |
-| 高考生物 | 0.1.1 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-0214/gaokao-biology-0.1.1-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-0214/gaokao-biology-0.1.1-codex.apk) |
-| 高考英语 | 0.3.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-0214/gaokao-english-0.3.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-0214/gaokao-english-0.3.0-codex.apk) |
-| 高考单词 | 0.3.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-0214/gaokao-english-vocab-0.3.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-0214/gaokao-english-vocab-0.3.0-codex.apk) |
+| 高考语文 | 0.1.2 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-chinese-0.1.2-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-chinese-0.1.2-codex.apk) |
+| 高考数学 | 0.7.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-math-0.7.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-math-0.7.0-codex.apk) |
+| 高考化学 | 1.6 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-chemistry-1.6-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-chemistry-1.6-codex.apk) |
+| 高考物理 | 0.2.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-physics-0.2.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-physics-0.2.0-codex.apk) |
+| 高考生物 | 0.1.4 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-biology-0.1.4-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-biology-0.1.4-codex.apk) |
+| 高考英语 | 0.3.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-english-0.3.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-english-0.3.0-codex.apk) |
+| 高考单词 | 0.3.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-english-vocab-0.3.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-english-vocab-0.3.0-codex.apk) |
 
 - **普通版**：包含离线学习和助教，可使用 Responses / Chat Completions 接口，体积更小。
 - **Codex CLI 版**：额外内置 CLI，适合要求通过 Codex CLI 接入的模型服务商。模型服务仍需自行配置。
 - 同一科的两版使用相同包名与签名，可直接覆盖切换并保留记录，不能同时作为两个应用安装。由 CLI 版切到普通版后，需要改选直接接口。
 
-[按时间查看所有版本](docs/版本下载.md) · [最新 Release 与校验文件](https://github.com/chenyuqing/gaokao-review/releases/latest) · [本次验证范围](docs/发布-2026-12-05-生物与助教生图.md#验证范围)
+[按时间查看所有版本](docs/版本下载.md) · [最新 Release 与校验文件](https://github.com/chenyuqing/gaokao-review/releases/latest) · [本次验证范围](docs/发布-2026-12-05-语文与生物修复.md#验证范围)
 
 **iPhone / iPad**：仓库提供各科 iOS 工程，使用 Xcode 和自己的开发团队签名安装到设备。目前没有 App Store、TestFlight 或通用 IPA 下载。[iOS 构建入口](docs/开发指南.md#ios)
 
@@ -72,11 +74,29 @@
 
 ## 应用画面与学习流程
 
-以下为实际运行的应用界面：每科六张核心截图，点击可看原图。截图使用独立演示记录，不含个人作答、模型密钥或私人对话。
+以下为实际运行的应用界面：每款至少六张核心截图，点击可看原图。截图使用独立演示记录，不含个人作答、模型密钥或私人对话。
 
 截图为390×844窄屏网页版，原生系统状态栏、键盘与版本标签可能不同；发行版本以下载表为准。截图用于介绍界面，不代表iPhone触摸测试已通过。[截图来源与范围](docs/screenshots/README.md)
 
-[数学](#高考数学) · [化学](#高考化学) · [物理](#高考物理) · [生物](#高考生物) · [英语](#高考英语) · [单词](#高考单词)
+[语文](#高考语文) · [数学](#高考数学) · [化学](#高考化学) · [物理](#高考物理) · [生物](#高考生物) · [英语](#高考英语) · [单词](#高考单词)
+
+### 高考语文
+
+**先读懂，再作答，把每个判断写出依据。**
+
+从32节概念与方法出发，练习答案与依据双层检验、诗文默写和限时写作。概念自评、方法客观题与默写分别安排复习；先保留原稿，再看参考、订正，隔天独立检验。
+
+| **今日学习** | **基本概念** | **方法检验** |
+|:---:|:---:|:---:|
+| <a href="chinese-app/docs/screenshots/home.png"><img src="chinese-app/docs/screenshots/home.png" alt="语文首页与学习路线" width="240"></a> | <a href="chinese-app/docs/screenshots/concepts.png"><img src="chinese-app/docs/screenshots/concepts.png" alt="论点论据论证的定义与例子" width="240"></a> | <a href="chinese-app/docs/screenshots/practice.png"><img src="chinese-app/docs/screenshots/practice.png" alt="同时检验答案与文本依据" width="240"></a> |
+| 进入默写、练笔与到期复习。 | 用具体例子理解概念，再尝试回忆。 | 先选答案，再说明依据。 |
+
+| **逐字默写核对** | **限时练笔** | **间隔复习** |
+|:---:|:---:|:---:|
+| <a href="chinese-app/docs/screenshots/recitation.png"><img src="chinese-app/docs/screenshots/recitation.png" alt="默写的增删错字核对" width="240"></a> | <a href="chinese-app/docs/screenshots/writing.png"><img src="chinese-app/docs/screenshots/writing.png" alt="限时写作与原稿保存" width="240"></a> | <a href="chinese-app/docs/screenshots/review.png"><img src="chinese-app/docs/screenshots/review.png" alt="概念方法默写分别复习" width="240"></a> |
+| 理解诗文后提取记忆，定位错字。 | 先自己写，保存原稿后查看参考。 | 区分当天订正与跨天独立通过。 |
+
+[语文内容、助教与构建说明](chinese-app/README.md)
 
 ### 高考数学
 
@@ -142,6 +162,11 @@
 | <a href="biology-app/docs/screenshots/meiosis.png"><img src="biology-app/docs/screenshots/meiosis.png" alt="连续减数分裂：观察同源与姐妹的分离，切换阶段并核对染色体和DNA计数。" width="240"></a> | <a href="biology-app/docs/screenshots/photosynthesis.png"><img src="biology-app/docs/screenshots/photosynthesis.png" alt="光合与呼吸曲线：拖动光强和呼吸参数，理解总光合、呼吸与净光合的关系。" width="240"></a> | <a href="biology-app/docs/screenshots/review.png"><img src="biology-app/docs/screenshots/review.png" alt="跨天复习与错因：订正后隔天独立回忆，根据实际表现调整后续复习间隔。" width="240"></a> |
 | 观察同源与姐妹的分离，切换阶段并核对染色体和DNA计数。 | 拖动光强和呼吸参数，理解总光合、呼吸与净光合的关系。 | 订正后隔天独立回忆，根据实际表现调整后续复习间隔。 |
 
+| **概念入门** | **定义与例子** | **独立回忆与自评** |
+|:---:|:---:|:---:|
+| <a href="biology-app/docs/screenshots/concepts-cells.png"><img src="biology-app/docs/screenshots/concepts-cells.png" alt="生物基本概念目录" width="240"></a> | <a href="biology-app/docs/screenshots/concepts-nucleus.png"><img src="biology-app/docs/screenshots/concepts-nucleus.png" alt="细胞核核糖体定义与例子" width="240"></a> | <a href="biology-app/docs/screenshots/concepts-recall.png"><img src="biology-app/docs/screenshots/concepts-recall.png" alt="先保存自己的解释再核对自评" width="240"></a> |
+| 从36节讲解、181条定义入手。 | 对照易混区别，连接结构与功能。 | 自评单独记账，不冒充客观题通过。 |
+
 [生物内容、模型条件与构建说明](biology-app/README.md)
 
 ### 高考英语
@@ -200,18 +225,18 @@
 - 三维实验室当前支持三个数学几何模板。任意题目自动建模、新化学三维模板尚未实现。物理已提供首版应用和五个二维交互模型，尚非全课标题库或整套模拟卷。
 - 复习安排基于设备内的作答与自评记录。看过解析、操作过动画，不自动等于已经掌握。
 
-## 助教配图与下一阶段语文
+## 统一助教与学习配图
 
-**高考生物** 已发布首批Android双版本，沿用西瓜品牌、中央助教与两种讲解风格。**高考语文** 目前保留知识树初稿、原创练习样例和开发验收规格，尚未实现独立应用。
+**高考生物与高考语文** 均已实现独立应用，沿用西瓜品牌、中央助教与两种讲解风格。语文提供默写和限时练笔，生物提供基本概念与过程模型。
 
 | **输入框旁切换模型** | **对话内生成学习图** |
 |:---:|:---:|
 | <a href="biology-app/docs/screenshots/model-switch.png"><img src="biology-app/docs/screenshots/model-switch.png" alt="输入框旁切换模型：独立选择对话组与生图组，下一次提问使用新配置。" width="240"></a> | <a href="biology-app/docs/screenshots/image-reply-live.png"><img src="biology-app/docs/screenshots/image-reply-live.png" alt="对话内生成学习图：真实云生图结果可放大和保存；截图记录手动生图验证。" width="240"></a> |
 | 独立选择对话组与生图组，下一次提问使用新配置。 | 真实云生图结果可放大和保存；截图记录手动生图验证。 |
 
-生物六张核心页面见上方[高考生物](#高考生物)；这两张展示独立模型组和已完成的真实云生图。截图来自浏览器，手机原生分享尚待实测。
+生物九张核心页面见上方[高考生物](#高考生物)；这两张展示独立模型组和已完成的真实云生图。截图来自浏览器，手机原生分享尚待实测。
 
-六科均可在「模型设置」中保存多个独立端点，输入框上方直接切换「对话模型组 / 生图模型组」。配置生图组后，助教会按提问内容自动判断是否配图，支持 Responses、Chat Completions 与 Codex CLI，无需额外开关；也可手动点击「生成图片」。应用不设生图张数上限，按模型规划逐张生成、显示，并可放大和保存。某张失败立即报错、停止余下图片，保留已经成功的结果，不自动重试。当前请求使用发起时的配置；切换后下一次请求才使用新组。生图要求服务商支持 Images-compatible 接口。
+七款应用均可在「模型设置」中保存多个独立端点，输入框上方直接切换「对话模型组 / 生图模型组」。配置生图组后，助教会按提问内容自动判断是否配图，支持 Responses、Chat Completions 与 Codex CLI，无需额外开关；也可手动点击「生成图片」。应用不设生图张数上限，按模型规划逐张生成、显示，并可放大和保存。某张失败立即报错、停止余下图片，保留已经成功的结果，不自动重试。当前请求使用发起时的配置；切换后下一次请求才使用新组。生图要求服务商支持 Images-compatible 接口。
 
 生物助教已通过一次真实云生图验证：`image-2.6` 生成1536×1024教学图，对话显示、放大和保存均可用；此结果来自浏览器，手机原生分享尚待实测。[实际图片与验证记录](biology-app/docs/verification.md)。
 
@@ -229,10 +254,11 @@
 | 想做什么 | 从这里进入 |
 |---|---|
 | 本地运行、测试与手机构建 | [开发指南](docs/开发指南.md) |
-| 查看最新变更及十个安装包的验证范围 | [本次发布说明](docs/发布-2026-12-04-物理首发.md) |
+| 查看最新变更及十四个安装包的验证范围 | [本次发布说明](docs/发布-2026-12-05-语文与生物修复.md) |
 | 数学 Android / iOS 工程 | [Android](math-app/mobile/android) · [iOS](math-app/mobile/ios) |
 | 化学代码与课程 | [互动复习](chemistry-app/互动复习) · [知识点](chemistry-app/按题型整理的化学知识点) |
 | 物理代码、知识来源与验证 | [高考物理](physics-app) · [来源](physics-app/docs/sources.md) · [验证](physics-app/docs/verification.md) |
+| 语文代码、默写与限时练笔 | [高考语文](chinese-app/README.md) |
 | 生物代码、动画与内容范围 | [高考生物](biology-app/README.md) |
 | 英语 / 单词代码及内容说明 | [高考英语](english-app) · [高考单词](english-vocab-app) |
 | 西瓜角色、图标与首页视觉 | [品牌规范与资源](branding/watermelon) |
