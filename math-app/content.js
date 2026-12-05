@@ -102,5 +102,5 @@
 
   const papers = [{id:'foundation-10',title:'十章基础自测',description:'10 道原创单选，检查基础概念。不是高考模拟整卷。',questionIds:lessons.map(l=>l.questionIds[0]),minutes:20,pointsPerQuestion:1,source:'原创自测 · 非高考真题'}];
   const setLesson = {...sets, quiz:questions[0]};
-  window.MathAppContent = {chapters, lessons, questions, papers, setLesson, version:'0.8.0'};
+  window.MathAppContent = {chapters, lessons, questions, papers, setLesson, version:'0.9.1'};
 })();

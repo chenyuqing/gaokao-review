@@ -18,8 +18,8 @@ android {
         applicationId 'cn.gaokao.math'
         minSdk 26
         targetSdk 35
-        versionCode 11
-        versionName '0.9.0'
+        versionCode 12
+        versionName '0.9.1'
         testInstrumentationRunner 'cn.gaokao.math.RuntimeProbe'
     }
     flavorDimensions += 'distribution'
@@ -58,6 +58,8 @@ def webStage = tasks.register('stageWeb', Exec) {
         include '*.html', '*.css', '*.js', '*.webmanifest', 'assets/icons/*.png', 'vendor/**', 'book/**'
     })
     inputs.file(rootProject.file('stage-web.py'))
+    inputs.file(rootProject.file('../lite_index.py'))
+    inputs.property('mathLite', System.getenv('MATH_LITE') ?: '0')
     outputs.dir(rootProject.file('build/generated/web'))
     commandLine 'python3', rootProject.file('stage-web.py')
 }
