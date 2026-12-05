@@ -1,0 +1,55 @@
+{
+  "online": false,
+  "controlled": true,
+  "coverage": {
+    "total": 34,
+    "direct": 7,
+    "related": 26,
+    "missing": 1,
+    "lessonCount": 41
+  },
+  "cacheKeys": [
+    "gaokao-chinese-2a0607c2b59d"
+  ],
+  "all41LessonsMatched": true,
+  "new7LessonsMatched": true,
+  "mobile": {
+    "width": 390,
+    "height": 844
+  },
+  "results": [
+    {
+      "id": "chinese-work-qin-yuan",
+      "work": "沁园春·长沙",
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390,
+      "homeReturnPreserved": true
+    },
+    {
+      "id": "chinese-work-yun-que",
+      "work": "致云雀",
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390,
+      "homeReturnPreserved": true
+    },
+    {
+      "id": "chinese-work-xiang-xue",
+      "work": "哦，香雪",
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390,
+      "homeReturnPreserved": true
+    }
+  ]
+}

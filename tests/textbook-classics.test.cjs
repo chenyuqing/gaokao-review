@@ -3,7 +3,7 @@ const root=path.resolve(__dirname,'..'),G=require('../shared/textbook-guide.js')
 const data=require('../chinese-app/textbook-data.js'),lessons=require('../curriculum/textbook/lessons/chinese-classics.json');
 const evidence=require('./fixtures/chinese-classics-evidence.json');
 const topics=data.chapters.flatMap(c=>c.topics),classicIds=new Set(lessons.map(l=>l.id));
-const units=topics.filter(t=>t.lessons).map(t=>({...t,lessonIds:t.lessonIds.filter(id=>classicIds.has(id)),lessons:t.lessons.filter(l=>classicIds.has(l.id))}));
+const units=topics.filter(t=>t.lessons).map(t=>({...t,lessonIds:t.lessonIds.filter(id=>classicIds.has(id)),lessons:t.lessons.filter(l=>classicIds.has(l.id))})).filter(t=>t.lessons.length);
 test('27 classical works map exactly to six photographed units, with independent three-question lessons',()=>{
  assert.equal(units.length,6);assert.equal(lessons.length,27);
  assert.equal(lessons.reduce((n,l)=>n+l.checks.length,0),81);
@@ -18,8 +18,8 @@ test('27 classical works map exactly to six photographed units, with independent
  assert.equal(new Set(lessons.map(l=>l.workTitle)).size,27);
 });
 test('coverage counts catalogue entries separately from lessons and names unfilled works',()=>{
- assert.deepEqual(G.coverage(data),{total:34,direct:6,related:27,missing:1,lessonCount:34});
- assert.match(G.render(data),/6 项含页内讲解与自测（共 34 课）/);
+ assert.deepEqual(G.coverage(data),{total:34,direct:7,related:26,missing:1,lessonCount:41});
+ assert.match(G.render(data),/7 项含页内讲解与自测（共 41 课）/);
  // Retain regression coverage for partially authored units as real units fill up.
  const unfinished=structuredClone(data);
  for(const t of unfinished.chapters.flatMap(c=>c.topics))if(t.lessons)t.lessons=t.lessons.filter(l=>classicIds.has(l.id));

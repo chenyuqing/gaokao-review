@@ -1,0 +1,93 @@
+[
+  {
+    "lessonId": "chinese-work-qin-yuan",
+    "work": "沁园春·长沙",
+    "author": "毛泽东",
+    "url": "https://chinese.bdfzer.com/%E5%BF%85%E4%BF%AE%E4%B8%8A/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83/1-%E6%B2%81%E5%9B%AD%E6%98%A5%E9%95%BF%E6%B2%99-%E6%AF%9B%E6%B3%BD%E4%B8%9C",
+    "anchors": [
+      "谁主沉浮",
+      "指点江山"
+    ],
+    "reviewScope": "依据全词转录，聚焦上下片衔接、炼字及青年形象",
+    "sourceType": "课文转录，含注释；未据此认证教材版本",
+    "fetchedTextSha256": "36444123ffd5994cd268d1a9a4f1b71ed5efbab5188eef79a89464703feb7ab6"
+  },
+  {
+    "lessonId": "chinese-work-fang-hao",
+    "work": "立在地球边上放号",
+    "author": "郭沫若",
+    "url": "https://chinese.bdfzer.com/%E5%BF%85%E4%BF%AE%E4%B8%8A/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83/2-%E7%AB%8B%E5%9C%A8%E5%9C%B0%E7%90%83%E8%BE%B9%E4%B8%8A%E6%94%BE%E5%8F%B7-%E9%83%AD%E6%B2%AB%E8%8B%A5",
+    "anchors": [
+      "不断的毁坏，不断的创造",
+      "力的绘画，力的舞蹈"
+    ],
+    "reviewScope": "依据全诗转录，聚焦想象视点、动词、反复与创造指向",
+    "sourceType": "课文转录，含注释；未据此认证教材版本",
+    "fetchedTextSha256": "68ba4edf0c89f1d8e1f25d2e287b6a201a8b552035a78a77677b6642f6ee9d8b"
+  },
+  {
+    "lessonId": "chinese-work-hong-zhu",
+    "work": "红烛",
+    "author": "闻一多",
+    "url": "https://chinese.bdfzer.com/%E5%BF%85%E4%BF%AE%E4%B8%8A/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83/%E7%BA%A2%E7%83%9B-%E9%97%BB%E4%B8%80%E5%A4%9A",
+    "anchors": [
+      "矛盾！冲突！",
+      "不误，不误！"
+    ],
+    "reviewScope": "依据全诗转录，聚焦红烛意象、情绪转折与自我勉励",
+    "sourceType": "课文转录，含注释；未据此认证教材版本",
+    "fetchedTextSha256": "dc933fcb44fc89e370307d794cfe72d3d529c3adcb0c543801abfdec45d0a58a"
+  },
+  {
+    "lessonId": "chinese-work-e-ri-duo",
+    "work": "峨日朵雪峰之侧",
+    "author": "昌耀",
+    "url": "https://chinese.bdfzer.com/%E5%BF%85%E4%BF%AE%E4%B8%8A/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83/%E5%B3%A8%E6%97%A5%E6%9C%B5%E9%9B%AA%E5%B3%B0%E4%B9%8B%E4%BE%A7-%E6%98%8C%E8%80%80",
+    "anchors": [
+      "此刻仅能征服的高度",
+      "一只小得可怜的蜘蛛"
+    ],
+    "reviewScope": "依据全诗转录，聚焦险境描写、视角转折与蜘蛛意象",
+    "sourceType": "课文转录，含注释；未据此认证教材版本",
+    "fetchedTextSha256": "f442d2d793977696aeac29c0e3fe46753d275eb1c7de3f7ae033e241629d4d02"
+  },
+  {
+    "lessonId": "chinese-work-yun-que",
+    "work": "致云雀",
+    "author": "雪莱",
+    "url": "https://chinese.bdfzer.com/%E5%BF%85%E4%BF%AE%E4%B8%8A/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83/%E8%87%B4%E4%BA%91%E9%9B%80-%E9%9B%AA%E8%8E%B1",
+    "anchors": [
+      "江枫译",
+      "全世界就会像此刻的我"
+    ],
+    "reviewScope": "依据江枫译本的全诗转录，聚焦形声关系、连续比喻及向云雀学习的愿望",
+    "sourceType": "课文转录，含注释；未据此认证教材版本",
+    "fetchedTextSha256": "e23145091a3b15e1d17fc41a51d261866c9fc744ba7ef1234e9e6326f6fefa24"
+  },
+  {
+    "lessonId": "chinese-work-bai-he",
+    "work": "百合花",
+    "author": "茹志鹃",
+    "url": "https://chinese.bdfzer.com/%E5%BF%85%E4%BF%AE%E4%B8%8A/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83/3-%E7%99%BE%E5%90%88%E8%8A%B1-%E8%8C%B9%E5%BF%97%E9%B9%83",
+    "anchors": [
+      "她唯一的嫁妆",
+      "他自己就一下扑在那个东西上了"
+    ],
+    "reviewScope": "依据标注略有改动的课文转录，聚焦叙事视角、物件照应和人物情感变化",
+    "sourceType": "课文转录，含注释；未据此认证教材版本",
+    "fetchedTextSha256": "4ec07f21ed664455c36306cfd4353c03608207b6cd4f48fc64a56356ac355772"
+  },
+  {
+    "lessonId": "chinese-work-xiang-xue",
+    "work": "哦，香雪",
+    "author": "铁凝",
+    "url": "https://chinese.bdfzer.com/%E5%BF%85%E4%BF%AE%E4%B8%8A/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83/%E5%93%A6%E9%A6%99%E9%9B%AA-%E9%93%81%E5%87%9D",
+    "anchors": [
+      "四十个",
+      "从没白拿过别人的东西"
+    ],
+    "reviewScope": "依据标注略有改动的课文转录，聚焦一分钟与夜归结构、铅笔盒及心理描写",
+    "sourceType": "课文转录，含注释；未据此认证教材版本",
+    "fetchedTextSha256": "0c9ef3d8570e42adedefefd04eef421df3a51e1ea7ed37e3bf1633968f3836ef"
+  }
+]

@@ -28,7 +28,17 @@
             "致云雀",
             "百合花",
             "哦，香雪"
-          ]
+          ],
+          "lessonIds": [
+            "chinese-work-qin-yuan",
+            "chinese-work-fang-hao",
+            "chinese-work-hong-zhu",
+            "chinese-work-e-ri-duo",
+            "chinese-work-yun-que",
+            "chinese-work-bai-he",
+            "chinese-work-xiang-xue"
+          ],
+          "coverageNote": "本单元7篇均有独立原创入门导读与自测；《致云雀》依据江枫译本，小说依据所读课文转录。入口齐全不等于逐句注释、全文精读或完整必背范围。"
         },
         {
           "title": "劳动最光荣",

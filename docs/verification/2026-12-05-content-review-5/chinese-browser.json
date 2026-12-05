@@ -1,0 +1,116 @@
+{
+  "mobile": {
+    "width": 390,
+    "height": 844
+  },
+  "tests": [
+    "7 lessons, 35 sections and 28 checks passed in initial sequential UI run",
+    "fourth unanswered blocked; all-wrong feedback; changing choice clears feedback",
+    "sibling state isolated; home return kept search and grades",
+    "old three-question work and new four-question works remain independent",
+    "all seven graded states and explanations re-read after navigation",
+    "unit entry 7/7; unknown recitation source remains explicit",
+    "localStorage unchanged across old/new course switching and grading",
+    "CSS loaded; no horizontal overflow"
+  ],
+  "retained": {
+    "first": "本次 3 / 4 题正确。请结合解析检查依据。",
+    "sibling": "本次 4 / 4 题正确。请结合解析检查依据。",
+    "query": "青春价值"
+  },
+  "oldGrade": "本次 3 / 3 题正确。请结合解析检查依据。",
+  "storageUnchanged": true,
+  "results": [
+    {
+      "id": "chinese-work-qin-yuan",
+      "work": "沁园春·长沙",
+      "sections": 5,
+      "checks": 4,
+      "allSectionsVisible": true,
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-fang-hao",
+      "work": "立在地球边上放号",
+      "sections": 5,
+      "checks": 4,
+      "allSectionsVisible": true,
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-hong-zhu",
+      "work": "红烛",
+      "sections": 5,
+      "checks": 4,
+      "allSectionsVisible": true,
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-e-ri-duo",
+      "work": "峨日朵雪峰之侧",
+      "sections": 5,
+      "checks": 4,
+      "allSectionsVisible": true,
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-yun-que",
+      "work": "致云雀",
+      "sections": 5,
+      "checks": 4,
+      "allSectionsVisible": true,
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-bai-he",
+      "work": "百合花",
+      "sections": 5,
+      "checks": 4,
+      "allSectionsVisible": true,
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-xiang-xue",
+      "work": "哦，香雪",
+      "sections": 5,
+      "checks": 4,
+      "allSectionsVisible": true,
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    }
+  ]
+}
