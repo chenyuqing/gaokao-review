@@ -1,0 +1,299 @@
+[
+  {
+    "lessonId": "chinese-work-duan-ge",
+    "work": "短歌行",
+    "author": "曹操",
+    "url": "https://zh.wikisource.org/wiki/%E7%9F%AD%E6%AD%8C%E8%A1%8C%20%28%E6%9B%B9%E6%93%8D%29",
+    "anchors": [
+      "周公吐哺，天下歸心。",
+      "我有嘉賓，鼓瑟吹笙。"
+    ],
+    "fetchedTextSha256": "297ddfcbc0c6fed044800a463900e199743d949230ad4a261605c73863e43e60"
+  },
+  {
+    "lessonId": "chinese-work-gui-yuan",
+    "work": "归园田居（其一）",
+    "author": "陶渊明",
+    "url": "https://zh.wikisource.org/wiki/%E6%AD%B8%E5%9C%92%E7%94%B0%E5%B1%85",
+    "anchors": [
+      "池魚思故淵。",
+      "戶庭無塵雜，虛室有餘閑。"
+    ],
+    "fetchedTextSha256": "4e5d886cbf23d62daa0afd09c661eaaaf506d629600e4e221fcd94a92e271b47"
+  },
+  {
+    "lessonId": "chinese-work-tian-mu",
+    "work": "梦游天姥吟留别",
+    "author": "李白",
+    "url": "https://zh.wikisource.org/wiki/%E5%A4%A2%E9%81%8A%E5%A4%A9%E5%A7%A5%E5%90%9F%E7%95%99%E5%88%A5",
+    "anchors": [
+      "惟覺時之枕席，失向來之煙霞。",
+      "安能摧眉折腰事權貴，使我不得開心顏。"
+    ],
+    "fetchedTextSha256": "99338cbd80620be9120573333ceec41ff6dab06ba221c3ed89eafd90d146da53"
+  },
+  {
+    "lessonId": "chinese-work-deng-gao",
+    "work": "登高",
+    "author": "杜甫",
+    "url": "https://zh.wikisource.org/wiki/%E7%99%BB%E9%AB%98",
+    "anchors": [
+      "百年多病獨登臺。",
+      "無邊落木蕭蕭下，"
+    ],
+    "fetchedTextSha256": "7dbd1c541b45a56c20aa716ab1fbaece147f028f93506e806409844f6c654b63"
+  },
+  {
+    "lessonId": "chinese-work-pi-pa",
+    "work": "琵琶行",
+    "author": "白居易",
+    "url": "https://zh.wikisource.org/wiki/%E7%90%B5%E7%90%B6%E8%A1%8C",
+    "anchors": [
+      "此時無聲勝有聲。",
+      "西舫悄無言，"
+    ],
+    "fetchedTextSha256": "c367e50bb92b6ee68453f014463589932f4a3e9eb54ef226a5f3708f145abd4f"
+  },
+  {
+    "lessonId": "chinese-work-nian-nu",
+    "work": "念奴娇·赤壁怀古",
+    "author": "苏轼",
+    "url": "https://zh.wikisource.org/wiki/%E5%BF%B5%E5%A5%B4%E5%AC%8C%C2%B7%E8%B5%A4%E5%A3%81%E6%87%B7%E5%8F%A4",
+    "anchors": [
+      "遙想公瑾當年，小喬初嫁了，雄姿英發。",
+      "羽扇綸巾，"
+    ],
+    "fetchedTextSha256": "4a4a173854150b733482deca69c5eeccd60caa4036cb5a34a57f54b0ce01aa53"
+  },
+  {
+    "lessonId": "chinese-work-yong-yu",
+    "work": "永遇乐·京口北固亭怀古",
+    "author": "辛弃疾",
+    "url": "https://zh.wikisource.org/wiki/%E6%B0%B8%E9%81%87%E6%A8%82%C2%B7%E4%BA%AC%E5%8F%A3%E5%8C%97%E5%9B%BA%E4%BA%AD%E6%87%B7%E5%8F%A4",
+    "anchors": [
+      "元嘉草草，封狼居胥，贏得倉皇北顧。",
+      "憑誰問、廉頗老矣，尚能飯否？"
+    ],
+    "fetchedTextSha256": "2fbc159ed4675a8e542cd431b416e443720ffafc47423bb07e9dba72e1cb8137"
+  },
+  {
+    "lessonId": "chinese-work-sheng-sheng",
+    "work": "声声慢",
+    "author": "李清照",
+    "url": "https://zh.wikisource.org/wiki/%E8%81%B2%E8%81%B2%E6%85%A2%20%28%E6%9D%8E%E6%B8%85%E7%85%A7%29",
+    "anchors": [
+      "梧桐更兼細雨，到黃昏、點點滴滴。",
+      "這次第，怎一個愁字了得！"
+    ],
+    "fetchedTextSha256": "77564755acd41b9423d8d15198ab679ba8e925fdf6d2301099f75b20baa37aa2"
+  },
+  {
+    "lessonId": "chinese-work-quan-xue",
+    "work": "劝学",
+    "author": "荀子",
+    "url": "https://zh.wikisource.org/wiki/%E8%8D%80%E5%AD%90/%E5%8B%B8%E5%AD%B8%E7%AF%87",
+    "anchors": [
+      "學不可以已。",
+      "善假於物也。"
+    ],
+    "fetchedTextSha256": "c2972c1a24fc929c2352dd184817b611c6009e8cf2eb2b009e4484b5da1323c5"
+  },
+  {
+    "lessonId": "chinese-work-shi-shuo",
+    "work": "师说",
+    "author": "韩愈",
+    "url": "https://zh.wikisource.org/wiki/%E5%B8%AB%E8%AA%AA",
+    "anchors": [
+      "道之所存，師之所存也。",
+      "聞道有先後，術業有專攻，如是而已。"
+    ],
+    "fetchedTextSha256": "3645cefa0c1eef0e3254d36c4ad0ea0424e71891ad0861cbe053046e146e4153"
+  },
+  {
+    "lessonId": "chinese-work-chi-bi",
+    "work": "赤壁赋",
+    "author": "苏轼",
+    "url": "https://zh.wikisource.org/wiki/%E5%89%8D%E8%B5%A4%E5%A3%81%E8%B3%A6",
+    "anchors": [
+      "自其不變者而觀之，則物与我皆無盡也，",
+      "正襟危坐而問客曰"
+    ],
+    "fetchedTextSha256": "d78bdefa4b1a53e800c1fa82c42aea166c48fe7c88797debf3c702e3c61b66f1"
+  },
+  {
+    "lessonId": "chinese-work-deng-tai",
+    "work": "登泰山记",
+    "author": "姚鼐",
+    "url": "https://zh.wikisource.org/wiki/%E7%99%BB%E6%B3%B0%E5%B1%B1%E8%A8%98",
+    "anchors": [
+      "復循西谷，遂至其巔。",
+      "蒼山負雪，明燭天南。"
+    ],
+    "fetchedTextSha256": "5916aae3670c22678b4fdba8cee86b380f4f9c3c03f7a1f6c82510f97028903d"
+  },
+  {
+    "lessonId": "chinese-work-shi-zuo",
+    "work": "子路、曾皙、冉有、公西华侍坐",
+    "author": "《论语》",
+    "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%85%88%E9%80%B2%E7%AC%AC%E5%8D%81%E4%B8%80",
+    "anchors": [
+      "爲國以禮，其言不讓，是故哂之。",
+      "吾與點也！"
+    ],
+    "fetchedTextSha256": "3eec6f5dd8cfcbc058e03f9e7d573b86f2654d1871fffe62885797dbd7e41387"
+  },
+  {
+    "lessonId": "chinese-work-qi-huan",
+    "work": "齐桓晋文之事",
+    "author": "《孟子》",
+    "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A",
+    "anchors": [
+      "保民而王，莫之能禦也。",
+      "故王之不王，不為也，非不能也。"
+    ],
+    "fetchedTextSha256": "10a361792a29c0da7f07e33525da54a1dc8ec9da6c76ea88ef0989b2841e8a00"
+  },
+  {
+    "lessonId": "chinese-work-pao-ding",
+    "work": "庖丁解牛",
+    "author": "《庄子》",
+    "url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E9%A4%8A%E7%94%9F%E4%B8%BB",
+    "anchors": [
+      "依乎天理，",
+      "吾聞庖丁之言，得養生焉。"
+    ],
+    "fetchedTextSha256": "44d323c8fa518f86865c3980812c5fffb7fa2b974d2020f8495f3dfd0e6b4ccf"
+  },
+  {
+    "lessonId": "chinese-work-zhu-zhi",
+    "work": "烛之武退秦师",
+    "author": "《左传》",
+    "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E5%83%96%E5%85%AC",
+    "anchors": [
+      "鄰之厚，君之薄也。",
+      "行李之往來，共其乏困，"
+    ],
+    "fetchedTextSha256": "6801e5094cdc94d43c4c56e0c7fc1b6708c1429d6a6b6170a0a7043286ca2c26"
+  },
+  {
+    "lessonId": "chinese-work-hong-men",
+    "work": "鸿门宴",
+    "author": "司马迁《史记》",
+    "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7007",
+    "anchors": [
+      "項王默然不應。",
+      "常以身翼蔽沛公，莊不得擊。"
+    ],
+    "fetchedTextSha256": "3cf598447065e19f1cc3d7c980c6d004c19961e73846f9568831fb1f344b231c"
+  },
+  {
+    "lessonId": "chinese-work-shi-si",
+    "work": "谏太宗十思疏",
+    "author": "魏征",
+    "url": "https://zh.wikisource.org/wiki/%E8%AB%AB%E5%A4%AA%E5%AE%97%E5%8D%81%E6%80%9D%E7%96%8F",
+    "anchors": [
+      "能克終者蓋寡，",
+      "簡能而任之，擇善而從之；"
+    ],
+    "fetchedTextSha256": "e95c75bd435a953a87b28fff86751f370829374314f2b4bd3ef72ed0bff2c35e"
+  },
+  {
+    "lessonId": "chinese-work-si-ma",
+    "work": "答司马谏议书",
+    "author": "王安石",
+    "url": "https://zh.wikisource.org/wiki/%E7%AD%94%E5%8F%B8%E9%A6%AC%E8%AB%AB%E8%AD%B0%E6%9B%B8",
+    "anchors": [
+      "蓋儒者所爭，尤在名實。",
+      "度義而後動，"
+    ],
+    "fetchedTextSha256": "2d4afc29b9d73f2768ed30efab5ca621d3cf3b357f5eec6ee9541e53ed634da9"
+  },
+  {
+    "lessonId": "chinese-work-e-pang",
+    "work": "阿房宫赋",
+    "author": "杜牧",
+    "url": "https://zh.wikisource.org/wiki/%E9%98%BF%E6%88%BF%E5%AE%AE%E8%B3%A6",
+    "anchors": [
+      "奈何取之盡錙銖，用之如泥沙！",
+      "後人哀之，而不鑑之，"
+    ],
+    "fetchedTextSha256": "aecc65f9da8234e6535442954015d29b651ff917b0c39816677fe261d3a407d8"
+  },
+  {
+    "lessonId": "chinese-work-liu-guo",
+    "work": "六国论",
+    "author": "苏洵",
+    "url": "https://zh.wikisource.org/wiki/%E5%85%AD%E5%9C%8B%E8%AB%96%20%28%E8%98%87%E6%B4%B5%29",
+    "anchors": [
+      "蓋失強援，不能獨完，",
+      "從六國破亡之故事，"
+    ],
+    "fetchedTextSha256": "c9f5145511af9b25cdeb168098b56fdf3ab01885f06d6a6a8791dbee58b290fa"
+  },
+  {
+    "lessonId": "chinese-work-chen-qing",
+    "work": "陈情表",
+    "author": "李密",
+    "url": "https://zh.wikisource.org/wiki/%E9%99%B3%E6%83%85%E8%A1%A8%20%28%E8%A5%BF%E6%99%89%29",
+    "anchors": [
+      "母孫二人，更相為命；",
+      "烏鳥私情，願乞終養！"
+    ],
+    "fetchedTextSha256": "6b1d0f2014867de2663cf8d8be019af9d2c586e4849ac4df9872b5b349c95f8a"
+  },
+  {
+    "lessonId": "chinese-work-xiang-ji",
+    "work": "项脊轩志",
+    "author": "归有光",
+    "url": "https://zh.wikisource.org/wiki/%E9%A0%85%E8%84%8A%E8%BB%92%E5%BF%97",
+    "anchors": [
+      "然余居於此，多可喜，亦多可悲。",
+      "今已亭亭如蓋矣。"
+    ],
+    "fetchedTextSha256": "d70251837de08cc796bfdf18207e7d7740abcf85b28b1b4a7b9c87206aad1f4b"
+  },
+  {
+    "lessonId": "chinese-work-lan-ting",
+    "work": "兰亭集序",
+    "author": "王羲之",
+    "url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E9%9B%86%E5%BA%8F",
+    "anchors": [
+      "固知一死生為虛誕，齊彭殤為妄作。",
+      "後之視今，亦猶今之視昔，"
+    ],
+    "fetchedTextSha256": "29d8c06be74d716eb240336bfc7a51492ee9c9e639d016888f91c3b170351726"
+  },
+  {
+    "lessonId": "chinese-work-gui-qu",
+    "work": "归去来兮辞并序",
+    "author": "陶渊明",
+    "url": "https://zh.wikisource.org/wiki/%E6%AD%B8%E5%8E%BB%E4%BE%86%E8%BE%AD",
+    "anchors": [
+      "知來者之可追；",
+      "悅親戚之情話，樂琴書以消憂。"
+    ],
+    "fetchedTextSha256": "65d444ccf4e09950e602cab30ca47417a16f648c2678033fee77ca991d89602e"
+  },
+  {
+    "lessonId": "chinese-work-zhong-shu",
+    "work": "种树郭橐驼传",
+    "author": "柳宗元",
+    "url": "https://zh.wikisource.org/wiki/%E7%A8%AE%E6%A8%B9%E9%83%AD%E6%A9%90%E9%A7%9D%E5%82%B3",
+    "anchors": [
+      "其蒔也若子，其置也若棄，",
+      "吾問養樹，得養人術。"
+    ],
+    "fetchedTextSha256": "14496fdec84316a777884a21fafd768ef1d961bddf17ae4142ef6a62838d384a"
+  },
+  {
+    "lessonId": "chinese-work-shi-zhong",
+    "work": "石钟山记",
+    "author": "苏轼",
+    "url": "https://zh.wikisource.org/wiki/%E7%9F%B3%E9%90%98%E5%B1%B1%E8%A8%98",
+    "anchors": [
+      "事不目見耳聞，而臆斷其有無，可乎？",
+      "徐而察之，"
+    ],
+    "fetchedTextSha256": "b08dd421f27d4e65bcdf4a91fd4f0c3088c28cdde852eb24ae173183e9089774"
+  }
+]

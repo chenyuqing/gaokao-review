@@ -21,12 +21,12 @@ test('all 36 formerly empty English units have distinct original reading and two
  assert.equal(texts.size,36);
 });
 test('all new lessons are reachable from catalogue entries and render text and feedback controls without exposing answers',()=>{
- assert.equal(lessons.length,143);assert.equal(new Set(lessons.map(l=>l.id)).size,143);
+ assert.equal(lessons.length,170);assert.equal(new Set(lessons.map(l=>l.id)).size,170);
  const linked=new Set();
  for(const subject of ['math','physics','biology','chemistry','chinese','english']){
   const folder=subject==='chemistry'?'chemistry-app/互动复习':subject+'-app';const data=require('../'+folder+'/textbook-data.js');
-  for(const topic of data.chapters.flatMap(c=>c.topics).filter(t=>t.lesson)){
-   const l=topic.lesson;linked.add(l.id);const markup=G.lessonView(l);
+  for(const l of data.chapters.flatMap(c=>c.topics).flatMap(G.topicLessons)){
+   linked.add(l.id);const markup=G.lessonView(l);
    assert(markup.includes(l.sections[0].title));assert(markup.includes('data-tb-quiz="'+l.id+'"'));
    assert.equal((markup.match(/<fieldset>/g)||[]).length,l.checks.length);
    assert(!markup.includes('正确选项'));assert(!markup.includes('undefined'));
@@ -68,7 +68,7 @@ test('sulfuric-acid reaction conserves atoms and does not count all sulfur as re
  assert.deepEqual(left,right);assert.equal(left.S,2);assert.match(byId['chemistry-topic-sulfuric-acid'].checks[1].options[3],/其中1 mol硫进入SO₂/);
 });
 test('unknown Chinese recitation list stays explicit instead of inventing required textbook works',()=>{
- const d=require('../chinese-app/textbook-data.js'),missing=d.chapters.flatMap(c=>c.topics).filter(t=>!t.lesson&&!t.links.length);
+ const d=require('../chinese-app/textbook-data.js'),missing=d.chapters.flatMap(c=>c.topics).filter(t=>!G.topicLessons(t).length&&!t.links.length);
  assert.equal(missing.length,1);assert.match(missing[0].title,/照片未列篇目/);assert.equal(missing[0].works.length,0);
 });
 test('lesson content is escaped; self-check never writes existing mastery or persistent learning state',()=>{

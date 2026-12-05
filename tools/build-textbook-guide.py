@@ -34,11 +34,22 @@ for subject,app in apps.items():
  for chapter in data['chapters']:
   for topic in chapter['topics']:
    topic['links']=[dict(id=id,label=labels[subject][id]) for id in topic['nodeIds']]
-   if topic.get('lessonId'):
-    lesson=lessons[topic['lessonId']]
+   assert not ('lessonId' in topic and 'lessonIds' in topic), 'Use one lesson reference format per topic'
+   ids=topic.get('lessonIds',[topic['lessonId']] if topic.get('lessonId') else [])
+   assert isinstance(ids,list) and len(ids)==len(set(ids)), 'Duplicate topic lesson references'
+   if 'lessonIds' in topic:assert ids, 'Empty lessonIds list'
+   resolved=[]
+   for id in ids:
+    lesson=lessons[id]
     assert lesson['subject']==subject
-    topic['lesson']=lesson
-    used.add(lesson['id'])
+    if 'lessonIds' in topic:
+     assert lesson.get('workTitle') in topic['works'], 'Lesson work must match a photographed catalogue title'
+    resolved.append(lesson)
+    used.add(id)
+   if 'lessonIds' in topic:
+    assert len({l['workTitle'] for l in resolved})==len(resolved), 'Duplicate work in topic lessons'
+    topic['lessons']=resolved
+   elif resolved:topic['lesson']=resolved[0]
    reference=(Path(data['sourceDirectory'])/(topic.get('image') or chapter['image'])).as_posix()
    assert reference in sources,f'Unreviewed photo reference: {reference}'
  def emit(target,content):

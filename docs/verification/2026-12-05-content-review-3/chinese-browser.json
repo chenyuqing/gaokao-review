@@ -1,0 +1,299 @@
+{
+  "mobile": {
+    "width": 390,
+    "height": 844
+  },
+  "tests": [
+    "all 27 works and 108 sections rendered",
+    "all 81 checks answered through UI",
+    "last answer omitted: submission rejected",
+    "all wrong: 0/3 and explanations",
+    "changed answer clears feedback",
+    "same-unit sibling answers isolated",
+    "search and home return preserve answers",
+    "partial coverage and missing source explicit",
+    "no horizontal overflow"
+  ],
+  "isolated": {
+    "changed": "已修改选项，请重新核对。",
+    "other": "本次 3 / 3 题正确。请结合解析检查依据。"
+  },
+  "restored": {
+    "query": "生命诗意",
+    "first": "本次 2 / 3 题正确。请结合解析检查依据。",
+    "second": "本次 3 / 3 题正确。请结合解析检查依据。",
+    "open": true
+  },
+  "results": [
+    {
+      "id": "chinese-work-duan-ge",
+      "work": "短歌行",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-gui-yuan",
+      "work": "归园田居（其一）",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-tian-mu",
+      "work": "梦游天姥吟留别",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-deng-gao",
+      "work": "登高",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-pi-pa",
+      "work": "琵琶行",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-nian-nu",
+      "work": "念奴娇·赤壁怀古",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-yong-yu",
+      "work": "永遇乐·京口北固亭怀古",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-sheng-sheng",
+      "work": "声声慢",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-quan-xue",
+      "work": "劝学",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-shi-shuo",
+      "work": "师说",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-chi-bi",
+      "work": "赤壁赋",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-deng-tai",
+      "work": "登泰山记",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-shi-zuo",
+      "work": "子路、曾皙、冉有、公西华侍坐",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-qi-huan",
+      "work": "齐桓晋文之事",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-pao-ding",
+      "work": "庖丁解牛",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-zhu-zhi",
+      "work": "烛之武退秦师",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-hong-men",
+      "work": "鸿门宴",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-shi-si",
+      "work": "谏太宗十思疏",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-si-ma",
+      "work": "答司马谏议书",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-e-pang",
+      "work": "阿房宫赋",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-liu-guo",
+      "work": "六国论",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-chen-qing",
+      "work": "陈情表",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-xiang-ji",
+      "work": "项脊轩志",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-lan-ting",
+      "work": "兰亭集序",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-gui-qu",
+      "work": "归去来兮辞并序",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-zhong-shu",
+      "work": "种树郭橐驼传",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-shi-zhong",
+      "work": "石钟山记",
+      "checks": 3,
+      "status": "本次 3 / 3 题正确。请结合解析检查依据。",
+      "feedback": 3,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    }
+  ]
+}

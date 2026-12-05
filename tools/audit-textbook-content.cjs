@@ -17,7 +17,7 @@ const box={};vm.createContext(box);vm.runInContext(fs.readFileSync(path.join(roo
 resources.chemistry=Object.fromEntries(box.data.map(c=>[c.id,{hasExplanation:Boolean(c.a?.trim()),hasPractice:Boolean(c.q?.trim()),checks:1,practiceType:'recall-card'}]));
 for(const[subject,folder]of Object.entries(apps)){
  const data=require(path.join(root,folder,'textbook-data.js'));
- const topics=data.chapters.flatMap(c=>c.topics.map(t=>({chapter:c.title,title:t.title,page:t.page,status:t.lesson?'inline-lesson':t.links.length?'related-course':'missing-source',lessonId:t.lesson?.id||null,checks:t.lesson?.checks.length||0,related:t.links.map(l=>({id:l.id,title:l.label})),scope:t.coverageNote||t.lesson?.scope||''})));
+ const topics=data.chapters.flatMap(c=>c.topics.map(t=>{const lessons=G.topicLessons(t),covered=new Set(lessons.map(l=>l.workTitle));return {chapter:c.title,title:t.title,page:t.page,status:lessons.length?'inline-lesson':t.links.length?'related-course':'missing-source',lessonId:t.lesson?.id||null,lessonIds:lessons.map(l=>l.id),checks:lessons.reduce((n,l)=>n+l.checks.length,0),pendingWorks:t.lessons?t.works.filter(w=>!covered.has(w)):t.works,related:t.links.map(l=>({id:l.id,title:l.label})),scope:t.coverageNote||t.lesson?.scope||''};}));
  const linkedResources=[...new Map(topics.flatMap(t=>t.related).map(l=>[l.id,l])).values()].map(l=>({...l,...resources[subject]?.[l.id]}));
  const emptyResources=linkedResources.filter(l=>!l.hasExplanation||!l.hasPractice);
  if(emptyResources.length)throw new Error(subject+': Empty linked resources '+emptyResources.map(l=>l.id).join(', '));

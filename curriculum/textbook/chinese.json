@@ -66,7 +66,18 @@
             "念奴娇·赤壁怀古",
             "永遇乐·京口北固亭怀古",
             "声声慢"
-          ]
+          ],
+          "lessonIds": [
+            "chinese-work-duan-ge",
+            "chinese-work-gui-yuan",
+            "chinese-work-tian-mu",
+            "chinese-work-deng-gao",
+            "chinese-work-pi-pa",
+            "chinese-work-nian-nu",
+            "chinese-work-yong-yu",
+            "chinese-work-sheng-sheng"
+          ],
+          "coverageNote": "下列篇目提供原创入门讲解与自测，涵盖结构、关键语句和理解依据；不等于全篇逐字注释或必背要求。"
         },
         {
           "title": "我们的家园",
@@ -106,7 +117,12 @@
             "拿来主义",
             "读书：目的和前提",
             "上图书馆"
-          ]
+          ],
+          "lessonIds": [
+            "chinese-work-quan-xue",
+            "chinese-work-shi-shuo"
+          ],
+          "coverageNote": "下列篇目提供原创入门讲解与自测，涵盖结构、关键语句和理解依据；不等于全篇逐字注释或必背要求。"
         },
         {
           "title": "自然情怀",
@@ -123,7 +139,12 @@
             "我与地坛",
             "赤壁赋",
             "登泰山记"
-          ]
+          ],
+          "lessonIds": [
+            "chinese-work-chi-bi",
+            "chinese-work-deng-tai"
+          ],
+          "coverageNote": "下列篇目提供原创入门讲解与自测，涵盖结构、关键语句和理解依据；不等于全篇逐字注释或必背要求。"
         },
         {
           "title": "词语家园",
@@ -168,7 +189,15 @@
             "庖丁解牛",
             "烛之武退秦师",
             "鸿门宴"
-          ]
+          ],
+          "lessonIds": [
+            "chinese-work-shi-zuo",
+            "chinese-work-qi-huan",
+            "chinese-work-pao-ding",
+            "chinese-work-zhu-zhi",
+            "chinese-work-hong-men"
+          ],
+          "coverageNote": "下列篇目提供原创入门讲解与自测，涵盖结构、关键语句和理解依据；不等于全篇逐字注释或必背要求。"
         },
         {
           "title": "良知与悲悯",
@@ -267,7 +296,14 @@
             "答司马谏议书",
             "阿房宫赋",
             "六国论"
-          ]
+          ],
+          "lessonIds": [
+            "chinese-work-shi-si",
+            "chinese-work-si-ma",
+            "chinese-work-e-pang",
+            "chinese-work-liu-guo"
+          ],
+          "coverageNote": "下列篇目提供原创入门讲解与自测，涵盖结构、关键语句和理解依据；不等于全篇逐字注释或必背要求。"
         },
         {
           "title": "古诗词诵读",
@@ -511,7 +547,16 @@
             "归去来兮辞并序",
             "种树郭橐驼传",
             "石钟山记"
-          ]
+          ],
+          "lessonIds": [
+            "chinese-work-chen-qing",
+            "chinese-work-xiang-ji",
+            "chinese-work-lan-ting",
+            "chinese-work-gui-qu",
+            "chinese-work-zhong-shu",
+            "chinese-work-shi-zhong"
+          ],
+          "coverageNote": "下列篇目提供原创入门讲解与自测，涵盖结构、关键语句和理解依据；不等于全篇逐字注释或必背要求。"
         },
         {
           "title": "求真求实",
