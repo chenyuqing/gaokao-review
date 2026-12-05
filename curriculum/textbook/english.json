@@ -4,7 +4,7 @@
   "sourceDirectory": "contents-textbook/03-english",
   "reviewedAt": "2026-12-05",
   "basis": "用户提供的复习书封面及目录照片，已逐页核对。页码指这本复习书，不是App内旧PDF的页码。",
-  "limitations": "7册36单元含Welcome Unit。单元列表是主题索引，尚未提供另册的课标词汇背诵本与默写本，不能据此认定现有词库就是本书词表。语法专题可进入原创讲解和练习；广东英语总分设置保留150分。",
+  "limitations": "目录中36个单元和75条写作条目可直接学习原创短课与自测；不是教材原文或指定词表。22条语法目录可进入对应基础语法课，不代表整本复习书逐题覆盖。",
   "chapters": [
     {
       "id": "english-01",
@@ -17,42 +17,48 @@
           "page": 1,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-welcome-unit"
         },
         {
           "title": "Teenage Life",
           "page": 7,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-teenage-life"
         },
         {
           "title": "Travelling Around",
           "page": 14,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-travelling-around"
         },
         {
           "title": "Sports and Fitness",
           "page": 21,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-sports-and-fitness"
         },
         {
           "title": "Natural Disasters",
           "page": 28,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-natural-disasters"
         },
         {
           "title": "Languages Around the World",
           "page": 34,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-languages-around-the-world"
         }
       ]
     },
@@ -67,35 +73,40 @@
           "page": 41,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-cultural-heritage"
         },
         {
           "title": "Wildlife Protection",
           "page": 46,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-wildlife-protection"
         },
         {
           "title": "The Internet",
           "page": 52,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-the-internet"
         },
         {
           "title": "History and Traditions",
           "page": 57,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-history-and-traditions"
         },
         {
           "title": "Music",
           "page": 63,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-music"
         }
       ]
     },
@@ -110,35 +121,40 @@
           "page": 68,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-festivals-and-celebrations"
         },
         {
           "title": "Morals and Virtues",
           "page": 74,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-morals-and-virtues"
         },
         {
           "title": "Diverse Cultures",
           "page": 79,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-diverse-cultures"
         },
         {
           "title": "Space Exploration",
           "page": 85,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-space-exploration"
         },
         {
           "title": "The Value of Money",
           "page": 91,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-the-value-of-money"
         }
       ]
     },
@@ -153,7 +169,8 @@
           "page": 97,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-people-of-achievement"
         },
         {
           "title": "Looking into the Future",
@@ -161,7 +178,8 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "image": "英语-2.jpg"
+          "image": "英语-2.jpg",
+          "lessonId": "en-theme-looking-into-the-future"
         },
         {
           "title": "Fascinating Parks",
@@ -169,7 +187,8 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "image": "英语-2.jpg"
+          "image": "英语-2.jpg",
+          "lessonId": "en-theme-fascinating-parks"
         },
         {
           "title": "Body Language",
@@ -177,7 +196,8 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "image": "英语-2.jpg"
+          "image": "英语-2.jpg",
+          "lessonId": "en-theme-body-language"
         },
         {
           "title": "Working the Land",
@@ -185,7 +205,8 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "image": "英语-2.jpg"
+          "image": "英语-2.jpg",
+          "lessonId": "en-theme-working-the-land"
         }
       ]
     },
@@ -200,35 +221,40 @@
           "page": 132,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-science-and-scientists"
         },
         {
           "title": "Bridging Cultures",
           "page": 138,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-bridging-cultures"
         },
         {
           "title": "Food and Culture",
           "page": 144,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-food-and-culture"
         },
         {
           "title": "Journey Across a Vast Land",
           "page": 150,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-journey-across-a-vast-land"
         },
         {
           "title": "First Aid",
           "page": 156,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-first-aid"
         }
       ]
     },
@@ -243,35 +269,40 @@
           "page": 162,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-art"
         },
         {
           "title": "Healthy Lifestyle",
           "page": 168,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-healthy-lifestyle"
         },
         {
           "title": "Environmental Protection",
           "page": 174,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-environmental-protection"
         },
         {
           "title": "Adversity and Courage",
           "page": 180,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-adversity-and-courage"
         },
         {
           "title": "Poems",
           "page": 186,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-poems"
         }
       ]
     },
@@ -286,35 +317,40 @@
           "page": 192,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-science-fiction"
         },
         {
           "title": "Iconic Attractions",
           "page": 198,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-iconic-attractions"
         },
         {
           "title": "Sea Exploration",
           "page": 205,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-sea-exploration"
         },
         {
           "title": "Sharing",
           "page": 210,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-sharing"
         },
         {
           "title": "Launching Your Career",
           "page": 216,
           "nodeIds": [],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "en-theme-launching-your-career"
         }
       ]
     },
@@ -538,7 +574,8 @@
             "nonfinite"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-01"
         },
         {
           "title": "when it comes to（谈及）",
@@ -548,7 +585,8 @@
             "adverbial"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-02"
         },
         {
           "title": "while 表让步",
@@ -557,7 +595,8 @@
             "adverbial"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-03"
         },
         {
           "title": "no matter / wh-ever 表让步",
@@ -566,7 +605,8 @@
             "adverbial"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-04"
         },
         {
           "title": "so that 表目的",
@@ -575,7 +615,8 @@
             "adverbial"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-05"
         },
         {
           "title": "so…that 表结果",
@@ -584,7 +625,8 @@
             "adverbial"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-06"
         },
         {
           "title": "the +比较级…the +比较级",
@@ -593,7 +635,8 @@
             "adjectives-adverbs"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-07"
         },
         {
           "title": "as if doing",
@@ -603,7 +646,8 @@
             "nonfinite"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-08"
         },
         {
           "title": "As you can imagine",
@@ -612,7 +656,8 @@
             "relative"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-09"
         },
         {
           "title": "most of which / whom",
@@ -621,7 +666,8 @@
             "relative"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-10"
         },
         {
           "title": "from where",
@@ -630,7 +676,8 @@
             "relative"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-11"
         },
         {
           "title": "reasons why",
@@ -639,7 +686,8 @@
             "relative"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-12"
         },
         {
           "title": "a time when",
@@ -648,7 +696,8 @@
             "relative"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-13"
         },
         {
           "title": "What impresses…is…",
@@ -657,7 +706,8 @@
             "noun-clauses"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-14"
         },
         {
           "title": "What was even more important was…",
@@ -666,7 +716,8 @@
             "noun-clauses"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-15"
         },
         {
           "title": "This is because…",
@@ -675,7 +726,8 @@
             "noun-clauses"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-16"
         },
         {
           "title": "The good news is that…",
@@ -684,7 +736,8 @@
             "noun-clauses"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-17"
         },
         {
           "title": "evidence that…",
@@ -693,7 +746,8 @@
             "noun-clauses"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-18"
         },
         {
           "title": "There is no doubt that…",
@@ -702,7 +756,8 @@
             "noun-clauses"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-19"
         },
         {
           "title": "whether…or…",
@@ -711,7 +766,8 @@
             "noun-clauses"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-20"
         },
         {
           "title": "Upon / On doing",
@@ -721,7 +777,8 @@
             "nonfinite"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-21"
         },
         {
           "title": "the instant 表“一…就…”",
@@ -730,7 +787,8 @@
             "adverbial"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-22"
         },
         {
           "title": "It is/was…that/who…",
@@ -739,7 +797,8 @@
             "emphasis"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-23"
         },
         {
           "title": "It was not until…that…",
@@ -748,7 +807,8 @@
             "emphasis"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-24"
         },
         {
           "title": "表语或地点副词前置倒装",
@@ -757,7 +817,8 @@
             "inversion"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-25"
         },
         {
           "title": "never前置倒装",
@@ -766,7 +827,8 @@
             "inversion"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-26"
         },
         {
           "title": "Only +状语前置倒装",
@@ -775,7 +837,8 @@
             "inversion"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-27"
         },
         {
           "title": "not only…but also…",
@@ -785,7 +848,8 @@
             "inversion"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-28"
         },
         {
           "title": "It seemed as if…",
@@ -794,7 +858,8 @@
             "adverbial"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-29"
         },
         {
           "title": "It seems that…",
@@ -803,7 +868,8 @@
             "noun-clauses"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-30"
         },
         {
           "title": "It is an honour to do…",
@@ -812,7 +878,8 @@
             "nonfinite"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-31"
         },
         {
           "title": "It is likely that…",
@@ -821,7 +888,8 @@
             "noun-clauses"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-32"
         },
         {
           "title": "It is +形容词+that…",
@@ -830,7 +898,8 @@
             "noun-clauses"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-33"
         },
         {
           "title": "It is +形容词+(for sb) to do…",
@@ -839,7 +908,8 @@
             "nonfinite"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-34"
         },
         {
           "title": "It is impossible (for sb) to do…",
@@ -848,7 +918,8 @@
             "nonfinite"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-35"
         },
         {
           "title": "It was the first time that…had done",
@@ -857,7 +928,8 @@
             "tense"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-36"
         },
         {
           "title": "It is our responsibility to…",
@@ -866,7 +938,8 @@
             "nonfinite"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-37"
         },
         {
           "title": "否定词+比较级+than",
@@ -875,7 +948,8 @@
             "adjectives-adverbs"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-38"
         },
         {
           "title": "nothing better than…",
@@ -884,7 +958,8 @@
             "adjectives-adverbs"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-39"
         },
         {
           "title": "There is nothing like…to do…",
@@ -893,7 +968,8 @@
             "nonfinite"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-40"
         },
         {
           "title": "What if…?",
@@ -902,7 +978,8 @@
             "adverbial"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-41"
         },
         {
           "title": "形容词或分词短语+完整句子",
@@ -911,7 +988,8 @@
             "nonfinite"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-42"
         },
         {
           "title": "cannot wait to do…",
@@ -920,7 +998,8 @@
             "nonfinite"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-43"
         },
         {
           "title": "How/What about doing…?",
@@ -930,17 +1009,18 @@
             "nonfinite"
           ],
           "kind": "写作句型索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-44"
         }
       ],
-      "note": "本节按目录记录写作句型，链接仅供复习相关语法；句型的写作用途、语境选择和完整写作训练尚未逐条补齐。"
+      "note": "每条提供原创用途讲解、例句拆解和两道带解析自测；不是原书正文，完整作文仍需结合题目单独训练。"
     },
     {
       "id": "english-10",
       "title": "写作微技能与句型索引（续）",
       "page": null,
       "image": "英语-3.jpg",
-      "note": "本节按目录记录写作句型，链接仅供复习相关语法；句型的写作用途、语境选择和完整写作训练尚未逐条补齐。",
+      "note": "每条提供原创用途讲解、例句拆解和两道带解析自测；不是原书正文，完整作文仍需结合题目单独训练。",
       "topics": [
         {
           "title": "书面表达5步法",
@@ -949,7 +1029,8 @@
             "sentence-parts"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-45"
         },
         {
           "title": "书面表达审题5考虑",
@@ -958,7 +1039,8 @@
             "sentence-parts"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-46"
         },
         {
           "title": "书面表达增加细节6招",
@@ -968,7 +1050,8 @@
             "nonfinite"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-47"
         },
         {
           "title": "行文连贯3个技巧",
@@ -978,7 +1061,8 @@
             "adverbial"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-48"
         },
         {
           "title": "书面表达备考的5条建议",
@@ -987,7 +1071,8 @@
             "sentence-parts"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-49"
         },
         {
           "title": "取得高分10种复杂结构",
@@ -998,7 +1083,8 @@
             "nonfinite"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-50"
         },
         {
           "title": "名词短语作同位语",
@@ -1007,7 +1093,8 @@
             "sentence-parts"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-51"
         },
         {
           "title": "find +宾语+宾补",
@@ -1016,7 +1103,8 @@
             "sentence-parts"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-52"
         },
         {
           "title": "make +宾语+宾补",
@@ -1025,7 +1113,8 @@
             "sentence-parts"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-53"
         },
         {
           "title": "make it +形容词/名词+for sb to do",
@@ -1035,7 +1124,8 @@
             "nonfinite"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-54"
         },
         {
           "title": "have/get sth done",
@@ -1044,7 +1134,8 @@
             "nonfinite"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-55"
         },
         {
           "title": "The secret to sth is…",
@@ -1054,7 +1145,8 @@
             "sentence-parts"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-56"
         },
         {
           "title": "The first and most important…is…",
@@ -1063,7 +1155,8 @@
             "sentence-parts"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-57"
         },
         {
           "title": "one’s aim is to do…",
@@ -1072,7 +1165,8 @@
             "nonfinite"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-58"
         },
         {
           "title": "one of the most effective ways…",
@@ -1082,7 +1176,8 @@
             "adjectives-adverbs"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-59"
         },
         {
           "title": "there be…",
@@ -1091,7 +1186,8 @@
             "sentence-parts"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-60"
         },
         {
           "title": "There is an urgent need to do…",
@@ -1100,7 +1196,8 @@
             "nonfinite"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-61"
         },
         {
           "title": "with the objective of doing…",
@@ -1110,7 +1207,8 @@
             "nonfinite"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-62"
         },
         {
           "title": "given that…",
@@ -1119,7 +1217,8 @@
             "adverbial"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-63"
         },
         {
           "title": "with +宾语+宾补",
@@ -1128,7 +1227,8 @@
             "nonfinite"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-64"
         },
         {
           "title": "动作链：动词A、B and C",
@@ -1137,7 +1237,8 @@
             "coordination"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-65"
         },
         {
           "title": "On the one hand…On the other hand…",
@@ -1146,7 +1247,8 @@
             "coordination"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-66"
         },
         {
           "title": "Some…others…",
@@ -1155,7 +1257,8 @@
             "pronouns"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-67"
         },
         {
           "title": "was/were doing…when…did…",
@@ -1165,7 +1268,8 @@
             "adverbial"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-68"
         },
         {
           "title": "be done与have/has been done",
@@ -1175,7 +1279,8 @@
             "tense"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-69"
         },
         {
           "title": "动名词短语作主语",
@@ -1184,7 +1289,8 @@
             "nonfinite"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-70"
         },
         {
           "title": "现在分词短语作状语",
@@ -1193,7 +1299,8 @@
             "nonfinite"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-71"
         },
         {
           "title": "现在分词短语作定语",
@@ -1202,7 +1309,8 @@
             "nonfinite"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-72"
         },
         {
           "title": "过去分词短语作状语",
@@ -1211,7 +1319,8 @@
             "nonfinite"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-73"
         },
         {
           "title": "过去分词作伴随状语",
@@ -1220,7 +1329,8 @@
             "nonfinite"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-74"
         },
         {
           "title": "the first +名词+to do",
@@ -1229,7 +1339,8 @@
             "nonfinite"
           ],
           "kind": "写作索引",
-          "works": []
+          "works": [],
+          "lessonId": "en-writing-75"
         }
       ]
     }

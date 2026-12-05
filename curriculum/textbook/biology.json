@@ -248,7 +248,8 @@
           ],
           "kind": "拓展",
           "works": [],
-          "coverageNote": "现有链接讲有丝分裂和数量关系；检查点的分子调控机制尚未形成专讲。"
+          "coverageNote": "本条新增专讲：细胞周期检查点：阶段转换需要条件。概念性拓展；区分检查点、周期调控蛋白与显微镜下染色体数量，不展开实验干预方案。",
+          "lessonId": "biology-topic-cell-checkpoints"
         },
         {
           "title": "拓展：减数分裂与变异",
@@ -697,7 +698,8 @@
           ],
           "kind": "目录专题",
           "works": [],
-          "coverageNote": "现有链接讲PCR扩增和电泳证据；DNA粗提取的试剂、步骤与实验评价尚未单独讲解。"
+          "coverageNote": "本条新增专讲：DNA粗提取：分离、析出和证据各做什么。实验原理与结果解释短课，不给出原书未提供的具体试剂用量或操作条件。",
+          "lessonId": "biology-topic-dna-extraction"
         },
         {
           "title": "拓展：基因编辑与PCR",
@@ -708,7 +710,8 @@
           ],
           "kind": "拓展",
           "works": [],
-          "coverageNote": "可复习PCR和基因工程基础；基因编辑机制与专门训练尚未收录。"
+          "coverageNote": "本条新增专讲：基因编辑与PCR：改变序列与扩增序列要分开。机制识别与证据评价短课，只讨论概念，不提供实验构建或操作方案。",
+          "lessonId": "biology-topic-gene-editing"
         }
       ]
     }

@@ -336,7 +336,8 @@
           ],
           "kind": "拓展",
           "works": [],
-          "coverageNote": "可先复习指数与对数的基础比较；同构构造专题尚未收录。"
+          "coverageNote": "本条新增专讲：指对同构：把两边写成同一个函数。原创拓展短课；先训练同构识别与单调性，不据目录标题推定为必考。",
+          "lessonId": "math-topic-isomorphic"
         },
         {
           "title": "拓展：三次函数",
@@ -759,7 +760,8 @@
           ],
           "kind": "拓展",
           "works": [],
-          "coverageNote": "现有链接只练向量求角，三余弦定理的推导与专门训练尚未收录。"
+          "coverageNote": "本条新增专讲：三余弦关系：斜线、射影与平面内方向。这里学习立体几何中的射影余弦关系，与三个坐标方向余弦的平方和公式区分。",
+          "lessonId": "math-topic-three-cosines"
         },
         {
           "title": "拓展：动态立体几何",
@@ -878,7 +880,8 @@
           ],
           "kind": "拓展",
           "works": [],
-          "coverageNote": "现有链接讲直线与圆的距离、位置关系；阿氏圆轨迹专题尚未收录。"
+          "coverageNote": "本条新增专讲：阿氏圆：到两定点距离的比固定。原创轨迹短课，讨论两个不同定点及正的距离比。",
+          "lessonId": "math-topic-apollonius"
         },
         {
           "title": "拓展：圆锥曲线第二定义",
@@ -888,7 +891,8 @@
           ],
           "kind": "拓展",
           "works": [],
-          "coverageNote": "现有链接讲标准方程与焦点性质，准线及第二定义尚未形成专讲。"
+          "coverageNote": "本条新增专讲：圆锥曲线第二定义：焦点与对应准线。聚焦距离比、准线和离心率；原有标准方程训练仍可继续使用。",
+          "lessonId": "math-topic-conic-directrix"
         },
         {
           "title": "拓展：微元与重构",

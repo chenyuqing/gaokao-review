@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "en-theme-welcome-unit",
+    "subject": "english",
+    "title": "Welcome Unit · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "自我介绍要说明身份、兴趣和具体期待；阅读时区分人物一开始的担心与后来采取的行动。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "introduce oneself：自我介绍；feel nervous：感到紧张；take part in：参加"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "On her first morning at a new school, Lin worried that everyone already had friends. During the welcome activity, students introduced a hobby instead of listing their exam results. Lin said that she enjoyed drawing maps. A classmate asked her to design a map for the school visitors. By lunchtime, they had agreed to work together. Lin still did not know every classroom, but she now had someone to ask.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "What helped Lin make a connection?",
+        "options": [
+          "Showing her exam results.",
+          "Sharing an interest in drawing maps.",
+          "Knowing every classroom.",
+          "Avoiding the welcome activity."
+        ],
+        "answer": 1,
+        "explanation": "她介绍画地图的兴趣，同学因此邀请她合作。成绩和熟悉教室都不是建立联系的原因。"
+      },
+      {
+        "prompt": "Which sentence introduces an interest naturally?",
+        "options": [
+          "I interested drawing.",
+          "I enjoy draw maps.",
+          "I am interested in drawing maps.",
+          "I enjoy to drawing maps."
+        ],
+        "answer": 2,
+        "explanation": "be interested in后接名词或动名词；也可说I enjoy drawing maps。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-teenage-life",
+    "subject": "english",
+    "title": "Teenage Life · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "提出建议前先说清目标和时间限制；阅读选择类文章时，找决定背后的理由，不把“更热门”当作唯一依据。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "balance：平衡；sign up for：报名参加；make a choice：作选择"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "Kai wanted to join both the drama club and the football team. Their meetings were on the same afternoon. Instead of signing up immediately, he watched a rehearsal and talked to the coach. He discovered that the drama club needed someone to build scenery, which matched his interest in design. He chose drama for this term and kept playing football with friends at weekends. Choosing one activity did not mean giving up every other interest.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Why did Kai choose the drama club?",
+        "options": [
+          "It required no time.",
+          "His friends all chose it.",
+          "It offered a role connected to design.",
+          "Football was forbidden at weekends."
+        ],
+        "answer": 2,
+        "explanation": "build scenery与interest in design直接对应；文中没有说戏剧更轻松或所有朋友都参加。"
+      },
+      {
+        "prompt": "Complete: Kai signed up ___ the drama club.",
+        "options": [
+          "for",
+          "with",
+          "at",
+          "from"
+        ],
+        "answer": 0,
+        "explanation": "sign up for an activity表示报名参加活动；for后接报名对象。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-travelling-around",
+    "subject": "english",
+    "title": "Travelling Around · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "行程表达要交代时间、地点与理由；比较旅行方案时，同时检查开放时间、交通和可调整空间。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "itinerary：行程；reservation：预订；within walking distance：步行可达"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "Mei planned a one-day visit to a riverside town. Her first plan included five museums, but she checked their opening hours and found that two closed on Mondays. She replaced them with a walk through the old market. She also left an hour between the train arrival and her first reservation. When the train was delayed, she shortened the walk rather than missing the booked visit. The extra time made the plan useful.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "What made Mei’s plan flexible?",
+        "options": [
+          "Booking every minute.",
+          "Ignoring museum hours.",
+          "Visiting only on Mondays.",
+          "Leaving time between activities."
+        ],
+        "answer": 3,
+        "explanation": "预留时间使列车延误时仍能调整；flexible强调有调整余地。"
+      },
+      {
+        "prompt": "Which sentence describes an arranged future trip?",
+        "options": [
+          "We are taking the train tomorrow.",
+          "We took the train tomorrow.",
+          "We have took the train tomorrow.",
+          "We taking the train tomorrow."
+        ],
+        "answer": 0,
+        "explanation": "现在进行时可表达已安排好的将来活动；这里由tomorrow明确时间。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-sports-and-fitness",
+    "subject": "english",
+    "title": "Sports and Fitness · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "体育叙事常用“困难—调整—进步”展开；区分个人进步与比赛名次，评价必须回到文本目标。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "personal best：个人最好成绩；pace：节奏；keep a record：做记录"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "At the school running club, the coach asked students to record their own times rather than compare themselves with the fastest runner. Jun began too quickly and usually stopped halfway. After watching his records, he tried a steadier pace. A month later, he finished the same route without stopping, although he was still near the back of the group. For Jun, completing the route was the most useful sign of progress.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Which result best shows Jun’s progress?",
+        "options": [
+          "He finished without stopping.",
+          "He became the fastest runner.",
+          "He stopped keeping records.",
+          "He chose a shorter route."
+        ],
+        "answer": 0,
+        "explanation": "题干比较同一路线；完成且不停下是文中明确的个人目标变化，不等于排名第一。"
+      },
+      {
+        "prompt": "Complete: Compare your result ___ your earlier record.",
+        "options": [
+          "to doing",
+          "with",
+          "for",
+          "at"
+        ],
+        "answer": 1,
+        "explanation": "compare A with B表示把A与B作比较；这里比较本次结果和早先记录。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-natural-disasters",
+    "subject": "english",
+    "title": "Natural Disasters · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "灾害报道要辨认时间顺序、信息来源与行动结果；传言和经过核实的消息不能作为同等证据。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "warning：预警；verify：核实；temporary shelter：临时安置点"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "After heavy rain, a photograph of a flooded bridge spread through a town’s student chat group. Some students assumed that their bus route was blocked. Nora noticed that the picture had no date. She checked the transport authority’s current notice and learned that the photograph came from another town the previous year. She shared the official notice with her classmates. The incident showed why a dramatic image needs a place, a date and a reliable source.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Why was the photograph misleading?",
+        "options": [
+          "It had too many colours.",
+          "It was taken at their school.",
+          "It showed another place and time.",
+          "It came from the current transport notice."
+        ],
+        "answer": 2,
+        "explanation": "照片真实也可能被错误地用于当前事件；地点、时间与本次行程不对应。"
+      },
+      {
+        "prompt": "Which word best completes: Check a reliable ___ before sharing the warning.",
+        "options": [
+          "decoration",
+          "source",
+          "prize",
+          "journey"
+        ],
+        "answer": 1,
+        "explanation": "source指信息来源；reliable source是可靠来源，不是照片的视觉效果。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-languages-around-the-world",
+    "subject": "english",
+    "title": "Languages Around the World · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "学习语言要留意词义受语境和使用者影响；推断生词时结合前后解释，不把逐词直译当作唯一方法。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "context：语境；expression：表达；ask for clarification：请求澄清"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "During an online exchange, Eva heard a partner say that a task was a piece of cake. She looked at the instructions and found no mention of food. Instead of translating each word separately, she asked what the expression meant. Her partner explained that the task was easy. Later, Eva kept a notebook with each new expression, its meaning and a short example. The examples helped her decide when an expression would fit.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "What did Eva learn to record?",
+        "options": [
+          "Only the spelling.",
+          "Expressions together with meaning and context.",
+          "Every sentence without understanding it.",
+          "Pictures of food only."
+        ],
+        "answer": 1,
+        "explanation": "她记录表达、意思和例句，例句提供使用情境。a piece of cake在文中不是食品。"
+      },
+      {
+        "prompt": "In this passage, “a piece of cake” means ___.",
+        "options": [
+          "a simple task",
+          "a cooking lesson",
+          "an expensive gift",
+          "a surprising mistake"
+        ],
+        "answer": 0,
+        "explanation": "同伴明确解释为easy；应采用语境中的惯用义。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-cultural-heritage",
+    "subject": "english",
+    "title": "Cultural Heritage · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "文化遗产文章常讨论保存与利用的关系；用具体保护方式支持判断，避免把“不能触摸”理解为“不让人了解”。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "preserve：保护保存；fragile：易损的；replica：复制品"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "A small museum owned a fragile wooden model of an old bridge. Visitors wanted to touch it to understand how its parts fitted together, but repeated handling could damage it. The museum made a sturdy replica and placed it beside the original. Visitors could assemble the replica while the old model remained behind glass. Labels explained which object was original and which was new. The solution supported learning without hiding the difference between them.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Why did the museum make a replica?",
+        "options": [
+          "To sell the original secretly.",
+          "To make both objects look equally old.",
+          "To avoid explaining the bridge.",
+          "To allow hands-on learning while protecting the original."
+        ],
+        "answer": 3,
+        "explanation": "复制品承担操作教学，原物得到保护；标签还明确区分两者。"
+      },
+      {
+        "prompt": "Which word describes the original model?",
+        "options": [
+          "unbreakable",
+          "digital",
+          "fragile",
+          "disposable"
+        ],
+        "answer": 2,
+        "explanation": "fragile表示易损的，正是不能反复触摸原物的原因。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-wildlife-protection",
+    "subject": "english",
+    "title": "Wildlife Protection · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "保护类阅读要区分观察记录、原因推测与效果结论；采取措施后仍需比较数据，不能只凭愿望认定有效。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "habitat：栖息地；observe：观察；disturb：打扰"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "Students noticed that fewer birds rested beside a busy path during lunchtime. They counted birds from the same place on several quiet and busy days. Their records suggested that noise might matter, but weather also differed. The group proposed a quiet zone and continued recording both weather and visitor numbers. They did not announce that the problem had been solved after one good day. Their teacher praised the careful comparison more than the attractive poster.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Why did the students keep recording weather?",
+        "options": [
+          "To replace all bird counts.",
+          "Because it might also affect the observations.",
+          "To prove noise never matters.",
+          "Because a poster requires it."
+        ],
+        "answer": 1,
+        "explanation": "天气也随观察日变化，属于可能影响结果的因素；必须避免把全部差异归因于噪声。"
+      },
+      {
+        "prompt": "Complete: Please avoid ___ the birds.",
+        "options": [
+          "disturb",
+          "to disturb",
+          "disturbing",
+          "disturbed"
+        ],
+        "answer": 2,
+        "explanation": "avoid后通常接动名词作宾语，表示避免做某事。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-the-internet",
+    "subject": "english",
+    "title": "The Internet · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "网络观点要看证据与抽样范围；点赞数代表传播或关注，不能自动证明内容正确。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "claim：说法；evidence：证据；privacy：隐私"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "A popular post claimed that every student preferred digital textbooks. It showed a poll from a technology fan group. Rui noticed that the poll had not included students outside that group. For a class report, she invited classmates with different reading habits to respond and described how many had answered. Her results were mixed. She explained the limits of her small survey instead of calling it proof of what all students wanted.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "What was the main weakness of the original poll?",
+        "options": [
+          "It asked a group that might not represent all students.",
+          "It had a title.",
+          "It was read online.",
+          "It included any numbers at all."
+        ],
+        "answer": 0,
+        "explanation": "技术爱好者群体可能有选择偏差，不能据此推出所有学生的偏好。"
+      },
+      {
+        "prompt": "Which phrase makes the most cautious conclusion?",
+        "options": [
+          "Every student must agree.",
+          "This proves all readers are identical.",
+          "No further evidence is needed.",
+          "Among the students who responded…"
+        ],
+        "answer": 3,
+        "explanation": "限定为参与调查的人，符合实际样本范围，不夸大到全部学生。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-history-and-traditions",
+    "subject": "english",
+    "title": "History and Traditions · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "历史说明要区分不同年代的功能，沿时间标记梳理变化；保存旧称并不意味着建筑一直用途相同。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "formerly：从前；tradition：传统；serve as：用作"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "The building beside the square is still called the Old Station, although no trains stop there now. It first served as a railway station, later became a storage building and was finally turned into a community archive. Volunteers collected tickets, photographs and recorded memories from residents. These materials show how the town changed. The archive keeps the old name so that visitors ask about its history rather than assume it has always been a museum.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "What is the building used for now?",
+        "options": [
+          "A working railway station.",
+          "A storage business.",
+          "A community archive.",
+          "A ticket factory."
+        ],
+        "answer": 2,
+        "explanation": "先后顺序是车站、仓库、社区档案馆；旧名字不能替代当前用途。"
+      },
+      {
+        "prompt": "Complete: The building used to ___ a station.",
+        "options": [
+          "being",
+          "be",
+          "was",
+          "been"
+        ],
+        "answer": 1,
+        "explanation": "used to do表示过去常常或曾经处于某状态，后接动词原形。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-music",
+    "subject": "english",
+    "title": "Music · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "音乐活动叙事要看协作如何发生；根据角色变化推断主题，避免把活动效果夸大为普遍治疗结论。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "rehearsal：排练；rhythm：节奏；contribute：作贡献"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "When the school band prepared for a concert, not everyone could read music confidently. The conductor asked pairs of students to practise short sections together. An experienced player helped with notes, while a beginner noticed that the printed schedule left too little time to move equipment. The band changed the schedule. At the concert, the conductor thanked both musical and organisational contributions. Performing well had required more than playing the right notes.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "What is the passage mainly about?",
+        "options": [
+          "Only skilled players can contribute.",
+          "A successful performance depends on different contributions.",
+          "Schedules are more important than music in every case.",
+          "Beginners should avoid concerts."
+        ],
+        "answer": 1,
+        "explanation": "音乐指导与设备调度都帮助演出；主旨是不同贡献的协作。"
+      },
+      {
+        "prompt": "Complete: Every member contributed ___ the performance.",
+        "options": [
+          "at",
+          "from",
+          "to",
+          "by"
+        ],
+        "answer": 2,
+        "explanation": "contribute to表示对某事作出贡献；to在这里是介词。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-festivals-and-celebrations",
+    "subject": "english",
+    "title": "Festivals and Celebrations · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "节庆介绍既可写习俗，也要写习俗的意义；比较不同家庭时，用some、in this family等限定范围。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "celebrate：庆祝；gather：聚集；symbolise：象征"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "For a school exhibition, An interviewed three families about the same festival. One family cooked a special meal, another visited grandparents and a third held a small neighbourhood concert. Their activities differed, but each interview mentioned spending time with people they cared about. An arranged the display around both shared purposes and different practices. She avoided writing that every family celebrated in exactly the same way, even though that would have made a simpler caption.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "What did An’s display emphasise?",
+        "options": [
+          "One correct way to celebrate.",
+          "Only the oldest practice.",
+          "The price of every meal.",
+          "Shared purposes alongside different customs."
+        ],
+        "answer": 3,
+        "explanation": "三种活动不同，但陪伴重要的人是共同意义；展示保留共性和差异。"
+      },
+      {
+        "prompt": "Which sentence avoids an unsupported generalisation?",
+        "options": [
+          "All families always cook the same food.",
+          "Some families gather for a special meal.",
+          "Nobody changes any tradition.",
+          "Every celebration has exactly three parts."
+        ],
+        "answer": 1,
+        "explanation": "some限定范围，与少量采访可支持的结论一致。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-morals-and-virtues",
+    "subject": "english",
+    "title": "Morals and Virtues · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "人物品格要用行动及其代价支撑；区分“说自己诚实”和“在有利可图时仍核实事实”。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "honesty：诚实；responsibility：责任；admit a mistake：承认错误"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "After a charity sale, Dan discovered that the class total included the same payment twice. Correcting it would mean missing their fundraising target. He checked the receipts with another student before telling the class. They changed the total and explained the mistake to the organiser. Several classmates were disappointed, but the organiser thanked them for providing an accurate account. Dan suggested a second sale rather than keeping a number they knew was wrong.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Which action best supports the theme of honesty?",
+        "options": [
+          "Setting a high target.",
+          "Correcting the total despite missing the target.",
+          "Feeling disappointed.",
+          "Planning a busy weekend."
+        ],
+        "answer": 1,
+        "explanation": "更正会使目标落空，但他们仍报告真实结果，这才构成品格判断的行为证据。"
+      },
+      {
+        "prompt": "Complete: Dan admitted ___ a mistake.",
+        "options": [
+          "make",
+          "to make",
+          "making",
+          "made"
+        ],
+        "answer": 2,
+        "explanation": "admit doing表示承认做过某事；也可用admit that从句。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-diverse-cultures",
+    "subject": "english",
+    "title": "Diverse Cultures · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "文化比较要留意个人差异与交流过程；不要把某个人的习惯推广为整个群体的固定特征。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "diversity：多样性；perspective：视角；make assumptions：作未经证实的假设"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "For an international food day, the class asked each participant to explain why a dish mattered to them. Amira brought a soup that her grandfather made, while her cousin chose a completely different dish. Visitors were surprised because they had expected one country to have one typical meal. The display included family stories rather than a single label for each country. Participants found both similarities and differences within the same community.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "What assumption does the passage challenge?",
+        "options": [
+          "People can share family stories.",
+          "Food can carry personal meaning.",
+          "A country can be represented by one identical food tradition.",
+          "Cousins may have different preferences."
+        ],
+        "answer": 2,
+        "explanation": "同一国家、甚至同一家族也有不同选择，不能用单一标签替代多样经验。"
+      },
+      {
+        "prompt": "Which phrase introduces a different perspective?",
+        "options": [
+          "On the other hand,",
+          "As soon as possible,",
+          "At exactly six,",
+          "For the last time,"
+        ],
+        "answer": 0,
+        "explanation": "on the other hand可引出另一面或不同考虑；其他表达不承担这种篇章关系。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-space-exploration",
+    "subject": "english",
+    "title": "Space Exploration · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "太空探索报道要区分研究目标、试验条件与已证实结果；“在模拟环境成功”不等于“已在太空使用”。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "mission：任务；simulate：模拟；reliable：可靠的"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "A student team designed a box to protect a sensor during a simulated landing. Their first version survived a short drop onto foam. Before calling it ready for a space mission, they listed the differences between the classroom test and a real landing. They had not tested extreme temperatures, vibration or repeated impacts. The team described the result as a useful first test and proposed further work. Their report explained both progress and uncertainty.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "How should the team describe its result?",
+        "options": [
+          "The design is ready for every space mission.",
+          "No more testing is useful.",
+          "The experiment proves temperature never matters.",
+          "It is an initial success under limited test conditions."
+        ],
+        "answer": 3,
+        "explanation": "短距离落到泡沫只验证有限条件；报告应说明尚未覆盖的环境。"
+      },
+      {
+        "prompt": "Complete: The box was designed ___ the sensor.",
+        "options": [
+          "to protect",
+          "protecting to",
+          "protect",
+          "protected"
+        ],
+        "answer": 0,
+        "explanation": "不定式to protect表示设计目的；不能把受限试验外推为全部任务。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-the-value-of-money",
+    "subject": "english",
+    "title": "The Value of Money · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "金钱主题要分析选择、机会成本与价值判断；“最贵”或“最便宜”都不自动等于最合适。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "budget：预算；afford：负担得起；worth：值得的"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "Lea saved enough money to buy either a new camera or a second-hand bicycle, but not both. She borrowed a camera for a weekend and realised she would use it only occasionally. A bicycle would shorten her daily journey to school. Before buying one, she checked its condition and compared repair costs. She chose the bicycle and kept saving for future interests. Her decision came from expected use, not simply from choosing the cheaper object.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "What mainly guided Lea’s decision?",
+        "options": [
+          "The bicycle had the brightest colour.",
+          "The camera was unavailable anywhere.",
+          "The bicycle would be useful in daily life.",
+          "She believed all second-hand goods were perfect."
+        ],
+        "answer": 2,
+        "explanation": "她比较使用频率和维修成本，选择每天用得上的交通工具。"
+      },
+      {
+        "prompt": "Complete: She could not afford ___ both items.",
+        "options": [
+          "buying to",
+          "to buy",
+          "bought",
+          "buys"
+        ],
+        "answer": 1,
+        "explanation": "afford to do表示负担得起做某事；not both表示不能两者都买。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-people-of-achievement",
+    "subject": "english",
+    "title": "People of Achievement · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "成就类文章要追踪问题、长期行动、合作和证据；避免把成功归结为单次灵感或个人天赋。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "achievement：成就；persistent：坚持不懈的；revise：修订"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "When a young engineer’s water-saving device failed during a demonstration, she did not hide the result. She asked users to describe when the problem occurred and worked with technicians to revise the design. Several small changes made it easier to maintain. In an interview years later, she thanked the people who tested unsuccessful versions. She described achievement as a process of listening, checking and improving, rather than a moment when one brilliant idea solved everything.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "What does the engineer’s account emphasise?",
+        "options": [
+          "Improvement through feedback and cooperation.",
+          "Success without any failed tests.",
+          "Ignoring users to protect an idea.",
+          "Talent as the only useful factor."
+        ],
+        "answer": 0,
+        "explanation": "听取用户、与技术人员合作、修改设计构成连续过程；成就不是一次灵感的必然结果。"
+      },
+      {
+        "prompt": "Complete: The feedback enabled her ___ the design.",
+        "options": [
+          "improving",
+          "improved",
+          "improve to",
+          "to improve"
+        ],
+        "answer": 3,
+        "explanation": "enable somebody to do something表示使某人能够做某事。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-looking-into-the-future",
+    "subject": "english",
+    "title": "Looking into the Future · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "未来预测要区分事实、可能性和条件；使用may、if等表达不确定性，检查技术的便利与限制。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "predict：预测；automatic：自动的；permission：许可"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "A class imagined a future home that automatically adjusted lights and heating. At first, their poster promised that the system would make every decision correctly. Then a classmate asked what would happen when guests arrived or a sensor failed. The group added manual controls and a clear way to change preferences. They also discussed what information the system would collect. Their final design offered convenience while leaving important choices with the residents.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Why did the group add manual controls?",
+        "options": [
+          "To remove every useful automatic function.",
+          "To let residents respond to unusual situations and errors.",
+          "To guarantee that sensors never fail.",
+          "To collect information secretly."
+        ],
+        "answer": 1,
+        "explanation": "访客和传感器故障都可能需要人工调整；方便不等于取消人的选择。"
+      },
+      {
+        "prompt": "Which sentence is a conditional prediction?",
+        "options": [
+          "The system has three switches.",
+          "The class finished the poster yesterday.",
+          "If the sensor works, the light may adjust automatically.",
+          "The room was empty last Monday."
+        ],
+        "answer": 2,
+        "explanation": "if给出条件，may表达可能性；没有把未来效果说成无条件保证。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-fascinating-parks",
+    "subject": "english",
+    "title": "Fascinating Parks · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "公园介绍可按空间顺序组织；理解游客规则时，把限制与保护目标联系起来。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "trail：步道；reserve：保护区；accessible：可到达的"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "At a wetland park, visitors could choose a long boardwalk or a shorter path near the entrance. A sign asked them to stay on the marked routes because plants grew close to the water. The visitor centre provided a map showing steps, resting places and accessible sections. Sam chose the shorter route with his grandmother. They still saw several birds from a quiet platform. A satisfying visit did not require walking every path.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Why were visitors asked to stay on marked routes?",
+        "options": [
+          "To make everyone walk the longest route.",
+          "To prevent anyone from seeing birds.",
+          "To close the visitor centre.",
+          "To protect plants beside the water."
+        ],
+        "answer": 3,
+        "explanation": "because后直接说明保护水边植物；路线选择仍可按不同需要调整。"
+      },
+      {
+        "prompt": "Complete: The map provides visitors ___ useful information.",
+        "options": [
+          "with",
+          "for",
+          "to",
+          "from"
+        ],
+        "answer": 0,
+        "explanation": "provide somebody with something表示向某人提供某物。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-body-language",
+    "subject": "english",
+    "title": "Body Language · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "身体语言解释依赖情境、个人习惯和文化背景；单个动作通常不足以确定情绪或意图。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "gesture：手势；interpret：理解解释；eye contact：目光接触"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "During a group discussion, Tomas looked away while another student spoke. His partner assumed that he was bored. After the meeting, she asked him about it. Tomas explained that he was looking at the diagram on the wall to follow the explanation. The group agreed to check their interpretations instead of treating one gesture as certain proof of a feeling. Paying attention to both the situation and the person helped them communicate more accurately.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Why did Tomas look away?",
+        "options": [
+          "He was watching the diagram to understand the discussion.",
+          "He had decided to leave the group.",
+          "He wanted the speaker to stop.",
+          "He was certainly bored."
+        ],
+        "answer": 0,
+        "explanation": "本人解释与情境提供证据；不能只凭目光方向确定情绪。"
+      },
+      {
+        "prompt": "Complete: The meaning of a gesture depends ___ its context.",
+        "options": [
+          "with",
+          "for",
+          "on",
+          "by"
+        ],
+        "answer": 2,
+        "explanation": "depend on表示取决于；语境可改变动作的解释。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-working-the-land",
+    "subject": "english",
+    "title": "Working the Land · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "农业话题常涉及条件、比较与可持续利用；看到产量变化，要检查土地、季节和投入是否可比。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "yield：产量；soil：土壤；irrigation：灌溉"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "Two groups grew beans in the school garden. One used a new watering schedule and harvested more beans. Before claiming that the schedule caused the difference, the students compared their plots. The second plot received less sunlight and had been planted a week later. They decided to repeat the trial with similar soil, planting dates and light. The first harvest gave them a question to investigate, not a final answer.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Why was another trial needed?",
+        "options": [
+          "Beans cannot be counted.",
+          "The plots differed in more than the watering schedule.",
+          "Sunlight never affects plants.",
+          "The first group harvested nothing."
+        ],
+        "answer": 1,
+        "explanation": "光照和播种日期不同，无法把产量差异单独归于浇水安排。"
+      },
+      {
+        "prompt": "Complete: The confusing label resulted ___ a misunderstanding.",
+        "options": [
+          "from",
+          "at",
+          "in",
+          "with"
+        ],
+        "answer": 2,
+        "explanation": "result in表示导致某结果；result from表示由某原因造成。这是搭配练习，原短文的产量差异仍需进一步检验原因。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-science-and-scientists",
+    "subject": "english",
+    "title": "Science and Scientists · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "科研报道要区分假设、证据和修订；异常结果可能促使改进方法，不意味着必须隐藏数据。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "hypothesis：假设；repeat：重复；measurement：测量"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "A science club expected darker surfaces to warm faster under a lamp. Most measurements fitted their prediction, but one did not. Instead of deleting it, they checked the equipment and noticed that a thermometer had moved away from the surface. They repeated the measurement with the position controlled and described the problem in their report. The teacher valued the explanation because another group could now understand and repeat the procedure.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Why did the club describe the unusual measurement?",
+        "options": [
+          "To make the report look longer.",
+          "To claim all predictions are correct.",
+          "To avoid checking the equipment.",
+          "To explain the procedure and make the work easier to repeat."
+        ],
+        "answer": 3,
+        "explanation": "报告异常和位置问题，使方法透明且可重复；删掉不合预期的数据不能替代检查。"
+      },
+      {
+        "prompt": "Complete: They repeated the experiment ___ check the result.",
+        "options": [
+          "in order to",
+          "because of",
+          "instead of",
+          "in spite of"
+        ],
+        "answer": 0,
+        "explanation": "in order to后接动词原形，表示目的。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-bridging-cultures",
+    "subject": "english",
+    "title": "Bridging Cultures · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "跨文化适应需要提问、观察和协商；不要把不熟悉的课堂规则直接判断为不友好。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "adapt to：适应；expectation：期待或要求；participate：参与"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "During her first seminar abroad, Qiao waited for the teacher to give a complete explanation. Other students kept asking questions and offering tentative ideas. She initially thought they were interrupting. After talking to the teacher, she learned that discussion was part of the lesson. At the next seminar, she prepared one question and a short example. She began participating without feeling that she had to change every part of her personality.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "What changed Qiao’s understanding?",
+        "options": [
+          "Avoiding all future seminars.",
+          "Talking to the teacher about how the class worked.",
+          "Memorising every classmate’s opinion.",
+          "Deciding questions were always rude."
+        ],
+        "answer": 1,
+        "explanation": "她通过澄清课堂要求理解讨论的作用，而不是把陌生规则直接归为不礼貌。"
+      },
+      {
+        "prompt": "Complete: It took time to adapt ___ the new classroom routine.",
+        "options": [
+          "with",
+          "for",
+          "to",
+          "at"
+        ],
+        "answer": 2,
+        "explanation": "adapt to表示适应，to后接名词或动名词。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-food-and-culture",
+    "subject": "english",
+    "title": "Food and Culture · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "饮食文章可以从食物追踪家庭记忆、交流与变化；一道菜的改良不必被简单判断为失去文化。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "ingredient：原料；recipe：食谱；pass down：传承"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "Jia learned a dumpling recipe from her aunt, who measured ingredients by touch rather than by weight. To share the recipe with friends far away, Jia wrote down approximate amounts and photographed each stage. One friend could not find the same vegetable and tried a local alternative. Jia’s aunt was curious about the result. The recipe connected people through a shared method while leaving room for different places and tastes.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "What does the story suggest about a recipe?",
+        "options": [
+          "It can connect people while allowing thoughtful adaptations.",
+          "It is useful only if nobody writes it down.",
+          "It must use identical ingredients in every place.",
+          "It cannot carry family memories."
+        ],
+        "answer": 0,
+        "explanation": "记录和替代食材使食谱跨地区传播，保留方法同时允许变化。"
+      },
+      {
+        "prompt": "Complete: The recipe was passed ___ from one generation to the next.",
+        "options": [
+          "away",
+          "out of",
+          "into",
+          "down"
+        ],
+        "answer": 3,
+        "explanation": "pass down表示把知识、习俗等传给后代。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-journey-across-a-vast-land",
+    "subject": "english",
+    "title": "Journey Across a Vast Land · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "旅行叙事可沿地点、时间和景观变化展开；比较两个地点时，保留各自观察条件，不把一次见闻概括为全国特点。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "scenery：风景；stretch：延伸；take turns：轮流"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "Two cousins crossed a large country by train. Near the coast, they saw crowded stations and fishing boats. Later, fields and small towns replaced the buildings outside the window. They took turns writing short entries in a travel notebook, adding the place and time to each observation. When friends asked what the whole country was like, the cousins showed the changing entries instead of offering one description. Their route had revealed variety, not every possible landscape.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Why did the cousins record places and times?",
+        "options": [
+          "To prove every place looked alike.",
+          "To avoid describing scenery.",
+          "To connect each observation to its setting.",
+          "To claim they had seen the entire country."
+        ],
+        "answer": 2,
+        "explanation": "观察有地点与时间边界；路线中景观变化说明多样性，不能代表全部地区。"
+      },
+      {
+        "prompt": "Complete: They took turns ___ in the notebook.",
+        "options": [
+          "write",
+          "writing",
+          "written",
+          "to writing"
+        ],
+        "answer": 1,
+        "explanation": "take turns doing表示轮流做某事；也常用take turns to do。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-first-aid",
+    "subject": "english",
+    "title": "First Aid · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "本课训练应急场景中的英语信息表达：分清地点、观察到的情况和说话人的角色。短文不提供医疗操作训练。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "location：位置；describe：描述；trained staff：受训人员"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "At a school safety workshop, students practised reporting a problem clearly. In a role-play, one student had to tell a staff member where an incident had happened and what she could actually see. Her first report contained a long guess about the cause but no location. On the second attempt, she gave the building, room number and a short description. The instructor explained that clear observations were more useful than confident guesses in this communication exercise.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "What improved the second report?",
+        "options": [
+          "Giving a precise location and observable details.",
+          "Guessing the cause more confidently.",
+          "Using the longest possible sentences.",
+          "Leaving out the room number."
+        ],
+        "answer": 0,
+        "explanation": "第二次报告包含位置和可观察情况；本题只考信息传达，不判断医疗处置。"
+      },
+      {
+        "prompt": "Which statement reports an observation rather than a guessed cause?",
+        "options": [
+          "It must have been caused by stress.",
+          "He probably skipped breakfast.",
+          "The cause is certainly obvious.",
+          "The incident happened in Room 204."
+        ],
+        "answer": 3,
+        "explanation": "房间号是可报告的位置事实；其余选项推测原因且缺少证据。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-art",
+    "subject": "english",
+    "title": "Art · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "艺术评论可以描述材料、构图和观看体验，再说明解释依据；作品标题是线索，不能替代对作品细节的观察。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "composition：构图；texture：质感；interpretation：解读"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "An art teacher displayed two paintings of the same street. One used bright colours and small figures; the other used dark tones and placed a single person close to the viewer. Before reading the titles, students described what they noticed. They offered different interpretations and pointed to details supporting them. After seeing the titles, some changed their views. The lesson showed that an interpretation becomes stronger when it explains visible choices rather than merely repeating a label.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "What made the students’ interpretations stronger?",
+        "options": [
+          "Agreeing on one answer immediately.",
+          "Pointing to details in the paintings.",
+          "Ignoring the paintings and reading only titles.",
+          "Knowing which painting cost more."
+        ],
+        "answer": 1,
+        "explanation": "颜色、人物大小和位置是可见依据；解读需解释这些选择。"
+      },
+      {
+        "prompt": "Complete: The dark colours create a sense ___ distance.",
+        "options": [
+          "for",
+          "to",
+          "of",
+          "by"
+        ],
+        "answer": 2,
+        "explanation": "a sense of表示一种……感，如a sense of distance。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-healthy-lifestyle",
+    "subject": "english",
+    "title": "Healthy Lifestyle · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "生活习惯类阅读要区分记录、自我反思与普遍结论；个人一周的体验不能证明所有人都会有同样结果。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "routine：日常安排；keep track of：记录跟踪；reflect on：反思"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "For a writing project, Min kept a diary of how she spent the hour before bedtime. Some evenings she finished homework early; on others she continued checking messages. She noticed that her mornings felt different, but tests, travel and family events also changed that week. In her essay, she described her own observations and a routine she wanted to try. She did not present one short diary as a scientific rule for everyone.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Why did Min limit her conclusion?",
+        "options": [
+          "A diary cannot contain any observations.",
+          "Everyone had exactly the same week.",
+          "Messages were the only changing factor.",
+          "Several factors changed and the record concerned only herself."
+        ],
+        "answer": 3,
+        "explanation": "样本是个人短期记录，且存在其他变化；只能谨慎描述相关体验。"
+      },
+      {
+        "prompt": "Complete: Keeping a diary helps her keep track ___ her routine.",
+        "options": [
+          "of",
+          "from",
+          "with",
+          "at"
+        ],
+        "answer": 0,
+        "explanation": "keep track of表示持续记录或了解某事的变化。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-environmental-protection",
+    "subject": "english",
+    "title": "Environmental Protection · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "环保论证应连接问题、措施与可核对的结果；减少使用、重复利用和分类回收不是同一动作。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "reduce waste：减少废弃物；reuse：重复使用；measure：测量"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "The school café wanted to reduce disposable cups. It first put up a poster, but staff did not know whether it changed behaviour. The student council then counted cups used on comparable school days before and after introducing a reusable-cup station. They also recorded the number of customers. This helped them distinguish a real change in cups per customer from a quiet day with fewer visitors. They planned to continue checking the results.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Why did the students count customers as well as cups?",
+        "options": [
+          "To avoid measuring any change.",
+          "To account for differences in how busy the café was.",
+          "To prove posters never work.",
+          "To replace reusable cups with new posters."
+        ],
+        "answer": 1,
+        "explanation": "总杯数受客流影响，按每位顾客用杯量比较能控制一项明显差异。"
+      },
+      {
+        "prompt": "Which action is an example of reuse?",
+        "options": [
+          "Buying a new cup every day.",
+          "Throwing an unused cup away.",
+          "Using the same washable cup again.",
+          "Counting the number of posters."
+        ],
+        "answer": 2,
+        "explanation": "reuse强调再次使用同一物品，与新购、丢弃或统计不同。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-adversity-and-courage",
+    "subject": "english",
+    "title": "Adversity and Courage · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "困境叙事要找限制条件、调整与选择；勇气可以表现为承认计划失败并寻求支持，而非盲目冒险。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "setback：挫折；resource：资源；seek support：寻求支持"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "A storm cancelled the outdoor exhibition that a youth group had prepared for months. They could not control the weather or afford a new venue. After discussing what was still possible, they photographed the exhibits and arranged a small online event. Several members asked local artists to record short comments. The result was different from their original plan, but visitors could still meet the creators. The group’s courage lay in adapting together, not pretending the setback had never happened.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "How did the group respond to the setback?",
+        "options": [
+          "They denied that the exhibition was cancelled.",
+          "They spent money they did not have on a large venue.",
+          "They adapted the event to the resources available.",
+          "They blamed visitors for the storm."
+        ],
+        "answer": 2,
+        "explanation": "转为线上并邀请录制评论，体现利用现有资源共同调整。"
+      },
+      {
+        "prompt": "Complete: Despite ___ a setback, they continued the project.",
+        "options": [
+          "face",
+          "faced",
+          "to face",
+          "facing"
+        ],
+        "answer": 3,
+        "explanation": "despite是介词，后可接名词或动名词；这里用facing。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-poems",
+    "subject": "english",
+    "title": "Poems · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "诗歌阅读关注意象、声音和留白；解释情绪时引用具体词语，不把“雨”等意象固定等同于一种情感。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "image：意象；line：诗行；contrast：对比"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "In a writing class, students read an original two-line poem: “Rain taps the empty chair; your cup waits by the door.” One reader noticed the repeated idea of absence. Another focused on the cup as a sign of expected return. The teacher asked both to explain which words supported their readings. They agreed that the poem did not state who had left or why. Its small objects invited interpretation without supplying a complete story.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Which detail most directly supports the idea of absence?",
+        "options": [
+          "The empty chair.",
+          "The name of the teacher.",
+          "A description of a journey.",
+          "The date of the class."
+        ],
+        "answer": 0,
+        "explanation": "empty chair直接表现无人占据的位置；不能编造谁离开或离开的原因。"
+      },
+      {
+        "prompt": "Which statement stays within the poem’s evidence?",
+        "options": [
+          "The missing person left exactly ten years ago.",
+          "The objects suggest absence or waiting.",
+          "The poem names the person who left.",
+          "The speaker has certainly moved to another country."
+        ],
+        "answer": 1,
+        "explanation": "诗句提供空椅和等待的杯子，未提供具体身份、时间或国家。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-science-fiction",
+    "subject": "english",
+    "title": "Science Fiction · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "科幻阅读需分清虚构设定与现实论断；分析技术设定如何改变人物选择，而不把小说规则当作科学事实。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "fictional：虚构的；consequence：后果；assumption：假定"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "In a fictional town, a machine could show people one possible result of a decision. A student used it before every small choice and soon became afraid to decide anything without it. When the machine stopped working, she asked friends for advice and accepted that no choice came with complete certainty. The story never explained how the machine worked. Its central question concerned dependence on prediction rather than a real scientific invention.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "What issue does the story mainly explore?",
+        "options": [
+          "How to build a working prediction machine.",
+          "Why every prediction must come true.",
+          "Which metal is used in the machine.",
+          "Dependence on predictions when making choices."
+        ],
+        "answer": 3,
+        "explanation": "故事着重人物依赖与恢复决策，机器是虚构设定，并非可实施的科学说明。"
+      },
+      {
+        "prompt": "Complete: The character becomes dependent ___ the machine.",
+        "options": [
+          "at",
+          "of",
+          "on",
+          "by"
+        ],
+        "answer": 2,
+        "explanation": "dependent on表示依赖；与independent of的搭配不同。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-iconic-attractions",
+    "subject": "english",
+    "title": "Iconic Attractions · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "地标介绍要把辨识度与地方生活联系起来；著名景点可以是入口，但不能代表当地所有经验。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "landmark：地标；recognisable：易辨认的；beyond：超出"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "Visitors often recognised the city by its tall clock tower. For a student guidebook, Bo began with the tower but added a market, a public garden and a neighbourhood workshop. Residents told him that these ordinary places shaped their daily lives. His guide explained how the tower became a symbol while inviting readers to explore beyond it. A recognisable landmark helped people begin a visit; it did not tell the whole story of the city.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Why did Bo include ordinary places?",
+        "options": [
+          "To show parts of local life beyond the famous symbol.",
+          "To claim the tower did not exist.",
+          "To prevent visitors from exploring.",
+          "To replace all residents’ opinions with one photograph."
+        ],
+        "answer": 0,
+        "explanation": "市场、公园和作坊补充居民日常经验，说明地标不能概括整座城市。"
+      },
+      {
+        "prompt": "Complete: The tower is known ___ its unusual shape.",
+        "options": [
+          "as",
+          "to",
+          "for",
+          "from"
+        ],
+        "answer": 2,
+        "explanation": "be known for表示因某特征而出名；be known as表示以某身份著称。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-sea-exploration",
+    "subject": "english",
+    "title": "Sea Exploration · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "探索报道要区分观察工具、覆盖范围与推论；一次航行或一张图像不能代表整片海域。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "sample：样本；remote：远程的；survey：调查"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "A research team used a remotely operated vehicle to photograph a small area of the seabed. The images revealed objects that were difficult to see from the ship. In their report, the team marked the route and depth of each photograph. They avoided claiming that the same features covered the entire ocean. Additional surveys might reveal similar patterns or important differences. Better tools improved observation, but the limits of the sample still mattered.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Why did the report mark the route and depth?",
+        "options": [
+          "To make the photographs less useful.",
+          "To show the conditions and limits of the observations.",
+          "To prove every part of the ocean is identical.",
+          "To replace images with guesses."
+        ],
+        "answer": 1,
+        "explanation": "路线和深度界定取样范围；不能把局部观察直接推广到整个海洋。"
+      },
+      {
+        "prompt": "Complete: The team carried ___ a survey of the seabed.",
+        "options": [
+          "on to",
+          "off",
+          "away",
+          "out"
+        ],
+        "answer": 3,
+        "explanation": "carry out表示实施、开展，如carry out a survey。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-sharing",
+    "subject": "english",
+    "title": "Sharing · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "志愿服务主题要先理解实际需求，再评估帮助方式；受助者意见与持续效果比活动照片更能说明价值。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "volunteer：志愿者；need：需求；in response to：回应"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "A volunteer group planned to donate books to a community centre. Before collecting them, they asked the centre what visitors needed. The answer was not simply more books: many existing ones were difficult to find. Volunteers helped organise shelves, created clear labels and collected a smaller selection of requested titles. Later, they asked staff whether the changes were useful. Listening changed the project from giving what was available to responding to a specific need.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "What changed the volunteers’ original plan?",
+        "options": [
+          "The desire to take more photographs.",
+          "A rule against all donations.",
+          "Information about what the centre actually needed.",
+          "The discovery that nobody used books."
+        ],
+        "answer": 2,
+        "explanation": "中心反馈指出查找困难和具体书目需求，因此整理与定向补充比盲目捐书合适。"
+      },
+      {
+        "prompt": "Complete: The project was changed in response ___ the centre’s needs.",
+        "options": [
+          "to",
+          "for",
+          "at",
+          "with"
+        ],
+        "answer": 0,
+        "explanation": "in response to表示回应某事或根据反馈采取行动。"
+      }
+    ]
+  },
+  {
+    "id": "en-theme-launching-your-career",
+    "subject": "english",
+    "title": "Launching Your Career · 主题阅读与表达",
+    "version": 1,
+    "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+    "sections": [
+      {
+        "title": "怎样学这个主题",
+        "body": "职业规划要把兴趣、能力和实际体验结合；一次体验能修正认识，但不必被当作终身选择。"
+      },
+      {
+        "title": "关键词与搭配",
+        "body": "career：职业生涯；qualification：资格；transferable skill：可迁移技能"
+      },
+      {
+        "title": "原创主题短文",
+        "body": "Before choosing a university course, Yan interviewed a designer and spent a day observing a workshop. He had imagined that the job involved drawing alone. He discovered that it also required discussing budgets, listening to users and revising ideas with a team. He wrote down which tasks interested him and which skills he needed to develop. The visit did not decide his entire future, but it gave him better questions to ask about possible careers.",
+        "lang": "en"
+      },
+      {
+        "title": "读完再解释",
+        "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "What was the main value of Yan’s visit?",
+        "options": [
+          "It guaranteed a job without further study.",
+          "It gave him a more realistic understanding of the work.",
+          "It proved all designers work alone.",
+          "It removed the need to develop skills."
+        ],
+        "answer": 1,
+        "explanation": "观察揭示沟通、预算和协作等实际任务，使职业理解更完整；没有保证就业或终身决定。"
+      },
+      {
+        "prompt": "Which skill from the passage is transferable across many jobs?",
+        "options": [
+          "Using one employer’s exact door code.",
+          "Remembering one workshop’s address.",
+          "Listening carefully to users and colleagues.",
+          "Knowing only one desk’s position."
+        ],
+        "answer": 2,
+        "explanation": "倾听和协作可在不同工作场景中使用，是可迁移技能；其他选项局限于特定地点。"
+      }
+    ]
+  }
+]

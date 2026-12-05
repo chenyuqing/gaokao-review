@@ -1,0 +1,162 @@
+[
+  {
+    "path": "shared/textbook-guide.js",
+    "bytes": 8128,
+    "sha256": "42a5bf1a9a7ebdcdc2c6577c91a60762661cd95b3c7c30b6d218926fdf47c3a2"
+  },
+  {
+    "path": "shared/textbook-guide.css",
+    "bytes": 4699,
+    "sha256": "89c01416774c7cdb6ff7192baf753823194327852fd69a12d3626d5e4973318e"
+  },
+  {
+    "path": "curriculum/textbook/chinese.json",
+    "bytes": 13556,
+    "sha256": "3e36977d746bae63b1db51095a0519b8a74669f32905f893e39f57c0f4dd2b50"
+  },
+  {
+    "path": "curriculum/textbook/math.json",
+    "bytes": 25920,
+    "sha256": "4a06909d4bd906952ba1375dccf210fd12eaf9df5e5a9d2d70599001bfc99874"
+  },
+  {
+    "path": "curriculum/textbook/chemistry.json",
+    "bytes": 17618,
+    "sha256": "1aa4505a6fdf593b3c11be6339f19585112061b441fc802b68646838325e574c"
+  },
+  {
+    "path": "curriculum/textbook/english.json",
+    "bytes": 33791,
+    "sha256": "a2076b13a59a1d9d1681558afaacc8535ee99721f3a90daf02e482284896664a"
+  },
+  {
+    "path": "curriculum/textbook/biology.json",
+    "bytes": 18419,
+    "sha256": "c26b524b336cf085194d2a7a6851d401f00cdec72d8770241e8670393f1357b9"
+  },
+  {
+    "path": "curriculum/textbook/physics.json",
+    "bytes": 20724,
+    "sha256": "2a7dcfb9784b709ef5139376cb3d96d68b6f7fc2853ea75cd9de679bc9411039"
+  },
+  {
+    "path": "curriculum/textbook/lessons/english-themes.json",
+    "bytes": 79558,
+    "sha256": "ae96f413749df083a8f1a96b77c2aa932b67d24f2c4e64507d6b0216f08f6c86"
+  },
+  {
+    "path": "curriculum/textbook/lessons/subject-gaps.json",
+    "bytes": 27572,
+    "sha256": "48572ade232bac80216bd0bc7872ff4c649b56e0852f8ef2a79b783521429085"
+  },
+  {
+    "path": "curriculum/textbook/lessons/english-writing.json",
+    "bytes": 117903,
+    "sha256": "e8e79cd0db9767248576edfdfee8e92bf611a437092e872498f55e8c3dc2728a"
+  },
+  {
+    "path": "math-app/textbook-data.js",
+    "bytes": 56681,
+    "sha256": "1043d291b4e3f4da46e5a805f05f52c9dc00871e23bd4af0a1fb9d1692cd55cc"
+  },
+  {
+    "path": "math-app/textbook-guide.js",
+    "bytes": 8128,
+    "sha256": "42a5bf1a9a7ebdcdc2c6577c91a60762661cd95b3c7c30b6d218926fdf47c3a2"
+  },
+  {
+    "path": "math-app/textbook-guide.css",
+    "bytes": 4699,
+    "sha256": "89c01416774c7cdb6ff7192baf753823194327852fd69a12d3626d5e4973318e"
+  },
+  {
+    "path": "physics-app/textbook-data.js",
+    "bytes": 46849,
+    "sha256": "59ca186240f6fab2cc7ca65c6a40f6be2c45066e3ed4c10b6445e87f9558c0fe"
+  },
+  {
+    "path": "physics-app/textbook-guide.js",
+    "bytes": 8128,
+    "sha256": "42a5bf1a9a7ebdcdc2c6577c91a60762661cd95b3c7c30b6d218926fdf47c3a2"
+  },
+  {
+    "path": "physics-app/textbook-guide.css",
+    "bytes": 4699,
+    "sha256": "89c01416774c7cdb6ff7192baf753823194327852fd69a12d3626d5e4973318e"
+  },
+  {
+    "path": "biology-app/textbook-data.js",
+    "bytes": 41075,
+    "sha256": "d36f4148b1f5eb7e3d22744bbb0090565ca0877f3d1d25bd984e5bbf08399413"
+  },
+  {
+    "path": "biology-app/textbook-guide.js",
+    "bytes": 8128,
+    "sha256": "42a5bf1a9a7ebdcdc2c6577c91a60762661cd95b3c7c30b6d218926fdf47c3a2"
+  },
+  {
+    "path": "biology-app/textbook-guide.css",
+    "bytes": 4699,
+    "sha256": "89c01416774c7cdb6ff7192baf753823194327852fd69a12d3626d5e4973318e"
+  },
+  {
+    "path": "chinese-app/textbook-data.js",
+    "bytes": 24653,
+    "sha256": "f082bb1202dd368ad6ab69302374a9d80d4f29825781c0fed0292db2c02f3211"
+  },
+  {
+    "path": "chinese-app/textbook-guide.js",
+    "bytes": 8128,
+    "sha256": "42a5bf1a9a7ebdcdc2c6577c91a60762661cd95b3c7c30b6d218926fdf47c3a2"
+  },
+  {
+    "path": "chinese-app/textbook-guide.css",
+    "bytes": 4699,
+    "sha256": "89c01416774c7cdb6ff7192baf753823194327852fd69a12d3626d5e4973318e"
+  },
+  {
+    "path": "english-app/textbook-data.js",
+    "bytes": 289785,
+    "sha256": "b0556e03639d6d8e6d59a26487b3ca6b02b548ff22dabd29edce0df5e56cabee"
+  },
+  {
+    "path": "english-app/textbook-guide.js",
+    "bytes": 8128,
+    "sha256": "42a5bf1a9a7ebdcdc2c6577c91a60762661cd95b3c7c30b6d218926fdf47c3a2"
+  },
+  {
+    "path": "english-app/textbook-guide.css",
+    "bytes": 4699,
+    "sha256": "89c01416774c7cdb6ff7192baf753823194327852fd69a12d3626d5e4973318e"
+  },
+  {
+    "path": "english-vocab-app/textbook-data.js",
+    "bytes": 104881,
+    "sha256": "2261030173b78701dbce022901eb7cbbf39191fe6f2cc54485ed1274f66d2d35"
+  },
+  {
+    "path": "english-vocab-app/textbook-guide.js",
+    "bytes": 8128,
+    "sha256": "42a5bf1a9a7ebdcdc2c6577c91a60762661cd95b3c7c30b6d218926fdf47c3a2"
+  },
+  {
+    "path": "english-vocab-app/textbook-guide.css",
+    "bytes": 4699,
+    "sha256": "89c01416774c7cdb6ff7192baf753823194327852fd69a12d3626d5e4973318e"
+  },
+  {
+    "path": "chemistry-app/互动复习/textbook-data.js",
+    "bytes": 40637,
+    "sha256": "7a095902265002aeaddd3d7c210f601042b558b08df06fc5a2ce081fa04da419"
+  },
+  {
+    "path": "chemistry-app/互动复习/textbook-guide.js",
+    "bytes": 8128,
+    "sha256": "42a5bf1a9a7ebdcdc2c6577c91a60762661cd95b3c7c30b6d218926fdf47c3a2"
+  },
+  {
+    "path": "chemistry-app/互动复习/textbook-guide.css",
+    "bytes": 4699,
+    "sha256": "89c01416774c7cdb6ff7192baf753823194327852fd69a12d3626d5e4973318e"
+  }
+]

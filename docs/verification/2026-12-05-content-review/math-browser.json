@@ -1,0 +1,52 @@
+{
+  "subject": "math",
+  "mobile": {
+    "width": 390,
+    "height": 844
+  },
+  "firstLessonChecks": [
+    "incomplete submit blocked",
+    "wrong answers explained",
+    "changed choices clear feedback",
+    "correct retry passed",
+    "search preserved result"
+  ],
+  "results": [
+    {
+      "id": "math-topic-isomorphic",
+      "title": "拓展：指对同构",
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "viewport": 390,
+      "width": 390
+    },
+    {
+      "id": "math-topic-three-cosines",
+      "title": "拓展：三余弦定理",
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "viewport": 390,
+      "width": 390
+    },
+    {
+      "id": "math-topic-apollonius",
+      "title": "拓展：阿氏圆",
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "viewport": 390,
+      "width": 390
+    },
+    {
+      "id": "math-topic-conic-directrix",
+      "title": "拓展：圆锥曲线第二定义",
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "viewport": 390,
+      "width": 390
+    }
+  ]
+}

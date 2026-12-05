@@ -14,8 +14,8 @@ test('previously broad links now open dedicated lessons with explicit scope for 
   ['math','球的切接',['sphere-contact']],['math','拓展：柯西不等式',['cauchy']],['math','拓展：斐波那契数列',['fibonacci']],
   ['physics','变轨与双星',['orbit-transfer','binary-stars']],['biology','生态工程',['ecological-engineering']],['biology','拓展：光呼吸与不同碳固定途径',['photorespiration-pathways']]
  ]){const t=find(s,title);assert.deepEqual(t.links.map(l=>l.id),ids);assert(t.coverageNote.length>15);}
- assert.match(find('physics','天体运动与相对论简介').coverageNote,/相对论.*尚未/);
- assert.match(find('biology','DNA粗提取、PCR与电泳').coverageNote,/粗提取.*尚未/);
+ assert.equal(find('physics','天体运动与相对论简介').lesson.id,'physics-topic-relativity');
+ assert.equal(find('biology','DNA粗提取、PCR与电泳').lesson.id,'biology-topic-dna-extraction');
  const G=load('shared/textbook-guide.js'),d=structuredClone(load('physics-app/textbook-data.js'));
  d.chapters[0].topics[0].coverageNote='<img src=x onerror=alert(1)>范围测试';
  const html=G.results(d,'范围测试');assert.match(html,/找到 1 项/);assert.match(html,/本条学习范围/);assert(!html.includes('<img'));assert.match(html,/&lt;img/);

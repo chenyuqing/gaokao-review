@@ -231,7 +231,8 @@
           ],
           "kind": "目录专题",
           "works": [],
-          "coverageNote": "当前卡片只讲硫酸根检验；浓硫酸性质及硫元素转化体系尚未补齐。"
+          "coverageNote": "本条新增专讲：硫酸与硫的转化：酸性、氧化性和价态守恒。理论讲解与配平自测；仅讨论题设反应条件，不提供实际制取气体或浓酸演示操作。",
+          "lessonId": "chemistry-topic-sulfuric-acid"
         },
         {
           "title": "氮及其氧化物",

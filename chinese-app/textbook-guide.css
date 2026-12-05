@@ -26,3 +26,22 @@
 .tb-source{display:block;margin-top:8px;font-size:11px;color:#667e72}
 .tb-chapter li .tb-note{margin:8px 0}
 @media(prefers-color-scheme:dark){.tb-guide{color-scheme:light}}
+.tb-guide .tb-coverage{margin:12px 18px;padding:10px 12px;background:#e8f2ec;border-radius:8px;font-size:13px;line-height:1.7}
+.tb-lesson{margin:14px 0;border:1px solid #a7c9b8;border-radius:10px;background:#fff}
+.tb-guide .tb-lesson>summary{padding:14px 12px;min-height:48px;font-weight:700;font-size:14px;line-height:1.6;cursor:pointer;color:#14563d}
+.tb-lesson article{padding:0 12px 12px;min-width:0}
+.tb-lesson h3{font-size:18px;line-height:1.6;margin:10px 0;overflow-wrap:anywhere}
+.tb-lesson h4{font-size:14px;line-height:1.7;margin:20px 0 6px}
+.tb-lesson section>p{font-size:14px;line-height:1.9;white-space:pre-line;overflow-wrap:anywhere;margin:6px 0}
+.tb-lesson section>p[lang=en]{font-size:16px;line-height:1.85}
+.tb-guide .tb-quiz{display:block;margin-top:24px;padding-top:6px;border-top:1px solid #dce9e2}
+.tb-guide .tb-quiz fieldset{display:block;min-width:0;margin:20px 0;padding:0;border:0}
+.tb-guide .tb-quiz legend{font-size:14px;font-weight:700;line-height:1.75;padding:0;margin-bottom:10px;white-space:normal;overflow-wrap:anywhere}
+.tb-guide .tb-choice{display:flex;gap:9px;align-items:flex-start;box-sizing:border-box;border:1px solid #d0ddd6;border-radius:8px;padding:11px 10px;margin:7px 0;background:#fafcfb;color:#173b32;font:inherit;font-size:14px;line-height:1.7;cursor:pointer}
+.tb-guide .tb-choice input{appearance:auto;-webkit-appearance:radio;flex:0 0 18px;width:18px;height:18px;min-height:0;padding:0;margin:4px 0 0;accent-color:#1b6a4b}
+.tb-guide .tb-choice span{min-width:0;overflow-wrap:anywhere}
+.tb-guide .tb-check{display:block;width:100%;min-height:48px;padding:12px;border:0;border-radius:8px;background:#1c6147;color:white;font:inherit;font-weight:700;cursor:pointer}
+.tb-feedback{padding:12px;margin:12px 0;border-left:3px solid #b7772e;background:#fff6e9;font-size:13px;line-height:1.8;overflow-wrap:anywhere}
+.tb-feedback.is-correct{border-color:#23724e;background:#edf6f0}
+.tb-feedback p{margin:6px 0 0}
+.tb-result{font-size:13px;line-height:1.7;margin:10px 0;color:#315e49}

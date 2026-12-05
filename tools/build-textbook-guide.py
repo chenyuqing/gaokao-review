@@ -17,11 +17,28 @@ apps={s:ROOT/(s+'-app') for s in ['math','physics','biology','chinese','english'
 apps['chemistry']=ROOT/'chemistry-app/互动复习'
 js="""const fs=require('fs'),vm=require('vm');const out={};for(const s of ['math','physics','biology','chinese','english']){const c=require('./'+s+'-app/'+(s==='math'?'learning-content':'content')+'.js');out[s]=Object.fromEntries((c.nodes||c.grammar).map(n=>[n.id,n.title]));}const b={};vm.createContext(b);vm.runInContext(fs.readFileSync('chemistry-app/互动复习/cards.js','utf8')+';globalThis.cardsData=cards;',b);out.chemistry=Object.fromEntries(b.cardsData.map(n=>[n.id,n.name]));console.log(JSON.stringify(out));"""
 labels=json.loads(subprocess.check_output(['node','-e',js],cwd=ROOT,text=True))
+lessons={}
+for file in sorted((ROOT/'curriculum/textbook/lessons').glob('*.json')):
+ for lesson in json.loads(file.read_text()):
+  assert lesson['id'] not in lessons, 'Duplicate textbook lesson'
+  assert lesson['title'] and lesson['scope'] and len(lesson['sections'])>=2
+  assert all(section['title'] and section['body'] for section in lesson['sections'])
+  assert len(lesson['checks'])>=2 and lesson['version']>=1
+  for check in lesson['checks']:
+   assert check['prompt'] and check['explanation'] and len(set(check['options']))==len(check['options'])>=3
+   assert type(check['answer']) is int and 0<=check['answer']<len(check['options'])
+  lessons[lesson['id']]=lesson
+used=set()
 for subject,app in apps.items():
  data=json.loads((ROOT/f'curriculum/textbook/{subject}.json').read_text())
  for chapter in data['chapters']:
   for topic in chapter['topics']:
    topic['links']=[dict(id=id,label=labels[subject][id]) for id in topic['nodeIds']]
+   if topic.get('lessonId'):
+    lesson=lessons[topic['lessonId']]
+    assert lesson['subject']==subject
+    topic['lesson']=lesson
+    used.add(lesson['id'])
    reference=(Path(data['sourceDirectory'])/(topic.get('image') or chapter['image'])).as_posix()
    assert reference in sources,f'Unreviewed photo reference: {reference}'
  def emit(target,content):
@@ -30,6 +47,7 @@ for subject,app in apps.items():
  emit(app,data)
  if subject=='english':
   data['subject']='vocab';data['chapters']=data['chapters'][:7]
-  data['limitations']='本书词汇背诵本、默写本是另册，当前目录照片没有具体单词表。下面仅列教材主题；本App现有练习组是词库分批安排，不代表这36个教材单元。'
+  data['limitations']='下面36个单元提供原创主题短文、表达讲解与自测，不是教材原文或指定词表。本书词汇背诵本、默写本是另册，当前照片未给出具体词表；原有词库练习组不代表这36个教材单元。'
   emit(ROOT/'english-vocab-app',data)
+assert used==set(lessons),f'Unlinked textbook lessons: {set(lessons)-used}'
 print('Built textbook guides for seven apps')

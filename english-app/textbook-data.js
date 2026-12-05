@@ -5,7 +5,7 @@
   "sourceDirectory": "contents-textbook/03-english",
   "reviewedAt": "2026-12-05",
   "basis": "用户提供的复习书封面及目录照片，已逐页核对。页码指这本复习书，不是App内旧PDF的页码。",
-  "limitations": "7册36单元含Welcome Unit。单元列表是主题索引，尚未提供另册的课标词汇背诵本与默写本，不能据此认定现有词库就是本书词表。语法专题可进入原创讲解和练习；广东英语总分设置保留150分。",
+  "limitations": "目录中36个单元和75条写作条目可直接学习原创短课与自测；不是教材原文或指定词表。22条语法目录可进入对应基础语法课，不代表整本复习书逐题覆盖。",
   "chapters": [
     {
       "id": "english-01",
@@ -19,7 +19,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-welcome-unit",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-welcome-unit",
+            "subject": "english",
+            "title": "Welcome Unit · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "自我介绍要说明身份、兴趣和具体期待；阅读时区分人物一开始的担心与后来采取的行动。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "introduce oneself：自我介绍；feel nervous：感到紧张；take part in：参加"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "On her first morning at a new school, Lin worried that everyone already had friends. During the welcome activity, students introduced a hobby instead of listing their exam results. Lin said that she enjoyed drawing maps. A classmate asked her to design a map for the school visitors. By lunchtime, they had agreed to work together. Lin still did not know every classroom, but she now had someone to ask.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What helped Lin make a connection?",
+                "options": [
+                  "Showing her exam results.",
+                  "Sharing an interest in drawing maps.",
+                  "Knowing every classroom.",
+                  "Avoiding the welcome activity."
+                ],
+                "answer": 1,
+                "explanation": "她介绍画地图的兴趣，同学因此邀请她合作。成绩和熟悉教室都不是建立联系的原因。"
+              },
+              {
+                "prompt": "Which sentence introduces an interest naturally?",
+                "options": [
+                  "I interested drawing.",
+                  "I enjoy draw maps.",
+                  "I am interested in drawing maps.",
+                  "I enjoy to drawing maps."
+                ],
+                "answer": 2,
+                "explanation": "be interested in后接名词或动名词；也可说I enjoy drawing maps。"
+              }
+            ]
+          }
         },
         {
           "title": "Teenage Life",
@@ -27,7 +78,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-teenage-life",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-teenage-life",
+            "subject": "english",
+            "title": "Teenage Life · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "提出建议前先说清目标和时间限制；阅读选择类文章时，找决定背后的理由，不把“更热门”当作唯一依据。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "balance：平衡；sign up for：报名参加；make a choice：作选择"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "Kai wanted to join both the drama club and the football team. Their meetings were on the same afternoon. Instead of signing up immediately, he watched a rehearsal and talked to the coach. He discovered that the drama club needed someone to build scenery, which matched his interest in design. He chose drama for this term and kept playing football with friends at weekends. Choosing one activity did not mean giving up every other interest.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Why did Kai choose the drama club?",
+                "options": [
+                  "It required no time.",
+                  "His friends all chose it.",
+                  "It offered a role connected to design.",
+                  "Football was forbidden at weekends."
+                ],
+                "answer": 2,
+                "explanation": "build scenery与interest in design直接对应；文中没有说戏剧更轻松或所有朋友都参加。"
+              },
+              {
+                "prompt": "Complete: Kai signed up ___ the drama club.",
+                "options": [
+                  "for",
+                  "with",
+                  "at",
+                  "from"
+                ],
+                "answer": 0,
+                "explanation": "sign up for an activity表示报名参加活动；for后接报名对象。"
+              }
+            ]
+          }
         },
         {
           "title": "Travelling Around",
@@ -35,7 +137,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-travelling-around",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-travelling-around",
+            "subject": "english",
+            "title": "Travelling Around · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "行程表达要交代时间、地点与理由；比较旅行方案时，同时检查开放时间、交通和可调整空间。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "itinerary：行程；reservation：预订；within walking distance：步行可达"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "Mei planned a one-day visit to a riverside town. Her first plan included five museums, but she checked their opening hours and found that two closed on Mondays. She replaced them with a walk through the old market. She also left an hour between the train arrival and her first reservation. When the train was delayed, she shortened the walk rather than missing the booked visit. The extra time made the plan useful.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What made Mei’s plan flexible?",
+                "options": [
+                  "Booking every minute.",
+                  "Ignoring museum hours.",
+                  "Visiting only on Mondays.",
+                  "Leaving time between activities."
+                ],
+                "answer": 3,
+                "explanation": "预留时间使列车延误时仍能调整；flexible强调有调整余地。"
+              },
+              {
+                "prompt": "Which sentence describes an arranged future trip?",
+                "options": [
+                  "We are taking the train tomorrow.",
+                  "We took the train tomorrow.",
+                  "We have took the train tomorrow.",
+                  "We taking the train tomorrow."
+                ],
+                "answer": 0,
+                "explanation": "现在进行时可表达已安排好的将来活动；这里由tomorrow明确时间。"
+              }
+            ]
+          }
         },
         {
           "title": "Sports and Fitness",
@@ -43,7 +196,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-sports-and-fitness",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-sports-and-fitness",
+            "subject": "english",
+            "title": "Sports and Fitness · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "体育叙事常用“困难—调整—进步”展开；区分个人进步与比赛名次，评价必须回到文本目标。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "personal best：个人最好成绩；pace：节奏；keep a record：做记录"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "At the school running club, the coach asked students to record their own times rather than compare themselves with the fastest runner. Jun began too quickly and usually stopped halfway. After watching his records, he tried a steadier pace. A month later, he finished the same route without stopping, although he was still near the back of the group. For Jun, completing the route was the most useful sign of progress.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Which result best shows Jun’s progress?",
+                "options": [
+                  "He finished without stopping.",
+                  "He became the fastest runner.",
+                  "He stopped keeping records.",
+                  "He chose a shorter route."
+                ],
+                "answer": 0,
+                "explanation": "题干比较同一路线；完成且不停下是文中明确的个人目标变化，不等于排名第一。"
+              },
+              {
+                "prompt": "Complete: Compare your result ___ your earlier record.",
+                "options": [
+                  "to doing",
+                  "with",
+                  "for",
+                  "at"
+                ],
+                "answer": 1,
+                "explanation": "compare A with B表示把A与B作比较；这里比较本次结果和早先记录。"
+              }
+            ]
+          }
         },
         {
           "title": "Natural Disasters",
@@ -51,7 +255,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-natural-disasters",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-natural-disasters",
+            "subject": "english",
+            "title": "Natural Disasters · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "灾害报道要辨认时间顺序、信息来源与行动结果；传言和经过核实的消息不能作为同等证据。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "warning：预警；verify：核实；temporary shelter：临时安置点"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "After heavy rain, a photograph of a flooded bridge spread through a town’s student chat group. Some students assumed that their bus route was blocked. Nora noticed that the picture had no date. She checked the transport authority’s current notice and learned that the photograph came from another town the previous year. She shared the official notice with her classmates. The incident showed why a dramatic image needs a place, a date and a reliable source.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Why was the photograph misleading?",
+                "options": [
+                  "It had too many colours.",
+                  "It was taken at their school.",
+                  "It showed another place and time.",
+                  "It came from the current transport notice."
+                ],
+                "answer": 2,
+                "explanation": "照片真实也可能被错误地用于当前事件；地点、时间与本次行程不对应。"
+              },
+              {
+                "prompt": "Which word best completes: Check a reliable ___ before sharing the warning.",
+                "options": [
+                  "decoration",
+                  "source",
+                  "prize",
+                  "journey"
+                ],
+                "answer": 1,
+                "explanation": "source指信息来源；reliable source是可靠来源，不是照片的视觉效果。"
+              }
+            ]
+          }
         },
         {
           "title": "Languages Around the World",
@@ -59,7 +314,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-languages-around-the-world",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-languages-around-the-world",
+            "subject": "english",
+            "title": "Languages Around the World · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "学习语言要留意词义受语境和使用者影响；推断生词时结合前后解释，不把逐词直译当作唯一方法。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "context：语境；expression：表达；ask for clarification：请求澄清"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "During an online exchange, Eva heard a partner say that a task was a piece of cake. She looked at the instructions and found no mention of food. Instead of translating each word separately, she asked what the expression meant. Her partner explained that the task was easy. Later, Eva kept a notebook with each new expression, its meaning and a short example. The examples helped her decide when an expression would fit.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What did Eva learn to record?",
+                "options": [
+                  "Only the spelling.",
+                  "Expressions together with meaning and context.",
+                  "Every sentence without understanding it.",
+                  "Pictures of food only."
+                ],
+                "answer": 1,
+                "explanation": "她记录表达、意思和例句，例句提供使用情境。a piece of cake在文中不是食品。"
+              },
+              {
+                "prompt": "In this passage, “a piece of cake” means ___.",
+                "options": [
+                  "a simple task",
+                  "a cooking lesson",
+                  "an expensive gift",
+                  "a surprising mistake"
+                ],
+                "answer": 0,
+                "explanation": "同伴明确解释为easy；应采用语境中的惯用义。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -75,7 +381,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-cultural-heritage",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-cultural-heritage",
+            "subject": "english",
+            "title": "Cultural Heritage · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "文化遗产文章常讨论保存与利用的关系；用具体保护方式支持判断，避免把“不能触摸”理解为“不让人了解”。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "preserve：保护保存；fragile：易损的；replica：复制品"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "A small museum owned a fragile wooden model of an old bridge. Visitors wanted to touch it to understand how its parts fitted together, but repeated handling could damage it. The museum made a sturdy replica and placed it beside the original. Visitors could assemble the replica while the old model remained behind glass. Labels explained which object was original and which was new. The solution supported learning without hiding the difference between them.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Why did the museum make a replica?",
+                "options": [
+                  "To sell the original secretly.",
+                  "To make both objects look equally old.",
+                  "To avoid explaining the bridge.",
+                  "To allow hands-on learning while protecting the original."
+                ],
+                "answer": 3,
+                "explanation": "复制品承担操作教学，原物得到保护；标签还明确区分两者。"
+              },
+              {
+                "prompt": "Which word describes the original model?",
+                "options": [
+                  "unbreakable",
+                  "digital",
+                  "fragile",
+                  "disposable"
+                ],
+                "answer": 2,
+                "explanation": "fragile表示易损的，正是不能反复触摸原物的原因。"
+              }
+            ]
+          }
         },
         {
           "title": "Wildlife Protection",
@@ -83,7 +440,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-wildlife-protection",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-wildlife-protection",
+            "subject": "english",
+            "title": "Wildlife Protection · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "保护类阅读要区分观察记录、原因推测与效果结论；采取措施后仍需比较数据，不能只凭愿望认定有效。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "habitat：栖息地；observe：观察；disturb：打扰"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "Students noticed that fewer birds rested beside a busy path during lunchtime. They counted birds from the same place on several quiet and busy days. Their records suggested that noise might matter, but weather also differed. The group proposed a quiet zone and continued recording both weather and visitor numbers. They did not announce that the problem had been solved after one good day. Their teacher praised the careful comparison more than the attractive poster.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Why did the students keep recording weather?",
+                "options": [
+                  "To replace all bird counts.",
+                  "Because it might also affect the observations.",
+                  "To prove noise never matters.",
+                  "Because a poster requires it."
+                ],
+                "answer": 1,
+                "explanation": "天气也随观察日变化，属于可能影响结果的因素；必须避免把全部差异归因于噪声。"
+              },
+              {
+                "prompt": "Complete: Please avoid ___ the birds.",
+                "options": [
+                  "disturb",
+                  "to disturb",
+                  "disturbing",
+                  "disturbed"
+                ],
+                "answer": 2,
+                "explanation": "avoid后通常接动名词作宾语，表示避免做某事。"
+              }
+            ]
+          }
         },
         {
           "title": "The Internet",
@@ -91,7 +499,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-the-internet",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-the-internet",
+            "subject": "english",
+            "title": "The Internet · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "网络观点要看证据与抽样范围；点赞数代表传播或关注，不能自动证明内容正确。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "claim：说法；evidence：证据；privacy：隐私"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "A popular post claimed that every student preferred digital textbooks. It showed a poll from a technology fan group. Rui noticed that the poll had not included students outside that group. For a class report, she invited classmates with different reading habits to respond and described how many had answered. Her results were mixed. She explained the limits of her small survey instead of calling it proof of what all students wanted.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What was the main weakness of the original poll?",
+                "options": [
+                  "It asked a group that might not represent all students.",
+                  "It had a title.",
+                  "It was read online.",
+                  "It included any numbers at all."
+                ],
+                "answer": 0,
+                "explanation": "技术爱好者群体可能有选择偏差，不能据此推出所有学生的偏好。"
+              },
+              {
+                "prompt": "Which phrase makes the most cautious conclusion?",
+                "options": [
+                  "Every student must agree.",
+                  "This proves all readers are identical.",
+                  "No further evidence is needed.",
+                  "Among the students who responded…"
+                ],
+                "answer": 3,
+                "explanation": "限定为参与调查的人，符合实际样本范围，不夸大到全部学生。"
+              }
+            ]
+          }
         },
         {
           "title": "History and Traditions",
@@ -99,7 +558,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-history-and-traditions",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-history-and-traditions",
+            "subject": "english",
+            "title": "History and Traditions · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "历史说明要区分不同年代的功能，沿时间标记梳理变化；保存旧称并不意味着建筑一直用途相同。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "formerly：从前；tradition：传统；serve as：用作"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "The building beside the square is still called the Old Station, although no trains stop there now. It first served as a railway station, later became a storage building and was finally turned into a community archive. Volunteers collected tickets, photographs and recorded memories from residents. These materials show how the town changed. The archive keeps the old name so that visitors ask about its history rather than assume it has always been a museum.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What is the building used for now?",
+                "options": [
+                  "A working railway station.",
+                  "A storage business.",
+                  "A community archive.",
+                  "A ticket factory."
+                ],
+                "answer": 2,
+                "explanation": "先后顺序是车站、仓库、社区档案馆；旧名字不能替代当前用途。"
+              },
+              {
+                "prompt": "Complete: The building used to ___ a station.",
+                "options": [
+                  "being",
+                  "be",
+                  "was",
+                  "been"
+                ],
+                "answer": 1,
+                "explanation": "used to do表示过去常常或曾经处于某状态，后接动词原形。"
+              }
+            ]
+          }
         },
         {
           "title": "Music",
@@ -107,7 +617,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-music",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-music",
+            "subject": "english",
+            "title": "Music · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "音乐活动叙事要看协作如何发生；根据角色变化推断主题，避免把活动效果夸大为普遍治疗结论。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "rehearsal：排练；rhythm：节奏；contribute：作贡献"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "When the school band prepared for a concert, not everyone could read music confidently. The conductor asked pairs of students to practise short sections together. An experienced player helped with notes, while a beginner noticed that the printed schedule left too little time to move equipment. The band changed the schedule. At the concert, the conductor thanked both musical and organisational contributions. Performing well had required more than playing the right notes.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What is the passage mainly about?",
+                "options": [
+                  "Only skilled players can contribute.",
+                  "A successful performance depends on different contributions.",
+                  "Schedules are more important than music in every case.",
+                  "Beginners should avoid concerts."
+                ],
+                "answer": 1,
+                "explanation": "音乐指导与设备调度都帮助演出；主旨是不同贡献的协作。"
+              },
+              {
+                "prompt": "Complete: Every member contributed ___ the performance.",
+                "options": [
+                  "at",
+                  "from",
+                  "to",
+                  "by"
+                ],
+                "answer": 2,
+                "explanation": "contribute to表示对某事作出贡献；to在这里是介词。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -123,7 +684,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-festivals-and-celebrations",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-festivals-and-celebrations",
+            "subject": "english",
+            "title": "Festivals and Celebrations · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "节庆介绍既可写习俗，也要写习俗的意义；比较不同家庭时，用some、in this family等限定范围。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "celebrate：庆祝；gather：聚集；symbolise：象征"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "For a school exhibition, An interviewed three families about the same festival. One family cooked a special meal, another visited grandparents and a third held a small neighbourhood concert. Their activities differed, but each interview mentioned spending time with people they cared about. An arranged the display around both shared purposes and different practices. She avoided writing that every family celebrated in exactly the same way, even though that would have made a simpler caption.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What did An’s display emphasise?",
+                "options": [
+                  "One correct way to celebrate.",
+                  "Only the oldest practice.",
+                  "The price of every meal.",
+                  "Shared purposes alongside different customs."
+                ],
+                "answer": 3,
+                "explanation": "三种活动不同，但陪伴重要的人是共同意义；展示保留共性和差异。"
+              },
+              {
+                "prompt": "Which sentence avoids an unsupported generalisation?",
+                "options": [
+                  "All families always cook the same food.",
+                  "Some families gather for a special meal.",
+                  "Nobody changes any tradition.",
+                  "Every celebration has exactly three parts."
+                ],
+                "answer": 1,
+                "explanation": "some限定范围，与少量采访可支持的结论一致。"
+              }
+            ]
+          }
         },
         {
           "title": "Morals and Virtues",
@@ -131,7 +743,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-morals-and-virtues",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-morals-and-virtues",
+            "subject": "english",
+            "title": "Morals and Virtues · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "人物品格要用行动及其代价支撑；区分“说自己诚实”和“在有利可图时仍核实事实”。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "honesty：诚实；responsibility：责任；admit a mistake：承认错误"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "After a charity sale, Dan discovered that the class total included the same payment twice. Correcting it would mean missing their fundraising target. He checked the receipts with another student before telling the class. They changed the total and explained the mistake to the organiser. Several classmates were disappointed, but the organiser thanked them for providing an accurate account. Dan suggested a second sale rather than keeping a number they knew was wrong.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Which action best supports the theme of honesty?",
+                "options": [
+                  "Setting a high target.",
+                  "Correcting the total despite missing the target.",
+                  "Feeling disappointed.",
+                  "Planning a busy weekend."
+                ],
+                "answer": 1,
+                "explanation": "更正会使目标落空，但他们仍报告真实结果，这才构成品格判断的行为证据。"
+              },
+              {
+                "prompt": "Complete: Dan admitted ___ a mistake.",
+                "options": [
+                  "make",
+                  "to make",
+                  "making",
+                  "made"
+                ],
+                "answer": 2,
+                "explanation": "admit doing表示承认做过某事；也可用admit that从句。"
+              }
+            ]
+          }
         },
         {
           "title": "Diverse Cultures",
@@ -139,7 +802,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-diverse-cultures",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-diverse-cultures",
+            "subject": "english",
+            "title": "Diverse Cultures · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "文化比较要留意个人差异与交流过程；不要把某个人的习惯推广为整个群体的固定特征。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "diversity：多样性；perspective：视角；make assumptions：作未经证实的假设"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "For an international food day, the class asked each participant to explain why a dish mattered to them. Amira brought a soup that her grandfather made, while her cousin chose a completely different dish. Visitors were surprised because they had expected one country to have one typical meal. The display included family stories rather than a single label for each country. Participants found both similarities and differences within the same community.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What assumption does the passage challenge?",
+                "options": [
+                  "People can share family stories.",
+                  "Food can carry personal meaning.",
+                  "A country can be represented by one identical food tradition.",
+                  "Cousins may have different preferences."
+                ],
+                "answer": 2,
+                "explanation": "同一国家、甚至同一家族也有不同选择，不能用单一标签替代多样经验。"
+              },
+              {
+                "prompt": "Which phrase introduces a different perspective?",
+                "options": [
+                  "On the other hand,",
+                  "As soon as possible,",
+                  "At exactly six,",
+                  "For the last time,"
+                ],
+                "answer": 0,
+                "explanation": "on the other hand可引出另一面或不同考虑；其他表达不承担这种篇章关系。"
+              }
+            ]
+          }
         },
         {
           "title": "Space Exploration",
@@ -147,7 +861,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-space-exploration",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-space-exploration",
+            "subject": "english",
+            "title": "Space Exploration · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "太空探索报道要区分研究目标、试验条件与已证实结果；“在模拟环境成功”不等于“已在太空使用”。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "mission：任务；simulate：模拟；reliable：可靠的"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "A student team designed a box to protect a sensor during a simulated landing. Their first version survived a short drop onto foam. Before calling it ready for a space mission, they listed the differences between the classroom test and a real landing. They had not tested extreme temperatures, vibration or repeated impacts. The team described the result as a useful first test and proposed further work. Their report explained both progress and uncertainty.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "How should the team describe its result?",
+                "options": [
+                  "The design is ready for every space mission.",
+                  "No more testing is useful.",
+                  "The experiment proves temperature never matters.",
+                  "It is an initial success under limited test conditions."
+                ],
+                "answer": 3,
+                "explanation": "短距离落到泡沫只验证有限条件；报告应说明尚未覆盖的环境。"
+              },
+              {
+                "prompt": "Complete: The box was designed ___ the sensor.",
+                "options": [
+                  "to protect",
+                  "protecting to",
+                  "protect",
+                  "protected"
+                ],
+                "answer": 0,
+                "explanation": "不定式to protect表示设计目的；不能把受限试验外推为全部任务。"
+              }
+            ]
+          }
         },
         {
           "title": "The Value of Money",
@@ -155,7 +920,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-the-value-of-money",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-the-value-of-money",
+            "subject": "english",
+            "title": "The Value of Money · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "金钱主题要分析选择、机会成本与价值判断；“最贵”或“最便宜”都不自动等于最合适。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "budget：预算；afford：负担得起；worth：值得的"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "Lea saved enough money to buy either a new camera or a second-hand bicycle, but not both. She borrowed a camera for a weekend and realised she would use it only occasionally. A bicycle would shorten her daily journey to school. Before buying one, she checked its condition and compared repair costs. She chose the bicycle and kept saving for future interests. Her decision came from expected use, not simply from choosing the cheaper object.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What mainly guided Lea’s decision?",
+                "options": [
+                  "The bicycle had the brightest colour.",
+                  "The camera was unavailable anywhere.",
+                  "The bicycle would be useful in daily life.",
+                  "She believed all second-hand goods were perfect."
+                ],
+                "answer": 2,
+                "explanation": "她比较使用频率和维修成本，选择每天用得上的交通工具。"
+              },
+              {
+                "prompt": "Complete: She could not afford ___ both items.",
+                "options": [
+                  "buying to",
+                  "to buy",
+                  "bought",
+                  "buys"
+                ],
+                "answer": 1,
+                "explanation": "afford to do表示负担得起做某事；not both表示不能两者都买。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -171,7 +987,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-people-of-achievement",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-people-of-achievement",
+            "subject": "english",
+            "title": "People of Achievement · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "成就类文章要追踪问题、长期行动、合作和证据；避免把成功归结为单次灵感或个人天赋。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "achievement：成就；persistent：坚持不懈的；revise：修订"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "When a young engineer’s water-saving device failed during a demonstration, she did not hide the result. She asked users to describe when the problem occurred and worked with technicians to revise the design. Several small changes made it easier to maintain. In an interview years later, she thanked the people who tested unsuccessful versions. She described achievement as a process of listening, checking and improving, rather than a moment when one brilliant idea solved everything.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What does the engineer’s account emphasise?",
+                "options": [
+                  "Improvement through feedback and cooperation.",
+                  "Success without any failed tests.",
+                  "Ignoring users to protect an idea.",
+                  "Talent as the only useful factor."
+                ],
+                "answer": 0,
+                "explanation": "听取用户、与技术人员合作、修改设计构成连续过程；成就不是一次灵感的必然结果。"
+              },
+              {
+                "prompt": "Complete: The feedback enabled her ___ the design.",
+                "options": [
+                  "improving",
+                  "improved",
+                  "improve to",
+                  "to improve"
+                ],
+                "answer": 3,
+                "explanation": "enable somebody to do something表示使某人能够做某事。"
+              }
+            ]
+          }
         },
         {
           "title": "Looking into the Future",
@@ -180,7 +1047,58 @@
           "kind": "目录专题",
           "works": [],
           "image": "英语-2.jpg",
-          "links": []
+          "lessonId": "en-theme-looking-into-the-future",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-looking-into-the-future",
+            "subject": "english",
+            "title": "Looking into the Future · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "未来预测要区分事实、可能性和条件；使用may、if等表达不确定性，检查技术的便利与限制。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "predict：预测；automatic：自动的；permission：许可"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "A class imagined a future home that automatically adjusted lights and heating. At first, their poster promised that the system would make every decision correctly. Then a classmate asked what would happen when guests arrived or a sensor failed. The group added manual controls and a clear way to change preferences. They also discussed what information the system would collect. Their final design offered convenience while leaving important choices with the residents.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Why did the group add manual controls?",
+                "options": [
+                  "To remove every useful automatic function.",
+                  "To let residents respond to unusual situations and errors.",
+                  "To guarantee that sensors never fail.",
+                  "To collect information secretly."
+                ],
+                "answer": 1,
+                "explanation": "访客和传感器故障都可能需要人工调整；方便不等于取消人的选择。"
+              },
+              {
+                "prompt": "Which sentence is a conditional prediction?",
+                "options": [
+                  "The system has three switches.",
+                  "The class finished the poster yesterday.",
+                  "If the sensor works, the light may adjust automatically.",
+                  "The room was empty last Monday."
+                ],
+                "answer": 2,
+                "explanation": "if给出条件，may表达可能性；没有把未来效果说成无条件保证。"
+              }
+            ]
+          }
         },
         {
           "title": "Fascinating Parks",
@@ -189,7 +1107,58 @@
           "kind": "目录专题",
           "works": [],
           "image": "英语-2.jpg",
-          "links": []
+          "lessonId": "en-theme-fascinating-parks",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-fascinating-parks",
+            "subject": "english",
+            "title": "Fascinating Parks · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "公园介绍可按空间顺序组织；理解游客规则时，把限制与保护目标联系起来。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "trail：步道；reserve：保护区；accessible：可到达的"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "At a wetland park, visitors could choose a long boardwalk or a shorter path near the entrance. A sign asked them to stay on the marked routes because plants grew close to the water. The visitor centre provided a map showing steps, resting places and accessible sections. Sam chose the shorter route with his grandmother. They still saw several birds from a quiet platform. A satisfying visit did not require walking every path.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Why were visitors asked to stay on marked routes?",
+                "options": [
+                  "To make everyone walk the longest route.",
+                  "To prevent anyone from seeing birds.",
+                  "To close the visitor centre.",
+                  "To protect plants beside the water."
+                ],
+                "answer": 3,
+                "explanation": "because后直接说明保护水边植物；路线选择仍可按不同需要调整。"
+              },
+              {
+                "prompt": "Complete: The map provides visitors ___ useful information.",
+                "options": [
+                  "with",
+                  "for",
+                  "to",
+                  "from"
+                ],
+                "answer": 0,
+                "explanation": "provide somebody with something表示向某人提供某物。"
+              }
+            ]
+          }
         },
         {
           "title": "Body Language",
@@ -198,7 +1167,58 @@
           "kind": "目录专题",
           "works": [],
           "image": "英语-2.jpg",
-          "links": []
+          "lessonId": "en-theme-body-language",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-body-language",
+            "subject": "english",
+            "title": "Body Language · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "身体语言解释依赖情境、个人习惯和文化背景；单个动作通常不足以确定情绪或意图。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "gesture：手势；interpret：理解解释；eye contact：目光接触"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "During a group discussion, Tomas looked away while another student spoke. His partner assumed that he was bored. After the meeting, she asked him about it. Tomas explained that he was looking at the diagram on the wall to follow the explanation. The group agreed to check their interpretations instead of treating one gesture as certain proof of a feeling. Paying attention to both the situation and the person helped them communicate more accurately.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Why did Tomas look away?",
+                "options": [
+                  "He was watching the diagram to understand the discussion.",
+                  "He had decided to leave the group.",
+                  "He wanted the speaker to stop.",
+                  "He was certainly bored."
+                ],
+                "answer": 0,
+                "explanation": "本人解释与情境提供证据；不能只凭目光方向确定情绪。"
+              },
+              {
+                "prompt": "Complete: The meaning of a gesture depends ___ its context.",
+                "options": [
+                  "with",
+                  "for",
+                  "on",
+                  "by"
+                ],
+                "answer": 2,
+                "explanation": "depend on表示取决于；语境可改变动作的解释。"
+              }
+            ]
+          }
         },
         {
           "title": "Working the Land",
@@ -207,7 +1227,58 @@
           "kind": "目录专题",
           "works": [],
           "image": "英语-2.jpg",
-          "links": []
+          "lessonId": "en-theme-working-the-land",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-working-the-land",
+            "subject": "english",
+            "title": "Working the Land · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "农业话题常涉及条件、比较与可持续利用；看到产量变化，要检查土地、季节和投入是否可比。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "yield：产量；soil：土壤；irrigation：灌溉"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "Two groups grew beans in the school garden. One used a new watering schedule and harvested more beans. Before claiming that the schedule caused the difference, the students compared their plots. The second plot received less sunlight and had been planted a week later. They decided to repeat the trial with similar soil, planting dates and light. The first harvest gave them a question to investigate, not a final answer.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Why was another trial needed?",
+                "options": [
+                  "Beans cannot be counted.",
+                  "The plots differed in more than the watering schedule.",
+                  "Sunlight never affects plants.",
+                  "The first group harvested nothing."
+                ],
+                "answer": 1,
+                "explanation": "光照和播种日期不同，无法把产量差异单独归于浇水安排。"
+              },
+              {
+                "prompt": "Complete: The confusing label resulted ___ a misunderstanding.",
+                "options": [
+                  "from",
+                  "at",
+                  "in",
+                  "with"
+                ],
+                "answer": 2,
+                "explanation": "result in表示导致某结果；result from表示由某原因造成。这是搭配练习，原短文的产量差异仍需进一步检验原因。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -223,7 +1294,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-science-and-scientists",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-science-and-scientists",
+            "subject": "english",
+            "title": "Science and Scientists · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "科研报道要区分假设、证据和修订；异常结果可能促使改进方法，不意味着必须隐藏数据。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "hypothesis：假设；repeat：重复；measurement：测量"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "A science club expected darker surfaces to warm faster under a lamp. Most measurements fitted their prediction, but one did not. Instead of deleting it, they checked the equipment and noticed that a thermometer had moved away from the surface. They repeated the measurement with the position controlled and described the problem in their report. The teacher valued the explanation because another group could now understand and repeat the procedure.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Why did the club describe the unusual measurement?",
+                "options": [
+                  "To make the report look longer.",
+                  "To claim all predictions are correct.",
+                  "To avoid checking the equipment.",
+                  "To explain the procedure and make the work easier to repeat."
+                ],
+                "answer": 3,
+                "explanation": "报告异常和位置问题，使方法透明且可重复；删掉不合预期的数据不能替代检查。"
+              },
+              {
+                "prompt": "Complete: They repeated the experiment ___ check the result.",
+                "options": [
+                  "in order to",
+                  "because of",
+                  "instead of",
+                  "in spite of"
+                ],
+                "answer": 0,
+                "explanation": "in order to后接动词原形，表示目的。"
+              }
+            ]
+          }
         },
         {
           "title": "Bridging Cultures",
@@ -231,7 +1353,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-bridging-cultures",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-bridging-cultures",
+            "subject": "english",
+            "title": "Bridging Cultures · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "跨文化适应需要提问、观察和协商；不要把不熟悉的课堂规则直接判断为不友好。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "adapt to：适应；expectation：期待或要求；participate：参与"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "During her first seminar abroad, Qiao waited for the teacher to give a complete explanation. Other students kept asking questions and offering tentative ideas. She initially thought they were interrupting. After talking to the teacher, she learned that discussion was part of the lesson. At the next seminar, she prepared one question and a short example. She began participating without feeling that she had to change every part of her personality.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What changed Qiao’s understanding?",
+                "options": [
+                  "Avoiding all future seminars.",
+                  "Talking to the teacher about how the class worked.",
+                  "Memorising every classmate’s opinion.",
+                  "Deciding questions were always rude."
+                ],
+                "answer": 1,
+                "explanation": "她通过澄清课堂要求理解讨论的作用，而不是把陌生规则直接归为不礼貌。"
+              },
+              {
+                "prompt": "Complete: It took time to adapt ___ the new classroom routine.",
+                "options": [
+                  "with",
+                  "for",
+                  "to",
+                  "at"
+                ],
+                "answer": 2,
+                "explanation": "adapt to表示适应，to后接名词或动名词。"
+              }
+            ]
+          }
         },
         {
           "title": "Food and Culture",
@@ -239,7 +1412,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-food-and-culture",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-food-and-culture",
+            "subject": "english",
+            "title": "Food and Culture · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "饮食文章可以从食物追踪家庭记忆、交流与变化；一道菜的改良不必被简单判断为失去文化。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "ingredient：原料；recipe：食谱；pass down：传承"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "Jia learned a dumpling recipe from her aunt, who measured ingredients by touch rather than by weight. To share the recipe with friends far away, Jia wrote down approximate amounts and photographed each stage. One friend could not find the same vegetable and tried a local alternative. Jia’s aunt was curious about the result. The recipe connected people through a shared method while leaving room for different places and tastes.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What does the story suggest about a recipe?",
+                "options": [
+                  "It can connect people while allowing thoughtful adaptations.",
+                  "It is useful only if nobody writes it down.",
+                  "It must use identical ingredients in every place.",
+                  "It cannot carry family memories."
+                ],
+                "answer": 0,
+                "explanation": "记录和替代食材使食谱跨地区传播，保留方法同时允许变化。"
+              },
+              {
+                "prompt": "Complete: The recipe was passed ___ from one generation to the next.",
+                "options": [
+                  "away",
+                  "out of",
+                  "into",
+                  "down"
+                ],
+                "answer": 3,
+                "explanation": "pass down表示把知识、习俗等传给后代。"
+              }
+            ]
+          }
         },
         {
           "title": "Journey Across a Vast Land",
@@ -247,7 +1471,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-journey-across-a-vast-land",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-journey-across-a-vast-land",
+            "subject": "english",
+            "title": "Journey Across a Vast Land · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "旅行叙事可沿地点、时间和景观变化展开；比较两个地点时，保留各自观察条件，不把一次见闻概括为全国特点。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "scenery：风景；stretch：延伸；take turns：轮流"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "Two cousins crossed a large country by train. Near the coast, they saw crowded stations and fishing boats. Later, fields and small towns replaced the buildings outside the window. They took turns writing short entries in a travel notebook, adding the place and time to each observation. When friends asked what the whole country was like, the cousins showed the changing entries instead of offering one description. Their route had revealed variety, not every possible landscape.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Why did the cousins record places and times?",
+                "options": [
+                  "To prove every place looked alike.",
+                  "To avoid describing scenery.",
+                  "To connect each observation to its setting.",
+                  "To claim they had seen the entire country."
+                ],
+                "answer": 2,
+                "explanation": "观察有地点与时间边界；路线中景观变化说明多样性，不能代表全部地区。"
+              },
+              {
+                "prompt": "Complete: They took turns ___ in the notebook.",
+                "options": [
+                  "write",
+                  "writing",
+                  "written",
+                  "to writing"
+                ],
+                "answer": 1,
+                "explanation": "take turns doing表示轮流做某事；也常用take turns to do。"
+              }
+            ]
+          }
         },
         {
           "title": "First Aid",
@@ -255,7 +1530,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-first-aid",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-first-aid",
+            "subject": "english",
+            "title": "First Aid · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "本课训练应急场景中的英语信息表达：分清地点、观察到的情况和说话人的角色。短文不提供医疗操作训练。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "location：位置；describe：描述；trained staff：受训人员"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "At a school safety workshop, students practised reporting a problem clearly. In a role-play, one student had to tell a staff member where an incident had happened and what she could actually see. Her first report contained a long guess about the cause but no location. On the second attempt, she gave the building, room number and a short description. The instructor explained that clear observations were more useful than confident guesses in this communication exercise.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What improved the second report?",
+                "options": [
+                  "Giving a precise location and observable details.",
+                  "Guessing the cause more confidently.",
+                  "Using the longest possible sentences.",
+                  "Leaving out the room number."
+                ],
+                "answer": 0,
+                "explanation": "第二次报告包含位置和可观察情况；本题只考信息传达，不判断医疗处置。"
+              },
+              {
+                "prompt": "Which statement reports an observation rather than a guessed cause?",
+                "options": [
+                  "It must have been caused by stress.",
+                  "He probably skipped breakfast.",
+                  "The cause is certainly obvious.",
+                  "The incident happened in Room 204."
+                ],
+                "answer": 3,
+                "explanation": "房间号是可报告的位置事实；其余选项推测原因且缺少证据。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -271,7 +1597,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-art",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-art",
+            "subject": "english",
+            "title": "Art · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "艺术评论可以描述材料、构图和观看体验，再说明解释依据；作品标题是线索，不能替代对作品细节的观察。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "composition：构图；texture：质感；interpretation：解读"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "An art teacher displayed two paintings of the same street. One used bright colours and small figures; the other used dark tones and placed a single person close to the viewer. Before reading the titles, students described what they noticed. They offered different interpretations and pointed to details supporting them. After seeing the titles, some changed their views. The lesson showed that an interpretation becomes stronger when it explains visible choices rather than merely repeating a label.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What made the students’ interpretations stronger?",
+                "options": [
+                  "Agreeing on one answer immediately.",
+                  "Pointing to details in the paintings.",
+                  "Ignoring the paintings and reading only titles.",
+                  "Knowing which painting cost more."
+                ],
+                "answer": 1,
+                "explanation": "颜色、人物大小和位置是可见依据；解读需解释这些选择。"
+              },
+              {
+                "prompt": "Complete: The dark colours create a sense ___ distance.",
+                "options": [
+                  "for",
+                  "to",
+                  "of",
+                  "by"
+                ],
+                "answer": 2,
+                "explanation": "a sense of表示一种……感，如a sense of distance。"
+              }
+            ]
+          }
         },
         {
           "title": "Healthy Lifestyle",
@@ -279,7 +1656,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-healthy-lifestyle",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-healthy-lifestyle",
+            "subject": "english",
+            "title": "Healthy Lifestyle · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "生活习惯类阅读要区分记录、自我反思与普遍结论；个人一周的体验不能证明所有人都会有同样结果。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "routine：日常安排；keep track of：记录跟踪；reflect on：反思"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "For a writing project, Min kept a diary of how she spent the hour before bedtime. Some evenings she finished homework early; on others she continued checking messages. She noticed that her mornings felt different, but tests, travel and family events also changed that week. In her essay, she described her own observations and a routine she wanted to try. She did not present one short diary as a scientific rule for everyone.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Why did Min limit her conclusion?",
+                "options": [
+                  "A diary cannot contain any observations.",
+                  "Everyone had exactly the same week.",
+                  "Messages were the only changing factor.",
+                  "Several factors changed and the record concerned only herself."
+                ],
+                "answer": 3,
+                "explanation": "样本是个人短期记录，且存在其他变化；只能谨慎描述相关体验。"
+              },
+              {
+                "prompt": "Complete: Keeping a diary helps her keep track ___ her routine.",
+                "options": [
+                  "of",
+                  "from",
+                  "with",
+                  "at"
+                ],
+                "answer": 0,
+                "explanation": "keep track of表示持续记录或了解某事的变化。"
+              }
+            ]
+          }
         },
         {
           "title": "Environmental Protection",
@@ -287,7 +1715,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-environmental-protection",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-environmental-protection",
+            "subject": "english",
+            "title": "Environmental Protection · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "环保论证应连接问题、措施与可核对的结果；减少使用、重复利用和分类回收不是同一动作。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "reduce waste：减少废弃物；reuse：重复使用；measure：测量"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "The school café wanted to reduce disposable cups. It first put up a poster, but staff did not know whether it changed behaviour. The student council then counted cups used on comparable school days before and after introducing a reusable-cup station. They also recorded the number of customers. This helped them distinguish a real change in cups per customer from a quiet day with fewer visitors. They planned to continue checking the results.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Why did the students count customers as well as cups?",
+                "options": [
+                  "To avoid measuring any change.",
+                  "To account for differences in how busy the café was.",
+                  "To prove posters never work.",
+                  "To replace reusable cups with new posters."
+                ],
+                "answer": 1,
+                "explanation": "总杯数受客流影响，按每位顾客用杯量比较能控制一项明显差异。"
+              },
+              {
+                "prompt": "Which action is an example of reuse?",
+                "options": [
+                  "Buying a new cup every day.",
+                  "Throwing an unused cup away.",
+                  "Using the same washable cup again.",
+                  "Counting the number of posters."
+                ],
+                "answer": 2,
+                "explanation": "reuse强调再次使用同一物品，与新购、丢弃或统计不同。"
+              }
+            ]
+          }
         },
         {
           "title": "Adversity and Courage",
@@ -295,7 +1774,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-adversity-and-courage",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-adversity-and-courage",
+            "subject": "english",
+            "title": "Adversity and Courage · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "困境叙事要找限制条件、调整与选择；勇气可以表现为承认计划失败并寻求支持，而非盲目冒险。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "setback：挫折；resource：资源；seek support：寻求支持"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "A storm cancelled the outdoor exhibition that a youth group had prepared for months. They could not control the weather or afford a new venue. After discussing what was still possible, they photographed the exhibits and arranged a small online event. Several members asked local artists to record short comments. The result was different from their original plan, but visitors could still meet the creators. The group’s courage lay in adapting together, not pretending the setback had never happened.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "How did the group respond to the setback?",
+                "options": [
+                  "They denied that the exhibition was cancelled.",
+                  "They spent money they did not have on a large venue.",
+                  "They adapted the event to the resources available.",
+                  "They blamed visitors for the storm."
+                ],
+                "answer": 2,
+                "explanation": "转为线上并邀请录制评论，体现利用现有资源共同调整。"
+              },
+              {
+                "prompt": "Complete: Despite ___ a setback, they continued the project.",
+                "options": [
+                  "face",
+                  "faced",
+                  "to face",
+                  "facing"
+                ],
+                "answer": 3,
+                "explanation": "despite是介词，后可接名词或动名词；这里用facing。"
+              }
+            ]
+          }
         },
         {
           "title": "Poems",
@@ -303,7 +1833,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-poems",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-poems",
+            "subject": "english",
+            "title": "Poems · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "诗歌阅读关注意象、声音和留白；解释情绪时引用具体词语，不把“雨”等意象固定等同于一种情感。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "image：意象；line：诗行；contrast：对比"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "In a writing class, students read an original two-line poem: “Rain taps the empty chair; your cup waits by the door.” One reader noticed the repeated idea of absence. Another focused on the cup as a sign of expected return. The teacher asked both to explain which words supported their readings. They agreed that the poem did not state who had left or why. Its small objects invited interpretation without supplying a complete story.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Which detail most directly supports the idea of absence?",
+                "options": [
+                  "The empty chair.",
+                  "The name of the teacher.",
+                  "A description of a journey.",
+                  "The date of the class."
+                ],
+                "answer": 0,
+                "explanation": "empty chair直接表现无人占据的位置；不能编造谁离开或离开的原因。"
+              },
+              {
+                "prompt": "Which statement stays within the poem’s evidence?",
+                "options": [
+                  "The missing person left exactly ten years ago.",
+                  "The objects suggest absence or waiting.",
+                  "The poem names the person who left.",
+                  "The speaker has certainly moved to another country."
+                ],
+                "answer": 1,
+                "explanation": "诗句提供空椅和等待的杯子，未提供具体身份、时间或国家。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -319,7 +1900,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-science-fiction",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-science-fiction",
+            "subject": "english",
+            "title": "Science Fiction · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "科幻阅读需分清虚构设定与现实论断；分析技术设定如何改变人物选择，而不把小说规则当作科学事实。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "fictional：虚构的；consequence：后果；assumption：假定"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "In a fictional town, a machine could show people one possible result of a decision. A student used it before every small choice and soon became afraid to decide anything without it. When the machine stopped working, she asked friends for advice and accepted that no choice came with complete certainty. The story never explained how the machine worked. Its central question concerned dependence on prediction rather than a real scientific invention.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What issue does the story mainly explore?",
+                "options": [
+                  "How to build a working prediction machine.",
+                  "Why every prediction must come true.",
+                  "Which metal is used in the machine.",
+                  "Dependence on predictions when making choices."
+                ],
+                "answer": 3,
+                "explanation": "故事着重人物依赖与恢复决策，机器是虚构设定，并非可实施的科学说明。"
+              },
+              {
+                "prompt": "Complete: The character becomes dependent ___ the machine.",
+                "options": [
+                  "at",
+                  "of",
+                  "on",
+                  "by"
+                ],
+                "answer": 2,
+                "explanation": "dependent on表示依赖；与independent of的搭配不同。"
+              }
+            ]
+          }
         },
         {
           "title": "Iconic Attractions",
@@ -327,7 +1959,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-iconic-attractions",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-iconic-attractions",
+            "subject": "english",
+            "title": "Iconic Attractions · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "地标介绍要把辨识度与地方生活联系起来；著名景点可以是入口，但不能代表当地所有经验。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "landmark：地标；recognisable：易辨认的；beyond：超出"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "Visitors often recognised the city by its tall clock tower. For a student guidebook, Bo began with the tower but added a market, a public garden and a neighbourhood workshop. Residents told him that these ordinary places shaped their daily lives. His guide explained how the tower became a symbol while inviting readers to explore beyond it. A recognisable landmark helped people begin a visit; it did not tell the whole story of the city.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Why did Bo include ordinary places?",
+                "options": [
+                  "To show parts of local life beyond the famous symbol.",
+                  "To claim the tower did not exist.",
+                  "To prevent visitors from exploring.",
+                  "To replace all residents’ opinions with one photograph."
+                ],
+                "answer": 0,
+                "explanation": "市场、公园和作坊补充居民日常经验，说明地标不能概括整座城市。"
+              },
+              {
+                "prompt": "Complete: The tower is known ___ its unusual shape.",
+                "options": [
+                  "as",
+                  "to",
+                  "for",
+                  "from"
+                ],
+                "answer": 2,
+                "explanation": "be known for表示因某特征而出名；be known as表示以某身份著称。"
+              }
+            ]
+          }
         },
         {
           "title": "Sea Exploration",
@@ -335,7 +2018,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-sea-exploration",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-sea-exploration",
+            "subject": "english",
+            "title": "Sea Exploration · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "探索报道要区分观察工具、覆盖范围与推论；一次航行或一张图像不能代表整片海域。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "sample：样本；remote：远程的；survey：调查"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "A research team used a remotely operated vehicle to photograph a small area of the seabed. The images revealed objects that were difficult to see from the ship. In their report, the team marked the route and depth of each photograph. They avoided claiming that the same features covered the entire ocean. Additional surveys might reveal similar patterns or important differences. Better tools improved observation, but the limits of the sample still mattered.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Why did the report mark the route and depth?",
+                "options": [
+                  "To make the photographs less useful.",
+                  "To show the conditions and limits of the observations.",
+                  "To prove every part of the ocean is identical.",
+                  "To replace images with guesses."
+                ],
+                "answer": 1,
+                "explanation": "路线和深度界定取样范围；不能把局部观察直接推广到整个海洋。"
+              },
+              {
+                "prompt": "Complete: The team carried ___ a survey of the seabed.",
+                "options": [
+                  "on to",
+                  "off",
+                  "away",
+                  "out"
+                ],
+                "answer": 3,
+                "explanation": "carry out表示实施、开展，如carry out a survey。"
+              }
+            ]
+          }
         },
         {
           "title": "Sharing",
@@ -343,7 +2077,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-sharing",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-sharing",
+            "subject": "english",
+            "title": "Sharing · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "志愿服务主题要先理解实际需求，再评估帮助方式；受助者意见与持续效果比活动照片更能说明价值。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "volunteer：志愿者；need：需求；in response to：回应"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "A volunteer group planned to donate books to a community centre. Before collecting them, they asked the centre what visitors needed. The answer was not simply more books: many existing ones were difficult to find. Volunteers helped organise shelves, created clear labels and collected a smaller selection of requested titles. Later, they asked staff whether the changes were useful. Listening changed the project from giving what was available to responding to a specific need.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What changed the volunteers’ original plan?",
+                "options": [
+                  "The desire to take more photographs.",
+                  "A rule against all donations.",
+                  "Information about what the centre actually needed.",
+                  "The discovery that nobody used books."
+                ],
+                "answer": 2,
+                "explanation": "中心反馈指出查找困难和具体书目需求，因此整理与定向补充比盲目捐书合适。"
+              },
+              {
+                "prompt": "Complete: The project was changed in response ___ the centre’s needs.",
+                "options": [
+                  "to",
+                  "for",
+                  "at",
+                  "with"
+                ],
+                "answer": 0,
+                "explanation": "in response to表示回应某事或根据反馈采取行动。"
+              }
+            ]
+          }
         },
         {
           "title": "Launching Your Career",
@@ -351,7 +2136,58 @@
           "nodeIds": [],
           "kind": "目录专题",
           "works": [],
-          "links": []
+          "lessonId": "en-theme-launching-your-career",
+          "links": [],
+          "lesson": {
+            "id": "en-theme-launching-your-career",
+            "subject": "english",
+            "title": "Launching Your Career · 主题阅读与表达",
+            "version": 1,
+            "scope": "原创主题短课与练习，不是教材原文，也不是本书指定词表。",
+            "sections": [
+              {
+                "title": "怎样学这个主题",
+                "body": "职业规划要把兴趣、能力和实际体验结合；一次体验能修正认识，但不必被当作终身选择。"
+              },
+              {
+                "title": "关键词与搭配",
+                "body": "career：职业生涯；qualification：资格；transferable skill：可迁移技能"
+              },
+              {
+                "title": "原创主题短文",
+                "body": "Before choosing a university course, Yan interviewed a designer and spent a day observing a workshop. He had imagined that the job involved drawing alone. He discovered that it also required discussing budgets, listening to users and revising ideas with a team. He wrote down which tasks interested him and which skills he needed to develop. The visit did not decide his entire future, but it gave him better questions to ask about possible careers.",
+                "lang": "en"
+              },
+              {
+                "title": "读完再解释",
+                "body": "先从短文找出支持你选择的具体句子，再核对下面的解析。注意选项是否改变了原文的时间、范围或因果关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What was the main value of Yan’s visit?",
+                "options": [
+                  "It guaranteed a job without further study.",
+                  "It gave him a more realistic understanding of the work.",
+                  "It proved all designers work alone.",
+                  "It removed the need to develop skills."
+                ],
+                "answer": 1,
+                "explanation": "观察揭示沟通、预算和协作等实际任务，使职业理解更完整；没有保证就业或终身决定。"
+              },
+              {
+                "prompt": "Which skill from the passage is transferable across many jobs?",
+                "options": [
+                  "Using one employer’s exact door code.",
+                  "Remembering one workshop’s address.",
+                  "Listening carefully to users and colleagues.",
+                  "Knowing only one desk’s position."
+                ],
+                "answer": 2,
+                "explanation": "倾听和协作可在不同工作场景中使用，是可迁移技能；其他选项局限于特定地点。"
+              }
+            ]
+          }
         }
       ]
     },
@@ -708,6 +2544,7 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-01",
           "links": [
             {
               "id": "adverbial",
@@ -717,7 +2554,50 @@
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-01",
+            "title": "when + doing（时间状语省略） · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "当时间从句主语与主句主语相同，且谓语含be时，可省去从句主语和be。when doing常表示“做某事时”。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "When visiting the museum, we took notes. = When we were visiting the museum, we took notes. 参观与记笔记的主体都是we。"
+              },
+              {
+                "title": "常见误用",
+                "body": "先检查动作执行者；不能写When walking home, the rain began，因为rain不能walking home。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "When ___ the report, check every date.",
+                "options": [
+                  "writing",
+                  "write",
+                  "wrote"
+                ],
+                "answer": 0,
+                "explanation": "祈使句省略的主语you也是write的执行者；when后保留现在分词。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "When reading the notice, a mistake appeared.",
+                  "When read the notice, I found a mistake.",
+                  "When reading the notice, I found a mistake."
+                ],
+                "answer": 2,
+                "explanation": "reading和found的主体都是I；a mistake appeared会把mistake当作reading的执行者；When read未保留正确的主动分词形式。"
+              }
+            ]
+          }
         },
         {
           "title": "when it comes to（谈及）",
@@ -728,6 +2608,7 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-02",
           "links": [
             {
               "id": "prepositions",
@@ -737,7 +2618,50 @@
               "id": "adverbial",
               "label": "状语从句：时间、条件与让步"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-02",
+            "title": "when it comes to（谈及） · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "when it comes to +名词或动名词，用来限定讨论领域，意为“谈到……”。这里to是介词。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "When it comes to choosing a club, interest matters. 谈到选社团，兴趣是考虑因素。"
+              },
+              {
+                "title": "常见误用",
+                "body": "该短语不是“某事发生时”的普通时间条件；to后不能直接跟动词原形。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "When it comes to ___ a plan, listen to everyone.",
+                "options": [
+                  "make",
+                  "made",
+                  "making"
+                ],
+                "answer": 2,
+                "explanation": "介词to后用动名词making。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "When it come to teamwork, listening is essential.",
+                  "When it comes to teamwork, listening is essential.",
+                  "When it comes to work together, listening is essential."
+                ],
+                "answer": 1,
+                "explanation": "teamwork是名词，可作介词宾语；to work together误把介词to当作不定式，it come则不符合主谓一致。"
+              }
+            ]
+          }
         },
         {
           "title": "while 表让步",
@@ -747,12 +2671,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-03",
           "links": [
             {
               "id": "adverbial",
               "label": "状语从句：时间、条件与让步"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-03",
+            "title": "while 表让步 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "while位于句首可引导让步从句，相当于“虽然”；从句与主句需要有转折关系。它也可表时间或对比，要由语境判断。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "While the task was difficult, we completed it on time. 困难与按时完成形成让步关系。"
+              },
+              {
+                "title": "常见误用",
+                "body": "while让步从句后通常不再用but连接主句；不要把所有while都译成“虽然”。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "___ the room is small, it is comfortable.",
+                "options": [
+                  "Despite",
+                  "While",
+                  "Because of"
+                ],
+                "answer": 1,
+                "explanation": "空后为完整从句；while可表示虽然。because of和despite不能在这里直接接完整从句。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "While he was tired, he kept working.",
+                  "While he was tired, but he kept working.",
+                  "While his tired, he kept working."
+                ],
+                "answer": 0,
+                "explanation": "保留从句和主句即可；不要重复添加but，tired前需要主语he及系动词。"
+              }
+            ]
+          }
         },
         {
           "title": "no matter / wh-ever 表让步",
@@ -762,12 +2730,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-04",
           "links": [
             {
               "id": "adverbial",
               "label": "状语从句：时间、条件与让步"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-04",
+            "title": "no matter / wh-ever 表让步 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "no matter what/where/who等引导让步从句，表示“不论……”。whatever等还可引导名词性从句，no matter what一般不这样用。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "No matter where you study, a clear plan helps. 地点变化不影响主句建议。"
+              },
+              {
+                "title": "常见误用",
+                "body": "I will accept whatever you choose中whatever从句作宾语，不能换成no matter what。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "I will support you no matter ___ you decide to study.",
+                "options": [
+                  "where",
+                  "that",
+                  "which place at"
+                ],
+                "answer": 0,
+                "explanation": "where在从句中作地点状语，表达不论去哪里学习。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "I will accept no matter what you choose.",
+                  "No matter happens, we will keep in touch.",
+                  "Whatever happens, we will keep in touch."
+                ],
+                "answer": 2,
+                "explanation": "Whatever happens是让步从句；作accept的宾语应使用whatever，No matter happens缺少what。"
+              }
+            ]
+          }
         },
         {
           "title": "so that 表目的",
@@ -777,12 +2789,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-05",
           "links": [
             {
               "id": "adverbial",
               "label": "状语从句：时间、条件与让步"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-05",
+            "title": "so that 表目的 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "主句+so that+主语+can/could等，说明行动的目的。过去叙事中常用could；并非所有so that都只表示目的。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "I wrote the address down so that I could find it later. 记下地址是为了便于后来查找。"
+              },
+              {
+                "title": "常见误用",
+                "body": "so that后应是完整从句；不要与so+形容词+that的结果结构混用。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "She spoke slowly so that everyone ___ understand.",
+                "options": [
+                  "to",
+                  "understanding",
+                  "could"
+                ],
+                "answer": 2,
+                "explanation": "目的从句需要谓语could understand，与过去时spoke相协调。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "We left early so that to catch the bus.",
+                  "We left early so that we could catch the bus.",
+                  "We left so that early catch the bus."
+                ],
+                "answer": 1,
+                "explanation": "so that接完整从句；表达不定式目的则可直接用to catch，不加so that。"
+              }
+            ]
+          }
         },
         {
           "title": "so…that 表结果",
@@ -792,12 +2848,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-06",
           "links": [
             {
               "id": "adverbial",
               "label": "状语从句：时间、条件与让步"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-06",
+            "title": "so…that 表结果 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "so+形容词/副词+that从句，表示“如此……以至于……”。若中心词是名词，常需改用such a/an+形容词+单数名词。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "The hall was so crowded that we waited outside. crowded被so修饰，that引出结果。"
+              },
+              {
+                "title": "常见误用",
+                "body": "so不能直接修饰a useful book这样的名词短语；many/much等数量表达另有so many/much结构。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "The instructions were ___ clear that everyone understood.",
+                "options": [
+                  "too",
+                  "so",
+                  "such"
+                ],
+                "answer": 1,
+                "explanation": "clear是形容词，结果从句由that引导，用so…that。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "She ran so quickly that we could not catch her.",
+                  "She ran such quickly that we could not catch her.",
+                  "She ran so quick that we could not catch her."
+                ],
+                "answer": 0,
+                "explanation": "修饰ran需副词quickly，再用so修饰程度；such不直接修饰quickly。"
+              }
+            ]
+          }
         },
         {
           "title": "the +比较级…the +比较级",
@@ -807,12 +2907,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-07",
           "links": [
             {
               "id": "adjectives-adverbs",
               "label": "形容词与副词：修饰谁"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-07",
+            "title": "the +比较级…the +比较级 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "the+比较级引出两个相互变化的量，表达“越……越……”。两个分句各自保持合适的主谓结构。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "The more you practise, the more confident you become. 练习与信心的变化对应。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不要把比较级与more重复堆叠，如more better；也不把the写成than。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "The ___ you start, the more time you will have.",
+                "options": [
+                  "earlier",
+                  "early",
+                  "earliest"
+                ],
+                "answer": 0,
+                "explanation": "此处与后半句the more组成比较结构，early的比较级是earlier。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "The more carefully you read, fewer mistakes you make.",
+                  "The more careful you read, the fewer mistakes you make.",
+                  "The more carefully you read, the fewer mistakes you make."
+                ],
+                "answer": 2,
+                "explanation": "两个比较部分都用the；修饰read用副词carefully。"
+              }
+            ]
+          }
         },
         {
           "title": "as if doing",
@@ -823,6 +2967,7 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-08",
           "links": [
             {
               "id": "adverbial",
@@ -832,7 +2977,50 @@
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-08",
+            "title": "as if doing · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "as if表示“仿佛”。当从句主语与主句相同且含be时，可省为as if doing；需与主体和语境相符。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "He moved his lips as if speaking to someone. 嘴唇在动，看起来像在说话。"
+              },
+              {
+                "title": "常见误用",
+                "body": "as if后既可用从句也可用省略结构；不能一见as if就认定需要过去完成时。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "She raised her hand as if ___ for a chance to speak.",
+                "options": [
+                  "ask",
+                  "asked to",
+                  "asking"
+                ],
+                "answer": 2,
+                "explanation": "主语she是ask的主动执行者，省略as if she were asking中的she were。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "He nodded as if agreed us.",
+                  "He nodded as if agreeing with us.",
+                  "He nodded as if agree with us."
+                ],
+                "answer": 1,
+                "explanation": "agree用主动现在分词，并与with搭配；例句不说明他实际上一定同意。"
+              }
+            ]
+          }
         },
         {
           "title": "As you can imagine",
@@ -842,12 +3030,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-09",
           "links": [
             {
               "id": "relative",
               "label": "定语从句"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-09",
+            "title": "As you can imagine · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "as可引导指代整件事的非限制性定语从句；As you can imagine意为“正如你能想象的”，通常用逗号与主句分开。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "As you can imagine, moving the library took weeks. as指搬迁耗时这件事。"
+              },
+              {
+                "title": "常见误用",
+                "body": "它是一句评述，不代替主句；避免只有As you can imagine而没有要评述的内容。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "___ you can imagine, the final rehearsal was busy.",
+                "options": [
+                  "That",
+                  "As",
+                  "What"
+                ],
+                "answer": 1,
+                "explanation": "as引导评述整个主句的非限制性从句；what不能这样与主句用逗号相连。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "As you can imagine, everyone was excited.",
+                  "As you can imagine everyone excited.",
+                  "What you can imagine, everyone was excited."
+                ],
+                "answer": 0,
+                "explanation": "As you can imagine后接完整主句；everyone excited缺少was，What you can imagine不能这样用逗号连接主句。"
+              }
+            ]
+          }
         },
         {
           "title": "most of which / whom",
@@ -857,12 +3089,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-10",
           "links": [
             {
               "id": "relative",
               "label": "定语从句"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-10",
+            "title": "most of which / whom · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "非限制性定语从句中，most of which指事物，most of whom指人；介词后不能用关系代词that。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "We interviewed ten students, most of whom preferred morning meetings. whom回指students。"
+              },
+              {
+                "title": "常见误用",
+                "body": "区分关系结构与and most of them两个并列分句；逗号不能单独连接两个独立句。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "She bought several books, most of ___ were about art.",
+                "options": [
+                  "which",
+                  "that",
+                  "them"
+                ],
+                "answer": 0,
+                "explanation": "逗号后定语从句修饰books，of后用which；them需要and等连接完整句。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "We met five volunteers, two of which spoke French.",
+                  "We met five volunteers, two of them spoke French.",
+                  "We met five volunteers, two of whom spoke French."
+                ],
+                "answer": 2,
+                "explanation": "volunteers指人，关系代词用whom；two of them是独立分句的主语，需要and或句号，不能单靠逗号连接。"
+              }
+            ]
+          }
         },
         {
           "title": "from where",
@@ -872,12 +3148,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-11",
           "links": [
             {
               "id": "relative",
               "label": "定语从句"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-11",
+            "title": "from where · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "from where可引导带地点意义的定语从句，表示“从那里”。where承接前面的地点，整个短语在从句中作状语。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "We climbed onto the roof, from where we could see the river. 从屋顶这个位置看得到河。"
+              },
+              {
+                "title": "常见误用",
+                "body": "from where强调观察或动作的起点；不要因为有介词就机械改成from which，需看先行词和实际地点关系。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "We stood on the hill, from ___ the school was visible.",
+                "options": [
+                  "that",
+                  "what",
+                  "where"
+                ],
+                "answer": 2,
+                "explanation": "where承接山上的位置，from where表示从那里；that不能跟在这里的介词后。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "She opened the window, from where could she hear music.",
+                  "She opened the window, from where she could hear music.",
+                  "She opened the window, from that she could hear music."
+                ],
+                "answer": 1,
+                "explanation": "from where承接地点，后用陈述语序she could hear；from that不合结构，could she hear则误用疑问倒装。"
+              }
+            ]
+          }
         },
         {
           "title": "reasons why",
@@ -887,12 +3207,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-12",
           "links": [
             {
               "id": "relative",
               "label": "定语从句"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-12",
+            "title": "reasons why · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "reason作先行词时，若定语从句缺原因状语可用why；若从句缺主语或宾语，应使用that/which等。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "The reason why I joined was simple: I wanted to help. why说明加入的原因。"
+              },
+              {
+                "title": "常见误用",
+                "body": "The reason that she gave was convincing中gave缺宾语，因此不是why；先看从句成分。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "The reason ___ he left early was that he felt ill.",
+                "options": [
+                  "because",
+                  "why",
+                  "what"
+                ],
+                "answer": 1,
+                "explanation": "left early结构完整，缺原因状语，用why；主句was后的that另引表语从句。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "The reason that she gave was clear.",
+                  "The reason why she gave was clear.",
+                  "The reason what she gave was clear."
+                ],
+                "answer": 0,
+                "explanation": "gave需要宾语，that在从句中作宾语；why只能作状语，what不直接引导有先行词的定语从句。"
+              }
+            ]
+          }
         },
         {
           "title": "a time when",
@@ -902,12 +3266,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-13",
           "links": [
             {
               "id": "relative",
               "label": "定语从句"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-13",
+            "title": "a time when · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "time作先行词，when引导定语从句并在其中作时间状语，说明“有一个……的时期”。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "There was a time when I avoided speaking in public. when从句说明曾经的时期。"
+              },
+              {
+                "title": "常见误用",
+                "body": "若定语从句缺宾语，不能只因先行词是time就用when，如the time that we spent together。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "I remember a time ___ our class had only one computer.",
+                "options": [
+                  "when",
+                  "which",
+                  "what"
+                ],
+                "answer": 0,
+                "explanation": "从句主谓宾完整，when补充时间关系；which在此缺少可担任的成分。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "I value the time when we spent together.",
+                  "I value the time what we spent together.",
+                  "I value the time that we spent together."
+                ],
+                "answer": 2,
+                "explanation": "spent缺宾语，that承接time作宾语；用when会留下宾语空缺。"
+              }
+            ]
+          }
         },
         {
           "title": "What impresses…is…",
@@ -917,12 +3325,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-14",
           "links": [
             {
               "id": "noun-clauses",
               "label": "名词性从句：缺不缺成分"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-14",
+            "title": "What impresses…is… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "what引导主语从句，在从句内也作成分。What impresses me is…可突出最打动自己的特点。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "What impresses me is her patience. what是impresses的主语，整个从句作is的主语。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不能写That impresses me is…；that引导主语从句时不充当从句主语。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "___ impresses us most is his honesty.",
+                "options": [
+                  "That",
+                  "Which he",
+                  "What"
+                ],
+                "answer": 2,
+                "explanation": "impresses缺主语，what既补成分又引导主语从句。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "That impresses me is everyone included.",
+                  "What impresses me is that everyone is included.",
+                  "What impresses me that everyone is included."
+                ],
+                "answer": 1,
+                "explanation": "正确选项主语从句+is+表语从句完整；不要漏掉连接主语和表语的is。"
+              }
+            ]
+          }
         },
         {
           "title": "What was even more important was…",
@@ -932,12 +3384,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-15",
           "links": [
             {
               "id": "noun-clauses",
               "label": "名词性从句：缺不缺成分"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-15",
+            "title": "What was even more important was… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "what主语从句可承接前文并突出更重要的一点；过去叙事用What was even more important was…。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "We finished the task. What was even more important was that we learned to cooperate. 第二句提升到合作收获。"
+              },
+              {
+                "title": "常见误用",
+                "body": "需要从上下文建立比较对象；不能用more important空泛拔高，也不要漏主句was。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What was even more important ___ that nobody was left out.",
+                "options": [
+                  "being",
+                  "was",
+                  "were to"
+                ],
+                "answer": 1,
+                "explanation": "整个what从句作主语，主句需要谓语was连接that表语从句。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "What was even more important was our growing confidence.",
+                  "What was even more important our growing confidence.",
+                  "What even more important was our growing confidence."
+                ],
+                "answer": 0,
+                "explanation": "主语从句内部和主句各需一个was：What was even more important / was our growing confidence。"
+              }
+            ]
+          }
         },
         {
           "title": "This is because…",
@@ -947,12 +3443,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-16",
           "links": [
             {
               "id": "noun-clauses",
               "label": "名词性从句：缺不缺成分"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-16",
+            "title": "This is because… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "This is because+原因从句，用于解释前一句现象。This is why+结果从句则说明前因导致的结果。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "The path is closed. This is because repairs are under way. 后句解释封闭原因。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不要把because后的原因与why后的结果颠倒；this要能清楚回指前文。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "He was absent. This was ___ he was ill.",
+                "options": [
+                  "because",
+                  "why",
+                  "because of"
+                ],
+                "answer": 0,
+                "explanation": "空后完整从句给出缺席的原因；because of后一般接名词短语。"
+              },
+              {
+                "prompt": "要表达“他因生病而缺席”，哪一项准确且结构完整？",
+                "options": [
+                  "He was ill. This was because he was absent.",
+                  "He was absent. This was because of he was ill.",
+                  "He was ill. This was why he was absent."
+                ],
+                "answer": 2,
+                "explanation": "生病是原因，缺席是结果，因此This was why he was absent表达因→果；because会倒置题设因果，because of不能直接接完整从句。"
+              }
+            ]
+          }
         },
         {
           "title": "The good news is that…",
@@ -962,12 +3502,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-17",
           "links": [
             {
               "id": "noun-clauses",
               "label": "名词性从句：缺不缺成分"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-17",
+            "title": "The good news is that… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "The good news is that+完整从句，用来明确好消息的具体内容；that引导表语从句，不在从句中充当成分。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "The good news is that our proposal has been accepted. proposal是从句主语，has been accepted是谓语。"
+              },
+              {
+                "title": "常见误用",
+                "body": "news是不可数名词；不要写a good news或the good news are。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "The good news ___ that the library will reopen tomorrow.",
+                "options": [
+                  "are",
+                  "have",
+                  "is"
+                ],
+                "answer": 2,
+                "explanation": "news形式有s但通常作不可数名词，单数主语用is。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "The good news are that we have more time.",
+                  "The good news is that we have more time.",
+                  "A good news is that we have more time."
+                ],
+                "answer": 1,
+                "explanation": "news不加不定冠词，谓语用单数；可说a piece of good news。"
+              }
+            ]
+          }
         },
         {
           "title": "evidence that…",
@@ -977,12 +3561,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-18",
           "links": [
             {
               "id": "noun-clauses",
               "label": "名词性从句：缺不缺成分"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-18",
+            "title": "evidence that… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "evidence后可接that同位语从句，说明证据所支持的命题。that只连接，从句本身应完整。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "There is evidence that regular feedback helps this class. that从句说明证据内容；范围限定this class。"
+              },
+              {
+                "title": "常见误用",
+                "body": "evidence是不可数名词；同位语从句的that与定语从句中作宾语的that不同。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "We found evidence ___ the door had been opened.",
+                "options": [
+                  "because of",
+                  "that",
+                  "what"
+                ],
+                "answer": 1,
+                "explanation": "从句完整，that引出证据内容，不替代任何句子成分。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "The evidence that she collected was useful.",
+                  "The evidence what she collected was useful.",
+                  "The evidence that she collected it was useful."
+                ],
+                "answer": 0,
+                "explanation": "此句是定语从句，that作collected的宾语；不能再重复it，也不能改成what。"
+              }
+            ]
+          }
         },
         {
           "title": "There is no doubt that…",
@@ -992,12 +3620,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-19",
           "links": [
             {
               "id": "noun-clauses",
               "label": "名词性从句：缺不缺成分"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-19",
+            "title": "There is no doubt that… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "There is no doubt that+完整从句，表示对某命题确信。doubt后的that说明确信的内容。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "There is no doubt that the team worked hard. 对努力程度作肯定陈述。"
+              },
+              {
+                "title": "常见误用",
+                "body": "表达强确信需要证据；开放问题可用There is some doubt about/whether，不要把所有预测写成no doubt。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "There is no doubt ___ she has completed the task.",
+                "options": [
+                  "that",
+                  "what",
+                  "which"
+                ],
+                "answer": 0,
+                "explanation": "此处doubt后同位语从句完整，使用that。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "There have no doubt that clear instructions help.",
+                  "There is no doubt what clear instructions help.",
+                  "There is no doubt that clear instructions help."
+                ],
+                "answer": 2,
+                "explanation": "存在结构用there is，that不在完整从句中充当成分。"
+              }
+            ]
+          }
         },
         {
           "title": "whether…or…",
@@ -1007,12 +3679,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-20",
           "links": [
             {
               "id": "noun-clauses",
               "label": "名词性从句：缺不缺成分"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-20",
+            "title": "whether…or… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "whether A or B可以表示两种可能；让步语境中意为“不论A还是B”。or连接的成分应平行。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "Whether you walk or cycle, leave enough time. 两种出行方式都适用建议。"
+              },
+              {
+                "title": "常见误用",
+                "body": "间接问句用陈述语序；介词后及whether to do结构通常不能机械改用if。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "We discussed whether ___ the meeting or cancel it.",
+                "options": [
+                  "postponing",
+                  "postponed",
+                  "to postpone"
+                ],
+                "answer": 2,
+                "explanation": "whether to do表示是否做某事，与or后的cancel平行。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "Whether it rains and not, we will meet indoors.",
+                  "Whether it rains or not, we will meet indoors.",
+                  "Whether does it rain or not, we will meet indoors."
+                ],
+                "answer": 1,
+                "explanation": "让步从句使用陈述语序，成对结构是whether…or…。"
+              }
+            ]
+          }
         },
         {
           "title": "Upon / On doing",
@@ -1023,6 +3739,7 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-21",
           "links": [
             {
               "id": "prepositions",
@@ -1032,7 +3749,50 @@
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-21",
+            "title": "Upon / On doing · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "on/upon+动名词可表示“一……就……”。通常应保证动名词的隐含执行者与主句主语一致。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "On hearing the news, she called her parents. 听消息与打电话的主体都是she。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不要写On arriving, the room was empty；房间不是到达者，可改When I arrived, the room was empty。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Upon ___ the invitation, he replied at once.",
+                "options": [
+                  "received",
+                  "receiving",
+                  "receive"
+                ],
+                "answer": 1,
+                "explanation": "upon是介词，后接动名词receiving。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "On entering the room, I noticed the painting.",
+                  "On entering the room, the painting caught my eye.",
+                  "On entered the room, I noticed the painting."
+                ],
+                "answer": 0,
+                "explanation": "I是entering与noticed的共同主体；the painting caught my eye会让painting承担entering，On entered的形式也不正确。"
+              }
+            ]
+          }
         },
         {
           "title": "the instant 表“一…就…”",
@@ -1042,12 +3802,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-22",
           "links": [
             {
               "id": "adverbial",
               "label": "状语从句：时间、条件与让步"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-22",
+            "title": "the instant 表“一…就…” · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "the instant可起时间连接作用，后接完整从句，表示“一……就……”。叙事中主从句时态按先后和语境决定。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "The instant I saw the sign, I knew we were close. 看见标志与意识到接近几乎同时。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不要再添when构成the instant when来重复连接这个时间状语从句；注意与名词短语的定语用法区分。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "The instant the bell ___, the students stood up.",
+                "options": [
+                  "rang",
+                  "ringing",
+                  "to ring"
+                ],
+                "answer": 0,
+                "explanation": "时间从句需要限定谓语rang，与stood相协调。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "The instant she arriving, the meeting began.",
+                  "The instant did she arrive, the meeting began.",
+                  "The instant she arrived, the meeting began."
+                ],
+                "answer": 2,
+                "explanation": "正确选项主从句完整；不使用分词代替从句谓语，也不倒装成疑问语序。"
+              }
+            ]
+          }
         },
         {
           "title": "It is/was…that/who…",
@@ -1057,12 +3861,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-23",
           "links": [
             {
               "id": "emphasis",
               "label": "强调句：还原后检验"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-23",
+            "title": "It is/was…that/who… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "强调句把被强调成分放在It is/was后，再用that连接其余部分；强调人时也可用who。去掉框架后应能还原原句。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "It was Lily who found the key. 还原为Lily found the key，强调发现者。"
+              },
+              {
+                "title": "常见误用",
+                "body": "强调时间地点也常用that；区分定语从句与强调句，不能只凭It was就判断。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "It was yesterday ___ we finished the project.",
+                "options": [
+                  "when",
+                  "where",
+                  "that"
+                ],
+                "answer": 2,
+                "explanation": "强调时间yesterday，去掉It was与that可还原完整句。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "It in the library that I met him.",
+                  "It was in the library that I met him.",
+                  "It was in the library that did I meet him."
+                ],
+                "answer": 1,
+                "explanation": "强调框架为It was…that，其后用陈述语序I met him；did I meet him误倒装，It in the library缺少was。"
+              }
+            ]
+          }
         },
         {
           "title": "It was not until…that…",
@@ -1072,12 +3920,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-24",
           "links": [
             {
               "id": "emphasis",
               "label": "强调句：还原后检验"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-24",
+            "title": "It was not until…that… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "把not…until句强调时，用It was not until+时间/从句+that+其余部分。not放在until前，that后恢复肯定陈述语序。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "It was not until noon that we found the path. 还原为We did not find the path until noon。"
+              },
+              {
+                "title": "常见误用",
+                "body": "not until在普通句首会触发主句倒装，但放在It was…that框架内，that后不倒装。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "It was not until Friday ___ she received a reply.",
+                "options": [
+                  "which",
+                  "that",
+                  "when"
+                ],
+                "answer": 1,
+                "explanation": "此处是not until强调句，that连接剩余主句。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "It was not until I arrived that I understood the problem.",
+                  "It was not until I arrived that did I understand the problem.",
+                  "It was until I arrived that I did not understand the problem."
+                ],
+                "answer": 0,
+                "explanation": "正确句强调“直到到达才理解”；that did I understand在强调句中误用倒装，It was until…that I did not understand不表达原来的not…until意义。"
+              }
+            ]
+          }
         },
         {
           "title": "表语或地点副词前置倒装",
@@ -1087,12 +3979,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-25",
           "links": [
             {
               "id": "inversion",
               "label": "倒装：触发词与助动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-25",
+            "title": "表语或地点副词前置倒装 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "为突出位置，可把地点短语置前，用地点+谓语+名词主语的完全倒装，常见于stand、lie、come等。主语是代词时通常不这样倒装。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "At the gate stood two volunteers. 倒装突出大门口的场景；Here he comes中he仍在comes前。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不是所有地点开头都必须倒装；代词主语不要写Here comes he。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Under the tree ___ a small bench.",
+                "options": [
+                  "stands",
+                  "stand",
+                  "standing"
+                ],
+                "answer": 0,
+                "explanation": "倒装后的真正主语a small bench是单数，谓语用stands。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "Here comes he.",
+                  "Here coming he.",
+                  "Here he comes."
+                ],
+                "answer": 2,
+                "explanation": "代词作主语时保留主谓顺序，come仍须有时态和数。"
+              }
+            ]
+          }
         },
         {
           "title": "never前置倒装",
@@ -1102,12 +4038,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-26",
           "links": [
             {
               "id": "inversion",
               "label": "倒装：触发词与助动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-26",
+            "title": "never前置倒装 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "never等否定副词置于句首强调时，主句使用部分倒装：助动词/be/情态动词+主语+其余谓语。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "Never have I seen such a quiet street. have前置，seen仍保留过去分词。"
+              },
+              {
+                "title": "常见误用",
+                "body": "原句没有助动词时借助do/does/did，后面动词恢复原形；不是把整个谓语全移到前面。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Never ___ she forgotten that promise.",
+                "options": [
+                  "did",
+                  "is",
+                  "has"
+                ],
+                "answer": 2,
+                "explanation": "forgotten是过去分词，对应现在完成时has she forgotten。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "Never he did complain about the delay.",
+                  "Never did he complain about the delay.",
+                  "Never did he complained about the delay."
+                ],
+                "answer": 1,
+                "explanation": "did前置后complain用原形；did he complained重复标记过去时，Never he did缺少主助倒装。"
+              }
+            ]
+          }
         },
         {
           "title": "Only +状语前置倒装",
@@ -1117,12 +4097,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-27",
           "links": [
             {
               "id": "inversion",
               "label": "倒装：触发词与助动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-27",
+            "title": "Only +状语前置倒装 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "Only+状语置句首时，主句部分倒装；only修饰主语时通常不倒装。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "Only after the lesson did I understand the rule. after the lesson是状语；Only Lily knew the answer中Lily是主语。"
+              },
+              {
+                "title": "常见误用",
+                "body": "Only when从句置首时，倒装的是后面主句，when从句保持陈述语序。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Only when I checked the list ___ I notice the error.",
+                "options": [
+                  "was",
+                  "did",
+                  "had"
+                ],
+                "answer": 1,
+                "explanation": "notice是动词原形，过去叙事用did I notice；when从句不倒装。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "Only after she arrived did we start.",
+                  "Only after did she arrive we started.",
+                  "Only she knew did the answer."
+                ],
+                "answer": 0,
+                "explanation": "正确选项把only状语前置并在主句倒装；only修饰主语时保留正常语序，如Only she knew the answer。"
+              }
+            ]
+          }
         },
         {
           "title": "not only…but also…",
@@ -1133,6 +4157,7 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-28",
           "links": [
             {
               "id": "coordination",
@@ -1142,7 +4167,50 @@
               "id": "inversion",
               "label": "倒装：触发词与助动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-28",
+            "title": "not only…but also… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "连接两个平行成分；not only+分句置句首时，前一分句部分倒装，but also后的分句保持陈述语序。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "Not only did she plan the event, but she also welcomed the guests. 两个贡献并列。"
+              },
+              {
+                "title": "常见误用",
+                "body": "只连接宾语或主语时不因此倒装；检查两侧形式是否平行。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Not only ___ he help us, but he also stayed late.",
+                "options": [
+                  "did",
+                  "was",
+                  "had"
+                ],
+                "answer": 0,
+                "explanation": "help是原形，过去时借助did；后一分句不再倒装。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "She enjoys not only reading but also to draw.",
+                  "She enjoys not only read but also drawing.",
+                  "She enjoys not only reading but also drawing."
+                ],
+                "answer": 2,
+                "explanation": "enjoys后的两项均用动名词，reading与drawing平行。"
+              }
+            ]
+          }
         },
         {
           "title": "It seemed as if…",
@@ -1152,12 +4220,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-29",
           "links": [
             {
               "id": "adverbial",
               "label": "状语从句：时间、条件与让步"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-29",
+            "title": "It seemed as if… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "It seemed as if+从句，描述当时的印象。“仿佛”不一定意味着反事实；与事实相反时需结合时间使用虚拟形式。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "It seemed as if the whole town had heard the news. 从过去观察点看，听到消息发生在先。"
+              },
+              {
+                "title": "常见误用",
+                "body": "要区分真实可能与明确反事实；不能机械规定as if后永远用过去完成时。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "He acted as if he ___ everything, though he knew very little.",
+                "options": [
+                  "knows",
+                  "knowing",
+                  "knew"
+                ],
+                "answer": 2,
+                "explanation": "与当时事实相反，用过去式knew表达虚拟；knowing不能作从句限定谓语。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "It seemed as if us alone in the hall.",
+                  "It seemed as if we were alone in the hall.",
+                  "It seemed as if were we alone in the hall."
+                ],
+                "answer": 1,
+                "explanation": "as if从句用陈述语序并有完整主谓结构。"
+              }
+            ]
+          }
         },
         {
           "title": "It seems that…",
@@ -1167,12 +4279,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-30",
           "links": [
             {
               "id": "noun-clauses",
               "label": "名词性从句：缺不缺成分"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-30",
+            "title": "It seems that… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "It seems that+从句，表达根据现有情况作出的判断；比直接断言更保留余地，that从句内容需完整。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "It seems that the plan is working. 表示目前看来计划有效，可改The plan seems to be working。"
+              },
+              {
+                "title": "常见误用",
+                "body": "seems后不是疑问句，主语it与seems保持单数一致。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "It ___ that we need another volunteer.",
+                "options": [
+                  "seeming",
+                  "seems",
+                  "seem"
+                ],
+                "answer": 1,
+                "explanation": "it作形式主语，句子需要限定谓语seems。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "It seems that she has changed her mind.",
+                  "It seems that has she changed her mind.",
+                  "It seem that she has changed her mind."
+                ],
+                "answer": 0,
+                "explanation": "从句陈述语序，主句it后用seems。"
+              }
+            ]
+          }
         },
         {
           "title": "It is an honour to do…",
@@ -1182,12 +4338,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-31",
           "links": [
             {
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-31",
+            "title": "It is an honour to do… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "it作形式主语，to do说明感到荣幸的事情；honour以元音音素开头，前用an。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "It is an honour to speak at this meeting. 真正被评价的是在会上发言。"
+              },
+              {
+                "title": "常见误用",
+                "body": "这里不定式承担主语内容，不能写It is an honour speak；honour的h通常不发音。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "It is ___ honour to join your team.",
+                "options": [
+                  "an",
+                  "a",
+                  "the an"
+                ],
+                "answer": 0,
+                "explanation": "按发音选冠词，an honour为常用搭配。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "It is a honour to introduce our guest.",
+                  "It is an honour introduce our guest.",
+                  "It is an honour to introduce our guest."
+                ],
+                "answer": 2,
+                "explanation": "冠词与不定式结构均需保留；to introduce说明荣幸之事。"
+              }
+            ]
+          }
         },
         {
           "title": "It is likely that…",
@@ -1197,12 +4397,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-32",
           "links": [
             {
               "id": "noun-clauses",
               "label": "名词性从句：缺不缺成分"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-32",
+            "title": "It is likely that… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "It is likely that+完整从句，表示某事很可能发生；也可用sb/sth is likely to do。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "It is likely that the meeting will end early. 也可写The meeting is likely to end early。"
+              },
+              {
+                "title": "常见误用",
+                "body": "likely不保证事情发生；不要写It is likely to she arrives。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "She is likely ___ the competition.",
+                "options": [
+                  "entering",
+                  "enter",
+                  "to enter"
+                ],
+                "answer": 2,
+                "explanation": "be likely to do使用不定式。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "It likely that he will return tomorrow.",
+                  "It is likely that he will return tomorrow.",
+                  "It is likely he to return tomorrow."
+                ],
+                "answer": 1,
+                "explanation": "It is likely that后接完整从句；It is likely he to return混合两种结构，It likely则缺少is。"
+              }
+            ]
+          }
         },
         {
           "title": "It is +形容词+that…",
@@ -1212,12 +4456,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-33",
           "links": [
             {
               "id": "noun-clauses",
               "label": "名词性从句：缺不缺成分"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-33",
+            "title": "It is +形容词+that… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "it作形式主语，that从句作内容。不同形容词表达评价、确定程度或必要性，需据语义选择。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "It is clear that the two plans differ. that从句完整，clear评价这一事实。"
+              },
+              {
+                "title": "常见误用",
+                "body": "necessary、important等可接should+原形或虚拟原形；不能把所有形容词后都强行套同一时态。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "It is important that every member ___ on time.",
+                "options": [
+                  "to be",
+                  "be",
+                  "being"
+                ],
+                "answer": 1,
+                "explanation": "此处可用should be或省略should后的be；不是不定式结构。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "It is surprising that she remembered every name.",
+                  "It surprising that she remembered every name.",
+                  "It is surprising that did she remember every name."
+                ],
+                "answer": 0,
+                "explanation": "形式主语结构需is；that从句使用陈述语序。"
+              }
+            ]
+          }
         },
         {
           "title": "It is +形容词+(for sb) to do…",
@@ -1227,12 +4515,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-34",
           "links": [
             {
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-34",
+            "title": "It is +形容词+(for sb) to do… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "it作形式主语，不定式是真正内容；for sb标明动作的逻辑主语，常与difficult、useful、necessary等评价事情的词搭配。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "It is useful for beginners to keep a notebook. 评价记笔记对初学者有用。"
+              },
+              {
+                "title": "常见误用",
+                "body": "评价人的品格常用of，如It is kind of you to help；不要把for与of机械互换。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "It is difficult ___ me to finish it alone.",
+                "options": [
+                  "for",
+                  "of",
+                  "by"
+                ],
+                "answer": 0,
+                "explanation": "difficult评价任务，for me说明完成任务的人。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "It is kind for you to offer help.",
+                  "It is kind you offer help.",
+                  "It is kind of you to offer help."
+                ],
+                "answer": 2,
+                "explanation": "kind评价you的品格，用of you；for you不符合本句评价对象，It is kind you offer help缺少恰当连接结构。"
+              }
+            ]
+          }
         },
         {
           "title": "It is impossible (for sb) to do…",
@@ -1242,12 +4574,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-35",
           "links": [
             {
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-35",
+            "title": "It is impossible (for sb) to do… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "impossible评价某任务在给定条件下无法做到，后用for sb to do明确谁执行动作。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "It is impossible for us to finish in five minutes. 限定时间，避免笼统说永远不可能。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不要写It is impossible us finishing；还应把限制条件说明白，避免无根据的绝对判断。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "It is impossible for one person ___ all these boxes at once.",
+                "options": [
+                  "carrying",
+                  "carry",
+                  "to carry"
+                ],
+                "answer": 2,
+                "explanation": "for one person标明逻辑主语，之后使用to carry。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "It impossible to solve this without more information.",
+                  "It is impossible to solve this without more information.",
+                  "It is impossible solve this without more information."
+                ],
+                "answer": 1,
+                "explanation": "需要系动词is与不定式to solve；without短语给出条件。"
+              }
+            ]
+          }
         },
         {
           "title": "It was the first time that…had done",
@@ -1257,12 +4633,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-36",
           "links": [
             {
               "id": "tense",
               "label": "时态与时间线"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-36",
+            "title": "It was the first time that…had done · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "It was the first time that+过去完成时，表示在过去某时点第一次有某经历。主句现在时It is the first time常配现在完成时。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "It was the first time that I had travelled alone. 以过去时点回看第一次独自旅行。"
+              },
+              {
+                "title": "常见误用",
+                "body": "先确定叙述时点；不能不顾is/was一律写had done。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "It was the first time that she ___ a public speech.",
+                "options": [
+                  "giving",
+                  "had given",
+                  "has given"
+                ],
+                "answer": 1,
+                "explanation": "主句was建立过去参照，从句用过去完成时had given。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "It is the first time that I have visited this city.",
+                  "It is the first time that I visiting this city.",
+                  "It was the first time that I have visited this city."
+                ],
+                "answer": 0,
+                "explanation": "现在参照用have visited；过去参照通常配had visited。"
+              }
+            ]
+          }
         },
         {
           "title": "It is our responsibility to…",
@@ -1272,12 +4692,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-37",
           "links": [
             {
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-37",
+            "title": "It is our responsibility to… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "It is our responsibility to do表达责任内容，可用在倡议或任务分工中；应说明具体可执行行动。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "It is our responsibility to return borrowed equipment. 责任具体为归还借用器材。"
+              },
+              {
+                "title": "常见误用",
+                "body": "responsibility后此处接不定式；不要用空泛的“做得更好”代替任务。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "It is our responsibility ___ the room clean.",
+                "options": [
+                  "to keep",
+                  "keep",
+                  "kept"
+                ],
+                "answer": 0,
+                "explanation": "不定式to keep说明责任的具体内容。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "It is our responsibility check the facts before sharing.",
+                  "It our responsibility to check the facts before sharing.",
+                  "It is our responsibility to check the facts before sharing."
+                ],
+                "answer": 2,
+                "explanation": "正确选项既有系动词又有不定式，并把责任转为分享前核实的行动。"
+              }
+            ]
+          }
         },
         {
           "title": "否定词+比较级+than",
@@ -1287,12 +4751,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-38",
           "links": [
             {
               "id": "adjectives-adverbs",
               "label": "形容词与副词：修饰谁"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-38",
+            "title": "否定词+比较级+than · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "no/nobody/nothing等与比较级结合，常表达在给定范围内某对象最突出；要检查比较对象是否同类。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "No one in our group works harder than Mei. 在本组范围内，没人比Mei更努力；不排除并列。"
+              },
+              {
+                "title": "常见误用",
+                "body": "该形式不必表示唯一第一；范围要写清，也不能写more harder双重比较级。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "No tool in this kit is ___ useful than this one.",
+                "options": [
+                  "most",
+                  "much more most",
+                  "more"
+                ],
+                "answer": 2,
+                "explanation": "useful的比较级为more useful，和than相接。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "Nothing in this plan is more urgenter than fixing the leak.",
+                  "Nothing in this plan is more urgent than fixing the leak.",
+                  "Nothing in this plan is most urgent than fixing the leak."
+                ],
+                "answer": 1,
+                "explanation": "than需要比较级；urgent可用more urgent，不加双重比较标记。"
+              }
+            ]
+          }
         },
         {
           "title": "nothing better than…",
@@ -1302,12 +4810,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-39",
           "links": [
             {
               "id": "adjectives-adverbs",
               "label": "形容词与副词：修饰谁"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-39",
+            "title": "nothing better than… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "There is nothing better than+名词/动名词，可表达某种偏好或赞赏。应注明个人感受或语境，不必当成普遍事实。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "For me, there is nothing better than reading beside the window. 用For me限定个人喜好。"
+              },
+              {
+                "title": "常见误用",
+                "body": "than后比较成分要自然；better不能再前加more，best也不与than组成该结构。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "For me, there is nothing ___ than a quiet walk.",
+                "options": [
+                  "more better",
+                  "better",
+                  "best"
+                ],
+                "answer": 1,
+                "explanation": "good的比较级是better，不再加more。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "There is nothing better than sharing a meal with friends.",
+                  "There is nothing best than sharing a meal with friends.",
+                  "There is nothing more better than sharing a meal with friends."
+                ],
+                "answer": 0,
+                "explanation": "better than表达比较；分享一餐可用动名词短语作比较项。"
+              }
+            ]
+          }
         },
         {
           "title": "There is nothing like…to do…",
@@ -1317,12 +4869,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-40",
           "links": [
             {
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-40",
+            "title": "There is nothing like…to do… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "There is nothing like+名词+to do赞赏某事对某目的特别有效，常用于体验性表达；to do说明目的或作用。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "There is nothing like a clear example to explain a difficult idea. 具体例子有助于说明抽象观点。"
+              },
+              {
+                "title": "常见误用",
+                "body": "like是介词；这个赞赏句型不等于实验上证明没有任何替代办法。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "There is nothing like a short walk ___ my thoughts.",
+                "options": [
+                  "to organise",
+                  "organise",
+                  "organised"
+                ],
+                "answer": 0,
+                "explanation": "to organise说明散步的作用，与前面名词短语相连。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "There is nothing like a shared task bring a group together.",
+                  "There nothing like a shared task to bring a group together.",
+                  "There is nothing like a shared task to bring a group together."
+                ],
+                "answer": 2,
+                "explanation": "存在结构需要There is，不定式需要to bring；漏is或漏to都会使本句结构不完整。"
+              }
+            ]
+          }
         },
         {
           "title": "What if…?",
@@ -1332,12 +4928,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-41",
           "links": [
             {
               "id": "adverbial",
               "label": "状语从句：时间、条件与让步"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-41",
+            "title": "What if…? · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "What if+从句提出假设情况或担忧，意思是“如果……怎么办”。后面通常使用陈述语序。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "What if the bus is late? 可以接回应We can take an earlier one，形成问题与方案。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不要写What if is the bus late；提出问题后可补解决办法，避免只有担忧。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What if it ___ during the picnic?",
+                "options": [
+                  "raining",
+                  "to rain",
+                  "rains"
+                ],
+                "answer": 2,
+                "explanation": "从句需要谓语rains；谈未来可能时可用现在时。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "What if we missing the last train?",
+                  "What if we miss the last train?",
+                  "What if do we miss the last train?"
+                ],
+                "answer": 1,
+                "explanation": "if后的从句使用陈述语序，不额外加疑问助动词do。"
+              }
+            ]
+          }
         },
         {
           "title": "形容词或分词短语+完整句子",
@@ -1347,12 +4987,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-42",
           "links": [
             {
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-42",
+            "title": "形容词或分词短语+完整句子 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "形容词短语可交代主句主语的状态，分词短语可补充动作背景；短语后仍须有完整主句。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "Tired but satisfied, the volunteers returned home. tired和satisfied都描述volunteers。"
+              },
+              {
+                "title": "常见误用",
+                "body": "短语与主句主语必须逻辑一致；不要让人类情绪错误修饰没有该状态的物体。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "___ but proud, the runners crossed the finish line.",
+                "options": [
+                  "Exhausting them",
+                  "Exhausted",
+                  "Exhaust"
+                ],
+                "answer": 1,
+                "explanation": "exhausted描述跑者感到疲惫，后接完整主句。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "Nervous about the interview, she took a deep breath.",
+                  "Nervous about the interview, the door opened.",
+                  "Nervous about the interview, took a deep breath."
+                ],
+                "answer": 0,
+                "explanation": "she是紧张者且主句完整；the door opened把紧张状态错配给door，只有took a deep breath则缺少主句主语。"
+              }
+            ]
+          }
         },
         {
           "title": "cannot wait to do…",
@@ -1362,12 +5046,56 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-43",
           "links": [
             {
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-43",
+            "title": "cannot wait to do… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "cannot wait to do表示迫不及待想做某事，不是字面的“无法等待”。过去叙事可用could not wait。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "I cannot wait to see the finished garden. 表达对见到成果的期待。"
+              },
+              {
+                "title": "常见误用",
+                "body": "wait后此结构使用不定式；与cannot help doing“忍不住做”区分。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "We cannot wait ___ our new classmates.",
+                "options": [
+                  "to meet",
+                  "meeting",
+                  "met"
+                ],
+                "answer": 0,
+                "explanation": "cannot wait to do使用不定式to meet。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "She could not wait telling her family the news.",
+                  "She could not wait told her family the news.",
+                  "She could not wait to tell her family the news."
+                ],
+                "answer": 2,
+                "explanation": "过去语境用could not，wait后保留to tell。"
+              }
+            ]
+          }
         },
         {
           "title": "How/What about doing…?",
@@ -1378,6 +5106,7 @@
           ],
           "kind": "写作句型索引",
           "works": [],
+          "lessonId": "en-writing-44",
           "links": [
             {
               "id": "prepositions",
@@ -1387,17 +5116,60 @@
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-44",
+            "title": "How/What about doing…? · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "How/What about+名词或动名词可提出建议或询问看法；about是介词。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "How about meeting at the library? 可以接具体时间，让建议可执行。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不要写How about to meet；如果改用Why not，后面则是动词原形。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "What about ___ a short break?",
+                "options": [
+                  "take",
+                  "to take",
+                  "taking"
+                ],
+                "answer": 2,
+                "explanation": "about后用动名词taking；take a break意为休息一下。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "How about to discussing the plan after lunch?",
+                  "How about discussing the plan after lunch?",
+                  "How about discuss the plan after lunch?"
+                ],
+                "answer": 1,
+                "explanation": "正确选项介词后接动名词；其余形式不符合该结构。"
+              }
+            ]
+          }
         }
       ],
-      "note": "本节按目录记录写作句型，链接仅供复习相关语法；句型的写作用途、语境选择和完整写作训练尚未逐条补齐。"
+      "note": "每条提供原创用途讲解、例句拆解和两道带解析自测；不是原书正文，完整作文仍需结合题目单独训练。"
     },
     {
       "id": "english-10",
       "title": "写作微技能与句型索引（续）",
       "page": null,
       "image": "英语-3.jpg",
-      "note": "本节按目录记录写作句型，链接仅供复习相关语法；句型的写作用途、语境选择和完整写作训练尚未逐条补齐。",
+      "note": "每条提供原创用途讲解、例句拆解和两道带解析自测；不是原书正文，完整作文仍需结合题目单独训练。",
       "topics": [
         {
           "title": "书面表达5步法",
@@ -1407,12 +5179,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-45",
           "links": [
             {
               "id": "sentence-parts",
               "label": "词类、句子成分与基本句型"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-45",
+            "title": "书面表达5步法 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "原创五步流程：读题圈出任务与对象；列必需信息；安排段落；写初稿；按任务、逻辑和语言复查。这是本App的训练流程，不声称还原原书正文。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "任务：邀请同学参加周五图书整理。先列时间、地点、活动和回复方式，再组织“邀请—安排—回应”。例句：Could you help us organise the books on Friday afternoon?"
+              },
+              {
+                "title": "常见误用",
+                "body": "不要先背长句再硬套；若题目要求的地点缺失，语法再复杂也没有完成任务。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "邀请信初稿漏了集合地点，最优先的修改是？",
+                "options": [
+                  "删掉回复方式",
+                  "补齐题目要求的地点",
+                  "增加两个生僻形容词"
+                ],
+                "answer": 1,
+                "explanation": "写作首先完成交际任务；地点直接影响读者能否参加。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "复查时同时核对任务要点与句子表达。",
+                  "复查只统计长句数量。",
+                  "写完第一段就不再看题目。"
+                ],
+                "answer": 0,
+                "explanation": "复查应检验内容完成度、逻辑及语言，不能用形式数量代替任务完成。"
+              }
+            ]
+          }
         },
         {
           "title": "书面表达审题5考虑",
@@ -1422,12 +5238,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-46",
           "links": [
             {
               "id": "sentence-parts",
               "label": "词类、句子成分与基本句型"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-46",
+            "title": "书面表达审题5考虑 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "原创审题五问：写给谁、为什么写、必须写什么、用什么语气、有哪些篇幅与形式限制。把题目给出的条件列成可核对清单。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "给交换生写校园活动邀请：对象是同龄学生，目的为邀请参加，必需信息包括时间地点和活动，语气友好清楚。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不能擅自增加题目没有要求的承诺；格式与字数服从本题说明，不据目录标题推定统一标准。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "题目要求向校长提出建议，首先应明确什么？",
+                "options": [
+                  "建议目的、收信人和必需信息",
+                  "先选最生僻的词",
+                  "把语气写成私人玩笑"
+                ],
+                "answer": 0,
+                "explanation": "对象与目的决定语气、内容和组织方式。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "所有写作任务都用同一个称呼。",
+                  "字数限制可以完全忽略。",
+                  "根据题干限制选择合适称呼和语气。"
+                ],
+                "answer": 2,
+                "explanation": "审题要让表达适应具体读者和任务，而不是复制固定模板。"
+              }
+            ]
+          }
         },
         {
           "title": "书面表达增加细节6招",
@@ -1438,6 +5298,7 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-47",
           "links": [
             {
               "id": "relative",
@@ -1447,7 +5308,50 @@
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-47",
+            "title": "书面表达增加细节6招 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "可从六类具体信息扩展：时间、地点、动作、原因、例子、感受或影响。只补与主题有关且不违背题干的细节。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "原句：We helped in the library. 扩展：On Friday afternoon, we sorted donated books into labelled boxes so that younger students could find them easily. 时间、动作和目的均服务主题。"
+              },
+              {
+                "title": "常见误用",
+                "body": "扩展不是堆无关经历；题干限定的事实不能改写成不同事件。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "给“We helped in the library”增加最相关的动作细节是？",
+                "options": [
+                  "The moon is far away.",
+                  "I bought unrelated shoes last year.",
+                  "We sorted donated books by subject."
+                ],
+                "answer": 2,
+                "explanation": "按学科整理捐赠书说明“怎么帮助”，与图书馆活动直接相关。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "为了丰富内容可以改掉题干事实。",
+                  "细节应解释主旨或推进事件。",
+                  "细节越多越好，即使与题目无关。"
+                ],
+                "answer": 1,
+                "explanation": "细节有作用才值得保留；真实性与题干约束先于篇幅扩充。"
+              }
+            ]
+          }
         },
         {
           "title": "行文连贯3个技巧",
@@ -1458,6 +5362,7 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-48",
           "links": [
             {
               "id": "coordination",
@@ -1467,7 +5372,50 @@
               "id": "adverbial",
               "label": "状语从句：时间、条件与让步"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-48",
+            "title": "行文连贯3个技巧 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "连贯可从三处检查：信息顺序合理；代词与关键词回指清楚；连接词准确表达时间、因果或转折。连接词不能弥补逻辑断裂。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "The hall was full, so we moved to another room. so连接原因与结果。The hall was full. However, the meeting began on time. however突出困难下仍按时开始。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不要把however当作通用装饰；this、it、they若指向不清，应重复必要名词。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "“It was raining. ___, we moved the activity indoors.”应选？",
+                "options": [
+                  "In contrast to",
+                  "Therefore",
+                  "For example"
+                ],
+                "answer": 1,
+                "explanation": "转移室内是下雨导致的结果，therefore体现因果。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "先确定两句关系，再选择连接词。",
+                  "每句开头都加however就会连贯。",
+                  "让代词同时指两种不同对象会更清晰。"
+                ],
+                "answer": 0,
+                "explanation": "连接与指代必须帮助读者跟踪同一条思路。"
+              }
+            ]
+          }
         },
         {
           "title": "书面表达备考的5条建议",
@@ -1477,12 +5425,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-49",
           "links": [
             {
               "id": "sentence-parts",
               "label": "词类、句子成分与基本句型"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-49",
+            "title": "书面表达备考的5条建议 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "原创练习建议：按题限时写；维护个人常错清单；积累带语境的表达；反馈后重写；定期比较前后稿。重点是能迁移到新题。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "把“I look forward to hear from you”记为错例，改成“I look forward to hearing from you”，再在新邀请信中正确使用。"
+              },
+              {
+                "title": "常见误用",
+                "body": "只抄范文不会自动形成输出能力；不要把某次练习表现当作固定高考分数承诺。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "收到作文反馈后最有助于检验改进的是？",
+                "options": [
+                  "在重写和新任务中使用修正表达",
+                  "只把分数截图保存",
+                  "原样抄十遍而不理解"
+                ],
+                "answer": 0,
+                "explanation": "重写检验纠错，新任务检验能否迁移，二者都有实际输出。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "只记录老师姓名，不看修改理由。",
+                  "只背全文，不进行任何独立写作。",
+                  "记录错误类型，并在后续写作中主动检查。"
+                ],
+                "answer": 2,
+                "explanation": "常错清单需要对应明确检查动作，才能进入下一次输出。"
+              }
+            ]
+          }
         },
         {
           "title": "取得高分10种复杂结构",
@@ -1494,6 +5486,7 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-50",
           "links": [
             {
               "id": "relative",
@@ -1507,7 +5500,50 @@
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-50",
+            "title": "取得高分10种复杂结构 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "可练习十类表达工具：定语从句、主语从句、宾语从句、表语从句、状语从句、不定式、动名词、现在分词、过去分词、强调句。结构是否有效取决于准确、清楚及任务需要，数量不保证高分。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "简单句：The club needs helpers. They can repair bikes. 合并：The club needs helpers who can repair bikes. 定语从句明确所需人员条件。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不要为“复杂”而写失控长句；先保证信息正确，再选择能表达关系的结构。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "需要说明“能修车的志愿者”，最合适的是？",
+                "options": [
+                  "volunteers although can repair bikes",
+                  "volunteers repairing can bikes",
+                  "volunteers who can repair bikes"
+                ],
+                "answer": 2,
+                "explanation": "who引导定语从句，说明volunteers具备的能力。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "句子越长就一定越准确。",
+                  "选结构是为了表达信息关系。",
+                  "复杂结构达到十个就保证高分。"
+                ],
+                "answer": 1,
+                "explanation": "清楚、准确及任务完成才是使用结构的目的，不能给数量作分数保证。"
+              }
+            ]
+          }
         },
         {
           "title": "名词短语作同位语",
@@ -1517,12 +5553,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-51",
           "links": [
             {
               "id": "sentence-parts",
               "label": "词类、句子成分与基本句型"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-51",
+            "title": "名词短语作同位语 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "名词短语可放在另一名词旁，解释同一人物或事物的身份。补充说明通常用逗号隔开。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "Ms Chen, our science teacher, led the visit. our science teacher与Ms Chen指同一个人。"
+              },
+              {
+                "title": "常见误用",
+                "body": "同位语不是另起一个缺谓语的句子；不要与形容词修饰混淆。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Lily, ___, will introduce the project.",
+                "options": [
+                  "she leads our team",
+                  "our team leader",
+                  "leads our team"
+                ],
+                "answer": 1,
+                "explanation": "同位语位置需要名词短语our team leader，后面的will introduce才是主句谓语。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "My hometown, a small coastal city, has changed greatly.",
+                  "My hometown, is a small coastal city, has changed greatly.",
+                  "My hometown, it is a small coastal city, has changed greatly."
+                ],
+                "answer": 0,
+                "explanation": "同位语是名词短语，不在逗号内再插入独立谓语或完整句。"
+              }
+            ]
+          }
         },
         {
           "title": "find +宾语+宾补",
@@ -1532,12 +5612,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-52",
           "links": [
             {
               "id": "sentence-parts",
               "label": "词类、句子成分与基本句型"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-52",
+            "title": "find +宾语+宾补 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "find+宾语+形容词/分词等，说明发现对象处于什么状态；宾补形式取决于对象与动作的关系。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "I found the room empty. empty补充room的状态。I found him waiting outside中him主动wait，用waiting。"
+              },
+              {
+                "title": "常见误用",
+                "body": "find后的宾语与宾补要相互匹配；不能用两套限定谓语挤在同一结构中。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "We found the door ___ when we returned.",
+                "options": [
+                  "locked",
+                  "lock",
+                  "locking us"
+                ],
+                "answer": 0,
+                "explanation": "门处于被锁的状态，用过去分词locked。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "I found the instructions were helpful useful.",
+                  "I found helpful the instructions were.",
+                  "I found the instructions helpful."
+                ],
+                "answer": 2,
+                "explanation": "正确选项宾语instructions后接形容词helpful；也可另用完整宾语从句，但不能混搭。"
+              }
+            ]
+          }
         },
         {
           "title": "make +宾语+宾补",
@@ -1547,12 +5671,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-53",
           "links": [
             {
               "id": "sentence-parts",
               "label": "词类、句子成分与基本句型"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-53",
+            "title": "make +宾语+宾补 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "make+宾语+形容词表示使对象处于某状态；主动语态make sb do让某人做事，不带to。被动be made to do要恢复to。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "The example made the rule clear. clear说明rule的结果状态；They made us wait outside中wait为原形。"
+              },
+              {
+                "title": "常见误用",
+                "body": "主动和被动形式不同；不要写made us to wait或we were made wait。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "The joke made everyone ___.",
+                "options": [
+                  "to laugh",
+                  "laughed",
+                  "laugh"
+                ],
+                "answer": 2,
+                "explanation": "主动使役结构make sb do使用动词原形。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "They made us to wait outside.",
+                  "We were made to wait outside.",
+                  "We were made wait outside."
+                ],
+                "answer": 1,
+                "explanation": "变成被动后用to wait，主动结构不加to。"
+              }
+            ]
+          }
         },
         {
           "title": "make it +形容词/名词+for sb to do",
@@ -1563,6 +5731,7 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-54",
           "links": [
             {
               "id": "pronouns",
@@ -1572,7 +5741,50 @@
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-54",
+            "title": "make it +形容词/名词+for sb to do · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "it作形式宾语，后面的不定式是真正内容；形容词说明做这件事的结果评价。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "The map makes it easier for visitors to find the entrance. it指to find the entrance，for visitors说明执行者。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不要漏掉形式宾语it；也不要写makes it is easier把宾补误接成另一谓语。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Clear labels make ___ easier for us to find books.",
+                "options": [
+                  "them to",
+                  "it",
+                  "that is"
+                ],
+                "answer": 1,
+                "explanation": "make it easier…to find中it占宾语位置，后面不定式说明真正内容。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "The ramp makes it possible for wheelchairs to enter.",
+                  "The ramp makes it is possible for wheelchairs to enter.",
+                  "The ramp makes possible for wheelchairs to enter."
+                ],
+                "answer": 0,
+                "explanation": "正确选项形式宾语、宾补及不定式完整；其余多了is或漏it。"
+              }
+            ]
+          }
         },
         {
           "title": "have/get sth done",
@@ -1582,12 +5794,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-55",
           "links": [
             {
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-55",
+            "title": "have/get sth done · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "have/get+宾语+过去分词可表示安排别人做某事，也可描述经历的事件；不一定是主语亲自完成。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "I had my bicycle repaired. 意思是安排修车，不能仅凭这句话认定我亲手修了车。"
+              },
+              {
+                "title": "常见误用",
+                "body": "区别have sb do“让某人做”；have something stolen可表示遭遇失窃，并非主动安排。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "She had her photograph ___ yesterday.",
+                "options": [
+                  "taken",
+                  "take",
+                  "to taking"
+                ],
+                "answer": 0,
+                "explanation": "photograph承受拍摄动作，用过去分词taken。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "He had his watch repair at the shop.",
+                  "He had repaired his watch taken at the shop.",
+                  "He had his watch repaired at the shop."
+                ],
+                "answer": 2,
+                "explanation": "手表是被修理对象，用repaired；主语安排修理的含义由结构体现。"
+              }
+            ]
+          }
         },
         {
           "title": "The secret to sth is…",
@@ -1598,6 +5854,7 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-56",
           "links": [
             {
               "id": "prepositions",
@@ -1607,7 +5864,50 @@
               "id": "sentence-parts",
               "label": "词类、句子成分与基本句型"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-56",
+            "title": "The secret to sth is… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "the secret to+名词/动名词表示某事的诀窍，to为介词。is后说明具体方法，避免把复杂成功归结为无条件秘诀。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "For this task, the secret to staying organised is keeping a clear checklist. 限定本任务，方法可执行。"
+              },
+              {
+                "title": "常见误用",
+                "body": "to在这里不引出不定式；注意stay organised应变为staying organised。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "The secret to ___ vocabulary is regular use.",
+                "options": [
+                  "remember",
+                  "remembered",
+                  "remembering"
+                ],
+                "answer": 2,
+                "explanation": "介词to后接动名词remembering。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "The secret to improving are learning from feedback.",
+                  "The secret to improving is learning from feedback.",
+                  "The secret to improve is learning from feedback."
+                ],
+                "answer": 1,
+                "explanation": "to后用动名词，主语中心词secret为单数，谓语is。"
+              }
+            ]
+          }
         },
         {
           "title": "The first and most important…is…",
@@ -1617,12 +5917,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-57",
           "links": [
             {
               "id": "sentence-parts",
               "label": "词类、句子成分与基本句型"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-57",
+            "title": "The first and most important…is… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "用first and most important同时限定同一个单数重点，可明确优先次序。is后写出具体内容。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "The first and most important step is to understand the task. 主语中心词step是单数。"
+              },
+              {
+                "title": "常见误用",
+                "body": "如果改成多个不同步骤，需重新检查数；不要让“最重要”没有实际说明。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "The first and most important step ___ to check the facts.",
+                "options": [
+                  "being",
+                  "is",
+                  "are"
+                ],
+                "answer": 1,
+                "explanation": "中心词step为单数，谓语用is，不受前面两个修饰语影响。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "The first and most important rule is to listen.",
+                  "The first and most important rule are to listen.",
+                  "The first and most important rule to listen."
+                ],
+                "answer": 0,
+                "explanation": "正确选项主谓及表语完整；其余错在数或缺谓语。"
+              }
+            ]
+          }
         },
         {
           "title": "one’s aim is to do…",
@@ -1632,12 +5976,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-58",
           "links": [
             {
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-58",
+            "title": "one’s aim is to do… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "aim表示目标，aim is to do用不定式说明要实现的行动；目标最好有明确对象。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "Our aim is to make the library easier to use. make the library easier to use比单说make things better更具体。"
+              },
+              {
+                "title": "常见误用",
+                "body": "aim为单数时用is；不定式后动词用原形，不能to making。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Our aim is ___ more students in the project.",
+                "options": [
+                  "to involve",
+                  "involve",
+                  "to involved"
+                ],
+                "answer": 0,
+                "explanation": "不定式to involve说明目标内容。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "Her aim are to improve access to books.",
+                  "Her aim is to improving access to books.",
+                  "Her aim is to improve access to books."
+                ],
+                "answer": 2,
+                "explanation": "单数aim配is，to后使用原形improve。"
+              }
+            ]
+          }
         },
         {
           "title": "one of the most effective ways…",
@@ -1648,6 +6036,7 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-59",
           "links": [
             {
               "id": "nonfinite",
@@ -1657,7 +6046,50 @@
               "id": "adjectives-adverbs",
               "label": "形容词与副词：修饰谁"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-59",
+            "title": "one of the most effective ways… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "one of+复数名词表示多者之一；整个主语中心为one，通常接单数谓语。可用ways to do说明方法用途。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "One of the most effective ways to practise is to explain an idea to a partner. 主语one，ways保持复数。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不要写one of the way；most effective需有范围或依据，不能凭空承诺普遍最有效。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "One of the best ___ to learn is to ask questions.",
+                "options": [
+                  "way",
+                  "way are",
+                  "ways"
+                ],
+                "answer": 2,
+                "explanation": "one of后用复数名词ways，随后整体谓语is。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "One of the useful methods are keeping a diary.",
+                  "One of the useful methods is keeping a diary.",
+                  "One of the useful method is keeping a diary."
+                ],
+                "answer": 1,
+                "explanation": "methods复数，one为主语中心，谓语用is。"
+              }
+            ]
+          }
         },
         {
           "title": "there be…",
@@ -1667,12 +6099,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-60",
           "links": [
             {
               "id": "sentence-parts",
               "label": "词类、句子成分与基本句型"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-60",
+            "title": "there be… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "there be表达某处或某时存在某物，there在这里不是“那里”的地点副词。be的形式与后面名词及时间相适应。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "There are three notices on the board. 三张通知为复数，故用are；There was a problem yesterday用过去时。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不要把there be和have混成There have；说明某人拥有则可用have。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "There ___ a new library near our school.",
+                "options": [
+                  "have",
+                  "is",
+                  "are"
+                ],
+                "answer": 1,
+                "explanation": "a new library为单数，存在句用is。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "There are several reasons for the change.",
+                  "There have several reasons for the change.",
+                  "There is several reasons for the change."
+                ],
+                "answer": 0,
+                "explanation": "several reasons为复数，用there are。"
+              }
+            ]
+          }
         },
         {
           "title": "There is an urgent need to do…",
@@ -1682,12 +6158,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-61",
           "links": [
             {
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-61",
+            "title": "There is an urgent need to do… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "There is a need to do说明需要采取的行动；urgent强调紧迫性，需要前文事实支持。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "The only bridge is closed. There is an urgent need to provide another route. 行动回应具体问题。"
+              },
+              {
+                "title": "常见误用",
+                "body": "need是中心名词，an urgent need用an；不定式说明需要做什么。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "There is an urgent need ___ the damaged roof.",
+                "options": [
+                  "to repair",
+                  "repair",
+                  "repaired"
+                ],
+                "answer": 0,
+                "explanation": "need后不定式to repair说明行动内容。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "There are an urgent need to check the water supply.",
+                  "There is a urgent need to check the water supply.",
+                  "There is an urgent need to check the water supply."
+                ],
+                "answer": 2,
+                "explanation": "单数need配is；urgent以元音音素开头用an。"
+              }
+            ]
+          }
         },
         {
           "title": "with the objective of doing…",
@@ -1698,6 +6218,7 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-62",
           "links": [
             {
               "id": "prepositions",
@@ -1707,7 +6228,50 @@
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-62",
+            "title": "with the objective of doing… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "with the objective of+动名词表示“以……为目标”，可用作目的说明。of是介词，后面行为应与主句关联。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "We opened a repair station with the objective of reducing waste. 设维修站与减废目标对应。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不要用该短语堆砌空洞目的；of后不能直接用动词原形。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "The club was formed with the objective of ___ local history.",
+                "options": [
+                  "record",
+                  "recorded",
+                  "recording"
+                ],
+                "answer": 2,
+                "explanation": "介词of后用动名词recording。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "They organised the walk with the objective to of raising awareness.",
+                  "They organised the walk with the objective of raising awareness.",
+                  "They organised the walk with the objective of raise awareness."
+                ],
+                "answer": 1,
+                "explanation": "固定表达objective of doing；不要混合to和of两种连接方式。"
+              }
+            ]
+          }
         },
         {
           "title": "given that…",
@@ -1717,12 +6281,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-63",
           "links": [
             {
               "id": "adverbial",
               "label": "状语从句：时间、条件与让步"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-63",
+            "title": "given that… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "given that引导原因或已知条件，意为“考虑到……”。后面完整从句应与主句判断有逻辑关系。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "Given that the room is small, we should limit the group size. 房间小是限制人数的依据。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不要把given that当作无条件结论；也不要接不完整的名词串冒充从句。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "___ that time is limited, we should focus on the main issue.",
+                "options": [
+                  "Give",
+                  "Given",
+                  "Giving to"
+                ],
+                "answer": 1,
+                "explanation": "given that是考虑到某已知情况的固定连接表达。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "Given that the roads are icy, the trip may take longer.",
+                  "Given that the roads icy, the trip may take longer.",
+                  "Given that are the roads icy, the trip may take longer."
+                ],
+                "answer": 0,
+                "explanation": "that后有完整陈述从句，不能省are或改疑问语序。"
+              }
+            ]
+          }
         },
         {
           "title": "with +宾语+宾补",
@@ -1732,12 +6340,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-64",
           "links": [
             {
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-64",
+            "title": "with +宾语+宾补 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "with+名词/代词+形容词、介词短语或非谓语等，补充背景。分词由宾语与动作的主动、被动关系决定。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "With the windows open, the room felt cooler. open补充windows状态。With the work finished, we went home中work被完成。"
+              },
+              {
+                "title": "常见误用",
+                "body": "with结构不是主句，后面仍要有完整主句；不要用with the work was finished混搭。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "With all the work ___, we left the office.",
+                "options": [
+                  "finished",
+                  "finish",
+                  "was finished"
+                ],
+                "answer": 0,
+                "explanation": "work承受完成动作，用过去分词finished作宾补；with后不另用限定谓语was。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "With the children played outside, the room was quiet.",
+                  "With the children were playing outside, the room was quiet.",
+                  "With the children playing outside, the room was quiet."
+                ],
+                "answer": 2,
+                "explanation": "children主动play，用playing；were playing属于完整从句，不能直接放入该with结构。"
+              }
+            ]
+          }
         },
         {
           "title": "动作链：动词A、B and C",
@@ -1747,12 +6399,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-65",
           "links": [
             {
               "id": "coordination",
               "label": "并列连词：关系决定选择"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-65",
+            "title": "动作链：动词A、B and C · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "同一主语依次做多个动作时，可用并列谓语组成动作链；动词时态和形式要一致，顺序需符合事件。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "She opened the box, took out the letter and began to read. 三个过去式按动作顺序推进。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不要把每个动作都用分词连接成无主句；也避免突然改变执行者却不补主语。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "He picked up the map, checked the route and ___ towards the gate.",
+                "options": [
+                  "walking",
+                  "walks",
+                  "walked"
+                ],
+                "answer": 2,
+                "explanation": "picked、checked和walked都是过去式的并列谓语。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "She standing up, thanked the audience and returned to her seat.",
+                  "She stood up, thanked the audience and returned to her seat.",
+                  "She stood up, thanking the audience and returns to her seat."
+                ],
+                "answer": 1,
+                "explanation": "正确选项三个谓语形式平行，动作主体清楚。"
+              }
+            ]
+          }
         },
         {
           "title": "On the one hand…On the other hand…",
@@ -1762,12 +6458,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-66",
           "links": [
             {
               "id": "coordination",
               "label": "并列连词：关系决定选择"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-66",
+            "title": "On the one hand…On the other hand… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "成对表达同一问题的两个方面，常用于权衡利弊或不同考虑；两面应有可辨认的差异。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "On the one hand, the plan saves time. On the other hand, it costs more. 分别说明时间收益和费用代价。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不能把两个完全同义句装成对立面；每一方面都应有理由或例子。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "The plan is convenient. On the other ___, it is expensive.",
+                "options": [
+                  "hands",
+                  "hand",
+                  "side of"
+                ],
+                "answer": 1,
+                "explanation": "固定搭配on the other hand，用单数hand。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "On the one hand, it is quick; on the other hand, it is costly.",
+                  "On the one hand, it is quick; on other hands, it is costly.",
+                  "On one the hand, it is quick; on the other hand, it is costly."
+                ],
+                "answer": 0,
+                "explanation": "成对结构中的冠词与hand单数形式固定。"
+              }
+            ]
+          }
         },
         {
           "title": "Some…others…",
@@ -1777,12 +6517,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-67",
           "links": [
             {
               "id": "pronouns",
               "label": "代词：指代、格与一致"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-67",
+            "title": "Some…others… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "some…others…将一个群体分成若干部分；others作代词，others前不再加复数名词。the others特指剩余全部成员。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "Some students prefer drawing; others enjoy music. 只说明不同部分，不声称穷尽所有人。"
+              },
+              {
+                "title": "常见误用",
+                "body": "other students是形容词+名词，others students错误；逗号不能随意连接两个独立句。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "Some volunteers sorted books; ___ cleaned the shelves.",
+                "options": [
+                  "others",
+                  "other",
+                  "another people"
+                ],
+                "answer": 0,
+                "explanation": "others独立作主语，指其他一些志愿者。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "Some chose tea, while others students chose water.",
+                  "Some chose tea, while other chose water.",
+                  "Some chose tea, while others chose water."
+                ],
+                "answer": 2,
+                "explanation": "others独立用；若保留students，应改为other students。"
+              }
+            ]
+          }
         },
         {
           "title": "was/were doing…when…did…",
@@ -1793,6 +6577,7 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-68",
           "links": [
             {
               "id": "tense",
@@ -1802,7 +6587,50 @@
               "id": "adverbial",
               "label": "状语从句：时间、条件与让步"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-68",
+            "title": "was/were doing…when…did… · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "过去进行时描述背景中正在做的事，when+一般过去时引入突然发生的事件。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "I was checking the map when the lights went out. 查地图为进行中的背景，停电为打断事件。"
+              },
+              {
+                "title": "常见误用",
+                "body": "when在该结构中近似“这时突然”；不要把两件事一律写成进行时，丢失事件界线。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "We were having lunch when the phone ___.",
+                "options": [
+                  "ringing",
+                  "to ring",
+                  "rang"
+                ],
+                "answer": 2,
+                "explanation": "when从句需要一般过去时rang表示突然发生的事件。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "She was reading when someone knocking at the door.",
+                  "She was reading when someone knocked at the door.",
+                  "She were reading when someone knocked at the door."
+                ],
+                "answer": 1,
+                "explanation": "主句she配was；when从句需限定谓语knocked。"
+              }
+            ]
+          }
         },
         {
           "title": "be done与have/has been done",
@@ -1813,6 +6641,7 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-69",
           "links": [
             {
               "id": "passive",
@@ -1822,7 +6651,50 @@
               "id": "tense",
               "label": "时态与时间线"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-69",
+            "title": "be done与have/has been done · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "一般被动be+过去分词强调动作承受者；现在完成时被动have/has been+过去分词连接过去动作与现在结果。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "The room is cleaned every day表示习惯；The room has been cleaned表示已清扫，结果与现在有关。"
+              },
+              {
+                "title": "常见误用",
+                "body": "有明确结束的过去时间如yesterday，通常用过去时被动was/were done，而不是现在完成时。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "The bridge ___ repaired, so it is open again now.",
+                "options": [
+                  "is being to",
+                  "has been",
+                  "has"
+                ],
+                "answer": 1,
+                "explanation": "has been repaired为现在完成时被动，符合修复已完成并重新开放的结果。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "The windows were cleaned yesterday.",
+                  "The windows have been cleaned yesterday.",
+                  "The windows were clean yesterday by the workers."
+                ],
+                "answer": 0,
+                "explanation": "明确过去时间用were cleaned；clean是形容词，表达工人实施的动作需过去分词cleaned。"
+              }
+            ]
+          }
         },
         {
           "title": "动名词短语作主语",
@@ -1832,12 +6704,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-70",
           "links": [
             {
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-70",
+            "title": "动名词短语作主语 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "动名词短语可整体充当主语，描述一种活动；一个整体活动通常视为单数。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "Reading aloud helps me notice rhythm. Reading aloud是主语，helps用单数形式。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不要用Read aloud helps…把祈使动词与陈述谓语拼接；主语很长时仍要找到整体。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "___ notes regularly helps us remember ideas.",
+                "options": [
+                  "Reviewing",
+                  "Review",
+                  "Reviewed"
+                ],
+                "answer": 0,
+                "explanation": "Reviewing notes regularly构成动名词主语，谓语helps单数。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "Learn a language takes patience.",
+                  "Learning a language take patience.",
+                  "Learning a language takes patience."
+                ],
+                "answer": 2,
+                "explanation": "活动作为一个整体，用动名词开头并接单数谓语takes。"
+              }
+            ]
+          }
         },
         {
           "title": "现在分词短语作状语",
@@ -1847,12 +6763,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-71",
           "links": [
             {
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-71",
+            "title": "现在分词短语作状语 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "现在分词作状语常表示主句主语主动进行的背景动作；必须检查逻辑主语，必要时使用Having done表示先完成。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "Walking along the river, we noticed a damaged sign. walking的执行者与noticed的主语we一致。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不能写Walking along the river, a sign appeared；这会让sign成为步行者。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "___ the instructions carefully, she assembled the model.",
+                "options": [
+                  "Followed",
+                  "Follows",
+                  "Following"
+                ],
+                "answer": 2,
+                "explanation": "she主动follow instructions，使用现在分词Following。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "Heard the bell, the students entered the classroom.",
+                  "Hearing the bell, the students entered the classroom.",
+                  "Hearing the bell, the classroom was entered."
+                ],
+                "answer": 1,
+                "explanation": "听铃者是students；需要主动现在分词，且主句主体明确。"
+              }
+            ]
+          }
         },
         {
           "title": "现在分词短语作定语",
@@ -1862,12 +6822,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-72",
           "links": [
             {
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-72",
+            "title": "现在分词短语作定语 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "现在分词短语后置修饰名词，常表达该名词主动进行的动作，相当于相应定语从句。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "The students waiting outside are from our class. waiting outside修饰students，相当于who are waiting outside。"
+              },
+              {
+                "title": "常见误用",
+                "body": "分词短语不是全句谓语；后面仍需are等主句谓语。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "The girl ___ a blue folder is our monitor.",
+                "options": [
+                  "carries",
+                  "carrying",
+                  "carried by"
+                ],
+                "answer": 1,
+                "explanation": "girl主动携带文件夹，carrying短语作定语；is为主句谓语。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "The people standing near the door are volunteers.",
+                  "The people standing near the door volunteers.",
+                  "The people stands near the door are volunteers."
+                ],
+                "answer": 0,
+                "explanation": "The people standing near the door为主语及其定语，are为主句谓语；省are会缺少谓语，改stands又与are叠加且主谓不一致。"
+              }
+            ]
+          }
         },
         {
           "title": "过去分词短语作状语",
@@ -1877,12 +6881,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-73",
           "links": [
             {
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-73",
+            "title": "过去分词短语作状语 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "过去分词作状语常说明主语所受的动作或结果状态；逻辑主语通常是主句主语。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "Encouraged by her teacher, she entered the contest. she受到鼓励，因此用Encouraged。"
+              },
+              {
+                "title": "常见误用",
+                "body": "不是一律表示过去时间；主动/被动关系比动作发生年代更关键。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "___ by the noise, the child woke up.",
+                "options": [
+                  "Disturbed",
+                  "Disturbing",
+                  "Disturb"
+                ],
+                "answer": 0,
+                "explanation": "child受到噪声打扰，用被动意义的过去分词Disturbed。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "Building near the river, the house faces east.",
+                  "Built near the river, the house facing east.",
+                  "Built near the river, the house faces east."
+                ],
+                "answer": 2,
+                "explanation": "房屋被建造，Built修饰house；Building误把房屋作为建造者，facing不能独立承担主句谓语。"
+              }
+            ]
+          }
         },
         {
           "title": "过去分词作伴随状语",
@@ -1892,12 +6940,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-74",
           "links": [
             {
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-74",
+            "title": "过去分词作伴随状语 · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "过去分词短语可描述主句动作伴随的状态，仍须与主语建立被动或状态关系。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "She sat by the window, lost in thought. lost in thought说明坐着时陷入沉思的状态。"
+              },
+              {
+                "title": "常见误用",
+                "body": "伴随状态不等于所有过去分词都能任意附加；检查搭配和所修饰的人或物。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "He stood quietly, ___ by his friends.",
+                "options": [
+                  "surrounding him",
+                  "surrounds",
+                  "surrounded"
+                ],
+                "answer": 2,
+                "explanation": "he被朋友围着，用surrounded by表示伴随状态。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "She returned home, exhausted but please.",
+                  "She returned home, exhausted but pleased.",
+                  "She returned home, exhaust but pleased."
+                ],
+                "answer": 1,
+                "explanation": "exhausted和pleased均描述she的状态，形式与意义平行。"
+              }
+            ]
+          }
         },
         {
           "title": "the first +名词+to do",
@@ -1907,12 +6999,56 @@
           ],
           "kind": "写作索引",
           "works": [],
+          "lessonId": "en-writing-75",
           "links": [
             {
               "id": "nonfinite",
               "label": "非谓语动词"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "english",
+            "id": "en-writing-75",
+            "title": "the first +名词+to do · 用法与写作练习",
+            "version": 1,
+            "scope": "原创写作短课与示例，不是原书正文；句式自测不等于完整作文评分。",
+            "sections": [
+              {
+                "title": "用途与结构",
+                "body": "序数词修饰名词时，常用不定式作后置定语，说明“第一个做……的人或物”。主动、被动形式依关系决定。"
+              },
+              {
+                "title": "例句与拆解",
+                "body": "She was the first student to arrive. student是arrive的执行者，用主动不定式。"
+              },
+              {
+                "title": "常见误用",
+                "body": "若名词承受动作可用to be done，如the first book to be translated；不能机械只用主动。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "He was the first person ___ the mistake.",
+                "options": [
+                  "notices",
+                  "to notice",
+                  "noticed"
+                ],
+                "answer": 1,
+                "explanation": "the first person后用to notice作定语，主句谓语was已完整。"
+              },
+              {
+                "prompt": "结合本课的表达目的与结构，哪一项最合适？",
+                "options": [
+                  "This was the first bridge to be repaired.",
+                  "This was the first bridge to repaired.",
+                  "This was the first bridge to be repair."
+                ],
+                "answer": 0,
+                "explanation": "桥被修理，用被动不定式to be repaired。"
+              }
+            ]
+          }
         }
       ]
     }

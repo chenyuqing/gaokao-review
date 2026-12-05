@@ -1,0 +1,52 @@
+{
+  "subject": "physics",
+  "mobile": {
+    "width": 390,
+    "height": 844
+  },
+  "firstLessonChecks": [
+    "incomplete submit blocked",
+    "wrong answers explained",
+    "changed choices clear feedback",
+    "correct retry passed",
+    "search preserved result"
+  ],
+  "results": [
+    {
+      "id": "physics-topic-relativity",
+      "title": "天体运动与相对论简介",
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "viewport": 390,
+      "width": 390
+    },
+    {
+      "id": "physics-topic-three-stars",
+      "title": "变轨与双星",
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "viewport": 390,
+      "width": 390
+    },
+    {
+      "id": "physics-topic-linked-gas",
+      "title": "液封、活塞与关联气体",
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "viewport": 390,
+      "width": 390
+    },
+    {
+      "id": "physics-topic-variable-gas",
+      "title": "变质量气体",
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "viewport": 390,
+      "width": 390
+    }
+  ]
+}

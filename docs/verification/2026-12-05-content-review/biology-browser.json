@@ -1,0 +1,43 @@
+{
+  "subject": "biology",
+  "mobile": {
+    "width": 390,
+    "height": 844
+  },
+  "firstLessonChecks": [
+    "incomplete submit blocked",
+    "wrong answers explained",
+    "changed choices clear feedback",
+    "correct retry passed",
+    "search preserved result"
+  ],
+  "results": [
+    {
+      "id": "biology-topic-cell-checkpoints",
+      "title": "拓展：细胞周期检查点",
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "viewport": 390,
+      "width": 390
+    },
+    {
+      "id": "biology-topic-dna-extraction",
+      "title": "DNA粗提取、PCR与电泳",
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "viewport": 390,
+      "width": 390
+    },
+    {
+      "id": "biology-topic-gene-editing",
+      "title": "拓展：基因编辑与PCR",
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "viewport": 390,
+      "width": 390
+    }
+  ]
+}
