@@ -1,0 +1,150 @@
+{
+  "subject": "math",
+  "mobile": {
+    "width": 390,
+    "height": 844
+  },
+  "tests": [
+    "every section rendered",
+    "all new checks answered with visible feedback",
+    "partial answer blocked",
+    "incorrect answers explained",
+    "changed answers cleared stale feedback",
+    "search preserved result",
+    "no horizontal overflow"
+  ],
+  "results": [
+    {
+      "id": "math-topic-nested-zeros",
+      "title": "拓展：嵌套函数零点",
+      "checks": 2,
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "math-topic-common-tangent",
+      "title": "拓展：公切线",
+      "checks": 2,
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "math-topic-implicit-zero",
+      "title": "拓展：隐零点",
+      "checks": 2,
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "math-topic-radians",
+      "title": "任意角、弧度制与三角函数概念",
+      "checks": 2,
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "math-topic-trig-identities",
+      "title": "同角关系与诱导公式",
+      "checks": 2,
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "math-topic-sum-double-angle",
+      "title": "和差角与倍角公式",
+      "checks": 2,
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "math-topic-polarization",
+      "title": "拓展：极化恒等式",
+      "checks": 2,
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "math-topic-triangle-centers",
+      "title": "拓展：三角形四心",
+      "checks": 2,
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "math-topic-three-perpendiculars",
+      "title": "拓展：三垂线定理",
+      "checks": 2,
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "math-topic-focal-chord",
+      "title": "拓展：抛物线焦点弦",
+      "checks": 2,
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "math-topic-stratified-variance",
+      "title": "拓展：分层抽样方差",
+      "checks": 2,
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "math-topic-pascal-triangle",
+      "title": "拓展：杨辉三角",
+      "checks": 2,
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    }
+  ]
+}

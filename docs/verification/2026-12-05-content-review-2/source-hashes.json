@@ -1,0 +1,47 @@
+[
+  {
+    "path": "curriculum/textbook/lessons/math-physics-depth.json",
+    "bytes": 51359,
+    "sha256": "ad2d3b949d47587721ec4a307d5fe79d8745c97b218474e6c6fc73833577fba0"
+  },
+  {
+    "path": "curriculum/textbook/math.json",
+    "bytes": 28053,
+    "sha256": "257f4ed3658e95ce578e32f07fd338097063c9c7d88bdca5d928ce588459b91f"
+  },
+  {
+    "path": "curriculum/textbook/physics.json",
+    "bytes": 22290,
+    "sha256": "f9946661c73c5120f07b4c29a1463b1a6e4eb60e942133cad2a1320ce806824d"
+  },
+  {
+    "path": "math-app/textbook-data.js",
+    "bytes": 90856,
+    "sha256": "e7fa3950d6bca4d31f744bf7cb749e8818b65c9e448efa756fbef1903aa28940"
+  },
+  {
+    "path": "physics-app/textbook-data.js",
+    "bytes": 76569,
+    "sha256": "c229905201f889c44671eb64960a9dfef678dbe853f7ba53299b24e76b19eb27"
+  },
+  {
+    "path": "math-app/sw.js",
+    "bytes": 4205,
+    "sha256": "8a06b0dccb4b0c7cf68d4c940d6590befd31da64200c8bb9321050382a6f42db"
+  },
+  {
+    "path": "physics-app/sw.js",
+    "bytes": 5037,
+    "sha256": "29cd7c32ad657fb2b40df3e0a9f2adde03ea81222c1221c54bfcb20f5d4c5aaa"
+  },
+  {
+    "path": "tests/textbook-depth.test.cjs",
+    "bytes": 8289,
+    "sha256": "560f9c264c613eac3de49726c4c38174dfbec786ae97785d1318a2b0f474564d"
+  },
+  {
+    "path": "tests/textbook-lessons.test.cjs",
+    "bytes": 6922,
+    "sha256": "aa835c83e9447cd5dfdc033ea7f626b3c8434f6e690c538daff2d0ac3676efe1"
+  }
+]

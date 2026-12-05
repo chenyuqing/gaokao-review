@@ -232,7 +232,9 @@
             "zeros"
           ],
           "kind": "拓展",
-          "works": []
+          "works": [],
+          "lessonId": "math-topic-nested-zeros",
+          "coverageNote": "原创拓展短课；以多项式复合函数为例，训练值域筛选、原像计数与去重。"
         }
       ]
     },
@@ -325,7 +327,9 @@
             "tangent"
           ],
           "kind": "拓展",
-          "works": []
+          "works": [],
+          "lessonId": "math-topic-common-tangent",
+          "coverageNote": "原创拓展短课；讨论可导函数图像的有限斜率公切线，两个切点可以不同。"
         },
         {
           "title": "拓展：指对同构",
@@ -365,7 +369,9 @@
             "parameter"
           ],
           "kind": "拓展",
-          "works": []
+          "works": [],
+          "lessonId": "math-topic-implicit-zero",
+          "coverageNote": "原创导数拓展短课；用零点存在性、唯一性及零点等式化简最值表达式。"
         }
       ]
     },
@@ -382,7 +388,9 @@
             "trig-transform"
           ],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "math-topic-radians",
+          "coverageNote": "原创基础短课；区分有向角、正弧长和扇形面积，单位换算后再代公式。"
         },
         {
           "title": "同角关系与诱导公式",
@@ -391,7 +399,9 @@
             "trig-transform"
           ],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "math-topic-trig-identities",
+          "coverageNote": "原创三角基础短课；由单位圆的对称与旋转理解公式，保留分母非零条件。"
         },
         {
           "title": "和差角与倍角公式",
@@ -400,7 +410,9 @@
             "trig-transform"
           ],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "math-topic-sum-double-angle",
+          "coverageNote": "原创三角公式短课；先理解角的合成，再处理倍角与正切分母条件。"
         },
         {
           "title": "三角恒等变换",
@@ -546,7 +558,9 @@
             "dot"
           ],
           "kind": "拓展",
-          "works": []
+          "works": [],
+          "lessonId": "math-topic-polarization",
+          "coverageNote": "原创向量短课；使用实平面或空间中的欧氏数量积。"
         },
         {
           "title": "拓展：三角形四心",
@@ -556,7 +570,9 @@
             "triangle"
           ],
           "kind": "拓展",
-          "works": []
+          "works": [],
+          "lessonId": "math-topic-triangle-centers",
+          "coverageNote": "原创几何短课；限定非退化三角形，区分重心、外心、内心与垂心。"
         }
       ]
     },
@@ -750,7 +766,9 @@
             "spatial-relation"
           ],
           "kind": "拓展",
-          "works": []
+          "works": [],
+          "lessonId": "math-topic-three-perpendiculars",
+          "coverageNote": "原创立体几何短课；用同一起点的射线解释定理及其逆命题，要求射影非零。"
         },
         {
           "title": "拓展：三余弦定理",
@@ -911,7 +929,9 @@
             "vieta"
           ],
           "kind": "拓展",
-          "works": []
+          "works": [],
+          "lessonId": "math-topic-focal-chord",
+          "coverageNote": "原创解析几何短课；统一采用y²=2px、p>0，讨论经过焦点且有两个有限交点的直线。"
         }
       ]
     },
@@ -957,7 +977,9 @@
             "sample"
           ],
           "kind": "拓展",
-          "works": []
+          "works": [],
+          "lessonId": "math-topic-stratified-variance",
+          "coverageNote": "原创统计短课；先处理按样本量加权的合并数据方差，再区分总体分层估计及抽样误差。"
         }
       ]
     },
@@ -1049,7 +1071,9 @@
             "binomial"
           ],
           "kind": "拓展",
-          "works": []
+          "works": [],
+          "lessonId": "math-topic-pascal-triangle",
+          "coverageNote": "原创计数与代数短课；行号从n=0开始，第n行对应(a+b)ⁿ的二项式系数。"
         },
         {
           "title": "拓展：条件概率模型",

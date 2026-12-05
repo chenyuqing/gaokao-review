@@ -168,7 +168,9 @@
             "friction"
           ],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "physics-topic-block-plank",
+          "coverageNote": "原创动力学短课；小物块置于长板上，地面光滑，水平外力拉长板，小物块不受其他水平力。"
         },
         {
           "title": "传送带模型",
@@ -178,7 +180,9 @@
             "workenergy"
           ],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "physics-topic-conveyor",
+          "coverageNote": "原创动力学短课；讨论水平匀速传送带、点状物体、无其他水平力，忽略空气阻力。"
         },
         {
           "title": "实验：加速度与力、质量的关系",
@@ -382,7 +386,9 @@
             "momentum"
           ],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "physics-topic-bullet-plank",
+          "coverageNote": "原创碰撞短课；讨论水平光滑面上的板块与子弹，碰撞期间水平外冲量可忽略。"
         },
         {
           "title": "实验：动量守恒",
@@ -428,7 +434,9 @@
             "measurement"
           ],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "physics-topic-pendulum-lab",
+          "coverageNote": "原创实验分析短课；小振幅、细长轻绳与小摆球模型，忽略空气阻力和悬点运动。"
         }
       ]
     },
@@ -539,7 +547,9 @@
             "circuit-experiment"
           ],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "physics-topic-resistivity-lab",
+          "coverageNote": "原创实验短课；讨论粗细均匀的圆柱金属丝，温度近似不变，先说明电表影响是否可忽略。"
         },
         {
           "title": "实验：多用电表",
@@ -603,7 +613,9 @@
             "circular"
           ],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "physics-topic-bounded-field",
+          "coverageNote": "原创带电粒子短课；限定平行边界的匀强磁场，垂直边界入射，忽略重力且速率远小于光速。"
         },
         {
           "title": "动态圆与发散聚焦",
@@ -751,7 +763,9 @@
             "optics"
           ],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "physics-topic-wave-optics",
+          "coverageNote": "原创光学短课；分别解释干涉、单缝衍射和偏振，并完成双缝测波长的数据处理。"
         },
         {
           "title": "实验：折射率",
@@ -761,7 +775,9 @@
             "measurement"
           ],
           "kind": "目录专题",
-          "works": []
+          "works": [],
+          "lessonId": "physics-topic-refraction-lab",
+          "coverageNote": "原创实验短课；用平行玻璃砖插针法测空气入射玻璃的折射率，空气折射率近似取1。"
         }
       ]
     },

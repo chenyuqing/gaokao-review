@@ -278,6 +278,8 @@
           ],
           "kind": "目录专题",
           "works": [],
+          "lessonId": "physics-topic-block-plank",
+          "coverageNote": "原创动力学短课；小物块置于长板上，地面光滑，水平外力拉长板，小物块不受其他水平力。",
           "links": [
             {
               "id": "connected",
@@ -287,7 +289,63 @@
               "id": "friction",
               "label": "摩擦：先判相对运动"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "physics",
+            "id": "physics-topic-block-plank",
+            "title": "板块模型：先检验静摩擦上限",
+            "version": 1,
+            "scope": "原创动力学短课；小物块置于长板上，地面光滑，水平外力拉长板，小物块不受其他水平力。",
+            "sections": [
+              {
+                "title": "先假设一起运动，再验证",
+                "body": "小物块质量m、长板质量M，外力F拉长板。若不相对滑动，共同加速度a=F/(M+m)，小物块靠静摩擦获得加速度，所需f=ma。只有f≤μₛmg，即F≤μₛ(M+m)g，整体假设才成立。静摩擦大小由需求决定，不总等于μₛmg。"
+              },
+              {
+                "title": "超过临界后分开列式",
+                "body": "一旦长板相对小物块向右滑，物块受向右滑动摩擦f=μₖmg；长板受向左等大的反作用摩擦。分别有a物=μₖg、a板=(F−μₖmg)/M。不能继续把两者当作相同加速度的整体。"
+              },
+              {
+                "title": "例题：临界力与滑动加速度",
+                "body": "m=1 kg、M=3 kg、μₛ=0.30、μₖ=0.20、g=10 m/s²。共同运动临界力为12 N。F=6 N时共同加速度1.5 m/s²，静摩擦1.5 N；F=16 N时发生滑动，a物=2 m/s²，a板=14/3 m/s²。"
+              },
+              {
+                "title": "相对位移决定是否滑落",
+                "body": "继续用F=16 N的情形，初始两者静止，点状物块距长板左端3 m。相对加速度大小为14/3−2=8/3 m/s²；长板比物块多走3 m时物块到达左端，由3=(1/2)×(8/3)t²得t=1.5 s。共同位移或物块对地位移不能直接代替相对位移。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "m=1 kg、M=3 kg、μₛ=0.30、g=10 m/s²，水平拉长板且地面光滑。两者保持相对静止的最大F为？",
+                "options": [
+                  "3 N",
+                  "9 N",
+                  "12 N",
+                  "16 N"
+                ],
+                "answer": 2,
+                "explanation": "共同加速度为F/4，小物块所需摩擦F/4不能超过3 N，因此F≤12 N。"
+              },
+              {
+                "prompt": "再给μₖ=0.20、F=16 N并发生滑动，小物块和长板加速度分别是？",
+                "options": [
+                  "4、4 m/s²",
+                  "2、14/3 m/s²",
+                  "3、13/3 m/s²",
+                  "2、4 m/s²"
+                ],
+                "answer": 1,
+                "explanation": "滑动摩擦为2 N。小物块a=2/1=2，长板a=(16−2)/3=14/3，大小不同。"
+              }
+            ],
+            "references": [
+              {
+                "title": "OpenStax College Physics 2e: Friction",
+                "url": "https://openstax.org/books/college-physics-2e/pages/5-1-friction",
+                "reviewedAt": "2026-12-05"
+              }
+            ]
+          }
         },
         {
           "title": "传送带模型",
@@ -298,6 +356,8 @@
           ],
           "kind": "目录专题",
           "works": [],
+          "lessonId": "physics-topic-conveyor",
+          "coverageNote": "原创动力学短课；讨论水平匀速传送带、点状物体、无其他水平力，忽略空气阻力。",
           "links": [
             {
               "id": "friction",
@@ -307,7 +367,67 @@
               "id": "workenergy",
               "label": "动能定理：绕开时间"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "physics",
+            "id": "physics-topic-conveyor",
+            "title": "传送带模型：先判滑动，再分段计算",
+            "version": 1,
+            "scope": "原创动力学短课；讨论水平匀速传送带、点状物体、无其他水平力，忽略空气阻力。",
+            "sections": [
+              {
+                "title": "摩擦看相对速度",
+                "body": "传送带向右速度u，物体速度v也以向右为正。v<u时物体相对带向左滑，受到向右滑动摩擦；v>u时受到向左摩擦。滑动阶段加速度大小为μg。达到v=u后，在本课水平且无其他水平力的条件下可匀速，摩擦力变为0。"
+              },
+              {
+                "title": "共速前是否已经离开",
+                "body": "物体由静止落到带左端，共速时间t₁=u/(μg)，共速前物体对地位移s₁=u²/(2μg)。必须先把s₁与带长L比较：若L<s₁，物体未共速就已离开；若L≥s₁，再加匀速段时间(L−s₁)/u。"
+              },
+              {
+                "title": "例题：运动分两段",
+                "body": "L=6 m、u=4 m/s、μ=0.20、g=10 m/s²，质量2 kg的物体由静止放到左端。a=2 m/s²，t₁=2 s、s₁=4 m；剩余2 m以4 m/s走完，需0.5 s，总时间2.5 s。共速时受力条件要重新判断，不能一直用a=μg。"
+              },
+              {
+                "title": "热量用相对路程",
+                "body": "上述滑动的2 s内，带面走8 m、物体走4 m，相对滑动路程4 m。摩擦力f=4 N，所以摩擦生热Q=f×4=16 J；物体动能增加16 J；电机克服物体对带的摩擦所做额外功为4×8=32 J，正好等于动能增量加热量。"
+              },
+              {
+                "title": "模型边界",
+                "body": "热量一般写Q=∫f|v物−v带|dt，不能不分方向直接用两个最终位移之差。倾斜传送带共速后可能仍需静摩擦抵消重力分量，甚至无法维持共速，须重新列受力方程。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "水平带长6 m、速度4 m/s，μ=0.20、g=10 m/s²，物体从左端静止释放。走到右端共需？",
+                "options": [
+                  "1.5 s",
+                  "2 s",
+                  "2.5 s",
+                  "3 s"
+                ],
+                "answer": 2,
+                "explanation": "先加速2 s走4 m，再匀速0.5 s走剩余2 m，总时间2.5 s。"
+              },
+              {
+                "prompt": "同一模型中物体质量2 kg，滑动期间产生的热量是多少？",
+                "options": [
+                  "8 J",
+                  "16 J",
+                  "24 J",
+                  "32 J"
+                ],
+                "answer": 1,
+                "explanation": "滑动2 s内相对路程为8−4=4 m，摩擦力为0.2×2×10=4 N，所以Q=16 J。32 J是电机额外做功，含物体增加的动能。"
+              }
+            ],
+            "references": [
+              {
+                "title": "OpenStax College Physics 2e: Friction",
+                "url": "https://openstax.org/books/college-physics-2e/pages/5-1-friction",
+                "reviewedAt": "2026-12-05"
+              }
+            ]
+          }
         },
         {
           "title": "实验：加速度与力、质量的关系",
@@ -739,6 +859,8 @@
           ],
           "kind": "目录专题",
           "works": [],
+          "lessonId": "physics-topic-bullet-plank",
+          "coverageNote": "原创碰撞短课；讨论水平光滑面上的板块与子弹，碰撞期间水平外冲量可忽略。",
           "links": [
             {
               "id": "collisions",
@@ -748,7 +870,63 @@
               "id": "momentum",
               "label": "动量：过程与方向"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "physics",
+            "id": "physics-topic-bullet-plank",
+            "title": "子弹板块：动量守恒与相对穿入距离",
+            "version": 1,
+            "scope": "原创碰撞短课；讨论水平光滑面上的板块与子弹，碰撞期间水平外冲量可忽略。",
+            "sections": [
+              {
+                "title": "先选系统与过程",
+                "body": "子弹质量m、初速度u，板块质量M且初始静止。碰撞期间系统水平动量守恒。若子弹最终嵌入并共同运动，则mu=(m+M)V。嵌入碰撞不可直接使用机械能守恒，损失的动能转成内能、形变等。"
+              },
+              {
+                "title": "把速度和能量各算一次",
+                "body": "m=0.020 kg、M=1.980 kg、u=300 m/s，嵌入后的共同速度V=6/2=3 m/s。碰撞前动能为900 J，碰撞后为9 J，因此机械能损失891 J。动量守恒并不意味着动能也守恒。"
+              },
+              {
+                "title": "阻力做功用谁的位移",
+                "body": "若子弹与板间的阻力大小恒为f，子弹对地前进s弹，板前进s板，系统总动能变化为−fs弹+fs板=−f(s弹−s板)。所以损失量为f乘相对穿入深度d，而非子弹对地位移。上例若嵌入深度0.10 m，恒定阻力模型给f=8910 N。"
+              },
+              {
+                "title": "穿透与后续过程要另列",
+                "body": "若子弹穿出，末速度分别为v、V，则mu=mv+MV，不能再使用共同速度。若碰撞后板块进入粗糙区，需要把碰撞与摩擦滑行分段；“碰撞时间短”也不能代替对外冲量是否可忽略的判断。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "0.020 kg子弹以300 m/s击中光滑水平面上静止的1.980 kg板块并嵌入。共同速度是？",
+                "options": [
+                  "1.5 m/s",
+                  "3 m/s",
+                  "30 m/s",
+                  "300 m/s"
+                ],
+                "answer": 1,
+                "explanation": "初动量0.020×300=6 kg·m/s，总质量2.000 kg，共同速度3 m/s。"
+              },
+              {
+                "prompt": "上述嵌入过程损失的机械能为？",
+                "options": [
+                  "9 J",
+                  "891 J",
+                  "900 J",
+                  "0 J"
+                ],
+                "answer": 1,
+                "explanation": "初动能900 J，末动能(1/2)×2×3²=9 J，损失891 J；不能把末动能或全部初动能当作损失。"
+              }
+            ],
+            "references": [
+              {
+                "title": "OpenStax College Physics 2e: Inelastic Collisions in One Dimension",
+                "url": "https://openstax.org/books/college-physics-2e/pages/8-5-inelastic-collisions-in-one-dimension",
+                "reviewedAt": "2026-12-05"
+              }
+            ]
+          }
         },
         {
           "title": "实验：动量守恒",
@@ -817,6 +995,8 @@
           ],
           "kind": "目录专题",
           "works": [],
+          "lessonId": "physics-topic-pendulum-lab",
+          "coverageNote": "原创实验分析短课；小振幅、细长轻绳与小摆球模型，忽略空气阻力和悬点运动。",
           "links": [
             {
               "id": "oscillation",
@@ -826,7 +1006,67 @@
               "id": "measurement",
               "label": "测量：单位、读数与误差"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "physics",
+            "id": "physics-topic-pendulum-lab",
+            "title": "单摆测g：摆长、周期与误差方向",
+            "version": 1,
+            "scope": "原创实验分析短课；小振幅、细长轻绳与小摆球模型，忽略空气阻力和悬点运动。",
+            "sections": [
+              {
+                "title": "测量量各指什么",
+                "body": "小角度单摆T≈2π√(L/g)，所以g≈4π²L/T²。L是悬点到摆球球心的距离，等于绳长加摆球半径；不是只量绳长。摆角保持较小，例如不超过约5°，由静止轻放，避免推出椭圆轨迹。"
+              },
+              {
+                "title": "周期要数完整往返",
+                "body": "以摆球经过最低点且向同一方向运动为计数标志，第一次过点记0，经过N个完整周期后记N并读总时间t，T=t/N。连续两次经过最低点方向相反，只隔半周期。多周期计时并重复测量取平均，可减小启停反应造成的相对误差。"
+              },
+              {
+                "title": "算一次实验数据",
+                "body": "悬点到球心距离L=0.994 m，50个完整周期共100.0 s，则T=2.000 s。g≈4π²×0.994/4≈9.81 m/s²。若只数“出现了50次同向过点”，从第1次到第50次其实只有49个间隔，不能未经核对就除以50。"
+              },
+              {
+                "title": "看误差如何传到结果",
+                "body": "在其他测量不变时，L记小使g偏小，T记大也使g偏小。例如漏加摆球半径会低估L；把半周期当周期则使T减半、g算成约4倍。大振幅会使真实周期比小角公式稍长，仍套近似公式通常低估g。"
+              },
+              {
+                "title": "用图像减少偶然误差",
+                "body": "改变摆长、测多组周期，画T²为纵轴、L为横轴的图，理想斜率k=4π²/g，故g=4π²/k。若横轴只填绳长l而球半径r固定，关系为T²=(4π²/g)l+(4π²/g)r，应允许非零截距，不能强迫拟合线过原点。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "摆长0.994 m，50个完整周期用100.0 s，测得g约为？",
+                "options": [
+                  "2.45 m/s²",
+                  "4.91 m/s²",
+                  "9.81 m/s²",
+                  "39.2 m/s²"
+                ],
+                "answer": 2,
+                "explanation": "T=100/50=2.000 s，g≈4π²×0.994/2²=9.81 m/s²。"
+              },
+              {
+                "prompt": "周期测量正确，却把摆长只记为绳长，漏加摆球半径。g的结果怎样？",
+                "options": [
+                  "偏大",
+                  "偏小",
+                  "一定不变",
+                  "无法判断任何方向"
+                ],
+                "answer": 1,
+                "explanation": "球心到悬点距离大于绳长。公式中g正比于L，低估L会低估g。"
+              }
+            ],
+            "references": [
+              {
+                "title": "OpenStax College Physics 2e: The Simple Pendulum",
+                "url": "https://openstax.org/books/college-physics-2e/pages/16-4-the-simple-pendulum",
+                "reviewedAt": "2026-12-05"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1012,12 +1252,70 @@
           ],
           "kind": "目录专题",
           "works": [],
+          "lessonId": "physics-topic-resistivity-lab",
+          "coverageNote": "原创实验短课；讨论粗细均匀的圆柱金属丝，温度近似不变，先说明电表影响是否可忽略。",
           "links": [
             {
               "id": "circuit-experiment",
               "label": "伏安法：谁被多测了"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "physics",
+            "id": "physics-topic-resistivity-lab",
+            "title": "测电阻率：把电学测量与几何测量接起来",
+            "version": 1,
+            "scope": "原创实验短课；讨论粗细均匀的圆柱金属丝，温度近似不变，先说明电表影响是否可忽略。",
+            "sections": [
+              {
+                "title": "从电阻反推材料性质",
+                "body": "均匀金属丝R=ρL/S，圆截面积S=πd²/4，因此ρ=Rπd²/(4L)。若电表内阻影响可忽略，R=U/I，得到ρ=Uπd²/(4IL)。L应为两电压取样点之间的有效长度；单位统一用V、A、m，得到Ω·m。"
+              },
+              {
+                "title": "几何量怎样测",
+                "body": "用螺旋测微器测直径，先检查零点，在多个位置和方向轻触测量，修正零误差并取平均，避免过度挤压。长度沿接入电路的有效金属丝段测量。直径进入公式的平方，不能把半径当直径，也不能将mm直接作为m代入。"
+              },
+              {
+                "title": "电学量怎样测",
+                "body": "先选择合适量程与接法，用较小电流、短时通电减少温升。电压表只跨待测丝而电流表包含分流时，U/I偏小；电压表连电流表一起跨接时，U/I偏大。按电阻与电表内阻大小选择接法或作修正，不能在不同接法下套同一个误差方向。"
+              },
+              {
+                "title": "例题与误差放大",
+                "body": "忽略电表误差，L=1.00 m、d=0.400 mm、U=1.00 V、I=0.200 A。R=5.00 Ω，d=4.00×10⁻⁴ m，ρ≈6.28×10⁻⁷ Ω·m。若其他量正确而d被记大10%，算得ρ将乘1.1²=1.21，即偏大21%。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "L=1.00 m、d=0.400 mm、U=1.00 V、I=0.200 A，忽略电表误差，电阻率约为？",
+                "options": [
+                  "6.28×10⁻⁴ Ω·m",
+                  "6.28×10⁻⁷ Ω·m",
+                  "1.26×10⁻⁷ Ω·m",
+                  "5.00 Ω·m"
+                ],
+                "answer": 1,
+                "explanation": "R=5 Ω，S=π(4.00×10⁻⁴)²/4≈1.2566×10⁻⁷ m²，ρ=RS/L≈6.28×10⁻⁷ Ω·m。"
+              },
+              {
+                "prompt": "其他测量正确，直径读数比真实值大10%，电阻率计算值会怎样？",
+                "options": [
+                  "偏大10%",
+                  "偏小10%",
+                  "偏大21%",
+                  "偏小21%"
+                ],
+                "answer": 2,
+                "explanation": "ρ正比于d²，所以计算值与真实值之比为1.1²=1.21，即偏大21%。"
+              }
+            ],
+            "references": [
+              {
+                "title": "OpenStax College Physics 2e: Resistance and Resistivity",
+                "url": "https://openstax.org/books/college-physics-2e/pages/20-3-resistance-and-resistivity",
+                "reviewedAt": "2026-12-05"
+              }
+            ]
+          }
         },
         {
           "title": "实验：多用电表",
@@ -1116,6 +1414,8 @@
           ],
           "kind": "目录专题",
           "works": [],
+          "lessonId": "physics-topic-bounded-field",
+          "coverageNote": "原创带电粒子短课；限定平行边界的匀强磁场，垂直边界入射，忽略重力且速率远小于光速。",
           "links": [
             {
               "id": "magnetic",
@@ -1125,7 +1425,63 @@
               "id": "circular",
               "label": "圆周运动：找向心合力"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "physics",
+            "id": "physics-topic-bounded-field",
+            "title": "有界磁场：先找首次出界，再排除伪解",
+            "version": 1,
+            "scope": "原创带电粒子短课；限定平行边界的匀强磁场，垂直边界入射，忽略重力且速率远小于光速。",
+            "sections": [
+              {
+                "title": "先定圆心与半径",
+                "body": "磁场位于0≤x≤d的条形区内，B垂直纸面向外，正电粒子从O(0,0)以速率v沿+x入射。洛伦兹力起初向−y，圆心在(0,−r)，半径r=mv/(qB)、周期T=2πm/(qB)。磁力不做功，速率不变，轨迹方向不断改变。"
+              },
+              {
+                "title": "位置随转角变化",
+                "body": "设从入射开始转过角θ，仍在场内的圆弧满足x=r sin θ、y=r(cos θ−1)，时间t=θm/(qB)。若r<d，轨迹到不了右边界，转过π后从x=0穿出，时间T/2。"
+              },
+              {
+                "title": "解方程不等于都能走到",
+                "body": "若r>d，第一次到x=d时θ=arcsin(d/r)，落在(0,π/2)，从右边界穿出。方程sin θ=d/r虽还有π−arcsin(d/r)这个解，但粒子早已离开磁场，不能继续沿原圆弧走到第二个位置。例如r=2d时首次转角π/6，场内时间为T/12。"
+              },
+              {
+                "title": "临界相切要单独判",
+                "body": "若r=d，轨迹在θ=π/2时恰好与x=d相切，速度沿边界，没有穿到x>d。按理想连续圆弧模型，它随后返回，最终在θ=π从左边界穿出。碰到边界、与边界相切和实际穿出是不同条件；其他入射方向或圆形边界需重新画轨迹与判定交点先后。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "正电粒子垂直进入上述宽d条形磁场，轨道半径r=2d，圆周周期T。首次穿出前在磁场内运动多久？",
+                "options": [
+                  "T/12",
+                  "T/6",
+                  "5T/12",
+                  "T/2"
+                ],
+                "answer": 0,
+                "explanation": "第一次到右边界满足sin θ=d/r=1/2，取最早的θ=π/6，故t/T=θ/(2π)=1/12。"
+              },
+              {
+                "prompt": "同一模型中r=d，θ=π/2时轨迹与右边界相切，应怎样判断？",
+                "options": [
+                  "此刻一定穿出右侧",
+                  "此刻速率变为0",
+                  "粒子被边界反射",
+                  "此刻未穿出，之后沿圆弧返回"
+                ],
+                "answer": 3,
+                "explanation": "相切点速度平行边界，轨迹的最大x为d，没有进入x>d；磁力也不会使速率变为0。"
+              }
+            ],
+            "references": [
+              {
+                "title": "OpenStax College Physics 2e: Force on a Moving Charge in a Magnetic Field",
+                "url": "https://openstax.org/books/college-physics-2e/pages/22-5-force-on-a-moving-charge-in-a-magnetic-field-examples-and-applications",
+                "reviewedAt": "2026-12-05"
+              }
+            ]
+          }
         },
         {
           "title": "动态圆与发散聚焦",
@@ -1374,12 +1730,106 @@
           ],
           "kind": "目录专题",
           "works": [],
+          "lessonId": "physics-topic-wave-optics",
+          "coverageNote": "原创光学短课；分别解释干涉、单缝衍射和偏振，并完成双缝测波长的数据处理。",
           "links": [
             {
               "id": "optics",
               "label": "折射与干涉：先判模型"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "physics",
+            "id": "physics-topic-wave-optics",
+            "title": "波动光学：条纹、孔缝与振动方向",
+            "version": 1,
+            "scope": "原创光学短课；分别解释干涉、单缝衍射和偏振，并完成双缝测波长的数据处理。",
+            "sections": [
+              {
+                "title": "干涉要有稳定的相位关系",
+                "body": "相干光在同一点叠加，光程差为整数倍波长时相长、半整数倍波长时相消（两束初相位相同的情形）。稳定干涉要求频率相同且相位差稳定，通常让同一光源经两缝分束。两只独立普通灯泡即使颜色相近，也不因此产生稳定可见条纹。"
+              },
+              {
+                "title": "双缝测波长：先数间隔",
+                "body": "在屏距L远大于缝距d、近轴小角度条件下，相邻亮纹间距Δx=λL/d，所以λ=dΔx/L。若第1条到第6条亮纹中心相距15.0 mm，包含5个间隔，Δx=3.00 mm。给d=0.400 mm、L=2.00 m，统一单位后得λ=6.00×10⁻⁷ m=600 nm。"
+              },
+              {
+                "title": "操作与数据的对应",
+                "body": "调光源、单缝、双缝及屏的高度和方向，使条纹清晰；测量多个亮纹中心间距再除以间隔数，重复测量减小读数误差。若移动测量目镜，应始终对准亮纹中心或同类边缘，不能一端取中心另一端取边缘。改变d、L或波长后，需要重新使用对应数据。"
+              },
+              {
+                "title": "单缝衍射不是等宽干涉条纹",
+                "body": "光绕过边缘或穿过狭缝后会向几何阴影区扩展。远场单缝宽度a，第一暗纹满足a sin θ=λ；近轴时中央亮纹两侧第一暗纹之间的宽度约2λL/a。中央亮纹比两侧亮纹宽，a减小时中央亮纹变宽；单缝宽a不能误当成双缝间距d。"
+              },
+              {
+                "title": "偏振回答振动方向问题",
+                "body": "光的电场振动方向垂直传播方向，偏振反映横波性质。自然光通过理想偏振片成为线偏振光，再通过透光轴夹角θ的检偏片，强度为I=I₁cos²θ，I₁指第一片之后的光强。两理想偏振片轴垂直时透射为0；自然光只通过一片理想偏振片，强度平均减为原来一半。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "双缝间距0.400 mm、屏距2.00 m，第1至第6条亮纹中心相距15.0 mm。波长是？",
+                "options": [
+                  "500 nm",
+                  "600 nm",
+                  "3000 nm",
+                  "750 nm"
+                ],
+                "answer": 1,
+                "explanation": "6个亮纹中心之间有5个间隔，Δx=15.0/5=3.00 mm。λ=(0.400×10⁻³)(3.00×10⁻³)/2.00=600 nm。"
+              },
+              {
+                "prompt": "远场单缝衍射中，波长和屏距不变，缝宽减半，近轴中央亮纹宽度怎样变化？",
+                "options": [
+                  "减半",
+                  "不变",
+                  "变为2倍",
+                  "变为4倍"
+                ],
+                "answer": 2,
+                "explanation": "中央亮纹宽度约2λL/a，与缝宽a成反比，因此缝宽减半时宽度加倍。"
+              },
+              {
+                "prompt": "自然光先后通过两片理想偏振片，二者透光轴垂直。最终透射光强为？",
+                "options": [
+                  "入射光强的一半",
+                  "入射光强的四分之一",
+                  "与入射相同",
+                  "0"
+                ],
+                "answer": 3,
+                "explanation": "第一片后光沿该轴线偏振，第二片与其垂直，I=I₁cos²90°=0。"
+              },
+              {
+                "prompt": "仅知道两只独立普通灯泡发出相近颜色的光，能否保证稳定干涉条纹？",
+                "options": [
+                  "能，颜色相近就足够",
+                  "不能，还缺少稳定相位关系等条件",
+                  "能，只要把屏幕放远",
+                  "不能，因为光完全不会叠加"
+                ],
+                "answer": 1,
+                "explanation": "光可以叠加，但相位关系不断随机变化时，不能形成稳定可见的明暗条纹；颜色相近不等于相干。"
+              }
+            ],
+            "references": [
+              {
+                "title": "OpenStax College Physics 2e: Young’s Double Slit Experiment",
+                "url": "https://openstax.org/books/college-physics-2e/pages/27-3-youngs-double-slit-experiment",
+                "reviewedAt": "2026-12-05"
+              },
+              {
+                "title": "OpenStax College Physics 2e: Single Slit Diffraction",
+                "url": "https://openstax.org/books/college-physics-2e/pages/27-5-single-slit-diffraction",
+                "reviewedAt": "2026-12-05"
+              },
+              {
+                "title": "OpenStax College Physics 2e: Polarization",
+                "url": "https://openstax.org/books/college-physics-2e/pages/27-8-polarization",
+                "reviewedAt": "2026-12-05"
+              }
+            ]
+          }
         },
         {
           "title": "实验：折射率",
@@ -1390,6 +1840,8 @@
           ],
           "kind": "目录专题",
           "works": [],
+          "lessonId": "physics-topic-refraction-lab",
+          "coverageNote": "原创实验短课；用平行玻璃砖插针法测空气入射玻璃的折射率，空气折射率近似取1。",
           "links": [
             {
               "id": "optics",
@@ -1399,7 +1851,63 @@
               "id": "measurement",
               "label": "测量：单位、读数与误差"
             }
-          ]
+          ],
+          "lesson": {
+            "subject": "physics",
+            "id": "physics-topic-refraction-lab",
+            "title": "测玻璃折射率：先还原光路，再取正弦比",
+            "version": 1,
+            "scope": "原创实验短课；用平行玻璃砖插针法测空气入射玻璃的折射率，空气折射率近似取1。",
+            "sections": [
+              {
+                "title": "角度必须相对法线量",
+                "body": "在入射点画界面法线，空气中的入射角为i、玻璃内的折射角为r，由sin i=n sin r得n=sin i/sin r。角不能从界面量起，出射到空气后的光线方向也不能当作玻璃内折射方向。"
+              },
+              {
+                "title": "怎样得到玻璃内那段光线",
+                "body": "先描出玻璃砖两条平行边界，在入射侧放两枚针确定入射直线；从另一侧透过玻璃观察，调整两枚出射针，使其与前两针的像依次遮挡、无明显视差。移开玻璃后连入射针、连出射针，分别与已描边界相交，连接两个交点才是砖内折射光路。"
+              },
+              {
+                "title": "同半径圆可代替量角",
+                "body": "以入射点为圆心画同半径圆，分别与入射光路的延长线、砖内折射光线相交；两交点到法线的垂直距离分别为hᵢ、hᵣ。因sin i=hᵢ/R、sin r=hᵣ/R，故n=hᵢ/hᵣ。例如hᵢ=3.0 cm、hᵣ=2.0 cm，得到n=1.50。"
+              },
+              {
+                "title": "多组数据与误差",
+                "body": "改变入射角，作sin i为纵轴、sin r为横轴的图线，斜率为n；若交换坐标则斜率为1/n。针应竖直、同侧两针适当拉开距离，描边后不移动玻璃砖。入射角太小会使角度或距离的相对读数误差较大，不能靠多算小数位提高真实精度。"
+              }
+            ],
+            "checks": [
+              {
+                "prompt": "空气射入玻璃，同半径圆法量得入射侧交点到法线距离3.0 cm、折射侧2.0 cm，玻璃折射率为？",
+                "options": [
+                  "2/3",
+                  "1.0",
+                  "1.5",
+                  "3.0"
+                ],
+                "answer": 2,
+                "explanation": "同半径使两正弦的分母相消，n=hᵢ/hᵣ=3.0/2.0=1.5。"
+              },
+              {
+                "prompt": "以sin i为纵轴、sin r为横轴拟合直线，其斜率代表？",
+                "options": [
+                  "n",
+                  "1/n",
+                  "n²",
+                  "玻璃砖厚度"
+                ],
+                "answer": 0,
+                "explanation": "空气折射率取1时sin i=n sin r，所以该坐标设置的斜率是n；交换两轴才变成1/n。"
+              }
+            ],
+            "references": [
+              {
+                "title": "OpenStax College Physics 2e: The Law of Refraction",
+                "url": "https://openstax.org/books/college-physics-2e/pages/25-3-the-law-of-refraction",
+                "reviewedAt": "2026-12-05"
+              }
+            ]
+          }
         }
       ]
     },

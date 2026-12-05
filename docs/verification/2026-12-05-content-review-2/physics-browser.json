@@ -1,0 +1,106 @@
+{
+  "subject": "physics",
+  "mobile": {
+    "width": 390,
+    "height": 844
+  },
+  "tests": [
+    "every section rendered",
+    "all new checks answered with visible feedback",
+    "partial answer blocked",
+    "incorrect answers explained",
+    "changed answers cleared stale feedback",
+    "search preserved result",
+    "no horizontal overflow"
+  ],
+  "results": [
+    {
+      "id": "physics-topic-block-plank",
+      "title": "板块模型",
+      "checks": 2,
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "physics-topic-conveyor",
+      "title": "传送带模型",
+      "checks": 2,
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "physics-topic-bullet-plank",
+      "title": "子弹板块及综合",
+      "checks": 2,
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "physics-topic-pendulum-lab",
+      "title": "实验：单摆测重力加速度",
+      "checks": 2,
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "physics-topic-resistivity-lab",
+      "title": "实验：电阻率",
+      "checks": 2,
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "physics-topic-bounded-field",
+      "title": "有界磁场与多解",
+      "checks": 2,
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "physics-topic-wave-optics",
+      "title": "干涉、衍射、偏振与双缝实验",
+      "checks": 4,
+      "opened": true,
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "physics-topic-refraction-lab",
+      "title": "实验：折射率",
+      "checks": 2,
+      "opened": true,
+      "status": "本次 2 / 2 题正确。请结合解析检查依据。",
+      "feedback": 2,
+      "explanations": true,
+      "width": 390,
+      "viewport": 390
+    }
+  ]
+}

@@ -21,9 +21,9 @@ test('all 36 formerly empty English units have distinct original reading and two
  assert.equal(texts.size,36);
 });
 test('all new lessons are reachable from catalogue entries and render text and feedback controls without exposing answers',()=>{
- assert.equal(lessons.length,123);assert.equal(new Set(lessons.map(l=>l.id)).size,123);
+ assert.equal(lessons.length,143);assert.equal(new Set(lessons.map(l=>l.id)).size,143);
  const linked=new Set();
- for(const subject of ['math','physics','biology','chemistry','english']){
+ for(const subject of ['math','physics','biology','chemistry','chinese','english']){
   const folder=subject==='chemistry'?'chemistry-app/互动复习':subject+'-app';const data=require('../'+folder+'/textbook-data.js');
   for(const topic of data.chapters.flatMap(c=>c.topics).filter(t=>t.lesson)){
    const l=topic.lesson;linked.add(l.id);const markup=G.lessonView(l);
@@ -37,10 +37,12 @@ test('all new lessons are reachable from catalogue entries and render text and f
 test('grading rejects incomplete and out-of-range submissions and reports each wrong answer independently',()=>{
  for(const lesson of lessons){
   const correct=lesson.checks.map(q=>q.answer);assert(G.grade(lesson,correct).every(x=>x.correct));
-  assert.throws(()=>G.grade(lesson,[]));assert.throws(()=>G.grade(lesson,[null,correct[1]]));
-  assert.throws(()=>G.grade(lesson,[99,correct[1]]));assert.throws(()=>G.grade(lesson,[String(correct[0]),correct[1]]));
+  assert.throws(()=>G.grade(lesson,[]));
+  for(let i=0;i<correct.length;i++)for(const invalid of [null,99,String(correct[i])]){
+   const choices=[...correct];choices[i]=invalid;assert.throws(()=>G.grade(lesson,choices));
+  }
   const changed=[...correct];changed[0]=(correct[0]+1)%lesson.checks[0].options.length;
-  const result=G.grade(lesson,changed);assert.equal(result[0].correct,false);assert.equal(result[1].correct,true);
+  const result=G.grade(lesson,changed);assert.equal(result[0].correct,false);assert(result.slice(1).every(r=>r.correct));
  }
 });
 test('new math and physics answers agree with independent numerical and geometric witnesses',()=>{
