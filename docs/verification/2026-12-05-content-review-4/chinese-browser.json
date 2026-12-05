@@ -1,0 +1,115 @@
+{
+  "mobile": {
+    "width": 390,
+    "height": 844
+  },
+  "tests": [
+    "seven lessons and 35 sections opened",
+    "28 checks answered with full feedback",
+    "fourth unanswered blocked",
+    "all wrong explained",
+    "changing answer clears feedback",
+    "three- and four-question sibling state isolated",
+    "home return preserved",
+    "both units have all named works",
+    "unknown recitation source retained",
+    "no persistent data writes",
+    "CSS loaded and no horizontal overflow"
+  ],
+  "isolated": {
+    "classic": "本次 3 / 3 题正确。请结合解析检查依据。",
+    "modern": "已修改选项，请重新核对。"
+  },
+  "restored": {
+    "classic": "本次 3 / 3 题正确。请结合解析检查依据。",
+    "modern": "本次 3 / 4 题正确。请结合解析检查依据。",
+    "query": "学习之道"
+  },
+  "storageUnchanged": true,
+  "results": [
+    {
+      "id": "chinese-work-fan-dui",
+      "work": "反对党八股",
+      "sections": 5,
+      "checks": 4,
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-na-lai",
+      "work": "拿来主义",
+      "sections": 5,
+      "checks": 4,
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-du-shu",
+      "work": "读书：目的和前提",
+      "sections": 5,
+      "checks": 4,
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-tu-shu",
+      "work": "上图书馆",
+      "sections": 5,
+      "checks": 4,
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-gu-du",
+      "work": "故都的秋",
+      "sections": 5,
+      "checks": 4,
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-he-tang",
+      "work": "荷塘月色",
+      "sections": 5,
+      "checks": 4,
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-di-tan",
+      "work": "我与地坛",
+      "sections": 5,
+      "checks": 4,
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    }
+  ]
+}

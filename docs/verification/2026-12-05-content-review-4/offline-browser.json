@@ -1,0 +1,44 @@
+{
+  "online": false,
+  "controlled": true,
+  "coverage": {
+    "total": 34,
+    "direct": 6,
+    "related": 27,
+    "missing": 1,
+    "lessonCount": 34
+  },
+  "cacheKeys": [
+    "gaokao-chinese-0a2d65fde11b"
+  ],
+  "all34LessonsMatched": true,
+  "new7LessonsMatched": true,
+  "mobile": {
+    "width": 390,
+    "height": 844
+  },
+  "results": [
+    {
+      "id": "chinese-work-du-shu",
+      "work": "读书：目的和前提",
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390,
+      "homeReturnPreserved": true
+    },
+    {
+      "id": "chinese-work-di-tan",
+      "work": "我与地坛",
+      "status": "本次 4 / 4 题正确。请结合解析检查依据。",
+      "feedback": 4,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390,
+      "homeReturnPreserved": true
+    }
+  ]
+}

@@ -120,7 +120,11 @@
           ],
           "lessonIds": [
             "chinese-work-quan-xue",
-            "chinese-work-shi-shuo"
+            "chinese-work-shi-shuo",
+            "chinese-work-fan-dui",
+            "chinese-work-na-lai",
+            "chinese-work-du-shu",
+            "chinese-work-tu-shu"
           ],
           "coverageNote": "下列篇目提供原创入门讲解与自测，涵盖结构、关键语句和理解依据；不等于全篇逐字注释或必背要求。"
         },
@@ -141,6 +145,9 @@
             "登泰山记"
           ],
           "lessonIds": [
+            "chinese-work-gu-du",
+            "chinese-work-he-tang",
+            "chinese-work-di-tan",
             "chinese-work-chi-bi",
             "chinese-work-deng-tai"
           ],

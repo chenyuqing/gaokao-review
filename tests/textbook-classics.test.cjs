@@ -2,7 +2,8 @@ const {test}=require('node:test'),assert=require('node:assert/strict'),fs=requir
 const root=path.resolve(__dirname,'..'),G=require('../shared/textbook-guide.js');
 const data=require('../chinese-app/textbook-data.js'),lessons=require('../curriculum/textbook/lessons/chinese-classics.json');
 const evidence=require('./fixtures/chinese-classics-evidence.json');
-const topics=data.chapters.flatMap(c=>c.topics),units=topics.filter(t=>t.lessons);
+const topics=data.chapters.flatMap(c=>c.topics),classicIds=new Set(lessons.map(l=>l.id));
+const units=topics.filter(t=>t.lessons).map(t=>({...t,lessonIds:t.lessonIds.filter(id=>classicIds.has(id)),lessons:t.lessons.filter(l=>classicIds.has(l.id))}));
 test('27 classical works map exactly to six photographed units, with independent three-question lessons',()=>{
  assert.equal(units.length,6);assert.equal(lessons.length,27);
  assert.equal(lessons.reduce((n,l)=>n+l.checks.length,0),81);
@@ -17,11 +18,14 @@ test('27 classical works map exactly to six photographed units, with independent
  assert.equal(new Set(lessons.map(l=>l.workTitle)).size,27);
 });
 test('coverage counts catalogue entries separately from lessons and names unfilled works',()=>{
- assert.deepEqual(G.coverage(data),{total:34,direct:6,related:27,missing:1,lessonCount:27});
- assert.match(G.render(data),/6 项含页内讲解与自测（共 27 课）/);
- const partial=G.results(data,'学习之道');
+ assert.deepEqual(G.coverage(data),{total:34,direct:6,related:27,missing:1,lessonCount:34});
+ assert.match(G.render(data),/6 项含页内讲解与自测（共 34 课）/);
+ // Retain regression coverage for partially authored units as real units fill up.
+ const unfinished=structuredClone(data);
+ for(const t of unfinished.chapters.flatMap(c=>c.topics))if(t.lessons)t.lessons=t.lessons.filter(l=>classicIds.has(l.id));
+ const partial=G.results(unfinished,'学习之道');
  assert.match(partial,/本单元 2 \/ 6 篇/);assert.match(partial,/待补篇目：反对党八股、拿来主义、读书：目的和前提、上图书馆/);
- assert.match(G.results(data,'自然情怀'),/待补篇目：故都的秋、荷塘月色、我与地坛/);
+ assert.match(G.results(unfinished,'自然情怀'),/待补篇目：故都的秋、荷塘月色、我与地坛/);
  const full=G.results(data,'生命诗意');assert.match(full,/本单元 8 \/ 8 篇/);assert(!full.includes('待补篇目：'));
  assert.match(G.results(data,'教材外'),/暂不能编造对应课程/);
  assert(topics.some(t=>t.works.includes('风景谈')));
