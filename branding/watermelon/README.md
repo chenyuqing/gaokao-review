@@ -21,12 +21,14 @@
 | 高考物理 | 红白磁铁 / 浅薄荷 | [1024px PNG](../../physics-app/assets/icons/physics-1024.png) |
 | 高考英语 | 英语读本 / 浅桃色 | [1024px PNG](../../english-app/assets/icons/english-1024.png) |
 | 高考单词 | ABC 卡片 / 浅绿 | [1024px PNG](../../english-vocab-app/assets/icons/icon-1024.png) |
-| 高考生物 | 显微镜 / 浅叶绿 | [1024px PNG](../../biology-app/assets/icons/biology-1024.png) |
+| 高考生物 | 暖黄与象牙白显微镜、黄色标题 / 浅叶绿 | [1024px PNG](../../biology-app/assets/icons/biology-1024.png) |
 | 高考语文 | 书本与毛笔 / 浅宣纸桃色 | [1024px PNG](../../chinese-app/assets/icons/chinese-1024.png) |
 
 上述图标已接入各自应用工程。历史参考图、角色说明与 Illo 提示词位于 `reference.jpg`、`character.md` 和 `prompts/`。现有首页横幅保留最初的五个图标。
 
 2026-12-05重新使用 **Illo** 生成生物与语文图标，以用户西瓜设定图中右上方空手形态锁定角色，再以数学、化学图标锁定画风和文字布局。两枚均不含西瓜片和进食动作；普通版与CLI版共用同科图标。详见[本轮图标记录](icon-refresh-2026-12-05.md)。
+
+同日根据用户指定配色，再用Illo参考编辑生物图标：显微镜改为暖黄与象牙白，“高考生物”四字也改为黄色并加棕色细描边。当前资源和导出脚本已切换至黄色版；黄色版已随iOS 0.1.4（构建6）安装到iPhone，当前0.2.0（构建8）普通版Release与iPhone升级均已包含黄色配色。[配色更新记录](biology-icon-yellow-title-2026-12-05.md)。
 
 ## 首页视觉
 

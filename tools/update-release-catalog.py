@@ -51,7 +51,7 @@ lines = [
     "# 西瓜高考 · 版本与下载", "",
     "按实际发布时间从新到旧排列，时间均为北京时间。每一行是一场发布，点击日期查看对应版本。", "",
     f"**最新正式版：{date(stable)}** · [{stable['tag_name']}]({stable['html_url']})", "",
-    "| 应用 | 版本 | 普通版 / APK | Codex CLI 版 |", "|---|---|---|---|",
+    "| 应用 | 版本 | 普通版 / APK |", "|---|---|---|",
 ]
 for label, prefix in apps:
     match = next(((r, packages(r, prefix)) for r in releases if not r["prerelease"] and packages(r, prefix)), None)
@@ -60,12 +60,12 @@ for label, prefix in apps:
     release, variants = match
     version = next(iter(variants.values()))[0]
     cells = []
-    for flavor in ("standard", "codex"):
+    for flavor in ("standard",):
         item = variants.get(flavor)
         cells.append(f"[下载 · {item[1]['size'] / 1048576:.1f} MiB]({item[1]['browser_download_url']})" if item else "—")
     lines.append(f"| {label} | {version} | {' | '.join(cells)} |")
 lines += [
-    "", "同一学科两种 APK 任选一个，可覆盖更新。iPhone 更新通过开发签名安装，APK 仅用于 Android。", "",
+    "", "当前暂缓Codex CLI版构建与发布，仅提供新版普通版APK。历史CLI附件仍可从下方时间线进入对应版本。普通版可覆盖同包名、同签名的旧版；从CLI版切换后使用直接模型接口。iPhone更新通过开发签名安装，APK仅用于Android。", "",
     "## 发布时间线", "",
     "| 发布时间 | 范围与版本 | 更新内容 |", "|---|---|---|",
 ]

@@ -1,0 +1,90 @@
+{
+  "apks": [
+    {
+      "apk": "gaokao-biology-0.2.0-standard.apk",
+      "bytes": 4372612,
+      "compressedAssets": 3972194
+    },
+    {
+      "apk": "gaokao-chemistry-1.7-standard.apk",
+      "bytes": 30093515,
+      "compressedAssets": 29655447
+    },
+    {
+      "apk": "gaokao-chinese-0.2.0-standard.apk",
+      "bytes": 3516335,
+      "compressedAssets": 3129267
+    },
+    {
+      "apk": "gaokao-english-0.4.0-standard.apk",
+      "bytes": 3097773,
+      "compressedAssets": 2751881
+    },
+    {
+      "apk": "gaokao-english-vocab-0.4.0-standard.apk",
+      "bytes": 24933776,
+      "compressedAssets": 23688503
+    },
+    {
+      "apk": "gaokao-math-0.8.0-standard.apk",
+      "bytes": 218543868,
+      "compressedAssets": 217429404
+    },
+    {
+      "apk": "gaokao-physics-0.3.0-standard.apk",
+      "bytes": 3229346,
+      "compressedAssets": 2858003
+    }
+  ],
+  "sumApkBytes": 287787225,
+  "duplicateAssetCompressedBytes": 5080073,
+  "naiveSumMinusExactAssetDuplicates": 282707152,
+  "note": "Compression estimate only; no unified APK built. Native-shell savings and resource layout differences not modeled.",
+  "ios": [
+    {
+      "subject": "math",
+      "appFileBytes": 425375080,
+      "codexExecutableBytes": 185736064,
+      "codexExecutableSha256": "9ad3a08438a8c849a9c391a896526c3f973240c3c568c2341a32b95416429c87"
+    },
+    {
+      "subject": "chemistry",
+      "appFileBytes": 222652422,
+      "codexExecutableBytes": 185736064,
+      "codexExecutableSha256": "9ad3a08438a8c849a9c391a896526c3f973240c3c568c2341a32b95416429c87"
+    },
+    {
+      "subject": "physics",
+      "appFileBytes": 196271189,
+      "codexExecutableBytes": 185736064,
+      "codexExecutableSha256": "9ad3a08438a8c849a9c391a896526c3f973240c3c568c2341a32b95416429c87"
+    },
+    {
+      "subject": "biology",
+      "appFileBytes": 198185974,
+      "codexExecutableBytes": 185736064,
+      "codexExecutableSha256": "9ad3a08438a8c849a9c391a896526c3f973240c3c568c2341a32b95416429c87"
+    },
+    {
+      "subject": "chinese",
+      "appFileBytes": 197075486,
+      "codexExecutableBytes": 185736064,
+      "codexExecutableSha256": "9ad3a08438a8c849a9c391a896526c3f973240c3c568c2341a32b95416429c87"
+    },
+    {
+      "subject": "english",
+      "appFileBytes": 195286150,
+      "codexExecutableBytes": 185736064,
+      "codexExecutableSha256": "9ad3a08438a8c849a9c391a896526c3f973240c3c568c2341a32b95416429c87"
+    },
+    {
+      "subject": "english-vocab",
+      "appFileBytes": 218554707,
+      "codexExecutableBytes": 185736064,
+      "codexExecutableSha256": "9ad3a08438a8c849a9c391a896526c3f973240c3c568c2341a32b95416429c87"
+    }
+  ],
+  "iosSumFileBytes": 1653401008,
+  "iosSixRepeatedCodexExecutablesBytes": 1114416384,
+  "iosSumMinusSixRepeatedCodexExecutables": 538984624
+}

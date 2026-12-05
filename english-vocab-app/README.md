@@ -1,6 +1,6 @@
 # 高考单词
 
-独立的背词 App，当前 Android 发布为 **0.1.1（构建 7）**，iOS 工程版本同步；已安装的 iPhone 仍以设备显示版本为准，应用名称为「高考单词」。采用浅蓝背景、白色卡片与橙色操作按钮，保留中央助教入口。学习记录、模型配置和应用标识均与综合「高考英语」分开。Android 普通版和 CLI 版可在 [GitHub Release](https://github.com/chenyuqing/gaokao-review/releases/tag/suite-2026.12.04-learning) 下载。
+独立的背词App，当前版本 **0.4.0（构建12）**，名称「高考单词」。本次提供Android普通版，iPhone新版已覆盖安装；Codex CLI版APK暂缓发布。采用浅蓝背景、白色卡片与橙色操作按钮，保留中央助教入口。学习记录、模型配置和应用标识均与综合「高考英语」分开。[发布与安装记录](../docs/发布-2026-12-05-教材目录与专题扩展.md)。
 
 ## 功能
 
@@ -57,4 +57,6 @@ python3 english-vocab-app/scripts/build-offline.py
 
 [iOS 工程与构建说明](mobile/ios/README.md) · [Android 普通版与 CLI 版](mobile/android/README.md)
 
-本轮完成 Android 双版本签名、包内资源与 CLI 哈希校验，iOS 首版 0.1.0（1）已安装到配对 iPhone 12 并成功启动；后续 iOS 构建及验证见 iOS 工程说明。真实服务商问答和原生 CLI 推理尚未在这个独立 App 中验收。详见[发布记录](docs/发布-0.1.0.md)。
+历史0.1.0发布完成 Android 双版本签名、包内资源与 CLI 哈希校验，iOS 首版 0.1.0（1）已安装到配对 iPhone 12 并成功启动；后续 iOS 构建及验证见 iOS 工程说明。真实服务商问答和原生 CLI 推理尚未在这个独立 App 中验收。详见[发布记录](docs/发布-0.1.0.md)。
+
+2026-12-05更新：助教对话页顶部直接显示「麻辣女教师／温雅男助教」，选择自动保存并同步头像，保留问题和设置草稿。[七款人格入口验收](../docs/verification/2026-12-05-tutor-persona-entry.md)。

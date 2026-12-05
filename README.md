@@ -21,52 +21,54 @@
 
 西瓜高考是一组面向高考复习的独立应用。用方法树串起数学知识，转动图形看清空间关系，在化学模型里观察结构，在物理实验里验证规律，在英语练习和单词复习中反复提取记忆。助教保留在每个应用里，能带着当前题目或学习内容继续讲解。
 
-**最新发布：2026年12月05日 11:49 · 七款应用、十四个 APK。** 高考语文0.1.2首次加入公开合集，生物更新到0.1.4，补充基本概念并修复复习记账、模型设置草稿和大图返回。[本次发布说明](docs/发布-2026-12-05-语文与生物修复.md)
+**最新发布：2026年12月05日 17:18 · 七款普通版 APK。** 加入477条复习书目录主题和新增专题，七款均已重新构建，助教对话页可直接切换两种人格；暂缓Codex CLI版APK发布。[本次发布说明](docs/发布-2026-12-05-教材目录与专题扩展.md)
+
+**本次内容：** 数学43个方法/98道检验、物理41个方法/82道检验、生物50节/238个概念/100道检验、语文35节/70道检验、英语20个语法专题/68道客观题、化学229张卡；单词增加36个教材主题索引。[教材修订说明](docs/textbook/README.md) · [专题验收与截图](docs/verification/2026-12-05-textbook-expansion.md)
 
 ## 选一个应用开始
 
 **语文、数学、化学、物理、生物、英语、单词统一提供下载。** 每款应用都保留中央助教入口、两种人格，以及输入框附近的对话模型组和生图模型组切换。
 
-| 应用 | 适合怎样复习 | 目前包含 |
+| 应用 | 适合怎样复习 | 已发布安装包包含 |
 |---|---|---|
-| **📜 高考语文** | 从文本依据出发理解、默写与写作，跨天检验记忆 | 32节讲解、96条概念、64道原创双层题、20组默写片段、10项读写任务与助教 |
-| **📐 高考数学** | 找到方法之间的联系，把空间问题转成可计算的问题 | 35 个方法节点、82 道理解与迁移练习、3 个几何模板、19 题模拟卷、706 页打印体与助教 |
-| **🧪 高考化学** | 用知识卡、模型和实验理解结构与反应，再安排复习 | 219 张知识卡、6 道判断与依据题、16 个分子模型、12 项交互实验、436 张关联课件原页与助教 |
-| **🧲 高考物理** | 从研究对象、过程和适用条件出发，用实验与变式建立理解 | 首版32个方法节点、64道原创双层检验题、5个参数化二维实验、间隔复习和助教 |
-| **🌱 高考生物** | 连接细胞、遗传、稳态、生态与实验，用过程模型解释机制 | 36节讲解、181条概念、36个方法节点、72道原创双层题、3个交互模型、8个开放表达任务与助教 |
-| **📖 高考英语** | 练阅读、听力、语法和写作，带着问题找助教 | 原创训练预览：20 个词汇、52 道客观题、3 个写作任务、离线听力与错题；总分口径 150 分 |
+| **📜 高考语文** | 从文本依据出发理解、默写与写作，跨天检验记忆 | 35节讲解、105条概念、70道原创双层题、20组默写片段、10项读写任务与助教 |
+| **📐 高考数学** | 找到方法之间的联系，把空间问题转成可计算的问题 | 43 个方法节点、98 道理解与迁移练习、3 个几何模板、19 题模拟卷、706 页打印体与助教 |
+| **🧪 高考化学** | 用知识卡、模型和实验理解结构与反应，再安排复习 | 229 张知识卡、6 道判断与依据题、16 个分子模型、12 项交互实验、436 张关联课件原页与助教 |
+| **🧲 高考物理** | 从研究对象、过程和适用条件出发，用实验与变式建立理解 | 41个方法节点、82道原创双层检验题、5个参数化二维实验、间隔复习和助教 |
+| **🌱 高考生物** | 连接细胞、遗传、稳态、生态与实验，用过程模型解释机制 | 50节讲解、238条概念、50个方法节点、100道原创双层题、3个交互模型、8个开放表达任务与助教 |
+| **📖 高考英语** | 练阅读、听力、语法和写作，带着问题找助教 | 原创训练预览：20 个词汇、20个语法专题、68 道客观题、3 个写作任务、离线听力与错题；总分口径 150 分 |
 | **🔤 高考单词** | 听发音、回想词义、逐字母拼写，复习到期词汇 | 3,677 个词条及离线发音、间隔复习、听辨、亮绿色下划线拼写、生词本与助教 |
 
 [高考语文](chinese-app/README.md)与[高考生物](biology-app/README.md)均已加入统一下载。以下每个应用至少有六张核心页面截图，可直接了解学习流程。
 
 各科应用可以同时安装。各自保存学习记录和模型设置，数据目前不在应用之间自动同步。
 
+七款对话页顶部现已直接显示「麻辣女教师／温雅男助教」，切换同步头像、保留草稿。[入口修复与验证](docs/verification/2026-12-05-tutor-persona-entry.md)
+
 ## 下载与安装
 
-**Android 一次发布七款应用、每款两版，共 14 个 APK。** 下方链接对应本次 `xigua-2026.12.05-1135` 发布。生物、语文为新构建，其余五款复用上一批公开稳定包并核对哈希。
+**本次提供七款普通版APK，全部重新构建。** 发布标签：`xigua-2026.12.05-1656`。暂缓Codex CLI版，以减少下载体积。
 
-| 应用 | 版本 | 普通版 | Codex CLI 版 |
+| 应用 | 版本 / 构建 | 普通版 APK | 大小 |
 |---|---|---|---|
-| 高考语文 | 0.1.2 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-chinese-0.1.2-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-chinese-0.1.2-codex.apk) |
-| 高考数学 | 0.7.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-math-0.7.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-math-0.7.0-codex.apk) |
-| 高考化学 | 1.6 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-chemistry-1.6-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-chemistry-1.6-codex.apk) |
-| 高考物理 | 0.2.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-physics-0.2.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-physics-0.2.0-codex.apk) |
-| 高考生物 | 0.1.4 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-biology-0.1.4-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-biology-0.1.4-codex.apk) |
-| 高考英语 | 0.3.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-english-0.3.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-english-0.3.0-codex.apk) |
-| 高考单词 | 0.3.0 | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-english-vocab-0.3.0-standard.apk) | [下载 APK](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1135/gaokao-english-vocab-0.3.0-codex.apk) |
+| 高考语文 | 0.2.0 / 5 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1656/gaokao-chinese-0.2.0-standard.apk) | 3.4 MiB |
+| 高考数学 | 0.8.0 / 10 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1656/gaokao-math-0.8.0-standard.apk) | 208.4 MiB |
+| 高考化学 | 1.7 / 13 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1656/gaokao-chemistry-1.7-standard.apk) | 28.7 MiB |
+| 高考物理 | 0.3.0 / 5 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1656/gaokao-physics-0.3.0-standard.apk) | 3.1 MiB |
+| 高考生物 | 0.2.0 / 8 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1656/gaokao-biology-0.2.0-standard.apk) | 4.2 MiB |
+| 高考英语 | 0.4.0 / 7 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1656/gaokao-english-0.4.0-standard.apk) | 3.0 MiB |
+| 高考单词 | 0.4.0 / 12 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1656/gaokao-english-vocab-0.4.0-standard.apk) | 23.8 MiB |
 
-- **普通版**：包含离线学习和助教，可使用 Responses / Chat Completions 接口，体积更小。
-- **Codex CLI 版**：额外内置 CLI，适合要求通过 Codex CLI 接入的模型服务商。模型服务仍需自行配置。
-- 同一科的两版使用相同包名与签名，可直接覆盖切换并保留记录，不能同时作为两个应用安装。由 CLI 版切到普通版后，需要改选直接接口。
+普通版包含离线学习和助教，可使用Responses / Chat Completions接口。数学包包含离线课件约208 MiB，其余约3–29 MiB；全部约274.5 MiB。同包名、同持久签名可覆盖更新；从历史CLI版切换后需选择直接模型接口。
 
-[按时间查看所有版本](docs/版本下载.md) · [最新 Release 与校验文件](https://github.com/chenyuqing/gaokao-review/releases/latest) · [本次验证范围](docs/发布-2026-12-05-语文与生物修复.md#验证范围)
+[按时间查看所有版本](docs/版本下载.md) · [最新Release与校验文件](https://github.com/chenyuqing/gaokao-review/releases/tag/xigua-2026.12.05-1656) · [本次验证范围](docs/发布-2026-12-05-教材目录与专题扩展.md)。历史CLI附件保留在对应旧版本中。
 
-**iPhone / iPad**：仓库提供各科 iOS 工程，使用 Xcode 和自己的开发团队签名安装到设备。目前没有 App Store、TestFlight 或通用 IPA 下载。[iOS 构建入口](docs/开发指南.md#ios)
+**iPhone / iPad**：七款新版已用开发签名覆盖安装到iPhone 12，版本、启动及3秒后进程检查通过。未卸载或清空记录。本轮未做完整触摸回归或真实云模型验收。目前没有App Store、TestFlight或通用IPA下载。[iOS构建入口](docs/开发指南.md#ios)
 
 ## 怎么开始
 
 1. **先离线试一轮。** 打开应用，读一张卡、做一道题或背几个词；随包课程、公式字体和音频可离线使用。
-2. **需要讲解时再配置助教。** 进入「助教 → 模型设置」，填写服务商地址、密钥与模型，选择对应接口和助教人格。
+2. **需要讲解时再配置助教。** 进入「助教 → 模型设置」，填写服务商地址、密钥与模型，选择对应接口。人格可直接在对话页顶部切换。
 3. **先自己想，再展开提示。** 数学几何先预测辅助线，单词先回想再拼写；不确定的地方交给助教解释。
 4. **回来复习。** 学习记录保存在当前设备，按各应用的到期任务、错题或生词本继续。重要记录建议定期导出。
 
@@ -76,7 +78,7 @@
 
 以下为实际运行的应用界面：每款至少六张核心截图，点击可看原图。截图使用独立演示记录，不含个人作答、模型密钥或私人对话。
 
-截图为390×844窄屏网页版，原生系统状态栏、键盘与版本标签可能不同；发行版本以下载表为准。截图用于介绍界面，不代表iPhone触摸测试已通过。[截图来源与范围](docs/screenshots/README.md)
+截图中部分节点数量来自历史版本；当前教材专题画面见本轮验收记录。截图为390×844窄屏网页版，原生系统状态栏、键盘与版本标签可能不同；发行版本以下载表为准。截图用于介绍界面，不代表iPhone触摸测试已通过。[截图来源与范围](docs/screenshots/README.md)
 
 [语文](#高考语文) · [数学](#高考数学) · [化学](#高考化学) · [物理](#高考物理) · [生物](#高考生物) · [英语](#高考英语) · [单词](#高考单词)
 
@@ -84,7 +86,7 @@
 
 **先读懂，再作答，把每个判断写出依据。**
 
-从32节概念与方法出发，练习答案与依据双层检验、诗文默写和限时写作。概念自评、方法客观题与默写分别安排复习；先保留原稿，再看参考、订正，隔天独立检验。
+从35节概念与方法出发，练习答案与依据双层检验、诗文默写和限时写作。概念自评、方法客观题与默写分别安排复习；先保留原稿，再看参考、订正，隔天独立检验。
 
 | **今日学习** | **基本概念** | **方法检验** |
 |:---:|:---:|:---:|
@@ -134,7 +136,7 @@
 
 **研究对象 → 过程 → 规律 → 条件 → 迁移。**
 
-从32个方法节点组织物理理解。每道检验同时要求选择答案和依据；五个二维实验把参数、动画、图表联动起来，公式卡说明符号、单位与适用范围。复习会区分刚看过解析后的订正和跨天独立通过。
+从41个方法节点组织物理理解。每道检验同时要求选择答案和依据；五个二维实验把参数、动画、图表联动起来，公式卡说明符号、单位与适用范围。复习会区分刚看过解析后的订正和跨天独立通过。
 
 | **今日学习路线** | **物理知识树** | **答案与依据双检验** |
 |:---:|:---:|:---:|
@@ -244,8 +246,8 @@
 
 | 应用 | 内容底稿 | 训练重点 |
 |---|---|---|
-| 高考语文 | [8组、32个方法节点](curriculum/guangdong-2027/chinese.json) | 阅读证据、文言翻译、诗歌鉴赏、默写、语言运用与作文改写 |
-| 高考生物 | [9组、36个方法节点](curriculum/guangdong-2027/biology.json) | 机制解释、遗传推理、图表与实验、规范表达及交互过程 |
+| 高考语文 | [8组、35个方法节点](curriculum/guangdong-2027/chinese.json) | 阅读证据、文言翻译、诗歌鉴赏、默写、语言运用与作文改写 |
+| 高考生物 | [9组、50个方法节点](curriculum/guangdong-2027/biology.json) | 机制解释、遗传推理、图表与实验、规范表达及交互过程 |
 
 两科分别保存不同能力的练习进度，采用独立回忆、反馈订正、跨天复测与迁移检验。2027年度未核验的考试细目保持待确认，不把一月合格性考试或往年安排混作六月高考依据。[开发规格](docs/2027-广东语文生物开发计划.md) · [来源与范围](curriculum/guangdong-2027/README.md)。
 
