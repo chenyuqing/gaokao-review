@@ -527,7 +527,17 @@
             "蜀相",
             "望海潮",
             "扬州慢"
-          ]
+          ],
+          "lessonIds": [
+            "chinese-work-mang",
+            "chinese-work-li-sao",
+            "chinese-work-kong-que",
+            "chinese-work-shu-dao",
+            "chinese-work-shu-xiang",
+            "chinese-work-wang-hai",
+            "chinese-work-yang-zhou"
+          ],
+          "coverageNote": "本单元7篇均有独立原创入门讲解与6道自测，含字词、句意和鉴赏训练。《离骚》限课内注明的节选，其他篇目亦非逐字精讲；异文不用于默写判分，未据此认定必背范围。"
         },
         {
           "title": "时代镜像",

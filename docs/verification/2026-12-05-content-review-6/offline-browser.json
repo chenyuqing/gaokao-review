@@ -1,0 +1,56 @@
+{
+  "online": false,
+  "controlled": true,
+  "coverage": {
+    "total": 34,
+    "direct": 8,
+    "related": 25,
+    "missing": 1,
+    "lessonCount": 48
+  },
+  "cacheKeys": [
+    "gaokao-chinese-03ba8e3d3354"
+  ],
+  "all48LessonsMatched": true,
+  "new7LessonsMatched": true,
+  "mobile": {
+    "width": 390,
+    "height": 844
+  },
+  "storageUnchanged": true,
+  "results": [
+    {
+      "id": "chinese-work-li-sao",
+      "work": "离骚",
+      "status": "本次 6 / 6 题正确。请结合解析检查依据。",
+      "feedback": 6,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390,
+      "homeReturnPreserved": true
+    },
+    {
+      "id": "chinese-work-kong-que",
+      "work": "孔雀东南飞并序",
+      "status": "本次 6 / 6 题正确。请结合解析检查依据。",
+      "feedback": 6,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390,
+      "homeReturnPreserved": true
+    },
+    {
+      "id": "chinese-work-yang-zhou",
+      "work": "扬州慢",
+      "status": "本次 6 / 6 题正确。请结合解析检查依据。",
+      "feedback": 6,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390,
+      "homeReturnPreserved": true
+    }
+  ]
+}

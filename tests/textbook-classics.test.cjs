@@ -18,8 +18,8 @@ test('27 classical works map exactly to six photographed units, with independent
  assert.equal(new Set(lessons.map(l=>l.workTitle)).size,27);
 });
 test('coverage counts catalogue entries separately from lessons and names unfilled works',()=>{
- assert.deepEqual(G.coverage(data),{total:34,direct:7,related:26,missing:1,lessonCount:41});
- assert.match(G.render(data),/7 项含页内讲解与自测（共 41 课）/);
+ assert.deepEqual(G.coverage(data),{total:34,direct:8,related:25,missing:1,lessonCount:48});
+ assert.match(G.render(data),/8 项含页内讲解与自测（共 48 课）/);
  // Retain regression coverage for partially authored units as real units fill up.
  const unfinished=structuredClone(data);
  for(const t of unfinished.chapters.flatMap(c=>c.topics))if(t.lessons)t.lessons=t.lessons.filter(l=>classicIds.has(l.id));

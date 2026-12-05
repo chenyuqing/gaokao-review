@@ -43,10 +43,10 @@ test('source evidence preserves provenance and the interpretive limits used by t
 });
 test('unfilled Chinese works and the unknown recitation list remain distinguishable from completed entry coverage',()=>{
  const covered=new Set(topics.flatMap(G.topicLessons).map(l=>l.workTitle));
- const works=topics.flatMap(t=>t.works);assert.equal(works.length,120);assert.equal(covered.size,41);
- assert.equal(works.filter(w=>!covered.has(w)).length,79);
+ const works=topics.flatMap(t=>t.works);assert.equal(works.length,120);assert.equal(covered.size,48);
+ assert.equal(works.filter(w=>!covered.has(w)).length,72);
  const drama=topics.find(t=>t.title==='良知与悲悯');assert.equal(G.topicLessons(drama).length,0);
  assert.match(G.results(data,'良知与悲悯'),/不等于本条完整专讲/);
  assert.match(G.results(data,'教材外'),/暂不能编造/);
- assert.equal(G.coverage(data).direct,7);assert.equal(G.coverage(data).lessonCount,41);
+ assert.equal(G.coverage(data).direct,8);assert.equal(G.coverage(data).lessonCount,48);
 });

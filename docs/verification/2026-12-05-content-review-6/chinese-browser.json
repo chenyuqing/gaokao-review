@@ -1,0 +1,122 @@
+{
+  "mobile": {
+    "width": 390,
+    "height": 844
+  },
+  "tests": [
+    "7 lessons, 42 sections and 42 checks passed by UI clicks",
+    "sixth unanswered blocked; all-wrong feedback; changing choice clears feedback",
+    "sibling state isolated; home return kept search and grades",
+    "old three- and four-question works grade independently of six-question works",
+    "all seven graded states and explanations re-read after navigation",
+    "unit entry 7/7; unknown recitation source remains explicit",
+    "localStorage unchanged across all online grading and navigation",
+    "CSS loaded; no horizontal overflow"
+  ],
+  "isolated": {
+    "changed": "已修改选项，请重新核对。",
+    "sibling": "本次 6 / 6 题正确。请结合解析检查依据。"
+  },
+  "restored": {
+    "first": "本次 5 / 6 题正确。请结合解析检查依据。",
+    "sibling": "本次 6 / 6 题正确。请结合解析检查依据。",
+    "query": "诗意探寻"
+  },
+  "oldGrades": [
+    {
+      "id": "chinese-work-quan-xue",
+      "grade": "本次 3 / 3 题正确。请结合解析检查依据。"
+    },
+    {
+      "id": "chinese-work-qin-yuan",
+      "grade": "本次 4 / 4 题正确。请结合解析检查依据。"
+    }
+  ],
+  "storageUnchanged": true,
+  "results": [
+    {
+      "id": "chinese-work-mang",
+      "work": "氓",
+      "sections": 6,
+      "checks": 6,
+      "status": "本次 6 / 6 题正确。请结合解析检查依据。",
+      "feedback": 6,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-li-sao",
+      "work": "离骚",
+      "sections": 6,
+      "checks": 6,
+      "status": "本次 6 / 6 题正确。请结合解析检查依据。",
+      "feedback": 6,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-kong-que",
+      "work": "孔雀东南飞并序",
+      "sections": 6,
+      "checks": 6,
+      "status": "本次 6 / 6 题正确。请结合解析检查依据。",
+      "feedback": 6,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-shu-dao",
+      "work": "蜀道难",
+      "sections": 6,
+      "checks": 6,
+      "status": "本次 6 / 6 题正确。请结合解析检查依据。",
+      "feedback": 6,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-shu-xiang",
+      "work": "蜀相",
+      "sections": 6,
+      "checks": 6,
+      "status": "本次 6 / 6 题正确。请结合解析检查依据。",
+      "feedback": 6,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-wang-hai",
+      "work": "望海潮",
+      "sections": 6,
+      "checks": 6,
+      "status": "本次 6 / 6 题正确。请结合解析检查依据。",
+      "feedback": 6,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    },
+    {
+      "id": "chinese-work-yang-zhou",
+      "work": "扬州慢",
+      "sections": 6,
+      "checks": 6,
+      "status": "本次 6 / 6 题正确。请结合解析检查依据。",
+      "feedback": 6,
+      "explanations": true,
+      "choiceDisplay": "flex",
+      "width": 390,
+      "viewport": 390
+    }
+  ]
+}

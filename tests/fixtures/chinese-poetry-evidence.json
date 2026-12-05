@@ -1,0 +1,93 @@
+[
+  {
+    "lessonId": "chinese-work-mang",
+    "work": "氓",
+    "author": "《诗经·卫风》（作者不详）",
+    "url": "https://chinese.bdfzer.com/%E9%81%B8%E5%BF%85%E4%B8%8B/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83/1-%E6%B0%93%E8%AF%97%E7%BB%8F%E5%8D%AB%E9%A3%8E",
+    "anchors": [
+      "女也不爽，士贰其行",
+      "三岁为妇，靡室劳矣"
+    ],
+    "reviewScope": "依据六章诗文转录，聚焦叙事、比兴及女子的回顾口吻",
+    "sourceType": "课文转录，含注释及补充材料；未据此认证教材版本",
+    "fetchedTextSha256": "c866ff10e7d135ab67afed93cbe9136abc0179f95d34cdd77410fd887a873bde"
+  },
+  {
+    "lessonId": "chinese-work-li-sao",
+    "work": "离骚",
+    "author": "屈原",
+    "url": "https://chinese.bdfzer.com/%E9%81%B8%E5%BF%85%E4%B8%8B/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83/%E7%A6%BB%E9%AA%9A%E8%8A%82%E9%80%89-%E5%B1%88%E5%8E%9F",
+    "anchors": [
+      "恐年岁之不吾与",
+      "退将复修吾初服"
+    ],
+    "reviewScope": "仅讲所读节选：开篇“帝高阳之苗裔兮”至“来吾道夫先路”，以及“长太息以掩涕兮”至“岂余心之可惩”；两部分间有删节，不覆盖全诗",
+    "sourceType": "课文转录，含注释及补充材料；未据此认证教材版本",
+    "fetchedTextSha256": "c7e6fef8c6b7f8258a69c6941c01401352396879ea738ce274c993beaea8cbd3"
+  },
+  {
+    "lessonId": "chinese-work-kong-que",
+    "work": "孔雀东南飞并序",
+    "author": "作者不详",
+    "url": "https://chinese.bdfzer.com/%E9%81%B8%E5%BF%85%E4%B8%8B/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83/2-%E5%AD%94%E9%9B%80%E4%B8%9C%E5%8D%97%E9%A3%9E%E5%B9%B6%E5%BA%8F",
+    "anchors": [
+      "便可白公姥",
+      "同是被逼迫，君尔妾亦然"
+    ],
+    "reviewScope": "依据小序与全篇诗文转录，讲关键情节、偏义复词、指代和人物对话；转录注明疑有脱误的媒人段落不设字词判分",
+    "sourceType": "课文转录，含注释及补充材料；未据此认证教材版本",
+    "fetchedTextSha256": "1b7bcca46df9197c3dbd16605f30f3357d24e16ba0a63f45992e12895c4dbb8d"
+  },
+  {
+    "lessonId": "chinese-work-shu-dao",
+    "work": "蜀道难",
+    "author": "李白",
+    "url": "https://chinese.bdfzer.com/%E9%81%B8%E5%BF%85%E4%B8%8B/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83/3-%E8%9C%80%E9%81%93%E9%9A%BE-%E6%9D%8E%E7%99%BD",
+    "anchors": [
+      "黄鹤之飞尚不得过",
+      "所守或匪亲"
+    ],
+    "reviewScope": "依据诗文转录，聚焦反复咏叹、正侧面描写与由地势转向人事；所读页混列异文和断句，相关差异不用于唯一答案",
+    "sourceType": "课文转录，含注释及补充材料；未据此认证教材版本",
+    "fetchedTextSha256": "9317c474d4d78238ac61880b6c6a78d37f2d31ba4f9131c2f50ebc039511b297"
+  },
+  {
+    "lessonId": "chinese-work-shu-xiang",
+    "work": "蜀相",
+    "author": "杜甫",
+    "url": "https://chinese.bdfzer.com/%E9%81%B8%E5%BF%85%E4%B8%8B/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83/%E8%9C%80%E7%9B%B8-%E6%9D%9C%E7%94%AB",
+    "anchors": [
+      "隔叶黄鹂空好音",
+      "两朝开济老臣心"
+    ],
+    "reviewScope": "依据全诗八句转录，聚焦寻祠、炼字、咏史与抒情的衔接",
+    "sourceType": "课文转录，含注释及补充材料；未据此认证教材版本",
+    "fetchedTextSha256": "f82ce9611c91d0eb473180924d7d72be537b522a3ca04f0a50216d666b5936b2"
+  },
+  {
+    "lessonId": "chinese-work-wang-hai",
+    "work": "望海潮",
+    "author": "柳永",
+    "url": "https://chinese.bdfzer.com/%E9%81%B8%E5%BF%85%E4%B8%8B/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83/4-%E6%9C%9B%E6%B5%B7%E6%BD%AE%E4%B8%9C%E5%8D%97%E5%BD%A2%E8%83%9C-%E6%9F%B3%E6%B0%B8",
+    "anchors": [
+      "怒涛卷霜雪",
+      "异日图将好景"
+    ],
+    "reviewScope": "依据“东南形胜”一词的全篇转录，聚焦铺叙、比喻、时空组织与结尾设想",
+    "sourceType": "课文转录，含注释及补充材料；未据此认证教材版本",
+    "fetchedTextSha256": "20dfb6934e263c62610425d1ba54734f623ececc4ae884bf4da2b019e94c3893"
+  },
+  {
+    "lessonId": "chinese-work-yang-zhou",
+    "work": "扬州慢",
+    "author": "姜夔",
+    "url": "https://chinese.bdfzer.com/%E9%81%B8%E5%BF%85%E4%B8%8B/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83/%E6%89%AC%E5%B7%9E%E6%85%A2%E6%B7%AE%E5%B7%A6%E5%90%8D%E9%83%BD-%E5%A7%9C%E5%A4%94",
+    "anchors": [
+      "算而今，重到须惊",
+      "年年知为谁生"
+    ],
+    "reviewScope": "依据“淮左名都”一词的小序与正文转录，聚焦用典、虚实、声音与结尾设问",
+    "sourceType": "课文转录，含注释及补充材料；未据此认证教材版本",
+    "fetchedTextSha256": "6b91b42b9ff88bfeebf53692c0447cad9cbf8af2e6866c2fc0c4385e11d17652"
+  }
+]

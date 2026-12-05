@@ -49,6 +49,6 @@ test('multi-work status still names only missing works if the youth unit becomes
  t.lessons=t.lessons.slice(0,5);t.lessonIds=t.lessons.map(l=>l.id);
  const html=G.results(partial,'青春价值');assert.match(html,/本单元 5 \/ 7 篇/);
  assert.match(html,/待补篇目：百合花、哦，香雪/);
- assert.equal(G.coverage(partial).direct,7);assert.equal(G.coverage(partial).lessonCount,39);
- assert.equal(G.coverage(data).lessonCount,41);
+ assert.equal(G.coverage(partial).direct,8);assert.equal(G.coverage(partial).lessonCount,46);
+ assert.equal(G.coverage(data).lessonCount,48);
 });

@@ -21,7 +21,7 @@ test('all 36 formerly empty English units have distinct original reading and two
  assert.equal(texts.size,36);
 });
 test('all new lessons are reachable from catalogue entries and render text and feedback controls without exposing answers',()=>{
- assert.equal(lessons.length,184);assert.equal(new Set(lessons.map(l=>l.id)).size,184);
+ assert.equal(lessons.length,191);assert.equal(new Set(lessons.map(l=>l.id)).size,191);
  const linked=new Set();
  for(const subject of ['math','physics','biology','chemistry','chinese','english']){
   const folder=subject==='chemistry'?'chemistry-app/互动复习':subject+'-app';const data=require('../'+folder+'/textbook-data.js');
