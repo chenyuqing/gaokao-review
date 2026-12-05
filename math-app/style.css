@@ -748,3 +748,10 @@ button:disabled { opacity:.45; }
 @media(max-width:360px) { .mock-question,.mock-hero { padding:16px; } .mock-hero h2 { font-size:28px; } .mock-stem { font-size:16px; } }
 .mock-question .tutor-math:not(.tutor-math-display) { display:inline-block; max-width:100%; overflow-x:auto; overflow-y:hidden; padding:3px 1px; vertical-align:middle; }
 .mock-question .tutor-math:not(.tutor-math-display) > .katex { display:inline-block; padding-right:.3em; }
+
+/* Keep both personas visible on the chat page without replacing the draft. */
+.tutor-personas.tutor-personas-compact { margin:0 0 18px; }
+.tutor-personas-compact .tutor-persona-options { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.tutor-personas-compact .tutor-persona-options button { min-height:44px; padding:10px 8px; text-align:center; }
+.tutor-personas-compact .tutor-persona-options strong { font-size:13px; }
+.tutor-personas-compact .tutor-personas-note { margin-top:6px; }

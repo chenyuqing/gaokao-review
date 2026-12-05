@@ -1,4 +1,4 @@
-const CACHE_NAME = "gaokao-math-shell-v37";
+const CACHE_NAME = "gaokao-math-shell-v38";
 const APP_FILES = [
   "./",
   "index.html",

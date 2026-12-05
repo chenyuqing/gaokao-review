@@ -101,7 +101,7 @@ const BiologyTutor = (() => {
 
   function view() {
     if (settings) return edit();
-    return header() + contextPanel() + conversation();
+    return header() + TutorPersonas.picker(visiblePersona(), Boolean(active), true) + contextPanel() + conversation();
   }
 
   function mount(root, refresh, goBack) {
@@ -143,7 +143,12 @@ const BiologyTutor = (() => {
         if (active) return;
         try {
           persona = TutorPersonas.save(personaStorage, target.dataset.persona);
-          root.querySelector('.tutor-personas').outerHTML = TutorPersonas.picker(persona, false);
+          const picker = target.closest('.tutor-personas');
+          picker.outerHTML = TutorPersonas.picker(persona, false, picker.classList.contains('tutor-personas-compact'));
+          const name = root.querySelector('.tutor-persona-name');
+          if (name) name.textContent = TutorPersonas.get(persona).name;
+          const avatar = root.querySelector('.tutor-avatar img');
+          if (avatar) avatar.src = TutorPersonas.avatar(persona);
           const tabAvatar = document.querySelector('.tutor-tab-avatar');
           if (tabAvatar) tabAvatar.src = TutorPersonas.avatar(persona, 'biology');
         } catch (_) { root.querySelector('.tutor-personas-note').textContent = '无法保存人格选择，请检查设备存储后重试。'; }

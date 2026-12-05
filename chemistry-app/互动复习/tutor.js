@@ -98,7 +98,7 @@ const Tutor = (() => {
     const rows=chat.map((m,messageIndex)=>'<article class="bubble '+m.role+'"><small>'+(m.role==='user'?'我':TutorPersonas.get(m.persona).name)+'</small>'+
       (m.context?'<details class="tutor-message-context"><summary>附带题目：'+esc(m.contextTitle)+'</summary><div class="tutor-context-detail">'+esc(m.context)+'</div></details>':'')+
       '<div class="bubble-content">'+TutorRender.render(m.content)+'</div>'+(images?.message(m,messageIndex)||'')+'</article>').join('');
-    show('tutor',head()+contextPanel()+
+    show('tutor',head()+TutorPersonas.picker(visiblePersona(),Boolean(active),true)+contextPanel()+
       '<div class="tutor-thread" aria-busy="'+Boolean(active)+'">'+(rows||'<div class="tutor-empty"><h2>'+(contextInfo?.question?'题目已带过来了':'想问哪道题？')+'</h2><p>'+(contextInfo?.question?'可以直接发送，也可以补充你不理解的地方。':'可以问解题思路、分子构型或实验现象。')+'</p></div>')+'</div>'+
       '<p class="tutor-status" role="status">'+esc(active?'':status)+'</p>'+
       (failed&&!active?'<button class="secondary" data-tutor="retry">重试这次提问</button>':'')+
@@ -178,7 +178,10 @@ const Tutor = (() => {
       if(active)return;
       try{
         persona=TutorPersonas.save(personaStorage,target.dataset.persona);
-        page.querySelector('.tutor-personas').outerHTML=TutorPersonas.picker(persona,false);
+        const picker=target.closest('.tutor-personas');
+        picker.outerHTML=TutorPersonas.picker(persona,false,picker.classList.contains('tutor-personas-compact'));
+        const name=page.querySelector('.tutor-persona-name');if(name)name.textContent=TutorPersonas.get(persona).name;
+        const headAvatar=page.querySelector('.tutor-avatar img');if(headAvatar)headAvatar.src=avatar();
         const tabAvatar=document.querySelector('.tutor-tab-avatar');if(tabAvatar)tabAvatar.src=avatar();
       }catch(_){page.querySelector('.tutor-personas-note').textContent='无法保存人格选择，请检查设备存储后重试。'}
       return;

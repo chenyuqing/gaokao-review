@@ -88,3 +88,10 @@
 .tutor-math{font-size:1em}.tutor-math-display{display:block;overflow-x:auto;max-width:100%;padding:8px 0}.tutor-math .katex-display{margin:.5em 0}.tutor-math-error{white-space:pre-wrap;overflow-wrap:anywhere}.tutor-bubble-content table{border-collapse:collapse;display:block;max-width:100%;overflow-x:auto}.tutor-bubble-content th,.tutor-bubble-content td{border:1px solid var(--line);padding:8px}.tutor-bubble-content pre{overflow-x:auto;max-width:100%}.tutor-media{max-width:100%;border-radius:12px}
 
 .tutor-math-overflow{display:block;overflow-x:auto;max-width:100%;padding:5px 0}.tutor-media.is-error img,.tutor-media.is-error video{display:none}.tutor-media-error{font-size:12px;color:var(--muted)}
+
+/* Keep both personas visible on the chat page without replacing the draft. */
+.tutor-personas.tutor-personas-compact { margin:0 0 18px; }
+.tutor-personas-compact .tutor-persona-options { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.tutor-personas-compact .tutor-persona-options button { min-height:44px; padding:10px 8px; text-align:center; }
+.tutor-personas-compact .tutor-persona-options strong { font-size:13px; }
+.tutor-personas-compact .tutor-personas-note { margin-top:6px; }
