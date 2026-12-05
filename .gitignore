@@ -21,3 +21,6 @@ __pycache__/
 **/jniLibs/*/libcodex.so
 
 /math-app/tmp/
+
+# User-supplied source photos remain local; reviewed catalogues are versioned.
+/contents-textbook/

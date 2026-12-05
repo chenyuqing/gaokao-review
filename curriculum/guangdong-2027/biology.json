@@ -6,7 +6,7 @@
   "region": "广东",
   "updatedAt": "2026-12-05",
   "status": "content-blueprint",
-  "coverage": "方法训练初稿；不是完整课标、官方考纲或已发布App",
+  "coverage": "依据用户提供的复习书目录建立章节索引并补充基础概念与原创检验；目录不替代教材正文或官方考试文件。",
   "groups": [
     {
       "id": "molecules",
@@ -716,6 +716,271 @@
       "transferTask": "对一组新实验写出处理、机制、结果的完整说明",
       "status": "blueprint",
       "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "organelles",
+      "group": "cells",
+      "title": "细胞器分工与核质联系",
+      "prerequisites": [
+        "cell-types",
+        "membrane"
+      ],
+      "cue": "先问物质在哪里合成，再追踪加工和运输。",
+      "method": [
+        "辨认有无膜、膜层数和所在细胞类型。",
+        "分泌蛋白从核糖体合成开始，经内质网、高尔基体加工运输。",
+        "区分核膜、核孔与核仁的作用，用结构解释功能。"
+      ],
+      "misconception": "把核糖体说成有膜细胞器，或把核孔当成任何分子自由通过的洞。",
+      "transferTask": "抑制高尔基体运输后，某分泌蛋白输出减少，能否断言所有蛋白质合成都停止？",
+      "status": "implemented",
+      "sourceMapping": "用户复习书目录：第4讲 细胞膜和细胞核；第5讲 细胞器与生物膜系统；拓展：囊泡运输与主动运输类型；第11讲 光合色素与叶绿体结构。关联主题而非逐字转载；官方2025课标条目对照仍待完成。"
+    },
+    {
+      "id": "mitosis",
+      "group": "cells",
+      "title": "有丝分裂：按着丝粒数染色体",
+      "prerequisites": [
+        "cell-types",
+        "nucleic-acid"
+      ],
+      "cue": "染色体、DNA与染色单体的数量要分开统计。",
+      "method": [
+        "确定观察对象是一个细胞还是每个子细胞。",
+        "复制使DNA加倍，染色体数按着丝粒计数暂不变。",
+        "后期着丝粒分裂，细胞内染色体数暂时加倍；胞质分裂后各子细胞恢复。"
+      ],
+      "misconception": "把DNA复制等同于染色体数立刻加倍。",
+      "transferTask": "同一细胞进入有丝分裂后期但尚未胞质分裂，哪种变化正确？",
+      "status": "implemented",
+      "sourceMapping": "用户复习书目录：第14讲 细胞增殖；第16讲 有丝分裂与减数分裂的比较；拓展：细胞周期检查点。关联主题而非逐字转载；官方2025课标条目对照仍待完成。"
+    },
+    {
+      "id": "pigments",
+      "group": "metabolism",
+      "title": "色素提取与层析：证据来自哪里",
+      "prerequisites": [
+        "cell-types",
+        "experiment-control"
+      ],
+      "cue": "观察色素条带时，先区分提取、分离和光合速率。",
+      "method": [
+        "用合适有机溶剂提取色素，研磨时减少色素破坏。",
+        "按色素在层析液中的溶解度差异解释迁移距离。",
+        "辨认色带与吸收光谱，不能由颜色深浅直接替代完整光合测定。"
+      ],
+      "misconception": "把离起点最远的色带当成含量最多。",
+      "transferTask": "两组取样量不同，色带深浅不同，可直接断言光合速率不同吗？",
+      "status": "implemented",
+      "sourceMapping": "用户复习书目录：第11讲 光合色素与叶绿体结构。关联主题而非逐字转载；官方2025课标条目对照仍待完成。"
+    },
+    {
+      "id": "respiration-factors",
+      "group": "metabolism",
+      "title": "呼吸影响因素：控制温度与氧",
+      "prerequisites": [
+        "respiration",
+        "enzyme"
+      ],
+      "cue": "储藏、发酵或曲线题，先确定测的是哪种气体。",
+      "method": [
+        "识别材料、温度、氧浓度及可利用底物。",
+        "用氧消耗与二氧化碳释放关系判断途径，保留底物限制。",
+        "解释储藏条件时兼顾抑制代谢与低温、缺氧损伤。"
+      ],
+      "misconception": "把无氧呼吸一概写成产生CO₂。",
+      "transferTask": "为什么果蔬保存不能一味降低氧浓度到零？",
+      "status": "implemented",
+      "sourceMapping": "用户复习书目录：第10讲 细胞呼吸的影响因素及应用；拓展：光合作用与呼吸综合。关联主题而非逐字转载；官方2025课标条目对照仍待完成。"
+    },
+    {
+      "id": "photosynthesis-factors",
+      "group": "metabolism",
+      "title": "光合曲线：补偿点与饱和点",
+      "prerequisites": [
+        "photosynthesis",
+        "respiration"
+      ],
+      "cue": "先看纵轴是净吸收、释放还是总固定。",
+      "method": [
+        "确定纵轴及单位，解释零点的生理含义。",
+        "固定其他条件逐一改变光强、CO₂或温度。",
+        "平台说明当前因素不再是主要限制，不代表光合作用停止。"
+      ],
+      "misconception": "把光补偿点理解成光反应完全停止。",
+      "transferTask": "固定光强下，提高CO₂浓度使净光合增加，最合理说明是？",
+      "status": "implemented",
+      "sourceMapping": "用户复习书目录：第13讲 光合作用的影响因素及应用；拓展：光合作用与呼吸综合。关联主题而非逐字转载；官方2025课标条目对照仍待完成。"
+    },
+    {
+      "id": "dna-replication",
+      "group": "information",
+      "title": "DNA复制：半保留与方向",
+      "prerequisites": [
+        "nucleic-acid",
+        "dna-evidence"
+      ],
+      "cue": "把模板链、新链、标记和分裂次数分别标清。",
+      "method": [
+        "每个子代DNA保留一条亲代链并合成一条新链。",
+        "按碱基配对推算新链，不把复制与转录混用。",
+        "同位素结果区分整分子密度与单链标记。"
+      ],
+      "misconception": "以为复制两次后所有DNA仍含重氮。",
+      "transferTask": "全重氮双链DNA在轻氮中复制两次，完整双链中中间密度分子比例为？",
+      "status": "implemented",
+      "sourceMapping": "用户复习书目录：第26讲 DNA结构、复制与基因。关联主题而非逐字转载；官方2025课标条目对照仍待完成。"
+    },
+    {
+      "id": "epigenetics",
+      "group": "information",
+      "title": "基因表达与表观遗传",
+      "prerequisites": [
+        "gene-expression"
+      ],
+      "cue": "表达变化不必等于DNA序列改变。",
+      "method": [
+        "分别检查DNA序列、转录量、蛋白质和性状证据。",
+        "识别DNA甲基化等调控与碱基序列变化的区别。",
+        "若讨论遗传，核对变化能否在细胞分裂或代际中保持。"
+      ],
+      "misconception": "看到性状不同就断言发生基因突变。",
+      "transferTask": "环境处理后性状改变，仅有这一现象能证明可遗传的表观变化吗？",
+      "status": "implemented",
+      "sourceMapping": "用户复习书目录：第28讲 基因表达与性状；拓展：基因表达调控。关联主题而非逐字转载；官方2025课标条目对照仍待完成。"
+    },
+    {
+      "id": "neural-signal",
+      "group": "regulation",
+      "title": "兴奋传导：膜电位与突触",
+      "prerequisites": [
+        "neural-humoral",
+        "membrane"
+      ],
+      "cue": "先区分一根神经纤维与神经元之间的传递。",
+      "method": [
+        "静息电位与动作电位分阶段分析离子通透性。",
+        "膜外局部电流方向与兴奋传导方向结合图示判断。",
+        "突触按释放、扩散、结合受体的顺序解释单向传递。"
+      ],
+      "misconception": "把兴奋传导方向和任意位置的电流方向混为一谈。",
+      "transferTask": "离体神经纤维中部受有效刺激，通常可向两侧传导。这是否推翻突触单向传递？",
+      "status": "implemented",
+      "sourceMapping": "用户复习书目录：第34讲 神经冲动、分级调节与高级功能；拓展：膜电位与离子分布。关联主题而非逐字转载；官方2025课标条目对照仍待完成。"
+    },
+    {
+      "id": "hormones",
+      "group": "regulation",
+      "title": "激素调节：来源、靶细胞与反馈",
+      "prerequisites": [
+        "feedback",
+        "neural-humoral"
+      ],
+      "cue": "用刺激—分泌—靶细胞反应—反馈组织答案。",
+      "method": [
+        "确定内分泌腺或分泌细胞与激素。",
+        "用受体解释作用对象，不把体液运输当成定向输送。",
+        "连接血糖、体温或水盐变量与负反馈。"
+      ],
+      "misconception": "把胰岛素说成直接分解葡萄糖的酶。",
+      "transferTask": "血中某激素正常，但靶细胞受体异常，响应可能怎样？",
+      "status": "implemented",
+      "sourceMapping": "用户复习书目录：第35讲 激素与内分泌系统；第36讲 体液调节与神经调节的关系。关联主题而非逐字转载；官方2025课标条目对照仍待完成。"
+    },
+    {
+      "id": "embryo",
+      "group": "biotech",
+      "title": "胚胎工程：阶段与移植条件",
+      "prerequisites": [
+        "cell-engineering",
+        "meiosis"
+      ],
+      "cue": "先分清受精、早期培养和胚胎移植。",
+      "method": [
+        "区分供体的遗传贡献与受体的孕育环境。",
+        "按受精卵、卵裂、桑葚胚、囊胚等阶段追踪发育。",
+        "解释同期发情与适宜移植阶段的作用。"
+      ],
+      "misconception": "把受体母畜当作胚胎核基因的来源。",
+      "transferTask": "为何常要求供、受体繁殖生理状态同步？",
+      "status": "implemented",
+      "sourceMapping": "用户复习书目录：第50讲 胚胎工程。关联主题而非逐字转载；官方2025课标条目对照仍待完成。"
+    },
+    {
+      "id": "protein-engineering",
+      "group": "biotech",
+      "title": "蛋白质工程：从功能反推基因",
+      "prerequisites": [
+        "gene-engineering",
+        "gene-expression"
+      ],
+      "cue": "先设计目标功能，再落实到编码序列。",
+      "method": [
+        "确定希望改善的蛋白质功能与结构特征。",
+        "依据氨基酸改变设计相应基因改造。",
+        "表达、检测功能并验证稳定性，不能只看序列设计。"
+      ],
+      "misconception": "把蛋白质工程只理解为直接剪接成熟蛋白质。",
+      "transferTask": "改造后酶活性下降，说明什么？",
+      "status": "implemented",
+      "sourceMapping": "用户复习书目录：第52讲 基因工程应用与蛋白质工程。关联主题而非逐字转载；官方2025课标条目对照仍待完成。"
+    },
+    {
+      "id": "pcr",
+      "group": "biotech",
+      "title": "PCR与电泳：扩增和鉴定分开",
+      "prerequisites": [
+        "dna-replication",
+        "gene-engineering"
+      ],
+      "cue": "引物决定目标边界，条带只是检测证据之一。",
+      "method": [
+        "先确定待扩增DNA与一对引物的位置和方向。",
+        "按变性、复性、延伸循环，区分引物和酶作用。",
+        "结合阴性对照、标准及产物大小判断结果。"
+      ],
+      "misconception": "看到条带就断言目标基因表达成功。",
+      "transferTask": "阴性对照也出现目标大小条带，应优先怎样处理？",
+      "status": "implemented",
+      "sourceMapping": "用户复习书目录：DNA粗提取、PCR与电泳；拓展：基因编辑与PCR。关联主题而非逐字转载；官方2025课标条目对照仍待完成。"
+    },
+    {
+      "id": "ecological-engineering",
+      "group": "ecology",
+      "title": "生态工程：把措施、原理和代价连起来",
+      "prerequisites": [
+        "cycles-stability",
+        "energy-flow"
+      ],
+      "cue": "废物利用、养殖或修复方案，先追踪物质与能量，再检查承载和整体效益。",
+      "method": [
+        "把输入、产出、废弃物及回用路径画成流程，区分物质循环和能量流动。",
+        "将每项措施与循环、协调、整体或自生原理对应，必须指出具体作用机制。",
+        "用环境承载、产出、成本和长期维持能力比较方案，检查是否把污染转移到别处。"
+      ],
+      "misconception": "把能量多级利用说成能量循环，或只凭产量提高判定方案成功。",
+      "transferTask": "回用粪污后扩大养殖仍造成缺氧，怎样修订并说明依据？",
+      "status": "implemented",
+      "sourceMapping": "用户复习书目录生物-4.jpg，第285页生态工程；原创基础讲解与诊断，不声称收录该书全文。"
+    },
+    {
+      "id": "photorespiration-pathways",
+      "group": "metabolism",
+      "title": "光呼吸与C₃、C₄、CAM：找分隔方式",
+      "prerequisites": [
+        "photosynthesis",
+        "photosynthesis-factors"
+      ],
+      "cue": "看到温度、气孔、CO₂变化或昼夜酸度变化，区分固定途径与分隔方式。",
+      "method": [
+        "先说明Rubisco所处的CO₂与O₂条件，区分羧化、加氧及线粒体呼吸。",
+        "沿碳去向判断先固定、储存、释放和进入卡尔文循环的位置与时段。",
+        "C₄看典型细胞空间分工，CAM看昼夜时间分隔，再解释节水、能量成本及环境限制。"
+      ],
+      "misconception": "把C₄和CAM等同，或说CAM在夜间完成所有光合作用。",
+      "transferTask": "夜间开气孔、白天释放有机酸中的CO₂，能支持哪种途径？",
+      "status": "implemented",
+      "sourceMapping": "用户复习书目录生物-2.jpg，第73页光呼吸及CO₂固定的三条途径；属于拓展索引，原创基础讲解。"
     }
   ],
   "sourceIds": [

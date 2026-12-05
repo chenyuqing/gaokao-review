@@ -5,7 +5,7 @@ function recall(s,nodeId,grade,at){const d=F.start(s,nodeId,at);d.answer='水分
 test('all method nodes have substantive offline foundation lessons, examples and recall criteria',()=>{
  assert.deepEqual(Object.keys(C.lessons).sort(),C.nodes.map(n=>n.id).sort());
  let count=0;for(const l of Object.values(C.lessons)){assert(l.title.length>3);assert(l.concepts.length>=4);assert(new Set(l.concepts.map(c=>c.term)).size===l.concepts.length);for(const c of l.concepts){assert(c.definition.length>=18,c.term);assert(c.example.length>=12,c.term);count++;}assert(l.distinction.length>=20);assert(l.recall.prompt.length>12);assert(l.recall.points.length>=3);}
- assert.equal(C.conceptCount,count);assert.equal(count,181);
+ assert.equal(C.conceptCount,count);assert.equal(count,238);
 });
 test('generated content matches editable foundation sources',()=>{const dir=path.join(__dirname,'../foundations');const raw=Object.assign({},...fs.readdirSync(dir).filter(f=>f.endsWith('.json')).map(f=>JSON.parse(fs.readFileSync(path.join(dir,f),'utf8'))));assert.deepEqual(C.lessons,raw);});
 test('reading concepts does not create an answer, due task or method mastery',()=>{const s=P.fresh();F.expose(s,id,T);const r=F.status(s,id,T);assert.equal(r.read,true);assert.equal(r.attempts,0);assert.equal(r.due,null);assert.equal(P.status(s,id,T).attempts,0);assert.equal(P.status(s,id,T).verified,false);});

@@ -1,0 +1,328 @@
+TAP version 13
+# Subtest: all method nodes have substantive offline foundation lessons, examples and recall criteria
+ok 1 - all method nodes have substantive offline foundation lessons, examples and recall criteria
+  ---
+  duration_ms: 1.192958
+  type: 'test'
+  ...
+# Subtest: generated content matches editable foundation sources
+ok 2 - generated content matches editable foundation sources
+  ---
+  duration_ms: 1.8765
+  type: 'test'
+  ...
+# Subtest: reading concepts does not create an answer, due task or method mastery
+ok 3 - reading concepts does not create an answer, due task or method mastery
+  ---
+  duration_ms: 2.620375
+  type: 'test'
+  ...
+# Subtest: recall requires a saved original and feedback before grading, and repeated submit is idempotent
+ok 4 - recall requires a saved original and feedback before grading, and repeated submit is idempotent
+  ---
+  duration_ms: 0.545125
+  type: 'test'
+  ...
+# Subtest: recalling after reading or consulting the tutor schedules consolidation, not independent recall
+ok 5 - recalling after reading or consulting the tutor schedules consolidation, not independent recall
+  ---
+  duration_ms: 0.107375
+  type: 'test'
+  ...
+# Subtest: cross-day independent recall extends 1,3,7 day schedule while immediate repeats never skip stages
+ok 6 - cross-day independent recall extends 1,3,7 day schedule while immediate repeats never skip stages
+  ---
+  duration_ms: 0.135958
+  type: 'test'
+  ...
+# Subtest: forgot and partial self-assessments reset interval with appropriate next review
+ok 7 - forgot and partial self-assessments reset interval with appropriate next review
+  ---
+  duration_ms: 0.147292
+  type: 'test'
+  ...
+# Subtest: reading again near due time prevents same-day feedback being treated as independent recall
+ok 8 - reading again near due time prevents same-day feedback being treated as independent recall
+  ---
+  duration_ms: 0.082583
+  type: 'test'
+  ...
+# Subtest: concept drafts are isolated per lesson and never replace method drafts
+ok 9 - concept drafts are isolated per lesson and never replace method drafts
+  ---
+  duration_ms: 0.568833
+  type: 'test'
+  ...
+# Subtest: old 0.1.1 progress imports without losing events, notes or method answers
+ok 10 - old 0.1.1 progress imports without losing events, notes or method answers
+  ---
+  duration_ms: 2.11125
+  type: 'test'
+  ...
+# Subtest: forged concept events and prototype lesson IDs cannot corrupt a restored record
+ok 11 - forged concept events and prototype lesson IDs cannot corrupt a restored record
+  ---
+  duration_ms: 0.426917
+  type: 'test'
+  ...
+# Subtest: reading a lesson while a recall draft exists marks that attempt as assisted
+ok 12 - reading a lesson while a recall draft exists marks that attempt as assisted
+  ---
+  duration_ms: 0.075042
+  type: 'test'
+  ...
+# Subtest: curriculum graph and original exercises are internally valid
+ok 13 - curriculum graph and original exercises are internally valid
+  ---
+  duration_ms: 1.800542
+  type: 'test'
+  ...
+# Subtest: answer correct but reasoning wrong remains a correction task
+ok 14 - answer correct but reasoning wrong remains a correction task
+  ---
+  duration_ms: 2.225959
+  type: 'test'
+  ...
+# Subtest: same-day repetitions cannot increase mastery or postponement
+ok 15 - same-day repetitions cannot increase mastery or postponement
+  ---
+  duration_ms: 0.112583
+  type: 'test'
+  ...
+# Subtest: 24h boundary, multiple variants and transfer are required
+ok 16 - 24h boundary, multiple variants and transfer are required
+  ---
+  duration_ms: 0.136667
+  type: 'test'
+  ...
+# Subtest: reading methods or assistant within 24h prevents independent credit
+ok 17 - reading methods or assistant within 24h prevents independent credit
+  ---
+  duration_ms: 0.130709
+  type: 'test'
+  ...
+# Subtest: exactly 24h since both exposure and previous answer is independent
+ok 18 - exactly 24h since both exposure and previous answer is independent
+  ---
+  duration_ms: 0.269792
+  type: 'test'
+  ...
+# Subtest: wrong answer resets verified status and interval
+ok 19 - wrong answer resets verified status and interval
+  ---
+  duration_ms: 0.104667
+  type: 'test'
+  ...
+# Subtest: mode and node drafts are isolated and survive JSON restoration
+ok 20 - mode and node drafts are isolated and survive JSON restoration
+  ---
+  duration_ms: 0.622916
+  type: 'test'
+  ...
+# Subtest: repeated submit is idempotent, incomplete submit has no event
+ok 21 - repeated submit is idempotent, incomplete submit has no event
+  ---
+  duration_ms: 0.168208
+  type: 'test'
+  ...
+# Subtest: imports reject other apps, invalid answers, duplicates and prototype IDs
+ok 22 - imports reject other apps, invalid answers, duplicates and prototype IDs
+  ---
+  duration_ms: 0.527
+  type: 'test'
+  ...
+# Subtest: due queues and recommendations respect schedule and prerequisites
+ok 23 - due queues and recommendations respect schedule and prerequisites
+  ---
+  duration_ms: 1.473291
+  type: 'test'
+  ...
+# Subtest: later reading keeps independent review at least 24h after exposure
+ok 24 - later reading keeps independent review at least 24h after exposure
+  ---
+  duration_ms: 0.190041
+  type: 'test'
+  ...
+# Subtest: biology: stale answer resume and explicit redo cannot award delayed mastery
+ok 25 - biology: stale answer resume and explicit redo cannot award delayed mastery
+  ---
+  duration_ms: 27.252958
+  type: 'test'
+  ...
+# Subtest: biology: untouched method and concept drafts survive resume without exposure or page replacement
+ok 26 - biology: untouched method and concept drafts survive resume without exposure or page replacement
+  ---
+  duration_ms: 2.002667
+  type: 'test'
+  ...
+# Subtest: biology: reopened writing reference marks a new transfer draft as assisted
+ok 27 - biology: reopened writing reference marks a new transfer draft as assisted
+  ---
+  duration_ms: 2.577
+  type: 'test'
+  ...
+# Subtest: biology: foreground exposure covers open methods, explanations and writing without rebuilding the page
+ok 28 - biology: foreground exposure covers open methods, explanations and writing without rebuilding the page
+  ---
+  duration_ms: 5.321125
+  type: 'test'
+  ...
+# Subtest: biology: resumed concept feedback preserves sealed original but its redo is assisted
+ok 29 - biology: resumed concept feedback preserves sealed original but its redo is assisted
+  ---
+  duration_ms: 1.956625
+  type: 'test'
+  ...
+# Subtest: biology: Android back closes image first, preserves confirmation cancellation and then returns
+ok 30 - biology: Android back closes image first, preserves confirmation cancellation and then returns
+  ---
+  duration_ms: 3.108
+  type: 'test'
+  ...
+# Subtest: chinese: stale answer resume and explicit redo cannot award delayed mastery
+ok 31 - chinese: stale answer resume and explicit redo cannot award delayed mastery
+  ---
+  duration_ms: 7.721125
+  type: 'test'
+  ...
+# Subtest: chinese: untouched method and concept drafts survive resume without exposure or page replacement
+ok 32 - chinese: untouched method and concept drafts survive resume without exposure or page replacement
+  ---
+  duration_ms: 1.923459
+  type: 'test'
+  ...
+# Subtest: chinese: reopened writing reference marks a new transfer draft as assisted
+ok 33 - chinese: reopened writing reference marks a new transfer draft as assisted
+  ---
+  duration_ms: 2.748042
+  type: 'test'
+  ...
+# Subtest: chinese: foreground exposure covers open methods, explanations and writing without rebuilding the page
+ok 34 - chinese: foreground exposure covers open methods, explanations and writing without rebuilding the page
+  ---
+  duration_ms: 6.190416
+  type: 'test'
+  ...
+# Subtest: chinese: resumed concept feedback preserves sealed original but its redo is assisted
+ok 35 - chinese: resumed concept feedback preserves sealed original but its redo is assisted
+  ---
+  duration_ms: 2.508916
+  type: 'test'
+  ...
+# Subtest: chinese: Android back closes image first, preserves confirmation cancellation and then returns
+ok 36 - chinese: Android back closes image first, preserves confirmation cancellation and then returns
+  ---
+  duration_ms: 3.365125
+  type: 'test'
+  ...
+# Subtest: chinese: recitation foreground and explicit redo remain corrections after two days
+ok 37 - chinese: recitation foreground and explicit redo remain corrections after two days
+  ---
+  duration_ms: 5.294125
+  type: 'test'
+  ...
+# Subtest: biology: genuine next-day retrieval still advances the schedule
+ok 38 - biology: genuine next-day retrieval still advances the schedule
+  ---
+  duration_ms: 4.981166
+  type: 'test'
+  ...
+# Subtest: biology: unrevealed writing resume never adds a hint or loses the original
+ok 39 - biology: unrevealed writing resume never adds a hint or loses the original
+  ---
+  duration_ms: 1.354166
+  type: 'test'
+  ...
+# Subtest: biology: a sealed concept original survives export/import before delayed self-assessment
+ok 40 - biology: a sealed concept original survives export/import before delayed self-assessment
+  ---
+  duration_ms: 1.422583
+  type: 'test'
+  ...
+# Subtest: chinese: genuine next-day retrieval still advances the schedule
+ok 41 - chinese: genuine next-day retrieval still advances the schedule
+  ---
+  duration_ms: 2.099125
+  type: 'test'
+  ...
+# Subtest: chinese: unrevealed writing resume never adds a hint or loses the original
+ok 42 - chinese: unrevealed writing resume never adds a hint or loses the original
+  ---
+  duration_ms: 2.567625
+  type: 'test'
+  ...
+# Subtest: chinese: a sealed concept original survives export/import before delayed self-assessment
+ok 43 - chinese: a sealed concept original survives export/import before delayed self-assessment
+  ---
+  duration_ms: 3.155458
+  type: 'test'
+  ...
+# Subtest: chinese: an unfinished recitation resumes without hints or rebuilding input
+ok 44 - chinese: an unfinished recitation resumes without hints or rebuilding input
+  ---
+  duration_ms: 1.24625
+  type: 'test'
+  ...
+# Subtest: old question answer positions and versions are unchanged, preserving stored attempts and drafts
+ok 45 - old question answer positions and versions are unchanged, preserving stored attempts and drafts
+  ---
+  duration_ms: 3.610833
+  type: 'test'
+  ...
+# Subtest: book indices cover the photographed top-level structure without fabricating missing word lists
+ok 46 - book indices cover the photographed top-level structure without fabricating missing word lists
+  ---
+  duration_ms: 7.863875
+  type: 'test'
+  ...
+# Subtest: every directory link resolves to shipped content and every photo reference exists
+ok 47 - every directory link resolves to shipped content and every photo reference exists
+  ---
+  duration_ms: 7.350667
+  type: 'test'
+  ...
+# Subtest: rendered catalogue has accessible search, correctly escaped text and native study actions
+ok 48 - rendered catalogue has accessible search, correctly escaped text and native study actions
+  ---
+  duration_ms: 2.39825
+  type: 'test'
+  ...
+# Subtest: catalogue does not write mastery or local storage; reading uses existing app exposure paths
+ok 49 - catalogue does not write mastery or local storage; reading uses existing app exposure paths
+  ---
+  duration_ms: 5.047584
+  type: 'test'
+  ...
+# Subtest: new mathematical answers match independently enumerated or computed results
+ok 50 - new mathematical answers match independently enumerated or computed results
+  ---
+  duration_ms: 0.093583
+  type: 'test'
+  ...
+# Subtest: new diagnostic exercises require a valid answer and a valid explanation
+ok 51 - new diagnostic exercises require a valid answer and a valid explanation
+  ---
+  duration_ms: 1.576667
+  type: 'test'
+  ...
+# Subtest: all seven index pages load the guide before app startup, and offline bundles include it
+ok 52 - all seven index pages load the guide before app startup, and offline bundles include it
+  ---
+  duration_ms: 5.832666
+  type: 'test'
+  ...
+# Subtest: chemistry reveals every card, including textbook cards without a legacy teaching unit
+ok 53 - chemistry reveals every card, including textbook cards without a legacy teaching unit
+  ---
+  duration_ms: 6.469417
+  type: 'test'
+  ...
+1..53
+# tests 53
+# suites 0
+# pass 53
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 178.001958

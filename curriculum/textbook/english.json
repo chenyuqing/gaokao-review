@@ -1,0 +1,1237 @@
+{
+  "subject": "english",
+  "title": "名师指津·高考英语提分教程（2027·配人教版）",
+  "sourceDirectory": "contents-textbook/03-english",
+  "reviewedAt": "2026-12-05",
+  "basis": "用户提供的复习书封面及目录照片，已逐页核对。页码指这本复习书，不是App内旧PDF的页码。",
+  "limitations": "7册36单元含Welcome Unit。单元列表是主题索引，尚未提供另册的课标词汇背诵本与默写本，不能据此认定现有词库就是本书词表。语法专题可进入原创讲解和练习；广东英语总分设置保留150分。",
+  "chapters": [
+    {
+      "id": "english-01",
+      "title": "必修第一册",
+      "page": 1,
+      "image": "英语-1.jpg",
+      "topics": [
+        {
+          "title": "Welcome Unit",
+          "page": 1,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Teenage Life",
+          "page": 7,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Travelling Around",
+          "page": 14,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Sports and Fitness",
+          "page": 21,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Natural Disasters",
+          "page": 28,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Languages Around the World",
+          "page": 34,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        }
+      ]
+    },
+    {
+      "id": "english-02",
+      "title": "必修第二册",
+      "page": 41,
+      "image": "英语-1.jpg",
+      "topics": [
+        {
+          "title": "Cultural Heritage",
+          "page": 41,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Wildlife Protection",
+          "page": 46,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "The Internet",
+          "page": 52,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "History and Traditions",
+          "page": 57,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Music",
+          "page": 63,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        }
+      ]
+    },
+    {
+      "id": "english-03",
+      "title": "必修第三册",
+      "page": 68,
+      "image": "英语-1.jpg",
+      "topics": [
+        {
+          "title": "Festivals and Celebrations",
+          "page": 68,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Morals and Virtues",
+          "page": 74,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Diverse Cultures",
+          "page": 79,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Space Exploration",
+          "page": 85,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "The Value of Money",
+          "page": 91,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        }
+      ]
+    },
+    {
+      "id": "english-04",
+      "title": "选择性必修第一册",
+      "page": 97,
+      "image": "英语-1.jpg",
+      "topics": [
+        {
+          "title": "People of Achievement",
+          "page": 97,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Looking into the Future",
+          "page": 103,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": [],
+          "image": "英语-2.jpg"
+        },
+        {
+          "title": "Fascinating Parks",
+          "page": 109,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": [],
+          "image": "英语-2.jpg"
+        },
+        {
+          "title": "Body Language",
+          "page": 117,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": [],
+          "image": "英语-2.jpg"
+        },
+        {
+          "title": "Working the Land",
+          "page": 124,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": [],
+          "image": "英语-2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "english-05",
+      "title": "选择性必修第二册",
+      "page": 132,
+      "image": "英语-2.jpg",
+      "topics": [
+        {
+          "title": "Science and Scientists",
+          "page": 132,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Bridging Cultures",
+          "page": 138,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Food and Culture",
+          "page": 144,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Journey Across a Vast Land",
+          "page": 150,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "First Aid",
+          "page": 156,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        }
+      ]
+    },
+    {
+      "id": "english-06",
+      "title": "选择性必修第三册",
+      "page": 162,
+      "image": "英语-2.jpg",
+      "topics": [
+        {
+          "title": "Art",
+          "page": 162,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Healthy Lifestyle",
+          "page": 168,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Environmental Protection",
+          "page": 174,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Adversity and Courage",
+          "page": 180,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Poems",
+          "page": 186,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        }
+      ]
+    },
+    {
+      "id": "english-07",
+      "title": "选择性必修第四册",
+      "page": 192,
+      "image": "英语-2.jpg",
+      "topics": [
+        {
+          "title": "Science Fiction",
+          "page": 192,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Iconic Attractions",
+          "page": 198,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Sea Exploration",
+          "page": 205,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Sharing",
+          "page": 210,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "Launching Your Career",
+          "page": 216,
+          "nodeIds": [],
+          "kind": "目录专题",
+          "works": []
+        }
+      ]
+    },
+    {
+      "id": "english-08",
+      "title": "语法精讲",
+      "page": 222,
+      "image": "英语-3.jpg",
+      "topics": [
+        {
+          "title": "词类",
+          "page": 222,
+          "nodeIds": [
+            "sentence-parts"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "句子成分",
+          "page": 223,
+          "nodeIds": [
+            "sentence-parts"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "句子",
+          "page": 224,
+          "nodeIds": [
+            "sentence-parts"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "冠词",
+          "page": 225,
+          "nodeIds": [
+            "articles"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "名词",
+          "page": 230,
+          "nodeIds": [
+            "nouns"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "代词",
+          "page": 235,
+          "nodeIds": [
+            "pronouns"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "介词",
+          "page": 240,
+          "nodeIds": [
+            "prepositions"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "形容词与副词",
+          "page": 247,
+          "nodeIds": [
+            "adjectives-adverbs"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "时态",
+          "page": 253,
+          "nodeIds": [
+            "tense"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "被动语态",
+          "page": 254,
+          "nodeIds": [
+            "passive"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "情态动词",
+          "page": 255,
+          "nodeIds": [
+            "modals"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "主谓一致",
+          "page": 256,
+          "nodeIds": [
+            "agreement"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "虚拟语气",
+          "page": 257,
+          "nodeIds": [
+            "subjunctive"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "非谓语动词",
+          "page": 263,
+          "nodeIds": [
+            "nonfinite"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "并列连词",
+          "page": 274,
+          "nodeIds": [
+            "coordination"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "状语从句",
+          "page": 277,
+          "nodeIds": [
+            "adverbial"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "定语从句",
+          "page": 281,
+          "nodeIds": [
+            "relative"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "名词性从句",
+          "page": 286,
+          "nodeIds": [
+            "noun-clauses"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "构词法",
+          "page": 288,
+          "nodeIds": [
+            "word-formation"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "倒装",
+          "page": 293,
+          "nodeIds": [
+            "inversion"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "数词",
+          "page": 294,
+          "nodeIds": [
+            "numbers"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "强调句",
+          "page": 296,
+          "nodeIds": [
+            "emphasis"
+          ],
+          "kind": "目录专题",
+          "works": []
+        }
+      ]
+    },
+    {
+      "id": "english-09",
+      "title": "写作句型索引",
+      "page": null,
+      "image": "英语-4.jpg",
+      "topics": [
+        {
+          "title": "when + doing（时间状语省略）",
+          "page": 106,
+          "nodeIds": [
+            "adverbial",
+            "nonfinite"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "when it comes to（谈及）",
+          "page": 50,
+          "nodeIds": [
+            "prepositions",
+            "adverbial"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "while 表让步",
+          "page": 202,
+          "nodeIds": [
+            "adverbial"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "no matter / wh-ever 表让步",
+          "page": 25,
+          "nodeIds": [
+            "adverbial"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "so that 表目的",
+          "page": 114,
+          "nodeIds": [
+            "adverbial"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "so…that 表结果",
+          "page": 11,
+          "nodeIds": [
+            "adverbial"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "the +比较级…the +比较级",
+          "page": 55,
+          "nodeIds": [
+            "adjectives-adverbs"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "as if doing",
+          "page": 94,
+          "nodeIds": [
+            "adverbial",
+            "nonfinite"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "As you can imagine",
+          "page": 159,
+          "nodeIds": [
+            "relative"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "most of which / whom",
+          "page": 100,
+          "nodeIds": [
+            "relative"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "from where",
+          "page": 214,
+          "nodeIds": [
+            "relative"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "reasons why",
+          "page": 189,
+          "nodeIds": [
+            "relative"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "a time when",
+          "page": 39,
+          "nodeIds": [
+            "relative"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "What impresses…is…",
+          "page": 129,
+          "nodeIds": [
+            "noun-clauses"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "What was even more important was…",
+          "page": 148,
+          "nodeIds": [
+            "noun-clauses"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "This is because…",
+          "page": 88,
+          "nodeIds": [
+            "noun-clauses"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "The good news is that…",
+          "page": 171,
+          "nodeIds": [
+            "noun-clauses"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "evidence that…",
+          "page": 148,
+          "nodeIds": [
+            "noun-clauses"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "There is no doubt that…",
+          "page": 214,
+          "nodeIds": [
+            "noun-clauses"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "whether…or…",
+          "page": 113,
+          "nodeIds": [
+            "noun-clauses"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "Upon / On doing",
+          "page": 100,
+          "nodeIds": [
+            "prepositions",
+            "nonfinite"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "the instant 表“一…就…”",
+          "page": 106,
+          "nodeIds": [
+            "adverbial"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "It is/was…that/who…",
+          "page": 18,
+          "nodeIds": [
+            "emphasis"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "It was not until…that…",
+          "page": 153,
+          "nodeIds": [
+            "emphasis"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "表语或地点副词前置倒装",
+          "page": 19,
+          "nodeIds": [
+            "inversion"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "never前置倒装",
+          "page": 94,
+          "nodeIds": [
+            "inversion"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "Only +状语前置倒装",
+          "page": 50,
+          "nodeIds": [
+            "inversion"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "not only…but also…",
+          "page": 44,
+          "nodeIds": [
+            "coordination",
+            "inversion"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "It seemed as if…",
+          "page": 32,
+          "nodeIds": [
+            "adverbial"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "It seems that…",
+          "page": 135,
+          "nodeIds": [
+            "noun-clauses"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "It is an honour to do…",
+          "page": 66,
+          "nodeIds": [
+            "nonfinite"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "It is likely that…",
+          "page": 82,
+          "nodeIds": [
+            "noun-clauses"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "It is +形容词+that…",
+          "page": 195,
+          "nodeIds": [
+            "noun-clauses"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "It is +形容词+(for sb) to do…",
+          "page": 121,
+          "nodeIds": [
+            "nonfinite"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "It is impossible (for sb) to do…",
+          "page": 165,
+          "nodeIds": [
+            "nonfinite"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "It was the first time that…had done",
+          "page": 142,
+          "nodeIds": [
+            "tense"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "It is our responsibility to…",
+          "page": 178,
+          "nodeIds": [
+            "nonfinite"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "否定词+比较级+than",
+          "page": 77,
+          "nodeIds": [
+            "adjectives-adverbs"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "nothing better than…",
+          "page": 121,
+          "nodeIds": [
+            "adjectives-adverbs"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "There is nothing like…to do…",
+          "page": 183,
+          "nodeIds": [
+            "nonfinite"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "What if…?",
+          "page": 4,
+          "nodeIds": [
+            "adverbial"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "形容词或分词短语+完整句子",
+          "page": 147,
+          "nodeIds": [
+            "nonfinite"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "cannot wait to do…",
+          "page": 202,
+          "nodeIds": [
+            "nonfinite"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        },
+        {
+          "title": "How/What about doing…?",
+          "page": 5,
+          "nodeIds": [
+            "prepositions",
+            "nonfinite"
+          ],
+          "kind": "写作句型索引",
+          "works": []
+        }
+      ],
+      "note": "本节按目录记录写作句型，链接仅供复习相关语法；句型的写作用途、语境选择和完整写作训练尚未逐条补齐。"
+    },
+    {
+      "id": "english-10",
+      "title": "写作微技能与句型索引（续）",
+      "page": null,
+      "image": "英语-3.jpg",
+      "note": "本节按目录记录写作句型，链接仅供复习相关语法；句型的写作用途、语境选择和完整写作训练尚未逐条补齐。",
+      "topics": [
+        {
+          "title": "书面表达5步法",
+          "page": 73,
+          "nodeIds": [
+            "sentence-parts"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "书面表达审题5考虑",
+          "page": 116,
+          "nodeIds": [
+            "sentence-parts"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "书面表达增加细节6招",
+          "page": 131,
+          "nodeIds": [
+            "relative",
+            "nonfinite"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "行文连贯3个技巧",
+          "page": 191,
+          "nodeIds": [
+            "coordination",
+            "adverbial"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "书面表达备考的5条建议",
+          "page": 197,
+          "nodeIds": [
+            "sentence-parts"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "取得高分10种复杂结构",
+          "page": 204,
+          "nodeIds": [
+            "relative",
+            "noun-clauses",
+            "nonfinite"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "名词短语作同位语",
+          "page": 25,
+          "nodeIds": [
+            "sentence-parts"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "find +宾语+宾补",
+          "page": 5,
+          "nodeIds": [
+            "sentence-parts"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "make +宾语+宾补",
+          "page": 60,
+          "nodeIds": [
+            "sentence-parts"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "make it +形容词/名词+for sb to do",
+          "page": null,
+          "nodeIds": [
+            "pronouns",
+            "nonfinite"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "have/get sth done",
+          "page": null,
+          "nodeIds": [
+            "nonfinite"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "The secret to sth is…",
+          "page": null,
+          "nodeIds": [
+            "prepositions",
+            "sentence-parts"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "The first and most important…is…",
+          "page": null,
+          "nodeIds": [
+            "sentence-parts"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "one’s aim is to do…",
+          "page": null,
+          "nodeIds": [
+            "nonfinite"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "one of the most effective ways…",
+          "page": null,
+          "nodeIds": [
+            "nonfinite",
+            "adjectives-adverbs"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "there be…",
+          "page": 208,
+          "nodeIds": [
+            "sentence-parts"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "There is an urgent need to do…",
+          "page": 32,
+          "nodeIds": [
+            "nonfinite"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "with the objective of doing…",
+          "page": 101,
+          "nodeIds": [
+            "prepositions",
+            "nonfinite"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "given that…",
+          "page": 129,
+          "nodeIds": [
+            "adverbial"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "with +宾语+宾补",
+          "page": 153,
+          "nodeIds": [
+            "nonfinite"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "动作链：动词A、B and C",
+          "page": 44,
+          "nodeIds": [
+            "coordination"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "On the one hand…On the other hand…",
+          "page": 107,
+          "nodeIds": [
+            "coordination"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "Some…others…",
+          "page": 189,
+          "nodeIds": [
+            "pronouns"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "was/were doing…when…did…",
+          "page": 214,
+          "nodeIds": [
+            "tense",
+            "adverbial"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "be done与have/has been done",
+          "page": 121,
+          "nodeIds": [
+            "passive",
+            "tense"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "动名词短语作主语",
+          "page": 11,
+          "nodeIds": [
+            "nonfinite"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "现在分词短语作状语",
+          "page": null,
+          "nodeIds": [
+            "nonfinite"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "现在分词短语作定语",
+          "page": 121,
+          "nodeIds": [
+            "nonfinite"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "过去分词短语作状语",
+          "page": 66,
+          "nodeIds": [
+            "nonfinite"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "过去分词作伴随状语",
+          "page": 88,
+          "nodeIds": [
+            "nonfinite"
+          ],
+          "kind": "写作索引",
+          "works": []
+        },
+        {
+          "title": "the first +名词+to do",
+          "page": 77,
+          "nodeIds": [
+            "nonfinite"
+          ],
+          "kind": "写作索引",
+          "works": []
+        }
+      ]
+    }
+  ]
+}

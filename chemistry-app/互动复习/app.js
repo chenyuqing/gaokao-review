@@ -57,7 +57,7 @@ function home(){
     (overdue>n?' · 另有 '+(overdue-n)+' 题到期':'')+'</p>'+
     '<button data-daily class="start">'+(due.length?'开始复习　→':'查看题库　↓')+'</button></div></section>';
   const groups=categories.map((name,i)=>
-    '<button class="row" data-group="'+i+'"><span class="tagicon" aria-hidden="true">'+categoryIcons[i]+'</span>'+
+    '<button class="row" data-group="'+i+'"><span class="tagicon" aria-hidden="true">'+(categoryIcons[i]||'▤')+'</span>'+
     '<span class="label">'+esc(name)+'</span><span class="num">'+cards.filter(c=>c.group===name).length+' 题</span><span class="chev">›</span></button>'
   ).join("");
   show("home",mast(date,"化学复习",["06","C"])+
@@ -66,7 +66,7 @@ function home(){
     '<div class="group-list">'+groups+'</div>'+resources(galleryLink()+equationLink())+
     (persistError?'<p class="fine spacer">'+esc(persistError)+'</p>':''));
 }
-function library(i){const g=categories[i];origin=i;show("list",'<div class="top"><button class="back" data-go="home">‹　复习首页</button></div>'+mast('题库',g,[categoryIcons[i],'·'])+cards.filter(c=>c.group===g).map(c=>'<button class="row listrow" data-card="'+c.id+'"><span class="label"><span class="fine">'+c.id+'</span>'+esc(c.name)+'</span>›</button>').join(""))}
+function library(i){const g=categories[i];origin=i;show("list",'<div class="top"><button class="back" data-go="home">‹　复习首页</button></div>'+mast('题库',g,[(categoryIcons[i]||'▤'),'·'])+cards.filter(c=>c.group===g).map(c=>'<button class="row listrow" data-card="'+c.id+'"><span class="label"><span class="fine">'+c.id+'</span>'+esc(c.name)+'</span>›</button>').join(""))}
 function start(items,pos=0){
   queue=items;
   index=pos;
@@ -130,7 +130,8 @@ function review(revealed){
     body+='<div class="actions"><button data-reveal class="primary">查看答案</button></div>';
   }else{
     body='<div class="eyebrow">答案解析</div>'+(special?'<div class="paper"><h2>先氧化，再调 pH</h2><p class="formula">2.8 ≤ pH &lt; 7.4</p><div class="interval"></div><div class="endpoints"><span>2.8</span><span>7.4</span></div></div><div class="reason"><h3>先除铁</h3><p>Fe²⁺ 氧化为 Fe³⁺ 后，pH 达到 2.8 即可使 Fe³⁺ 沉淀完全。</p><hr><h3>再保钴</h3><p>pH 低于 7.4 时，Co²⁺ 留在溶液中。</p></div>':'<h1 class="question">'+esc(c.name)+'</h1><div class="paper bigpara">'+esc(c.a)+'</div>') +sourceLinks(c.id);
-    body+=cardTeachingNote(c)+activityLinks(c.id)+resources(pastPapers(unitsByCard.get(c.id).topic));
+    const unit=unitsByCard.get(c.id);
+    body+=cardTeachingNote(c)+activityLinks(c.id)+(unit?resources(pastPapers(unit.topic)):'');
     body+=ChemChecks.link(c.id)+curveLink+(ratedCards.has(c.id)
       ? '<div class="actions"><p class="fine">本轮已自评 · '+esc(labels[records[c.id]?.last]||"已记录")+'</p><button class="primary" data-continue-round>继续本轮</button></div>'
       : '<div class="actions"><h3>回想看答案前，你答出了多少？</h3><p class="fine">这是你的自评，用于安排卡片复习；独立检验另行记录。</p><div class="rate">'+buttons(labels,"rate")+'</div><p role="status" data-save-status></p></div>');

@@ -105,6 +105,540 @@ vocabulary.forEach((w,i)=>{const options=[w.meaning,...[1,5,9].map(n=>vocabulary
  '小小的成功带来了信心，与后文获得的成长相呼应。',
  '全文强调持续练习带来的进步，regular effort 意为持续的努力。'
 ][i],'上下文衔接'));
+
+// Grammar gaps identified in the supplied 2027 review-book contents.
+const textbookGrammar=[
+  {
+    "id": "sentence-parts",
+    "title": "词类、句子成分与基本句型",
+    "label": "找主干",
+    "tag": "找主干",
+    "intro": "先找主谓，再判定修饰与补充成分。",
+    "rules": [
+      "词类是词本身的类别，句子成分是它在具体句中的功能。",
+      "先识别谓语；主语、宾语可由名词短语或从句等充当。",
+      "系动词后常接表语，及物动词后常接宾语；定语修饰名词，状语补充时间、方式等信息。"
+    ],
+    "example": "The news made her happy.",
+    "translation": "这条消息使她高兴。",
+    "qids": [
+      "grammar-sentence-parts-1"
+    ],
+    "question": {
+      "id": "grammar-sentence-parts-1",
+      "skill": "grammar",
+      "unit": "sentence-parts",
+      "ask": "在 The news made her happy. 中，happy 是什么成分？",
+      "options": [
+        "宾语补足语",
+        "主语",
+        "谓语动词",
+        "宾语"
+      ],
+      "answer": 0,
+      "explanation": "her是宾语，happy说明宾语的状态，是宾语补足语。",
+      "tag": "找主干",
+      "source": "原创训练"
+    }
+  },
+  {
+    "id": "articles",
+    "title": "冠词：泛指、特指与零冠词",
+    "label": "限定范围",
+    "tag": "限定范围",
+    "intro": "根据名词可数性和语境确定限定。",
+    "rules": [
+      "首次提及的单数可数名词常用a/an；特指或双方明确对象常用the。",
+      "a/an按后接语音选择，不是只看首字母。",
+      "抽象、物质名词泛指时常不用冠词；特指时仍可能用the。"
+    ],
+    "example": "She is an honest student.",
+    "translation": "她是一位诚实的学生。",
+    "qids": [
+      "grammar-articles-1"
+    ],
+    "question": {
+      "id": "grammar-articles-1",
+      "skill": "grammar",
+      "unit": "articles",
+      "ask": "She is ___ honest student.",
+      "options": [
+        "a",
+        "an",
+        "the only",
+        "/"
+      ],
+      "answer": 1,
+      "explanation": "honest以元音音素开头，泛指单数可数名词用an。",
+      "tag": "限定范围",
+      "source": "原创训练"
+    }
+  },
+  {
+    "id": "nouns",
+    "title": "名词：可数性与数",
+    "label": "判断单位",
+    "tag": "判断单位",
+    "intro": "同一名词在不同语境中可有不同可数性。",
+    "rules": [
+      "不可数名词通常不直接加复数词尾，也不直接与a/an连用。",
+      "用a piece of advice等量词结构计数；复数加在piece上。",
+      "名词作定语时常用单数，但sports等固定搭配需单独记忆。"
+    ],
+    "example": "Could you give me two pieces of advice?",
+    "translation": "你能给我两条建议吗？",
+    "qids": [
+      "grammar-nouns-1"
+    ],
+    "question": {
+      "id": "grammar-nouns-1",
+      "skill": "grammar",
+      "unit": "nouns",
+      "ask": "Could you give me ___?",
+      "options": [
+        "two advices",
+        "two pieces of advice",
+        "an advice",
+        "two piece of advice"
+      ],
+      "answer": 1,
+      "explanation": "advice通常不可数，用pieces of表示数量。",
+      "tag": "判断单位",
+      "source": "原创训练"
+    }
+  },
+  {
+    "id": "pronouns",
+    "title": "代词：指代、格与一致",
+    "label": "找指代",
+    "tag": "找指代",
+    "intro": "先找到代词指向的对象，再判断在句中的成分。",
+    "rules": [
+      "主语位置用主格，动词或介词后常用宾格。",
+      "反身代词常指回同一小句的主语，也可用于强调。",
+      "it可指代已知事物，也可作形式主语或形式宾语。"
+    ],
+    "example": "Tom taught himself to cook.",
+    "translation": "汤姆自学了做饭。",
+    "qids": [
+      "grammar-pronouns-1"
+    ],
+    "question": {
+      "id": "grammar-pronouns-1",
+      "skill": "grammar",
+      "unit": "pronouns",
+      "ask": "Tom taught ___ to cook.（汤姆自学做饭）",
+      "options": [
+        "himself",
+        "herself",
+        "themselves",
+        "myself"
+      ],
+      "answer": 0,
+      "explanation": "Tom是第三人称男性单数，动作指向他自己，反身代词应为himself。",
+      "tag": "找指代",
+      "source": "原创训练"
+    }
+  },
+  {
+    "id": "prepositions",
+    "title": "介词：关系与搭配",
+    "label": "看结构",
+    "tag": "看结构",
+    "intro": "先判断介词表达的关系，再核对固定搭配。",
+    "rules": [
+      "介词后常接名词、代词或动名词。",
+      "to有时是不定式标志，有时是介词；look forward to中的to是介词。",
+      "不要仅按中文逐词选介词，应连同动词、形容词或名词搭配记忆。"
+    ],
+    "example": "We look forward to meeting you.",
+    "translation": "我们期待与你见面。",
+    "qids": [
+      "grammar-prepositions-1"
+    ],
+    "question": {
+      "id": "grammar-prepositions-1",
+      "skill": "grammar",
+      "unit": "prepositions",
+      "ask": "We look forward to ___ you.",
+      "options": [
+        "meet",
+        "meeting",
+        "met",
+        "be met"
+      ],
+      "answer": 1,
+      "explanation": "look forward to中的to是介词，后接动名词。",
+      "tag": "看结构",
+      "source": "原创训练"
+    }
+  },
+  {
+    "id": "adjectives-adverbs",
+    "title": "形容词与副词：修饰谁",
+    "label": "看修饰对象",
+    "tag": "看修饰对象",
+    "intro": "修饰名词或作表语常用形容词，修饰动作常用副词。",
+    "rules": [
+      "系动词后可用形容词作表语，如feel happy。",
+      "比较级需要明确比较对象和范围，than前后应可比。",
+      "并非所有副词都有-ly，friendly等以-ly结尾的词反而常是形容词。"
+    ],
+    "example": "She answered the question carefully.",
+    "translation": "她仔细地回答了问题。",
+    "qids": [
+      "grammar-adjectives-adverbs-1"
+    ],
+    "question": {
+      "id": "grammar-adjectives-adverbs-1",
+      "skill": "grammar",
+      "unit": "adjectives-adverbs",
+      "ask": "She answered the question ___.",
+      "options": [
+        "careful",
+        "carefully",
+        "care",
+        "caring"
+      ],
+      "answer": 1,
+      "explanation": "空格修饰answered这一动作，用副词carefully。",
+      "tag": "看修饰对象",
+      "source": "原创训练"
+    }
+  },
+  {
+    "id": "modals",
+    "title": "情态动词：能力、义务与推测",
+    "label": "判断语气",
+    "tag": "判断语气",
+    "intro": "结合肯定、否定、时间和语境判断语气强弱。",
+    "rules": [
+      "情态动词后接动词原形；完成式可表达对过去的推测或评价。",
+      "must表示必须或较强推测；must not常表示禁止。",
+      "need not表示没有必要，不等于must not。"
+    ],
+    "example": "You need not bring food; lunch is provided.",
+    "translation": "你不必带食物；这里提供午餐。",
+    "qids": [
+      "grammar-modals-1"
+    ],
+    "question": {
+      "id": "grammar-modals-1",
+      "skill": "grammar",
+      "unit": "modals",
+      "ask": "午餐已提供。You ___ bring food.（不必）",
+      "options": [
+        "must not",
+        "need not",
+        "cannot",
+        "should not have"
+      ],
+      "answer": 1,
+      "explanation": "不必是need not；must not表示禁止，语义不同。",
+      "tag": "判断语气",
+      "source": "原创训练"
+    }
+  },
+  {
+    "id": "agreement",
+    "title": "主谓一致：找中心词",
+    "label": "找真正主语",
+    "tag": "找真正主语",
+    "intro": "修饰语的单复数不能代替主语中心词。",
+    "rules": [
+      "第三人称单数主语在一般现在时常要求谓语相应变化。",
+      "with、together with等附加成分通常不改变主语中心词的数。",
+      "either…or等结构和集合名词需结合具体结构、意义及用法判断。"
+    ],
+    "example": "The teacher, together with two students, is here.",
+    "translation": "老师和两名学生一起在这里。",
+    "qids": [
+      "grammar-agreement-1"
+    ],
+    "question": {
+      "id": "grammar-agreement-1",
+      "skill": "grammar",
+      "unit": "agreement",
+      "ask": "The teacher, together with two students, ___ here.",
+      "options": [
+        "is",
+        "are",
+        "be",
+        "were being"
+      ],
+      "answer": 0,
+      "explanation": "主语中心词是单数teacher，together with短语不改变它的数。",
+      "tag": "找真正主语",
+      "source": "原创训练"
+    }
+  },
+  {
+    "id": "subjunctive",
+    "title": "虚拟语气：与事实的距离",
+    "label": "辨别假设",
+    "tag": "辨别假设",
+    "intro": "先判断真实条件还是与现实相反的假设。",
+    "rules": [
+      "与现在事实相反的条件句常用if +过去式，主句would/could/might +动词原形。",
+      "与过去事实相反常用if +had done，主句would/could/might have done。",
+      "wish后的形式根据所遗憾的时间判断，不机械套用主句时态。"
+    ],
+    "example": "If I were you, I would check the evidence.",
+    "translation": "如果我是你，我会核对证据。",
+    "qids": [
+      "grammar-subjunctive-1"
+    ],
+    "question": {
+      "id": "grammar-subjunctive-1",
+      "skill": "grammar",
+      "unit": "subjunctive",
+      "ask": "If I ___ you, I would check the evidence.",
+      "options": [
+        "were",
+        "am",
+        "will be",
+        "have been"
+      ],
+      "answer": 0,
+      "explanation": "说话者不可能是对方，这是与现在事实相反的假设，if从句常用were。",
+      "tag": "辨别假设",
+      "source": "原创训练"
+    }
+  },
+  {
+    "id": "coordination",
+    "title": "并列连词：关系决定选择",
+    "label": "判断逻辑",
+    "tag": "判断逻辑",
+    "intro": "先读两个分句的关系，再选连接词。",
+    "rules": [
+      "and常表并列或顺承，but表转折，or可表选择或警告后果。",
+      "同一结构不要机械叠用because与so、although与but。",
+      "并列成分要注意语法形式和逻辑层次相称。"
+    ],
+    "example": "It was raining, but they continued working.",
+    "translation": "虽然下雨，他们仍继续工作。",
+    "qids": [
+      "grammar-coordination-1"
+    ],
+    "question": {
+      "id": "grammar-coordination-1",
+      "skill": "grammar",
+      "unit": "coordination",
+      "ask": "It was raining, ___ they continued working.",
+      "options": [
+        "but",
+        "because",
+        "unless",
+        "so that"
+      ],
+      "answer": 0,
+      "explanation": "前句说明下雨，后句却继续工作，两个分句构成转折关系，应选but。",
+      "tag": "判断逻辑",
+      "source": "原创训练"
+    }
+  },
+  {
+    "id": "adverbial",
+    "title": "状语从句：时间、条件与让步",
+    "label": "识别关系",
+    "tag": "识别关系",
+    "intro": "从句解释何时、为何、在何条件下发生。",
+    "rules": [
+      "when、while等引导时间关系，because引导原因，if/unless引导条件。",
+      "although/even though表达让步；不能只见中文“虽然”就与but连用。",
+      "在常见将来时间或条件从句中用一般现在时表将来；要与名词性从句区分。"
+    ],
+    "example": "If it rains tomorrow, we will stay indoors.",
+    "translation": "如果明天下雨，我们将待在室内。",
+    "qids": [
+      "grammar-adverbial-1"
+    ],
+    "question": {
+      "id": "grammar-adverbial-1",
+      "skill": "grammar",
+      "unit": "adverbial",
+      "ask": "If it ___ tomorrow, we will stay indoors.",
+      "options": [
+        "rains",
+        "will rain",
+        "rained yesterday",
+        "has rained yesterday"
+      ],
+      "answer": 0,
+      "explanation": "这里是将来的条件从句，一般现在时表达将来。",
+      "tag": "识别关系",
+      "source": "原创训练"
+    }
+  },
+  {
+    "id": "noun-clauses",
+    "title": "名词性从句：缺不缺成分",
+    "label": "分析从句",
+    "tag": "分析从句",
+    "intro": "从句整体可作主语、宾语、表语或同位语。",
+    "rules": [
+      "that常只起连接作用；what既连接又在从句中作成分。",
+      "whether表达“是否”，不能用what代替。",
+      "名词性从句通常使用陈述语序，不能沿用直接问句倒装。"
+    ],
+    "example": "I do not know where he lives.",
+    "translation": "我不知道他住在哪里。",
+    "qids": [
+      "grammar-noun-clauses-1"
+    ],
+    "question": {
+      "id": "grammar-noun-clauses-1",
+      "skill": "grammar",
+      "unit": "noun-clauses",
+      "ask": "I do not know ___.",
+      "options": [
+        "where does he live",
+        "where he lives",
+        "where is he live",
+        "where he live does"
+      ],
+      "answer": 1,
+      "explanation": "宾语从句采用陈述语序：where + he + lives。",
+      "tag": "分析从句",
+      "source": "原创训练"
+    }
+  },
+  {
+    "id": "word-formation",
+    "title": "构词法：词性先行",
+    "label": "判断词槽",
+    "tag": "判断词槽",
+    "intro": "先看空格语法位置，再用前后缀或词形变化。",
+    "rules": [
+      "冠词或形容词后常需名词，但要结合完整结构。",
+      "副词可修饰动作、形容词或整句，不能见空就加-ly。",
+      "派生词义可能变化；词根提示不能替代语境和搭配。"
+    ],
+    "example": "Her explanation was clear.",
+    "translation": "她的解释很清楚。",
+    "qids": [
+      "grammar-word-formation-1"
+    ],
+    "question": {
+      "id": "grammar-word-formation-1",
+      "skill": "grammar",
+      "unit": "word-formation",
+      "ask": "Her ___ was clear.（explain）",
+      "options": [
+        "explanation",
+        "explainingly",
+        "explain",
+        "explained"
+      ],
+      "answer": 0,
+      "explanation": "形容词性物主代词her后、谓语was前需要名词作主语中心词。",
+      "tag": "判断词槽",
+      "source": "原创训练"
+    }
+  },
+  {
+    "id": "inversion",
+    "title": "倒装：触发词与助动词",
+    "label": "还原语序",
+    "tag": "还原语序",
+    "intro": "先识别倒装触发条件，再补对应时态的助动词。",
+    "rules": [
+      "否定或限制性状语置于句首时，主句常部分倒装。",
+      "部分倒装把助动词、情态动词或be放到主语前，实义动词不随意前置。",
+      "only修饰主语时不据此倒装。"
+    ],
+    "example": "Never have I seen such a clear sky.",
+    "translation": "我从未见过如此晴朗的天空。",
+    "qids": [
+      "grammar-inversion-1"
+    ],
+    "question": {
+      "id": "grammar-inversion-1",
+      "skill": "grammar",
+      "unit": "inversion",
+      "ask": "Never ___ such a clear sky.",
+      "options": [
+        "I have seen",
+        "have I seen",
+        "I seen have",
+        "seen I have"
+      ],
+      "answer": 1,
+      "explanation": "否定副词Never置于句首，完成时助动词have移到主语I前。",
+      "tag": "还原语序",
+      "source": "原创训练"
+    }
+  },
+  {
+    "id": "numbers",
+    "title": "数词与数量表达",
+    "label": "数与单位",
+    "tag": "数与单位",
+    "intro": "区分确切数量、概数、序数和比例。",
+    "rules": [
+      "确切数词后hundred、thousand常用单数形式。",
+      "概数用hundreds of、thousands of等结构。",
+      "分数与百分数作主语时，谓语往往根据of后的具体对象判断。"
+    ],
+    "example": "Hundreds of students joined the event.",
+    "translation": "数百名学生参加了活动。",
+    "qids": [
+      "grammar-numbers-1"
+    ],
+    "question": {
+      "id": "grammar-numbers-1",
+      "skill": "grammar",
+      "unit": "numbers",
+      "ask": "___ students joined the event.（数百名）",
+      "options": [
+        "Hundreds of",
+        "Three hundreds of",
+        "Hundred of",
+        "Hundreds"
+      ],
+      "answer": 0,
+      "explanation": "概数用hundreds of；确数可用three hundred students。",
+      "tag": "数与单位",
+      "source": "原创训练"
+    }
+  },
+  {
+    "id": "emphasis",
+    "title": "强调句：还原后检验",
+    "label": "去框架",
+    "tag": "去框架",
+    "intro": "去掉强调结构后，原句应恢复合理的语法关系。",
+    "rules": [
+      "常见结构为It is/was +被强调部分+that/who +其余部分。",
+      "强调时间状语也用that连接，不能只因时间就改成when。",
+      "不要把所有It is…that都判为强调句，还需检查是否为主语从句结构。"
+    ],
+    "example": "It was yesterday that she arrived.",
+    "translation": "她正是昨天到达的。",
+    "qids": [
+      "grammar-emphasis-1"
+    ],
+    "question": {
+      "id": "grammar-emphasis-1",
+      "skill": "grammar",
+      "unit": "emphasis",
+      "ask": "It was yesterday ___ she arrived.",
+      "options": [
+        "that",
+        "when",
+        "where",
+        "which"
+      ],
+      "answer": 0,
+      "explanation": "去掉It was和that后为She arrived yesterday，强调的是时间状语。",
+      "tag": "去框架",
+      "source": "原创训练"
+    }
+  }
+];
+for(const {question,...lesson} of textbookGrammar){lesson.label=lesson.title.split("：")[0];grammar.push(lesson);questions.push(question);}
+
 // Paragraph numbers are one-based. Accept a directly supporting paragraph or both
 // supporting paragraphs for the main-idea question, but not unrelated additions.
 const readingEvidence={
@@ -119,5 +653,5 @@ const readingEvidence={
  'reading-birds-3':{sets:[[4]],note:'第4段 What has changed is the way I look at it 点明改变在于观察方式。',traps:['公园没有很大变化，未说面积变化。','变化的是 Leo 的上学路线，未说交通路线变化。','原文未比较社团数量。','']}
 };
 for(const q of questions.filter(q=>q.skill==='reading')){const e=readingEvidence[q.id];q.evidence={version:1,sets:e.sets,paragraphs:readings.find(r=>r.id===q.unit).paragraphs.length,note:e.note};q.distractors=e.traps;}
-return {version:'0.2.0',vocabulary,grammar,readings,listening,writing,cloze,questions,skills:[{id:'vocabulary',name:'词汇',icon:'book',color:'#00a587'},{id:'grammar',name:'语法',icon:'layers',color:'#3277fa'},{id:'reading',name:'阅读',icon:'read',color:'#9a69dc'},{id:'listening',name:'听力',icon:'headphones',color:'#eda83b'},{id:'cloze',name:'完形',icon:'puzzle',color:'#f18a52'}]};
+return {version:'0.4.0',vocabulary,grammar,readings,listening,writing,cloze,questions,skills:[{id:'vocabulary',name:'词汇',icon:'book',color:'#00a587'},{id:'grammar',name:'语法',icon:'layers',color:'#3277fa'},{id:'reading',name:'阅读',icon:'read',color:'#9a69dc'},{id:'listening',name:'听力',icon:'headphones',color:'#eda83b'},{id:'cloze',name:'完形',icon:'puzzle',color:'#f18a52'}]};
 });

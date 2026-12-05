@@ -12,11 +12,12 @@ parser = argparse.ArgumentParser()
 parser.add_argument("--sdk", type=Path, required=True)
 parser.add_argument("--packages", type=Path, required=True)
 parser.add_argument("--certificate-sha256", help="Optional expected release certificate fingerprint")
+parser.add_argument("--flavor", choices=("standard", "codex", "all"), default="standard", help="Release standard APK only by default; CLI is opt-in")
 args = parser.parse_args()
 root = Path(__file__).resolve().parent
 course = root.parent.parent
 tools = args.sdk.resolve() / "build-tools/35.0.0"
-files = "index.html style.css visual.css visual-model.js visual-ui.js content.js learning-content.js learning-model.js learning-ui.js mock-content.js mock-model.js mock-ui.js book.js book-text-index.js book-render.js book-text.js book-ui.js book-offline.js progress.js app.js ios.js tutor.js tutor-personas.js tutor-model.js tutor-render.js tutor-transport.js tutor-settings.js tutor-images.js tutor-images.css manifest.webmanifest".split()
+files = "index.html style.css visual.css visual-model.js visual-ui.js content.js textbook-data.js textbook-guide.js textbook-guide.css learning-content.js learning-model.js learning-ui.js mock-content.js mock-model.js mock-ui.js book.js book-text-index.js book-render.js book-text.js book-ui.js book-offline.js progress.js app.js ios.js tutor.js tutor-personas.js tutor-model.js tutor-render.js tutor-transport.js tutor-settings.js tutor-images.js tutor-images.css manifest.webmanifest".split()
 files += ["assets/icons/" + n for n in "gaokao-math-1024.png tutor-avatar.png tutor-avatar-female.png".split()]
 files += [str(p.relative_to(course)) for name in ("vendor", "book") for p in (course / name).rglob("*") if p.is_file() and not p.name.startswith(".")]
 shared = runpy.run_path(str(root.parents[2] / "chemistry-app/mobile/android/prepare-codex.py"))
@@ -29,10 +30,10 @@ def digest(file):
 
 report = []
 certificates = set()
-for flavor in ("standard", "codex"):
-    apk = args.packages / f"gaokao-math-0.7.0-{flavor}.apk"
+for flavor in (("standard", "codex") if args.flavor == "all" else (args.flavor,)):
+    apk = args.packages / f"gaokao-math-0.8.0-{flavor}.apk"
     metadata = subprocess.check_output([str(tools / "aapt"), "dump", "badging", str(apk)], text=True)
-    assert "name='cn.gaokao.math' versionCode='8' versionName='0.7.0'" in metadata
+    assert "name='cn.gaokao.math' versionCode='9' versionName='0.8.0'" in metadata
     assert "application-label:'高考数学'" in metadata and "sdkVersion:'26'" in metadata
     signature = subprocess.check_output([str(tools / "apksigner"), "verify", "--print-certs", str(apk)], text=True)
     cert = re.search(r"certificate SHA-256 digest: ([0-9a-f]+)", signature).group(1)

@@ -39,6 +39,26 @@ add('nuclear',[['剩余未衰变核数',String.raw`N=N_0\left(\frac12\right)^{t/
 add('measurement',[['力的单位',String.raw`1\,\mathrm N=1\,\mathrm{kg}\cdot\mathrm m/\mathrm s^2`],['功的单位',String.raw`1\,\mathrm J=1\,\mathrm N\cdot\mathrm m`],['电压的单位',String.raw`1\,\mathrm V=1\,\mathrm J/\mathrm C`]],[[String.raw`\mathrm N,\ \mathrm J`,'牛顿、焦耳','力、功的单位'],[String.raw`\mathrm V,\ \mathrm C`,'伏特、库仑','电压、电荷量的单位']],'这里正体字母表示单位，不能与变量 N（支持力或核数）、C（电容）混淆。量纲正确不等于物理规律一定正确。');
 add('motion-experiment',[['中间时刻的瞬时速度',String.raw`v_i=\frac{x_{i+1}-x_{i-1}}{2\Delta t}`],['相邻等时位移之差',String.raw`s_{i+1}-s_i=a(\Delta t)^2`]],[['x_i','第 i 个计数点的位置','m'],['s_i','第 i 段位移','m'],[String.raw`\Delta t`,'相邻计数点时间间隔','s'],['v_i','速度','m/s'],['a','加速度','m/s²']],'两式用于匀变速运动；注意位置 x 与每段位移 s 的区别，并将厘米换为米。');
 add('energy-experiment',[['减少的重力势能',String.raw`-\Delta E_{\mathrm p}=mg\Delta h`],['增加的动能',String.raw`\Delta E_{\mathrm k}=\frac12m(v_2^2-v_1^2)`],['比较测量结果',String.raw`mg\Delta h\approx\frac12m(v_2^2-v_1^2)`]],[['m','质量','kg'],['g','重力加速度大小','m/s²'],[String.raw`\Delta h`,'下降高度（正值）','m'],[String.raw`v_1,\ v_2`,'两位置的速率','m/s'],[String.raw`E_{\mathrm p},\ E_{\mathrm k}`,'重力势能、动能','J']],'用实际测得的速度比较，在误差范围内判断；有阻力时动能增量通常小于势能减少量。');
+add('equilibrium',[['共点力平衡',String.raw`\sum F_x=0,\qquad \sum F_y=0`],['静摩擦范围',String.raw`0\le f_{\mathrm s}\le f_{\mathrm{s,max}}`]],[[String.raw`F_x,F_y`,'同一对象各外力的分量','N'],[String.raw`f_{\mathrm s}`,'实际静摩擦力大小','N']],'质点静止或匀速时合力为零。一般刚体平衡还需检查力矩；静摩擦不是恒等于最大值。');
+add('spring',[['弹簧形变量',String.raw`\Delta x=L-L_0`],['弹力大小',String.raw`F=k|\Delta x|`]],[['L','实际长度','m'],['L_0','原长','m'],['k','劲度系数','N/m'],['F','弹力大小','N']],'在弹性限度内使用；长度先换成米，方向由恢复原长的趋势判断。');
+add('em-oscillation',[['电容器的电场能',String.raw`E_{\mathrm e}=\frac{Q^2}{2C}`],['线圈的磁场能',String.raw`E_{\mathrm m}=\frac12LI^2`],['理想LC周期',String.raw`T=2\pi\sqrt{LC}`]],[['Q','电容器电荷量','C'],['C','电容','F'],['L','电感','H'],['I','电流','A'],['T','周期','s']],'理想LC忽略电阻和辐射损耗；电荷为零时磁场能最大，不是总能量为零。');
+add('sensors',[['理想电源下串联分压',String.raw`U_1=\frac{ER_1}{R_1+R_2}`]],[['E','理想电源电动势','V'],['U_1','电阻R₁两端电压','V'],[String.raw`R_1,R_2`,'串联的两个电阻','Ω']],'先读传感元件特性再找输出端。改变测量位置可能改变输出电压的变化方向。');
+add('emf-experiment',[['路端电压与电流',String.raw`U=E-Ir`],['交换坐标后的关系',String.raw`I=\frac Er-\frac Ur`]],[['U','路端电压','V'],['E','电动势','V'],['I','电源电流','A'],['r','内阻','Ω']],'U对I图线的斜率为−r；I对U图线的斜率为−1/r（r>0）。实际实验另需分析电表接法的影响。');
+add('multimeter',[['欧姆挡读数',String.raw`R=R_{\text{刻度}}\times k`]],[['R','被测电阻','Ω'],[String.raw`R_{\text{刻度}}`,'表盘欧姆刻度对应值','Ω'],['k','所选倍率','无量纲']],'指针欧姆挡测量前断开外部电源，换倍率后重新短接调零。其他挡位不得沿用欧姆挡操作。');
+add('atomic-spectrum',[['发射光子的能量',String.raw`h\nu=E_{\text{高}}-E_{\text{低}}`]],[['h','普朗克常量','J·s'],[String.raw`\nu`,'光子频率','Hz'],[String.raw`E_{\text{高}},E_{\text{低}}`,'跃迁前后的原子能级','J（或统一使用eV）']],'光子能量为正的能级差；同一公式两侧单位统一。单个原子一次跃迁与大量原子的谱线统计不同。');
+
+add('binary-stars',[
+ ['共同圆心两侧的半径',String.raw`m_1r_1=m_2r_2,\qquad r_1+r_2=d`],
+ ['相互引力与各自向心力',String.raw`\frac{Gm_1m_2}{d^2}=m_1\omega^2r_1=m_2\omega^2r_2`],
+ ['圆轨道双星的共同周期',String.raw`T^2=\frac{4\pi^2d^3}{G(m_1+m_2)}`]
+ ],[[String.raw`m_1,m_2`,'两星质量','kg'],[String.raw`r_1,r_2`,'各自到共同圆心的距离','m'],['d','两星间距，不是各自轨道半径','m'],[String.raw`\omega`,'共同角速度','rad/s'],['T','共同周期','s'],['G','万有引力常量','N·m²/kg²']],'适用于孤立的理想圆轨道双星；引力式用两星间距d，向心力式用各自r。多星系统须重新分析受力。');
+add('orbit-transfer',[
+ ['只比较圆轨道的速率',String.raw`v_{\mathrm c}=\sqrt{\frac{GM}{r}}`],
+ ['圆轨道周期',String.raw`T^2=\frac{4\pi^2r^3}{GM}`],
+ ['任意位置的单位质量机械能',String.raw`\varepsilon=\frac{v^2}{2}-\frac{GM}{r}`],
+ ['圆轨道的单位质量机械能',String.raw`\varepsilon_{\mathrm c}=-\frac{GM}{2r}`]
+ ],[['G','万有引力常量','N·m²/kg²'],['M','中心天体质量','kg'],['r','到中心天体球心的距离','m'],[String.raw`v,v_{\mathrm c}`,'实际速率、当地圆轨道速率','m/s'],['T','圆轨道周期','s'],[String.raw`\varepsilon,\varepsilon_{\mathrm c}`,'单位质量机械能、圆轨道相应值','J/kg']],'引力势能在无穷远取零。关机后的理想滑行段机械能守恒；点火段有推力做功。r增大时圆轨道总能量升高（变得较不负），速率反而减小。');
+
 const escape=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cache=new Map();
 function math(tex,display=false){

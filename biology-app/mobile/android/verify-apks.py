@@ -12,6 +12,7 @@ parser = argparse.ArgumentParser()
 parser.add_argument("--sdk", type=Path, required=True)
 parser.add_argument("--packages", type=Path, required=True)
 parser.add_argument("--certificate-sha256", help="Optional expected release certificate fingerprint")
+parser.add_argument("--flavor", choices=("standard", "codex", "all"), default="standard", help="Release standard APK only by default; CLI is opt-in")
 args = parser.parse_args()
 root = Path(__file__).resolve().parent
 course = root.parent.parent
@@ -28,10 +29,10 @@ def digest(file):
 
 report = []
 certificates = set()
-for flavor in ("standard", "codex"):
-    apk = args.packages / f"gaokao-biology-0.1.4-{flavor}.apk"
+for flavor in (("standard", "codex") if args.flavor == "all" else (args.flavor,)):
+    apk = args.packages / f"gaokao-biology-0.2.0-{flavor}.apk"
     metadata = subprocess.check_output([str(tools / "aapt"), "dump", "badging", str(apk)], text=True)
-    assert "name='cn.gaokao.biology' versionCode='5' versionName='0.1.4'" in metadata
+    assert "name='cn.gaokao.biology' versionCode='7' versionName='0.2.0'" in metadata
     assert "application-label:'高考生物'" in metadata and "sdkVersion:'26'" in metadata
     signature = subprocess.check_output([str(tools / "apksigner"), "verify", "--print-certs", str(apk)], text=True)
     cert = re.search(r"certificate SHA-256 digest: ([0-9a-f]+)", signature).group(1)

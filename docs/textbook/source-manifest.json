@@ -1,0 +1,176 @@
+{
+  "reviewedAt": "2026-12-05",
+  "count": 34,
+  "files": [
+    {
+      "path": "contents-textbook/00-chinese/语文-0.jpg",
+      "bytes": 2042931,
+      "sha256": "3538b74694088a4f37e1d2e7ed58c925a85c8718ba61113633f9be5bb3b91989"
+    },
+    {
+      "path": "contents-textbook/00-chinese/语文-00.jpg",
+      "bytes": 9588428,
+      "sha256": "df8ebb1c2de6ec02a48c6d7810f7dc10edfc2c8a58ac7ba080267b11483f5347"
+    },
+    {
+      "path": "contents-textbook/00-chinese/语文-1.jpg",
+      "bytes": 2290056,
+      "sha256": "c9b1d0ca384a03b0c0a17f81101a9813151387ae1606c0456d198fe0f13c777f"
+    },
+    {
+      "path": "contents-textbook/00-chinese/语文-2.jpg",
+      "bytes": 2326316,
+      "sha256": "a0555f9a1aba0898f9218acd068730d2dfd54e81a5e4f14a2ac9dcbcb7cb094b"
+    },
+    {
+      "path": "contents-textbook/00-chinese/语文-3.jpg",
+      "bytes": 4402717,
+      "sha256": "4bf4bc65d4a5b8b3078c7a545cca601c52fb449b0f29cc0a655fcb0dc13b14b6"
+    },
+    {
+      "path": "contents-textbook/00-chinese/语文-4.jpg",
+      "bytes": 13057875,
+      "sha256": "21c91204f4c09601e82783830ea3ec0ab659485c2749e2e72a1c6b439c1d8fb9"
+    },
+    {
+      "path": "contents-textbook/02-math/数学-0.jpg",
+      "bytes": 186783,
+      "sha256": "397af63fed027180b1c3470d107c23235f5caa7a1703aa90fd04218fd33d194d"
+    },
+    {
+      "path": "contents-textbook/02-math/数学-00.jpg",
+      "bytes": 157373,
+      "sha256": "765d2d6405b94d293f0927d93990accb22decd1de6a08056820c5f2dd054ee8b"
+    },
+    {
+      "path": "contents-textbook/02-math/数学-1.jpg",
+      "bytes": 15081679,
+      "sha256": "74f9ac183477434cde5ade947c990e1d63f9ee31215128ccaaff8dee43ea97b6"
+    },
+    {
+      "path": "contents-textbook/02-math/数学-2.jpg",
+      "bytes": 11366097,
+      "sha256": "2ad5f0c4d4e3cd61744e93c44060c1d53a89dcec38710916e54c326ba8ff8855"
+    },
+    {
+      "path": "contents-textbook/02-math/数学-3.jpg",
+      "bytes": 13991182,
+      "sha256": "5f903883369d741368ed88814beb76b899bcc26b719ee3f63347f6208fe06655"
+    },
+    {
+      "path": "contents-textbook/03-english/英语-0.jpg",
+      "bytes": 12424610,
+      "sha256": "f5f0ce01e77a5297905f3f989cf3d05e6b9a996591f5fc23d531e41bb4b8805a"
+    },
+    {
+      "path": "contents-textbook/03-english/英语-00.jpg",
+      "bytes": 10491169,
+      "sha256": "6ebc1a544adab09e1e2e1c527c035185258d910a568bdeefe2e16907d4d7a34c"
+    },
+    {
+      "path": "contents-textbook/03-english/英语-1.jpg",
+      "bytes": 14134849,
+      "sha256": "6b115031e05efc4ff3dad9b79a8460db079f5d59dd24f65cbf3fe052d7e9fcfe"
+    },
+    {
+      "path": "contents-textbook/03-english/英语-2.jpg",
+      "bytes": 10878752,
+      "sha256": "845cf8aa2aa5fee1791d959476a45e1716bf1372c89d70296b0b34d6b74faa96"
+    },
+    {
+      "path": "contents-textbook/03-english/英语-3.jpg",
+      "bytes": 13981793,
+      "sha256": "138f939d2b7340f34beef589bbd719ec6ef9d388fb56fa92f65827fbc1293fc9"
+    },
+    {
+      "path": "contents-textbook/03-english/英语-4.jpg",
+      "bytes": 13753493,
+      "sha256": "8954182e794ca56748acc50df21e57ff0455aea5bffb9dc6874b0ab07a31427e"
+    },
+    {
+      "path": "contents-textbook/04-physics/物理-0.jpg",
+      "bytes": 11896908,
+      "sha256": "a0dedf41859ca051448cc6ae6cbe557a1d4831c97ebd6b94a02934b93982dd53"
+    },
+    {
+      "path": "contents-textbook/04-physics/物理-00.jpg",
+      "bytes": 10707156,
+      "sha256": "a13d44eafc6ced3f714a69b7dc9509e77317d8c472be3be2ed8398a2a3420689"
+    },
+    {
+      "path": "contents-textbook/04-physics/物理-1.jpg",
+      "bytes": 159847,
+      "sha256": "82d5fa25748b7efe43310b58187f0f0802d47abbbb4b551cbc03c09f465055cd"
+    },
+    {
+      "path": "contents-textbook/04-physics/物理-2.jpg",
+      "bytes": 164965,
+      "sha256": "de0cdf4c890135d67d64440110c0bbf6c58f1260f7a3a10b307a42451fdd1930"
+    },
+    {
+      "path": "contents-textbook/04-physics/物理-3.jpg",
+      "bytes": 167304,
+      "sha256": "ec13b4b2e6621fa275143da1a955b6cfee0925c0ab7c8b934d57383b707cd845"
+    },
+    {
+      "path": "contents-textbook/04-physics/物理-4.jpg",
+      "bytes": 160100,
+      "sha256": "9c826058913f664c741928b05b32cadcbe7b5f3adc98b64604698568c6441738"
+    },
+    {
+      "path": "contents-textbook/05-chemistry/化学-0.jpg",
+      "bytes": 144475,
+      "sha256": "016d374795012eb6f2ca70db19df904a92aeef931815ae7a133e915c3e34c37c"
+    },
+    {
+      "path": "contents-textbook/05-chemistry/化学-00.jpg",
+      "bytes": 132363,
+      "sha256": "c3006b0059470b0390514384568cf30029305921e4358e1ddfcb9b1f901264ac"
+    },
+    {
+      "path": "contents-textbook/05-chemistry/化学-1.jpg",
+      "bytes": 810280,
+      "sha256": "a01d6ec5d77e5683d08614ed4a7f778307b6ecae7dba6d09c5da4cd8947e1a56"
+    },
+    {
+      "path": "contents-textbook/05-chemistry/化学-2.jpg",
+      "bytes": 707194,
+      "sha256": "28e1bdf87744971b1c5a5a9d42f9b8934fe61b164dc981ea2b37357a995e8686"
+    },
+    {
+      "path": "contents-textbook/05-chemistry/化学-3.jpg",
+      "bytes": 741750,
+      "sha256": "9511ac6601fcc1faf29695f733716ee0c16c1a8d7fcc89366a8b79aa8d2ea2a5"
+    },
+    {
+      "path": "contents-textbook/06-biology/生物-0.jpg",
+      "bytes": 2267536,
+      "sha256": "7557001577d228ea582bd169b74d6b32bf3b948746c9a097b7ab05d1816acae4"
+    },
+    {
+      "path": "contents-textbook/06-biology/生物-00.jpg",
+      "bytes": 9227903,
+      "sha256": "ad9a16559c01f4e310b854a350617a96f293de6dd589f6682387a038a45c3853"
+    },
+    {
+      "path": "contents-textbook/06-biology/生物-1.jpg",
+      "bytes": 261626,
+      "sha256": "67b8c3a0a16529889ead0eec20988a711eaf2c0b0e035fdd8af9f2693f6434ad"
+    },
+    {
+      "path": "contents-textbook/06-biology/生物-2.jpg",
+      "bytes": 299288,
+      "sha256": "48b824a71e79b8ff12a3443aca87d81a4672712199248577a69246446d9cbc3f"
+    },
+    {
+      "path": "contents-textbook/06-biology/生物-3.jpg",
+      "bytes": 301772,
+      "sha256": "f4cd66bb5b5965b423470850f0425d4528d57969ed288dd507c0c037649624d5"
+    },
+    {
+      "path": "contents-textbook/06-biology/生物-4.jpg",
+      "bytes": 251574,
+      "sha256": "af5749820afa8d2af35fdb667551c5e14ba3dbd8473ee662f2fc2805fea6a185"
+    }
+  ]
+}

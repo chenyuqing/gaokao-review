@@ -1,4 +1,4 @@
-const CACHE_NAME = "gaokao-math-shell-v34";
+const CACHE_NAME = "gaokao-math-shell-v37";
 const APP_FILES = [
   "./",
   "index.html",
@@ -10,6 +10,9 @@ const APP_FILES = [
   "vendor/science-visual/THREE-LICENSE.txt",
   "content.js",
   "learning-content.js",
+  "textbook-data.js",
+  "textbook-guide.js",
+  "textbook-guide.css",
   "learning-model.js",
   "learning-ui.js",
   "mock-content.js",

@@ -2,7 +2,7 @@ const test=require('node:test'),assert=require('node:assert/strict');
 global.katex=require('../vendor/katex-0.19.1/katex.min.js');
 const F=require('../formulas.js'),C=require('../content.js'),M=require('../lab-model.js'),G=require('../lab-plots.js');
 const close=(a,b)=>assert(Math.abs(a-b)<1e-9,`${a} != ${b}`);
-test('all 32 method cards and symbols parse as trusted-off offline TeX',()=>{
+test('all method cards and symbols parse as trusted-off offline TeX',()=>{
  assert.deepEqual(Object.keys(F.catalog).sort(),C.nodes.map(n=>n.id).sort());
  for(const item of Object.values(F.catalog)){
   assert(item.rows.length&&item.symbols.length&&item.note);

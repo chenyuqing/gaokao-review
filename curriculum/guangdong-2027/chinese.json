@@ -6,7 +6,7 @@
   "region": "广东",
   "updatedAt": "2026-12-05",
   "status": "content-blueprint",
-  "coverage": "方法训练初稿；不是完整课标、官方考纲或已发布App",
+  "coverage": "依据用户复习书五册28单元目录建立篇目与方法索引；未据目录推定必背篇目清单。",
   "groups": [
     {
       "id": "information",
@@ -630,6 +630,64 @@
       "transferTask": "围绕新主题写带来源位置的比较短评",
       "status": "blueprint",
       "sourceMapping": "module-level; 2025 clause mapping pending"
+    },
+    {
+      "id": "drama",
+      "group": "literature",
+      "title": "戏剧：从台词与舞台说明读冲突",
+      "prerequisites": [
+        "character",
+        "structure"
+      ],
+      "cue": "目录中的《雷雨》《哈姆莱特》《玩偶之家》《茶馆》需要戏剧阅读方法。",
+      "method": [
+        "列出同场人物的目标与相互阻碍。",
+        "从称呼、重复、停顿和动作寻找潜台词的证据。",
+        "说明冲突如何推动人物关系和情节变化，不只贴性格标签。"
+      ],
+      "misconception": "把戏剧文本当成只有故事梗概的小说，或把舞台说明念成台词。",
+      "transferTask": "片段中写“乙沉默，手握得更紧”。分析这句时最合适的是？",
+      "status": "implemented",
+      "sourceMapping": "用户复习书目录：良知与悲悯；丰富心灵；时代镜像。关联主题而非逐字转载；官方2025课标条目对照仍待完成。"
+    },
+    {
+      "id": "logic-check",
+      "group": "information",
+      "title": "逻辑的力量：概念、判断与推理",
+      "prerequisites": [
+        "claim",
+        "scope",
+        "inference"
+      ],
+      "cue": "读论说文或议论文时检查结论是否真正由前提推出。",
+      "method": [
+        "标清概念在前后句的含义，避免偷换。",
+        "区分充分、必要与因果关系，寻找反例。",
+        "检查样本能否支持结论范围，以及是否忽视其他解释。"
+      ],
+      "misconception": "把“如果A则B”倒过来当作“有B一定有A”。",
+      "transferTask": "要反驳“所有读电子书的人都不做笔记”，最直接的证据是？",
+      "status": "implemented",
+      "sourceMapping": "用户复习书目录：逻辑的力量；理论的价值。关联主题而非逐字转载；官方2025课标条目对照仍待完成。"
+    },
+    {
+      "id": "prose-thread",
+      "group": "literature",
+      "title": "散文：景物、线索与情感层次",
+      "prerequisites": [
+        "structure",
+        "language-effect"
+      ],
+      "cue": "《故都的秋》《荷塘月色》《我与地坛》等篇目的复习要回到具体段落。",
+      "method": [
+        "找到反复出现的景物、事件或观察角度。",
+        "沿时间或空间变化追踪感受，用关键字词标出转折。",
+        "说明景物选择如何关联人物处境，避免统一套成“借景抒情”。"
+      ],
+      "misconception": "见“秋”就统一答悲伤，忽略语境。",
+      "transferTask": "另一篇文章也写雨，应直接沿用“由烦躁转安定”吗？",
+      "status": "implemented",
+      "sourceMapping": "用户复习书目录：自然情怀；时代镜像；至情至性。关联主题而非逐字转载；官方2025课标条目对照仍待完成。"
     }
   ],
   "sourceIds": [

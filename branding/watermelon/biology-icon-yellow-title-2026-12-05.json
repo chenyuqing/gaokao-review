@@ -1,0 +1,149 @@
+{
+  "source": "branding/watermelon/assets/biology-icon-yellow-title-2026-12-05.png",
+  "sourceSHA256": "3802a1729a49d548544a4a8705ad9cb7958c79f16709d304a919aaa6d6959380",
+  "webIosPixelsEqual": true,
+  "resources": [
+    {
+      "path": "biology-app/assets/icons/biology-192.png",
+      "size": [
+        192,
+        192
+      ],
+      "opaque": true
+    },
+    {
+      "path": "biology-app/assets/icons/biology-512.png",
+      "size": [
+        512,
+        512
+      ],
+      "opaque": true
+    },
+    {
+      "path": "biology-app/assets/icons/biology-1024.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "opaque": true
+    },
+    {
+      "path": "biology-app/mobile/android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
+      "size": [
+        48,
+        48
+      ],
+      "opaque": true
+    },
+    {
+      "path": "biology-app/mobile/android/app/src/main/res/drawable-mdpi/watermelon_foreground.png",
+      "size": [
+        108,
+        108
+      ],
+      "opaque": true
+    },
+    {
+      "path": "biology-app/mobile/android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "size": [
+        72,
+        72
+      ],
+      "opaque": true
+    },
+    {
+      "path": "biology-app/mobile/android/app/src/main/res/drawable-hdpi/watermelon_foreground.png",
+      "size": [
+        162,
+        162
+      ],
+      "opaque": true
+    },
+    {
+      "path": "biology-app/mobile/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "size": [
+        96,
+        96
+      ],
+      "opaque": true
+    },
+    {
+      "path": "biology-app/mobile/android/app/src/main/res/drawable-xhdpi/watermelon_foreground.png",
+      "size": [
+        216,
+        216
+      ],
+      "opaque": true
+    },
+    {
+      "path": "biology-app/mobile/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "size": [
+        144,
+        144
+      ],
+      "opaque": true
+    },
+    {
+      "path": "biology-app/mobile/android/app/src/main/res/drawable-xxhdpi/watermelon_foreground.png",
+      "size": [
+        324,
+        324
+      ],
+      "opaque": true
+    },
+    {
+      "path": "biology-app/mobile/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "size": [
+        192,
+        192
+      ],
+      "opaque": true
+    },
+    {
+      "path": "biology-app/mobile/android/app/src/main/res/drawable-xxxhdpi/watermelon_foreground.png",
+      "size": [
+        432,
+        432
+      ],
+      "opaque": true
+    }
+  ],
+  "preview": "branding/watermelon/assets/biology-icon-yellow-title-preview-2026-12-05.png",
+  "releasePublished": false,
+  "phoneInstalled": true,
+  "visualReview": {
+    "originalInspected": true,
+    "microscopeYellow": true,
+    "allFourTitleCharactersYellow": true,
+    "titleBrownOutline": true,
+    "titleCorrect": true,
+    "smallPreviews": [
+      120,
+      60
+    ],
+    "roundedAndCircularMasksInspected": true,
+    "deviceScreenshot": false
+  },
+  "iosInstallation": {
+    "subject": "biology",
+    "platform": "ios",
+    "version": "0.1.4",
+    "build": "6",
+    "bundle": "cn.gaokao.biology",
+    "displayName": "高考生物",
+    "signatureVerified": true,
+    "resourcesVerified": 98,
+    "testPluginsAbsent": true,
+    "compiledIcons": [
+      "AppIcon60x60@2x.png",
+      "AppIcon76x76@2x~ipad.png"
+    ],
+    "installedToIPhone": true,
+    "installedVersionConfirmed": true,
+    "launchConfirmed": true,
+    "processObserved": true,
+    "compiledIconVisuallyInspected": true,
+    "installMethod": "in-place update; no uninstall or data reset",
+    "fullTouchRegression": false
+  }
+}

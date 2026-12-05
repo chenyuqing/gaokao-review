@@ -3,7 +3,7 @@ const C=require('../content.js'),P=require('../progress.js'),M=require('../lab-m
 const START=1700000000000;
 function answer(s,id,mode,t,wrong=false,hint=false){const d=P.draft(s,id,mode,true),q=C.byQuestion[d.questionId];d.answer=q.answer;d.reason=wrong?(q.reasonAnswer+1)%q.reasons.length:q.reasonAnswer;d.hint=hint;return P.submit(s,id,mode,t);}
 test('curriculum graph and original exercises are internally valid',()=>{
- assert.equal(C.nodes.length,36);assert.equal(Object.keys(C.byQuestion).length,72);const ids=new Set();
+ assert.equal(C.nodes.length,50);assert.equal(Object.keys(C.byQuestion).length,100);const ids=new Set();
  function visit(id,stack=[]){assert(C.byId[id],id);assert(!stack.includes(id),'cycle '+id);C.byId[id].pre.forEach(p=>visit(p,[...stack,id]));}
  for(const n of C.nodes){assert(!ids.has(n.id));ids.add(n.id);assert(C.groups.some(g=>g.id===n.group));visit(n.id);assert.equal(n.checks.length,2);assert(n.steps.length>=3);for(const q of n.checks){assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.equal(q.reasons.length,3);assert(q.options[q.answer]);assert(q.reasons[q.reasonAnswer]);assert(q.solution.length>=2);}}
 });

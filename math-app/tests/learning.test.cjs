@@ -3,7 +3,7 @@ const C=require('../learning-content'),L=require('../learning-model'),P=require(
 const time=new Date('2026-12-04T12:00:00+08:00').getTime(),D=L.DAY;
 function answer(s,id,kind,correct,now,hint=false,effort='ok'){const d=L.draft(s,id,kind,true),q=C.byCheck[d.checkId];d.selected=correct?q.answer:(q.answer+1)%4;d.hint=hint;d.effort=effort;return L.submit(s,id,now);}
 test('method tree covers ten chapters and all 80 source lectures; dependencies form a DAG',()=>{
- assert.equal(C.nodes.length,35);assert.equal(new Set(C.nodes.map(n=>n.id)).size,35);assert.equal(new Set(C.nodes.map(n=>n.chapterId)).size,10);
+ assert.equal(C.nodes.length,43);assert.equal(new Set(C.nodes.map(n=>n.id)).size,43);assert.equal(new Set(C.nodes.map(n=>n.chapterId)).size,10);
  const context={};vm.createContext(context);vm.runInContext(fs.readFileSync(require.resolve('../book.js'),'utf8')+';globalThis.B=MathBook',context);
  const lectures=context.B.units.filter(u=>u.volumeId==='main'&&u.kind==='lecture');assert.equal(lectures.length,80);
  for(const u of lectures)assert.ok(C.nodes.some(n=>n.bookIds.includes(u.id)),u.id);
@@ -11,7 +11,7 @@ test('method tree covers ten chapters and all 80 source lectures; dependencies f
  C.nodes.forEach(n=>{visit(n.id);for(const id of [...n.related,...n.prerequisites])assert.ok(C.byId[id],id);for(const id of n.bookIds)assert.ok(context.B.unit(id),id);assert.equal(n.steps.length,3);assert.ok(n.why&&n.boundary&&n.recall&&n.explain);});
 });
 test('all original checks and variants have unique choices and strict mathematical rendering',()=>{
- assert.equal(Object.keys(C.byCheck).length,82);
+ assert.equal(Object.keys(C.byCheck).length,98);
  for(const q of Object.values(C.byCheck)){assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.ok(q.answer>=0&&q.answer<4);assert.doesNotThrow(()=>katex.renderToString(q.formula,{throwOnError:true,strict:'error'}),q.id);assert.ok(!/[\u0000-\u0008\u000b-\u001f]/.test(q.formula),q.id);}
 });
 test('worked derivations render and parameter boundaries agree',()=>{

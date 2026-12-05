@@ -1,0 +1,28 @@
+✔ six distinct scenarios cover three methods with justified answers (0.918334ms)
+✔ both judgment and reason are required and scored separately; submit is idempotent (2.30825ms)
+✔ unanswered variants come first and unfinished selections resume after reload (1.19225ms)
+✔ seen explanation and tutor help remain assisted across fresh variants and reload (0.132167ms)
+✔ 24 hour gaps and two distinct scenarios are needed; errors restart validation (0.145916ms)
+✔ recent explanation prevents delay credit even if previous answer was days ago (0.067542ms)
+✔ imports recompute correctness and preserve corrupt raw storage before any overwrite (0.343166ms)
+✔ failed recovery backup never overwrites corrupt source or old self-ratings (0.087916ms)
+✔ chemistry boundary and concentration calculations support the keyed answers (0.066416ms)
+✔ latest same-day retry does not claim another delayed success (0.091208ms)
+✔ web and native bundles include the two retrieval modules in dependency order (2.283709ms)
+✔ old question answer positions and versions are unchanged, preserving stored attempts and drafts (3.155792ms)
+✔ book indices cover the photographed top-level structure without fabricating missing word lists (8.260459ms)
+✔ every directory link resolves to shipped content and every photo reference exists (7.329875ms)
+✔ rendered catalogue has accessible search, correctly escaped text and native study actions (2.038833ms)
+✔ catalogue does not write mastery or local storage; reading uses existing app exposure paths (5.397292ms)
+✔ new mathematical answers match independently enumerated or computed results (0.074875ms)
+✔ new diagnostic exercises require a valid answer and a valid explanation (1.39525ms)
+✔ all seven index pages load the guide before app startup, and offline bundles include it (17.636666ms)
+✔ chemistry reveals every card, including textbook cards without a legacy teaching unit (10.533083ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 134.158375

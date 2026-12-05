@@ -22,6 +22,7 @@ function readSlideRoute(hash=location.hash) {
 }
 function sourceLinks(point) {
   const item=sourceFor(point);
+  if(item?.textbook)return '<section class="source-list"><h3>复习书对照</h3><p>'+esc(item.textbook.book)+' · 第 '+item.textbook.page+' 页</p><small>目录对应主题；本卡为原创归纳，不是教材原文。</small></section>';
   return '<section class="source-list" aria-label="对应 PPT"><h3>对应 PPT</h3>'+
     item.sources.map(({deck,span})=>'<a class="source-row" data-slide-link href="'+slideRoute(point,deck,pageNumbers(span)[0])+'"><span><strong>'+esc(courseware[deck].title)+'</strong><small>课件 '+deck+' · 第 '+esc(span)+' 页</small></span><b aria-hidden="true">›</b></a>').join("")+'</section>';
 }

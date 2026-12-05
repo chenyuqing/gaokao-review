@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-05",
+  "scope": "7 textbook expansion lessons; current local sources; no new app release or device installation",
+  "tests": {
+    "passed": 367,
+    "failed": 0,
+    "skipped": 0,
+    "command": "node --test tests/*.test.cjs math-app/tests/*.test.cjs physics-app/tests/*.test.cjs biology-app/tests/*.test.cjs chinese-app/tests/*.test.cjs english-app/tests/*.test.cjs english-vocab-app/tests/*.test.cjs chemistry-app/tests/*.test.cjs"
+  },
+  "curriculumNodesChecked": 85,
+  "rootJavaScriptSyntaxChecks": 136,
+  "sourcePhotoHashesChecked": 34,
+  "stagedAssets": {
+    "math": 3283,
+    "physics": 94,
+    "biology": 101
+  },
+  "browserViewport": {
+    "width": 390,
+    "height": 844
+  },
+  "sourceHashes": {
+    "math-app/learning-content.js": "c5321140723b1270f9b6d2d637ae1519215fe12cd4506ed0062fcb64274e545d",
+    "math-app/learning-ui.js": "3563a61323800b8d86e20538bf4b7667d94ae292cec8e9c7463e1b16d2e8a3cf",
+    "math-app/sw.js": "0ef3d0da4658bd7ab0d606de47fc48d1cf9a91a6f01d1f73293d7be9ab887ed6",
+    "physics-app/content.js": "45b06813c0eb29335fbaa490bd2a6567c50a8d713d1029925424ec79f572aec7",
+    "physics-app/formulas.js": "50f51053f0e596779cbe9d1e095e487113cdade2b0fdb6acff2a8ef0b30200f7",
+    "physics-app/sw.js": "a4e31e1004f1d869b2e2e6bd1a771cd58254c3c84da6cce5b68b5cac909e2cbc",
+    "biology-app/data/textbook-expansion.json": "9701f07fbeea3526596cffabb103a52fcafff1e05cfba4fe6e24cdb1033b919e",
+    "biology-app/foundations/textbook-expansion.json": "a2dcbe7269dd384e73b7e055010cb035093e2de110bdf3093814da37fe6cb728",
+    "biology-app/content.js": "da70fc98f8e1c92b77b7765412799bbd3641dde95d0d75b771bc8fccc908ee9a",
+    "biology-app/sw.js": "1af1fed21024afccff297e2bf43fe7a87e80ae1407296ab9e997465061624348",
+    "curriculum/guangdong-2027/biology.json": "8842ac74d3e358b0a275576c0147c2d8abb39fb9b22cdd655adeb2a232a2dfb6",
+    "shared/textbook-guide.js": "1561ede8b7f22ba5f07d51ab053af3c1185e7d5301d79fb87cdcac859dd782ba",
+    "shared/textbook-guide.css": "a09ef92ea6e841c416362e0b5d3d43cfb0cad01504641904118dd9a84a1cd374",
+    "tests/textbook-alignment.test.cjs": "f64e43abc32285265874f1ad3034d0380f0d9481d14f0d6d49aec9bd2577b2a6",
+    "tests/fixtures/pre-textbook-expansion-answer-keys.json": "66844356720f13808584004036f4357871e12d6a28be3f970a92c09c03006259",
+    "curriculum/textbook/biology.json": "a49facda06bfabb0122e7e3bc5d1d3cf8bae1ef8186bd93df95ab6e0ce4ed1d8",
+    "curriculum/textbook/chemistry.json": "b9c3f6b98c076525b1aecf3f5d4a74eea0062fcca155c017f9083a8f5d709737",
+    "curriculum/textbook/chinese.json": "3e36977d746bae63b1db51095a0519b8a74669f32905f893e39f57c0f4dd2b50",
+    "curriculum/textbook/english.json": "50d919c83f71b9c1d17998a8fca028283d5be996fbe4ece7d295b78aa50bfa82",
+    "curriculum/textbook/math.json": "3c131593d4be174eb9a25019ed498da0851355347a7c277b4f3091637fc0fc76",
+    "curriculum/textbook/physics.json": "4c0004478e800ffd7796bc745f88775c6a457d8ad87639bab50eff4360a5e827"
+  },
+  "artifacts": {
+    "math-browser.json": "ade11d578c9d3636bb9c32f63ab6906f834c57971c6b57f9b4c48f9a8c5af6cc",
+    "physics-browser.json": "52996fa4192e33137c15aab78e25319f427f38114cdacfd5f53ef39006944621",
+    "biology-browser.json": "e1796f72823b6997d7d8e655dd2d94adf9bec531f562359d4078945cfaa7beaf",
+    "offline-browser.json": "388c95c16ef9526ffe2e55c58d2960dd6571d94483a76e4539b0c56b6287f41e",
+    "browser-contact-sheet.jpg": "e000ea15ffacef60b4c35f2cc6f7e806179485ce2d739dc2a38cdf46fcd60912",
+    "biology-ecological-engineering-lesson.png": "acd79b403666413e9657df1803958ce4adb39cfe5cdf78131843414dd1da5395",
+    "biology-ecological-engineering-recall.png": "baecc51ae6f92aa23a55cef171faffe1c7ff5a06c4814c9ddd4450ee8d334633",
+    "biology-ecological-engineering-transfer.png": "320f431434b5c8f88c6820d25ffb2916136a909a97cb63e6e05ce68e1e2b2fe0",
+    "biology-photorespiration-pathways-lesson.png": "b00b58ccaf95ca8625ed438b723999f68502643e5e971f8db03ce06b60247195",
+    "biology-photorespiration-pathways-recall.png": "0a26d54df87289adf6e40210bbe89604de5d8105938fddc074555c8bfc826c6b",
+    "biology-photorespiration-pathways-transfer.png": "2773712c84568c5392936695b2def682620830077ddb4c08b6fd3c9379715525",
+    "math-cauchy-method.png": "c082cda9ed1154ef0e9b47fa7460bef2c3564f668068da65c1616819eff79567",
+    "math-cauchy-transfer.png": "4fa20dd23ddd6d7ac5545345b7e02acf66f0ec2933250d83ca667ecb6afde2b6",
+    "math-fibonacci-method.png": "5e0a8b13eab63ad20e9d693edd79a2a9f2a91233d3258b281580ff375c516a7f",
+    "math-fibonacci-transfer.png": "711f58cfeadd46cf1a6895a5a76233d7a784f9b0f01548622ddb7df9d789f1db",
+    "math-sphere-contact-method.png": "e03e55a48ca2c20d96c676c2b99564027e25610eec18163e1d70d3aaa395d8f1",
+    "math-sphere-contact-transfer.png": "1043a6d408aba300d6483165efbb4acedd71b744a954b0ed8a3b4a802f76345c",
+    "physics-binary-stars-basic.png": "79d605be5c3013f6d932f02dfd734e70d934520d5d8d4110bc01ddb2634065fb",
+    "physics-binary-stars-formulas.png": "d4067a94ebdde95cde701e55ea00fd24450f86f7a9fd8b3b8d9e34386a2ec16c",
+    "physics-orbit-transfer-basic.png": "c6227ba6dba8ec67a768ee05de05c5bfb98719e8f3dd32021967143ca1ed52a5",
+    "physics-orbit-transfer-formulas.png": "366204136d8b3beb791f4a0a3adab8e1a1526028380729616bfbaf25e9cb558a",
+    "regression-tests.txt": "91f85b0be5fbeee6730930a4b4e506ecb7d2323332ac6da9fa07f9f860d11ee6"
+  }
+}

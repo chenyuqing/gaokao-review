@@ -1,0 +1,716 @@
+{
+  "subject": "biology",
+  "title": "优化方案·高考总复习·生物学（新方案）",
+  "sourceDirectory": "contents-textbook/06-biology",
+  "reviewedAt": "2026-12-05",
+  "basis": "用户提供的复习书封面及目录照片，已逐页核对。页码指这本复习书，不是App内旧PDF的页码。",
+  "limitations": "53讲按10单元编排。相关讲解是原创归纳和方法关联，不等于已收录每讲全部内容。微专题单列为拓展；照片裁切处页码不作推测。",
+  "chapters": [
+    {
+      "id": "biology-01",
+      "title": "第一单元 组成细胞的分子",
+      "page": 1,
+      "image": "生物-1.jpg",
+      "topics": [
+        {
+          "title": "第1讲 走近细胞",
+          "page": 1,
+          "nodeIds": [
+            "cell-types"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第2讲 细胞中的无机物、糖类和脂质",
+          "page": 7,
+          "nodeIds": [
+            "chemical-basis",
+            "identification"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第3讲 蛋白质与核酸",
+          "page": 13,
+          "nodeIds": [
+            "protein",
+            "nucleic-acid"
+          ],
+          "kind": "目录专题",
+          "works": []
+        }
+      ]
+    },
+    {
+      "id": "biology-02",
+      "title": "第二单元 细胞的结构与物质运输",
+      "page": 20,
+      "image": "生物-1.jpg",
+      "topics": [
+        {
+          "title": "第4讲 细胞膜和细胞核",
+          "page": 20,
+          "nodeIds": [
+            "membrane",
+            "organelles"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第5讲 细胞器与生物膜系统",
+          "page": 26,
+          "nodeIds": [
+            "organelles"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第6讲 细胞的吸水和失水",
+          "page": 34,
+          "nodeIds": [
+            "osmosis"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第7讲 物质跨膜运输的方式",
+          "page": 39,
+          "nodeIds": [
+            "membrane"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "拓展：囊泡运输与主动运输类型",
+          "page": null,
+          "nodeIds": [
+            "organelles",
+            "membrane"
+          ],
+          "kind": "拓展",
+          "works": []
+        }
+      ]
+    },
+    {
+      "id": "biology-03",
+      "title": "第三单元 细胞的能量供应和利用",
+      "page": 44,
+      "image": "生物-1.jpg",
+      "topics": [
+        {
+          "title": "第8讲 酶",
+          "page": 44,
+          "nodeIds": [
+            "enzyme"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第9讲 ATP与细胞呼吸",
+          "page": 51,
+          "nodeIds": [
+            "atp",
+            "respiration"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第10讲 细胞呼吸的影响因素及应用",
+          "page": 58,
+          "nodeIds": [
+            "respiration-factors"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第11讲 光合色素与叶绿体结构",
+          "page": 63,
+          "nodeIds": [
+            "pigments",
+            "organelles"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第12讲 光合作用的原理",
+          "page": 68,
+          "nodeIds": [
+            "photosynthesis"
+          ],
+          "kind": "目录专题",
+          "works": [],
+          "image": "生物-2.jpg"
+        },
+        {
+          "title": "第13讲 光合作用的影响因素及应用",
+          "page": 76,
+          "nodeIds": [
+            "photosynthesis-factors"
+          ],
+          "kind": "目录专题",
+          "works": [],
+          "image": "生物-2.jpg"
+        },
+        {
+          "title": "拓展：电子传递链与光系统",
+          "page": 72,
+          "nodeIds": [
+            "photosynthesis",
+            "respiration"
+          ],
+          "kind": "拓展",
+          "works": [],
+          "image": "生物-2.jpg"
+        },
+        {
+          "title": "拓展：光呼吸与不同碳固定途径",
+          "page": 73,
+          "nodeIds": [
+            "photorespiration-pathways"
+          ],
+          "kind": "拓展",
+          "works": [],
+          "image": "生物-2.jpg",
+          "coverageNote": "区分光呼吸、C₃、典型C₄与CAM；本节作为复习书拓展训练，不据此认定必考。"
+        },
+        {
+          "title": "拓展：光合作用与呼吸综合",
+          "page": 83,
+          "nodeIds": [
+            "photosynthesis-factors",
+            "respiration-factors"
+          ],
+          "kind": "拓展",
+          "works": [],
+          "image": "生物-2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "biology-04",
+      "title": "第四单元 细胞的生命历程",
+      "page": 85,
+      "image": "生物-2.jpg",
+      "topics": [
+        {
+          "title": "第14讲 细胞增殖",
+          "page": 85,
+          "nodeIds": [
+            "mitosis"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第15讲 减数分裂和受精作用",
+          "page": 94,
+          "nodeIds": [
+            "meiosis"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第16讲 有丝分裂与减数分裂的比较",
+          "page": 99,
+          "nodeIds": [
+            "mitosis",
+            "meiosis"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第17讲 细胞分化、衰老和死亡",
+          "page": 104,
+          "nodeIds": [
+            "cell-life"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "拓展：细胞周期检查点",
+          "page": 92,
+          "nodeIds": [
+            "mitosis"
+          ],
+          "kind": "拓展",
+          "works": [],
+          "coverageNote": "现有链接讲有丝分裂和数量关系；检查点的分子调控机制尚未形成专讲。"
+        },
+        {
+          "title": "拓展：减数分裂与变异",
+          "page": 102,
+          "nodeIds": [
+            "meiosis",
+            "variation"
+          ],
+          "kind": "拓展",
+          "works": []
+        },
+        {
+          "title": "拓展：细胞死亡方式",
+          "page": 109,
+          "nodeIds": [
+            "cell-life"
+          ],
+          "kind": "拓展",
+          "works": []
+        }
+      ]
+    },
+    {
+      "id": "biology-05",
+      "title": "第五单元 遗传的基本规律",
+      "page": 111,
+      "image": "生物-2.jpg",
+      "topics": [
+        {
+          "title": "第18讲 分离定律",
+          "page": 111,
+          "nodeIds": [
+            "segregation"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第19讲 分离定律的重点题型",
+          "page": 116,
+          "nodeIds": [
+            "segregation"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第20讲 分离定律的特殊情况",
+          "page": 120,
+          "nodeIds": [
+            "segregation"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第21讲 自由组合定律",
+          "page": 124,
+          "nodeIds": [
+            "assortment"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第22讲 自由组合定律的特殊情况",
+          "page": 132,
+          "nodeIds": [
+            "assortment"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第23讲 基因在染色体上与伴性遗传",
+          "page": 135,
+          "nodeIds": [
+            "meiosis",
+            "pedigree"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第24讲 人类遗传病与系谱分析",
+          "page": 142,
+          "nodeIds": [
+            "pedigree"
+          ],
+          "kind": "目录专题",
+          "works": []
+        }
+      ]
+    },
+    {
+      "id": "biology-06",
+      "title": "第六单元 遗传的分子基础",
+      "page": 147,
+      "image": "生物-2.jpg",
+      "topics": [
+        {
+          "title": "第25讲 DNA是主要的遗传物质",
+          "page": 147,
+          "nodeIds": [
+            "dna-evidence"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第26讲 DNA结构、复制与基因",
+          "page": 153,
+          "nodeIds": [
+            "nucleic-acid",
+            "dna-replication"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第27讲 基因的表达",
+          "page": 159,
+          "nodeIds": [
+            "gene-expression"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第28讲 基因表达与性状",
+          "page": 163,
+          "nodeIds": [
+            "gene-expression",
+            "epigenetics"
+          ],
+          "kind": "目录专题",
+          "works": [],
+          "image": "生物-3.jpg"
+        },
+        {
+          "title": "拓展：基因表达调控",
+          "page": 168,
+          "nodeIds": [
+            "epigenetics"
+          ],
+          "kind": "拓展",
+          "works": [],
+          "image": "生物-3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "biology-07",
+      "title": "第七单元 生物的变异和进化",
+      "page": 170,
+      "image": "生物-3.jpg",
+      "topics": [
+        {
+          "title": "第29讲 基因突变与基因重组",
+          "page": 170,
+          "nodeIds": [
+            "variation"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第30讲 染色体变异",
+          "page": 176,
+          "nodeIds": [
+            "variation",
+            "meiosis"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第31讲 生物的进化",
+          "page": 183,
+          "nodeIds": [
+            "evolution"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "拓展：基因频率计算",
+          "page": 188,
+          "nodeIds": [
+            "evolution"
+          ],
+          "kind": "拓展",
+          "works": []
+        }
+      ]
+    },
+    {
+      "id": "biology-08",
+      "title": "第八单元 稳态与调节",
+      "page": 190,
+      "image": "生物-3.jpg",
+      "topics": [
+        {
+          "title": "第32讲 人体的内环境与稳态",
+          "page": 190,
+          "nodeIds": [
+            "feedback"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第33讲 神经调节的结构基础和反射",
+          "page": 195,
+          "nodeIds": [
+            "neural-humoral"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第34讲 神经冲动、分级调节与高级功能",
+          "page": 201,
+          "nodeIds": [
+            "neural-signal",
+            "neural-humoral"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第35讲 激素与内分泌系统",
+          "page": 209,
+          "nodeIds": [
+            "hormones"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第36讲 体液调节与神经调节的关系",
+          "page": 217,
+          "nodeIds": [
+            "hormones",
+            "feedback"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第37讲 免疫系统的组成和免疫过程",
+          "page": 222,
+          "nodeIds": [
+            "immunity"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第38讲 免疫失调与免疫学应用",
+          "page": 229,
+          "nodeIds": [
+            "immunity"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第39讲 植物生长素",
+          "page": 233,
+          "nodeIds": [
+            "plant-regulation"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第40讲 其他植物激素、调节剂和环境因素",
+          "page": 238,
+          "nodeIds": [
+            "plant-regulation"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "拓展：膜电位与离子分布",
+          "page": 208,
+          "nodeIds": [
+            "neural-signal"
+          ],
+          "kind": "拓展",
+          "works": []
+        }
+      ]
+    },
+    {
+      "id": "biology-09",
+      "title": "第九单元 生物与环境",
+      "page": 245,
+      "image": "生物-4.jpg",
+      "topics": [
+        {
+          "title": "第41讲 种群及其动态",
+          "page": 245,
+          "nodeIds": [
+            "population"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第42讲 群落及其演替",
+          "page": 254,
+          "nodeIds": [
+            "community"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第43讲 生态系统的结构和能量流动",
+          "page": 263,
+          "nodeIds": [
+            "energy-flow"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第44讲 物质循环、信息传递和稳定性",
+          "page": 271,
+          "nodeIds": [
+            "cycles-stability"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第45讲 人与环境",
+          "page": 280,
+          "nodeIds": [
+            "cycles-stability",
+            "biosafety"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "生态工程",
+          "page": 285,
+          "nodeIds": [
+            "ecological-engineering"
+          ],
+          "kind": "目录专题",
+          "works": [],
+          "coverageNote": "从循环、协调、整体、自生原理分析农场方案；包含环境承载与物质、能量的区别。"
+        }
+      ]
+    },
+    {
+      "id": "biology-10",
+      "title": "第十单元 生物技术与工程",
+      "page": 287,
+      "image": "生物-4.jpg",
+      "topics": [
+        {
+          "title": "第46讲 微生物培养技术",
+          "page": 287,
+          "nodeIds": [
+            "culture-fermentation",
+            "experiment-control"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第47讲 发酵工程",
+          "page": 295,
+          "nodeIds": [
+            "culture-fermentation"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第48讲 植物细胞工程",
+          "page": 299,
+          "nodeIds": [
+            "cell-engineering"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第49讲 动物细胞工程",
+          "page": 304,
+          "nodeIds": [
+            "cell-engineering"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第50讲 胚胎工程",
+          "page": 312,
+          "nodeIds": [
+            "embryo"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第51讲 基因工程工具与操作程序",
+          "page": 317,
+          "nodeIds": [
+            "gene-engineering"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第52讲 基因工程应用与蛋白质工程",
+          "page": 326,
+          "nodeIds": [
+            "protein-engineering",
+            "gene-engineering"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "第53讲 生物技术安全与伦理",
+          "page": 336,
+          "nodeIds": [
+            "biosafety"
+          ],
+          "kind": "目录专题",
+          "works": []
+        },
+        {
+          "title": "DNA粗提取、PCR与电泳",
+          "page": 330,
+          "nodeIds": [
+            "pcr"
+          ],
+          "kind": "目录专题",
+          "works": [],
+          "coverageNote": "现有链接讲PCR扩增和电泳证据；DNA粗提取的试剂、步骤与实验评价尚未单独讲解。"
+        },
+        {
+          "title": "拓展：基因编辑与PCR",
+          "page": 333,
+          "nodeIds": [
+            "pcr",
+            "gene-engineering"
+          ],
+          "kind": "拓展",
+          "works": [],
+          "coverageNote": "可复习PCR和基因工程基础；基因编辑机制与专门训练尚未收录。"
+        }
+      ]
+    }
+  ]
+}

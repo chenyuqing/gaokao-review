@@ -5,7 +5,7 @@ import sys
 from PIL import Image
 
 root = Path(__file__).resolve().parents[1]
-source = root.parent / 'branding/watermelon/assets/biology-icon-illo-2026-12-05.png'
+source = root.parent / 'branding/watermelon/assets/biology-icon-yellow-title-2026-12-05.png'
 image = Image.open(source).convert('RGB')
 if image.width != image.height:
     raise ValueError('The generated icon must be square; do not stretch it.')
