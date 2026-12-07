@@ -1,0 +1,26 @@
+[
+  {
+    "subject": "math",
+    "package": "cn.gaokao.math",
+    "version": "0.11.0",
+    "code": 14
+  },
+  {
+    "subject": "physics",
+    "package": "cn.gaokao.physics",
+    "version": "0.5.0",
+    "code": 7
+  },
+  {
+    "subject": "chemistry",
+    "package": "cn.gaokao.chemistry",
+    "version": "1.9",
+    "code": 15
+  },
+  {
+    "subject": "biology",
+    "package": "cn.gaokao.biology",
+    "version": "0.4.0",
+    "code": 10
+  }
+]

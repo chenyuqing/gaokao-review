@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "originalJournalEvents": 2,
+  "currentJournalEvents": 2,
+  "oldEventsByteIdentical": true,
+  "app": {
+    "version": "1.9",
+    "build": "15",
+    "platform": "Android"
+  }
+}

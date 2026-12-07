@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "host": "PryFox VM 0.5.1",
+  "deviceModel": "Pixel Tablet",
+  "androidVersion": "16",
+  "androidApi": 36,
+  "abi": "arm64-v8a",
+  "screen": "Physical size: 480x800",
+  "density": "Physical density: 240",
+  "cssViewportWidth": 320,
+  "webview": "Current WebView package (name, version): (com.android.webview, 140.0.7339.4)"
+}

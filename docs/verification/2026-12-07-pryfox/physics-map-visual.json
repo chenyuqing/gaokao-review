@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "width": 320,
+  "app": {
+    "version": "0.5.0",
+    "build": "7",
+    "platform": "Android"
+  },
+  "horizontalOverflow": false,
+  "testLearningChangesRestored": true
+}
