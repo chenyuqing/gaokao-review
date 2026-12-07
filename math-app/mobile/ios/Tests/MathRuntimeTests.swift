@@ -4,6 +4,122 @@ import WebKit
 @testable import MathReview
 
 @MainActor final class MathRuntimeTests: XCTestCase {
+    // Runs the shipped pages in an isolated store so a device check cannot alter learning history.
+    func testReviewedLearningMapsOffline() async throws {
+        let root = try XCTUnwrap(Bundle.main.resourceURL?.appendingPathComponent("Web"))
+        XCTAssertEqual(Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String, "0.11.0")
+        XCTAssertEqual(Bundle.main.infoDictionary?["CFBundleVersion"] as? String, "14")
+        let main = try await webView()
+        let original = try await main.evaluateJavaScript("JSON.stringify(JSON.parse(localStorage.getItem('gaokao-math-progress-v2')||'{}').learning||{})") as? String
+        let config = WKWebViewConfiguration()
+        config.websiteDataStore = .nonPersistent()
+        config.setURLSchemeHandler(LocalCourseware(root: root), forURLScheme: LocalCourseware.scheme)
+        let window = try XCTUnwrap(main.window)
+        let isolated = WKWebView(frame: window.bounds, configuration: config)
+        window.addSubview(isolated)
+        defer { isolated.removeFromSuperview() }
+        isolated.load(URLRequest(url: LocalCourseware.start))
+        var ready = false
+        for _ in 0..<200 {
+            if (try? await isolated.evaluateJavaScript("typeof MathLearningMaps==='object' && !!document.querySelector('[data-route=map]')")) as? Bool == true { ready = true; break }
+            try await Task.sleep(nanoseconds: 100_000_000)
+        }
+        XCTAssertTrue(ready)
+        print("Knowledge smoke: isolated page ready")
+        let result = try await isolated.callAsyncJavaScript("""
+          const click=s=>{const e=document.querySelector(s);if(!e)throw Error('Missing '+s);e.click();};
+          const select=id=>{const e=document.querySelector('#atlas-map-select');e.value=id;e.dispatchEvent(new Event('change',{bubbles:true}));};
+          click('[data-route="map"]');click('[data-action="learn-graph"]');
+          const before=JSON.parse(localStorage.getItem('gaokao-math-progress-v2')).learning.events.length;
+          const maps=MathLearningMaps.maps.length;
+          const unchanged=JSON.parse(localStorage.getItem('gaokao-math-progress-v2')).learning.events.length===before;
+          select('07');click('.atlas-node-list [data-id="map-07-amgm"]');window.scrollTo(0,0);
+          return {maps,unchanged,positions:Object.keys(MathLearningMaps.byNode).length,fit:document.documentElement.scrollWidth<=innerWidth+1};
+        """, arguments: [:], in: nil, contentWorld: .page)
+        let values = try XCTUnwrap(result as? [String: Any])
+        XCTAssertEqual(values["maps"] as? Int, 12)
+        print("Knowledge smoke: initial map rendered")
+        for mapID in ["00", "01", "02", "03a", "03b", "04a", "04b", "05a", "05b", "05c", "06", "07"] {
+            _ = try await isolated.evaluateJavaScript("{const e=document.querySelector('#atlas-map-select');e.value='\(mapID)';e.dispatchEvent(new Event('change',{bubbles:true}));}")
+            var decoded = false
+            for _ in 0..<100 {
+                if (try? await isolated.evaluateJavaScript("document.querySelector('.atlas-image').complete && document.querySelector('.atlas-image').naturalWidth===1792")) as? Bool == true { decoded = true; break }
+                try await Task.sleep(nanoseconds: 50_000_000)
+            }
+            XCTAssertTrue(decoded, mapID + " must decode from the bundle")
+        }
+        _ = try await isolated.evaluateJavaScript("document.querySelector('.atlas-node-list [data-id=\"map-07-amgm\"]').click()")
+        print("Knowledge smoke: 12 bundled images decoded")
+        XCTAssertEqual(values["positions"] as? Int, 99)
+        XCTAssertEqual(values["unchanged"] as? Bool, true)
+        XCTAssertEqual(values["fit"] as? Bool, true)
+        try await Task.sleep(nanoseconds: 300_000_000)
+        let mapShot = XCTAttachment(image: try await isolated.takeSnapshot(configuration: nil))
+        mapShot.name = "ios-learning-map-07"
+        mapShot.lifetime = .keepAlways
+        add(mapShot)
+        print("Knowledge smoke: map screenshot captured")
+        let example = try await isolated.callAsyncJavaScript("""
+          document.querySelector('[data-action="atlas-example"][data-id="worked-amgm-01"]').click();
+          const read=()=>JSON.parse(localStorage.getItem('gaokao-math-progress-v2')).learning;
+          const before=read().events.length;
+          document.querySelector('[data-action="atlas-reveal"]').click();
+          const exposure=read().events.length>before;
+          document.querySelector('.atlas-step-node').click();
+          const highlighted=document.querySelectorAll('.atlas-hotspot.step-linked').length>0;
+          document.querySelector('[data-action="atlas-resume-example"]').click();
+          const restored=document.querySelectorAll('.atlas-step').length===1;
+          window.scrollTo(0,0);
+          return {exposure,highlighted,restored,noMathErrors:!document.querySelector('.katex-error')};
+        """, arguments: [:], in: nil, contentWorld: .page)
+        let e = try XCTUnwrap(example as? [String: Bool])
+        for key in ["exposure", "highlighted", "restored", "noMathErrors"] { XCTAssertEqual(e[key], true, key) }
+        try await Task.sleep(nanoseconds: 300_000_000)
+        let exampleShot = XCTAttachment(image: try await isolated.takeSnapshot(configuration: nil))
+        exampleShot.name = "ios-learning-map-worked-example"
+        exampleShot.lifetime = .keepAlways
+        add(exampleShot)
+        print("Knowledge smoke: example checks finished")
+        let knowledge = try await isolated.callAsyncJavaScript("""
+          const click=s=>{const e=document.querySelector(s);if(!e)throw Error('Missing '+s);e.click();};
+          const read=()=>JSON.parse(localStorage.getItem('gaokao-math-progress-v2')).learning;
+          click('[data-route="map"]');if(document.querySelector('[data-action="atlas-close-example"]'))click('[data-action="atlas-close-example"]');click('[data-action="learn-tree"]');
+          const count=document.querySelectorAll('.knowledge-concept').length;
+          const before=read().events.filter(e=>e.type==='answer').length;
+          let lessons=0;
+          for(const id of ['unit-circle','parabola','fixed-geometry']){
+            click('.knowledge-concept [data-id="'+id+'"]');
+            const n=MathKnowledge.byId[id];
+            if(!document.querySelector('.knowledge-explain').textContent.includes(n.definition))throw Error('Wrong lesson '+id);
+            click('[data-action="knowledge-reveal"]');
+            click('[data-action="knowledge-option"][data-index="'+n.quiz.answer+'"]');click('[data-action="knowledge-submit"]');
+            if(document.querySelector('.learning-feedback.correct')&&!document.querySelector('.katex-error'))lessons++;
+            click('.back-button');
+          }
+          const noFakeMastery=read().events.filter(e=>e.type==='answer').length===before;
+          click('[data-action="learn-graph"]');
+          const unit=Object.values(MathLearningMaps.byNode).find(n=>n.conceptId==='unit-circle');
+          const select=document.querySelector('#atlas-map-select');select.value=unit.mapId;select.dispatchEvent(new Event('change',{bubbles:true}));
+          click('.atlas-node-list [data-id="'+unit.id+'"]');click('.knowledge-map-entry [data-action="knowledge-open"]');
+          const sameLesson=read().knowledge.id==='unit-circle';click('.back-button');
+          const returned=read().atlas.nodeId===unit.id&&document.querySelector('#screen').dataset.route==='map';
+          click('.knowledge-map-entry [data-action="knowledge-open"]');window.scrollTo(0,0);
+          return {count,lessons,noFakeMastery,sameLesson,returned,fit:document.documentElement.scrollWidth<=innerWidth+1};
+        """, arguments: [:], in: nil, contentWorld: .page)
+        print("Knowledge smoke: concept checks finished")
+        let k = try XCTUnwrap(knowledge as? [String: Any])
+        XCTAssertEqual(k["count"] as? Int, 84)
+        XCTAssertEqual(k["lessons"] as? Int, 3)
+        for key in ["noFakeMastery", "sameLesson", "returned", "fit"] { XCTAssertEqual(k[key] as? Bool, true, key) }
+        try await Task.sleep(nanoseconds: 300_000_000)
+        let knowledgeShot = XCTAttachment(image: try await isolated.takeSnapshot(configuration: nil))
+        knowledgeShot.name = "ios-knowledge-unit-circle"
+        knowledgeShot.lifetime = .keepAlways
+        add(knowledgeShot)
+        let after = try await main.evaluateJavaScript("JSON.stringify(JSON.parse(localStorage.getItem('gaokao-math-progress-v2')||'{}').learning||{})") as? String
+        XCTAssertEqual(after, original, "Isolated map checks must not change the student's learning data")
+    }
+
     private func webView() async throws -> WKWebView {
         func find(_ view: UIView) -> WKWebView? {
             if let web = view as? WKWebView { return web }

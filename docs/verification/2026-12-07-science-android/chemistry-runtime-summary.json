@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "cli": false,
+  "app": {
+    "version": "1.9",
+    "build": "15",
+    "platform": "Android"
+  },
+  "width": 412,
+  "checks": 1682,
+  "failures": [],
+  "upgradeFromPreviousRelease": true,
+  "reinstallPreservesLearning": true,
+  "preservedStorageKeys": 3,
+  "emulator": "Android API 35 arm64, dedicated Science_Release_API35",
+  "screenshot": "chemistry-study.png",
+  "subject": "chemistry",
+  "visualRecheck": {
+    "coldOpen": "PASS",
+    "afterAll19Maps": "PASS",
+    "paintWaitMs": 2500,
+    "screenshot": "chemistry-study.png"
+  }
+}

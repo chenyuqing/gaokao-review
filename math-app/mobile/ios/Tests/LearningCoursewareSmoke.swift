@@ -41,7 +41,9 @@ final class LearningCoursewareSmoke: NSObject, WKNavigationDelegate {
         webView.callAsyncJavaScript(script, arguments: ["expectedWidth": width], in: nil, in: .page) { result in
             switch result {
             case .success(let value): self.results.append(value as? [String: Any] ?? ["failures": ["No result"]])
-            case .failure(let error): self.results.append(["failures": [error.localizedDescription]])
+            case .failure(let error):
+                let details = (error as NSError).userInfo["WKJavaScriptExceptionMessage"] as? String
+                self.results.append(["width": width, "failures": [details ?? error.localizedDescription]])
             }
             self.next()
         }

@@ -21,6 +21,7 @@ const Tutor = (() => {
   }
   function originFor(screen){
     if(screen==='question'||screen==='answer')return ()=>review(screen==='answer');
+    if(screen==='study')return ()=>ChemStudy.restore();
     if(screen==='home')return ()=>home();
     if(screen==='checks')return ()=>ChemChecks.restore();
     if(screen==='list')return ()=>library(origin);
@@ -58,6 +59,7 @@ const Tutor = (() => {
       if(['question','answer'].includes(oldSection)&&card)ChemChecks.cardExposure(card.id);
       context=visibleContext(oldSection,title);
       contextInfo=null;
+      if(oldSection==='study'){contextInfo=ChemStudy.context();context=contextInfo.text;if(!draft||draft===contextDraft)draft='请结合当前概念和条件，引导我理解这道小练。';contextDraft=draft;}
       if(oldSection==='checks'){contextInfo=ChemChecks.context();if(contextInfo){context=contextInfo.text;if(!draft||draft===contextDraft)draft='请先引导我判断关键条件，不直接给答案。';contextDraft=draft;}}
       if(['question','answer'].includes(oldSection)&&card){
         contextInfo=TutorContext.card(card,oldSection==='answer',context);

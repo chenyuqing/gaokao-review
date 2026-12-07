@@ -1,0 +1,2242 @@
+TAP version 13
+# Subtest: all method nodes have substantive offline foundation lessons, examples and recall criteria
+ok 1 - all method nodes have substantive offline foundation lessons, examples and recall criteria
+  ---
+  duration_ms: 2.0445
+  type: 'test'
+  ...
+# Subtest: generated content matches editable foundation sources
+ok 2 - generated content matches editable foundation sources
+  ---
+  duration_ms: 4.242292
+  type: 'test'
+  ...
+# Subtest: reading concepts does not create an answer, due task or method mastery
+ok 3 - reading concepts does not create an answer, due task or method mastery
+  ---
+  duration_ms: 1.619875
+  type: 'test'
+  ...
+# Subtest: recall requires a saved original and feedback before grading, and repeated submit is idempotent
+ok 4 - recall requires a saved original and feedback before grading, and repeated submit is idempotent
+  ---
+  duration_ms: 0.39175
+  type: 'test'
+  ...
+# Subtest: recalling after reading or consulting the tutor schedules consolidation, not independent recall
+ok 5 - recalling after reading or consulting the tutor schedules consolidation, not independent recall
+  ---
+  duration_ms: 0.109084
+  type: 'test'
+  ...
+# Subtest: cross-day independent recall extends 1,3,7 day schedule while immediate repeats never skip stages
+ok 6 - cross-day independent recall extends 1,3,7 day schedule while immediate repeats never skip stages
+  ---
+  duration_ms: 0.158625
+  type: 'test'
+  ...
+# Subtest: forgot and partial self-assessments reset interval with appropriate next review
+ok 7 - forgot and partial self-assessments reset interval with appropriate next review
+  ---
+  duration_ms: 2.921667
+  type: 'test'
+  ...
+# Subtest: reading again near due time prevents same-day feedback being treated as independent recall
+ok 8 - reading again near due time prevents same-day feedback being treated as independent recall
+  ---
+  duration_ms: 0.565375
+  type: 'test'
+  ...
+# Subtest: concept drafts are isolated per lesson and never replace method drafts
+ok 9 - concept drafts are isolated per lesson and never replace method drafts
+  ---
+  duration_ms: 1.243667
+  type: 'test'
+  ...
+# Subtest: old 0.1.1 progress imports without losing events, notes or method answers
+ok 10 - old 0.1.1 progress imports without losing events, notes or method answers
+  ---
+  duration_ms: 0.661542
+  type: 'test'
+  ...
+# Subtest: forged concept events and prototype lesson IDs cannot corrupt a restored record
+ok 11 - forged concept events and prototype lesson IDs cannot corrupt a restored record
+  ---
+  duration_ms: 0.165125
+  type: 'test'
+  ...
+# Subtest: reading a lesson while a recall draft exists marks that attempt as assisted
+ok 12 - reading a lesson while a recall draft exists marks that attempt as assisted
+  ---
+  duration_ms: 0.053542
+  type: 'test'
+  ...
+# Subtest: chromatid identities move continuously across all phase boundaries
+ok 13 - chromatid identities move continuously across all phase boundaries
+  ---
+  duration_ms: 1.478708
+  type: 'test'
+  ...
+# Subtest: sisters remain joined in division I, then move toward opposite division II poles
+ok 14 - sisters remain joined in division I, then move toward opposite division II poles
+  ---
+  duration_ms: 0.359166
+  type: 'test'
+  ...
+# Subtest: each final daughter gets one long and one short chromosome in both orientations
+ok 15 - each final daughter gets one long and one short chromosome in both orientations
+  ---
+  duration_ms: 0.442666
+  type: 'test'
+  ...
+# Subtest: replication creates a sister without adding a new centromere position
+ok 16 - replication creates a sister without adding a new centromere position
+  ---
+  duration_ms: 0.163125
+  type: 'test'
+  ...
+# Subtest: meiosis counts one selected cell, including anaphase II
+ok 17 - meiosis counts one selected cell, including anaphase II
+  ---
+  duration_ms: 1.339666
+  type: 'test'
+  ...
+# Subtest: gamete probabilities and Punnett combinations sum to one
+ok 18 - gamete probabilities and Punnett combinations sum to one
+  ---
+  duration_ms: 0.909083
+  type: 'test'
+  ...
+# Subtest: net photosynthesis, compensation and darkness preserve gross minus respiration
+ok 19 - net photosynthesis, compensation and darkness preserve gross minus respiration
+  ---
+  duration_ms: 0.152792
+  type: 'test'
+  ...
+# Subtest: expression drafts restore without claiming mastery
+ok 20 - expression drafts restore without claiming mastery
+  ---
+  duration_ms: 4.378292
+  type: 'test'
+  ...
+# Subtest: curriculum graph and original exercises are internally valid
+ok 21 - curriculum graph and original exercises are internally valid
+  ---
+  duration_ms: 1.086792
+  type: 'test'
+  ...
+# Subtest: answer correct but reasoning wrong remains a correction task
+ok 22 - answer correct but reasoning wrong remains a correction task
+  ---
+  duration_ms: 2.075208
+  type: 'test'
+  ...
+# Subtest: same-day repetitions cannot increase mastery or postponement
+ok 23 - same-day repetitions cannot increase mastery or postponement
+  ---
+  duration_ms: 0.109542
+  type: 'test'
+  ...
+# Subtest: 24h boundary, multiple variants and transfer are required
+ok 24 - 24h boundary, multiple variants and transfer are required
+  ---
+  duration_ms: 0.137083
+  type: 'test'
+  ...
+# Subtest: reading methods or assistant within 24h prevents independent credit
+ok 25 - reading methods or assistant within 24h prevents independent credit
+  ---
+  duration_ms: 0.125084
+  type: 'test'
+  ...
+# Subtest: exactly 24h since both exposure and previous answer is independent
+ok 26 - exactly 24h since both exposure and previous answer is independent
+  ---
+  duration_ms: 0.062
+  type: 'test'
+  ...
+# Subtest: wrong answer resets verified status and interval
+ok 27 - wrong answer resets verified status and interval
+  ---
+  duration_ms: 0.074541
+  type: 'test'
+  ...
+# Subtest: mode and node drafts are isolated and survive JSON restoration
+ok 28 - mode and node drafts are isolated and survive JSON restoration
+  ---
+  duration_ms: 0.533542
+  type: 'test'
+  ...
+# Subtest: repeated submit is idempotent, incomplete submit has no event
+ok 29 - repeated submit is idempotent, incomplete submit has no event
+  ---
+  duration_ms: 0.165583
+  type: 'test'
+  ...
+# Subtest: imports reject other apps, invalid answers, duplicates and prototype IDs
+ok 30 - imports reject other apps, invalid answers, duplicates and prototype IDs
+  ---
+  duration_ms: 0.384708
+  type: 'test'
+  ...
+# Subtest: due queues and recommendations respect schedule and prerequisites
+ok 31 - due queues and recommendations respect schedule and prerequisites
+  ---
+  duration_ms: 0.260708
+  type: 'test'
+  ...
+# Subtest: later reading keeps independent review at least 24h after exposure
+ok 32 - later reading keeps independent review at least 24h after exposure
+  ---
+  duration_ms: 0.068084
+  type: 'test'
+  ...
+# Subtest: every reviewed map retains image bytes, scaled geometry, arrows and explicit learning destinations
+ok 33 - every reviewed map retains image bytes, scaled geometry, arrows and explicit learning destinations
+  ---
+  duration_ms: 124.300958
+  type: 'test'
+  ...
+# Subtest: all 53 numbered textbook lectures and extra topics connect to maps
+ok 34 - all 53 numbered textbook lectures and extra topics connect to maps
+  ---
+  duration_ms: 0.290042
+  type: 'test'
+  ...
+# Subtest: search finds selected concepts and obeys topic filters
+ok 35 - search finds selected concepts and obeys topic filters
+  ---
+  duration_ms: 1.711625
+  type: 'test'
+  ...
+# Subtest: partial map reading protects recall independence without claiming the full lesson has been read
+ok 36 - partial map reading protects recall independence without claiming the full lesson has been read
+  ---
+  duration_ms: 1.230792
+  type: 'test'
+  ...
+# Subtest: study navigation imports safely while retaining old answers, notes and writing
+ok 37 - study navigation imports safely while retaining old answers, notes and writing
+  ---
+  duration_ms: 0.468208
+  type: 'test'
+  ...
+# Subtest: six distinct scenarios cover three methods with justified answers
+ok 38 - six distinct scenarios cover three methods with justified answers
+  ---
+  duration_ms: 1.197625
+  type: 'test'
+  ...
+# Subtest: both judgment and reason are required and scored separately; submit is idempotent
+ok 39 - both judgment and reason are required and scored separately; submit is idempotent
+  ---
+  duration_ms: 4.927542
+  type: 'test'
+  ...
+# Subtest: unanswered variants come first and unfinished selections resume after reload
+ok 40 - unanswered variants come first and unfinished selections resume after reload
+  ---
+  duration_ms: 0.552083
+  type: 'test'
+  ...
+# Subtest: seen explanation and tutor help remain assisted across fresh variants and reload
+ok 41 - seen explanation and tutor help remain assisted across fresh variants and reload
+  ---
+  duration_ms: 0.12
+  type: 'test'
+  ...
+# Subtest: 24 hour gaps and two distinct scenarios are needed; errors restart validation
+ok 42 - 24 hour gaps and two distinct scenarios are needed; errors restart validation
+  ---
+  duration_ms: 0.143166
+  type: 'test'
+  ...
+# Subtest: recent explanation prevents delay credit even if previous answer was days ago
+ok 43 - recent explanation prevents delay credit even if previous answer was days ago
+  ---
+  duration_ms: 0.065959
+  type: 'test'
+  ...
+# Subtest: imports recompute correctness and preserve corrupt raw storage before any overwrite
+ok 44 - imports recompute correctness and preserve corrupt raw storage before any overwrite
+  ---
+  duration_ms: 0.117542
+  type: 'test'
+  ...
+# Subtest: failed recovery backup never overwrites corrupt source or old self-ratings
+ok 45 - failed recovery backup never overwrites corrupt source or old self-ratings
+  ---
+  duration_ms: 0.106708
+  type: 'test'
+  ...
+# Subtest: chemistry boundary and concentration calculations support the keyed answers
+ok 46 - chemistry boundary and concentration calculations support the keyed answers
+  ---
+  duration_ms: 0.124417
+  type: 'test'
+  ...
+# Subtest: latest same-day retry does not claim another delayed success
+ok 47 - latest same-day retry does not claim another delayed success
+  ---
+  duration_ms: 0.105125
+  type: 'test'
+  ...
+# Subtest: web and native bundles include the two retrieval modules in dependency order
+ok 48 - web and native bundles include the two retrieval modules in dependency order
+  ---
+  duration_ms: 4.308041
+  type: 'test'
+  ...
+# Subtest: 19 reviewed images contain 152 valid positions, all 144 concepts are bound explicitly
+ok 49 - 19 reviewed images contain 152 valid positions, all 144 concepts are bound explicitly
+  ---
+  duration_ms: 91.976667
+  type: 'test'
+  ...
+# Subtest: all concepts have explanations, boundaries, usable examples, distinct quizzes and live card links
+ok 50 - all concepts have explanations, boundaries, usable examples, distinct quizzes and live card links
+  ---
+  duration_ms: 9.141209
+  type: 'test'
+  ...
+# Subtest: quiz selection requires a valid option and persists without creating mastery events
+ok 51 - quiz selection requires a valid option and persists without creating mastery events
+  ---
+  duration_ms: 0.958709
+  type: 'test'
+  ...
+# Subtest: all keyed correct and incorrect answers survive normalization
+ok 52 - all keyed correct and incorrect answers survive normalization
+  ---
+  duration_ms: 5.542
+  type: 'test'
+  ...
+# Subtest: unknown or prototype-derived IDs and invalid selections cannot become study results
+ok 53 - unknown or prototype-derived IDs and invalid selections cannot become study results
+  ---
+  duration_ms: 0.136709
+  type: 'test'
+  ...
+# Subtest: corrupt record retained until backup succeeds; unrelated old card storage unchanged
+ok 54 - corrupt record retained until backup succeeds; unrelated old card storage unchanged
+  ---
+  duration_ms: 0.155458
+  type: 'test'
+  ...
+# Subtest: chemical conditions and numerical cases are explicit in teaching content
+ok 55 - chemical conditions and numerical cases are explicit in teaching content
+  ---
+  duration_ms: 0.584375
+  type: 'test'
+  ...
+# Subtest: shared catalogue, tutor and native folder bundling contain new study modules
+ok 56 - shared catalogue, tutor and native folder bundling contain new study modules
+  ---
+  duration_ms: 3.986709
+  type: 'test'
+  ...
+# Subtest: all source pages have rendered assets and manifests (a separate audit identifies damage)
+ok 57 - all source pages have rendered assets and manifests (a separate audit identifies damage)
+  ---
+  duration_ms: 1042.566583
+  type: 'test'
+  ...
+# Subtest: 80 lectures and 37 extras are indexed with correct chapter counts and valid ranges
+ok 58 - 80 lectures and 37 extras are indexed with correct chapter counts and valid ranges
+  ---
+  duration_ms: 1.004
+  type: 'test'
+  ...
+# Subtest: every lecture links to its matching A or B exercise and the available lecture answer
+ok 59 - every lecture links to its matching A or B exercise and the available lecture answer
+  ---
+  duration_ms: 0.807083
+  type: 'test'
+  ...
+# Subtest: missing answer pages are explicit and cannot produce broken answer links
+ok 60 - missing answer pages are explicit and cannot produce broken answer links
+  ---
+  duration_ms: 0.401708
+  type: 'test'
+  ...
+# Subtest: book state survives normalization alongside old attempts and handles volume bookmarks
+ok 61 - book state survives normalization alongside old attempts and handles volume bookmarks
+  ---
+  duration_ms: 1.728167
+  type: 'test'
+  ...
+# Subtest: replacement lectures preserve IDs and use healthy innovation pages
+ok 62 - replacement lectures preserve IDs and use healthy innovation pages
+  ---
+  duration_ms: 0.373667
+  type: 'test'
+  ...
+# Subtest: ten lessons connect to thirty unique questions and complete original self-test
+ok 63 - ten lessons connect to thirty unique questions and complete original self-test
+  ---
+  duration_ms: 0.632458
+  type: 'test'
+  ...
+# Subtest: all course and question formulas render strictly without missing KaTeX commands
+ok 64 - all course and question formulas render strictly without missing KaTeX commands
+  ---
+  duration_ms: 28.589917
+  type: 'test'
+  ...
+# Subtest: finite-set choices remain distinct when order and repeated elements are ignored
+ok 65 - finite-set choices remain distinct when order and repeated elements are ignored
+  ---
+  duration_ms: 0.565458
+  type: 'test'
+  ...
+# Subtest: independent mathematical checks cover every answer
+ok 66 - independent mathematical checks cover every answer
+  ---
+  duration_ms: 0.73575
+  type: 'test'
+  ...
+# Subtest: mathematics: local HTTP is allowed, public HTTP and embedded credentials are rejected
+ok 67 - mathematics: local HTTP is allowed, public HTTP and embedded credentials are rejected
+  ---
+  duration_ms: 4.231375
+  type: 'test'
+  ...
+# Subtest: mathematics: no-key local model discovery and requests use the preview relay without bearer headers
+ok 68 - mathematics: no-key local model discovery and requests use the preview relay without bearer headers
+  ---
+  duration_ms: 1.246167
+  type: 'test'
+  ...
+# Subtest: mathematics: changing endpoint cannot reuse a saved key
+ok 69 - mathematics: changing endpoint cannot reuse a saved key
+  ---
+  duration_ms: 0.480084
+  type: 'test'
+  ...
+# Subtest: mathematics: native models use the bridge and preserve transient entered keys
+ok 70 - mathematics: native models use the bridge and preserve transient entered keys
+  ---
+  duration_ms: 1.727542
+  type: 'test'
+  ...
+# Subtest: chemistry: local HTTP is allowed, public HTTP and embedded credentials are rejected
+ok 71 - chemistry: local HTTP is allowed, public HTTP and embedded credentials are rejected
+  ---
+  duration_ms: 5.075375
+  type: 'test'
+  ...
+# Subtest: chemistry: no-key local model discovery and requests use the preview relay without bearer headers
+ok 72 - chemistry: no-key local model discovery and requests use the preview relay without bearer headers
+  ---
+  duration_ms: 0.671084
+  type: 'test'
+  ...
+# Subtest: chemistry: changing endpoint cannot reuse a saved key
+ok 73 - chemistry: changing endpoint cannot reuse a saved key
+  ---
+  duration_ms: 0.373084
+  type: 'test'
+  ...
+# Subtest: chemistry: native models use the bridge and preserve transient entered keys
+ok 74 - chemistry: native models use the bridge and preserve transient entered keys
+  ---
+  duration_ms: 0.468708
+  type: 'test'
+  ...
+# Subtest: tutor receives the current concept, example and choices without leaking unchecked quiz reasoning
+ok 75 - tutor receives the current concept, example and choices without leaking unchecked quiz reasoning
+  ---
+  duration_ms: 6.087458
+  type: 'test'
+  ...
+# Subtest: every topic-map concept opens its own lesson, with valid prerequisites and renderable examples
+ok 76 - every topic-map concept opens its own lesson, with valid prerequisites and renderable examples
+  ---
+  duration_ms: 65.335625
+  type: 'test'
+  ...
+# Subtest: complaint cases have distinct definitions and independent numerical checks agree
+ok 77 - complaint cases have distinct definitions and independent numerical checks agree
+  ---
+  duration_ms: 0.24175
+  type: 'test'
+  ...
+# Subtest: worked examples lead to valid new exercises rather than their own prompt
+ok 78 - worked examples lead to valid new exercises rather than their own prompt
+  ---
+  duration_ms: 0.288042
+  type: 'test'
+  ...
+# Subtest: specific follow-up questions preserve other pending choices across save, hints and restoration
+ok 79 - specific follow-up questions preserve other pending choices across save, hints and restoration
+  ---
+  duration_ms: 7.112167
+  type: 'test'
+  ...
+# Subtest: legacy backups and new concept answers preserve actual method history without inventing mastery
+ok 80 - legacy backups and new concept answers preserve actual method history without inventing mastery
+  ---
+  duration_ms: 0.424791
+  type: 'test'
+  ...
+# Subtest: offline staging includes the actual concept lessons and shared UI
+ok 81 - offline staging includes the actual concept lessons and shared UI
+  ---
+  duration_ms: 1.582667
+  type: 'test'
+  ...
+# Subtest: shipped maps match reviewed images, letters, final coordinates and example references
+ok 82 - shipped maps match reviewed images, letters, final coordinates and example references
+  ---
+  duration_ms: 46.484458
+  type: 'test'
+  ...
+# Subtest: old graph migrates to reviewed maps without changing notes, pending choices or evidence
+ok 83 - old graph migrates to reviewed maps without changing notes, pending choices or evidence
+  ---
+  duration_ms: 2.206209
+  type: 'test'
+  ...
+# Subtest: map position, example progress and method return survive progress export/import
+ok 84 - map position, example progress and method return survive progress export/import
+  ---
+  duration_ms: 2.312209
+  type: 'test'
+  ...
+# Subtest: invalid or outdated map selection falls back without accepting inherited object keys
+ok 85 - invalid or outdated map selection falls back without accepting inherited object keys
+  ---
+  duration_ms: 0.149375
+  type: 'test'
+  ...
+# Subtest: method tree covers ten chapters and all 80 source lectures; dependencies form a DAG
+ok 86 - method tree covers ten chapters and all 80 source lectures; dependencies form a DAG
+  ---
+  duration_ms: 5.437417
+  type: 'test'
+  ...
+# Subtest: learning links make related methods bidirectional and give prerequisite arrows priority
+ok 87 - learning links make related methods bidirectional and give prerequisite arrows priority
+  ---
+  duration_ms: 2.782875
+  type: 'test'
+  ...
+# Subtest: all original checks and variants have unique choices and strict mathematical rendering
+ok 88 - all original checks and variants have unique choices and strict mathematical rendering
+  ---
+  duration_ms: 31.29225
+  type: 'test'
+  ...
+# Subtest: worked derivations render and parameter boundaries agree
+ok 89 - worked derivations render and parameter boundaries agree
+  ---
+  duration_ms: 11.371916
+  type: 'test'
+  ...
+# Subtest: computed independent examples check boundary changes and transfer answers
+ok 90 - computed independent examples check boundary changes and transfer answers
+  ---
+  duration_ms: 0.203708
+  type: 'test'
+  ...
+# Subtest: same-minute success, midnight and repeated clicks never count as delayed verification
+ok 91 - same-minute success, midnight and repeated clicks never count as delayed verification
+  ---
+  duration_ms: 1.173542
+  type: 'test'
+  ...
+# Subtest: delay uses most recent hint; changing question does not remove assistance
+ok 92 - delay uses most recent hint; changing question does not remove assistance
+  ---
+  duration_ms: 0.2235
+  type: 'test'
+  ...
+# Subtest: delayed correct attempts grow intervals; effort, errors and hints reduce confidence
+ok 93 - delayed correct attempts grow intervals; effort, errors and hints reduce confidence
+  ---
+  duration_ms: 0.433708
+  type: 'test'
+  ...
+# Subtest: a repeated same-day answer cannot postpone an already scheduled review
+ok 94 - a repeated same-day answer cannot postpone an already scheduled review
+  ---
+  duration_ms: 0.198916
+  type: 'test'
+  ...
+# Subtest: tree states, notes, pending answers and evidence survive local save/load and export normalization
+ok 95 - tree states, notes, pending answers and evidence survive local save/load and export normalization
+  ---
+  duration_ms: 1.364625
+  type: 'test'
+  ...
+# Subtest: corrupt learning data backs up raw state instead of silently claiming mastery
+ok 96 - corrupt learning data backs up raw state instead of silently claiming mastery
+  ---
+  duration_ms: 0.209625
+  type: 'test'
+  ...
+# Subtest: review priority can redirect a failed method to its weak prerequisite; deferral persists
+ok 97 - review priority can redirect a failed method to its weak prerequisite; deferral persists
+  ---
+  duration_ms: 0.413042
+  type: 'test'
+  ...
+# Subtest: forgetting curve has no value before evidence and decays between attempts
+ok 98 - forgetting curve has no value before evidence and decays between attempts
+  ---
+  duration_ms: 0.062666
+  type: 'test'
+  ...
+# Subtest: all deployment asset lists include the new offline modules
+ok 99 - all deployment asset lists include the new offline modules
+  ---
+  duration_ms: 3.283292
+  type: 'test'
+  ...
+# Subtest: mock losses create review tasks without fabricating method events or including unattempted questions
+ok 100 - mock losses create review tasks without fabricating method events or including unattempted questions
+  ---
+  duration_ms: 2.72425
+  type: 'test'
+  ...
+# Subtest: mock follow-up waits for delayed independent practice and follows regrading and deferral
+ok 101 - mock follow-up waits for delayed independent practice and follows regrading and deferral
+  ---
+  duration_ms: 1.03625
+  type: 'test'
+  ...
+# Subtest: pending grades do not create method tasks and imported papers keep links without duplicates
+ok 102 - pending grades do not create method tasks and imported papers keep links without duplicates
+  ---
+  duration_ms: 0.953166
+  type: 'test'
+  ...
+# Subtest: variants rotate across distinct conditions and preserve an unfinished choice after reload
+ok 103 - variants rotate across distinct conditions and preserve an unfinished choice after reload
+  ---
+  duration_ms: 0.115542
+  type: 'test'
+  ...
+# Subtest: repeating one transfer question cannot stand in for two distinct scenarios
+ok 104 - repeating one transfer question cannot stand in for two distinct scenarios
+  ---
+  duration_ms: 0.05375
+  type: 'test'
+  ...
+# Subtest: new variants have independently checked boundary, probability and angle results
+ok 105 - new variants have independently checked boundary, probability and angle results
+  ---
+  duration_ms: 0.103791
+  type: 'test'
+  ...
+# Subtest: check and transfer keep independent selections across tab switches and reload
+ok 106 - check and transfer keep independent selections across tab switches and reload
+  ---
+  duration_ms: 0.485083
+  type: 'test'
+  ...
+# Subtest: retry affects only its exercise kind; switching cannot duplicate answers or bypass hints
+ok 107 - retry affects only its exercise kind; switching cannot duplicate answers or bypass hints
+  ---
+  duration_ms: 0.269875
+  type: 'test'
+  ...
+# Subtest: legacy method drafts migrate and invalid cross-node or duplicate paused drafts are discarded
+ok 108 - legacy method drafts migrate and invalid cross-node or duplicate paused drafts are discarded
+  ---
+  duration_ms: 0.266083
+  type: 'test'
+  ...
+# Subtest: original full paper has correct structure, all method links and complete rubrics
+ok 109 - original full paper has correct structure, all method links and complete rubrics
+  ---
+  duration_ms: 1.159291
+  type: 'test'
+  ...
+# Subtest: all objective reference selections and fill aliases produce full credit
+ok 110 - all objective reference selections and fill aliases produce full credit
+  ---
+  duration_ms: 3.520083
+  type: 'test'
+  ...
+# Subtest: partial multi selection is scored, adding one wrong option gives zero
+ok 111 - partial multi selection is scored, adding one wrong option gives zero
+  ---
+  duration_ms: 0.130959
+  type: 'test'
+  ...
+# Subtest: unrecognized fill syntax is pending equivalence review, not zero
+ok 112 - unrecognized fill syntax is pending equivalence review, not zero
+  ---
+  duration_ms: 0.220625
+  type: 'test'
+  ...
+# Subtest: submission locks answers and is idempotent
+ok 113 - submission locks answers and is idempotent
+  ---
+  duration_ms: 0.110583
+  type: 'test'
+  ...
+# Subtest: deadline survives normalization and late writes are rejected
+ok 114 - deadline survives normalization and late writes are rejected
+  ---
+  duration_ms: 0.548
+  type: 'test'
+  ...
+# Subtest: one active paper cannot be silently replaced
+ok 115 - one active paper cannot be silently replaced
+  ---
+  duration_ms: 0.329417
+  type: 'test'
+  ...
+# Subtest: progress migration preserves existing learning data, settings and exam state
+ok 116 - progress migration preserves existing learning data, settings and exam state
+  ---
+  duration_ms: 3.159708
+  type: 'test'
+  ...
+# Subtest: failed generated batch is atomic and retry preserves prior questions
+ok 117 - failed generated batch is atomic and retry preserves prior questions
+  ---
+  duration_ms: 0.678833
+  type: 'test'
+  ...
+# Subtest: missing methodology, repeated options, wrong point totals and invalid node rejected
+ok 118 - missing methodology, repeated options, wrong point totals and invalid node rejected
+  ---
+  duration_ms: 0.715959
+  type: 'test'
+  ...
+# Subtest: generation repairs invalid fields once and preserves completed questions
+ok 119 - generation repairs invalid fields once and preserves completed questions
+  ---
+  duration_ms: 0.759167
+  type: 'test'
+  ...
+# Subtest: repeated invalid generation stops after one repair without partial writes
+ok 120 - repeated invalid generation stops after one repair without partial writes
+  ---
+  duration_ms: 0.428583
+  type: 'test'
+  ...
+# Subtest: generation connection failures do not trigger a repair request
+ok 121 - generation connection failures do not trigger a repair request
+  ---
+  duration_ms: 0.105375
+  type: 'test'
+  ...
+# Subtest: cancelling after response prevents repair and saved draft mutation
+ok 122 - cancelling after response prevents repair and saved draft mutation
+  ---
+  duration_ms: 0.1185
+  type: 'test'
+  ...
+# Subtest: two generation workers preserve every batch despite out-of-order replies
+ok 123 - two generation workers preserve every batch despite out-of-order replies
+  ---
+  duration_ms: 16.614833
+  type: 'test'
+  ...
+# Subtest: CLI generation stays sequential
+ok 124 - CLI generation stays sequential
+  ---
+  duration_ms: 5.263583
+  type: 'test'
+  ...
+# Subtest: failed parallel generation retains successful in-flight work and stops new groups
+ok 125 - failed parallel generation retains successful in-flight work and stops new groups
+  ---
+  duration_ms: 6.476334
+  type: 'test'
+  ...
+# Subtest: AI rubric scores are computed locally with quoted student evidence
+ok 126 - AI rubric scores are computed locally with quoted student evidence
+  ---
+  duration_ms: 0.595375
+  type: 'test'
+  ...
+# Subtest: fabricated evidence and out-of-range AI scores cannot change report
+ok 127 - fabricated evidence and out-of-range AI scores cannot change report
+  ---
+  duration_ms: 0.165791
+  type: 'test'
+  ...
+# Subtest: ungradable question remains pending with reason and can be retried
+ok 128 - ungradable question remains pending with reason and can be retried
+  ---
+  duration_ms: 0.103667
+  type: 'test'
+  ...
+# Subtest: manual marking overrides pending/AI only with bounded per-step scores
+ok 129 - manual marking overrides pending/AI only with bounded per-step scores
+  ---
+  duration_ms: 0.185334
+  type: 'test'
+  ...
+# Subtest: late AI result never overwrites a manual correction
+ok 130 - late AI result never overwrites a manual correction
+  ---
+  duration_ms: 0.071167
+  type: 'test'
+  ...
+# Subtest: JSON parser accepts fenced JSON but rejects truncated prose
+ok 131 - JSON parser accepts fenced JSON but rejects truncated prose
+  ---
+  duration_ms: 0.066875
+  type: 'test'
+  ...
+# Subtest: malformed saved exam is retained for export rather than silently discarded
+ok 132 - malformed saved exam is retained for export rather than silently discarded
+  ---
+  duration_ms: 0.06475
+  type: 'test'
+  ...
+# Subtest: written grading is not a false 150-point result while pending
+ok 133 - written grading is not a false 150-point result while pending
+  ---
+  duration_ms: 0.055917
+  type: 'test'
+  ...
+# Subtest: migration retains legacy counts without inventing attempts and deduplicates old mistake entries
+ok 134 - migration retains legacy counts without inventing attempts and deduplicates old mistake entries
+  ---
+  duration_ms: 1.869375
+  type: 'test'
+  ...
+# Subtest: selection is not a submission; repeated submissions reuse the same attempt
+ok 135 - selection is not a submission; repeated submissions reuse the same attempt
+  ---
+  duration_ms: 3.651959
+  type: 'test'
+  ...
+# Subtest: mistakes require delayed independent retrieval; assistance and same-day repeats do not consolidate
+ok 136 - mistakes require delayed independent retrieval; assistance and same-day repeats do not consolidate
+  ---
+  duration_ms: 0.228333
+  type: 'test'
+  ...
+# Subtest: migration rechecks old same-day consolidated claims without losing attempts
+ok 137 - migration rechecks old same-day consolidated claims without losing attempts
+  ---
+  duration_ms: 0.297375
+  type: 'test'
+  ...
+# Subtest: date arithmetic uses calendar days across month and year
+ok 138 - date arithmetic uses calendar days across month and year
+  ---
+  duration_ms: 0.056625
+  type: 'test'
+  ...
+# Subtest: exam deadline and answers survive reloading; finish is idempotent and unanswered is incorrect
+ok 139 - exam deadline and answers survive reloading; finish is idempotent and unanswered is incorrect
+  ---
+  duration_ms: 2.062
+  type: 'test'
+  ...
+# Subtest: corrupt v2 payload is backed up before replacement; backup failure never overwrites it
+ok 140 - corrupt v2 payload is backed up before replacement; backup failure never overwrites it
+  ---
+  duration_ms: 0.25425
+  type: 'test'
+  ...
+# Subtest: summary isolates real attempts and separates assistance
+ok 141 - summary isolates real attempts and separates assistance
+  ---
+  duration_ms: 0.170208
+  type: 'test'
+  ...
+# Subtest: malformed optional containers cannot break a valid state on reload
+ok 142 - malformed optional containers cannot break a valid state on reload
+  ---
+  duration_ms: 0.437542
+  type: 'test'
+  ...
+# Subtest: malformed nested plans and lesson stages recover without blocking the home page
+ok 143 - malformed nested plans and lesson stages recover without blocking the home page
+  ---
+  duration_ms: 0.239917
+  type: 'test'
+  ...
+# Subtest: deferred reading is completed once and does not consume following days
+ok 144 - deferred reading is completed once and does not consume following days
+  ---
+  duration_ms: 0.402375
+  type: 'test'
+  ...
+# Subtest: old completed deferrals and stale cached plans are repaired without losing today completion or due mistakes
+ok 145 - old completed deferrals and stale cached plans are repaired without losing today completion or due mistakes
+  ---
+  duration_ms: 0.75225
+  type: 'test'
+  ...
+# Subtest: existing daily plans stay stable after changing daily minutes
+ok 146 - existing daily plans stay stable after changing daily minutes
+  ---
+  duration_ms: 0.857375
+  type: 'test'
+  ...
+# Subtest: reopening an old answer counts as recent assistance and survives reload
+ok 147 - reopening an old answer counts as recent assistance and survives reload
+  ---
+  duration_ms: 0.1645
+  type: 'test'
+  ...
+# Subtest: online reading receives a newer index and stores it for offline use
+ok 148 - online reading receives a newer index and stores it for offline use
+  ---
+  duration_ms: 34.167084
+  type: 'test'
+  ...
+# Subtest: index update failure keeps a usable offline index
+ok 149 - index update failure keeps a usable offline index
+  ---
+  duration_ms: 1.043958
+  type: 'test'
+  ...
+# Subtest: cache storage failure does not discard an available fresh index
+ok 150 - cache storage failure does not discard an available fresh index
+  ---
+  duration_ms: 0.489167
+  type: 'test'
+  ...
+# Subtest: Responses and Chat Completions attach the exact page alongside text
+ok 151 - Responses and Chat Completions attach the exact page alongside text
+  ---
+  duration_ms: 1.7985
+  type: 'test'
+  ...
+# Subtest: image history retains the latest three snapshots and never substitutes current page
+ok 152 - image history retains the latest three snapshots and never substitutes current page
+  ---
+  duration_ms: 2.518417
+  type: 'test'
+  ...
+# Subtest: text-only requests remain text and image failures stop sending
+ok 153 - text-only requests remain text and image failures stop sending
+  ---
+  duration_ms: 1.259
+  type: 'test'
+  ...
+# Subtest: replacement lecture images preserve the innovation source and reject path traversal
+ok 154 - replacement lecture images preserve the innovation source and reject path traversal
+  ---
+  duration_ms: 0.822709
+  type: 'test'
+  ...
+# Subtest: changing a valid source never reuses image bytes cached for a different page
+ok 155 - changing a valid source never reuses image bytes cached for a different page
+  ---
+  duration_ms: 0.6765
+  type: 'test'
+  ...
+# Subtest: Codex CLI receives the exact page image and an empty application tool list
+ok 156 - Codex CLI receives the exact page image and an empty application tool list
+  ---
+  duration_ms: 0.341625
+  type: 'test'
+  ...
+# Subtest: Codex CLI accepts a completed application reply and rejects empty or unrequested tool output
+ok 157 - Codex CLI accepts a completed application reply and rejects empty or unrequested tool output
+  ---
+  duration_ms: 1.471042
+  type: 'test'
+  ...
+# Subtest: subject bundles share persona definitions and remember independent choices
+ok 158 - subject bundles share persona definitions and remember independent choices
+  ---
+  duration_ms: 6.085333
+  type: 'test'
+  ...
+# Subtest: female and male personas resolve distinct bundled avatars for both subjects
+ok 159 - female and male personas resolve distinct bundled avatars for both subjects
+  ---
+  duration_ms: 0.604875
+  type: 'test'
+  ...
+# Subtest: math-app: responses sends only the selected persona, keeping subject and question context
+ok 160 - math-app: responses sends only the selected persona, keeping subject and question context
+  ---
+  duration_ms: 2.809208
+  type: 'test'
+  ...
+# Subtest: math-app: chat_completions sends only the selected persona, keeping subject and question context
+ok 161 - math-app: chat_completions sends only the selected persona, keeping subject and question context
+  ---
+  duration_ms: 0.583542
+  type: 'test'
+  ...
+# Subtest: math-app: codex_cli sends only the selected persona, keeping subject and question context
+ok 162 - math-app: codex_cli sends only the selected persona, keeping subject and question context
+  ---
+  duration_ms: 0.389125
+  type: 'test'
+  ...
+# Subtest: 互动复习: responses sends only the selected persona, keeping subject and question context
+ok 163 - 互动复习: responses sends only the selected persona, keeping subject and question context
+  ---
+  duration_ms: 2.410917
+  type: 'test'
+  ...
+# Subtest: 互动复习: chat_completions sends only the selected persona, keeping subject and question context
+ok 164 - 互动复习: chat_completions sends only the selected persona, keeping subject and question context
+  ---
+  duration_ms: 1.360625
+  type: 'test'
+  ...
+# Subtest: 互动复习: codex_cli sends only the selected persona, keeping subject and question context
+ok 165 - 互动复习: codex_cli sends only the selected persona, keeping subject and question context
+  ---
+  duration_ms: 1.281375
+  type: 'test'
+  ...
+# Subtest: chemistry tool follow-ups retain the chosen personality and returned source
+ok 166 - chemistry tool follow-ups retain the chosen personality and returned source
+  ---
+  duration_ms: 1.370209
+  type: 'test'
+  ...
+# Subtest: native CLI timeout cancels inference, explains timeout and ignores a late response
+ok 167 - native CLI timeout cancels inference, explains timeout and ignores a late response
+  ---
+  duration_ms: 2.986
+  type: 'test'
+  ...
+# Subtest: manual stop cancels exactly once and releases the pending request
+ok 168 - manual stop cancels exactly once and releases the pending request
+  ---
+  duration_ms: 0.501792
+  type: 'test'
+  ...
+# Subtest: completed native request releases timeout and abort handlers
+ok 169 - completed native request releases timeout and abort handlers
+  ---
+  duration_ms: 2.002916
+  type: 'test'
+  ...
+# Subtest: typeset equations render across inline, display and table notation
+ok 170 - typeset equations render across inline, display and table notation
+  ---
+  duration_ms: 8.039625
+  type: 'test'
+  ...
+# Subtest: book content cannot inject HTML or external images; diagram revisions avoid stale cache
+ok 171 - book content cannot inject HTML or external images; diagram revisions avoid stale cache
+  ---
+  duration_ms: 1.608375
+  type: 'test'
+  ...
+# Subtest: formula inspection uses the same display mode as rendering
+ok 172 - formula inspection uses the same display mode as rendering
+  ---
+  duration_ms: 1.688542
+  type: 'test'
+  ...
+# Subtest: punctuation after display math does not consume the following prose or equation
+ok 173 - punctuation after display math does not consume the following prose or equation
+  ---
+  duration_ms: 2.132792
+  type: 'test'
+  ...
+# Subtest: all indexed typeset pages have parseable formulas and existing figures
+ok 174 - all indexed typeset pages have parseable formulas and existing figures
+  ---
+  duration_ms: 1868.530416
+  type: 'test'
+  ...
+# Subtest: all indexed supplementary answers have parseable formulas and existing figures
+ok 175 - all indexed supplementary answers have parseable formulas and existing figures
+  ---
+  duration_ms: 327.68025
+  type: 'test'
+  ...
+# Subtest: line-plane angle agrees with vector-plane sine over every allowed dimension
+ok 176 - line-plane angle agrees with vector-plane sine over every allowed dimension
+  ---
+  duration_ms: 2.432833
+  type: 'test'
+  ...
+# Subtest: selected half-planes preserve an obtuse dihedral, including around 90 degrees
+ok 177 - selected half-planes preserve an obtuse dihedral, including around 90 degrees
+  ---
+  duration_ms: 0.619417
+  type: 'test'
+  ...
+# Subtest: skew line translation is parallel, remains skew, and distance never changes angle
+ok 178 - skew line translation is parallel, remains skew, and distance never changes angle
+  ---
+  duration_ms: 1.508042
+  type: 'test'
+  ...
+# Subtest: reject degeneracy, nonfinite dimensions, unexpected executable fields, and unknown templates
+ok 179 - reject degeneracy, nonfinite dimensions, unexpected executable fields, and unknown templates
+  ---
+  duration_ms: 2.293875
+  type: 'test'
+  ...
+# Subtest: progress migration preserves old data and normalizes only bounded scene state
+ok 180 - progress migration preserves old data and normalizes only bounded scene state
+  ---
+  duration_ms: 2.058917
+  type: 'test'
+  ...
+# Subtest: offline shell and both mobile pipelines include every visual runtime resource
+ok 181 - offline shell and both mobile pipelines include every visual runtime resource
+  ---
+  duration_ms: 1.126667
+  type: 'test'
+  ...
+# Subtest: all method cards and symbols parse as trusted-off offline TeX
+ok 182 - all method cards and symbols parse as trusted-off offline TeX
+  ---
+  duration_ms: 52.938541
+  type: 'test'
+  ...
+# Subtest: every authored inline equation renders and ordinary text remains escaped
+ok 183 - every authored inline equation renders and ordinary text remains escaped
+  ---
+  duration_ms: 18.498208
+  type: 'test'
+  ...
+# Subtest: physical clock honors 0.25x, 0.5x and 1x independently of flight duration
+ok 184 - physical clock honors 0.25x, 0.5x and 1x independently of flight duration
+  ---
+  duration_ms: 0.567084
+  type: 'test'
+  ...
+# Subtest: all curves and cursor states stay finite and inside axes at parameter extremes
+ok 185 - all curves and cursor states stay finite and inside axes at parameter extremes
+  ---
+  duration_ms: 4.605416
+  type: 'test'
+  ...
+# Subtest: projectile chart and diagram use the same time, slope and landing boundary
+ok 186 - projectile chart and diagram use the same time, slope and landing boundary
+  ---
+  duration_ms: 0.298625
+  type: 'test'
+  ...
+# Subtest: force graph crosses a=0 at friction and does not turn deceleration into leftward velocity
+ok 187 - force graph crosses a=0 at friction and does not turn deceleration into leftward velocity
+  ---
+  duration_ms: 0.093791
+  type: 'test'
+  ...
+# Subtest: circuit graph exposes exact maximum at R=r with conserved power
+ok 188 - circuit graph exposes exact maximum at R=r with conserved power
+  ---
+  duration_ms: 0.411375
+  type: 'test'
+  ...
+# Subtest: positive charge orbit turns against a field into the page and speed leaves period unchanged
+ok 189 - positive charge orbit turns against a field into the page and speed leaves period unchanged
+  ---
+  duration_ms: 0.549291
+  type: 'test'
+  ...
+# Subtest: fixed-particle temporal graph matches spatial wave at x=3m; displacement is normalized
+ok 190 - fixed-particle temporal graph matches spatial wave at x=3m; displacement is normalized
+  ---
+  duration_ms: 0.148375
+  type: 'test'
+  ...
+# Subtest: curriculum graph and original exercises are internally valid
+ok 191 - curriculum graph and original exercises are internally valid
+  ---
+  duration_ms: 1.581875
+  type: 'test'
+  ...
+# Subtest: answer correct but reasoning wrong remains a correction task
+ok 192 - answer correct but reasoning wrong remains a correction task
+  ---
+  duration_ms: 8.798792
+  type: 'test'
+  ...
+# Subtest: same-day repetitions cannot increase mastery or postponement
+ok 193 - same-day repetitions cannot increase mastery or postponement
+  ---
+  duration_ms: 1.020625
+  type: 'test'
+  ...
+# Subtest: 24h boundary, multiple variants and transfer are required
+ok 194 - 24h boundary, multiple variants and transfer are required
+  ---
+  duration_ms: 31.967209
+  type: 'test'
+  ...
+# Subtest: reading methods or assistant within 24h prevents independent credit
+ok 195 - reading methods or assistant within 24h prevents independent credit
+  ---
+  duration_ms: 1.98575
+  type: 'test'
+  ...
+# Subtest: exactly 24h since both exposure and previous answer is independent
+ok 196 - exactly 24h since both exposure and previous answer is independent
+  ---
+  duration_ms: 0.119667
+  type: 'test'
+  ...
+# Subtest: wrong answer resets verified status and interval
+ok 197 - wrong answer resets verified status and interval
+  ---
+  duration_ms: 0.1615
+  type: 'test'
+  ...
+# Subtest: mode and node drafts are isolated and survive JSON restoration
+ok 198 - mode and node drafts are isolated and survive JSON restoration
+  ---
+  duration_ms: 0.554292
+  type: 'test'
+  ...
+# Subtest: repeated submit is idempotent, incomplete submit has no event
+ok 199 - repeated submit is idempotent, incomplete submit has no event
+  ---
+  duration_ms: 0.164625
+  type: 'test'
+  ...
+# Subtest: imports reject other apps, invalid answers, duplicates and prototype IDs
+ok 200 - imports reject other apps, invalid answers, duplicates and prototype IDs
+  ---
+  duration_ms: 0.759709
+  type: 'test'
+  ...
+# Subtest: due queues and recommendations respect schedule and prerequisites
+ok 201 - due queues and recommendations respect schedule and prerequisites
+  ---
+  duration_ms: 0.549167
+  type: 'test'
+  ...
+# Subtest: projectile invariant: speed changes range, not flight time
+ok 202 - projectile invariant: speed changes range, not flight time
+  ---
+  duration_ms: 0.104541
+  type: 'test'
+  ...
+# Subtest: instantaneous sliding-force model supports deceleration
+ok 203 - instantaneous sliding-force model supports deceleration
+  ---
+  duration_ms: 0.057083
+  type: 'test'
+  ...
+# Subtest: electric circuit energy conservation and maximum output
+ok 204 - electric circuit energy conservation and maximum output
+  ---
+  duration_ms: 0.576042
+  type: 'test'
+  ...
+# Subtest: magnetic radius and period; wave phase and velocity
+ok 205 - magnetic radius and period; wave phase and velocity
+  ---
+  duration_ms: 6.691458
+  type: 'test'
+  ...
+# Subtest: later reading keeps independent review at least 24h after exposure
+ok 206 - later reading keeps independent review at least 24h after exposure
+  ---
+  duration_ms: 0.210792
+  type: 'test'
+  ...
+# Subtest: every map position has reviewed image geometry and an actionable destination
+ok 207 - every map position has reviewed image geometry and an actionable destination
+  ---
+  duration_ms: 44.885292
+  type: 'test'
+  ...
+# Subtest: concept lessons have different examples and checks, valid training links and safe equations
+ok 208 - concept lessons have different examples and checks, valid training links and safe equations
+  ---
+  duration_ms: 8.2785
+  type: 'test'
+  ...
+# Subtest: knowledge checks survive export normalization without creating mastery events
+ok 209 - knowledge checks survive export normalization without creating mastery events
+  ---
+  duration_ms: 0.450584
+  type: 'test'
+  ...
+# Subtest: reading a linked concept marks existing unfinished method work as assisted and preserves it
+ok 210 - reading a linked concept marks existing unfinished method work as assisted and preserves it
+  ---
+  duration_ms: 1.589
+  type: 'test'
+  ...
+# Subtest: assistant responses uses the established request contract
+ok 211 - assistant responses uses the established request contract
+  ---
+  duration_ms: 20.340459
+  type: 'test'
+  ...
+# Subtest: assistant chat_completions uses the established request contract
+ok 212 - assistant chat_completions uses the established request contract
+  ---
+  duration_ms: 0.601792
+  type: 'test'
+  ...
+# Subtest: assistant codex_cli uses the established request contract
+ok 213 - assistant codex_cli uses the established request contract
+  ---
+  duration_ms: 1.675458
+  type: 'test'
+  ...
+# Subtest: offline assistant renderer typesets math and escapes HTML
+ok 214 - offline assistant renderer typesets math and escapes HTML
+  ---
+  duration_ms: 38.677375
+  type: 'test'
+  ...
+# Subtest: biology: stale answer resume and explicit redo cannot award delayed mastery
+ok 215 - biology: stale answer resume and explicit redo cannot award delayed mastery
+  ---
+  duration_ms: 65.853459
+  type: 'test'
+  ...
+# Subtest: biology: untouched method and concept drafts survive resume without exposure or page replacement
+ok 216 - biology: untouched method and concept drafts survive resume without exposure or page replacement
+  ---
+  duration_ms: 6.58425
+  type: 'test'
+  ...
+# Subtest: biology: reopened writing reference marks a new transfer draft as assisted
+ok 217 - biology: reopened writing reference marks a new transfer draft as assisted
+  ---
+  duration_ms: 8.988166
+  type: 'test'
+  ...
+# Subtest: biology: foreground exposure covers open methods, explanations and writing without rebuilding the page
+ok 218 - biology: foreground exposure covers open methods, explanations and writing without rebuilding the page
+  ---
+  duration_ms: 8.872417
+  type: 'test'
+  ...
+# Subtest: biology: resumed concept feedback preserves sealed original but its redo is assisted
+ok 219 - biology: resumed concept feedback preserves sealed original but its redo is assisted
+  ---
+  duration_ms: 7.3175
+  type: 'test'
+  ...
+# Subtest: biology: Android back closes image first, preserves confirmation cancellation and then returns
+ok 220 - biology: Android back closes image first, preserves confirmation cancellation and then returns
+  ---
+  duration_ms: 5.45925
+  type: 'test'
+  ...
+# Subtest: chinese: stale answer resume and explicit redo cannot award delayed mastery
+ok 221 - chinese: stale answer resume and explicit redo cannot award delayed mastery
+  ---
+  duration_ms: 28.518
+  type: 'test'
+  ...
+# Subtest: chinese: untouched method and concept drafts survive resume without exposure or page replacement
+ok 222 - chinese: untouched method and concept drafts survive resume without exposure or page replacement
+  ---
+  duration_ms: 1.784667
+  type: 'test'
+  ...
+# Subtest: chinese: reopened writing reference marks a new transfer draft as assisted
+ok 223 - chinese: reopened writing reference marks a new transfer draft as assisted
+  ---
+  duration_ms: 2.970542
+  type: 'test'
+  ...
+# Subtest: chinese: foreground exposure covers open methods, explanations and writing without rebuilding the page
+ok 224 - chinese: foreground exposure covers open methods, explanations and writing without rebuilding the page
+  ---
+  duration_ms: 8.273125
+  type: 'test'
+  ...
+# Subtest: chinese: resumed concept feedback preserves sealed original but its redo is assisted
+ok 225 - chinese: resumed concept feedback preserves sealed original but its redo is assisted
+  ---
+  duration_ms: 3.666458
+  type: 'test'
+  ...
+# Subtest: chinese: Android back closes image first, preserves confirmation cancellation and then returns
+ok 226 - chinese: Android back closes image first, preserves confirmation cancellation and then returns
+  ---
+  duration_ms: 2.031542
+  type: 'test'
+  ...
+# Subtest: chinese: recitation foreground and explicit redo remain corrections after two days
+ok 227 - chinese: recitation foreground and explicit redo remain corrections after two days
+  ---
+  duration_ms: 4.849375
+  type: 'test'
+  ...
+# Subtest: biology: genuine next-day retrieval still advances the schedule
+ok 228 - biology: genuine next-day retrieval still advances the schedule
+  ---
+  duration_ms: 8.045125
+  type: 'test'
+  ...
+# Subtest: biology: unrevealed writing resume never adds a hint or loses the original
+ok 229 - biology: unrevealed writing resume never adds a hint or loses the original
+  ---
+  duration_ms: 2.6475
+  type: 'test'
+  ...
+# Subtest: biology: a sealed concept original survives export/import before delayed self-assessment
+ok 230 - biology: a sealed concept original survives export/import before delayed self-assessment
+  ---
+  duration_ms: 2.360084
+  type: 'test'
+  ...
+# Subtest: chinese: genuine next-day retrieval still advances the schedule
+ok 231 - chinese: genuine next-day retrieval still advances the schedule
+  ---
+  duration_ms: 4.54675
+  type: 'test'
+  ...
+# Subtest: chinese: unrevealed writing resume never adds a hint or loses the original
+ok 232 - chinese: unrevealed writing resume never adds a hint or loses the original
+  ---
+  duration_ms: 3.9835
+  type: 'test'
+  ...
+# Subtest: chinese: a sealed concept original survives export/import before delayed self-assessment
+ok 233 - chinese: a sealed concept original survives export/import before delayed self-assessment
+  ---
+  duration_ms: 4.330542
+  type: 'test'
+  ...
+# Subtest: chinese: an unfinished recitation resumes without hints or rebuilding input
+ok 234 - chinese: an unfinished recitation resumes without hints or rebuilding input
+  ---
+  duration_ms: 2.478375
+  type: 'test'
+  ...
+# Subtest: old question answer positions and versions are unchanged, preserving stored attempts and drafts
+ok 235 - old question answer positions and versions are unchanged, preserving stored attempts and drafts
+  ---
+  duration_ms: 10.968083
+  type: 'test'
+  ...
+# Subtest: previously broad links now open dedicated lessons with explicit scope for unfinished material
+ok 236 - previously broad links now open dedicated lessons with explicit scope for unfinished material
+  ---
+  duration_ms: 10.842542
+  type: 'test'
+  ...
+# Subtest: new sphere, inequality and recurrence answers have independent geometric or enumerated witnesses
+ok 237 - new sphere, inequality and recurrence answers have independent geometric or enumerated witnesses
+  ---
+  duration_ms: 0.678916
+  type: 'test'
+  ...
+# Subtest: binary-star and orbit comparisons satisfy both force equations and energy signs
+ok 238 - binary-star and orbit comparisons satisfy both force equations and energy signs
+  ---
+  duration_ms: 0.54825
+  type: 'test'
+  ...
+# Subtest: book indices cover the photographed top-level structure without fabricating missing word lists
+ok 239 - book indices cover the photographed top-level structure without fabricating missing word lists
+  ---
+  duration_ms: 13.938292
+  type: 'test'
+  ...
+# Subtest: every directory link resolves to shipped content and every photo reference is reviewed
+ok 240 - every directory link resolves to shipped content and every photo reference is reviewed
+  ---
+  duration_ms: 418.476042
+  type: 'test'
+  ...
+# Subtest: rendered catalogue has accessible search, correctly escaped text and native study actions
+ok 241 - rendered catalogue has accessible search, correctly escaped text and native study actions
+  ---
+  duration_ms: 6.736208
+  type: 'test'
+  ...
+# Subtest: catalogue does not write mastery or local storage; reading uses existing app exposure paths
+ok 242 - catalogue does not write mastery or local storage; reading uses existing app exposure paths
+  ---
+  duration_ms: 8.194958
+  type: 'test'
+  ...
+# Subtest: new mathematical answers match independently enumerated or computed results
+ok 243 - new mathematical answers match independently enumerated or computed results
+  ---
+  duration_ms: 0.184375
+  type: 'test'
+  ...
+# Subtest: new diagnostic exercises require a valid answer and a valid explanation
+ok 244 - new diagnostic exercises require a valid answer and a valid explanation
+  ---
+  duration_ms: 4.853959
+  type: 'test'
+  ...
+# Subtest: all seven index pages load the guide before app startup, and offline bundles include it
+ok 245 - all seven index pages load the guide before app startup, and offline bundles include it
+  ---
+  duration_ms: 38.808125
+  type: 'test'
+  ...
+# Subtest: chemistry reveals every card, including textbook cards without a legacy teaching unit
+ok 246 - chemistry reveals every card, including textbook cards without a legacy teaching unit
+  ---
+  duration_ms: 9.742041
+  type: 'test'
+  ...
+# Subtest: 27 classical works map exactly to six photographed units, with independent three-question lessons
+ok 247 - 27 classical works map exactly to six photographed units, with independent three-question lessons
+  ---
+  duration_ms: 1.385625
+  type: 'test'
+  ...
+# Subtest: coverage counts catalogue entries separately from lessons and names unfilled works
+ok 248 - coverage counts catalogue entries separately from lessons and names unfilled works
+  ---
+  duration_ms: 5.742792
+  type: 'test'
+  ...
+# Subtest: multi-lesson search indexes a work and its detailed explanation, not just the catalogue title
+ok 249 - multi-lesson search indexes a work and its detailed explanation, not just the catalogue title
+  ---
+  duration_ms: 9.00975
+  type: 'test'
+  ...
+# Subtest: work headings and pending works are escaped, while older single-lesson catalogues remain supported
+ok 250 - work headings and pending works are escaped, while older single-lesson catalogues remain supported
+  ---
+  duration_ms: 1.212875
+  type: 'test'
+  ...
+# Subtest: primary-text provenance is tied to each work, with ambiguous readings excluded from unique-answer grading
+ok 251 - primary-text provenance is tied to each work, with ambiguous readings excluded from unique-answer grading
+  ---
+  duration_ms: 0.840209
+  type: 'test'
+  ...
+# Subtest: builder rejects duplicate, empty, cross-subject and unmatched work references
+ok 252 - builder rejects duplicate, empty, cross-subject and unmatched work references
+  ---
+  duration_ms: 567.551209
+  type: 'test'
+  ...
+# Subtest: 20 specific catalogue topics resolve to the new lessons, including four distinct wave-optics checks
+ok 253 - 20 specific catalogue topics resolve to the new lessons, including four distinct wave-optics checks
+  ---
+  duration_ms: 3.997708
+  type: 'test'
+  ...
+# Subtest: nested roots and common tangent agree with direct substitution and quadratic discriminants
+ok 254 - nested roots and common tangent agree with direct substitution and quadratic discriminants
+  ---
+  duration_ms: 0.153125
+  type: 'test'
+  ...
+# Subtest: polarization and midpoint formulas hold on an integer-vector grid, including zero vectors
+ok 255 - polarization and midpoint formulas hold on an integer-vector grid, including zero vectors
+  ---
+  duration_ms: 0.185584
+  type: 'test'
+  ...
+# Subtest: right-triangle centers satisfy their geometric distance definitions
+ok 256 - right-triangle centers satisfy their geometric distance definitions
+  ---
+  duration_ms: 0.071208
+  type: 'test'
+  ...
+# Subtest: pooled variance includes between-group spread; sampling variance agrees with exhaustive sampling
+ok 257 - pooled variance includes between-group spread; sampling variance agrees with exhaustive sampling
+  ---
+  duration_ms: 0.474209
+  type: 'test'
+  ...
+# Subtest: focal chord lengths and products follow directly from computed intersections
+ok 258 - focal chord lengths and products follow directly from computed intersections
+  ---
+  duration_ms: 0.105458
+  type: 'test'
+  ...
+# Subtest: implicit derivative root is bracketed and gives the minimum without a closed-form root
+ok 259 - implicit derivative root is bracketed and gives the minimum without a closed-form root
+  ---
+  duration_ms: 0.470542
+  type: 'test'
+  ...
+# Subtest: three-perpendicular theorem needs the in-plane premise
+ok 260 - three-perpendicular theorem needs the in-plane premise
+  ---
+  duration_ms: 0.14025
+  type: 'test'
+  ...
+# Subtest: Pascal examples agree with polynomial multiplication rather than a stored coefficient table
+ok 261 - Pascal examples agree with polynomial multiplication rather than a stored coefficient table
+  ---
+  duration_ms: 0.118375
+  type: 'test'
+  ...
+# Subtest: radians, quadrant signs and sum/double-angle answers agree with unit-circle numerics
+ok 262 - radians, quadrant signs and sum/double-angle answers agree with unit-circle numerics
+  ---
+  duration_ms: 0.118875
+  type: 'test'
+  ...
+# Subtest: conveyor and plank motion satisfy force, relative displacement and energy balances
+ok 263 - conveyor and plank motion satisfy force, relative displacement and energy balances
+  ---
+  duration_ms: 0.078583
+  type: 'test'
+  ...
+# Subtest: embedded bullet conserves momentum while kinetic loss equals relative friction work
+ok 264 - embedded bullet conserves momentum while kinetic loss equals relative friction work
+  ---
+  duration_ms: 0.406792
+  type: 'test'
+  ...
+# Subtest: pendulum, double-slit, refraction and resistivity calculations preserve measured units and intervals
+ok 265 - pendulum, double-slit, refraction and resistivity calculations preserve measured units and intervals
+  ---
+  duration_ms: 0.251708
+  type: 'test'
+  ...
+# Subtest: bounded magnetic trajectories select the first crossing and distinguish tangent contact
+ok 266 - bounded magnetic trajectories select the first crossing and distinguish tangent contact
+  ---
+  duration_ms: 0.201375
+  type: 'test'
+  ...
+# Subtest: all 36 formerly empty English units have distinct original reading and two meaningful checks in both apps
+ok 267 - all 36 formerly empty English units have distinct original reading and two meaningful checks in both apps
+  ---
+  duration_ms: 4.507208
+  type: 'test'
+  ...
+# Subtest: all new lessons are reachable from catalogue entries and render text and feedback controls without exposing answers
+ok 268 - all new lessons are reachable from catalogue entries and render text and feedback controls without exposing answers
+  ---
+  duration_ms: 10.47925
+  type: 'test'
+  ...
+# Subtest: grading rejects incomplete and out-of-range submissions and reports each wrong answer independently
+ok 269 - grading rejects incomplete and out-of-range submissions and reports each wrong answer independently
+  ---
+  duration_ms: 5.40775
+  type: 'test'
+  ...
+# Subtest: new math and physics answers agree with independent numerical and geometric witnesses
+ok 270 - new math and physics answers agree with independent numerical and geometric witnesses
+  ---
+  duration_ms: 0.199416
+  type: 'test'
+  ...
+# Subtest: sulfuric-acid reaction conserves atoms and does not count all sulfur as reduced
+ok 271 - sulfuric-acid reaction conserves atoms and does not count all sulfur as reduced
+  ---
+  duration_ms: 0.13775
+  type: 'test'
+  ...
+# Subtest: unknown Chinese recitation list stays explicit instead of inventing required textbook works
+ok 272 - unknown Chinese recitation list stays explicit instead of inventing required textbook works
+  ---
+  duration_ms: 0.070917
+  type: 'test'
+  ...
+# Subtest: lesson content is escaped; self-check never writes existing mastery or persistent learning state
+ok 273 - lesson content is escaped; self-check never writes existing mastery or persistent learning state
+  ---
+  duration_ms: 0.243416
+  type: 'test'
+  ...
+# Subtest: all 75 writing entries teach the named structure or skill with explanations and distinct self-checks
+ok 274 - all 75 writing entries teach the named structure or skill with explanations and distinct self-checks
+  ---
+  duration_ms: 0.192833
+  type: 'test'
+  ...
+# Subtest: the two previously partial Chinese units provide a separate lesson for every listed work in catalogue order
+ok 275 - the two previously partial Chinese units provide a separate lesson for every listed work in catalogue order
+  ---
+  duration_ms: 3.034375
+  type: 'test'
+  ...
+# Subtest: all seven modern works render original analysis, four independent checks and explicit reading scope
+ok 276 - all seven modern works render original analysis, four independent checks and explicit reading scope
+  ---
+  duration_ms: 4.194042
+  type: 'test'
+  ...
+# Subtest: source evidence preserves provenance and the interpretive limits used by the new lessons
+ok 277 - source evidence preserves provenance and the interpretive limits used by the new lessons
+  ---
+  duration_ms: 0.267416
+  type: 'test'
+  ...
+# Subtest: unfilled Chinese works and the unknown recitation list remain distinguishable from completed entry coverage
+ok 278 - unfilled Chinese works and the unknown recitation list remain distinguishable from completed entry coverage
+  ---
+  duration_ms: 0.360333
+  type: 'test'
+  ...
+# Subtest: the poetry unit links seven separate lessons in catalogue order and indexes their explanations
+ok 279 - the poetry unit links seven separate lessons in catalogue order and indexes their explanations
+  ---
+  duration_ms: 8.146875
+  type: 'test'
+  ...
+# Subtest: six-question grading blocks an omitted final answer and preserves independent results across lesson lengths
+ok 280 - six-question grading blocks an omitted final answer and preserves independent results across lesson lengths
+  ---
+  duration_ms: 0.825541
+  type: 'test'
+  ...
+# Subtest: source records retain work identity, excerpt limits and the unverified textbook-version boundary
+ok 281 - source records retain work identity, excerpt limits and the unverified textbook-version boundary
+  ---
+  duration_ms: 0.300792
+  type: 'test'
+  ...
+# Subtest: reviewed language and interpretation boundaries remain tied to the actual poetic context
+ok 282 - reviewed language and interpretation boundaries remain tied to the actual poetic context
+  ---
+  duration_ms: 0.143042
+  type: 'test'
+  ...
+# Subtest: partial poetry units still list the specific missing works without hiding the unknown recitation source
+ok 283 - partial poetry units still list the specific missing works without hiding the unknown recitation source
+  ---
+  duration_ms: 1.802084
+  type: 'test'
+  ...
+# Subtest: the youth unit links all seven distinct works in catalogue order, with full explanations and four checks each
+ok 284 - the youth unit links all seven distinct works in catalogue order, with full explanations and four checks each
+  ---
+  duration_ms: 7.477542
+  type: 'test'
+  ...
+# Subtest: source evidence identifies the translation and adapted prose scope without claiming textbook certification
+ok 285 - source evidence identifies the translation and adapted prose scope without claiming textbook certification
+  ---
+  duration_ms: 1.285917
+  type: 'test'
+  ...
+# Subtest: unique-answer checks preserve explicit interpretive limits in the reviewed poems and narratives
+ok 286 - unique-answer checks preserve explicit interpretive limits in the reviewed poems and narratives
+  ---
+  duration_ms: 0.555792
+  type: 'test'
+  ...
+# Subtest: multi-work status still names only missing works if the youth unit becomes partial
+ok 287 - multi-work status still names only missing works if the youth unit becomes partial
+  ---
+  duration_ms: 1.656125
+  type: 'test'
+  ...
+# Subtest: chemistry reports mixed lookup/image calls directly without dispatching tools or retrying
+ok 288 - chemistry reports mixed lookup/image calls directly without dispatching tools or retrying
+  ---
+  duration_ms: 16.162625
+  type: 'test'
+  ...
+# Subtest: chemistry returns lookup results to the model before accepting a subsequent image plan
+ok 289 - chemistry returns lookup results to the model before accepting a subsequent image plan
+  ---
+  duration_ms: 3.193917
+  type: 'test'
+  ...
+# Subtest: configured image tool keeps chemistry tools and never gets image endpoint credentials
+ok 290 - configured image tool keeps chemistry tools and never gets image endpoint credentials
+  ---
+  duration_ms: 0.98375
+  type: 'test'
+  ...
+# Subtest: completed Responses and Chat calls become one validated image request
+ok 291 - completed Responses and Chat calls become one validated image request
+  ---
+  duration_ms: 2.257959
+  type: 'test'
+  ...
+# Subtest: streamed function arguments are assembled only after a completed response
+ok 292 - streamed function arguments are assembled only after a completed response
+  ---
+  duration_ms: 0.758959
+  type: 'test'
+  ...
+# Subtest: truncated, duplicate, malformed and oversized image calls never reach image generation
+ok 293 - truncated, duplicate, malformed and oversized image calls never reach image generation
+  ---
+  duration_ms: 0.675625
+  type: 'test'
+  ...
+# Subtest: image lists and multiple calls are not capped in Responses, Chat or CLI
+ok 294 - image lists and multiple calls are not capped in Responses, Chat or CLI
+  ---
+  duration_ms: 3.06
+  type: 'test'
+  ...
+# Subtest: ordinary replies and existing chemistry card calls remain on their original path
+ok 295 - ordinary replies and existing chemistry card calls remain on their original path
+  ---
+  duration_ms: 0.43225
+  type: 'test'
+  ...
+# Subtest: chemistry-app/互动复习: image tools integrate with both chat protocols and stay off for normal requests
+ok 296 - chemistry-app/互动复习: image tools integrate with both chat protocols and stay off for normal requests
+  ---
+  duration_ms: 1.321917
+  type: 'test'
+  ...
+# Subtest: math-app: image tools integrate with both chat protocols and stay off for normal requests
+ok 297 - math-app: image tools integrate with both chat protocols and stay off for normal requests
+  ---
+  duration_ms: 1.502833
+  type: 'test'
+  ...
+# Subtest: english-app: image tools integrate with both chat protocols and stay off for normal requests
+ok 298 - english-app: image tools integrate with both chat protocols and stay off for normal requests
+  ---
+  duration_ms: 17.732583
+  type: 'test'
+  ...
+# Subtest: english-vocab-app: image tools integrate with both chat protocols and stay off for normal requests
+ok 299 - english-vocab-app: image tools integrate with both chat protocols and stay off for normal requests
+  ---
+  duration_ms: 4.522667
+  type: 'test'
+  ...
+# Subtest: physics-app: image tools integrate with both chat protocols and stay off for normal requests
+ok 300 - physics-app: image tools integrate with both chat protocols and stay off for normal requests
+  ---
+  duration_ms: 2.886041
+  type: 'test'
+  ...
+# Subtest: biology-app: image tools integrate with both chat protocols and stay off for normal requests
+ok 301 - biology-app: image tools integrate with both chat protocols and stay off for normal requests
+  ---
+  duration_ms: 2.031458
+  type: 'test'
+  ...
+# Subtest: chinese-app: image tools integrate with both chat protocols and stay off for normal requests
+ok 302 - chinese-app: image tools integrate with both chat protocols and stay off for normal requests
+  ---
+  duration_ms: 1.498583
+  type: 'test'
+  ...
+# Subtest: images parse base64, download HTTPS without requesting model credentials, reject unsafe formats
+ok 303 - images parse base64, download HTTPS without requesting model credentials, reject unsafe formats
+  ---
+  duration_ms: 15.627042
+  type: 'test'
+  ...
+# Subtest: switch while generating preserves draft, endpoint snapshot and starting persona
+ok 304 - switch while generating preserves draft, endpoint snapshot and starting persona
+  ---
+  duration_ms: 1.636458
+  type: 'test'
+  ...
+# Subtest: failed manual image directly reports an error, without retry controls or automatic retry
+ok 305 - failed manual image directly reports an error, without retry controls or automatic retry
+  ---
+  duration_ms: 0.560542
+  type: 'test'
+  ...
+# Subtest: configured image groups are automatically available for all three chat protocols, with no switch
+ok 306 - configured image groups are automatically available for all three chat protocols, with no switch
+  ---
+  duration_ms: 0.384125
+  type: 'test'
+  ...
+# Subtest: assistant image keeps the sending profile and persona, without losing the next draft
+ok 307 - assistant image keeps the sending profile and persona, without losing the next draft
+  ---
+  duration_ms: 0.401708
+  type: 'test'
+  ...
+# Subtest: a batch has no image count cap, executes in order and preserves every result
+ok 308 - a batch has no image count cap, executes in order and preserves every result
+  ---
+  duration_ms: 13.221792
+  type: 'test'
+  ...
+# Subtest: a failed image stops the remaining batch, reports the error and keeps successful images
+ok 309 - a failed image stops the remaining batch, reports the error and keeps successful images
+  ---
+  duration_ms: 1.824291
+  type: 'test'
+  ...
+# Subtest: stopping an assistant turn aborts its batch and does not start another image
+ok 310 - stopping an assistant turn aborts its batch and does not start another image
+  ---
+  duration_ms: 0.538625
+  type: 'test'
+  ...
+# Subtest: chemistry-app/互动复习: images/chat endpoints and credentials are independent
+ok 311 - chemistry-app/互动复习: images/chat endpoints and credentials are independent
+  ---
+  duration_ms: 18.804083
+  type: 'test'
+  ...
+# Subtest: math-app: images/chat endpoints and credentials are independent
+ok 312 - math-app: images/chat endpoints and credentials are independent
+  ---
+  duration_ms: 2.743125
+  type: 'test'
+  ...
+# Subtest: english-app: images/chat endpoints and credentials are independent
+ok 313 - english-app: images/chat endpoints and credentials are independent
+  ---
+  duration_ms: 2.549292
+  type: 'test'
+  ...
+# Subtest: english-vocab-app: images/chat endpoints and credentials are independent
+ok 314 - english-vocab-app: images/chat endpoints and credentials are independent
+  ---
+  duration_ms: 21.269959
+  type: 'test'
+  ...
+# Subtest: physics-app: images/chat endpoints and credentials are independent
+ok 315 - physics-app: images/chat endpoints and credentials are independent
+  ---
+  duration_ms: 7.317167
+  type: 'test'
+  ...
+# Subtest: biology-app: images/chat endpoints and credentials are independent
+ok 316 - biology-app: images/chat endpoints and credentials are independent
+  ---
+  duration_ms: 6.716125
+  type: 'test'
+  ...
+# Subtest: chinese-app: images/chat endpoints and credentials are independent
+ok 317 - chinese-app: images/chat endpoints and credentials are independent
+  ---
+  duration_ms: 3.945084
+  type: 'test'
+  ...
+# Subtest: math: both personas are immediately available in chat; changing one keeps drafts and updates both avatars
+ok 318 - math: both personas are immediately available in chat; changing one keeps drafts and updates both avatars
+  ---
+  duration_ms: 11.281542
+  type: 'test'
+  ...
+# Subtest: math: active answers keep their selected persona and re-enable switching when finished
+ok 319 - math: active answers keep their selected persona and re-enable switching when finished
+  ---
+  duration_ms: 4.290125
+  type: 'test'
+  ...
+# Subtest: math: failed persistence reports the error without changing the visible persona
+ok 320 - math: failed persistence reports the error without changing the visible persona
+  ---
+  duration_ms: 1.002833
+  type: 'test'
+  ...
+# Subtest: physics: both personas are immediately available in chat; changing one keeps drafts and updates both avatars
+ok 321 - physics: both personas are immediately available in chat; changing one keeps drafts and updates both avatars
+  ---
+  duration_ms: 18.088667
+  type: 'test'
+  ...
+# Subtest: physics: active answers keep their selected persona and re-enable switching when finished
+ok 322 - physics: active answers keep their selected persona and re-enable switching when finished
+  ---
+  duration_ms: 1.621417
+  type: 'test'
+  ...
+# Subtest: physics: failed persistence reports the error without changing the visible persona
+ok 323 - physics: failed persistence reports the error without changing the visible persona
+  ---
+  duration_ms: 0.938542
+  type: 'test'
+  ...
+# Subtest: biology: both personas are immediately available in chat; changing one keeps drafts and updates both avatars
+ok 324 - biology: both personas are immediately available in chat; changing one keeps drafts and updates both avatars
+  ---
+  duration_ms: 5.861917
+  type: 'test'
+  ...
+# Subtest: biology: active answers keep their selected persona and re-enable switching when finished
+ok 325 - biology: active answers keep their selected persona and re-enable switching when finished
+  ---
+  duration_ms: 1.304125
+  type: 'test'
+  ...
+# Subtest: biology: failed persistence reports the error without changing the visible persona
+ok 326 - biology: failed persistence reports the error without changing the visible persona
+  ---
+  duration_ms: 1.359625
+  type: 'test'
+  ...
+# Subtest: chinese: both personas are immediately available in chat; changing one keeps drafts and updates both avatars
+ok 327 - chinese: both personas are immediately available in chat; changing one keeps drafts and updates both avatars
+  ---
+  duration_ms: 6.339084
+  type: 'test'
+  ...
+# Subtest: chinese: active answers keep their selected persona and re-enable switching when finished
+ok 328 - chinese: active answers keep their selected persona and re-enable switching when finished
+  ---
+  duration_ms: 1.647666
+  type: 'test'
+  ...
+# Subtest: chinese: failed persistence reports the error without changing the visible persona
+ok 329 - chinese: failed persistence reports the error without changing the visible persona
+  ---
+  duration_ms: 0.456958
+  type: 'test'
+  ...
+# Subtest: english: both personas are immediately available in chat; changing one keeps drafts and updates both avatars
+ok 330 - english: both personas are immediately available in chat; changing one keeps drafts and updates both avatars
+  ---
+  duration_ms: 7.140125
+  type: 'test'
+  ...
+# Subtest: english: active answers keep their selected persona and re-enable switching when finished
+ok 331 - english: active answers keep their selected persona and re-enable switching when finished
+  ---
+  duration_ms: 0.920583
+  type: 'test'
+  ...
+# Subtest: english: failed persistence reports the error without changing the visible persona
+ok 332 - english: failed persistence reports the error without changing the visible persona
+  ---
+  duration_ms: 0.458583
+  type: 'test'
+  ...
+# Subtest: english-vocab: both personas are immediately available in chat; changing one keeps drafts and updates both avatars
+ok 333 - english-vocab: both personas are immediately available in chat; changing one keeps drafts and updates both avatars
+  ---
+  duration_ms: 6.446541
+  type: 'test'
+  ...
+# Subtest: english-vocab: active answers keep their selected persona and re-enable switching when finished
+ok 334 - english-vocab: active answers keep their selected persona and re-enable switching when finished
+  ---
+  duration_ms: 1.601917
+  type: 'test'
+  ...
+# Subtest: english-vocab: failed persistence reports the error without changing the visible persona
+ok 335 - english-vocab: failed persistence reports the error without changing the visible persona
+  ---
+  duration_ms: 0.574709
+  type: 'test'
+  ...
+# Subtest: chemistry: both personas are immediately available in chat; changing one keeps drafts and updates both avatars
+ok 336 - chemistry: both personas are immediately available in chat; changing one keeps drafts and updates both avatars
+  ---
+  duration_ms: 1.252542
+  type: 'test'
+  ...
+# Subtest: chemistry: active answers keep their selected persona and re-enable switching when finished
+ok 337 - chemistry: active answers keep their selected persona and re-enable switching when finished
+  ---
+  duration_ms: 1.628166
+  type: 'test'
+  ...
+# Subtest: chemistry: failed persistence reports the error without changing the visible persona
+ok 338 - chemistry: failed persistence reports the error without changing the visible persona
+  ---
+  duration_ms: 0.414958
+  type: 'test'
+  ...
+# Subtest: chinese: exactly two consistent personas, valid bundled avatars and persistent choice
+ok 339 - chinese: exactly two consistent personas, valid bundled avatars and persistent choice
+  ---
+  duration_ms: 8.898083
+  type: 'test'
+  ...
+# Subtest: chinese: responses sends selected persona and current context
+ok 340 - chinese: responses sends selected persona and current context
+  ---
+  duration_ms: 7.447708
+  type: 'test'
+  ...
+# Subtest: chinese: chat_completions sends selected persona and current context
+ok 341 - chinese: chat_completions sends selected persona and current context
+  ---
+  duration_ms: 0.462791
+  type: 'test'
+  ...
+# Subtest: chinese: codex_cli sends selected persona and current context
+ok 342 - chinese: codex_cli sends selected persona and current context
+  ---
+  duration_ms: 0.735209
+  type: 'test'
+  ...
+# Subtest: biology: exactly two consistent personas, valid bundled avatars and persistent choice
+ok 343 - biology: exactly two consistent personas, valid bundled avatars and persistent choice
+  ---
+  duration_ms: 2.990875
+  type: 'test'
+  ...
+# Subtest: biology: responses sends selected persona and current context
+ok 344 - biology: responses sends selected persona and current context
+  ---
+  duration_ms: 1.765958
+  type: 'test'
+  ...
+# Subtest: biology: chat_completions sends selected persona and current context
+ok 345 - biology: chat_completions sends selected persona and current context
+  ---
+  duration_ms: 0.455125
+  type: 'test'
+  ...
+# Subtest: biology: codex_cli sends selected persona and current context
+ok 346 - biology: codex_cli sends selected persona and current context
+  ---
+  duration_ms: 0.366292
+  type: 'test'
+  ...
+# Subtest: math: exactly two consistent personas, valid bundled avatars and persistent choice
+ok 347 - math: exactly two consistent personas, valid bundled avatars and persistent choice
+  ---
+  duration_ms: 0.847792
+  type: 'test'
+  ...
+# Subtest: math: responses sends selected persona and current context
+ok 348 - math: responses sends selected persona and current context
+  ---
+  duration_ms: 0.850875
+  type: 'test'
+  ...
+# Subtest: math: chat_completions sends selected persona and current context
+ok 349 - math: chat_completions sends selected persona and current context
+  ---
+  duration_ms: 0.43625
+  type: 'test'
+  ...
+# Subtest: math: codex_cli sends selected persona and current context
+ok 350 - math: codex_cli sends selected persona and current context
+  ---
+  duration_ms: 0.47925
+  type: 'test'
+  ...
+# Subtest: chemistry: exactly two consistent personas, valid bundled avatars and persistent choice
+ok 351 - chemistry: exactly two consistent personas, valid bundled avatars and persistent choice
+  ---
+  duration_ms: 0.903083
+  type: 'test'
+  ...
+# Subtest: chemistry: responses sends selected persona and current context
+ok 352 - chemistry: responses sends selected persona and current context
+  ---
+  duration_ms: 0.687167
+  type: 'test'
+  ...
+# Subtest: chemistry: chat_completions sends selected persona and current context
+ok 353 - chemistry: chat_completions sends selected persona and current context
+  ---
+  duration_ms: 0.5205
+  type: 'test'
+  ...
+# Subtest: chemistry: codex_cli sends selected persona and current context
+ok 354 - chemistry: codex_cli sends selected persona and current context
+  ---
+  duration_ms: 0.346583
+  type: 'test'
+  ...
+# Subtest: physics: exactly two consistent personas, valid bundled avatars and persistent choice
+ok 355 - physics: exactly two consistent personas, valid bundled avatars and persistent choice
+  ---
+  duration_ms: 1.025375
+  type: 'test'
+  ...
+# Subtest: physics: responses sends selected persona and current context
+ok 356 - physics: responses sends selected persona and current context
+  ---
+  duration_ms: 2.091
+  type: 'test'
+  ...
+# Subtest: physics: chat_completions sends selected persona and current context
+ok 357 - physics: chat_completions sends selected persona and current context
+  ---
+  duration_ms: 0.429333
+  type: 'test'
+  ...
+# Subtest: physics: codex_cli sends selected persona and current context
+ok 358 - physics: codex_cli sends selected persona and current context
+  ---
+  duration_ms: 0.628542
+  type: 'test'
+  ...
+# Subtest: english: exactly two consistent personas, valid bundled avatars and persistent choice
+ok 359 - english: exactly two consistent personas, valid bundled avatars and persistent choice
+  ---
+  duration_ms: 0.868417
+  type: 'test'
+  ...
+# Subtest: english: responses sends selected persona and current context
+ok 360 - english: responses sends selected persona and current context
+  ---
+  duration_ms: 0.55275
+  type: 'test'
+  ...
+# Subtest: english: chat_completions sends selected persona and current context
+ok 361 - english: chat_completions sends selected persona and current context
+  ---
+  duration_ms: 0.318375
+  type: 'test'
+  ...
+# Subtest: english: codex_cli sends selected persona and current context
+ok 362 - english: codex_cli sends selected persona and current context
+  ---
+  duration_ms: 0.290833
+  type: 'test'
+  ...
+# Subtest: vocab: exactly two consistent personas, valid bundled avatars and persistent choice
+ok 363 - vocab: exactly two consistent personas, valid bundled avatars and persistent choice
+  ---
+  duration_ms: 0.669417
+  type: 'test'
+  ...
+# Subtest: vocab: responses sends selected persona and current context
+ok 364 - vocab: responses sends selected persona and current context
+  ---
+  duration_ms: 0.49475
+  type: 'test'
+  ...
+# Subtest: vocab: chat_completions sends selected persona and current context
+ok 365 - vocab: chat_completions sends selected persona and current context
+  ---
+  duration_ms: 0.292666
+  type: 'test'
+  ...
+# Subtest: vocab: codex_cli sends selected persona and current context
+ok 366 - vocab: codex_cli sends selected persona and current context
+  ---
+  duration_ms: 0.255042
+  type: 'test'
+  ...
+# Subtest: biology: image success does not reconstruct open settings
+ok 367 - biology: image success does not reconstruct open settings
+  ---
+  duration_ms: 9.530958
+  type: 'test'
+  ...
+# Subtest: biology: image failure does not reconstruct open settings
+ok 368 - biology: image failure does not reconstruct open settings
+  ---
+  duration_ms: 1.860083
+  type: 'test'
+  ...
+# Subtest: biology: image cancel does not reconstruct open settings
+ok 369 - biology: image cancel does not reconstruct open settings
+  ---
+  duration_ms: 1.28925
+  type: 'test'
+  ...
+# Subtest: chinese: image success does not reconstruct open settings
+ok 370 - chinese: image success does not reconstruct open settings
+  ---
+  duration_ms: 16.494333
+  type: 'test'
+  ...
+# Subtest: chinese: image failure does not reconstruct open settings
+ok 371 - chinese: image failure does not reconstruct open settings
+  ---
+  duration_ms: 0.614333
+  type: 'test'
+  ...
+# Subtest: chinese: image cancel does not reconstruct open settings
+ok 372 - chinese: image cancel does not reconstruct open settings
+  ---
+  duration_ms: 0.517958
+  type: 'test'
+  ...
+1..372
+# tests 372
+# suites 0
+# pass 372
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2530.710375

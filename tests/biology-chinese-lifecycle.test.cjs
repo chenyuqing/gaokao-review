@@ -31,9 +31,10 @@ function harness(subject) {
     setTimeout: () => 0, clearTimeout(){}, setInterval: () => 0, scrollTo(){},
     TutorTransport: {native: true}});
   ctx.window = ctx;
-  for (const name of ['content', 'foundations', ...(subject === 'chinese' ? ['recitation'] : []), 'progress', 'formulas', 'writing', 'foundation-ui']) {
+  for (const name of ['content', ...(subject === 'biology' ? ['study-data', 'study-model'] : []), 'foundations', ...(subject === 'chinese' ? ['recitation'] : []), 'progress', 'formulas', 'writing', 'foundation-ui']) {
     vm.runInContext(fs.readFileSync(path.join(folder, name + '.js'), 'utf8'), ctx);
   }
+  if (subject === 'biology') vm.runInContext(fs.readFileSync(path.join(folder, 'study-ui.js'), 'utf8'), ctx);
   let goBack;
   ctx[prefix + 'Tutor'] = {avatar: () => '', mount: (_, __, back) => {goBack = back;}, view: () => '',
     open: (_, route) => {ctx.tutorReturn = route;}, returnRoute: () => ctx.tutorReturn, handleBack: () => goBack()};

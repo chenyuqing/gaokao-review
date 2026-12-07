@@ -321,6 +321,12 @@ variant('angle','parallel-case','检查角度极端情形','直线方向垂直�
  ['90°','60°','45°','0°'],3,'数量积为0，方向向量与法向垂直，直线方向平行于平面。线面角的正弦为0，所以角为0°。');
 variant('angle','plane-angle','区分线面角与面面角','两平面的法向如下，平面所成的锐角是多少？',tex`\mathbf n_1=(1,0,0),\quad \mathbf n_2=(1,1,0)`,
  ['30°','45°','60°','90°'],1,'两平面所成锐角的余弦为法向数量积绝对值除以模长积，即1/√2，所以是45°。这里用余弦，与线面角用正弦区分。');
+variant('triangle','after-worked','用内角和筛选候选角','已知一个钝角后，正弦定理给出的两个角都能取吗？',tex`A=120^\circ,\quad a=\sqrt3,\quad b=1`,
+ ['B=30°或150°都成立','只有B=30°成立','只有B=150°成立','不存在三角形'],1,'sin B=b sin A/a=1/2，候选为30°和150°。A=120°已为钝角，150°使内角和超过180°，所以只能取30°，C=30°。');
+variant('sphere-contact','cube','更换几何体重新定位球心','正方体棱长为2，它的外接球和内切球半径分别是多少？',tex`a=2`,
+ ['√3和1','3和1','√2和1','√3和√2'],0,'两球球心都在体中心。外接半径是体对角线一半√3，内切半径是对面距离一半1；不能套正四面体公式。');
+variant('fibonacci','after-worked','机制改变时重写递推','改成每步只能走1级或3级，走到第4级有多少种走法？',tex`\text{允许步长 }1\text{ 或 }3`,
+ ['2','3','5','8'],1,'按最后一步分为来自n−1和n−3两类，不能沿用前两项之和。第4级有1111、13、31共3种。');
 
 // A prerequisite arrow means "helps explain", not a hard lock on study order.
 return {version:1,nodes,byId,byCheck:Object.fromEntries(nodes.flatMap(n=>n.checks.map(q=>[q.id,{...q,nodeId:n.id}]))) };

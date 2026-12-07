@@ -82,7 +82,7 @@ for(const topic of Object.keys(topicNames).sort()){
   for(const unit of units)for(const id of unit.ids)unitsByCard.set(id,unit);
 }
 function topicsPage(){
-  show('topics','<button class="back activity-back" data-go="home">‹　复习首页</button>'+mast('广东高考化学','按考点复习',['11','讲'])+TextbookGuide.render()+
+  show('topics','<button class="back activity-back" data-go="home">‹　复习首页</button>'+mast('广东高考化学','按考点复习',['11','讲'])+ChemStudy.entry()+TextbookGuide.render()+
     Array.from(topicUnits,([id,units])=>'<button class="row activity-row" data-topic="'+id+'"><span class="label"><strong>'+esc(topicNames[id])+'</strong><small>'+esc(units.map(u=>u.name).join(' · '))+'</small></span><span class="chev">›</span></button>').join(''));
 }
 function teachingNote(unit){

@@ -1,8 +1,8 @@
 # 高考数学 Android
 
-当前发布 **0.6.0（构建 7）**，包含本轮学习与独立复测优化。四科普通版和 CLI 版共 8 个 APK 见 `suite-2026.12.04-learning`。更新、安装与验证范围见 [统一发布说明](../../../docs/发布-2026-12-04-学习优化.md)。
+当前发布 **0.11.0（构建14）普通版·轻量内容**，包含12张学习图、84条知识讲解、11道完整推理与对应练习。资源与当前 iOS 包一致，不含整套离线 book/教材原页；本轮跳过 Codex CLI 版。[发布与验证](../../../docs/发布-2026-12-07-理科学习图与知识点.md)。
 
-以下保留工程说明与历史验证记录。
+以下0.5.0安装包表和教材范围保留为历史工程记录，当前下载与内容范围以上述发布说明为准。
 
 显示名「高考数学」，应用标识为 cn.gaokao.math，Android 8.0 及以上，版本 0.5.0（构建 5）。
 
@@ -24,8 +24,7 @@
 使用 JDK 17、Android SDK 35 和 Python 3。设置 JAVA_HOME、ANDROID_HOME 后在此目录执行：
 
 ~~~sh
-./gradlew assembleStandardRelease
-./gradlew assembleCodexRelease
+MATH_LITE=1 ./gradlew assembleStandardRelease
 ~~~
 
 普通版不会下载或打包 CLI。完整版调用 prepare-codex.py，复用化学工程的固定版本清单与 SHA-512 / SHA-256 校验；可用 GAOKAO_CODEX_CACHE 指定已下载的官方归档缓存。请保持同一仓库中的 chemistry-app/mobile/android/prepare-codex.py 可用。
@@ -37,10 +36,10 @@ stage-web.py 只复制发布白名单和教材目录，不打包临时文件、�
 发布前使用自己的持久发布证书签名，密码通过私密文件读取：
 
 ~~~sh
-python3 release-apks.py --sdk "$ANDROID_HOME" \
+python3 release-apks.py --lite --flavor standard --sdk "$ANDROID_HOME" \
   --keystore /private/path/release.p12 --pass-file /private/path/release.pass \
   --output /private/path/release-output
-python3 verify-apks.py --sdk "$ANDROID_HOME" --packages /private/path/release-output
+python3 verify-apks.py --lite --flavor standard --sdk "$ANDROID_HOME" --packages /private/path/release-output
 ~~~
 
 两个版本需使用同一发布证书；请在仓库外妥善保存证书和密码，以便后续覆盖升级。

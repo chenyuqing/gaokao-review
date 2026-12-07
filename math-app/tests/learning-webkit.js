@@ -6,11 +6,11 @@ const change=(selector,value)=>{const el=document.querySelector(selector);el.val
 const widthCheck=name=>check(name,document.documentElement.scrollWidth<=innerWidth+1);
 await frame();check('actual viewport '+expectedWidth,innerWidth===expectedWidth);
 click('[data-route="today"]');check('method homepage',document.querySelector('.learning-hero')?.textContent.includes('范围')||document.querySelector('.learning-hero')?.textContent.length>0);widthCheck('home fits');
-click('[data-route="map"]');change('#learning-chapter','all');check('35 tree nodes',document.querySelectorAll('.knowledge-leaf').length===35);widthCheck('tree fits');
+click('[data-route="map"]');click('[data-action="learn-methods"]');change('#learning-chapter','all');check('all tree nodes',document.querySelectorAll('.knowledge-leaf').length===MathLearningContent.nodes.length);widthCheck('tree fits');
 let count=0;
 for(const n of MathLearningContent.nodes){
  click('[data-route="map"]');
- if(document.querySelector('[data-action="learn-tree"]'))click('[data-action="learn-tree"]');
+ if(document.querySelector('[data-action="learn-methods"]'))click('[data-action="learn-methods"]');
  change('#learning-chapter',n.chapterId);
  click('.knowledge-leaf [data-id="'+n.id+'"]');
  check(n.id+' renders question',document.querySelector('.learning-exercise')!==null);

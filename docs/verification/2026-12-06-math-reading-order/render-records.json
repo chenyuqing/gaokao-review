@@ -1,0 +1,2507 @@
+[
+  {
+    "id": "00",
+    "filename": "00-跨章节总图（概览）.png",
+    "source": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/before-reading-order/00-跨章节总图（概览）.png",
+    "source_sha256": "d3b87066ea92d55f96d4442c4cc8ac780b94f2a02661e2ec0190200cbea80125",
+    "output": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/00-跨章节总图（概览）.png",
+    "sha256": "fd5a70f9a077f8c5115832186a0f7aab899443958bd7296e4ec3991a657b4aab",
+    "nodes": [
+      {
+        "reading_order": 1,
+        "letter": "A",
+        "title": "基础语言与代数",
+        "box": [
+          1173,
+          340,
+          1528,
+          461
+        ],
+        "badge_center": [
+          1191,
+          333
+        ],
+        "badge_bounds": [
+          1174,
+          316,
+          1208,
+          350
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 2,
+        "letter": "B",
+        "title": "函数",
+        "box": [
+          390,
+          336,
+          642,
+          446
+        ],
+        "badge_center": [
+          408,
+          329
+        ],
+        "badge_bounds": [
+          391,
+          312,
+          425,
+          346
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 3,
+        "letter": "C",
+        "title": "导数与最值",
+        "box": [
+          655,
+          493,
+          921,
+          612
+        ],
+        "badge_center": [
+          903,
+          486
+        ],
+        "badge_bounds": [
+          886,
+          469,
+          920,
+          503
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 4,
+        "letter": "D",
+        "title": "数列",
+        "box": [
+          74,
+          128,
+          340,
+          253
+        ],
+        "badge_center": [
+          322,
+          148
+        ],
+        "badge_bounds": [
+          305,
+          131,
+          339,
+          165
+        ],
+        "placement": "manual",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 5,
+        "letter": "E",
+        "title": "向量、坐标与复数",
+        "box": [
+          43,
+          697,
+          352,
+          820
+        ],
+        "badge_center": [
+          61,
+          690
+        ],
+        "badge_bounds": [
+          44,
+          673,
+          78,
+          707
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 6,
+        "letter": "F",
+        "title": "三角与解三角形",
+        "box": [
+          43,
+          486,
+          352,
+          604
+        ],
+        "badge_center": [
+          61,
+          479
+        ],
+        "badge_bounds": [
+          44,
+          462,
+          78,
+          496
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 7,
+        "letter": "G",
+        "title": "立体几何",
+        "box": [
+          654,
+          704,
+          953,
+          824
+        ],
+        "badge_center": [
+          672,
+          697
+        ],
+        "badge_bounds": [
+          655,
+          680,
+          689,
+          714
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 8,
+        "letter": "H",
+        "title": "解析几何",
+        "box": [
+          1376,
+          694,
+          1636,
+          817
+        ],
+        "badge_center": [
+          1394,
+          687
+        ],
+        "badge_bounds": [
+          1377,
+          670,
+          1411,
+          704
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 9,
+        "letter": "I",
+        "title": "计数与概率",
+        "box": [
+          1247,
+          110,
+          1609,
+          243
+        ],
+        "badge_center": [
+          1265,
+          103
+        ],
+        "badge_bounds": [
+          1248,
+          86,
+          1282,
+          120
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 10,
+        "letter": "J",
+        "title": "统计与数据",
+        "box": [
+          640,
+          128,
+          895,
+          252
+        ],
+        "badge_center": [
+          658,
+          121
+        ],
+        "badge_bounds": [
+          641,
+          104,
+          675,
+          138
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      }
+    ],
+    "size": [
+      1792,
+      1008
+    ],
+    "content_offset": [
+      60,
+      8
+    ],
+    "original_pixels_preserved_outside_badges": true
+  },
+  {
+    "id": "01",
+    "filename": "01-函数、导数与数列.png",
+    "source": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/before-reading-order/01-函数、导数与数列.png",
+    "source_sha256": "01e3053c2ef5767882e53377d35cf50b53608961704b54c0058c0eda189023df",
+    "output": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/01-函数、导数与数列.png",
+    "sha256": "269d31a5da97cbe65416ebc7f5f8848065844f075c69dfd9e07ff0adb32ef838",
+    "nodes": [
+      {
+        "reading_order": 1,
+        "letter": "A",
+        "title": "集合与条件",
+        "box": [
+          14,
+          372,
+          199,
+          435
+        ],
+        "badge_center": [
+          32,
+          365
+        ],
+        "badge_bounds": [
+          15,
+          348,
+          49,
+          382
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 2,
+        "letter": "B",
+        "title": "函数",
+        "box": [
+          331,
+          360,
+          531,
+          477
+        ],
+        "badge_center": [
+          349,
+          353
+        ],
+        "badge_bounds": [
+          332,
+          336,
+          366,
+          370
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 3,
+        "letter": "C",
+        "title": "图象与性质",
+        "box": [
+          158,
+          137,
+          345,
+          200
+        ],
+        "badge_center": [
+          176,
+          130
+        ],
+        "badge_bounds": [
+          159,
+          113,
+          193,
+          147
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 4,
+        "letter": "D",
+        "title": "方程与零点",
+        "box": [
+          93,
+          583,
+          278,
+          677
+        ],
+        "badge_center": [
+          111,
+          576
+        ],
+        "badge_bounds": [
+          94,
+          559,
+          128,
+          593
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 5,
+        "letter": "E",
+        "title": "指数模型",
+        "box": [
+          263,
+          716,
+          574,
+          815
+        ],
+        "badge_center": [
+          281,
+          709
+        ],
+        "badge_bounds": [
+          264,
+          692,
+          298,
+          726
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 6,
+        "letter": "F",
+        "title": "导数",
+        "box": [
+          704,
+          180,
+          869,
+          276
+        ],
+        "badge_center": [
+          722,
+          197
+        ],
+        "badge_bounds": [
+          705,
+          180,
+          739,
+          214
+        ],
+        "placement": "manual",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 7,
+        "letter": "G",
+        "title": "单调性与极值",
+        "box": [
+          1033,
+          188,
+          1254,
+          250
+        ],
+        "badge_center": [
+          1051,
+          181
+        ],
+        "badge_bounds": [
+          1034,
+          164,
+          1068,
+          198
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 8,
+        "letter": "H",
+        "title": "最值与参数",
+        "box": [
+          1417,
+          187,
+          1606,
+          249
+        ],
+        "badge_center": [
+          1435,
+          180
+        ],
+        "badge_bounds": [
+          1418,
+          163,
+          1452,
+          197
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 9,
+        "letter": "I",
+        "title": "数列",
+        "box": [
+          793,
+          479,
+          976,
+          589
+        ],
+        "badge_center": [
+          811,
+          472
+        ],
+        "badge_bounds": [
+          794,
+          455,
+          828,
+          489
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 10,
+        "letter": "J",
+        "title": "等差数列",
+        "box": [
+          1111,
+          492,
+          1330,
+          582
+        ],
+        "badge_center": [
+          1129,
+          485
+        ],
+        "badge_bounds": [
+          1112,
+          468,
+          1146,
+          502
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 11,
+        "letter": "K",
+        "title": "等比数列",
+        "box": [
+          1128,
+          639,
+          1313,
+          735
+        ],
+        "badge_center": [
+          1146,
+          632
+        ],
+        "badge_bounds": [
+          1129,
+          615,
+          1163,
+          649
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 12,
+        "letter": "L",
+        "title": "通项与求和",
+        "box": [
+          1466,
+          573,
+          1653,
+          635
+        ],
+        "badge_center": [
+          1484,
+          566
+        ],
+        "badge_bounds": [
+          1467,
+          549,
+          1501,
+          583
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      }
+    ],
+    "size": [
+      1792,
+      1008
+    ],
+    "content_offset": [
+      60,
+      8
+    ],
+    "original_pixels_preserved_outside_badges": true
+  },
+  {
+    "id": "02",
+    "filename": "02-三角函数、平面向量与解三角形.png",
+    "source": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/before-reading-order/02-三角函数、平面向量与解三角形.png",
+    "source_sha256": "3ef34dfc425e651c185062f427c12795eaf6077bb39d7617a8e9ded695e675a5",
+    "output": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/02-三角函数、平面向量与解三角形.png",
+    "sha256": "33b102f196c6c2170625c4b04de636f1c27f304c6be00888ee202eef4c60e0cb",
+    "nodes": [
+      {
+        "reading_order": 1,
+        "letter": "A",
+        "title": "角与单位圆",
+        "box": [
+          95,
+          25,
+          338,
+          245
+        ],
+        "badge_center": [
+          113,
+          18
+        ],
+        "badge_bounds": [
+          96,
+          1,
+          130,
+          35
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 2,
+        "letter": "B",
+        "title": "三角函数图象",
+        "box": [
+          652,
+          25,
+          905,
+          160
+        ],
+        "badge_center": [
+          670,
+          18
+        ],
+        "badge_bounds": [
+          653,
+          1,
+          687,
+          35
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 3,
+        "letter": "C",
+        "title": "三角恒等关系",
+        "box": [
+          621,
+          244,
+          961,
+          366
+        ],
+        "badge_center": [
+          639,
+          237
+        ],
+        "badge_bounds": [
+          622,
+          220,
+          656,
+          254
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 4,
+        "letter": "D",
+        "title": "正弦型函数",
+        "box": [
+          1169,
+          26,
+          1411,
+          153
+        ],
+        "badge_center": [
+          1187,
+          19
+        ],
+        "badge_bounds": [
+          1170,
+          2,
+          1204,
+          36
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 5,
+        "letter": "E",
+        "title": "向量与线性运算",
+        "box": [
+          14,
+          475,
+          229,
+          577
+        ],
+        "badge_center": [
+          32,
+          468
+        ],
+        "badge_bounds": [
+          15,
+          451,
+          49,
+          485
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 6,
+        "letter": "F",
+        "title": "向量坐标",
+        "box": [
+          365,
+          460,
+          545,
+          590
+        ],
+        "badge_center": [
+          383,
+          453
+        ],
+        "badge_bounds": [
+          366,
+          436,
+          400,
+          470
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 7,
+        "letter": "G",
+        "title": "数量积",
+        "box": [
+          665,
+          475,
+          959,
+          607
+        ],
+        "badge_center": [
+          683,
+          468
+        ],
+        "badge_bounds": [
+          666,
+          451,
+          700,
+          485
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 8,
+        "letter": "H",
+        "title": "向量解几何",
+        "box": [
+          949,
+          713,
+          1168,
+          818
+        ],
+        "badge_center": [
+          1150,
+          706
+        ],
+        "badge_bounds": [
+          1133,
+          689,
+          1167,
+          723
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 9,
+        "letter": "I",
+        "title": "余弦定理",
+        "box": [
+          1170,
+          395,
+          1444,
+          493
+        ],
+        "badge_center": [
+          1188,
+          388
+        ],
+        "badge_bounds": [
+          1171,
+          371,
+          1205,
+          405
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 10,
+        "letter": "J",
+        "title": "正弦定理",
+        "box": [
+          1170,
+          537,
+          1444,
+          647
+        ],
+        "badge_center": [
+          1188,
+          530
+        ],
+        "badge_bounds": [
+          1171,
+          513,
+          1205,
+          547
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 11,
+        "letter": "K",
+        "title": "解三角形",
+        "box": [
+          1427,
+          713,
+          1656,
+          818
+        ],
+        "badge_center": [
+          1638,
+          706
+        ],
+        "badge_bounds": [
+          1621,
+          689,
+          1655,
+          723
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      }
+    ],
+    "size": [
+      1792,
+      1008
+    ],
+    "content_offset": [
+      60,
+      8
+    ],
+    "original_pixels_preserved_outside_badges": true
+  },
+  {
+    "id": "03a",
+    "filename": "03A-空间关系与向量方法.png",
+    "source": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/before-reading-order/03A-空间关系与向量方法.png",
+    "source_sha256": "a40a84494b07c59d553364397ef33f58837326708682d4613587cd34d74d8f46",
+    "output": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/03A-空间关系与向量方法.png",
+    "sha256": "b0be32223e34ea7d7dc43623b3d075b15029e8304082df5c86f3f0d9846c0d47",
+    "nodes": [
+      {
+        "reading_order": 1,
+        "letter": "A",
+        "title": "点线面关系",
+        "box": [
+          19,
+          184,
+          355,
+          311
+        ],
+        "badge_center": [
+          37,
+          177
+        ],
+        "badge_bounds": [
+          20,
+          160,
+          54,
+          194
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 2,
+        "letter": "B",
+        "title": "空间向量",
+        "box": [
+          35,
+          612,
+          338,
+          743
+        ],
+        "badge_center": [
+          53,
+          605
+        ],
+        "badge_bounds": [
+          36,
+          588,
+          70,
+          622
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 3,
+        "letter": "C",
+        "title": "方向与法向量",
+        "box": [
+          561,
+          611,
+          943,
+          743
+        ],
+        "badge_center": [
+          579,
+          604
+        ],
+        "badge_bounds": [
+          562,
+          587,
+          596,
+          621
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 4,
+        "letter": "D",
+        "title": "空间平行",
+        "box": [
+          626,
+          190,
+          900,
+          284
+        ],
+        "badge_center": [
+          644,
+          183
+        ],
+        "badge_bounds": [
+          627,
+          166,
+          661,
+          200
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 5,
+        "letter": "E",
+        "title": "空间垂直",
+        "box": [
+          1210,
+          251,
+          1490,
+          345
+        ],
+        "badge_center": [
+          1228,
+          244
+        ],
+        "badge_bounds": [
+          1211,
+          227,
+          1245,
+          261
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 6,
+        "letter": "F",
+        "title": "空间角与距离",
+        "box": [
+          1150,
+          594,
+          1654,
+          814
+        ],
+        "badge_center": [
+          1168,
+          587
+        ],
+        "badge_bounds": [
+          1151,
+          570,
+          1185,
+          604
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      }
+    ],
+    "size": [
+      1792,
+      1008
+    ],
+    "content_offset": [
+      60,
+      8
+    ],
+    "original_pixels_preserved_outside_badges": true
+  },
+  {
+    "id": "03b",
+    "filename": "03B-截面、球与空间度量.png",
+    "source": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/before-reading-order/03B-截面、球与空间度量.png",
+    "source_sha256": "3492b4145e19b939a8bd2384c49fa5e732f02aa0dc6db9124f8faba3e0e90b95",
+    "output": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/03B-截面、球与空间度量.png",
+    "sha256": "a7eb968ba9829d69539af2d43889cc8fbd72d533908643f6dd4c0714eb3fa8c5",
+    "nodes": [
+      {
+        "reading_order": 1,
+        "letter": "A",
+        "title": "立体图形与度量",
+        "box": [
+          43,
+          57,
+          393,
+          277
+        ],
+        "badge_center": [
+          61,
+          50
+        ],
+        "badge_bounds": [
+          44,
+          33,
+          78,
+          67
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 2,
+        "letter": "B",
+        "title": "空间平行",
+        "box": [
+          1313,
+          366,
+          1631,
+          486
+        ],
+        "badge_center": [
+          1331,
+          359
+        ],
+        "badge_bounds": [
+          1314,
+          342,
+          1348,
+          376
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 3,
+        "letter": "C",
+        "title": "截面",
+        "box": [
+          1313,
+          57,
+          1631,
+          227
+        ],
+        "badge_center": [
+          1331,
+          50
+        ],
+        "badge_bounds": [
+          1314,
+          33,
+          1348,
+          67
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 4,
+        "letter": "D",
+        "title": "球的切接",
+        "box": [
+          668,
+          57,
+          1006,
+          227
+        ],
+        "badge_center": [
+          686,
+          50
+        ],
+        "badge_bounds": [
+          669,
+          33,
+          703,
+          67
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 5,
+        "letter": "E",
+        "title": "空间垂直",
+        "box": [
+          1313,
+          622,
+          1631,
+          744
+        ],
+        "badge_center": [
+          1331,
+          615
+        ],
+        "badge_bounds": [
+          1314,
+          598,
+          1348,
+          632
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 6,
+        "letter": "F",
+        "title": "空间角与距离",
+        "box": [
+          43,
+          574,
+          393,
+          790
+        ],
+        "badge_center": [
+          61,
+          567
+        ],
+        "badge_bounds": [
+          44,
+          550,
+          78,
+          584
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 7,
+        "letter": "G",
+        "title": "动态与探索",
+        "box": [
+          668,
+          614,
+          1005,
+          768
+        ],
+        "badge_center": [
+          686,
+          607
+        ],
+        "badge_bounds": [
+          669,
+          590,
+          703,
+          624
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      }
+    ],
+    "size": [
+      1792,
+      1008
+    ],
+    "content_offset": [
+      60,
+      8
+    ],
+    "original_pixels_preserved_outside_badges": true
+  },
+  {
+    "id": "04a",
+    "filename": "04A-坐标、复数与平面几何.png",
+    "source": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/before-reading-order/04A-坐标、复数与平面几何.png",
+    "source_sha256": "e447a26604e0fc2ae32883819ba53351d7850f5413fdcdd4374d7a423d0fd370",
+    "output": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/04A-坐标、复数与平面几何.png",
+    "sha256": "33857b05bf965c6e3f3908989534a2ace76f97644e778ff5ac22d2ccebcac38c",
+    "nodes": [
+      {
+        "reading_order": 1,
+        "letter": "A",
+        "title": "平面坐标与向量",
+        "box": [
+          41,
+          54,
+          367,
+          190
+        ],
+        "badge_center": [
+          59,
+          47
+        ],
+        "badge_bounds": [
+          42,
+          30,
+          76,
+          64
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 2,
+        "letter": "B",
+        "title": "复数与复平面",
+        "box": [
+          642,
+          58,
+          956,
+          193
+        ],
+        "badge_center": [
+          660,
+          51
+        ],
+        "badge_bounds": [
+          643,
+          34,
+          677,
+          68
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 3,
+        "letter": "C",
+        "title": "数量积",
+        "box": [
+          40,
+          679,
+          359,
+          815
+        ],
+        "badge_center": [
+          58,
+          672
+        ],
+        "badge_bounds": [
+          41,
+          655,
+          75,
+          689
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 4,
+        "letter": "D",
+        "title": "坐标与轨迹方程",
+        "box": [
+          563,
+          385,
+          901,
+          535
+        ],
+        "badge_center": [
+          581,
+          378
+        ],
+        "badge_bounds": [
+          564,
+          361,
+          598,
+          395
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 5,
+        "letter": "E",
+        "title": "直线方程",
+        "box": [
+          1265,
+          406,
+          1600,
+          546
+        ],
+        "badge_center": [
+          1283,
+          399
+        ],
+        "badge_bounds": [
+          1266,
+          382,
+          1300,
+          416
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 6,
+        "letter": "F",
+        "title": "圆",
+        "box": [
+          1228,
+          53,
+          1623,
+          195
+        ],
+        "badge_center": [
+          1246,
+          46
+        ],
+        "badge_bounds": [
+          1229,
+          29,
+          1263,
+          63
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 7,
+        "letter": "G",
+        "title": "两直线关系",
+        "box": [
+          667,
+          680,
+          1001,
+          820
+        ],
+        "badge_center": [
+          685,
+          673
+        ],
+        "badge_bounds": [
+          668,
+          656,
+          702,
+          690
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 8,
+        "letter": "H",
+        "title": "直线与圆",
+        "box": [
+          1314,
+          672,
+          1631,
+          826
+        ],
+        "badge_center": [
+          1332,
+          665
+        ],
+        "badge_bounds": [
+          1315,
+          648,
+          1349,
+          682
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      }
+    ],
+    "size": [
+      1792,
+      1008
+    ],
+    "content_offset": [
+      60,
+      8
+    ],
+    "original_pixels_preserved_outside_badges": true
+  },
+  {
+    "id": "04b",
+    "filename": "04B-圆锥曲线、方程与最值.png",
+    "source": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/before-reading-order/04B-圆锥曲线、方程与最值.png",
+    "source_sha256": "96c9c2789d2a58e7b6fdebb511b56b28d2889373138cceb855c4759846afb05f",
+    "output": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/04B-圆锥曲线、方程与最值.png",
+    "sha256": "2fb7a827049acdbc38a5012eaa33b27d29b74b67efe085d6aea1c3cfdd70f794",
+    "nodes": [
+      {
+        "reading_order": 1,
+        "letter": "A",
+        "title": "椭圆",
+        "box": [
+          141,
+          35,
+          518,
+          227
+        ],
+        "badge_center": [
+          159,
+          28
+        ],
+        "badge_bounds": [
+          142,
+          11,
+          176,
+          45
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 2,
+        "letter": "B",
+        "title": "双曲线",
+        "box": [
+          679,
+          35,
+          1002,
+          227
+        ],
+        "badge_center": [
+          697,
+          28
+        ],
+        "badge_bounds": [
+          680,
+          11,
+          714,
+          45
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 3,
+        "letter": "C",
+        "title": "抛物线",
+        "box": [
+          1162,
+          35,
+          1530,
+          227
+        ],
+        "badge_center": [
+          1180,
+          28
+        ],
+        "badge_bounds": [
+          1163,
+          11,
+          1197,
+          45
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 4,
+        "letter": "D",
+        "title": "直线方程",
+        "box": [
+          16,
+          607,
+          326,
+          731
+        ],
+        "badge_center": [
+          34,
+          600
+        ],
+        "badge_bounds": [
+          17,
+          583,
+          51,
+          617
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 5,
+        "letter": "E",
+        "title": "二次方程的根",
+        "box": [
+          16,
+          390,
+          326,
+          542
+        ],
+        "badge_center": [
+          34,
+          383
+        ],
+        "badge_bounds": [
+          17,
+          366,
+          51,
+          400
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 6,
+        "letter": "F",
+        "title": "直线与圆锥曲线交点",
+        "box": [
+          623,
+          396,
+          1048,
+          541
+        ],
+        "badge_center": [
+          720.75,
+          389
+        ],
+        "badge_bounds": [
+          704,
+          372,
+          738,
+          406
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 7,
+        "letter": "G",
+        "title": "定值、定点与定线",
+        "box": [
+          1338,
+          401,
+          1655,
+          524
+        ],
+        "badge_center": [
+          1356,
+          394
+        ],
+        "badge_bounds": [
+          1339,
+          377,
+          1373,
+          411
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 8,
+        "letter": "H",
+        "title": "函数与导数",
+        "box": [
+          600,
+          667,
+          955,
+          787
+        ],
+        "badge_center": [
+          618,
+          660
+        ],
+        "badge_bounds": [
+          601,
+          643,
+          635,
+          677
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 9,
+        "letter": "I",
+        "title": "几何最值与范围",
+        "box": [
+          1320,
+          633,
+          1655,
+          777
+        ],
+        "badge_center": [
+          1338,
+          626
+        ],
+        "badge_bounds": [
+          1321,
+          609,
+          1355,
+          643
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      }
+    ],
+    "size": [
+      1792,
+      1008
+    ],
+    "content_offset": [
+      60,
+      8
+    ],
+    "original_pixels_preserved_outside_badges": true
+  },
+  {
+    "id": "05a",
+    "filename": "05A-事件、计数与条件概率.png",
+    "source": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/before-reading-order/05A-事件、计数与条件概率.png",
+    "source_sha256": "7f2d869a94f3dffa472571a8e24e5ccba3028529b19b146e1f965113199fec3f",
+    "output": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/05A-事件、计数与条件概率.png",
+    "sha256": "8763aedbf73b1a421f5f244c22506a547c105b9c15c49c650d1b1cdb16420ab0",
+    "nodes": [
+      {
+        "reading_order": 1,
+        "letter": "A",
+        "title": "事件与样本空间",
+        "box": [
+          54,
+          51,
+          362,
+          190
+        ],
+        "badge_center": [
+          72,
+          44
+        ],
+        "badge_bounds": [
+          55,
+          27,
+          89,
+          61
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 2,
+        "letter": "B",
+        "title": "计数与排列组合",
+        "box": [
+          126,
+          383,
+          537,
+          519
+        ],
+        "badge_center": [
+          144,
+          376
+        ],
+        "badge_bounds": [
+          127,
+          359,
+          161,
+          393
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 3,
+        "letter": "C",
+        "title": "概率与古典概型",
+        "box": [
+          619,
+          27,
+          944,
+          236
+        ],
+        "badge_center": [
+          637,
+          20
+        ],
+        "badge_bounds": [
+          620,
+          3,
+          654,
+          37
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 4,
+        "letter": "D",
+        "title": "条件概率与全概率",
+        "box": [
+          1113,
+          383,
+          1521,
+          547
+        ],
+        "badge_center": [
+          1503,
+          376
+        ],
+        "badge_bounds": [
+          1486,
+          359,
+          1520,
+          393
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 5,
+        "letter": "E",
+        "title": "事件独立性",
+        "box": [
+          1216,
+          51,
+          1581,
+          183
+        ],
+        "badge_center": [
+          1234,
+          44
+        ],
+        "badge_bounds": [
+          1217,
+          27,
+          1251,
+          61
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 6,
+        "letter": "F",
+        "title": "随机变量与分布列",
+        "box": [
+          572,
+          656,
+          934,
+          800
+        ],
+        "badge_center": [
+          590,
+          649
+        ],
+        "badge_bounds": [
+          573,
+          632,
+          607,
+          666
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 7,
+        "letter": "G",
+        "title": "期望与方差",
+        "box": [
+          1320,
+          656,
+          1639,
+          800
+        ],
+        "badge_center": [
+          1338,
+          649
+        ],
+        "badge_bounds": [
+          1321,
+          632,
+          1355,
+          666
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      }
+    ],
+    "size": [
+      1792,
+      1008
+    ],
+    "content_offset": [
+      60,
+      8
+    ],
+    "original_pixels_preserved_outside_badges": true
+  },
+  {
+    "id": "05b",
+    "filename": "05B-计数、二项式与分布模型.png",
+    "source": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/before-reading-order/05B-计数、二项式与分布模型.png",
+    "source_sha256": "ba50220ca0d4abad5f1f198352bc3292e060c777b3b63f49d07e5cb82cd6d6db",
+    "output": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/05B-计数、二项式与分布模型.png",
+    "sha256": "da39744dde75f310d07c4a68c24515afac37a17282957982f16818d271dbe875",
+    "nodes": [
+      {
+        "reading_order": 1,
+        "letter": "A",
+        "title": "计数与排列组合",
+        "box": [
+          48,
+          69,
+          372,
+          202
+        ],
+        "badge_center": [
+          66,
+          62
+        ],
+        "badge_bounds": [
+          49,
+          45,
+          83,
+          79
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 2,
+        "letter": "B",
+        "title": "二项式定理",
+        "box": [
+          627,
+          69,
+          945,
+          202
+        ],
+        "badge_center": [
+          645,
+          62
+        ],
+        "badge_bounds": [
+          628,
+          45,
+          662,
+          79
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 3,
+        "letter": "C",
+        "title": "随机变量与分布列",
+        "box": [
+          627,
+          582,
+          1001,
+          717
+        ],
+        "badge_center": [
+          645,
+          575
+        ],
+        "badge_bounds": [
+          628,
+          558,
+          662,
+          592
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 4,
+        "letter": "D",
+        "title": "超几何分布",
+        "box": [
+          48,
+          582,
+          351,
+          716
+        ],
+        "badge_center": [
+          66,
+          575
+        ],
+        "badge_bounds": [
+          49,
+          558,
+          83,
+          592
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 5,
+        "letter": "E",
+        "title": "独立重复试验",
+        "box": [
+          1275,
+          69,
+          1590,
+          202
+        ],
+        "badge_center": [
+          1293,
+          62
+        ],
+        "badge_bounds": [
+          1276,
+          45,
+          1310,
+          79
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 6,
+        "letter": "F",
+        "title": "二项分布",
+        "box": [
+          1164,
+          343,
+          1655,
+          514
+        ],
+        "badge_center": [
+          1637,
+          336
+        ],
+        "badge_bounds": [
+          1620,
+          319,
+          1654,
+          353
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 7,
+        "letter": "G",
+        "title": "期望与方差",
+        "box": [
+          1189,
+          645,
+          1639,
+          796
+        ],
+        "badge_center": [
+          1207,
+          638
+        ],
+        "badge_bounds": [
+          1190,
+          621,
+          1224,
+          655
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      }
+    ],
+    "size": [
+      1792,
+      1008
+    ],
+    "content_offset": [
+      60,
+      8
+    ],
+    "original_pixels_preserved_outside_badges": true
+  },
+  {
+    "id": "05c",
+    "filename": "05C-样本、统计与概率模型.png",
+    "source": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/before-reading-order/05C-样本、统计与概率模型.png",
+    "source_sha256": "559d3129325682617be759cf709e61e6c706fbabc0058905c4e47ccd756da02d",
+    "output": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/05C-样本、统计与概率模型.png",
+    "sha256": "f241d4b0cddd993208dc05a129a47bef655b071206bb80b30542c4c0688eef0f",
+    "nodes": [
+      {
+        "reading_order": 1,
+        "letter": "A",
+        "title": "抽样与统计图表",
+        "box": [
+          100,
+          147,
+          417,
+          284
+        ],
+        "badge_center": [
+          118,
+          140
+        ],
+        "badge_bounds": [
+          101,
+          123,
+          135,
+          157
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 2,
+        "letter": "B",
+        "title": "样本数字特征",
+        "box": [
+          687,
+          137,
+          994,
+          319
+        ],
+        "badge_center": [
+          705,
+          130
+        ],
+        "badge_bounds": [
+          688,
+          113,
+          722,
+          147
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 3,
+        "letter": "C",
+        "title": "样本估计总体",
+        "box": [
+          1267,
+          147,
+          1589,
+          284
+        ],
+        "badge_center": [
+          1285,
+          140
+        ],
+        "badge_bounds": [
+          1268,
+          123,
+          1302,
+          157
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 4,
+        "letter": "D",
+        "title": "成对数据分析",
+        "box": [
+          80,
+          646,
+          380,
+          777
+        ],
+        "badge_center": [
+          98,
+          639
+        ],
+        "badge_bounds": [
+          81,
+          622,
+          115,
+          656
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 5,
+        "letter": "E",
+        "title": "函数模型",
+        "box": [
+          43,
+          375,
+          337,
+          493
+        ],
+        "badge_center": [
+          61,
+          368
+        ],
+        "badge_bounds": [
+          44,
+          351,
+          78,
+          385
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 6,
+        "letter": "F",
+        "title": "期望与方差",
+        "box": [
+          670,
+          645,
+          991,
+          777
+        ],
+        "badge_center": [
+          688,
+          638
+        ],
+        "badge_bounds": [
+          671,
+          621,
+          705,
+          655
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 7,
+        "letter": "G",
+        "title": "正态分布",
+        "box": [
+          1308,
+          643,
+          1620,
+          787
+        ],
+        "badge_center": [
+          1326,
+          636
+        ],
+        "badge_bounds": [
+          1309,
+          619,
+          1343,
+          653
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      }
+    ],
+    "size": [
+      1792,
+      1008
+    ],
+    "content_offset": [
+      60,
+      8
+    ],
+    "original_pixels_preserved_outside_badges": true
+  },
+  {
+    "id": "06",
+    "filename": "06-集合、逻辑与跨章节入口.png",
+    "source": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/before-reading-order/06-集合、逻辑与跨章节入口.png",
+    "source_sha256": "570eeeb06d47e5758714b9a3e003ab4a3a713a8a329cd63de44f7d60138a7048",
+    "output": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/06-集合、逻辑与跨章节入口.png",
+    "sha256": "5bbd3b7980820c1850ed337ac10a72d284fd0f49d751b2615a4aa44546b1f90d",
+    "nodes": [
+      {
+        "reading_order": 1,
+        "letter": "A",
+        "title": "集合与区间",
+        "box": [
+          45,
+          177,
+          392,
+          331
+        ],
+        "badge_center": [
+          63,
+          170
+        ],
+        "badge_bounds": [
+          46,
+          153,
+          80,
+          187
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 2,
+        "letter": "B",
+        "title": "命题与逻辑",
+        "box": [
+          43,
+          620,
+          379,
+          775
+        ],
+        "badge_center": [
+          61,
+          613
+        ],
+        "badge_bounds": [
+          44,
+          596,
+          78,
+          630
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 3,
+        "letter": "C",
+        "title": "函数与定义域",
+        "box": [
+          826,
+          141,
+          1144,
+          251
+        ],
+        "badge_center": [
+          844,
+          134
+        ],
+        "badge_bounds": [
+          827,
+          117,
+          861,
+          151
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 4,
+        "letter": "D",
+        "title": "事件与样本空间",
+        "box": [
+          1270,
+          134,
+          1613,
+          243
+        ],
+        "badge_center": [
+          1288,
+          127
+        ],
+        "badge_bounds": [
+          1271,
+          110,
+          1305,
+          144
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 5,
+        "letter": "E",
+        "title": "不等式解集",
+        "box": [
+          1338,
+          311,
+          1641,
+          437
+        ],
+        "badge_center": [
+          1356,
+          304
+        ],
+        "badge_bounds": [
+          1339,
+          287,
+          1373,
+          321
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 6,
+        "letter": "F",
+        "title": "恒成立与存在性",
+        "box": [
+          834,
+          481,
+          1185,
+          595
+        ],
+        "badge_center": [
+          852,
+          474
+        ],
+        "badge_bounds": [
+          835,
+          457,
+          869,
+          491
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 7,
+        "letter": "G",
+        "title": "坐标与轨迹方程",
+        "box": [
+          1303,
+          672,
+          1630,
+          789
+        ],
+        "badge_center": [
+          1321,
+          665
+        ],
+        "badge_bounds": [
+          1304,
+          648,
+          1338,
+          682
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      }
+    ],
+    "size": [
+      1792,
+      1008
+    ],
+    "content_offset": [
+      60,
+      8
+    ],
+    "original_pixels_preserved_outside_badges": true
+  },
+  {
+    "id": "07",
+    "filename": "07-二次关系与最值工具.png",
+    "source": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/before-reading-order/07-二次关系与最值工具.png",
+    "source_sha256": "74f5634cb17b97fb67fe9d7cfd1e8c8b81186a2935df6fb725293505f9bfe7ba",
+    "output": "/Volumes/JD5-1TB/gaokao/docs/verification/2026-12-06-math-reading-order/07-二次关系与最值工具.png",
+    "sha256": "6b3da3550417ec37be04d3654895a59984e5eba05fc060b8624ddffde0943d8e",
+    "nodes": [
+      {
+        "reading_order": 1,
+        "letter": "A",
+        "title": "二次函数",
+        "box": [
+          653,
+          145,
+          1018,
+          295
+        ],
+        "badge_center": [
+          671,
+          138
+        ],
+        "badge_bounds": [
+          654,
+          121,
+          688,
+          155
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 2,
+        "letter": "B",
+        "title": "二次方程的根",
+        "box": [
+          47,
+          150,
+          379,
+          273
+        ],
+        "badge_center": [
+          65,
+          143
+        ],
+        "badge_bounds": [
+          48,
+          126,
+          82,
+          160
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 3,
+        "letter": "C",
+        "title": "等式与不等式性质",
+        "box": [
+          1288,
+          435,
+          1630,
+          555
+        ],
+        "badge_center": [
+          1306,
+          428
+        ],
+        "badge_bounds": [
+          1289,
+          411,
+          1323,
+          445
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 4,
+        "letter": "D",
+        "title": "一元二次不等式",
+        "box": [
+          1291,
+          150,
+          1629,
+          284
+        ],
+        "badge_center": [
+          1309,
+          143
+        ],
+        "badge_bounds": [
+          1292,
+          126,
+          1326,
+          160
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 5,
+        "letter": "E",
+        "title": "解析几何交点",
+        "box": [
+          47,
+          435,
+          380,
+          555
+        ],
+        "badge_center": [
+          65,
+          428
+        ],
+        "badge_bounds": [
+          48,
+          411,
+          82,
+          445
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 6,
+        "letter": "F",
+        "title": "恒成立与存在性",
+        "box": [
+          653,
+          435,
+          1018,
+          555
+        ],
+        "badge_center": [
+          671,
+          428
+        ],
+        "badge_bounds": [
+          654,
+          411,
+          688,
+          445
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 7,
+        "letter": "G",
+        "title": "基本不等式",
+        "box": [
+          48,
+          659,
+          430,
+          803
+        ],
+        "badge_center": [
+          66,
+          652
+        ],
+        "badge_bounds": [
+          49,
+          635,
+          83,
+          669
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      },
+      {
+        "reading_order": 8,
+        "letter": "H",
+        "title": "最值与参数",
+        "box": [
+          837,
+          663,
+          1244,
+          803
+        ],
+        "badge_center": [
+          855,
+          656
+        ],
+        "badge_bounds": [
+          838,
+          639,
+          872,
+          673
+        ],
+        "placement": "corner",
+        "obstruction_pixels": 0
+      }
+    ],
+    "size": [
+      1792,
+      1008
+    ],
+    "content_offset": [
+      60,
+      8
+    ],
+    "original_pixels_preserved_outside_badges": true
+  }
+]

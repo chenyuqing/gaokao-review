@@ -78,7 +78,7 @@ test('new mathematical answers match independently enumerated or computed result
 });
 test('new diagnostic exercises require a valid answer and a valid explanation',()=>{for(const s of ['biology','chinese','physics']){const c=content[s],P=load(s+'-app/progress.js'),old=load('tests/fixtures/pre-textbook-answer-keys.json')[s];for(const n of c.nodes.filter(n=>!old[n.checks[0].id])){const state=P.fresh();for(const mode of ['basic','transfer']){const d=P.draft(state,n.id,mode),q=c.byQuestion[d.questionId];d.answer=q.answer;assert.throws(()=>P.submit(state,n.id,mode,1000));d.reason=q.reasonAnswer;P.submit(state,n.id,mode,1000);assert.equal(P.status(state,n.id,1000).lastCorrect,true);}}}});
 test('all seven index pages load the guide before app startup, and offline bundles include it',()=>{
- for(const[s,app]of Object.entries(apps)){const html=read(app+'/index.html');for(const f of ['textbook-data.js','textbook-guide.js','textbook-guide.css']){assert(html.includes(f));assert.equal(read(app+'/textbook-guide.js'),read('shared/textbook-guide.js'));if(s!=='chemistry')assert(read(app+'/sw.js').includes('"'+f+'"'),s+':'+f);}assert(html.indexOf('src="textbook-guide.js"')<html.indexOf('src="app.js'));}
+ for(const[s,app]of Object.entries(apps)){const html=read(app+'/index.html');for(const f of ['textbook-data.js','textbook-guide.js','textbook-guide.css']){assert(html.includes(f));assert.equal(load(app+'/textbook-guide.js').results(load(app+'/textbook-data.js'),''),load('shared/textbook-guide.js').results(load(app+'/textbook-data.js'),''),s+': shared catalogue output without optional study hooks');if(s!=='chemistry')assert(read(app+'/sw.js').includes('"'+f+'"'),s+':'+f);}assert(html.indexOf('src="textbook-guide.js"')<html.indexOf('src="app.js'));}
  for(const p of ['math-app/mobile/android/stage-web.py','math-app/mobile/ios/Scripts/copy-web.sh'])for(const f of ['textbook-data.js','textbook-guide.js','textbook-guide.css'])assert(read(p).includes(f));
 });
 test('chemistry reveals every card, including textbook cards without a legacy teaching unit',()=>{
@@ -87,6 +87,7 @@ test('chemistry reveals every card, including textbook cards without a legacy te
  vm.runInContext(read(apps.chemistry+'/cards.js')+'\n'+read(apps.chemistry+'/syllabus.js')+'\n'+`
  const esc=s=>String(s),revealedCards=new Set(),ratedCards=new Set(),records={},labels=['忘了','模糊','记得'];
  const ChemChecks={cardExposure(){},link(){return '';}};
+ const ChemStudy={cardLinks(id){return '<span data-study-card="'+id+'"></span>';}};
  const sourceLinks=()=>'',activityLinks=()=>'',pastPapers=topic=>'paper:'+topic,resources=html=>html;
  const buttons=(items,key)=>items.map((label,i)=>'<button data-'+key+'="'+i+'">'+label+'</button>').join('');
  const show=(section,html)=>{globalThis.rendered={section,html};};
@@ -100,6 +101,7 @@ test('chemistry reveals every card, including textbook cards without a legacy te
   vm.runInContext('queue=[cards.find(c=>c.id===cardId)];review(true);',box);
   assert.equal(box.rendered.section,'answer',card.id);
   assert.match(box.rendered.html,/data-rate="0"/,card.id);
+  assert(box.rendered.html.includes('data-study-card="'+card.id+'"'),card.id+': study links remain available');
   if(card.id.startsWith('tb-')){assert(box.rendered.html.includes(card.a),card.id);assert(!box.rendered.html.includes('paper:'),card.id);}
   else assert.match(box.rendered.html,/paper:\d{2}/,card.id);
  }

@@ -10,8 +10,26 @@ test('method tree covers ten chapters and all 80 source lectures; dependencies f
  const visited=new Set(),active=new Set();function visit(id){assert.ok(C.byId[id],id);assert.ok(!active.has(id),'cycle at '+id);if(visited.has(id))return;active.add(id);C.byId[id].prerequisites.forEach(visit);active.delete(id);visited.add(id);}
  C.nodes.forEach(n=>{visit(n.id);for(const id of [...n.related,...n.prerequisites])assert.ok(C.byId[id],id);for(const id of n.bookIds)assert.ok(context.B.unit(id),id);assert.equal(n.steps.length,3);assert.ok(n.why&&n.boundary&&n.recall&&n.explain);});
 });
+test('learning links make related methods bidirectional and give prerequisite arrows priority',()=>{
+ const before=JSON.stringify(C.nodes),s=L.fresh();answer(s,'range','check',true,time);const events=JSON.stringify(s.events);
+ const range=L.links('range');
+ assert.deepEqual(range.related.map(n=>n.id),['quadratic']);
+ assert.ok(L.links('quadratic').related.some(n=>n.id==='range'));
+ assert.ok(!range.related.some(n=>n.id==='domain'));
+ assert.ok(!L.links('domain').related.some(n=>n.id==='range'));
+ for(const n of C.nodes){
+  const links=L.links(n.id),ids=links.related.map(x=>x.id);
+  assert.equal(new Set(ids).size,ids.length,n.id+' has duplicate related methods');
+  for(const related of links.related){
+   assert.ok(L.links(related.id).related.some(x=>x.id===n.id),n.id+' -> '+related.id+' is not symmetric');
+   assert.ok(!links.before.some(x=>x.id===related.id),n.id+' repeats a prerequisite as related');
+   assert.ok(!links.after.some(x=>x.id===related.id),n.id+' repeats a follow-up as related');
+  }
+ }
+ assert.equal(C.nodes.length,43);assert.equal(JSON.stringify(C.nodes),before);assert.equal(JSON.stringify(s.events),events);
+});
 test('all original checks and variants have unique choices and strict mathematical rendering',()=>{
- assert.equal(Object.keys(C.byCheck).length,98);
+ assert.equal(Object.keys(C.byCheck).length,101);
  for(const q of Object.values(C.byCheck)){assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.ok(q.answer>=0&&q.answer<4);assert.doesNotThrow(()=>katex.renderToString(q.formula,{throwOnError:true,strict:'error'}),q.id);assert.ok(!/[\u0000-\u0008\u000b-\u001f]/.test(q.formula),q.id);}
 });
 test('worked derivations render and parameter boundaries agree',()=>{
@@ -57,7 +75,7 @@ test('a repeated same-day answer cannot postpone an already scheduled review',()
  answer(s,'range','transfer',true,time+60*60000);assert.equal(L.status(s,'range').due,due);assert.equal(L.status(s,'range').delayed,0);
 });
 test('tree states, notes, pending answers and evidence survive local save/load and export normalization',()=>{
- const s=P.empty();answer(s.learning,'range','check',true,time);s.learning.notes.range='交集必须同时满足两个条件。';s.learning.view={nodeId:'range',tab:'transfer',mode:'graph',query:'范围',chapter:'sets'};L.draft(s.learning,'range','transfer',true).selected=1;
+ const s=P.empty();answer(s.learning,'range','check',true,time);s.learning.notes.range='交集必须同时满足两个条件。';s.learning.view={nodeId:'range',tab:'transfer',mode:'atlas',query:'范围',chapter:'sets'};L.draft(s.learning,'range','transfer',true).selected=1;
  const db={raw:null,getItem(){return this.raw},setItem(_,v){this.raw=v}};P.save(s,db);const restored=P.load(db);
  assert.deepEqual(restored.learning,s.learning);assert.deepEqual(P.normalize(JSON.parse(JSON.stringify(s))).learning,s.learning);
  assert.equal(P.normalize({schema:2,records:[]}).learning.events.length,0);

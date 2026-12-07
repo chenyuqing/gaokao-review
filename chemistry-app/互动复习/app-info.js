@@ -1,5 +1,5 @@
 const AppInfo = (() => {
-  let info=TutorTransport.native?null:{version:'1.4',build:'9',platform:'网页'};
+  let info=TutorTransport.native?null:{version:'1.9',build:'15',platform:'网页'};
   function label(){return info?'版本 '+info.version+' · 构建 '+info.build:'版本与关于'}
   async function load(){
     if(TutorTransport.native){try{info=await TutorTransport.appInfo()}catch{info=null}}

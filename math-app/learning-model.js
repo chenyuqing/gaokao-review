@@ -1,17 +1,24 @@
 /* Local review heuristics. The curve is an estimate, never measured mastery. */
 (function(root,factory){const C=typeof module==='object'&&module.exports?require('./learning-content.js'):root.MathLearningContent;const api=factory(C);if(typeof module==='object'&&module.exports)module.exports=api;else root.MathLearning=api;})(typeof globalThis!=='undefined'?globalThis:this,C=>{
 'use strict';
+const Maps=typeof module==='object'&&module.exports?require('./learning-map-model.js'):globalThis.MathLearningMaps;
+const Knowledge=typeof module==='object'&&module.exports?require('./knowledge-content.js'):globalThis.MathKnowledge;
 const DAY=86400000, RETENTION=.85;
 const obj=v=>v&&typeof v==='object'&&!Array.isArray(v)?v:{};
 const validTime=v=>Number.isFinite(v)&&v>=0&&v<=8640000000000000;
 const uid=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
 const validId=v=>typeof v==='string'&&/^[a-zA-Z0-9-]{1,100}$/.test(v)&&!['constructor','prototype','__proto__'].includes(v);
 const known=id=>Object.hasOwn(C.byId,id);
-function fresh(){return {schema:1,events:[],drafts:{},pausedDrafts:{},notes:{},deferred:{},view:{nodeId:'range',tab:'check',mode:'tree',query:'',chapter:'all'}};}
+const pairKey=(a,b)=>[a,b].sort().join('|');
+const prerequisitePairs=new Set(C.nodes.flatMap(n=>n.prerequisites.map(id=>pairKey(n.id,id))));
+const relatedById=Object.fromEntries(C.nodes.map(n=>[n.id,[]]));
+const relatedPairs=new Set(C.nodes.flatMap(n=>n.related.filter(id=>known(id)&&id!==n.id).map(id=>pairKey(n.id,id))));
+for(const key of relatedPairs){if(prerequisitePairs.has(key))continue;const [a,b]=key.split('|');relatedById[a].push(C.byId[b]);relatedById[b].push(C.byId[a]);}
+function fresh(){return {schema:1,atlas:Maps.fresh(),knowledge:Knowledge.fresh(),events:[],drafts:{},pausedDrafts:{},questionDrafts:{},notes:{},deferred:{},view:{nodeId:'range',tab:'check',mode:'tree',query:'',chapter:'all'}};}
 function normalize(raw){
  if(raw===undefined||raw===null)return fresh();
  if(raw.schema!==1||!Array.isArray(raw.events))throw Error('学习图记录格式不受支持，请保留原备份');
- const s=fresh(),ids=new Set();
+ const s=fresh(),ids=new Set();s.atlas=Maps.normalize(raw.atlas);s.knowledge=Knowledge.normalize(raw.knowledge);
  for(const e of raw.events){
   if(!e||!validId(e.id)||!validId(e.nodeId)||!validTime(e.at)||ids.has(e.id)||!['exposure','answer'].includes(e.type))throw Error('学习图记录存在无效或重复事件');
   ids.add(e.id);
@@ -30,8 +37,9 @@ function normalize(raw){
   }
  }
  for(const [id,n] of Object.entries(obj(raw.notes)))if(validId(id)&&typeof n==='string')s.notes[id]=n.slice(0,3000);
+ for(const [id,d] of Object.entries(obj(raw.questionDrafts))){const q=C.byCheck[id];if(!q||!d||!validId(d.id)||d.checkId!==id||s.drafts[q.nodeId]?.id===d.id)continue;s.questionDrafts[id]={id:d.id,checkId:id,selected:Number.isInteger(d.selected)&&d.selected>=0&&d.selected<q.options.length?d.selected:null,hint:d.hint===true,effort:d.effort==='hard'?'hard':'ok'};}
  for(const [id,t] of Object.entries(obj(raw.deferred)))if(validId(id)&&validTime(t))s.deferred[id]=t;
- const v=obj(raw.view);s.view={nodeId:known(v.nodeId)?v.nodeId:'range',tab:['check','method','transfer','graph'].includes(v.tab)?v.tab:'check',mode:v.mode==='graph'?'graph':'tree',query:typeof v.query==='string'?v.query.slice(0,100):'',chapter:typeof v.chapter==='string'?v.chapter:'all'};
+ const v=obj(raw.view);s.view={nodeId:known(v.nodeId)?v.nodeId:'range',tab:['check','method','transfer','graph'].includes(v.tab)?v.tab:'check',mode:v.mode==='methods'?'methods':['graph','atlas'].includes(v.mode)?'atlas':'tree',query:typeof v.query==='string'?v.query.slice(0,100):'',chapter:typeof v.chapter==='string'?v.chapter:'all'};
  return s;
 }
 function history(s,id){return s.events.filter(e=>e.nodeId===id).map((e,i)=>({...e,order:i})).sort((a,b)=>a.at-b.at||a.order-b.order);}
@@ -64,23 +72,34 @@ function pickQuestion(s,id,kind){
  const last=q=>attempts.filter(e=>e.checkId===q.id).at(-1)?.at??-1;
  return [...choices].sort((a,b)=>count(a)-count(b)||last(a)-last(b))[0];
 }
-function draft(s,id,kind='check',force=false){
+function draft(s,id,kind='check',force=false,questionId=''){
  if(!known(id))throw Error('知识点不存在');
  if(!['check','transfer'].includes(kind))throw Error('训练类型不存在');
  const d=s.drafts[id],previousKind=C.byCheck[d?.checkId]?.kind;
+ s.questionDrafts??={};
+ if(questionId){const q=C.byCheck[questionId];if(q?.nodeId!==id||q.kind!==kind)throw Error('指定训练题不匹配');if(!force&&d?.checkId===questionId)return d;
+  s.pausedDrafts??={};const bank=s.pausedDrafts[id]??={};
+  if(d&&previousKind!==kind)bank[previousKind]=d;
+  const paused=bank[kind];if(paused&&!s.events.some(e=>e.id===paused.id))s.questionDrafts[paused.checkId]=paused;
+  delete bank[kind];if(!Object.keys(bank).length)delete s.pausedDrafts[id];
+  if(d&&!s.events.some(e=>e.id===d.id))s.questionDrafts[d.checkId]=d;
+  const saved=s.questionDrafts[questionId];delete s.questionDrafts[questionId];
+  return s.drafts[id]=!force&&saved?saved:{id:uid(),checkId:questionId,selected:null,hint:false,effort:'ok'};
+ }
  if(!force&&d&&previousKind===kind)return d;
  s.pausedDrafts??={};const bank=s.pausedDrafts[id]??={};
  if(d&&previousKind!==kind)bank[previousKind]=d;
  const saved=bank[kind];delete bank[kind];
  if(!Object.keys(bank).length)delete s.pausedDrafts[id];
- if(!force&&saved)return s.drafts[id]=saved;
+  if(!force&&saved){delete s.questionDrafts[saved.checkId];return s.drafts[id]=saved;}
  const question=pickQuestion(s,id,kind);
+ const byQuestion=s.questionDrafts[question.id];delete s.questionDrafts[question.id];if(!force&&byQuestion)return s.drafts[id]=byQuestion;
  return s.drafts[id]={id:uid(),checkId:question.id,selected:null,hint:false,effort:'ok'};
 }
 function exposure(s,id,now=Date.now(),token=uid()){
  if(!known(id)||!validTime(now))throw Error('无法记录学习时间');
  const key=token+'-view';if(!s.events.some(e=>e.id===key))s.events.push({id:key,nodeId:id,at:now,type:'exposure'});
- for(const d of [s.drafts[id],...Object.values(s.pausedDrafts?.[id]||{})])if(d&&!s.events.some(e=>e.id===d.id))d.hint=true;
+ for(const d of [s.drafts[id],...Object.values(s.pausedDrafts?.[id]||{}),...Object.values(s.questionDrafts||{}).filter(d=>C.byCheck[d.checkId]?.nodeId===id)])if(d&&!s.events.some(e=>e.id===d.id))d.hint=true;
 }
 function submit(s,id,now=Date.now()){
  const d=s.drafts[id],q=d&&C.byCheck[d.checkId];if(!q||q.nodeId!==id||!validTime(now))throw Error('作答记录不匹配');
@@ -130,7 +149,7 @@ function recommendations(s,minutes=20,now=Date.now(),papers=[]){
  for(const n of C.nodes){const r=status(s,n.id,now);if(r.attempts===0&&n.prerequisites.every(p=>status(s,p,now).lastCorrect===true))push(n,n.prerequisites.length?'前置方法已有作答记录，可以尝试':'起始方法，可以直接检验理解');}
  return out;
 }
-function links(id){const n=C.byId[id];return {before:n.prerequisites.map(p=>C.byId[p]),after:C.nodes.filter(x=>x.prerequisites.includes(id)),related:n.related.map(p=>C.byId[p])};}
+function links(id){const n=C.byId[id];return {before:n.prerequisites.map(p=>C.byId[p]),after:C.nodes.filter(x=>x.prerequisites.includes(id)),related:relatedById[id]};}
 function defer(s,id,now=Date.now()){if(!known(id))throw Error('知识点不存在');s.deferred[id]=now+DAY;}
 return {DAY,RETENTION,fresh,normalize,status,history,pickQuestion,draft,submit,exposure,due,mockFollowups,recommendations,links,defer,uid};
 });

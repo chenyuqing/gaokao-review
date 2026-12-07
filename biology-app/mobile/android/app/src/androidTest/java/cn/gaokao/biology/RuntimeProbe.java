@@ -133,6 +133,15 @@ public final class RuntimeProbe extends Instrumentation {
                 String value = evaluate(web, "window.qaResult || null");
                 if (!"null".equals(value)) {
                     result.putString("result", value);
+                    if ("true".equals(arguments.getString("screenshot"))) {
+                        android.graphics.Bitmap shot = getUiAutomation().takeScreenshot();
+                        if (shot == null) throw new java.io.IOException("Screenshot unavailable");
+                        try (java.io.FileOutputStream file = new java.io.FileOutputStream(
+                                new java.io.File(getTargetContext().getExternalCacheDir(), "study-probe.png"))) {
+                            if (!shot.compress(android.graphics.Bitmap.CompressFormat.PNG, 100, file))
+                                throw new java.io.IOException("Screenshot failed");
+                        } finally { shot.recycle(); }
+                    }
                     if (value.contains("PASS")) status = Activity.RESULT_OK;
                     // Instrumentation.finish kills its target process. Let Chromium finish
                     // its scheduled localStorage write before the upgrade persistence check.

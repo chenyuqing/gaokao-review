@@ -9,7 +9,7 @@ function history(s,id){return (s.foundations?.events||[]).filter(e=>e.nodeId===i
 function status(s,id,now=Date.now()){
  const r={read:false,attempts:0,independent:0,stage:0,due:null,last:null,lastExposure:null,grade:null};
  for(const e of history(s,id)){
-  if(e.type==='exposure'){r.read=true;r.lastExposure=e.at;continue;}
+  if(e.type==='exposure'){r.read=r.read||e.partial!==true;r.lastExposure=e.at;continue;}
   const assisted=e.assisted||(r.lastExposure!==null&&e.at-r.lastExposure<DAY);
   const delayed=r.last!==null&&e.at-r.last>=DAY&&!assisted;
   r.attempts++;r.grade=e.grade;
@@ -25,9 +25,9 @@ function status(s,id,now=Date.now()){
  r.label=r.dueNow?'到期回忆':r.grade==='forgot'?'待重学':r.grade==='partial'?'待巩固':r.attempts?'已安排复习':r.read?'已读 · 待回忆':'未学习';
  return r;
 }
-function expose(s,id,now=Date.now()){
+function expose(s,id,now=Date.now(),partial=false){
  if(!known(id)||!validTime(now))throw Error('概念入口无效');
- s.foundations??=fresh();s.foundations.events.push({id:uid(),nodeId:id,type:'exposure',at:now});
+ s.foundations??=fresh();s.foundations.events.push({id:uid(),nodeId:id,type:'exposure',at:now,...(partial?{partial:true}:{})});
  const d=s.foundations.drafts[id];if(d&&!(d.revealed&&validTime(d.recalledAt))&&!s.foundations.events.some(e=>e.id===d.id))d.assisted=true;
 }
 function draft(s,id,now=Date.now(),force=false){
@@ -60,6 +60,7 @@ function normalize(raw){
  for(const e of raw.events){
   if(!e||!known(e.nodeId)||!validId(e.id)||ids.has(e.id)||!validTime(e.at)||!['exposure','answer'].includes(e.type))throw Error('概念学习事件无效');
   ids.add(e.id);const v={id:e.id,nodeId:e.nodeId,type:e.type,at:e.at};
+  if(e.type==='exposure'&&e.partial===true)v.partial=true;
   if(e.type==='answer'){if(!['forgot','partial','good'].includes(e.grade)||typeof e.assisted!=='boolean'||typeof e.answer!=='string')throw Error('概念回忆记录无效');Object.assign(v,{grade:e.grade,assisted:e.assisted,answer:e.answer.slice(0,3000)});}
   out.events.push(v);
  }

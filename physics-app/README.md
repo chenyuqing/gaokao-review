@@ -4,8 +4,10 @@
 
 ## 当前版本内容
 
-0.3.0（构建5）的教材目录与专题扩展已纳入本次普通版APK，iPhone新版已覆盖安装。[目录修订](../docs/textbook/README.md) · [本轮验证](../docs/verification/2026-12-05-textbook-expansion.md)。
+iOS 与 Android 普通版均为0.5.0（构建7），包含111条基础知识、17张可交互学习图，并联通原有方法、例题与练习。2026-12-07发布Android普通版；专用模拟器学习交互、覆盖升级及记录保留检查通过。[发布说明](../docs/发布-2026-12-07-理科学习图与知识点.md) · [Android验证](../docs/verification/2026-12-07-science-android/README.md)。
 
+- 「知识」中分为知识点、学习图、方法训练；17图的A—H建议阅读顺序、方向箭头与136处节点位置均保留。节点可进入对应知识讲解、例题与不同的小练，知识页可定位回图。
+- 111条基础知识均含定义、原因、适用条件、原创例题和即时小练；39条前后知识联系说明连接原因。小练结果独立保存，不增加方法掌握度；进入讲解会记录相关方法的提示曝光。
 - 7条主线、41个方法节点、82道原创基础与迁移题；每个节点都有研究对象/过程提示、方法步骤、公式边界、误区和完整解析。
 - 知识树显示前置关系；节点页面显示前后关联。基础检验、迁移变式和每个节点分别保存草稿与错因笔记。
 - 41个节点的规范公式卡：分数、根号、上下标、矢量、符号含义、单位和适用条件；题目与解析中的数学表达也使用本地KaTeX排版。查看公式仍计入提示曝光。
@@ -48,6 +50,6 @@ python3 physics-app/scripts/stage-web.py /tmp/physics-web-stage
 
 [Android构建](mobile/android/README.md) · [iOS构建](mobile/ios/README.md) · [实际验证记录](docs/verification.md)。2026年12月4日已将0.1.0（1）的开发签名Release构建安装到iPhone 12，启动与两项原生资源测试通过；触摸自动测试因XCTest连接错误未能执行。此后0.1.1（2）已完成签名、89项随包资源核对及iPhone覆盖安装，版本与系统启动回执通过；[本次安装记录](docs/verification/release-011-iphone.json)。[五科统一Release已发布](https://github.com/chenyuqing/gaokao-review/releases/tag/xigua-2026.12.04-2331)，含10个APK及核验附件。构建和安装通过不能替代真机触摸验证。
 
-当前发布与安装记录见[七款普通版Release](../docs/发布-2026-12-05-教材目录与专题扩展.md)；Codex CLI版APK暂缓发布。
+当前Android发布记录见[四科普通版Release](../docs/发布-2026-12-07-理科学习图与知识点.md)；Codex CLI版APK暂缓发布。
 
 2026-12-05更新：助教对话页顶部直接显示「麻辣女教师／温雅男助教」，选择自动保存并同步头像，保留问题和设置草稿。[七款人格入口验收](../docs/verification/2026-12-05-tutor-persona-entry.md)。

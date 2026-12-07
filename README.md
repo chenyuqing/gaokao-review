@@ -21,9 +21,9 @@
 
 西瓜高考是一组面向高考复习的独立应用。用方法树串起数学知识，转动图形看清空间关系，在化学模型里观察结构，在物理实验里验证规律，在英语练习和单词复习中反复提取记忆。助教保留在每个应用里，能带着当前题目或学习内容继续讲解。
 
-**最新发布：2026年12月05日 17:18 · 七款普通版 APK。** 加入477条复习书目录主题和新增专题，七款均已重新构建，助教对话页可直接切换两种人格；暂缓Codex CLI版APK发布。[本次发布说明](docs/发布-2026-12-05-教材目录与专题扩展.md)
+**最新发布：2026年12月07日 · 理科四款普通版 APK。** 数学、物理、化学、生物同步最新版 iOS 的知识点、学习图和例题联动，包含方向箭头、字母建议阅读顺序、图中节点与练习入口。各科独立安装，本轮跳过 Codex CLI 版。[本次发布说明](docs/发布-2026-12-07-理科学习图与知识点.md)
 
-**本次内容：** 数学43个方法/98道检验、物理41个方法/82道检验、生物50节/238个概念/100道检验、语文35节/70道检验、英语20个语法专题/68道客观题、化学229张卡；单词增加36个教材主题索引。[教材修订说明](docs/textbook/README.md) · [专题验收与截图](docs/verification/2026-12-05-textbook-expansion.md)
+**本次内容：** 数学12图/84条知识、物理17图/111条知识、化学19图/144条概念、生物22图/168处节点导读；均联通对应例题或现有练习。[Android验证与截图](docs/verification/2026-12-07-science-android/README.md)
 
 ## 选一个应用开始
 
@@ -32,10 +32,10 @@
 | 应用 | 适合怎样复习 | 已发布安装包包含 |
 |---|---|---|
 | **📜 高考语文** | 从文本依据出发理解、默写与写作，跨天检验记忆 | 35节讲解、105条概念、70道原创双层题、20组默写片段、10项读写任务与助教 |
-| **📐 高考数学** | 找到方法之间的联系，把空间问题转成可计算的问题 | 43 个方法节点、98 道理解与迁移练习、3 个几何模板、19 题模拟卷、706 页打印体与助教 |
-| **🧪 高考化学** | 用知识卡、模型和实验理解结构与反应，再安排复习 | 229 张知识卡、6 道判断与依据题、16 个分子模型、12 项交互实验、436 张关联课件原页与助教 |
-| **🧲 高考物理** | 从研究对象、过程和适用条件出发，用实验与变式建立理解 | 41个方法节点、82道原创双层检验题、5个参数化二维实验、间隔复习和助教 |
-| **🌱 高考生物** | 连接细胞、遗传、稳态、生态与实验，用过程模型解释机制 | 50节讲解、238条概念、50个方法节点、100道原创双层题、3个交互模型、8个开放表达任务与助教 |
+| **📐 高考数学** | 找到方法之间的联系，把空间问题转成可计算的问题 | 12 张学习图、84 条知识讲解、11 道完整推理、43 个方法/101 道练习、几何与模拟卷；当前为不含教材原页的轻量内容包 |
+| **🧪 高考化学** | 用知识卡、模型和实验理解结构与反应，再安排复习 | 19 张学习图、144 条概念讲解与小练、229 张知识卡、分子模型、交互实验、关联课件与助教 |
+| **🧲 高考物理** | 从研究对象、过程和适用条件出发，用实验与变式建立理解 | 17 张学习图、111 条知识讲解、41 个方法、82 道双层检验题、5 个二维实验与助教 |
+| **🌱 高考生物** | 连接细胞、遗传、稳态、生态与实验，用过程模型解释机制 | 22 张学习图、168 处节点导读、50 节讲解/238 条概念、100 道双层题、3 个模型与助教 |
 | **📖 高考英语** | 练阅读、听力、语法和写作，带着问题找助教 | 原创训练预览：20 个词汇、20个语法专题、68 道客观题、3 个写作任务、离线听力与错题；总分口径 150 分 |
 | **🔤 高考单词** | 听发音、回想词义、逐字母拼写，复习到期词汇 | 3,677 个词条及离线发音、间隔复习、听辨、亮绿色下划线拼写、生词本与助教 |
 
@@ -47,23 +47,23 @@
 
 ## 下载与安装
 
-**本次提供七款普通版APK，全部重新构建。** 发布标签：`xigua-2026.12.05-1656`。暂缓Codex CLI版，以减少下载体积。
+**本次更新数学、物理、化学、生物四款普通版 APK。** 发布标签：`xigua-2026.12.07-0949`。语文、英语、单词继续提供 2026-12-06 已发布版本；本轮没有重新构建这三款。
 
 | 应用 | 版本 / 构建 | 普通版 APK | 大小 |
 |---|---|---|---|
-| 高考语文 | 0.2.0 / 5 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1656/gaokao-chinese-0.2.0-standard.apk) | 3.4 MiB |
-| 高考数学 | 0.8.0 / 10 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1656/gaokao-math-0.8.0-standard.apk) | 208.4 MiB |
-| 高考化学 | 1.7 / 13 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1656/gaokao-chemistry-1.7-standard.apk) | 28.7 MiB |
-| 高考物理 | 0.3.0 / 5 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1656/gaokao-physics-0.3.0-standard.apk) | 3.1 MiB |
-| 高考生物 | 0.2.0 / 8 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1656/gaokao-biology-0.2.0-standard.apk) | 4.2 MiB |
-| 高考英语 | 0.4.0 / 7 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1656/gaokao-english-0.4.0-standard.apk) | 3.0 MiB |
-| 高考单词 | 0.4.0 / 12 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.05-1656/gaokao-english-vocab-0.4.0-standard.apk) | 23.8 MiB |
+| 高考语文 | 0.3.0 / 6 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.06-content/gaokao-chinese-0.3.0-standard.apk) | 3.4 MiB |
+| 高考数学 | 0.11.0 / 14 | [下载·轻量内容](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.07-0949/gaokao-math-0.11.0-lite.apk) | 15.7 MiB |
+| 高考化学 | 1.9 / 15 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.07-0949/gaokao-chemistry-1.9-standard.apk) | 49.5 MiB |
+| 高考物理 | 0.5.0 / 7 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.07-0949/gaokao-physics-0.5.0-standard.apk) | 23.4 MiB |
+| 高考生物 | 0.4.0 / 10 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.07-0949/gaokao-biology-0.4.0-standard.apk) | 21.0 MiB |
+| 高考英语 | 0.5.0 / 8 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.06-content/gaokao-english-0.5.0-standard.apk) | 3.0 MiB |
+| 高考单词 | 0.5.0 / 13 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.06-content/gaokao-english-vocab-0.5.0-standard.apk) | 23.8 MiB |
 
-普通版包含离线学习和助教，可使用Responses / Chat Completions接口。数学包包含离线课件约208 MiB，其余约3–29 MiB；全部约274.5 MiB。同包名、同持久签名可覆盖更新；从历史CLI版切换后需选择直接模型接口。
+普通版包含离线学习和助教，可使用 Responses / Chat Completions 接口。数学继续采用当前 iOS 的轻量内容范围，不含整套离线 book/教材原页；文件名 `lite` 表示内容范围，仍属普通版。四科新包共约 109.6 MiB。相同包名、相同持久签名可覆盖更新；从历史 CLI 版切换后需选择直接模型接口。
 
-[按时间查看所有版本](docs/版本下载.md) · [最新Release与校验文件](https://github.com/chenyuqing/gaokao-review/releases/tag/xigua-2026.12.05-1656) · [本次验证范围](docs/发布-2026-12-05-教材目录与专题扩展.md)。历史CLI附件保留在对应旧版本中。
+[按时间查看所有版本](docs/版本下载.md) · [最新 Release 与校验文件](https://github.com/chenyuqing/gaokao-review/releases/tag/xigua-2026.12.07-0949) · [本次验证范围](docs/发布-2026-12-07-理科学习图与知识点.md)。本轮跳过 Codex CLI 版，历史附件保留在对应旧版本中。
 
-**iPhone / iPad**：七款新版已用开发签名覆盖安装到iPhone 12，版本、启动及3秒后进程检查通过。未卸载或清空记录。本轮未做完整触摸回归或真实云模型验收。目前没有App Store、TestFlight或通用IPA下载。[iOS构建入口](docs/开发指南.md#ios)
+**iPhone / iPad**：本次发布 Android APK，四科内容以此前更新的 iOS 包为基准逐文件核对。iOS 仍使用开发签名安装，目前没有 App Store、TestFlight 或通用 IPA 下载。[iOS构建入口](docs/开发指南.md#ios)
 
 ## 怎么开始
 

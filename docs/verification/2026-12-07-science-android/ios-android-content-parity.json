@@ -1,0 +1,30 @@
+[
+  {
+    "subject": "math",
+    "iosFilesChecked": 115,
+    "missing": [],
+    "mismatch": [],
+    "extraAndroidAssets": []
+  },
+  {
+    "subject": "physics",
+    "iosFilesChecked": 115,
+    "missing": [],
+    "mismatch": [],
+    "extraAndroidAssets": []
+  },
+  {
+    "subject": "chemistry",
+    "iosFilesChecked": 567,
+    "missing": [],
+    "mismatch": [],
+    "extraAndroidAssets": []
+  },
+  {
+    "subject": "biology",
+    "iosFilesChecked": 127,
+    "missing": [],
+    "mismatch": [],
+    "extraAndroidAssets": []
+  }
+]

@@ -1,6 +1,6 @@
 # 高考物理 iOS
 
-独立工程`PhysicsReview.xcodeproj`，版本0.1.1（构建2），应用标识`cn.gaokao.physics`，最低iOS17。复用本仓库的WKWebView离线资源加载器、模型桥接、安全存储与嵌入式CLI组件。
+独立工程`PhysicsReview.xcodeproj`，版本0.5.0（构建7），应用标识`cn.gaokao.physics`，最低iOS17。复用本仓库的WKWebView离线资源加载器、模型桥接、安全存储与嵌入式CLI组件。
 
 Apple Silicon模拟器编译示例：
 

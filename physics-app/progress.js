@@ -1,10 +1,11 @@
 /* Local, explainable spaced review. Intervals are a heuristic, not measured forgetting probabilities. */
 (function(root,factory){const C=typeof module==='object'&&module.exports?require('./content.js'):root.PhysicsContent;const api=factory(C);if(typeof module==='object'&&module.exports)module.exports=api;else root.PhysicsProgress=api;})(globalThis,C=>{
 'use strict';
+const K=typeof module==='object'&&module.exports?require('./knowledge-content.js'):globalThis.PhysicsKnowledge;
 const DAY=86400000,steps=C.reviewSteps,known=id=>Object.hasOwn(C.byId,id),qid=id=>Object.hasOwn(C.byQuestion,id);
 const uid=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
 const time=n=>Number.isFinite(n)&&n>=0&&n<=8640000000000000;
-function fresh(){return {schema:1,app:'gaokao-physics',events:[],drafts:{},notes:{},minutes:15,view:{route:'today',nodeId:'kinematics',mode:'basic',group:'all',lab:'projectile'}};}
+function fresh(){return {schema:1,app:'gaokao-physics',events:[],drafts:{},knowledge:{checks:{}},notes:{},minutes:15,view:{route:'today',nodeId:'kinematics',mode:'basic',group:'all',lab:'projectile'}};}
 function history(s,id){return s.events.filter(e=>e.nodeId===id).map((e,i)=>({...e,order:i})).sort((a,b)=>a.at-b.at||a.order-b.order);}
 function status(s,id,now=Date.now()){
  const r={attempts:0,correct:0,stage:0,delayed:0,independent:0,due:null,last:null,lastExposure:null,lastCorrect:null,verified:false,transfer:false};const variants=new Set();
@@ -77,7 +78,9 @@ function normalize(raw){
  }
  for(const [id,note] of Object.entries(raw.notes||{}))if(known(id)&&typeof note==='string')s.notes[id]=note.slice(0,3000);
  s.minutes=[15,30].includes(raw.minutes)?raw.minutes:15;
- const v=raw.view||{};s.view={route:['today','tree','node','lab','review','settings'].includes(v.route)?v.route:'today',nodeId:known(v.nodeId)?v.nodeId:'kinematics',mode:v.mode==='transfer'?'transfer':'basic',group:C.groups.some(g=>g.id===v.group)?v.group:'all',lab:['projectile','force','circuit','magnetic','wave'].includes(v.lab)?v.lab:'projectile'};
+ const v=raw.view||{};s.view={route:['today','tree','node','knowledge','lab','review','settings'].includes(v.route)?v.route:'today',nodeId:known(v.nodeId)?v.nodeId:'kinematics',mode:v.mode==='transfer'?'transfer':'basic',group:C.groups.some(g=>g.id===v.group)?v.group:'all',lab:['projectile','force','circuit','magnetic','wave'].includes(v.lab)?v.lab:'projectile'};
+ for(const [id,check] of Object.entries(raw.knowledge?.checks||{})){const n=K.byId[id];if(n&&Number.isInteger(check?.selected)&&check.selected>=0&&check.selected<n.quiz.options.length)s.knowledge.checks[id]={selected:check.selected,submitted:check.submitted===true};}
+ Object.assign(s.view,{lane:['knowledge','maps','training'].includes(v.lane)?v.lane:'knowledge',mapId:/^(0[0-9]|1[0-6])$/.test(v.mapId)?v.mapId:'00',knowledgeId:K.byId[v.knowledgeId]?v.knowledgeId:K.nodes[0].id,knowledgeMapId:/^(0[0-9]|1[0-6])$/.test(v.knowledgeMapId)?v.knowledgeMapId:''});
  return s;
 }
 return {DAY,steps,fresh,normalize,status,history,draft,expose,submit,due,recommendations,nextMode};

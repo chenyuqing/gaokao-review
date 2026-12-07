@@ -14,8 +14,8 @@ parser.add_argument("--sdk", type=Path, required=True)
 parser.add_argument("--packages", type=Path, required=True)
 parser.add_argument("--certificate-sha256", help="Optional expected release certificate fingerprint")
 parser.add_argument("--flavor", choices=("standard", "codex", "all"), default="standard", help="Release standard APK only by default; CLI is opt-in")
-parser.add_argument("--version", default="0.9.0")
-parser.add_argument("--version-code", type=int, default=11)
+parser.add_argument("--version", default="0.11.0")
+parser.add_argument("--version-code", type=int, default=14)
 parser.add_argument("--lite", action="store_true")
 args = parser.parse_args()
 root = Path(__file__).resolve().parent
@@ -24,6 +24,8 @@ tools = args.sdk.resolve() / "build-tools/35.0.0"
 files = ("index.html style.css visual.css visual-model.js visual-ui.js content.js learning-content.js learning-model.js learning-ui.js mock-content.js mock-model.js mock-ui.js progress.js app.js ios.js tutor.js tutor-personas.js tutor-model.js tutor-render.js tutor-transport.js tutor-settings.js tutor-images.js tutor-images.css manifest.webmanifest math-lite.js" if args.lite else "index.html style.css visual.css visual-model.js visual-ui.js content.js textbook-data.js textbook-guide.js textbook-guide.css learning-content.js learning-model.js learning-ui.js mock-content.js mock-model.js mock-ui.js book.js book-text-index.js book-render.js book-text.js book-ui.js book-offline.js progress.js app.js ios.js tutor.js tutor-personas.js tutor-model.js tutor-render.js tutor-transport.js tutor-settings.js tutor-images.js tutor-images.css manifest.webmanifest").split()
 if args.lite:
     files = list(dict.fromkeys(files))
+files += "knowledge-content.js knowledge-ui.js knowledge.css learning-map-data.js learning-map-model.js learning-map-ui.js learning-map.css".split()
+files += [str(p.relative_to(course)) for p in (course / "assets/learning-maps").rglob("*") if p.is_file() and not p.name.startswith(".")]
 files += ["assets/icons/" + n for n in "gaokao-math-1024.png tutor-avatar.png tutor-avatar-female.png".split()]
 files += [str(p.relative_to(course)) for name in (("vendor",) if args.lite else ("vendor", "book")) for p in (course / name).rglob("*") if p.is_file() and not p.name.startswith(".")]
 shared = runpy.run_path(str(root.parents[2] / "chemistry-app/mobile/android/prepare-codex.py"))

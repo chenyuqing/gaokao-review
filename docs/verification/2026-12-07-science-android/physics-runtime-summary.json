@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "cli": false,
+  "app": {
+    "version": "0.5.0",
+    "build": "7",
+    "platform": "Android"
+  },
+  "width": 412,
+  "checks": 1385,
+  "failures": [],
+  "upgradeFromPreviousRelease": true,
+  "reinstallPreservesLearning": true,
+  "preservedStorageKeys": 1,
+  "emulator": "Android API 35 arm64, dedicated Science_Release_API35",
+  "screenshot": "physics-study.png",
+  "subject": "physics"
+}

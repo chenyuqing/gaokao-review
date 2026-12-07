@@ -25,10 +25,10 @@ final class PhysicsUITests: XCTestCase {
         let app = XCUIApplication()
         app.launchArguments = ["--physics-ui-test"]
         app.launch()
-        let tree = app.webViews.buttons["知识树"]
+        let tree = app.webViews.buttons["知识"]
         XCTAssertTrue(tree.waitForExistence(timeout: 15))
         tree.tap()
-        XCTAssertTrue(app.webViews.staticTexts["物理知识树"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.webViews.staticTexts["物理知识点"].waitForExistence(timeout: 5))
     }
 
     func testPhysicalTimeChartAndFormulaOnPhone() {

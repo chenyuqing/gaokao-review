@@ -1,0 +1,14 @@
+{
+  "flavor": "standard",
+  "bytes": 24583647,
+  "resources": 115,
+  "cliFiles": 0,
+  "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+  "sha256": "a5a705694e59890b81af5880362af9bf9d8401cb6fbbf04c4f30cc7819aee54e",
+  "subject": "physics",
+  "version": "0.5.0",
+  "versionCode": 7,
+  "filename": "gaokao-physics-0.5.0-standard.apk",
+  "distribution": "standard",
+  "contentVariant": "full"
+}

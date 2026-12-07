@@ -41,9 +41,9 @@ def date(release):
 def packages(release, prefix):
     result = {}
     for asset in release["assets"]:
-        match = re.fullmatch(re.escape(prefix) + r"-(\d+(?:\.\d+)*)(?:-(standard|codex))?\.apk", asset["name"])
+        match = re.fullmatch(re.escape(prefix) + r"-(\d+(?:\.\d+)*)(?:-(standard|codex|lite))?\.apk", asset["name"])
         if match:
-            result[match[2] or "standard"] = (match[1], asset)
+            result["standard" if match[2] == "lite" else (match[2] or "standard")] = (match[1], asset)
     return result
 
 

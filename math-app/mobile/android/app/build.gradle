@@ -18,8 +18,8 @@ android {
         applicationId 'cn.gaokao.math'
         minSdk 26
         targetSdk 35
-        versionCode 12
-        versionName '0.9.1'
+        versionCode 14
+        versionName '0.11.0'
         testInstrumentationRunner 'cn.gaokao.math.RuntimeProbe'
     }
     flavorDimensions += 'distribution'
@@ -55,7 +55,7 @@ def codexStage = tasks.register('stageCodex', Exec) {
 }
 def webStage = tasks.register('stageWeb', Exec) {
     inputs.files(fileTree(rootProject.file('../..')) {
-        include '*.html', '*.css', '*.js', '*.webmanifest', 'assets/icons/*.png', 'vendor/**', 'book/**'
+        include '*.html', '*.css', '*.js', '*.webmanifest', 'assets/icons/*.png', 'assets/learning-maps/**', 'vendor/**', 'book/**'
     })
     inputs.file(rootProject.file('stage-web.py'))
     inputs.file(rootProject.file('../lite_index.py'))

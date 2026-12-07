@@ -1,0 +1,14 @@
+{
+  "flavor": "standard",
+  "bytes": 51943605,
+  "resources": 567,
+  "cliFiles": 0,
+  "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+  "sha256": "9280d1d7519bbda0f460cefef12787666776e309e7b494f9ae97c4965c14a5d2",
+  "subject": "chemistry",
+  "version": "1.9",
+  "versionCode": 15,
+  "filename": "gaokao-chemistry-1.9-standard.apk",
+  "distribution": "standard",
+  "contentVariant": "full"
+}

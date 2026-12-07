@@ -1,6 +1,8 @@
 # 高考物理 Android
 
-独立应用 `cn.gaokao.physics`，版本0.2.0（versionCode 3），最低Android 8.0。普通版与CLI版使用同一应用标识，使用同一签名时可以互相覆盖升级，学习记录保留。
+独立应用 `cn.gaokao.physics`，版本0.5.0（versionCode 7），最低Android 8.0。普通版与CLI版使用同一应用标识，使用同一签名时可以互相覆盖升级，学习记录保留。
+
+2026-12-07普通版已同步 iOS 的111条知识与17张学习图，关联例题和练习；本轮跳过CLI版。[发布与验证](../../../docs/发布-2026-12-07-理科学习图与知识点.md)。
 
 - `standard`：离线知识树、练习和实验；助教支持Responses与Chat Completions。
 - `codex`：同样的学习内容，额外打包ARM64/x86_64的CLI组件。

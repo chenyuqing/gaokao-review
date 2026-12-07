@@ -1,0 +1,14 @@
+{
+  "flavor": "standard",
+  "bytes": 22020485,
+  "resources": 127,
+  "cliFiles": 0,
+  "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+  "sha256": "ace41ff72f1366edc88e13b5c236348bfa6d9575a6598741abb4684bb5c1a1f0",
+  "subject": "biology",
+  "version": "0.4.0",
+  "versionCode": 10,
+  "filename": "gaokao-biology-0.4.0-standard.apk",
+  "distribution": "standard",
+  "contentVariant": "full"
+}

@@ -1,0 +1,4 @@
+85caf571cfd0887f4126618c42445ca9544bb8e711fa0ea07dc30b7f1d9196b6  gaokao-math-0.11.0-lite.apk
+a5a705694e59890b81af5880362af9bf9d8401cb6fbbf04c4f30cc7819aee54e  gaokao-physics-0.5.0-standard.apk
+9280d1d7519bbda0f460cefef12787666776e309e7b494f9ae97c4965c14a5d2  gaokao-chemistry-1.9-standard.apk
+ace41ff72f1366edc88e13b5c236348bfa6d9575a6598741abb4684bb5c1a1f0  gaokao-biology-0.4.0-standard.apk

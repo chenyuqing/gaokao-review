@@ -1,10 +1,11 @@
 /* Local, explainable spaced review. Intervals are a heuristic, not measured forgetting probabilities. */
 (function(root,factory){const C=typeof module==='object'&&module.exports?require('./content.js'):root.BiologyContent;const F=typeof module==='object'&&module.exports?require('./foundations.js'):root.BiologyFoundations;const api=factory(C,F);if(typeof module==='object'&&module.exports)module.exports=api;else root.BiologyProgress=api;})(globalThis,(C,F)=>{
 'use strict';
+const M=typeof module==='object'&&module.exports?require('./study-model.js'):globalThis.BiologyStudyModel;
 const DAY=86400000,steps=C.reviewSteps,known=id=>Object.hasOwn(C.byId,id),qid=id=>Object.hasOwn(C.byQuestion,id);
 const uid=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
 const time=n=>Number.isFinite(n)&&n>=0&&n<=8640000000000000;
-function fresh(){return {schema:1,app:'gaokao-biology',events:[],drafts:{},notes:{},writing:{},foundations:F.fresh(),minutes:15,view:{route:'today',nodeId:'chemical-basis',mode:'basic',group:'all',lab:'meiosis',treeMode:'concepts',lessonMode:'learn'}};}
+function fresh(){return {schema:1,app:'gaokao-biology',events:[],drafts:{},notes:{},writing:{},foundations:F.fresh(),minutes:15,view:{route:'today',nodeId:'chemical-basis',mode:'basic',group:'all',lab:'meiosis',treeMode:'concepts',lessonMode:'learn',...M.normalizeView()}};}
 function history(s,id){return s.events.filter(e=>e.nodeId===id).map((e,i)=>({...e,order:i})).sort((a,b)=>a.at-b.at||a.order-b.order);}
 function status(s,id,now=Date.now()){
  const r={attempts:0,correct:0,stage:0,delayed:0,independent:0,due:null,last:null,lastExposure:null,lastCorrect:null,verified:false,transfer:false};const variants=new Set();
@@ -79,7 +80,7 @@ function normalize(raw){
  for(const [id,d] of Object.entries(raw.writing||{}))if(known(id)&&d&&typeof d==='object')s.writing[id]={original:typeof d.original==='string'?d.original.slice(0,3000):'',revision:typeof d.revision==='string'?d.revision.slice(0,3000):'',revealed:d.revealed===true,reviewed:d.reviewed===true&&d.revealed===true};
  s.foundations=F.normalize(raw.foundations);
  s.minutes=[15,30].includes(raw.minutes)?raw.minutes:15;
- const v=raw.view||{};s.view={route:['today','tree','node','lab','review','settings','writing','lesson'].includes(v.route)?v.route:'today',nodeId:known(v.nodeId)?v.nodeId:'chemical-basis',mode:v.mode==='transfer'?'transfer':'basic',group:C.groups.some(g=>g.id===v.group)?v.group:'all',lab:['meiosis','inheritance','photosynthesis'].includes(v.lab)?v.lab:'meiosis',treeMode:v.treeMode==='methods'?'methods':'concepts',lessonMode:v.lessonMode==='recall'?'recall':'learn'};
+ const v=raw.view||{};s.view={route:['today','tree','node','lab','review','settings','writing','lesson','study','study-node'].includes(v.route)?v.route:'today',nodeId:known(v.nodeId)?v.nodeId:'chemical-basis',mode:v.mode==='transfer'?'transfer':'basic',group:C.groups.some(g=>g.id===v.group)?v.group:'all',lab:['meiosis','inheritance','photosynthesis'].includes(v.lab)?v.lab:'meiosis',treeMode:v.treeMode==='methods'?'methods':'concepts',lessonMode:v.lessonMode==='recall'?'recall':'learn',...M.normalizeView(v)};
  return s;
 }
 return {DAY,steps,fresh,normalize,status,history,draft,expose,submit,due,recommendations,nextMode};

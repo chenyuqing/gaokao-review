@@ -1,0 +1,11 @@
+(function(r,f){const node=typeof module==='object'&&module.exports;const api=f(node?require('./study-data.js'):r.BiologyStudyData,node?require('./content.js'):r.BiologyContent);if(node)module.exports=api;else r.BiologyStudyModel=api;})(globalThis,(D,C)=>{
+'use strict';
+const maps=Object.fromEntries(D.maps.map(m=>[m.id,m])),nodes=Object.fromEntries(D.maps.flatMap(m=>m.nodes.map(n=>[n.id,{...n,mapId:m.id}])));
+const knownMap=id=>Object.hasOwn(maps,id),knownNode=id=>Object.hasOwn(nodes,id)&&!!nodes[id].methodId;
+function normalizeView(v={}){return {studyLane:v.studyLane==='catalogue'?'catalogue':'maps',studyMapId:knownMap(v.studyMapId)?v.studyMapId:'00',studyNodeId:knownNode(v.studyNodeId)?v.studyNodeId:'01-A',studyZoom:[1,2,3,4].includes(v.studyZoom)?v.studyZoom:1,studyQuery:typeof v.studyQuery==='string'?v.studyQuery.slice(0,100):'',studyGroup:knownMap(v.studyGroup)&&v.studyGroup!=='00'?v.studyGroup:'all',studyExampleOpen:v.studyExampleOpen===true,studyLocated:knownNode(v.studyLocated)?v.studyLocated:''};}
+function search(query='',group='all'){const q=query.trim().toLowerCase();return Object.values(nodes).filter(n=>n.methodId&&(group==='all'||n.mapId===group)&&(!q||[n.title,n.detail,n.focus,...n.concepts.flatMap(c=>[c.term,c.definition,c.example])].join(' ').toLowerCase().includes(q)));}
+const forLesson=id=>Object.values(nodes).filter(n=>n.methodId===id||n.lessonIds.includes(id));
+function exposureIds(view){const list=view.route==='study-node'&&knownNode(view.studyNodeId)?[nodes[view.studyNodeId]]:view.route==='study'&&view.studyLane==='maps'&&knownMap(view.studyMapId)?maps[view.studyMapId].nodes:[];return [...new Set(list.flatMap(n=>[n.methodId,...n.lessonIds]).filter(Boolean))];}
+function context(view){if(view.route==='study-node'){const n=nodes[view.studyNodeId],q=C.byId[n.methodId].checks[0];return {title:n.title+' · 学习图',text:['学习图：'+maps[n.mapId].title,'当前节点：'+n.letter+' '+n.title,'阅读重点：'+n.focus,...n.concepts.map(c=>c.term+'：'+c.definition+'；例：'+c.example),'本节相关基础例题：'+q.stem,'参考解析：'+q.solution.join('；'),'请结合当前节点与具体条件解释，不把A—H当作固定解题步骤。'].join('\n')};}const m=maps[view.studyMapId];return {title:m.title+' · 学习图',text:m.reading+'\n'+m.edges.map(e=>e.from_+' → '+e.to+'：'+e.label).join('\n')+'\n'+m.conditions.join('\n')};}
+return {maps,nodes,knownMap,knownNode,normalizeView,search,forLesson,exposureIds,context};
+});

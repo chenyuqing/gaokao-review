@@ -40,15 +40,15 @@ public final class RuntimeProbe extends Instrumentation {
         File root = Files.createTempDirectory(getTargetContext().getCacheDir().toPath(), "codec-check-").toFile();
         try {
             String image;
-            try (InputStream in = getTargetContext().getAssets().open("book/innovation/pages/022.webp")) {
-                image = "data:image/webp;base64," + android.util.Base64.encodeToString(in.readAllBytes(), android.util.Base64.NO_WRAP);
+            try (InputStream in = getTargetContext().getAssets().open("assets/icons/gaokao-math-1024.png")) {
+                image = "data:image/png;base64," + android.util.Base64.encodeToString(in.readAllBytes(), android.util.Base64.NO_WRAP);
             }
             JSONArray turns = new JSONArray().put(new JSONObject().put("role", "user").put("content", new JSONArray()
                     .put(new JSONObject().put("type", "text").put("text", "题干"))
                     .put(new JSONObject().put("type", "image_url").put("image_url", new JSONObject().put("url", image)))));
             CodexImages prepared = CodexImages.prepare(turns, root);
             if (prepared.files.size() != 1 || prepared.messages.toString().contains("base64") || !prepared.messages.toString().contains("附图 1")) throw new IOException("Image binding failed");
-            turns.getJSONObject(0).getJSONArray("content").getJSONObject(1).getJSONObject("image_url").put("url", "data:image/webp;base64,YmFk");
+            turns.getJSONObject(0).getJSONArray("content").getJSONObject(1).getJSONObject("image_url").put("url", "data:image/png;base64,YmFk");
             try { CodexImages.prepare(turns, root); throw new AssertionError("Invalid image accepted"); } catch (IOException expected) {}
             String event = "{\"type\":\"item.completed\",\"item\":{\"type\":\"agent_message\",\"text\":\"answer\"}}\n";
             try { CodexReply.finalEvent(event); throw new AssertionError("Truncated reply accepted"); } catch (IOException expected) {}
@@ -119,6 +119,15 @@ public final class RuntimeProbe extends Instrumentation {
                 String value = evaluate(web, "window.qaResult || null");
                 if (!"null".equals(value)) {
                     result.putString("result", value);
+                    if ("true".equals(arguments.getString("screenshot"))) {
+                        android.graphics.Bitmap shot = getUiAutomation().takeScreenshot();
+                        if (shot == null) throw new java.io.IOException("Screenshot unavailable");
+                        try (java.io.FileOutputStream file = new java.io.FileOutputStream(
+                                new java.io.File(getTargetContext().getExternalCacheDir(), "study-probe.png"))) {
+                            if (!shot.compress(android.graphics.Bitmap.CompressFormat.PNG, 100, file))
+                                throw new java.io.IOException("Screenshot failed");
+                        } finally { shot.recycle(); }
+                    }
                     if (value.contains("PASS")) status = Activity.RESULT_OK;
                     // Instrumentation.finish kills its target process. Let Chromium finish
                     // its scheduled localStorage write before the upgrade persistence check.

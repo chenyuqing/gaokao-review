@@ -33,7 +33,7 @@ import WebKit
         const assert=(ok,name)=>{if(!ok)throw Error(name);checks.push(name);};
         const click=selector=>{const el=document.querySelector(selector);assert(Boolean(el),'found-'+selector);el.click();};
         assert(typeof PhysicsContent==='object' && document.body.dataset.route==='today','app-initialized');
-        assert(PhysicsContent.nodes.length===32 && PhysicsContent.questions.length===64,'course-counts');
+        assert(PhysicsContent.nodes.length===41 && PhysicsContent.questions.length===82,'course-counts');
         for(const path of ['assets/icons/physics-192.png','assets/icons/physics-1024.png','assets/icons/tutor-avatar.png','assets/icons/tutor-avatar-female.png']){
           const image=new Image();image.src=path;await image.decode();assert(image.naturalWidth>0,'image-'+path);
         }
@@ -81,7 +81,7 @@ import WebKit
         }
         click('[data-action="nav"][data-route="tutor"]');
         click('[data-tutor="settings"]');
-        for(let attempt=0;attempt<80&&!document.querySelector('[data-tutor="persona"][data-persona="spicy"]');attempt++)await new Promise(resolve=>setTimeout(resolve,50));
+        for(let attempt=0;attempt<80&&!document.querySelector('#tutor-settings [name="protocol"]');attempt++)await new Promise(resolve=>setTimeout(resolve,50));
         click('[data-tutor="persona"][data-persona="spicy"]');
         assert(document.querySelector('.tutor-tab-avatar').getAttribute('src').includes('female'),'persona-tab-sync');
         assert(document.querySelector('[name="protocol"]')!==null,'model-protocols-present');

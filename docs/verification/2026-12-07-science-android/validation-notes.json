@@ -1,0 +1,12 @@
+{
+  "initialNodeRun": {
+    "passed": 370,
+    "failed": 2,
+    "reason": "Existing textbook test harness assumed identical subject-specific catalogue files and omitted the new ChemStudy dependency. Updated harness; final run passed 372/372."
+  },
+  "formatting": "One trailing space in physics study.css is inherited from the verified iOS resource. Kept byte-identical; other whitespace checks passed.",
+  "testHarnessFixes": [
+    "Math image-codec fixture now uses a shipped icon, compatible with the textbook-free package.",
+    "Chemistry upgrade snapshots include the native Android review journal, where card ratings are stored."
+  ]
+}

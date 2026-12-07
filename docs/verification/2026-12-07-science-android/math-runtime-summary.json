@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "cli": false,
+  "app": {
+    "version": "0.11.0",
+    "build": "14",
+    "platform": "Android"
+  },
+  "width": 412,
+  "concepts": 84,
+  "checks": 855,
+  "failures": [],
+  "upgradeFromPreviousRelease": true,
+  "reinstallPreservesLearning": true,
+  "preservedStorageKeys": 1,
+  "emulator": "Android API 35 arm64, dedicated Science_Release_API35",
+  "screenshot": "math-study.png",
+  "subject": "math",
+  "mapSupplement": {
+    "status": "PASS",
+    "width": 412,
+    "maps": 12,
+    "nodePositions": 99,
+    "examples": 11,
+    "checks": 413,
+    "failures": []
+  }
+}

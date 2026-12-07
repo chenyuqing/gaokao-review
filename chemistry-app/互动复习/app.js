@@ -61,7 +61,7 @@ function home(){
     '<span class="label">'+esc(name)+'</span><span class="num">'+cards.filter(c=>c.group===name).length+' 题</span><span class="chev">›</span></button>'
   ).join("");
   show("home",mast(date,"化学复习",["06","C"])+
-    '<button class="app-version" data-go="about" data-app-version aria-label="查看版本与关于">'+esc(AppInfo.label())+'　›</button>'+hero+studyShortcuts()+ChemChecks.entry()+
+    '<button class="app-version" data-go="about" data-app-version aria-label="查看版本与关于">'+esc(AppInfo.label())+'　›</button>'+hero+ChemStudy.entry()+studyShortcuts()+ChemChecks.entry()+
     '<div class="sectionhead" id="topics"><h2>按题型练习</h2><span>共 '+cards.length+' 题</span></div>'+
     '<div class="group-list">'+groups+'</div>'+resources(galleryLink()+equationLink())+
     (persistError?'<p class="fine spacer">'+esc(persistError)+'</p>':''));
@@ -115,7 +115,7 @@ function review(revealed){
   const c=queue[index];if(!c)return home();
   if(revealed){revealedCards.add(c.id);ChemChecks.cardExposure(c.id);}
   const special=c.id==="02-12";
-  const top='<div class="top"><button data-back class="back">‹　'+(origin==="home"?'今日复习':origin==="curve"?'记忆曲线':origin==="unit"?'本组考点':origin==="activity"?'返回互动练习':esc(c.group))+'</button>'+
+  const top='<div class="top"><button data-back class="back">‹　'+(origin==="home"?'今日复习':origin==="curve"?'记忆曲线':origin==="unit"?'本组考点':origin==="activity"?'返回互动练习':origin==='study'?'返回知识讲解':esc(c.group))+'</button>'+
     '<div class="card-pager" role="group" aria-label="切换题目">'+
     '<button data-step="-1" '+(index===0?'disabled':'')+'>‹ 上一题</button>'+
     '<span aria-live="polite">'+(index+1)+' / '+queue.length+'</span>'+
@@ -126,12 +126,12 @@ function review(revealed){
   if(!revealed){
     body='<div class="eyebrow">'+esc(c.group)+'</div><h1 class="question">'+(special?'除铁保钴，<br>为什么要先氧化铁？':esc(c.name))+'</h1>';
     body+=special?'<div class="sheet"><h3>题设数据</h3><table><thead><tr><th>离子</th><th>沉淀条件</th><th>pH</th></tr></thead><tbody><tr><td>Fe²⁺</td><td>完全沉淀</td><td>8.4</td></tr><tr><td>Co²⁺</td><td>开始沉淀</td><td>7.4</td></tr><tr><td>Fe³⁺</td><td>完全沉淀</td><td>2.8</td></tr></tbody></table></div><p class="prompt">直接调到 pH 8.4，会损失哪种离子？</p>':'<div class="sheet bigpara">'+esc(c.q)+'</div>';
-    body+=sourceLinks(c.id)+curveLink;
+    body+=sourceLinks(c.id)+ChemStudy.cardLinks(c.id)+curveLink;
     body+='<div class="actions"><button data-reveal class="primary">查看答案</button></div>';
   }else{
     body='<div class="eyebrow">答案解析</div>'+(special?'<div class="paper"><h2>先氧化，再调 pH</h2><p class="formula">2.8 ≤ pH &lt; 7.4</p><div class="interval"></div><div class="endpoints"><span>2.8</span><span>7.4</span></div></div><div class="reason"><h3>先除铁</h3><p>Fe²⁺ 氧化为 Fe³⁺ 后，pH 达到 2.8 即可使 Fe³⁺ 沉淀完全。</p><hr><h3>再保钴</h3><p>pH 低于 7.4 时，Co²⁺ 留在溶液中。</p></div>':'<h1 class="question">'+esc(c.name)+'</h1><div class="paper bigpara">'+esc(c.a)+'</div>') +sourceLinks(c.id);
     const unit=unitsByCard.get(c.id);
-    body+=cardTeachingNote(c)+activityLinks(c.id)+(unit?resources(pastPapers(unit.topic)):'');
+    body+=ChemStudy.cardLinks(c.id)+cardTeachingNote(c)+activityLinks(c.id)+(unit?resources(pastPapers(unit.topic)):'');
     body+=ChemChecks.link(c.id)+curveLink+(ratedCards.has(c.id)
       ? '<div class="actions"><p class="fine">本轮已自评 · '+esc(labels[records[c.id]?.last]||"已记录")+'</p><button class="primary" data-continue-round>继续本轮</button></div>'
       : '<div class="actions"><h3>回想看答案前，你答出了多少？</h3><p class="fine">这是你的自评，用于安排卡片复习；独立检验另行记录。</p><div class="rate">'+buttons(labels,"rate")+'</div><p role="status" data-save-status></p></div>');
@@ -218,16 +218,18 @@ function molPage(){
   });
 }
 function molFeedback(ok,message){document.querySelector('#molfeedback').innerHTML='<h3>'+(ok?'答对了':'再转一转模型')+'</h3><p>'+esc(message)+'</p>'}
-function go(id){const [kind,key]=id.split('/');if(key && ((kind==='lab'&&Object.hasOwn(experiments,key))||(kind==='mol'&&Object.hasOwn(molecules,key))))return openActivity(key);if(id==='checks')return ChemChecks.list();if(id==='about')return AppInfo.open();if(id==='tutor')return Tutor.open();if(id==='topics')return topicsPage();if(/^topic-\d{2}$/.test(id))return topicPage(id.slice(6));if(id==="curve")return curveList(true);if(id==='lab'||id==='mol')return activityCatalog(id);home()}
+function go(id){if(id==='study')return ChemStudy.enter();if(id==='maps')return ChemStudy.enter('maps');const [kind,key]=id.split('/');if(key && ((kind==='lab'&&Object.hasOwn(experiments,key))||(kind==='mol'&&Object.hasOwn(molecules,key))))return openActivity(key);if(id==='checks')return ChemChecks.list();if(id==='about')return AppInfo.open();if(id==='tutor')return Tutor.open();if(id==='topics')return topicsPage();if(/^topic-\d{2}$/.test(id))return topicPage(id.slice(6));if(id==="curve")return curveList(true);if(id==='lab'||id==='mol')return activityCatalog(id);home()}
 document.addEventListener('toggle',e=>{if(e.target.open&&e.target.dataset.checkCards)e.target.dataset.checkCards.split(',').forEach(id=>ChemChecks.cardExposure(id));},true);
 document.addEventListener('click',async e=>{
   const b=e.target.closest('button');if(!b||b.disabled)return;
   const d=b.dataset;
+  if(ChemStudy.action(d))return;
   if(ChemChecks.action(d))return;
   if(d.go==='tutor')return Tutor.open();
   if(d.go){returnToReview=b.hasAttribute('data-related');return go(d.go)}
   if('topic' in d)return topicPage(d.topic);
   if('unit' in d){const [topic,n]=d.unit.split('/');return practiceUnit(topic,+n,d.startId)}
+  if('back' in d && origin==='study')return ChemStudy.returnFromPractice();
   if('back' in d && origin==='activity')return openActivity(roundActivity);
   if('back' in d && origin==='unit')return backToUnit();
   if('backToUnit' in d)return backToUnit();
@@ -290,6 +292,7 @@ function handleReviewBack() {
     closeSlide();
     return true;
   }
+  if(section==='study'){ChemStudy.back();return true;}
   if(section==="tutor" && Tutor.settingsBack())return true;
   if (!section || section === "home") return false;
   const parent = page.querySelector("[data-return-review], [data-curve-back], [data-back], .back[data-go], [data-back-to-unit]");

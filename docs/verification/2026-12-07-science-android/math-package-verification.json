@@ -1,0 +1,14 @@
+{
+  "flavor": "lite",
+  "bytes": 16428438,
+  "resources": 115,
+  "cliFiles": 0,
+  "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+  "sha256": "85caf571cfd0887f4126618c42445ca9544bb8e711fa0ea07dc30b7f1d9196b6",
+  "subject": "math",
+  "version": "0.11.0",
+  "versionCode": 14,
+  "filename": "gaokao-math-0.11.0-lite.apk",
+  "distribution": "standard",
+  "contentVariant": "lite"
+}

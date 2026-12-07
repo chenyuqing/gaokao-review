@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "cli": false,
+  "app": {
+    "version": "0.4.0",
+    "build": "10",
+    "platform": "Android"
+  },
+  "width": 412,
+  "checks": 2012,
+  "failures": [],
+  "upgradeFromPreviousRelease": true,
+  "reinstallPreservesLearning": true,
+  "preservedStorageKeys": 1,
+  "restartAddedExposureEvents": 10,
+  "restartSemantics": "All previous events, answers, drafts and other state unchanged; reopening the learning page appends exposure events only.",
+  "emulator": "Android API 35 arm64, dedicated Science_Release_API35",
+  "screenshot": "biology-study.png",
+  "subject": "biology"
+}

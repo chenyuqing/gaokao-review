@@ -1,0 +1,46 @@
+/* Shared concept pages used by the chapter catalogue, maps and method lessons. */
+(function(root){'use strict';
+function create({state,chapters,head,btn,formula,esc,go,save,openMethod}){
+ const K=root.MathKnowledge,M=root.MathLearningMaps,L=root.MathLearning,C=root.MathLearningContent,s=state.learning.knowledge;
+ const node=()=>K.byId[s.id];
+ const actionButton=(action,label,attrs='',cls='text-button')=>btn('knowledge-'+action,label,cls,attrs);
+ const link=(id,label)=>actionButton('open',label||K.byId[id].title,`data-id="${id}" data-origin="${s.origin}"`);
+ const textOrMath=(value,label)=>!value?'':/[\u4e00-\u9fff]/.test(value)&&!value.includes('\\')?`<p>${esc(value)}</p>`:formula(value,label);
+ const methods=id=>[...new Set([...K.byId[id].methodIds,...Object.values(M.byNode).filter(n=>n.conceptId===id).flatMap(n=>n.methodIds)])];
+ const positions=id=>Object.values(M.byNode).filter(n=>n.conceptId===id);
+ function catalogue(){const v=state.learning.view,q=v.query.trim(),groups=chapters.filter(c=>v.chapter==='all'||c.id===v.chapter).map(c=>({c,nodes:K.nodes.filter(n=>n.chapterId===c.id&&(!q||[n.title,n.definition,n.why,n.boundary].join(' ').includes(q)))})).filter(g=>g.nodes.length);
+  return `<div class="knowledge-root"><strong>数学知识点</strong><span>概念与条件 → 看懂例题 → 自己试一题</span></div><p class="knowledge-scope">${K.nodes.length} 个知识条目各有讲解、例题和小练。学习图和此目录打开同一份内容。方法训练另行保留原检验与复测记录。</p><div class="knowledge-tree knowledge-catalogue">${groups.map(({c,nodes})=>`<details class="knowledge-branch" ${q||v.chapter!=='all'||c.id===node().chapterId?'open':''}><summary><span>${c.no}</span><strong>${esc(c.title)}</strong><small>${nodes.length} 个知识点</small></summary><div class="knowledge-leaves">${nodes.map(n=>`<div class="knowledge-leaf knowledge-concept">${actionButton('open',n.title,`data-id="${n.id}" data-origin="tree"`,'learning-link')}<p>${esc(n.definition)}</p></div>`).join('')}</div></details>`).join('')||'<p class="muted">没有找到对应知识点，试试更短的关键词。</p>'}</div><p class="fine-print section-note">这些是原创入门讲解与练习。培优、融合创新与复杂证明仍需结合专题训练，条目数量不代表完整题型覆盖。</p>`;
+ }
+ function quiz(n){const q=n.quiz,a=s.answers[n.id],submitted=a?.submitted===true;return `<section class="knowledge-quiz" aria-label="知识点小练"><p class="eyebrow">自己试一题 · 与上面的例题不同</p><h2>${esc(q.prompt)}</h2>${textOrMath(q.formula,'知识点小练题干')}<fieldset class="learning-options" ${submitted?'disabled':''}><legend class="sr-only">选择答案</legend>${q.options.map((o,i)=>actionButton('option',String.fromCharCode(65+i)+' '+o,`data-index="${i}" aria-pressed="${a?.selected===i}"`,'learning-option'+(a?.selected===i?' chosen':''))).join('')}</fieldset>${submitted?`<div class="learning-feedback ${a.selected===q.answer?'correct':'incorrect'}" role="status"><h3>${a.selected===q.answer?'这题答对了':'回看这个条件'}</h3><p>${esc(q.reason)}</p><p class="fine-print">正确答案：${String.fromCharCode(65+q.answer)}。这道知识小练不替代方法训练中的独立检验与间隔复测。</p></div>${actionButton('retry','重新作答')}`:actionButton('submit','核对答案',a?'':'disabled','primary-button full-button')}<p class="fine-print">选项与核对结果会保存在本机。读讲解、看例题和本页小练不会直接提升方法掌握状态。</p></section>`;}
+ function page(){const n=node(),where=positions(n.id),after=K.nodes.flatMap(next=>next.prerequisites.filter(p=>p.id===n.id).map(p=>({node:next,reason:p.reason}))),ids=methods(n.id);
+  return head('知识点 · '+(chapters.find(c=>c.id===n.chapterId)?.title||'数学'),n.title,'knowledge-back')+`<div class="knowledge-content"><nav class="knowledge-section-nav" aria-label="知识点内容">${[['concept','概念'],['example','例题'],['practice','小练'],['connections','联系']].map(([id,label])=>actionButton('section',label,`data-section="${id}"`)).join('')}</nav>
+   <section class="knowledge-explain" id="knowledge-concept"><p class="eyebrow">先弄清它是什么</p><h2>${esc(n.title)}</h2><p>${esc(n.definition)}</p>${formula(n.formula,'核心公式与条件')}<h3>为什么这样理解</h3><p>${esc(n.why)}</p><aside class="pitfall"><strong>使用条件与易错点</strong><p>${esc(n.boundary)}</p></aside></section>
+   <section class="knowledge-example" id="knowledge-example"><p class="eyebrow">对应这个知识点的例题 · 原创</p><h2>${esc(n.example.prompt)}</h2>${textOrMath(n.example.given,'知识点例题条件')}${s.revealed[n.id]?`<div class="knowledge-example-solution"><h3>从条件到结论</h3><p>${esc(n.example.reason)}</p>${formula(n.example.result,'知识点例题结论')}</div>`:actionButton('reveal','展开讲解','','secondary-button full-button')}</section>
+   <div id="knowledge-practice">${quiz(n)}</div>
+   <section class="knowledge-connections" id="knowledge-connections"><h2>把知识连起来</h2>${n.prerequisites.length?`<h3>先理解什么</h3>${n.prerequisites.map(p=>`<article>${link(p.id)}<p>${esc(p.reason)}</p></article>`).join('')}`:'<p>可以直接从本条的概念和例题开始。</p>'}${after.length?`<h3>它能帮助理解什么</h3>${after.map(p=>`<article>${link(p.node.id)}<p>${esc(p.reason)}</p></article>`).join('')}` :''}
+   ${where.length?`<h3>在学习图中看位置</h3><div class="learning-actions">${where.map(p=>actionButton('map',M.byMap[p.mapId].title+' · '+p.letter,`data-id="${p.id}"`)).join('')}</div>`:'<p class="fine-print">当前12张学习图没有单列这个条目；可沿上面的知识联系继续学习。</p>'}</section>
+   ${ids.length?`<section class="knowledge-methods"><h2>继续做方法训练</h2><p class="muted">理解概念后，再用原有理解题、变式和间隔复测检验方法。</p>${ids.map(id=>`<article><h3>${esc(C.byId[id].title)}</h3><div class="learning-actions">${actionButton('method','先做检验',`data-id="${id}" data-tab="check"`,'small-button')}${actionButton('method','查看方法',`data-id="${id}" data-tab="method"`)}</div></article>`).join('')}</section>`:''}
+   <div class="learning-actions">${actionButton('back',s.origin==='atlas'?'回到原学习图':s.origin==='method'?'回到原方法':'回到知识目录')}${btn('learn-tutor','请助教解释这个知识点','secondary-button')}</div></div>`;
+ }
+ function open(id,origin='tree',retainOrigin=false){if(!K.known(id))return;if(!retainOrigin){if(origin==='method')s.methodContext={nodeId:state.learning.view.nodeId,tab:state.learning.view.tab,atlasReturn:state.learning.atlas.methodReturn,knowledgeReturn:s.methodReturn,parentId:s.id,parentOrigin:s.origin,parentScroll:s.originScroll};else delete s.methodContext;s.origin=origin;s.originScroll=window.scrollY;}s.id=id;s.methodReturn=false;save();go('knowledge');}
+ function back(){const scroll=s.originScroll,previous=s.methodContext;s.methodReturn=false;if(s.origin==='method'&&previous){Object.assign(state.learning.view,{nodeId:previous.nodeId,tab:previous.tab});state.learning.atlas.methodReturn=previous.atlasReturn;s.methodReturn=previous.knowledgeReturn;if(previous.knowledgeReturn)Object.assign(s,{id:previous.parentId,origin:previous.parentOrigin,originScroll:previous.parentScroll});delete s.methodContext;save();go('learning');}else{state.learning.view.mode=s.origin==='atlas'?'atlas':'tree';save();go('map');}requestAnimationFrame(()=>window.scrollTo(0,scroll));}
+ function action(t){const a=t.dataset.action;if(!a?.startsWith('knowledge-'))return false;const n=node();
+  if(a==='knowledge-open')open(t.dataset.id,t.dataset.origin||'tree',document.getElementById('screen')?.dataset.route==='knowledge');
+  else if(a==='knowledge-back')back();
+  else if(a==='knowledge-reveal'){s.revealed[n.id]=true;for(const id of methods(n.id))L.exposure(state.learning,id);save();go('knowledge');requestAnimationFrame(()=>document.querySelector('.knowledge-example')?.scrollIntoView({block:'start'}));}
+  else if(a==='knowledge-option'){if(!s.answers[n.id]?.submitted){s.answers[n.id]={selected:Number(t.dataset.index),submitted:false};save();go('knowledge');requestAnimationFrame(()=>document.querySelector('.knowledge-quiz')?.scrollIntoView({block:'nearest'}));}}
+  else if(a==='knowledge-submit'){if(s.answers[n.id]){s.answers[n.id].submitted=true;save();go('knowledge');requestAnimationFrame(()=>document.querySelector('.knowledge-feedback,.knowledge-quiz')?.scrollIntoView({block:'nearest'}));}}
+  else if(a==='knowledge-retry'){delete s.answers[n.id];save();go('knowledge');requestAnimationFrame(()=>document.querySelector('.knowledge-quiz')?.scrollIntoView({block:'start'}));}
+  else if(a==='knowledge-section')document.getElementById('knowledge-'+t.dataset.section)?.scrollIntoView({block:'start',behavior:'smooth'});
+  else if(a==='knowledge-map'){const p=M.byNode[t.dataset.id];if(p){s.methodReturn=false;state.learning.view.mode='atlas';Object.assign(state.learning.atlas,{mapId:p.mapId,nodeId:p.id,screen:'map',exampleId:'',revealed:0,step:0});save();go('map');}}
+  else if(a==='knowledge-method'){s.methodReturn=true;save();openMethod(t.dataset.id,t.dataset.tab,{fromKnowledge:true});}
+  else if(a==='knowledge-method-back'){s.methodReturn=false;save();go('knowledge');}
+  return true;
+ }
+ function context(){const n=node(),a=s.answers[n.id];return {title:n.title+' · 知识点',text:[n.definition,'公式：'+n.formula,'理解依据：'+n.why,'条件与边界：'+n.boundary,'当前例题：'+n.example.prompt+' '+n.example.given,s.revealed[n.id]?'已展开例题：'+n.example.reason+' '+n.example.result:'例题尚未展开，优先引导学生从条件出发。','小练：'+n.quiz.prompt+' '+n.quiz.formula,'小练选项：'+n.quiz.options.map((o,i)=>String.fromCharCode(65+i)+'. '+o).join('；'),'学生选择：'+(a?String.fromCharCode(65+a.selected):'未选'),a?.submitted?'已核对，可解释：'+n.quiz.reason:'尚未核对，请只引导一步，不直接报答案。'].join('\n')};}
+ function exposure(){for(const id of methods(s.id))L.exposure(state.learning,id);save();}
+ function mount(){if(s.revealed[s.id])exposure();}
+ return {catalogue,page,action,open,back,context,exposure,mount,methods,positions};
+}
+root.MathKnowledgeUI={create};
+})(globalThis);
