@@ -62,10 +62,11 @@ for label, prefix in apps:
     cells = []
     for flavor in ("standard",):
         item = variants.get(flavor)
-        cells.append(f"[下载 · {item[1]['size'] / 1048576:.1f} MiB]({item[1]['browser_download_url']})" if item else "—")
+        download_label = "下载·轻量内容" if item and item[1]["name"].endswith("-lite.apk") else "下载"
+        cells.append(f"[{download_label} · {item[1]['size'] / 1048576:.1f} MiB]({item[1]['browser_download_url']})" if item else "—")
     lines.append(f"| {label} | {version} | {' | '.join(cells)} |")
 lines += [
-    "", "当前暂缓Codex CLI版构建与发布，仅提供新版普通版APK。历史CLI附件仍可从下方时间线进入对应版本。普通版可覆盖同包名、同签名的旧版；从CLI版切换后使用直接模型接口。iPhone更新通过开发签名安装，APK仅用于Android。", "",
+    "", "当前暂缓Codex CLI版构建与发布，仅提供新版普通版APK。标记为「轻量内容」的数学包不含整套离线教材原页，发行类型仍为普通版。历史CLI附件仍可从下方时间线进入对应版本。普通版可覆盖同包名、同签名的旧版；从CLI版切换后使用直接模型接口。iPhone更新通过开发签名安装，APK仅用于Android。", "",
     "## 发布时间线", "",
     "| 发布时间 | 范围与版本 | 更新内容 |", "|---|---|---|",
 ]

@@ -1,0 +1,77 @@
+{
+  "release": "xigua-2026.12.07-0949",
+  "sourceCommit": "db31408e6ac9f4ec0c55faf84e2a891b25e59788",
+  "date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "distribution": "standard",
+  "cliIncluded": false,
+  "apps": [
+    {
+      "flavor": "lite",
+      "bytes": 16428438,
+      "resources": 115,
+      "cliFiles": 0,
+      "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+      "sha256": "85caf571cfd0887f4126618c42445ca9544bb8e711fa0ea07dc30b7f1d9196b6",
+      "subject": "math",
+      "version": "0.11.0",
+      "versionCode": 14,
+      "filename": "gaokao-math-0.11.0-lite.apk",
+      "distribution": "standard",
+      "contentVariant": "lite"
+    },
+    {
+      "flavor": "standard",
+      "bytes": 24583647,
+      "resources": 115,
+      "cliFiles": 0,
+      "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+      "sha256": "a5a705694e59890b81af5880362af9bf9d8401cb6fbbf04c4f30cc7819aee54e",
+      "subject": "physics",
+      "version": "0.5.0",
+      "versionCode": 7,
+      "filename": "gaokao-physics-0.5.0-standard.apk",
+      "distribution": "standard",
+      "contentVariant": "full"
+    },
+    {
+      "flavor": "standard",
+      "bytes": 51943605,
+      "resources": 567,
+      "cliFiles": 0,
+      "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+      "sha256": "9280d1d7519bbda0f460cefef12787666776e309e7b494f9ae97c4965c14a5d2",
+      "subject": "chemistry",
+      "version": "1.9",
+      "versionCode": 15,
+      "filename": "gaokao-chemistry-1.9-standard.apk",
+      "distribution": "standard",
+      "contentVariant": "full"
+    },
+    {
+      "flavor": "standard",
+      "bytes": 22020485,
+      "resources": 127,
+      "cliFiles": 0,
+      "certificateSHA256": "aaa1a52ad1841d9be2edefcb427d97a23929c839e87d36654098df2f6087eb9a",
+      "sha256": "ace41ff72f1366edc88e13b5c236348bfa6d9575a6598741abb4684bb5c1a1f0",
+      "subject": "biology",
+      "version": "0.4.0",
+      "versionCode": 10,
+      "filename": "gaokao-biology-0.4.0-standard.apk",
+      "distribution": "standard",
+      "contentVariant": "full"
+    }
+  ],
+  "validation": {
+    "nodeTests": {
+      "passed": 372,
+      "failed": 0
+    },
+    "androidRuntime": "android-runtime.json",
+    "contentParity": "ios-android-content-parity.json",
+    "environment": "dedicated Android API 35 arm64 emulator, WebView 124.0.6367.219",
+    "physicalAndroidDeviceTested": false,
+    "liveCloudModelTested": false
+  }
+}

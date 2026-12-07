@@ -1,0 +1,97 @@
+{
+  "release": "xigua-2026.12.07-0949",
+  "sourceCommit": "db31408e6ac9f4ec0c55faf84e2a891b25e59788",
+  "assets": [
+    {
+      "name": "biology-package-verification.json",
+      "size": 432,
+      "sha256": "6137a2b65d8b29a6dd6fdc99883a6290b4784047055413b0acb589a722cd3077",
+      "remoteDigest": "sha256:6137a2b65d8b29a6dd6fdc99883a6290b4784047055413b0acb589a722cd3077",
+      "verified": true
+    },
+    {
+      "name": "chemistry-package-verification.json",
+      "size": 432,
+      "sha256": "06504d1f5340da935705bc7a2879751202a831f41371b2e7185270fae079237e",
+      "remoteDigest": "sha256:06504d1f5340da935705bc7a2879751202a831f41371b2e7185270fae079237e",
+      "verified": true
+    },
+    {
+      "name": "gaokao-biology-0.4.0-standard.apk",
+      "size": 22020485,
+      "sha256": "ace41ff72f1366edc88e13b5c236348bfa6d9575a6598741abb4684bb5c1a1f0",
+      "remoteDigest": "sha256:ace41ff72f1366edc88e13b5c236348bfa6d9575a6598741abb4684bb5c1a1f0",
+      "verified": true
+    },
+    {
+      "name": "gaokao-chemistry-1.9-standard.apk",
+      "size": 51943605,
+      "sha256": "9280d1d7519bbda0f460cefef12787666776e309e7b494f9ae97c4965c14a5d2",
+      "remoteDigest": "sha256:9280d1d7519bbda0f460cefef12787666776e309e7b494f9ae97c4965c14a5d2",
+      "verified": true
+    },
+    {
+      "name": "gaokao-math-0.11.0-lite.apk",
+      "size": 16428438,
+      "sha256": "85caf571cfd0887f4126618c42445ca9544bb8e711fa0ea07dc30b7f1d9196b6",
+      "remoteDigest": "sha256:85caf571cfd0887f4126618c42445ca9544bb8e711fa0ea07dc30b7f1d9196b6",
+      "verified": true
+    },
+    {
+      "name": "gaokao-physics-0.5.0-standard.apk",
+      "size": 24583647,
+      "sha256": "a5a705694e59890b81af5880362af9bf9d8401cb6fbbf04c4f30cc7819aee54e",
+      "remoteDigest": "sha256:a5a705694e59890b81af5880362af9bf9d8401cb6fbbf04c4f30cc7819aee54e",
+      "verified": true
+    },
+    {
+      "name": "math-package-verification.json",
+      "size": 420,
+      "sha256": "6d7164070f1043e379a5549a88caed70f35954f6b7b37a2916b881d0057146b9",
+      "remoteDigest": "sha256:6d7164070f1043e379a5549a88caed70f35954f6b7b37a2916b881d0057146b9",
+      "verified": true
+    },
+    {
+      "name": "physics-package-verification.json",
+      "size": 431,
+      "sha256": "acbdd31bb7731cf9a8ca7730df2574f1d84312ddae7cd8302ae9705d434633cb",
+      "remoteDigest": "sha256:acbdd31bb7731cf9a8ca7730df2574f1d84312ddae7cd8302ae9705d434633cb",
+      "verified": true
+    },
+    {
+      "name": "android-build-results.json",
+      "size": 1834,
+      "sha256": "b8210d9be27bfc0e822f6d0b1c2c96c6ac50578c958681d5589e8f51b42584fc",
+      "remoteDigest": "sha256:b8210d9be27bfc0e822f6d0b1c2c96c6ac50578c958681d5589e8f51b42584fc",
+      "verified": true
+    },
+    {
+      "name": "android-runtime.json",
+      "size": 2345,
+      "sha256": "3579c5787bf0e276d617f303a61386c500a71e3c671d716d4110b771c0aa8675",
+      "remoteDigest": "sha256:3579c5787bf0e276d617f303a61386c500a71e3c671d716d4110b771c0aa8675",
+      "verified": true
+    },
+    {
+      "name": "ios-android-content-parity.json",
+      "size": 526,
+      "sha256": "dd25a7b3a63d7d122dad07fecee8e120b08af5670195f982895c30b0ceb04325",
+      "remoteDigest": "sha256:dd25a7b3a63d7d122dad07fecee8e120b08af5670195f982895c30b0ceb04325",
+      "verified": true
+    },
+    {
+      "name": "release-manifest.json",
+      "size": 2523,
+      "sha256": "49395199657947dd3a503268df06f38bf1438e10bc8269a2a4ccfcdc2ae7e337",
+      "remoteDigest": "sha256:49395199657947dd3a503268df06f38bf1438e10bc8269a2a4ccfcdc2ae7e337",
+      "verified": true
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "size": 394,
+      "sha256": "5a07d10e427818e0eb66f758b72cb33ef39d61dbee1041839ee976c320d38c8b",
+      "remoteDigest": "sha256:5a07d10e427818e0eb66f758b72cb33ef39d61dbee1041839ee976c320d38c8b",
+      "verified": true
+    }
+  ]
+}

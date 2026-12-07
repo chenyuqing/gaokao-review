@@ -1,0 +1,13 @@
+{
+  "release": "xigua-2026.12.07-0949",
+  "url": "https://github.com/chenyuqing/gaokao-review/releases/tag/xigua-2026.12.07-0949",
+  "sourceCommit": "db31408e6ac9f4ec0c55faf84e2a891b25e59788",
+  "publishedAtBeijing": "2026-12-07T09:55:38+08:00",
+  "draft": false,
+  "prerelease": false,
+  "latestConfirmed": true,
+  "expectedAssets": 13,
+  "apkCount": 4,
+  "allRemoteSizesAndSha256Match": true,
+  "allFourPublicDownloadsHttp200": true
+}

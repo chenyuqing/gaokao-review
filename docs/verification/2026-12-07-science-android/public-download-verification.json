@@ -1,0 +1,30 @@
+[
+  {
+    "name": "gaokao-biology-0.4.0-standard.apk",
+    "url": "https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.07-0949/gaokao-biology-0.4.0-standard.apk",
+    "httpStatus": "200",
+    "ok": true,
+    "error": null
+  },
+  {
+    "name": "gaokao-chemistry-1.9-standard.apk",
+    "url": "https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.07-0949/gaokao-chemistry-1.9-standard.apk",
+    "httpStatus": "200",
+    "ok": true,
+    "error": null
+  },
+  {
+    "name": "gaokao-math-0.11.0-lite.apk",
+    "url": "https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.07-0949/gaokao-math-0.11.0-lite.apk",
+    "httpStatus": "200",
+    "ok": true,
+    "error": null
+  },
+  {
+    "name": "gaokao-physics-0.5.0-standard.apk",
+    "url": "https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.07-0949/gaokao-physics-0.5.0-standard.apk",
+    "httpStatus": "200",
+    "ok": true,
+    "error": null
+  }
+]

@@ -36,3 +36,7 @@
 本轮验证使用 Android 模拟器，未进行 Android 真机触摸回归或真实云模型对话验收。图中字母是建议阅读顺序，箭头表达具体知识关系，不代表所有学科过程都按字母顺序发生。目录和图谱的关联不等于整套教材正文已完整收录。
 
 四科构建仅选择 `assembleStandardRelease`；数学另设置 `MATH_LITE=1`。`*-runtime-summary.json` 记录运行结果，`ios-android-content-parity.json` 记录跨平台内容校验，`*-package-verification.json` 记录安装包校验。公开附件不含学习记录快照、测试 APK、签名密钥或模型配置。
+
+## 发布结果
+
+北京时间 2026-12-07 09:55 已公开发布 `xigua-2026.12.07-0949` 并设为最新正式版。13个附件的远端大小和SHA-256与本地一致；4个APK公开下载地址均返回HTTP 200。发布标签指向上述验证对应的源码提交 `db31408e6ac9f4ec0c55faf84e2a891b25e59788`。详见 `publication.json`、`remote-asset-verification.json` 与 `public-download-verification.json`。
