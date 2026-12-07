@@ -17,7 +17,24 @@ const ChineseTutor = (() => {
 
   let config = load(), selectedProfile = config.active, chat = [], draft = '', context = {title: '', text: ''};
   let returnRoute = 'today', active = null, failed = null, status = '', settings = false, cli = false;
-  let redraw = () => {}, back = () => {};
+  let redraw = () => {}, back = () => {}, onExposure = () => {};
+  let imageTarget = null;
+  const exposed = new Map();
+  const copyTarget = target => target ? {...target} : null;
+  // Replies retain the learning target captured when the request was sent.
+  // Only the visible conversation exposes hints, including revisits on later days.
+  function exposeVisible() {
+    if (settings || document.hidden) return;
+    const minute = Math.floor(Date.now() / 60000);
+    for (const message of chat) {
+      const target = message.learningTarget;
+      if (message.role !== 'assistant' || message.imageError || !target) continue;
+      const key = target.kind + ':' + target.id;
+      if (exposed.get(key) === minute) continue;
+      onExposure(target);
+      exposed.set(key, minute);
+    }
+  }
   let bound = false;
   const current = () => config.profiles.find(profile => profile.id === config.active);
   const visiblePersona = () => active && failed ? failed.persona : persona;
@@ -26,7 +43,7 @@ const ChineseTutor = (() => {
     config = value;
   }
 
-  const images = typeof TutorImages === 'undefined' ? null : TutorImages.create({storage, chatProtocol:()=>current()?.protocol, textBusy:()=>Boolean(active), draft:()=>draft, clearDraft:()=>{draft='';}, context:()=>[context.text,chat.filter(m=>m.role==='assistant'&&!m.generatedImage).at(-1)?.content].filter(Boolean).join('\n'), append:m=>{chat.push(m);}, messages:()=>chat, persona:()=>persona, refresh:reason=>{if(reason!=='generation'||!settings)redraw();}, settings:()=>showSettings()});
+  const images = typeof TutorImages === 'undefined' ? null : TutorImages.create({storage, chatProtocol:()=>current()?.protocol, textBusy:()=>Boolean(active), draft:()=>draft, clearDraft:()=>{draft='';}, context:()=>[context.text,chat.filter(m=>m.role==='assistant'&&!m.generatedImage).at(-1)?.content].filter(Boolean).join('\n'), append:m=>{if(m.role==='user')imageTarget=copyTarget(context.learningTarget);chat.push({...m,learningTarget:m.generatedImage?copyTarget(imageTarget):null});}, messages:()=>chat, persona:()=>persona, refresh:reason=>{if(reason!=='generation'||!settings)redraw();}, settings:()=>showSettings()});
   function modelSwitch() {const p=current();return '<div class="tutor-model-switch"><label for="tutor-chat-group">对话模型组<select id="tutor-chat-group">'+(!p?option('','选择或配置对话端点',true):'')+config.profiles.map(x=>option(x.id,x.name+' · '+x.model+' · '+new URL(x.baseUrl).host,x.id===config.active)).join('')+'</select></label><small class="model-endpoint">'+esc(p?.baseUrl||'在模型设置中添加不同端点的模型组')+'</small></div>';}
 
   function header() {
@@ -104,9 +121,10 @@ const ChineseTutor = (() => {
     return header() + TutorPersonas.picker(visiblePersona(), Boolean(active), true) + contextPanel() + conversation();
   }
 
-  function mount(root, refresh, goBack) {
+  function mount(root, refresh, goBack, expose = () => {}) {
     redraw = refresh;
     back = goBack;
+    onExposure = expose;
     if (bound) return;
     bound = true;
     images?.bind(root);
@@ -171,10 +189,10 @@ const ChineseTutor = (() => {
   }
 
   async function showSettings() {
-    if (active) return;
-    try { cli = await TutorTransport.cliAvailable(); } catch (_) { cli = false; }
+    if (active) {redraw();return;}
     settings = true;
-    redraw();
+    try { cli = await TutorTransport.cliAvailable(); } catch (_) { cli = false; }
+    if (settings) redraw();
   }
 
   async function submitConfig(form) {
@@ -231,7 +249,7 @@ const ChineseTutor = (() => {
       failed = null;
       chat.push({role: 'user', content: question, context: context.text, contextTitle: context.title, image:context.image?{...context.image}:null});
       draft = '';
-      failed = {messages: chat.slice(-30), context: context.text, persona, profile:{...profile}, imageProfile:images?.snapshot()};
+      failed = {messages: chat.slice(-30), context: context.text, learningTarget:copyTarget(context.learningTarget), persona, profile:{...profile}, imageProfile:images?.snapshot()};
     }
     const turn = failed;
     if (!turn) return;
@@ -241,10 +259,15 @@ const ChineseTutor = (() => {
     redraw();
     try {
       const answer = await ChineseTutorModel.run({...turn.profile, persona: turn.persona}, turn.messages, turn.context, controller.signal, Boolean(turn.imageProfile));
+      if (controller.signal.aborted) throw Error('已停止回答。');
       if (answer?.imageRequests) {
         failed = null;
+        imageTarget = copyTarget(turn.learningTarget);
         await images.fromAssistant(turn.imageProfile, answer.imageRequests, controller.signal);
-      } else chat.push({role: 'assistant', content: answer, persona: turn.persona});
+      } else {
+        if (typeof answer !== 'string' || !answer.trim()) throw Error('模型没有返回有效回答，请重试。');
+        chat.push({role: 'assistant', content: answer, persona: turn.persona, learningTarget:copyTarget(turn.learningTarget)});
+      }
       failed = null;
       status = '';
     } catch (error) {
@@ -258,10 +281,11 @@ const ChineseTutor = (() => {
 
   function open(nextContext, previousRoute) {
     context = nextContext || {title: '语文复习', text: ''};
+    exposed.clear();
     returnRoute = previousRoute || 'today';
     settings = false;
     selectedProfile = config.active;
   }
 
-  return {open, view, mount, showSettings, handleBack:()=>{if(settings){settings=false;redraw();}else back();}, avatar: () => TutorPersonas.avatar(visiblePersona(), 'chinese'), returnRoute: () => returnRoute};
+  return {open, view, mount, showSettings, exposeVisible, handleBack:()=>{if(settings){settings=false;redraw();}else back();}, avatar: () => TutorPersonas.avatar(visiblePersona(), 'chinese'), returnRoute: () => returnRoute};
 })();

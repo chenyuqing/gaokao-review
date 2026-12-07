@@ -157,3 +157,32 @@ test('empty scoped queue preserves the active practice and rejects unknown scope
  assert.equal(M.start(s,words,'spell',t,'due'),null);assert.equal(s.session.id,q.id);
  assert.throws(()=>M.start(s,words,'spell',t,'unknown'));
 });
+
+test('weak word collection includes card lapses and listening errors without changing skill-specific repair',()=>{
+ const s=M.fresh(),[card,listen,spell]=words;
+ M.start(s,[card],'learn',t);rate(s,'again');s.session=null;
+ M.start(s,[listen],'listen',t+1);M.grade(s,false,t+1);s.session=null;
+ M.start(s,[spell],'spell',t+2);M.grade(s,false,t+2,'x');s.session=null;
+ assert.deepEqual(new Set(M.queue(s,words,'spell',t+3,'weakWords')),new Set([card.id,listen.id,spell.id]));
+ assert.deepEqual(M.queue(s,words,'spell',t+3,'weak'),[spell.id]);
+ assert.deepEqual(M.queue(s,words,'listen',t+3,'weak'),[listen.id]);
+});
+
+test('starred practice includes unstudied words even when other favorites have been studied or practiced',()=>{
+ const s=M.fresh(),[studied,practiced,newWord]=words;
+ s.records[studied.id]={...M.record(),seen:1,starred:true};
+ s.records[newWord.id]={...M.record(),starred:true};
+ M.start(s,[practiced],'spell',t);M.grade(s,true,t,practiced.word);s.records[practiced.id].starred=true;s.session=null;
+ assert.deepEqual(new Set(M.queue(s,words,'spell',t+1,'starred')),new Set([studied.id,practiced.id,newWord.id]));
+ assert.ok(M.queue(s,words,'spell',t+1,'starred').indexOf(newWord.id)<M.queue(s,words,'spell',t+1,'starred').indexOf(practiced.id));
+});
+
+test('weak collection draft survives reload and merge independently of legacy skill repair sessions',()=>{
+ const s=M.fresh(),w=words[0];M.start(s,[w],'spell',t);M.grade(s,false,t,'x');s.session=null;
+ const old=M.start(s,words,'spell',t+1,'weak');old.letters=['a'];
+ const collection=M.start(s,words,'spell',t+2,'weakWords');collection.letters=['a','b'];
+ const restored=M.merge(M.validate(JSON.parse(JSON.stringify(s)),words),M.fresh(),words);
+ assert.equal(restored.session.id,collection.id);assert.deepEqual(restored.session.letters,['a','b']);
+ M.start(restored,words,'spell',t+3,'weak');assert.equal(restored.session.id,old.id);assert.deepEqual(restored.session.letters,['a']);
+ M.start(restored,words,'spell',t+4,'weakWords');assert.equal(restored.session.id,collection.id);assert.deepEqual(restored.session.letters,['a','b']);
+});

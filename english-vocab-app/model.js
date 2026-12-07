@@ -50,12 +50,14 @@
     if (mode === 'review') return due(s, words, now).slice(0, 50).map(w => w.id);
     if (mode === 'learn') return ordered(s, words).filter(w => !get(s, w.id).seen).slice(0, Math.max(0, s.settings.goal - today(s, now).learned)).map(w => w.id);
     if (scope === 'due') return practiceDue(s, words, mode, now).slice(0, 10).map(w=>w.id);
-    const pool = scope === 'starred' ? words.filter(w => get(s, w.id).starred) : scope === 'weak' ? words.filter(w => skill(get(s,w.id),mode).pending) : words;
+    const pool = scope === 'starred' ? words.filter(w => get(s, w.id).starred) : scope === 'weakWords' ? words.filter(w => weak(get(s,w.id))) : scope === 'weak' ? words.filter(w => skill(get(s,w.id),mode).pending) : words;
     const seen = pool.filter(w => get(s, w.id).seen || skill(get(s,w.id),mode).attempts || skill(get(s,w.id),mode).pending);
     const priority = w => {const a=skill(get(s,w.id),mode);return a.due!==null&&a.due<=now?(a.pending?0:1):!a.attempts?2:3;};
-    return [...(seen.length ? seen : pool)].sort((a, b) => priority(a)-priority(b)||(skill(get(s,a.id),mode).last||0)-(skill(get(s,b.id),mode).last||0)).slice(0, 10).map(w => w.id);
+    // Explicit collections include every selected word, including unstudied words.
+    const candidates = scope === 'all' && seen.length ? seen : pool;
+    return [...candidates].sort((a, b) => priority(a)-priority(b)||(skill(get(s,a.id),mode).last||0)-(skill(get(s,b.id),mode).last||0)).slice(0, 10).map(w => w.id);
   }
-  const SCOPES = ['all','due','starred','weak'];
+  const SCOPES = ['all','due','starred','weak','weakWords'];
   const sessionKey = (mode,scope='all') => mode + (['listen','spell'].includes(mode)&&scope!=='all'?':'+scope:'');
   const SESSION_KEYS = MODES.flatMap(mode => ['listen','spell'].includes(mode)?SCOPES.map(scope=>sessionKey(mode,scope)):[mode]);
   const sessions = s => [s.session, ...SESSION_KEYS.map(key => s.pausedSessions?.[key])].filter(Boolean);

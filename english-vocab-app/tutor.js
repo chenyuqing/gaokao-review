@@ -17,6 +17,7 @@ const VocabTutor = (() => {
   let config = load(), selectedProfile = config.active, chat = [], draft = '', context = {title: '', text: ''};
   let returnRoute = 'home', active = null, failed = null, status = '', settings = false, cli = false;
   let redraw = () => {}, back = () => {};
+  let imageWordId = null;
   let bound = false;
   const current = () => config.profiles.find(profile => profile.id === config.active);
   const visiblePersona = () => active && failed ? failed.persona : persona;
@@ -25,7 +26,8 @@ const VocabTutor = (() => {
     config = value;
   }
 
-  const images = typeof TutorImages === 'undefined' ? null : TutorImages.create({storage, chatProtocol:()=>current()?.protocol, textBusy:()=>Boolean(active), draft:()=>draft, clearDraft:()=>{draft='';}, context:()=>[context.text,chat.filter(m=>m.role==='assistant'&&!m.generatedImage).at(-1)?.content].filter(Boolean).join('\n'), append:m=>{chat.push(m);}, messages:()=>chat, persona:()=>persona, refresh:()=>redraw(), settings:()=>showSettings()});
+  const images = typeof TutorImages === 'undefined' ? null : TutorImages.create({storage, chatProtocol:()=>current()?.protocol, textBusy:()=>Boolean(active), draft:()=>draft, clearDraft:()=>{draft='';}, context:()=>[context.text,chat.filter(m=>m.role==='assistant'&&!m.generatedImage).at(-1)?.content].filter(Boolean).join('\n'), append:m=>{if(m.role==='user')imageWordId=context.wordId||null;chat.push({...m,wordId:m.generatedImage?imageWordId:null});}, messages:()=>chat, persona:()=>persona, refresh:reason=>{if(reason!=='generation'||!settings)redraw();}, settings:()=>showSettings()});
+  const exposure = wordId => wordId ? ' data-exposure-id="' + esc(wordId) + '"' : '';
   function modelSwitch() {const p=current();return '<div class="tutor-model-switch"><label for="tutor-chat-group">对话模型组<select id="tutor-chat-group">'+(!p?option('','选择或配置对话端点',true):'')+config.profiles.map(x=>option(x.id,x.name+' · '+x.model+' · '+new URL(x.baseUrl).host,x.id===config.active)).join('')+'</select></label><small class="model-endpoint">'+esc(p?.baseUrl||'在模型设置中添加不同端点的模型组')+'</small></div>';}
 
   function header() {
@@ -42,16 +44,16 @@ const VocabTutor = (() => {
     if (!context.text) return '';
     return '<section class="tutor-context" aria-label="本次提问的上下文">' +
       '<button type="button" data-tutor="back">返回当前页面</button>' +
-      '<strong>已带入：' + esc(context.title) + '</strong>' +
+      '<strong' + exposure(context.wordId) + '>已带入：' + esc(context.title) + '</strong>' +
       (context.image ? '<p class="fine-print">发送时会附上当前原页图片，需要支持图片的模型。</p><img class="tutor-context-image" src="'+esc(context.image.src)+'" alt="'+esc(context.image.label)+'">' : '') +
-      '<details><summary>查看完整上下文</summary><div class="tutor-context-detail">' + TutorRender.render(context.text) + '</div></details></section>';
+      '<details><summary>查看完整上下文</summary><div class="tutor-context-detail"' + exposure(context.wordId) + '>' + TutorRender.render(context.text) + '</div></details></section>';
   }
 
   function conversation() {
-    const rows = chat.map((message, messageIndex) => '<article class="tutor-bubble ' + message.role + '"><small>' +
+    const rows = chat.map((message, messageIndex) => '<article class="tutor-bubble ' + message.role + '"' + (message.role==='assistant'&&!message.imageError?exposure(message.wordId):'') + '><small>' +
       (message.role === 'user' ? '我' : TutorPersonas.get(message.persona).name) + '</small>' +
-      (message.context ? '<details class="tutor-message-context"><summary>附带页面：' + esc(message.contextTitle) +
-        '</summary><div class="tutor-context-detail">' + esc(message.context) + '</div></details>' : '') +
+      (message.context ? '<details class="tutor-message-context"><summary' + exposure(message.wordId) + '>附带页面：' + esc(message.contextTitle) +
+        '</summary><div class="tutor-context-detail"' + exposure(message.wordId) + '>' + esc(message.context) + '</div></details>' : '') +
       '<div class="tutor-bubble-content">' + TutorRender.render(message.content) + '</div>' + (images?.message(message,messageIndex)||'') + '</article>').join('');
     return '<div class="tutor-thread" aria-busy="' + Boolean(active) + '">' + (rows ||
       '<div class="tutor-empty"><h2>卡住的这一步，一起想。</h2><p>' +
@@ -170,9 +172,9 @@ const VocabTutor = (() => {
 
   async function showSettings() {
     if (active) return;
-    try { cli = await TutorTransport.cliAvailable(); } catch (_) { cli = false; }
     settings = true;
-    redraw();
+    try { cli = await TutorTransport.cliAvailable(); } catch (_) { cli = false; }
+    if (settings) redraw();
   }
 
   async function submitConfig(form) {
@@ -227,9 +229,9 @@ const VocabTutor = (() => {
       const question = draft.trim();
       if (!question) return;
       failed = null;
-      chat.push({role: 'user', content: question, context: context.text, contextTitle: context.title, image:context.image?{...context.image}:null});
+      chat.push({role: 'user', content: question, context: context.text, contextTitle: context.title, wordId:context.wordId||null, image:context.image?{...context.image}:null});
       draft = '';
-      failed = {messages: chat.slice(-30), context: context.text, persona, profile:{...profile}, imageProfile:images?.snapshot()};
+      failed = {messages: chat.slice(-30), context: context.text, wordId:context.wordId||null, persona, profile:{...profile}, imageProfile:images?.snapshot()};
     }
     const turn = failed;
     if (!turn) return;
@@ -241,8 +243,9 @@ const VocabTutor = (() => {
       const answer = await VocabTutorModel.run({...turn.profile, persona: turn.persona}, turn.messages, turn.context, controller.signal, Boolean(turn.imageProfile));
       if (answer?.imageRequests) {
         failed = null;
+        imageWordId = turn.wordId;
         await images.fromAssistant(turn.imageProfile, answer.imageRequests, controller.signal);
-      } else chat.push({role: 'assistant', content: answer, persona: turn.persona});
+      } else chat.push({role: 'assistant', content: answer, persona: turn.persona, wordId:turn.wordId});
       failed = null;
       status = '';
     } catch (error) {

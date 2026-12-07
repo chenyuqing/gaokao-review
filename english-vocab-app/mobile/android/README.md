@@ -1,6 +1,6 @@
 # 高考单词 Android
 
-当前发布 **0.2.0（构建 9）**，包含本轮学习与独立复测优化。四科普通版和 CLI 版共 8 个 APK 见 `suite-2026.12.04-learning`。更新、安装与验证范围见 [统一发布说明](../../../docs/发布-2026-12-04-学习优化.md)。
+本轮普通修复版为 **0.5.1（构建14）**，覆盖易错词和生词本专项队列、助教提示记录及生图期间的设置草稿保护。使用原发布签名，可覆盖升级并保留记录。构建及签名脚本默认仅处理普通版。
 
 以下保留工程说明与历史验证记录。
 
@@ -38,3 +38,5 @@ python3 verify-apks.py --sdk "$ANDROID_HOME" --packages /private/path/release-ou
 签名密码从私密文件读取，不进入命令参数或仓库。两个版本必须使用同一证书，以便后续升级。
 
 `stage-web.py` 调用共用词汇资源复制脚本；增量构建输入包括词库、音频和许可。`prepare-codex.py` 复用仓库化学 App 的固定版本下载与校验流程，普通版不执行 CLI 准备。CLI 组件许可随包提供。
+
+[0.5.1 下载与验证范围](https://github.com/chenyuqing/gaokao-review/releases/tag/xigua-2026.12.07-chinese-vocab)

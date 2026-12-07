@@ -5,6 +5,7 @@
         android:allowBackup="false" android:usesCleartextTraffic="true"
         android:theme="@style/ChineseTheme">
         <activity android:name=".ReviewActivity" android:exported="true"
+            android:windowSoftInputMode="adjustResize"
             android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>

@@ -1,8 +1,9 @@
-// The native viewport supplies insets so the web page and UIKit use one safe area.
+// Native shells supply insets; share keyboard visibility without adding them twice.
 (() => {
-  if (!window.webkit?.messageHandlers?.tutor) return;
+  const ios = Boolean(window.webkit?.messageHandlers?.tutor);
+  if (!ios && !window.TutorNative) return;
   const root = document.documentElement;
-  root.classList.add('native-ios');
+  root.classList.add(ios ? 'native-ios' : 'native-android');
   window.chineseNativeViewport = ({top = 0, bottom = 0, left = 0, right = 0, keyboard = false}) => {
     const changed = root.classList.contains('keyboard-open') !== keyboard;
     for (const [side, value] of Object.entries({top, bottom, left, right})) {
@@ -11,9 +12,11 @@
     root.classList.toggle('keyboard-open', keyboard);
     if (changed && keyboard) requestAnimationFrame(() => {
       const input = document.activeElement;
-      if (input?.matches('input, textarea, select')) input.scrollIntoView({block: 'center', behavior: 'smooth'});
+      if (input?.matches('input, textarea, select')) input.scrollIntoView({block: 'center', behavior: ios ? 'smooth' : 'instant'});
     });
   };
+  // Android's system Back dismisses the IME before navigating within the app.
+  if (!ios) return;
   const toolbar = document.createElement('div');
   toolbar.id = 'keyboard-tools';
   toolbar.innerHTML = '<button type="button" aria-label="收起键盘">收起键盘</button>';

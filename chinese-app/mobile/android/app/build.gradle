@@ -18,8 +18,8 @@ android {
         applicationId 'cn.gaokao.chinese'
         minSdk 26
         targetSdk 35
-        versionCode 6
-        versionName '0.3.0'
+        versionCode 8
+        versionName '0.3.2'
         testInstrumentationRunner 'cn.gaokao.chinese.RuntimeProbe'
     }
     flavorDimensions += 'distribution'

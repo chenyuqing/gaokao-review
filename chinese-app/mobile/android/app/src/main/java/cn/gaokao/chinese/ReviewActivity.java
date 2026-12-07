@@ -38,6 +38,7 @@ public final class ReviewActivity extends Activity {
     private static final String HOST = "appassets.androidplatform.net";
     private static final String START = "https://" + HOST + "/index.html";
     private WebView review;
+    private boolean keyboardVisible;
     private TutorBridge tutor;
     private ImageExport imageExport;
     void saveImage(String data, java.util.function.BiConsumer<Boolean,String> reply){runOnUiThread(()->{if(imageExport==null)imageExport=new ImageExport(this);imageExport.start(data,reply);});}
@@ -64,6 +65,7 @@ public final class ReviewActivity extends Activity {
                 Insets space = insets.getInsets(WindowInsets.Type.systemBars()
                         | WindowInsets.Type.displayCutout() | WindowInsets.Type.ime());
                 v.setPadding(space.left, space.top, space.right, space.bottom);
+                updateKeyboard(insets.isVisible(WindowInsets.Type.ime()));
                 return WindowInsets.CONSUMED;
             });
         } else {
@@ -101,7 +103,26 @@ public final class ReviewActivity extends Activity {
         });
         frame.addView(review);
         setContentView(frame);
+        if (Build.VERSION.SDK_INT < 30) {
+            frame.getViewTreeObserver().addOnGlobalLayoutListener(() -> {
+                android.graphics.Rect visible = new android.graphics.Rect();
+                frame.getWindowVisibleDisplayFrame(visible);
+                updateKeyboard(frame.getRootView().getHeight() - visible.bottom
+                        > 120 * getResources().getDisplayMetrics().density);
+            });
+        }
         review.loadUrl(BuildConfig.DEBUG && getIntent().getBooleanExtra("chinese-ui-test", false) ? START + "?test=1" : START);
+    }
+
+    private void updateKeyboard(boolean visible) {
+        if (keyboardVisible == visible) return;
+        keyboardVisible = visible;
+        syncKeyboard();
+    }
+
+    private void syncKeyboard() {
+        if (review != null) review.evaluateJavascript(
+                "window.chineseNativeViewport?.({keyboard:" + keyboardVisible + "})", null);
     }
 
     void shareProgress(String json, boolean raw, java.util.function.BiConsumer<Boolean, String> reply) {
@@ -197,6 +218,10 @@ public final class ReviewActivity extends Activity {
     }
 
     private final class LocalContent extends WebViewClient {
+        @Override public void onPageFinished(WebView view, String url) {
+            if (local(Uri.parse(url))) syncKeyboard();
+        }
+
         @Override public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
             Uri uri = request.getUrl();
             String path = uri.getPath();
