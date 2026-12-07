@@ -1,0 +1,46 @@
+{
+  "tag": "xigua-2026.12.07-oneplus",
+  "publishedAt": "2026-12-07T04:51:20Z",
+  "url": "https://github.com/chenyuqing/gaokao-review/releases/tag/xigua-2026.12.07-oneplus",
+  "assetCount": 6,
+  "assets": [
+    {
+      "name": "gaokao-biology-0.4.0-standard.apk",
+      "bytes": 22020485,
+      "sha256": "ace41ff72f1366edc88e13b5c236348bfa6d9575a6598741abb4684bb5c1a1f0",
+      "downloadVerified": true
+    },
+    {
+      "name": "gaokao-chemistry-1.9.1-standard.apk",
+      "bytes": 51943605,
+      "sha256": "d4c40b76f3c90801445f19f8f50581e87c22c6a44371fd5a279caf9d49297311",
+      "downloadVerified": true
+    },
+    {
+      "name": "gaokao-math-0.11.1-lite.apk",
+      "bytes": 16428438,
+      "sha256": "fa84d870d05362f4d0276b87b63f8b64c906146fb434e3192d5955ff0bad4813",
+      "downloadVerified": true
+    },
+    {
+      "name": "gaokao-physics-0.5.0-standard.apk",
+      "bytes": 24583647,
+      "sha256": "a5a705694e59890b81af5880362af9bf9d8401cb6fbbf04c4f30cc7819aee54e",
+      "downloadVerified": true
+    },
+    {
+      "name": "release-manifest.json",
+      "bytes": 2586,
+      "sha256": "721fb9da5d7d70b1632e3a64e196087b908935a22d7563767e6fb520475ce597",
+      "downloadVerified": true
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 396,
+      "sha256": "1497f47cd3997d0df0571bbe9e1f60359859e6b2892fa61d8ee29e94b3597834",
+      "downloadVerified": true
+    }
+  ],
+  "sourceCommit": "307db47a85d2f4161c70b52ddd499c953a8e2ac5",
+  "publishedAtBeijing": "2026-12-07 12:51:20"
+}

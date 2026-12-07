@@ -50,3 +50,5 @@
 - [release-manifest.json](release-manifest.json)：四科版本、大小、签名指纹、SHA-256 和验收边界。
 
 发布标签：`xigua-2026.12.07-oneplus`，仅包含四个普通 APK、SHA256SUMS.txt 与 release-manifest.json。测试 APK、私人记录、手机其他应用截图和模型配置不在发布附件中。
+
+实际发布时间：2026-12-07 12:51:20（北京时间）。已重新下载全部 6 个附件并逐一核对大小与 SHA-256；标签指向源码提交 `307db47a85d2f4161c70b52ddd499c953a8e2ac5`。见 [下载校验记录](published-verification.json)。四科测试组件已卸载，正式应用保留，见 [设备清理记录](device-cleanup.json)。
