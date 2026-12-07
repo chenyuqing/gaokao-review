@@ -41,7 +41,10 @@ public final class RuntimeProbe extends Instrumentation {
         try {
             String image;
             try (InputStream in = getTargetContext().getAssets().open("assets/icons/biology-1024.png")) {
-                image = "data:image/png;base64," + android.util.Base64.encodeToString(in.readAllBytes(), android.util.Base64.NO_WRAP);
+                ByteArrayOutputStream bytes = new ByteArrayOutputStream();
+                byte[] buffer = new byte[8192];
+                for (int count; (count = in.read(buffer)) != -1;) bytes.write(buffer, 0, count);
+                image = "data:image/png;base64," + android.util.Base64.encodeToString(bytes.toByteArray(), android.util.Base64.NO_WRAP);
             }
             JSONArray turns = new JSONArray().put(new JSONObject().put("role", "user").put("content", new JSONArray()
                     .put(new JSONObject().put("type", "text").put("text", "题干"))

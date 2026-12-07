@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "app": {
+    "version": "0.5.0",
+    "build": "7",
+    "platform": "Android"
+  },
+  "cli": false,
+  "width": 384,
+  "checks": 1385,
+  "failures": [],
+  "testLearningChangesRestored": true
+}

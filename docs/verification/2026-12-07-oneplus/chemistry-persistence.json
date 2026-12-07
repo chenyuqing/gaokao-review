@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "subject": "chemistry",
+  "fromVersion": "1.9",
+  "app": {
+    "version": "1.9.1",
+    "build": "16",
+    "platform": "Android"
+  },
+  "realQuizOrRecallDraftCreated": true,
+  "coldStartPreservesLearning": true,
+  "apkReplacementPreservesLearning": true,
+  "storageKeysCompared": 1,
+  "apkSHA256": "d4c40b76f3c90801445f19f8f50581e87c22c6a44371fd5a279caf9d49297311",
+  "testLearningChangesRestored": true
+}

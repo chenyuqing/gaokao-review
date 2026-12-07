@@ -1,0 +1,16 @@
+{
+  "softKeyboard": {
+    "status": "NOT_ACCEPTED",
+    "attemptedSubject": "math",
+    "testResult": {
+      "status": "FAIL",
+      "message": "Keyboard input timeout",
+      "testStorageRestored": true
+    },
+    "desktopInputError": "noWindowsAvailable",
+    "reason": "Mirror UI input could not be delivered; timeout does not establish a product defect."
+  },
+  "foregroundBackgroundFullRegression": "NOT_COMPLETED",
+  "physicalDisplayAndTouch": "NOT_TESTABLE_DAMAGED_SCREEN",
+  "imageGenerationAndImageQuestions": "NOT_TESTED"
+}

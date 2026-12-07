@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "subject": "math",
+  "app": {
+    "version": "0.11.1",
+    "build": "15",
+    "platform": "Android"
+  },
+  "model": "gpt-6.1-sol",
+  "protocol": "chat_completions",
+  "prompt": "求函数 f(x)=x² 的导数。只用两句话说明，不调用工具。",
+  "elapsedMs": 9731,
+  "requests": 1,
+  "modelConfiguredThroughForm": true,
+  "answerRenderedInConversation": true,
+  "syntheticPromptOnly": true,
+  "cli": false,
+  "testConfigurationRemoved": true,
+  "storageRestored": true,
+  "answerCharacters": 66,
+  "resultScope": "Real service text exchange and rendered response; not a model accuracy benchmark"
+}

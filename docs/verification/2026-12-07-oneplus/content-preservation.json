@@ -1,0 +1,16 @@
+[
+  {
+    "subject": "math",
+    "fromVersion": "0.11.0",
+    "toVersion": "0.11.1",
+    "webAssetsByteIdentical": true,
+    "assets": 115
+  },
+  {
+    "subject": "chemistry",
+    "fromVersion": "1.9",
+    "toVersion": "1.9.1",
+    "webAssetsByteIdentical": true,
+    "assets": 567
+  }
+]

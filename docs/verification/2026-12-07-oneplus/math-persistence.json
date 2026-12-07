@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "subject": "math",
+  "fromVersion": "0.11.0",
+  "app": {
+    "version": "0.11.1",
+    "build": "15",
+    "platform": "Android"
+  },
+  "realQuizOrRecallDraftCreated": true,
+  "coldStartPreservesLearning": true,
+  "apkReplacementPreservesLearning": true,
+  "storageKeysCompared": 1,
+  "apkSHA256": "fa84d870d05362f4d0276b87b63f8b64c906146fb434e3192d5955ff0bad4813",
+  "testLearningChangesRestored": true
+}

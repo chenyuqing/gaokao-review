@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "subject": "biology",
+  "app": {
+    "version": "0.4.0",
+    "build": "10",
+    "platform": "Android"
+  },
+  "model": "gpt-6.1-sol",
+  "protocol": "chat_completions",
+  "prompt": "DNA的四种碱基分别是什么？只用两句话说明，不调用工具。",
+  "elapsedMs": 27280,
+  "requests": 1,
+  "modelConfiguredThroughForm": true,
+  "answerRenderedInConversation": true,
+  "syntheticPromptOnly": true,
+  "cli": false,
+  "testConfigurationRemoved": true,
+  "storageRestored": true,
+  "answerCharacters": 61,
+  "resultScope": "Real service text exchange and rendered response; not a model accuracy benchmark"
+}

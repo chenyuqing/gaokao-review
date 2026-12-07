@@ -1,0 +1,12 @@
+{
+  "ro.product.model": "GM1910",
+  "ro.product.device": "OnePlus7Pro",
+  "ro.build.version.release": "11",
+  "ro.build.version.sdk": "30",
+  "ro.product.cpu.abi": "arm64-v8a",
+  "sys.boot_completed": "1",
+  "screen": "Physical size: 1440x3120",
+  "density": "Physical density: 600",
+  "gaokaoPackages": "",
+  "webview": "Current WebView package (name, version): (com.google.android.webview, 148.0.7778.120)"
+}

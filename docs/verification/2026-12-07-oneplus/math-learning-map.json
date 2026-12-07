@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "width": 384,
+  "maps": 12,
+  "nodePositions": 99,
+  "examples": 11,
+  "checks": 413,
+  "failures": [],
+  "testLearningChangesRestored": true
+}

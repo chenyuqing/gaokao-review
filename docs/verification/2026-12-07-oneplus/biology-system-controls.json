@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "app": {
+    "version": "0.4.0",
+    "build": "10",
+    "platform": "Android"
+  },
+  "nativeBack": {
+    "handled": true,
+    "contentChanged": true
+  },
+  "inputSource": "scrcpy keyboard via CUA; no JavaScript call to handleReviewBack",
+  "testStorageRestored": true
+}

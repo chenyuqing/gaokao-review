@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "subject": "physics",
+  "fromVersion": "0.5.0",
+  "app": {
+    "version": "0.5.0",
+    "build": "7",
+    "platform": "Android"
+  },
+  "realQuizOrRecallDraftCreated": true,
+  "coldStartPreservesLearning": true,
+  "apkReplacementPreservesLearning": true,
+  "storageKeysCompared": 1,
+  "apkSHA256": "a5a705694e59890b81af5880362af9bf9d8401cb6fbbf04c4f30cc7819aee54e",
+  "testLearningChangesRestored": true
+}
