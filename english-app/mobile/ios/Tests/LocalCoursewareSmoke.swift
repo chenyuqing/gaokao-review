@@ -30,7 +30,7 @@ import WebKit
         const checks=[];
         const assert=(ok,name)=>{if(!ok)throw Error(name);checks.push(name);};
         assert(typeof EnglishContent==='object' && document.body.dataset.route==='welcome','app-initialized');
-        assert(EnglishContent.questions.length===52,'all-52-questions');
+        assert(EnglishContent.questions.length===68,'all-68-questions');
         for(const item of [...EnglishContent.vocabulary,...EnglishContent.listening]){
           const response=await fetch(item.audio);
           assert(response.ok && response.headers.get('content-type')==='audio/mp4','audio-'+item.id);

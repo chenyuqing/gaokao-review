@@ -18,7 +18,7 @@ const TutorTransport = (() => {
       function stop(message){try{post({id:uid(),op:'cancel',target:id})}finally{reject(Error(message))}}
       function cancel(){stop('已停止')}
       // A first CLI call also installs its bundled runtime before inference starts.
-      const timeout=op==='saveImage'?600000:op==='downloadImage'?65000:op==='request'?(params.profile?.protocol==='images'?310000:params.profile?.protocol==='codex_cli'?330000:250000):op==='shareProgress'?600000:op==='models'?35000:15000;
+      const timeout=op==='saveImage'?600000:op==='downloadImage'?65000:op==='request'?(params.profile?.protocol==='images'?310000:params.profile?.protocol==='codex_cli'?330000:250000):(op==='shareProgress'||op==='importProgress')?600000:op==='models'?35000:15000;
       const timer=setTimeout(()=>{stop('等待模型服务超时，请检查网络后重试这次提问')},timeout);
       function cleanup(){clearTimeout(timer);signal?.removeEventListener('abort',cancel);pending.delete(id)}
       pending.set(id,{resolve:v=>{cleanup();resolve(v)},reject:e=>{cleanup();reject(e)}});
@@ -96,5 +96,5 @@ const TutorTransport = (() => {
     try{while(true){const {done,value}=await reader.read();if(done)break;total+=value.length;if(total>16777216){await reader.cancel();throw Error('图片超过16 MB');}chunks.push(value);}}finally{reader.releaseLock();}
     const blob=new Blob(chunks);const data=await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=()=>reject(Error('图片读取失败'));r.readAsDataURL(blob);});return {base64:String(data).split(',')[1]};
   }
-  return {downloadImage,saveImage:dataUrl=>rpc('saveImage',{dataUrl}),localBase,listModels,parseModels,uid,native,baseUrl,saveKey,deleteKey,request,shareProgress:json=>rpc('shareProgress',{json}),appInfo:()=>rpc('appInfo'),cliAvailable:async()=>native && (await rpc('capabilities')).cli};
+  return {android: Boolean(window.TutorNative),chooseProgress:()=>rpc('importProgress'),downloadImage,saveImage:dataUrl=>rpc('saveImage',{dataUrl}),localBase,listModels,parseModels,uid,native,baseUrl,saveKey,deleteKey,request,shareProgress:json=>rpc('shareProgress',{json}),appInfo:()=>rpc('appInfo'),cliAvailable:async()=>native && (await rpc('capabilities')).cli};
 })();

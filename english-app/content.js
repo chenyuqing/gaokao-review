@@ -653,5 +653,5 @@ const readingEvidence={
  'reading-birds-3':{sets:[[4]],note:'第4段 What has changed is the way I look at it 点明改变在于观察方式。',traps:['公园没有很大变化，未说面积变化。','变化的是 Leo 的上学路线，未说交通路线变化。','原文未比较社团数量。','']}
 };
 for(const q of questions.filter(q=>q.skill==='reading')){const e=readingEvidence[q.id];q.evidence={version:1,sets:e.sets,paragraphs:readings.find(r=>r.id===q.unit).paragraphs.length,note:e.note};q.distractors=e.traps;}
-return {version:'0.4.0',vocabulary,grammar,readings,listening,writing,cloze,questions,skills:[{id:'vocabulary',name:'词汇',icon:'book',color:'#00a587'},{id:'grammar',name:'语法',icon:'layers',color:'#3277fa'},{id:'reading',name:'阅读',icon:'read',color:'#9a69dc'},{id:'listening',name:'听力',icon:'headphones',color:'#eda83b'},{id:'cloze',name:'完形',icon:'puzzle',color:'#f18a52'}]};
+return {version:'0.5.1',vocabulary,grammar,readings,listening,writing,cloze,questions,skills:[{id:'vocabulary',name:'词汇',icon:'book',color:'#00a587'},{id:'grammar',name:'语法',icon:'layers',color:'#3277fa'},{id:'reading',name:'阅读',icon:'read',color:'#9a69dc'},{id:'listening',name:'听力',icon:'headphones',color:'#eda83b'},{id:'cloze',name:'完形',icon:'puzzle',color:'#f18a52'}]};
 });

@@ -13,6 +13,13 @@
 <div class="app-shell"><main id="screen" tabindex="-1"></main><nav id="tabbar" aria-label="主要功能"></nav></div>
 <div id="toast" role="status" aria-live="polite"></div>
 <input id="import-file" type="file" accept="application/json,.json" hidden>
+<dialog id="import-confirm" aria-labelledby="import-title">
+  <form method="dialog">
+    <h2 id="import-title">恢复英语学习记录</h2>
+    <p>导入会替换本机英语学习记录。当前记录会先保留一份本机备份。</p>
+    <div class="import-actions"><button class="secondary" value="cancel" autofocus>取消</button><button class="primary" value="restore">确认恢复</button></div>
+  </form>
+</dialog>
 <script src="textbook-data.js"></script><script src="textbook-guide.js"></script><script defer src="vendor/markdown-it-15.0.3/markdown-it.umd.min.js"></script>
 <script defer src="content.js"></script><script defer src="progress.js"></script>
 <script defer src="tutor-transport.js"></script><script defer src="ios.js"></script><script defer src="tutor-personas.js"></script><script defer src="tutor-model.js"></script><script defer src="tutor-render.js"></script><script defer src="tutor-settings.js"></script><script defer src="tutor-images.js"></script><script defer src="tutor.js"></script><script defer src="app.js"></script>

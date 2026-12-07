@@ -3,7 +3,7 @@
 const C=EnglishContent,P=EnglishProgress,s=P.load(C),screen=document.querySelector('#screen'),nav=document.querySelector('#tabbar');
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const by=id=>C.questions.find(q=>q.id===id),skill=id=>C.skills.find(x=>x.id===id);
-let route=s.welcomed?'home':'welcome',unit='green',index=0,wordIndex=s.lastWord,wordTab='example',result=null,category='all',query='',reviewFilter='all',range=7,writingId='festival',writingReport=null,showSample=false,tutorReturn='home',groupRoute='reading',groupUnit='green',toastTimer,installedInfo=null,reviewSession=null;
+let route=s.welcomed?'home':'welcome',unit='green',index=0,wordIndex=s.lastWord,wordTab='example',result=null,category='all',query='',reviewFilter='all',range=7,writingId='festival',writingReport=null,showSample=false,tutorReturn='home',groupRoute='reading',groupUnit='green',toastTimer,installedInfo=null,reviewSession=null,dailyTask=null,importing=false;
 const wordAudio=new Audio();
 const wordExposureObserver=new IntersectionObserver(entries=>{
  const shown=entries.filter(e=>e.isIntersecting);if(!shown.length)return;
@@ -19,7 +19,7 @@ function heading(title,kicker='GAOKAO ENGLISH',back='map',action=''){return `<he
 function chip(text){return `<span class="chip">${text}</span>`;}
 function section(title,body,action=''){return `<section class="section"><div class="section-title"><h2>${title}</h2>${action}</div>${body}</section>`;}
 function empty(title,text,action=''){return `<div class="empty-state"><div class="empty-icon">${icon('spark')}</div><h2>${title}</h2><p>${text}</p>${action}</div>`;}
-function setRoute(next,opts={}){document.querySelectorAll('audio').forEach(a=>a.pause());wordAudio.pause();route=next;if(next!=='reviewQuestion'&&next!=='tutor')reviewSession=null;result=null;writingReport=null;showSample=false;if(opts.unit)unit=opts.unit;if(opts.index!==undefined)index=opts.index;else index=0;category='all';query='';render();window.scrollTo(0,0);screen.focus({preventScroll:true});}
+function setRoute(next,opts={}){document.querySelectorAll('audio').forEach(a=>a.pause());wordAudio.pause();route=next;dailyTask=opts.dailyTask||null;if(next!=='reviewQuestion'&&next!=='tutor')reviewSession=null;result=null;writingReport=null;showSample=false;if(opts.unit)unit=opts.unit;if(opts.index!==undefined)index=opts.index;else index=0;category='all';query='';render();window.scrollTo(0,0);screen.focus({preventScroll:true});}
 function topNav(){nav.hidden=['welcome'].includes(route);const current=({vocabulary:'map',grammar:'map',reading:'map',listening:'map',writing:'map',cloze:'map',practice:'map',summary:'map',reviewQuestion:reviewSession?.back||'mistakes',me:'home'})[route]||route;
  nav.innerHTML=[['home','home','首页'],['map','book','学习'],['tutor','spark','助教'],['mistakes','wrong','错题'],['analysis','chart','分析']].map(([r,i,label])=>`<button type="button" data-action="${r==='tutor'?'tutor':'go'}" data-route="${r}" aria-label="${label}" aria-current="${r===current?'page':'false'}" class="${r==='tutor'?'nav-tutor':''}">${r==='tutor'?`<span class="nav-avatar"><img class="tutor-tab-avatar" src="${EnglishTutor.avatar()}" alt=""></span>`:icon(i)}<span>${label}</span></button>`).join('');}
 function home(){const st=P.stats(s),plan=P.plan(s,C);save();const done=plan.filter(t=>P.taskDone(s,t)).length,mistakes=P.mistakes(s,C);const labels={vocabulary:['每日词汇积累','5 个词 · 先自测，再看解析','book'],reading:['阅读理解训练','主旨大意与细节定位','read'],grammar:['语法专题巩固','先独立判断，再核对规则','layers'],listening:['听力精听练习','先听一遍，再抓细节','headphones']};
@@ -66,23 +66,132 @@ function render({preserve=false}={}){
    const current=screen.querySelector(selector),next=template.content.querySelector(selector);if(current&&next)current.replaceWith(next);
   }
  }else screen.replaceChildren(template.content);
- document.body.dataset.route=route;topNav();if(preserve)window.scrollTo(0,scroll);bindAudio();wordExposureObserver.disconnect();screen.querySelectorAll('.word-list [data-action="open-word"]').forEach(el=>wordExposureObserver.observe(el));
+ document.body.dataset.route=route;EnglishTutor.observeReplies();topNav();if(preserve)window.scrollTo(0,scroll);bindAudio();wordExposureObserver.disconnect();screen.querySelectorAll('.word-list [data-action="open-word"]').forEach(el=>wordExposureObserver.observe(el));
 }
-function context(){const q=activeQuestion();if(route==='writing'){const w=C.writing.find(x=>x.id===writingId);return {title:w.title,text:`写作任务：${w.prompt}\n要点：${w.points.join('；')}\n建议词数：${w.min}–${w.max}\n学生草稿：\n${s.writing[w.id]||'尚未开始写作'}\n请保护学生原意，先指出可改进处，再给出修改建议。不编造官方分数。`};}let text=q?`题目：${q.ask}\n选项：${q.options.map((x,i)=>String.fromCharCode(65+i)+'. '+x).join('\n')}\n${result?'学生已提交：'+q.options[result.selected]+'\n解析：'+q.explanation:'学生尚未提交，请优先引导，不直接给答案。'}`:'英语学习：词汇、语法、阅读、听力与写作。';if(route==='reading'||q?.skill==='reading'){const r=C.readings.find(x=>x.id===(q?.unit||unit));text+='\n阅读原文：\n'+r.paragraphs.map((p,i)=>'第'+(i+1)+'段：'+p).join('\n');}if(q?.evidence){const evidence=result?.evidenceSelected||P.draft(s,q.id).evidenceSelected||[];text+='\n学生选择的原文依据：'+(evidence.length?evidence.map(n=>'第'+n+'段').join('、'):'尚未选择')+(result?'；依据'+(result.evidenceCorrect?'正确':'待订正'):'；请引导定位，不代替学生选择');}if(route==='listening'||q?.skill==='listening')text+='\n听力原文：\n'+C.listening.find(x=>x.id===(q?.unit||unit)).script;if(route==='cloze'||q?.skill==='cloze')text+='\n完形原文：\n'+C.cloze.text;if(route==='grammar')text+='\n知识点：'+C.grammar.find(x=>x.id===unit).rules.join('；');return {title:({home:'英语学习',map:'知识地图',vocabulary:'词汇积累',grammar:'语法练习',reading:'阅读理解',listening:'听力训练',cloze:'完形填空',reviewQuestion:'错题重练'})[route]||'英语学习',text};}
-function openTutor(settings=false){if(!settings&&route!=='tutor'){const q=activeQuestion();if(q){P.exposure(s,q.id);save();}}if(route==='tutor'){if(settings)EnglishTutor.showSettings();return;}tutorReturn=route;EnglishTutor.open(context(),route);document.querySelectorAll('audio').forEach(a=>a.pause());wordAudio.pause();route='tutor';render();window.scrollTo(0,0);if(settings)EnglishTutor.showSettings();}
-EnglishTutor.mount(screen,()=>{if(route==='tutor')render({preserve:true});},()=>{route=tutorReturn;render();});
+function context(){
+ const q=activeQuestion();
+ if(route==='writing'){
+  const w=C.writing.find(x=>x.id===writingId);
+  return {title:w.title,text:`写作任务：${w.prompt}\n要点：${w.points.join('；')}\n建议词数：${w.min}–${w.max}\n学生草稿：\n${s.writing[w.id]||'尚未开始写作'}\n请保护学生原意，先指出可改进处，再给出修改建议。不编造官方分数。`};
+ }
+ let text=q?`题目：${q.ask}\n选项：${q.options.map((x,i)=>String.fromCharCode(65+i)+'. '+x).join('\n')}\n${result?'学生已提交：'+q.options[result.selected]+'\n解析：'+q.explanation:'学生尚未提交，请优先引导，不直接给答案。'}`:'英语学习：词汇、语法、阅读、听力与写作。';
+ let questionIds=q?[q.id]:[];
+ if(q?.skill==='reading'){
+  const r=C.readings.find(x=>x.id===q.unit);
+  text+='\n阅读原文：\n'+r.paragraphs.map((p,i)=>'第'+(i+1)+'段：'+p).join('\n');
+ }
+ if(q?.evidence){
+  const evidence=result?.evidenceSelected||P.draft(s,q.id).evidenceSelected||[];
+  text+='\n学生选择的原文依据：'+(evidence.length?evidence.map(n=>'第'+n+'段').join('、'):'尚未选择')+(result?'；依据'+(result.evidenceCorrect?'正确':'待订正'):'；请引导定位，不代替学生选择');
+ }
+ if(q?.skill==='listening'){
+  const lesson=C.listening.find(x=>x.id===q.unit);
+  text+='\n听力原文：\n'+lesson.script;
+  questionIds=lesson.qids;
+ }
+ if(q?.skill==='cloze')text+='\n完形原文：\n'+C.cloze.text;
+ if(route==='grammar')text+='\n知识点：'+C.grammar.find(x=>x.id===unit).rules.join('；');
+ const titles={home:'英语学习',map:'知识地图',vocabulary:'词汇积累',grammar:'语法练习',reading:'阅读理解',listening:'听力训练',cloze:'完形填空',reviewQuestion:'错题重练'};
+ return {title:titles[route]||'英语学习',text,questionIds};
+}
+function recordTutorExposure(ids){
+ if(ids.length){P.exposure(s,ids);save();}
+}
+function openTutor(settings=false){
+ if(route==='tutor'){if(settings)EnglishTutor.showSettings();return;}
+ const q=activeQuestion();
+ if(!settings&&q)recordTutorExposure([q.id]);
+ tutorReturn=route;
+ EnglishTutor.open(context(),route);
+ document.querySelectorAll('audio').forEach(a=>a.pause());
+ wordAudio.pause();route='tutor';render();window.scrollTo(0,0);
+ if(settings)EnglishTutor.showSettings();
+}
+EnglishTutor.mount(screen,()=>{if(route==='tutor')render({preserve:true});},()=>{route=tutorReturn;render();},recordTutorExposure);
 function bindAudio(){const audio=screen.querySelector('#lesson-audio');if(audio&&!audio.dataset.bound){audio.dataset.bound='true';audio.addEventListener('error',()=>{const e=screen.querySelector('.audio-error');if(e){e.hidden=false;e.textContent='音频暂时无法加载，请重新打开本课。';}});}}
 function openUnit(kind,id){if(kind==='writing'){writingId=C.writing.some(x=>x.id===id)?id:'festival';setRoute('writing');}else if(kind==='vocabulary'){wordIndex=Math.max(0,C.vocabulary.findIndex(w=>w.id===id));setRoute('vocabulary');}else setRoute(kind,{unit:id});}
 async function exportData(){save();const json=JSON.stringify({app:'gaokao-english',version:C.version,exportedAt:new Date().toISOString(),progress:s},null,2);try{if(TutorTransport.native){const r=await TutorTransport.shareProgress(json);toast(r.shared?'学习记录已导出':'已取消导出');}else{const url=URL.createObjectURL(new Blob([json],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='高考英语-学习记录-'+P.day()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('已生成学习记录文件');}}catch(e){toast(e.message);}}
+function confirmImport(){
+ const dialog=document.querySelector('#import-confirm');
+ dialog.returnValue='';
+ return new Promise(resolve=>{
+  dialog.addEventListener('close',()=>resolve(dialog.returnValue==='restore'),{once:true});
+  dialog.showModal();
+ });
+}
+async function restoreProgress(text){
+ let imported;
+ try{imported=JSON.parse(text.replace(/^\uFEFF/,''));}
+ catch(_){throw Error('学习记录不是有效的 JSON 文件');}
+ if(imported?.app!=='gaokao-english')throw Error('请选择高考英语导出的学习记录');
+ const next=P.normalize(imported.progress,C);
+ if(!(await confirmImport()))return;
+ localStorage.setItem(P.KEY+'-before-import-'+Date.now(),JSON.stringify(s));
+ P.save(next);
+ Object.keys(s).forEach(key=>delete s[key]);
+ Object.assign(s,next);
+ setRoute('home');
+ toast('英语学习记录已恢复');
+}
+async function importProgress(){
+ if(importing)return;
+ if(!TutorTransport.android){document.querySelector('#import-file').click();return;}
+ importing=true;
+ try{
+  const result=await TutorTransport.chooseProgress();
+  if(typeof result.text==='string')await restoreProgress(result.text);
+ }catch(error){toast(error.message||'记录文件无法读取');}
+ finally{importing=false;}
+}
 function beginReview(qids,back){
  const ids=[...new Set(qids)].filter(id=>by(id));if(!ids.length)return;
  reviewSession={qids:ids,index:0,back};P.draft(s,ids[0]);save();setRoute('reviewQuestion',{unit:ids[0]});
 }
-function next(){if(route==='reviewQuestion'){const session=reviewSession;if(session&&session.index+1<session.qids.length){const id=session.qids[++session.index];P.draft(s,id);save();setRoute('reviewQuestion',{unit:id});}else{const back=session?.back||'mistakes';setRoute(back);toast('本轮练习已完成；待复测题会保留在错题中心。');}return;}const ids=route==='vocabulary'?C.vocabulary.map(w=>w.id):route==='cloze'?C.cloze.qids:({grammar:C.grammar,reading:C.readings,listening:C.listening})[route].find(x=>x.id===unit).qids;const pos=route==='vocabulary'?wordIndex:index;if(pos+1>=ids.length){groupRoute=route;groupUnit=unit;setRoute('summary');return;}result=null;if(route==='vocabulary'){wordIndex++;s.lastWord=wordIndex;wordTab='example';}else index++;save();render({preserve:route==='reading'||route==='listening'});screen.querySelector('.question-card')?.scrollIntoView({block:'nearest',behavior:'smooth'});}
+function practicedToday(id,today){
+ return s.records.some(record=>record.qid===id&&record.day===today);
+}
+function openTask(task){
+ const today=P.day();
+ const pending=task.qids.filter(id=>!practicedToday(id,today));
+ if(task.kind==='vocabulary'||task.kind==='grammar'){
+  beginReview(pending.length?pending:task.qids,'home');
+  return;
+ }
+ if(!pending.length){openUnit(task.kind,task.unit);return;}
+ const lessons=task.kind==='reading'?C.readings:C.listening;
+ const lesson=lessons.find(item=>item.id===task.unit);
+ setRoute(task.kind,{unit:task.unit,index:lesson.qids.indexOf(pending[0]),dailyTask:{...task,today}});
+}
+function next(){
+ if(route==='reviewQuestion'){
+  const session=reviewSession;
+  if(session&&session.index+1<session.qids.length){
+   const id=session.qids[++session.index];
+   P.draft(s,id);save();setRoute('reviewQuestion',{unit:id});
+  }else{
+   setRoute(session?.back||'mistakes');
+   toast('本轮练习已完成；待复测题会保留在错题中心。');
+  }
+  return;
+ }
+ const ids=route==='vocabulary'?C.vocabulary.map(w=>w.id):route==='cloze'?C.cloze.qids:({grammar:C.grammar,reading:C.readings,listening:C.listening})[route].find(x=>x.id===unit).qids;
+ const pos=route==='vocabulary'?wordIndex:index;
+ let nextIndex=pos+1;
+ if(dailyTask){
+  const pending=ids.map((id,i)=>({id,i})).filter(({id})=>dailyTask.qids.includes(id)&&!practicedToday(id,dailyTask.today));
+  nextIndex=(pending.find(({i})=>i>pos)||pending[0])?.i??ids.length;
+ }
+ if(nextIndex>=ids.length){groupRoute=route;groupUnit=unit;setRoute('summary');return;}
+ result=null;
+ if(route==='vocabulary'){wordIndex=nextIndex;s.lastWord=wordIndex;wordTab='example';}
+ else index=nextIndex;
+ save();render({preserve:route==='reading'||route==='listening'});
+ screen.querySelector('.question-card')?.scrollIntoView({block:'nearest',behavior:'smooth'});
+}
 async function action(e){const t=e.target.closest('[data-action]');if(!t||t.disabled)return;e.preventDefault();const a=t.dataset.action;
 if(a==='go'){if(t.dataset.route==='vocabulary')wordIndex=s.lastWord;setRoute(t.dataset.route);}
 else if(a==='begin'){s.welcomed=true;save();setRoute('home');}
-else if(a==='task'){const task=P.plan(s,C).find(x=>x.kind===t.dataset.kind);if(task&&['vocabulary','grammar'].includes(task.kind)){const pending=task.qids.filter(id=>!s.records.some(r=>r.qid===id&&r.day===P.day()));beginReview(pending.length?pending:task.qids,'home');}else openUnit(t.dataset.kind,t.dataset.unit);}
+else if(a==='task'){const task=P.plan(s,C).find(x=>x.kind===t.dataset.kind);if(task)openTask(task);}
 else if(a==='open-unit')openUnit(t.dataset.kind,t.dataset.unit);
 else if(a==='open-word'){wordIndex=Number(t.dataset.index);s.lastWord=wordIndex;save();wordTab='example';setRoute('vocabulary');}
 else if(a==='category'){category=t.dataset.value;query='';render();}
@@ -104,7 +213,7 @@ else if(a==='writing-sample'){showSample=!showSample;render({preserve:true});}
 else if(a==='tutor'||a==='writing-tutor')openTutor();
 else if(a==='model-settings')openTutor(true);
 else if(a==='export')await exportData();
-else if(a==='import')document.querySelector('#import-file').click();
+else if(a==='import')await importProgress();
 else if(a==='replay'){const audio=screen.querySelector('#lesson-audio');audio.currentTime=0;audio.play().catch(()=>toast('音频播放失败，请重新打开本课。'));}
 }
 screen.addEventListener('toggle',e=>{if(e.target.matches('details.transcript')&&e.target.open){const l=C.listening.find(x=>x.id===unit);if(l){P.exposure(s,l.qids);save();}}},true);
@@ -112,8 +221,17 @@ screen.addEventListener('click',action);nav.addEventListener('click',action);
 screen.addEventListener('input',e=>{if(e.target.id==='essay'){s.writing[writingId]=e.target.value;writingReport=null;screen.querySelector('#word-count').innerHTML=P.wordCount(e.target.value)+' <small>words</small>';screen.querySelector('#draft-status').textContent='草稿已保存到本机';screen.querySelector('#writing-feedback').innerHTML='';save();}});
 screen.addEventListener('change',e=>{if(e.target.id==='audio-speed'){const audio=screen.querySelector('#lesson-audio');audio.playbackRate=Number(e.target.value);}});
 screen.addEventListener('submit',e=>{if(e.target.id==='preferences'){e.preventDefault();s.settings.target=Number(e.target.elements.target.value);s.settings.dailyMinutes=Number(e.target.elements.minutes.value);save();toast('学习目标已保存');}else if(e.target.id==='course-search'){e.preventDefault();query=e.target.elements.query.value.trim();render();}});
-document.querySelector('#import-file').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{if(file.size>8*1024*1024)throw Error('记录文件超过 8 MB，请检查是否选对文件');const imported=JSON.parse(await file.text());if(imported.app!=='gaokao-english')throw Error('请选择高考英语导出的学习记录');const next=P.normalize(imported.progress,C);if(!confirm('导入会替换本机英语学习记录，当前记录将先保留一份本机备份。确定继续？'))return;localStorage.setItem(P.KEY+'-before-import-'+Date.now(),JSON.stringify(s));P.save(next);Object.keys(s).forEach(k=>delete s[k]);Object.assign(s,next);setRoute('home');toast('英语学习记录已恢复');}catch(error){toast(error.message||'记录文件无法读取');}finally{e.target.value='';}});
-window.handleReviewBack=()=>{if(route==='home'||route==='welcome')return false;if(route==='tutor'){route=tutorReturn;render();}else setRoute(['vocabulary','grammar','reading','listening','writing','cloze'].includes(route)?'map':'home');return true;};
+document.querySelector('#import-file').addEventListener('change',async e=>{
+ const file=e.target.files[0];
+ if(!file||importing)return;
+ importing=true;
+ try{
+  if(file.size>8*1024*1024)throw Error('记录文件超过 8 MB，请检查是否选对文件');
+  await restoreProgress(await file.text());
+ }catch(error){toast(error.message||'记录文件无法读取');}
+ finally{e.target.value='';importing=false;}
+});
+window.handleReviewBack=()=>{const dialog=document.querySelector('#import-confirm');if(dialog.open){dialog.close();return true;}if(route==='home'||route==='welcome')return false;if(route==='tutor'){route=tutorReturn;render();}else setRoute(['vocabulary','grammar','reading','listening','writing','cloze'].includes(route)?'map':'home');return true;};
 window.addEventListener('pagehide',save);document.addEventListener('visibilitychange',()=>{if(document.hidden){wordAudio.pause();document.querySelectorAll('audio').forEach(a=>a.pause());save();}});
 render();if(s.warning)toast(s.warning);
 if(TutorTransport.native)TutorTransport.appInfo().then(info=>{installedInfo=info;if(route==='me')render();}).catch(()=>{});

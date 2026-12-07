@@ -14,19 +14,50 @@ const EnglishTutor = (() => {
     return {profiles: [], active: null};
   }
 
-  let config = load(), selectedProfile = config.active, chat = [], draft = '', context = {title: '', text: ''};
+  let config = load(), selectedProfile = config.active, draft = '', context = {title: '', text: ''};
   let returnRoute = 'today', active = null, failed = null, status = '', settings = false, cli = false;
-  let redraw = () => {}, back = () => {};
+  let redraw = () => {}, back = () => {}, exposure = () => {};
   let bound = false;
   const current = () => config.profiles.find(profile => profile.id === config.active);
+  const threads = new Map();
+  const scope = profile => profile ? JSON.stringify([
+    profile.id, profile.baseUrl, profile.protocol, profile.noAuth ? null : profile.keyRef
+  ]) : '';
+  function thread() {
+    const key = scope(current());
+    if (!threads.has(key)) threads.set(key, []);
+    return threads.get(key);
+  }
   const visiblePersona = () => active && failed ? failed.persona : persona;
   function save(value) {
+    const previous = scope(current());
     localStorage.setItem(storage, JSON.stringify(value));
     config = value;
+    if (scope(current()) !== previous) {
+      draft = '';
+      failed = null;
+      status = '';
+    }
   }
 
-  const images = typeof TutorImages === 'undefined' ? null : TutorImages.create({storage, chatProtocol:()=>current()?.protocol, textBusy:()=>Boolean(active), draft:()=>draft, clearDraft:()=>{draft='';}, context:()=>[context.text,chat.filter(m=>m.role==='assistant'&&!m.generatedImage).at(-1)?.content].filter(Boolean).join('\n'), append:m=>{chat.push(m);}, messages:()=>chat, persona:()=>persona, refresh:()=>redraw(), settings:()=>showSettings()});
-  function modelSwitch() {const p=current();return '<div class="tutor-model-switch"><label for="tutor-chat-group">对话模型组<select id="tutor-chat-group">'+(!p?option('','选择或配置对话端点',true):'')+config.profiles.map(x=>option(x.id,x.name+' · '+x.model+' · '+new URL(x.baseUrl).host,x.id===config.active)).join('')+'</select></label><small class="model-endpoint">'+esc(p?.baseUrl||'在模型设置中添加不同端点的模型组')+'</small></div>';}
+  const images = typeof TutorImages === 'undefined' ? null : TutorImages.create({
+    storage, chatProtocol: () => current()?.protocol, textBusy: () => Boolean(active),
+    draft: () => draft, clearDraft: () => { draft = ''; },
+    context: () => {
+      const answer = thread().findLast(message => message.role === 'assistant' && !message.generatedImage && !message.imageError);
+      const questionIds = [...new Set([...(context.questionIds || []), ...(answer?.questionIds || [])])];
+      exposure(questionIds);
+      return {text: [context.text, answer?.content].filter(Boolean).join('\n'), questionIds};
+    },
+    messages: thread, persona: () => persona,
+    refresh: reason => { if (reason !== 'generation' || !settings) redraw(); },
+    settings: () => showSettings()
+  });
+  function modelSwitch() {const p=current();return '<div class="tutor-model-switch"><label for="tutor-chat-group">对话模型组<select id="tutor-chat-group" '+(active||images?.busy()?'disabled':'')+'>'+(!p?option('','选择或配置对话端点',true):'')+config.profiles.map(x=>option(x.id,x.name+' · '+x.model+' · '+new URL(x.baseUrl).host,x.id===config.active)).join('')+'</select></label><small class="model-endpoint">'+esc(p?.baseUrl||'在模型设置中添加不同端点的模型组')+'</small></div>';}
+
+  function exposureAttr(ids) {
+    return ids?.length ? ' data-tutor-exposure="' + esc(ids.join(' ')) + '"' : '';
+  }
 
   function header() {
     return '<header class="tutor-head"><span class="tutor-avatar' + (active ? ' is-thinking' : '') + '">' +
@@ -44,15 +75,17 @@ const EnglishTutor = (() => {
       '<button type="button" data-tutor="back">返回当前页面</button>' +
       '<strong>已带入：' + esc(context.title) + '</strong>' +
       (context.image ? '<p class="fine-print">发送时会附上当前原页图片，需要支持图片的模型。</p><img class="tutor-context-image" src="'+esc(context.image.src)+'" alt="'+esc(context.image.label)+'">' : '') +
-      '<details><summary>查看完整上下文</summary><div class="tutor-context-detail">' + TutorRender.render(context.text) + '</div></details></section>';
+      '<details' + exposureAttr(context.questionIds) + '><summary>查看完整上下文</summary><div class="tutor-context-detail">' + TutorRender.render(context.text) + '</div></details></section>';
   }
 
   function conversation() {
-    const rows = chat.map((message, messageIndex) => '<article class="tutor-bubble ' + message.role + '"><small>' +
+    const rows = thread().map((message, messageIndex) => '<article class="tutor-bubble ' + message.role + '"><small>' +
       (message.role === 'user' ? '我' : TutorPersonas.get(message.persona).name) + '</small>' +
-      (message.context ? '<details class="tutor-message-context"><summary>附带页面：' + esc(message.contextTitle) +
+      (message.context ? '<details class="tutor-message-context"' + exposureAttr(message.questionIds) + '><summary>附带页面：' + esc(message.contextTitle) +
         '</summary><div class="tutor-context-detail">' + esc(message.context) + '</div></details>' : '') +
-      '<div class="tutor-bubble-content">' + TutorRender.render(message.content) + '</div>' + (images?.message(message,messageIndex)||'') + '</article>').join('');
+      '<div class="tutor-bubble-content"' + (message.role === 'assistant' && !message.generatedImage ? exposureAttr(message.questionIds) : '') + '>' +
+      TutorRender.render(message.content) + '</div>' +
+      (message.generatedImage ? '<div' + exposureAttr(message.questionIds) + '>' + images.message(message,messageIndex) + '</div>' : '') + '</article>').join('');
     return '<div class="tutor-thread" aria-busy="' + Boolean(active) + '">' + (rows ||
       '<div class="tutor-empty"><h2>卡住的这一步，一起想。</h2><p>' +
       (context.text ? '当前页面的内容已经带过来了。告诉我哪里没懂，我们从那里开始。' : '从一个概念、一个句子，或一道题开始。') + '</p>' +
@@ -103,18 +136,50 @@ const EnglishTutor = (() => {
     return header() + TutorPersonas.picker(visiblePersona(), Boolean(active), true) + contextPanel() + conversation();
   }
 
-  function mount(root, refresh, goBack) {
+  function recordShown(element) {
+    if (element.isConnected && element.dataset.tutorExposure) exposure(element.dataset.tutorExposure.split(' '));
+  }
+  const replies = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting || entry.intersectionRatio <= 0) continue;
+      recordShown(entry.target);
+      replies.unobserve(entry.target);
+    }
+  });
+  function observeReplies() {
+    replies.disconnect();
+    page.querySelectorAll('.tutor-bubble.assistant div[data-tutor-exposure]').forEach(el => replies.observe(el));
+  }
+
+  function mount(root, refresh, goBack, onExposure) {
     redraw = refresh;
     back = goBack;
+    exposure = onExposure;
     if (bound) return;
     bound = true;
     images?.bind(root);
     TutorSettings.bind(root,()=>config.profiles);
+    root.addEventListener('toggle', event => {
+      if (event.target.matches('details[data-tutor-exposure]') && event.target.open) recordShown(event.target);
+    }, true);
+    root.addEventListener('click', event => {
+      const detail = event.target.closest('details[data-tutor-exposure] > summary')?.parentElement;
+      if (detail && !detail.open) recordShown(detail);
+    });
     root.addEventListener('input', event => {
       if (event.target.id === 'tutor-question') draft = event.target.value;
     });
     root.addEventListener('change', event => {
-      if (event.target.id === 'tutor-chat-group') {try {save({...config,active:event.target.value});selectedProfile=event.target.value;status='已切换对话模型组，下次发送使用新端点';}catch(_){status='切换未保存，请检查存储';}redraw();return;}
+      if (event.target.id === 'tutor-chat-group') {
+        if (active || images?.busy()) return;
+        try {
+          save({...config,active:event.target.value});
+          selectedProfile=event.target.value;
+          status='已切换对话模型组，每组保留自己的对话';
+        } catch (_) { status='切换未保存，请检查存储'; }
+        redraw();
+        return;
+      }
       if (event.target.id === 'tutor-pick') { selectedProfile = event.target.value; redraw(); }
     });
     root.addEventListener('submit', async event => {
@@ -197,7 +262,7 @@ const EnglishTutor = (() => {
       throw error;
     }
     if (old && old.keyRef !== profile.keyRef) await TutorTransport.deleteKey(old);
-    if (failed?.profile.id === old?.id) failed = null;
+    if (old && scope(old) !== scope(profile)) threads.delete(scope(old));
     selectedProfile = profile.id;
     settings = false;
     status = '';
@@ -212,6 +277,7 @@ const EnglishTutor = (() => {
       await TutorTransport.deleteKey(profile);
       const remaining = config.profiles.filter(item => item.id !== profile.id);
       save({profiles: remaining, active: config.active === profile.id ? remaining[0]?.id || null : config.active});
+      threads.delete(scope(profile));
       selectedProfile = config.active;
       redraw();
     } catch (error) {
@@ -227,12 +293,17 @@ const EnglishTutor = (() => {
       const question = draft.trim();
       if (!question) return;
       failed = null;
-      chat.push({role: 'user', content: question, context: context.text, contextTitle: context.title, image:context.image?{...context.image}:null});
+      const chat = thread();
+      chat.push({role: 'user', content: question, context: context.text, contextTitle: context.title,
+        questionIds: context.questionIds || [], image:context.image?{...context.image}:null});
       draft = '';
-      failed = {messages: chat.slice(-30), context: context.text, persona, profile:{...profile}, imageProfile:images?.snapshot()};
+      const messages = chat.slice(-30);
+      const questionIds = [...new Set(messages.flatMap(message => message.questionIds || []))];
+      failed = {chat, messages, questionIds, context: context.text, persona, profile:{...profile}, imageProfile:images?.snapshot()};
     }
     const turn = failed;
-    if (!turn) return;
+    if (!turn || scope(turn.profile) !== scope(profile)) return;
+    exposure(turn.questionIds);
     const controller = new AbortController();
     active = controller;
     status = '助教正在思考…';
@@ -241,8 +312,8 @@ const EnglishTutor = (() => {
       const answer = await EnglishTutorModel.run({...turn.profile, persona: turn.persona}, turn.messages, turn.context, controller.signal, Boolean(turn.imageProfile));
       if (answer?.imageRequests) {
         failed = null;
-        await images.fromAssistant(turn.imageProfile, answer.imageRequests, controller.signal);
-      } else chat.push({role: 'assistant', content: answer, persona: turn.persona});
+        await images.fromAssistant(turn.imageProfile, answer.imageRequests, controller.signal, turn.chat, turn.questionIds);
+      } else turn.chat.push({role: 'assistant', content: answer, persona: turn.persona, questionIds: turn.questionIds});
       failed = null;
       status = '';
     } catch (error) {
@@ -261,5 +332,5 @@ const EnglishTutor = (() => {
     selectedProfile = config.active;
   }
 
-  return {open, view, mount, showSettings, avatar: () => TutorPersonas.avatar(visiblePersona(), 'english'), returnRoute: () => returnRoute};
+  return {open, view, mount, observeReplies, showSettings, avatar: () => TutorPersonas.avatar(visiblePersona(), 'english'), returnRoute: () => returnRoute};
 })();

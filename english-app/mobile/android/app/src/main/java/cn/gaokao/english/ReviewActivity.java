@@ -35,6 +35,8 @@ import java.util.Collections;
 public final class ReviewActivity extends Activity {
     private static final String HOST = "appassets.androidplatform.net";
     private static final String START = "https://" + HOST + "/index.html";
+    private static final int IMPORT_PROGRESS = 702;
+    private static final int MAX_PROGRESS_BYTES = 8 * 1024 * 1024;
     private WebView review;
     private TutorBridge tutor;
     private ImageExport imageExport;
@@ -42,6 +44,7 @@ public final class ReviewActivity extends Activity {
     private ProgressExport progressExport;
     private boolean preparingExport;
     private java.util.function.BiConsumer<Boolean, String> exportReply;
+    private java.util.function.BiConsumer<String, String> importReply;
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
@@ -130,6 +133,61 @@ public final class ReviewActivity extends Activity {
         });
     }
 
+    void chooseProgress(java.util.function.BiConsumer<String, String> reply) {
+        runOnUiThread(() -> {
+            if (importReply != null) {
+                reply.accept(null, "请先完成上一次导入");
+                return;
+            }
+            importReply = reply;
+            Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE)
+                    .setType("application/json");
+            try { startActivityForResult(intent, IMPORT_PROGRESS); }
+            catch (ActivityNotFoundException error) { finishImport(null, "此设备没有文件选择应用"); }
+        });
+    }
+
+    private void finishImport(String text, String error) {
+        var reply = importReply;
+        importReply = null;
+        if (reply != null) reply.accept(text, error);
+    }
+
+    private void readSelectedProgress(int result, Intent data) {
+        if (importReply == null) {
+            if (result == RESULT_OK) Toast.makeText(this, "导入已中断，请重新选择文件", Toast.LENGTH_LONG).show();
+            return;
+        }
+        Uri uri = data == null ? null : data.getData();
+        if (result != RESULT_OK || uri == null) {
+            finishImport(null, null);
+            return;
+        }
+        if (!"content".equals(uri.getScheme())) {
+            finishImport(null, "请选择有效的学习记录文件");
+            return;
+        }
+        ProgressExport.WORKER.execute(() -> {
+            try (InputStream stream = getContentResolver().openInputStream(uri)) {
+                if (stream == null) throw new IOException("无法读取学习记录文件");
+                ByteArrayOutputStream out = new ByteArrayOutputStream();
+                byte[] chunk = new byte[8192];
+                int count;
+                while ((count = stream.read(chunk)) != -1) {
+                    if (out.size() + count > MAX_PROGRESS_BYTES) {
+                        runOnUiThread(() -> finishImport(null, "记录文件超过 8 MB，请检查是否选对文件"));
+                        return;
+                    }
+                    out.write(chunk, 0, count);
+                }
+                String text = new String(out.toByteArray(), java.nio.charset.StandardCharsets.UTF_8);
+                runOnUiThread(() -> finishImport(text, null));
+            } catch (IOException | SecurityException error) {
+                runOnUiThread(() -> finishImport(null, "无法读取学习记录文件"));
+            }
+        });
+    }
+
     @Override protected void onSaveInstanceState(Bundle state) {
         if (progressExport != null) state.putString("progress-export-id", progressExport.id);
         state.putBoolean("progress-export-preparing", preparingExport);
@@ -144,6 +202,7 @@ public final class ReviewActivity extends Activity {
     @Override protected void onActivityResult(int request, int result, Intent data) {
         super.onActivityResult(request, result, data);
         if(request==ImageExport.REQUEST){if(imageExport!=null)imageExport.result(result,data);return;}
+        if(request==IMPORT_PROGRESS){readSelectedProgress(result,data);return;}
         if (request != 701) return;
         ProgressExport pending = progressExport;
         if (pending == null) { Toast.makeText(this, "导出内容无法恢复，请重新导出", Toast.LENGTH_LONG).show(); return; }
@@ -266,6 +325,7 @@ public final class ReviewActivity extends Activity {
         ((FrameLayout) review.getParent()).removeView(review);
         tutor.close();
         exportReply = null;
+        importReply = null;
         review.destroy();
         if(imageExport!=null)imageExport.close();
         super.onDestroy();

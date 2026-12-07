@@ -72,6 +72,13 @@ final class TutorBridge {
             if(!id.matches("[0-9a-f]{32}"))return;
             if(raw.length()>("saveImage".equals(m.optString("op"))?23_000_000:12_582_912)){reply(id,null,"本次上下文过大，请减少附带内容");return;}
             if("cancel".equals(m.optString("op"))){Job job=jobs.get(m.optString("target"));if(job!=null)job.cancel();return;}
+            if("importProgress".equals(m.optString("op"))){
+                context.chooseProgress((text,error)->{
+                    try { reply(id,new JSONObject().put("text",text),error); }
+                    catch(Exception ignored){}
+                });
+                return;
+            }
             if("shareProgress".equals(m.optString("op"))){
                 String json=m.getString("json");
                 if(json.getBytes(StandardCharsets.UTF_8).length>8_388_608||!"gaokao-english".equals(new JSONObject(json).optString("app"))){reply(id,null,"学习记录格式无效");return;}

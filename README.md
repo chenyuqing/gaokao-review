@@ -7,7 +7,7 @@
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-4C9BD6.svg" alt="Apache License 2.0"></a></p>
 <p align="center">语文 · 数学 · 化学 · 物理 · 生物 · 英语 · 单词<br>离线学习，随身助教，一次解决一个具体问题。</p>
 <p align="center">
-  <a href="https://github.com/chenyuqing/gaokao-review/releases/latest"><strong>下载最新版</strong></a> ·
+  <a href="#下载与安装"><strong>下载最新版</strong></a> ·
   <a href="#选一个应用开始">认识各科应用</a> ·
   <a href="#应用画面与学习流程">应用截图</a> ·
   <a href="#每个应用都有两种助教风格">助教风格</a> ·
@@ -21,7 +21,9 @@
 
 西瓜高考是一组面向高考复习的独立应用。用方法树串起数学知识，转动图形看清空间关系，在化学模型里观察结构，在物理实验里验证规律，在英语练习和单词复习中反复提取记忆。助教保留在每个应用里，能带着当前题目或学习内容继续讲解。
 
-**最新发布：2026年12月07日 · Android 真机系统栏修复。** 数学 0.11.1、化学 1.9.1 修复 Android 11 系统栏图标不可见问题；物理 0.5.0、生物 0.4.0 复用原包。四科核心学习流程、记录保留、返回键及真实 AI 文字对话已在 OnePlus 7 Pro 上验证；实体屏触摸和软键盘体验尚未完整验收。仅发布普通版，跳过 Codex CLI 版。[本次发布说明](docs/发布-2026-12-07-Android真机系统栏修复.md) · [真机报告](docs/verification/2026-12-07-oneplus/README.md)
+**2026年12月07日 · 高考英语 Android 0.5.1。** 修复每日阅读与听力续做、学习备份恢复和助教模型组切换。[英语发布说明](https://github.com/chenyuqing/gaokao-review/releases/tag/xigua-2026.12.07-english)
+
+**2026年12月07日 · 理科 Android 真机系统栏修复。** 数学 0.11.1、化学 1.9.1 修复 Android 11 系统栏图标不可见问题；物理 0.5.0、生物 0.4.0 复用原包。四科核心学习流程、记录保留、返回键及真实 AI 文字对话已在 OnePlus 7 Pro 上验证；实体屏触摸和软键盘体验尚未完整验收。仅发布普通版，跳过 Codex CLI 版。[本次发布说明](docs/发布-2026-12-07-Android真机系统栏修复.md) · [真机报告](docs/verification/2026-12-07-oneplus/README.md)
 
 **本次内容：** 数学12图/84条知识、物理17图/111条知识、化学19图/144条概念、生物22图/168处节点导读；均联通对应例题或现有练习。[Android验证与截图](docs/verification/2026-12-07-science-android/README.md)
 
@@ -47,7 +49,7 @@
 
 ## 下载与安装
 
-**本次提供数学、物理、化学、生物四款普通版 APK；数学、化学为补丁更新，物理、生物复用原包。** 发布标签：`xigua-2026.12.07-oneplus`。语文、英语、单词继续提供 2026-12-06 已发布版本；本轮没有重新构建这三款。
+下表按科目列出当前普通版 APK。高考英语 0.5.1 单独发布，理科四款可从同一场发布下载。
 
 | 应用 | 版本 / 构建 | 普通版 APK | 大小 |
 |---|---|---|---|
@@ -56,12 +58,12 @@
 | 高考化学 | 1.9.1 / 16 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.07-oneplus/gaokao-chemistry-1.9.1-standard.apk) | 49.5 MiB |
 | 高考物理 | 0.5.0 / 7 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.07-oneplus/gaokao-physics-0.5.0-standard.apk) | 23.4 MiB |
 | 高考生物 | 0.4.0 / 10 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.07-oneplus/gaokao-biology-0.4.0-standard.apk) | 21.0 MiB |
-| 高考英语 | 0.5.0 / 8 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.06-content/gaokao-english-0.5.0-standard.apk) | 3.0 MiB |
+| 高考英语 | 0.5.1 / 9 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.07-english/gaokao-english-0.5.1-standard.apk) | 3.0 MiB |
 | 高考单词 | 0.5.0 / 13 | [下载](https://github.com/chenyuqing/gaokao-review/releases/download/xigua-2026.12.06-content/gaokao-english-vocab-0.5.0-standard.apk) | 23.8 MiB |
 
 普通版包含离线学习和助教，可使用 Responses / Chat Completions 接口。数学继续采用当前 iOS 的轻量内容范围，不含整套离线 book/教材原页；文件名 `lite` 表示内容范围，仍属普通版。四科新包共约 109.6 MiB。相同包名、相同持久签名可覆盖更新；从历史 CLI 版切换后需选择直接模型接口。
 
-[按时间查看所有版本](docs/版本下载.md) · [最新 Release 与校验文件](https://github.com/chenyuqing/gaokao-review/releases/tag/xigua-2026.12.07-oneplus) · [本次验证范围](docs/verification/2026-12-07-oneplus/README.md)。本轮跳过 Codex CLI 版，历史附件保留在对应旧版本中。
+[按时间查看所有版本](docs/版本下载.md) · [理科 Release 与校验文件](https://github.com/chenyuqing/gaokao-review/releases/tag/xigua-2026.12.07-oneplus) · [理科真机验证范围](docs/verification/2026-12-07-oneplus/README.md)。历史 Codex CLI 附件可从对应旧版本下载。
 
 **iPhone / iPad**：本次发布 Android APK，四科内容以此前更新的 iOS 包为基准逐文件核对。iOS 仍使用开发签名安装，目前没有 App Store、TestFlight 或通用 IPA 下载。[iOS构建入口](docs/开发指南.md#ios)
 
