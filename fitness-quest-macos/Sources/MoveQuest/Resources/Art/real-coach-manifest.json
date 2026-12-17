@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "clips": {
+    "jumping_jack": {
+      "source": "realVideo",
+      "filePrefix": "real-jumping_jack",
+      "framing": { "top": 0.047, "bottom": 0.954, "width": 0.7 },
+      "frameCount": 22,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.04666666666666667
+    },
+    "squat_kick": {
+      "source": "realVideo",
+      "filePrefix": "real-squat_kick",
+      "framing": { "top": 0.195, "bottom": 0.953, "width": 0.734 },
+      "frameCount": 78,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.04666666666666667
+    },
+    "squat_jump": {
+      "source": "realVideo",
+      "filePrefix": "real-squat_jump",
+      "framing": { "top": 0.046, "bottom": 0.953, "width": 0.472 },
+      "frameCount": 31,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.04666666666666667
+    },
+    "standing-side-reach": {
+      "source": "realVideo",
+      "filePrefix": "real-standing-side-reach",
+      "framing": { "top": 0.03, "bottom": 0.93, "width": 0.634 },
+      "frameCount": 144,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.07
+    },
+    "standing-shoulder-circles": {
+      "source": "realVideo",
+      "filePrefix": "real-standing-shoulder-circles",
+      "framing": { "top": 0.03, "bottom": 0.93, "width": 0.45 },
+      "frameCount": 144,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.07
+    },
+    "standing-hamstring": {
+      "source": "realVideo",
+      "filePrefix": "real-standing-hamstring",
+      "framing": { "top": 0.03, "bottom": 0.93, "width": 0.724 },
+      "frameCount": 144,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.07
+    },
+    "standing-heel-curl": {
+      "source": "realVideo",
+      "filePrefix": "real-standing-heel-curl",
+      "framing": { "top": 0.03, "bottom": 0.93, "width": 0.671 },
+      "frameCount": 144,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.07
+    },
+    "standing-punch-combo": {
+      "source": "realVideo",
+      "filePrefix": "real-standing-punch-combo",
+      "framing": { "top": 0.03, "bottom": 0.93, "width": 0.654 },
+      "frameCount": 144,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.07
+    },
+    "standing-side-knee-left": {
+      "source": "realVideo",
+      "filePrefix": "real-standing-side-knee-left",
+      "framing": { "top": 0.03, "bottom": 0.929, "width": 0.417 },
+      "frameCount": 144,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.07
+    },
+    "standing-side-knee-right": {
+      "source": "realVideo",
+      "filePrefix": "real-standing-side-knee-right",
+      "framing": { "top": 0.03, "bottom": 0.931, "width": 0.434 },
+      "frameCount": 144,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.07
+    },
+    "dumbbell-front-raise": {
+      "source": "realVideo",
+      "filePrefix": "real-dumbbell-front-raise",
+      "framing": { "top": 0.03, "bottom": 0.93, "width": 0.427 },
+      "frameCount": 144,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.07
+    },
+    "dumbbell-curl": {
+      "source": "realVideo",
+      "filePrefix": "real-dumbbell-curl",
+      "framing": { "top": 0.03, "bottom": 0.93, "width": 0.38 },
+      "frameCount": 144,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.07
+    },
+    "hammer-curl": {
+      "source": "realVideo",
+      "filePrefix": "real-hammer-curl",
+      "framing": { "top": 0.03, "bottom": 0.93, "width": 0.341 },
+      "frameCount": 144,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.07
+    },
+    "lateral-raise": {
+      "source": "realVideo",
+      "filePrefix": "real-lateral-raise",
+      "framing": { "top": 0.03, "bottom": 0.93, "width": 0.417 },
+      "frameCount": 144,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.07
+    },
+    "deadlift": {
+      "source": "realVideo",
+      "filePrefix": "real-deadlift",
+      "framing": { "top": 0.031, "bottom": 0.93, "width": 0.45 },
+      "frameCount": 144,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.07
+    },
+    "band-curl": {
+      "source": "realVideo",
+      "filePrefix": "real-band-curl",
+      "framing": { "top": 0.031, "bottom": 0.93, "width": 0.384 },
+      "frameCount": 144,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.07
+    },
+    "band-upright-row": {
+      "source": "realVideo",
+      "filePrefix": "real-band-upright-row",
+      "framing": { "top": 0.03, "bottom": 0.93, "width": 0.484 },
+      "frameCount": 144,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.07
+    },
+    "band-row-left": {
+      "source": "realVideo",
+      "filePrefix": "real-band-row-left",
+      "framing": { "top": 0.031, "bottom": 0.93, "width": 0.554 },
+      "frameCount": 144,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.07
+    },
+    "band-row-right": {
+      "source": "realVideo",
+      "filePrefix": "real-band-row-right",
+      "framing": { "top": 0.031, "bottom": 0.93, "width": 0.554 },
+      "frameCount": 144,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.07
+    },
+    "slow-jog": {
+      "source": "realVideo",
+      "filePrefix": "real-slow-jog",
+      "framing": { "top": 0.048, "bottom": 0.91, "width": 0.28 },
+      "frameCount": 112,
+      "framesPerSecond": 24,
+      "groundAnchor": 0.07
+    }
+  }
+}

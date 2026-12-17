@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>zh_CN</string>
+	<key>CFBundleDisplayName</key>
+	<string>跃境</string>
+	<key>CFBundleExecutable</key>
+	<string>MoveQuest</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.movequest.mac</string>
+	<key>CFBundleName</key>
+	<string>MoveQuest</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.7.10</string>
+	<key>CFBundleVersion</key>
+	<string>27</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_movequest-cam._tcp</string>
+		<string>_movequest-cam._udp</string>
+		<string>_movequest-cast._tcp</string>
+		<string>_movequest-cast._udp</string>
+	</array>
+	<key>NSCameraPortraitEffectEnabled</key>
+	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>跃境使用相机在本机识别头部移动、挥臂和身体动作，控制飞鸟、匹克球和城市冒险。画面不会上传或录像。</string>
+	<key>NSCameraUseContinuityCameraDeviceType</key>
+	<true/>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>连接你确认的跃境设备，在本地加密传输游戏投屏或手机镜头，不上传云端。</string>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+</dict>
+</plist>

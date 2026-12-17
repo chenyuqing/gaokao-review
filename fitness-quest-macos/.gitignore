@@ -1,0 +1,14 @@
+.build/
+dist/
+.DS_Store
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+*.bak
+/iOS/LocalSigning.xcconfig
+/validation/
+/design/
+/output/
+/Sources/MoveQuest/Resources/Art/real-*.png
+/Sources/MoveQuest/Resources/Art/shanghai-jog.m4a
+/Sources/MoveQuest/Resources/Art/slow-jog-source.json
