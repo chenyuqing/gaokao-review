@@ -1,0 +1,51 @@
+{
+  "stops": [
+    {"title":"Welcome","zh":"欢迎来到新学校","icon":"MapPin","page":11,"lines":[
+      ["This is your new school.","这就是你的新学校。"],
+      ["There are three buildings and a playground.","校园里有三栋楼和一个操场。"],
+      ["It’s not a very big school, but it is beautiful.","这所学校不算很大，但很漂亮。"],
+      ["You will love it!","你会喜欢上这里的！"],
+      ["Today, some teachers and students will show you around.","今天，几位老师和同学会带你四处看看。"]]},
+    {"title":"Teaching building","zh":"教学楼","icon":"School","page":11,"point":[35,78],"lines":[
+      ["This is the teaching building.","这是教学楼。"],
+      ["It has three floors.","它有三层。"],
+      ["All the classrooms are in this building.","所有教室都在这栋楼里。"]]},
+    {"title":"Building 2","zh":"二号楼","icon":"LibraryBig","page":12,"point":[51,38],"lines":[
+      ["This is Building 2.","这是二号楼。"],
+      ["On the first floor, we have science and computer labs.","一楼有科学实验室和计算机室。"],
+      ["Music rooms, art rooms and a dance hall are on the second floor.","音乐教室、美术教室和舞蹈厅在二楼。"],
+      ["And there’s also a library.","这里还有一个图书馆。"],
+      ["It’s on the third floor.","它在三楼。"]]},
+    {"title":"Playground","zh":"操场","icon":"Goal","page":12,"point":[57,56],"lines":[
+      ["This is our playground.","这是我们的操场。"],
+      ["We do morning exercises and hold school sports events here.","我们在这里做早操、举办校内体育活动。"],
+      ["After school, we run or play football in it.","放学后，我们在操场上跑步或踢足球。"],
+      ["It’s my favourite place at school.","这是我在学校最喜欢的地方。"]]},
+    {"title":"Dining hall","zh":"食堂","icon":"Utensils","page":12,"point":[85,65],"lines":[
+      ["This is our dining hall.","这是我们的食堂。"],
+      ["It’s not big, but the food is good.","食堂不大，但饭菜很好吃。"]]}
+  ],
+  "words":[
+    ["building","/ˈbɪldɪŋ/","n. 楼房，建筑物",0,1],
+    ["playground","/ˈpleɪɡraʊnd/","n. 操场",3,0],
+    ["beautiful","/ˈbjuːtɪfəl/","adj. 漂亮的",0,2],
+    ["show you around","/ʃəʊ juː əˈraʊnd/","带你参观",0,4],
+    ["teaching building","/ˈtiːtʃɪŋ ˈbɪldɪŋ/","n. 教学楼",1,0],
+    ["floor","/flɔː/","n. 楼层",1,1],
+    ["classroom","/ˈklɑːsruːm/","n. 教室",1,2],
+    ["lab","/læb/","n. 实验室",2,1],
+    ["library","/ˈlaɪbrəri/","n. 图书馆",2,3],
+    ["on the third floor","/ɒn ðə θɜːd flɔː/","在三楼",2,4],
+    ["morning exercises","/ˈmɔːnɪŋ ˈeksəsaɪzɪz/","早操",3,1],
+    ["after school","/ˈɑːftə skuːl/","放学后",3,2],
+    ["favourite","/ˈfeɪvərɪt/","adj. 最喜欢的",3,3],
+    ["dining hall","/ˈdaɪnɪŋ hɔːl/","n. 食堂",4,0],
+    ["food","/fuːd/","n. 食物",4,1]
+  ],
+  "quiz":[
+    ["There are six floors in the teaching building.",false,1,1,"教学楼有三层。把 six 改成 three。"],
+    ["There is a library in Building 2.",true,2,3,"二号楼里有图书馆，就在三楼。"],
+    ["Students can play football in the playground.",true,3,2,"放学后，同学们可以在操场上跑步或踢足球。"],
+    ["The food in the dining hall is not good.",false,4,1,"not big 说的是食堂的大小。饭菜很好吃，应该去掉 not。"]
+  ]
+}

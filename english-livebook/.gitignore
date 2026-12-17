@@ -1,0 +1,9 @@
+tmp/
+assets/*
+!assets/pigeon-map.webp
+!assets/dodo-map.webp
+!assets/plant-map.webp
+!assets/tea-map.webp
+node_modules/
+__pycache__/
+*.zip

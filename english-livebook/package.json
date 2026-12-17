@@ -1,0 +1,11 @@
+{
+  "name": "xigua-english-reader",
+  "private": true,
+  "dependencies": {
+    "@fontsource-variable/nunito": "5.1.0",
+    "esbuild": "0.25.5",
+    "lucide": "0.468.0",
+    "pdfjs-dist": "4.10.38",
+    "three": "0.170.0"
+  }
+}

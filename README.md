@@ -14,6 +14,7 @@
   <a href="#怎么开始">开始使用</a> ·
   <a href="docs/版本下载.md">按时间找版本</a> ·
   <a href="docs/开发指南.md">开发指南</a> ·
+  <a href="livebook-macos/README.md">西瓜活页 macOS</a> ·
   <a href="https://github.com/chenyuqing/gaokao-review/issues">反馈问题</a>
 </p>
 

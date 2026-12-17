@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>西瓜活页 · 外研版英语 · 七年级上册</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <div class="identity">
+    <svg viewBox="0 0 48 42" width="42" height="38" aria-hidden="true">
+      <path fill="#0e8e64" d="M1 5q11-3 23 6Q36 2 47 5l-2 27q-12-1-21 8Q15 31 3 32Z"/>
+      <path fill="#e0f7bf" d="M3 2q11-1 21 7Q34 1 45 2l-2 25q-10 0-19 9-9-9-19-9Z"/>
+      <path fill="#ff575e" d="M6 1q9 0 17 7v22Q16 24 8 23zm36 0q-9 0-17 7v22q7-6 15-7z"/>
+      <g fill="#263438"><ellipse cx="12" cy="10" rx="1.4" ry="2.3"/><ellipse cx="18" cy="18" rx="1.4" ry="2.3"/><ellipse cx="30" cy="12" rx="1.4" ry="2.3"/><ellipse cx="36" cy="18" rx="1.4" ry="2.3"/></g>
+    </svg>
+    <strong>西瓜活页</strong><span class="edition">外研版英语 · 七年级上册</span>
+  </div>
+  <nav id="modes">
+    <button id="toFilm" aria-pressed="true"><i data-lucide="box"></i>3D 动画</button>
+    <button id="toLesson"><i data-lucide="map"></i>互动课堂</button>
+    <button id="toReader"><i data-lucide="book-open"></i>课本原页</button>
+  </nav>
+  <div class="tools">
+    <button id="catalog" title="目录与搜索" aria-label="目录与搜索"><i data-lucide="list"></i><span>目录</span></button>
+    <button id="import" title="导入 PDF" aria-label="导入 PDF"><i data-lucide="file-up"></i><span>导入 PDF</span></button>
+    <input type="file" id="file" accept=".pdf,application/pdf" hidden>
+  </div>
+</header>
+<main id="lesson">
+  <section id="film" hidden aria-label="Know your school 立体课本">
+    <canvas id="popbook" aria-label="校园立体模型"></canvas>
+    <div class="filmhead">
+      <button id="toPage" title="查看对应原页"><i data-lucide="book-open"></i>Know your school <small>P. 6–7</small></button>
+      <div class="viewtools">
+        <button id="minus" title="缩小" aria-label="缩小"><i data-lucide="minus"></i></button>
+        <button id="center" title="恢复镜头" aria-label="恢复镜头"><i data-lucide="locate-fixed"></i></button>
+        <button id="plus" title="放大" aria-label="放大"><i data-lucide="plus"></i></button>
+      </div>
+    </div>
+    <div id="focusWord" hidden></div>
+    <div class="cinema">
+      <div id="captions"></div>
+      <div class="timeline">
+        <button id="toggleFilm" aria-label="暂停动画"></button>
+        <button id="sound" aria-label="开启声音" title="开启声音"><i data-lucide="volume-x"></i></button>
+        <time id="time">0:00</time>
+        <input id="seek" type="range" min="0" max="64" value="0" step=".01" aria-label="动画进度">
+        <time id="length">1:04</time>
+        <button id="replayAll" title="从头播放" aria-label="从头播放"><i data-lucide="rotate-ccw"></i></button>
+      </div>
+    </div>
+  </section>
+  <section id="map" aria-label="校园地图">
+    <div id="world">
+      <img id="campus" src="assets/campus.webp" draggable="false" alt="课本第 6、7 页校园全景">
+      <div id="pins"></div>
+    </div>
+    <div id="headline">
+      <div><strong>Starter</strong><button id="source"><i data-lucide="book-open"></i> P. 6–7</button></div>
+      <h1>Know your <span>school</span></h1>
+    </div>
+    <div id="challenge" hidden></div>
+    <div id="mapbar">
+      <div id="visited"></div>
+      <button id="game"><i data-lucide="headphones"></i>听音找地点</button>
+    </div>
+  </section>
+  <aside>
+    <div id="shelf">
+      <div class="shelfTitle"><b id="shelfBadge">Unit 5</b><strong id="shelfTitle">Fantastic friends</strong><select id="unitSelect" title="切换单元" aria-label="切换单元"><option value="starter">Starter</option><option value="5">Unit 5</option><option value="6">Unit 6</option></select></div>
+      <div id="stories"><button data-book="80">Pigeon surprise</button><button data-book="88">As dead as a dodo</button></div>
+    </div>
+    <div id="tabs">
+      <button data-tab="read"><i data-lucide="audio-lines"></i>课文点读</button>
+      <button data-tab="words"><i data-lucide="book-a"></i>重点词汇</button>
+      <button data-tab="quiz"><i data-lucide="pencil-line"></i>随堂练习</button>
+    </div>
+    <section id="pane"></section>
+    <div id="player"></div>
+  </aside>
+</main>
+<main id="reader" hidden>
+  <section id="paperfield"><div id="sheet"></div></section>
+  <div id="readtip" hidden></div>
+  <footer id="readerbar"></footer>
+</main>
+<dialog id="drawer" aria-label="教材目录">
+  <div class="row"><h2>课本目录</h2><button id="close" title="关闭" aria-label="关闭"><i data-lucide="x"></i></button></div>
+  <label class="search"><i data-lucide="search"></i><input type="search" id="search" placeholder="搜索课文、单词或页码" aria-label="搜索课本"></label>
+  <div id="results"></div>
+</dialog>
+<div id="notice" role="status" hidden></div>
+<script src="./assets/book.js"></script>
+<script src="./assets/app.js"></script>
+</body></html>

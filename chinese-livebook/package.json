@@ -1,0 +1,17 @@
+{
+  "name": "xigua-chinese-unit6",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "audio": "node audio.mjs && node soundtrack.mjs",
+    "pages": "python3 prepare.py"
+  },
+  "dependencies": {
+    "esbuild": "0.25.5",
+    "hanzi-writer": "3.7.3",
+    "hanzi-writer-data": "2.0.1",
+    "lucide": "0.468.0",
+    "three": "0.170.0"
+  }
+}

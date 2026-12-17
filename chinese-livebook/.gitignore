@@ -1,0 +1,8 @@
+node_modules/
+tmp/
+.DS_Store
+assets/*
+!assets/games.css
+/*.png
+!/games-preview.png
+timeline.json

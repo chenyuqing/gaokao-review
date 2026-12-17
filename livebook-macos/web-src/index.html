@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>西瓜活页 · 全学科交互立体课本</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header id="studio-bar">
+  <div class="studio-left">
+    <div class="brand">
+      <svg viewBox="0 0 48 42" width="32" height="28" aria-hidden="true">
+        <path fill="#0e8e64" d="M1 5q11-3 23 6Q36 2 47 5l-2 27q-12-1-21 8Q15 31 3 32Z"/>
+        <path fill="#e0f7bf" d="M3 2q11-1 21 7Q34 1 45 2l-2 25q-10 0-19 9-9-9-19-9Z"/>
+        <path fill="#ff575e" d="M6 1q9 0 17 7v22Q16 24 8 23zm36 0q-9 0-17 7v22q7-6 15-7z"/>
+        <g fill="#263438"><ellipse cx="12" cy="10" rx="1.4" ry="2.3"/><ellipse cx="18" cy="18" rx="1.4" ry="2.3"/><ellipse cx="30" cy="12" rx="1.4" ry="2.3"/><ellipse cx="36" cy="18" rx="1.4" ry="2.3"/></g>
+      </svg>
+      <strong>西瓜活页</strong>
+    </div>
+    <button id="btn-shelf" class="pill-btn" title="打开全学科书架">
+      <i data-lucide="library"></i>
+      <span id="active-book-label">书架 · 英语 七年级上册</span>
+      <i data-lucide="chevron-down" class="sm-icon"></i>
+    </button>
+  </div>
+  <div class="studio-right">
+    <button id="btn-sample-tutor" class="ghost-btn" title="AI 随堂助教：结合当前课本页面答疑" aria-controls="tutor-panel" aria-expanded="false">
+      <i data-lucide="sparkles"></i>
+      <span>AI 随堂助教</span>
+    </button>
+    <button id="btn-endpoint" class="ghost-btn" title="配置大模型端点与 API Key">
+      <span id="endpoint-dot" class="status-dot off"></span>
+      <i data-lucide="cpu"></i>
+      <span id="endpoint-label">配置模型端点</span>
+    </button>
+    <button id="btn-export" class="ghost-btn" hidden title="导出当前活页压缩包">
+      <i data-lucide="download"></i>
+      <span>导出活页</span>
+    </button>
+    <button id="btn-import" class="primary-btn" title="上传任意学科 PDF 自动生成交互活页">
+      <i data-lucide="file-up"></i>
+      <span>导入 PDF 制作活页</span>
+    </button>
+  </div>
+</header>
+
+<div id="workspace">
+<section id="sample-host">
+  <iframe id="sample-frame" src="./sample/index.html?embed=1" title="英语 七年级上册 · 外研版"></iframe>
+</section>
+
+<section id="livebook-host" hidden>
+  <div id="book-header">
+    <div class="bh-left">
+      <span id="subject-badge" class="subject-tag">学科</span>
+      <div class="bh-titles">
+        <strong id="book-title">教材名称</strong>
+        <small id="book-meta">年级 · 版本</small>
+      </div>
+      <div id="unit-pills" class="unit-pills"></div>
+    </div>
+    <nav id="modes" aria-label="学习模式">
+      <button id="mode-film" data-mode="film" aria-pressed="true"><i data-lucide="box"></i>3D 动画</button>
+      <button id="mode-map" data-mode="map" aria-pressed="false"><i data-lucide="map"></i>互动课堂</button>
+      <button id="mode-reader" data-mode="reader" aria-pressed="false"><i data-lucide="book-open"></i>课本原页</button>
+    </nav>
+    <div class="bh-right">
+      <button id="btn-toc" class="ghost-btn"><i data-lucide="list"></i><span>目录</span></button>
+      <button id="btn-tutor" class="ghost-btn" aria-controls="tutor-panel" aria-expanded="false"><i data-lucide="sparkles"></i><span>AI 随堂助教</span></button>
+    </div>
+  </div>
+
+  <main id="lesson-main">
+    <div id="stage-column">
+      <section id="film-pane" aria-label="三维学科舞台">
+        <canvas id="stage-canvas" aria-label="三维互动场景"></canvas>
+        <div class="filmhead">
+          <button id="film-page-btn" class="float-pill" title="跳转到对应课本原页">
+            <i data-lucide="book-open"></i>
+            <span id="film-page-label">P. 1</span>
+          </button>
+          <div class="viewtools">
+            <button id="cam-minus" title="缩小视角" aria-label="缩小视角"><i data-lucide="minus"></i></button>
+            <button id="cam-reset" title="重置镜头" aria-label="重置镜头"><i data-lucide="locate-fixed"></i></button>
+            <button id="cam-plus" title="放大视角" aria-label="放大视角"><i data-lucide="plus"></i></button>
+          </div>
+        </div>
+        <div id="stage-controls" class="stage-controls" hidden></div>
+        <div id="stage-labels" class="stage-labels"></div>
+        <div id="focus-card" class="focus-card" hidden></div>
+        <div class="cinema">
+          <div id="captions" class="captions"></div>
+          <div class="timeline">
+            <button id="toggle-film" aria-label="播放或暂停"><i data-lucide="play"></i></button>
+            <button id="toggle-sound" aria-label="声音开关" title="声音开关"><i data-lucide="volume-2"></i></button>
+            <time id="time-now">0:00</time>
+            <input id="seek-bar" type="range" min="0" max="30" value="0" step="0.05" aria-label="讲解进度">
+            <time id="time-total">0:30</time>
+            <button id="replay-film" title="重播本课" aria-label="重播本课"><i data-lucide="rotate-ccw"></i></button>
+          </div>
+        </div>
+      </section>
+
+      <section id="map-pane" hidden aria-label="学科互动课堂">
+        <div id="map-world">
+          <svg id="map-backdrop" viewBox="0 0 1000 640" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <svg id="map-edges" viewBox="0 0 1000 640" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <div id="map-nodes"></div>
+          <div id="map-pins"></div>
+        </div>
+        <div id="map-headline">
+          <div>
+            <strong id="map-unit-badge">第 1 课</strong>
+            <button id="map-source-btn"><i data-lucide="book-open"></i> <span id="map-pages-label">P. 1–4</span></button>
+          </div>
+          <h1 id="map-title">课程标题</h1>
+          <p id="map-summary" class="map-summary"></p>
+        </div>
+        <div id="challenge-banner" hidden></div>
+        <div id="map-bar">
+          <div id="visited-bar"></div>
+          <button id="game-btn"><i data-lucide="headphones"></i><span id="game-btn-label">听音定位</span></button>
+        </div>
+      </section>
+    </div>
+
+    <aside id="workbench">
+      <div id="tabs">
+        <button data-tab="read" aria-pressed="true"><i data-lucide="audio-lines"></i>课文精讲</button>
+        <button data-tab="words" aria-pressed="false"><i data-lucide="book-a"></i><span id="concept-tab-title">核心概念</span></button>
+        <button data-tab="quiz" aria-pressed="false"><i data-lucide="pencil-line"></i>随堂练习</button>
+      </div>
+      <section id="pane"></section>
+      <div id="player"></div>
+    </aside>
+  </main>
+
+  <main id="reader-main" hidden>
+    <section id="paperfield"><div id="sheet"></div></section>
+    <div id="readtip" hidden></div>
+    <footer id="readerbar"></footer>
+  </main>
+</section>
+
+<!-- AI Tutor Side Panel -->
+<aside id="tutor-panel" class="tutor-panel" aria-label="AI 随堂助教" aria-hidden="true" inert>
+  <div class="tutor-panel-head">
+    <div>
+      <h2>AI 随堂助教</h2>
+      <small id="tutor-context-label">结合当前章节与课本页面实时解答</small>
+    </div>
+    <button id="tutor-collapse" class="tutor-collapse-btn" type="button" title="收起 AI 助教" aria-label="收起 AI 助教">
+      <span>收起</span>
+      <i data-lucide="chevron-right"></i>
+    </button>
+  </div>
+  <div id="tutor-history" class="tutor-history"></div>
+  <div class="tutor-quick">
+    <button type="button" class="chip-btn tutor-q" data-q="用通俗的例子解释本节最核心的概念">通俗解释核心概念</button>
+    <button type="button" class="chip-btn tutor-q" data-q="总结这一课最容易考到的重难点和易错点">梳理重难点与易错点</button>
+    <button type="button" class="chip-btn tutor-q" data-q="给我出一道和本课相关的巩固思考题">出一道巩固题</button>
+  </div>
+  <div class="tutor-input-row">
+    <input id="tutor-input" type="text" placeholder="输入围绕当前课本的问题…">
+    <button id="tutor-send" class="primary-btn">发送提问</button>
+  </div>
+</aside>
+</div>
+
+<!-- Bookshelf Dialog -->
+<dialog id="shelf-dialog" class="modal wide-modal" aria-label="全学科活页书架">
+  <div class="modal-head">
+    <div>
+      <h2>全学科活页书架</h2>
+      <small>支持语文、数学、英语、物理、化学、生物、历史、政治、地理九大学科 PDF 自动生成</small>
+    </div>
+    <button class="icon-close" data-close="shelf-dialog" aria-label="关闭"><i data-lucide="x"></i></button>
+  </div>
+  <div class="subject-filters" id="subject-filters"></div>
+  <div class="dropzone-card" id="shelf-dropzone">
+    <i data-lucide="file-up"></i>
+    <div>
+      <strong>将 PDF 课本拖入窗口任意位置，或点击选择文件</strong>
+      <small>支持文字版与扫描版课本（自动 OCR 识别），接入任意 OpenAI / Responses 兼容端点即可一键制作</small>
+    </div>
+    <button id="shelf-import-btn" class="primary-btn">选择 PDF 课本</button>
+  </div>
+  <div id="books-grid" class="books-grid"></div>
+</dialog>
+
+<!-- Import PDF Dialog -->
+<dialog id="import-dialog" class="modal wide-modal" aria-label="导入 PDF 制作学科活页">
+  <div class="modal-head">
+    <div>
+      <h2>导入 PDF 制作学科活页</h2>
+      <small>自动识别学科与目录，结合原页图像、三维舞台、互动课堂、词句点读与原页填空</small>
+    </div>
+    <button class="icon-close" data-close="import-dialog" aria-label="关闭"><i data-lucide="x"></i></button>
+  </div>
+  <div class="import-body">
+    <div class="file-bar">
+      <div class="file-info">
+        <i data-lucide="file-text"></i>
+        <div>
+          <strong id="imp-filename">尚未选择 PDF 文件</strong>
+          <small id="imp-filemeta">点击右侧按钮选择本地 PDF 教材，或直接拖拽到窗口</small>
+        </div>
+      </div>
+      <button id="imp-pick-btn" class="ghost-btn"><i data-lucide="folder-open"></i>选择 PDF</button>
+    </div>
+
+    <div class="form-grid">
+      <label>教材名称
+        <input id="imp-title" type="text" placeholder="例如：人教版高中物理必修第一册">
+      </label>
+      <label>年级学段
+        <input id="imp-grade" type="text" placeholder="例如：高一上 / 七年级">
+      </label>
+      <label>教材版本
+        <input id="imp-edition" type="text" placeholder="例如：人教版 / 外研版 / 部编版">
+      </label>
+    </div>
+
+    <div class="section-label">
+      <span>选择学科适配器（已自动识别推荐）</span>
+      <small>不同学科会自动匹配三维模型体系、互动游戏与概念结构</small>
+    </div>
+    <div id="imp-subjects" class="subject-picker"></div>
+
+    <div class="section-label">
+      <span>选择要生成的单元或页码范围</span>
+      <div class="inline-actions">
+        <button id="imp-add-range" class="link-btn" type="button">+ 自定义页码范围</button>
+        <button id="imp-select-all" class="link-btn" type="button">全选/反选</button>
+      </div>
+    </div>
+    <div id="imp-custom-range" class="custom-range" hidden>
+      <input id="range-title" type="text" placeholder="章节标题（例如：第3节 自由落体运动）">
+      <input id="range-start" type="number" min="1" placeholder="起始页">
+      <span>至</span>
+      <input id="range-end" type="number" min="1" placeholder="结束页">
+      <button id="range-add-confirm" class="ghost-btn" type="button">添加</button>
+    </div>
+    <div id="imp-toc-list" class="toc-list"></div>
+
+    <div class="gen-options">
+      <label class="grow">模型端点
+        <div class="inline-row">
+          <select id="imp-endpoint"></select>
+          <button id="imp-manage-ep" class="ghost-btn" type="button">管理端点</button>
+        </div>
+      </label>
+      <label class="check-row"><input id="imp-offline" type="checkbox"> 仅离线快速导读（不调用大模型，秒级提取原页点读）</label>
+      <label class="check-row"><input id="imp-audio" type="checkbox" checked> 合成中文/英文原声朗读音轨（.m4a）</label>
+    </div>
+
+    <div id="imp-progress-box" class="progress-box" hidden>
+      <div class="progress-head">
+        <span id="imp-progress-msg">准备生成…</span>
+        <strong id="imp-progress-pct">0%</strong>
+      </div>
+      <div class="progress-track"><div id="imp-progress-fill" class="progress-fill"></div></div>
+    </div>
+  </div>
+  <div class="modal-foot">
+    <button id="imp-cancel-gen" class="ghost-btn" hidden>取消生成</button>
+    <button id="imp-start-gen" class="primary-btn" disabled><i data-lucide="sparkles"></i>开始制作活页</button>
+  </div>
+</dialog>
+
+<!-- LLM Endpoint Dialog -->
+<dialog id="endpoint-dialog" class="modal wide-modal" aria-label="LLM 模型端点设置">
+  <div class="modal-head">
+    <div>
+      <h2>LLM 模型端点设置</h2>
+      <small>支持 OpenAI 官方、DeepSeek、Ollama、LM Studio 及任意兼容 Chat Completions / Responses API 网关</small>
+    </div>
+    <button class="icon-close" data-close="endpoint-dialog" aria-label="关闭"><i data-lucide="x"></i></button>
+  </div>
+  <div class="ep-layout">
+    <div class="ep-sidebar">
+      <button id="ep-new-btn" class="primary-btn full-btn"><i data-lucide="plus"></i>新建端点配置</button>
+      <div id="ep-list" class="ep-list"></div>
+    </div>
+    <div class="ep-form">
+      <div class="preset-chips">
+        <span>快捷模板：</span>
+        <button type="button" class="chip-btn" data-preset="openai">OpenAI 官方</button>
+        <button type="button" class="chip-btn" data-preset="deepseek">DeepSeek</button>
+        <button type="button" class="chip-btn" data-preset="ollama">Ollama 本地</button>
+        <button type="button" class="chip-btn" data-preset="lmstudio">LM Studio</button>
+      </div>
+      <div class="form-grid two-col">
+        <label>配置名称
+          <input id="ep-name" type="text" placeholder="例如：DeepSeek / 本地 Ollama">
+        </label>
+        <label>接口协议
+          <select id="ep-protocol">
+            <option value="chat_completions">Chat Completions (/chat/completions)</option>
+            <option value="responses">Responses API (/responses)</option>
+          </select>
+        </label>
+      </div>
+      <label>Base URL（支持本地 HTTP 或公网 HTTPS）
+        <input id="ep-base" type="url" placeholder="https://api.openai.com/v1 或 http://127.0.0.1:11434/v1">
+      </label>
+      <div class="form-grid two-col">
+        <label>API Key <small id="ep-key-hint"></small>
+          <input id="ep-key" type="password" placeholder="sk-...（编辑时留空保留已存密钥）">
+        </label>
+        <label class="check-bottom"><input id="ep-noauth" type="checkbox"> 本地免鉴权（不发送 Bearer Key）</label>
+      </div>
+      <div class="ep-model-field">
+        <div class="ep-field-head">
+          <label for="ep-model">模型 ID</label>
+          <span class="ep-field-tip">可手动输入，或点「拉取 /models」后在下方列表选择</span>
+        </div>
+        <div class="inline-row">
+          <input id="ep-model" type="text" placeholder="例如：gpt-4.1-mini / deepseek-chat / qwen2.5:14b">
+          <button id="ep-fetch-models" class="ghost-btn" type="button"><i data-lucide="refresh-cw"></i>拉取 /models</button>
+        </div>
+      </div>
+      <div id="ep-model-picker" class="ep-model-picker" hidden>
+        <div class="ep-picker-head">
+          <div class="ep-picker-meta">
+            <strong id="ep-picker-summary">已拉取 0 个可用模型</strong>
+            <span id="ep-picker-selected" class="ep-picker-selected">点击下方任意模型即可选用</span>
+          </div>
+          <select id="ep-model-select" class="ep-model-select" aria-label="下拉快速选择模型"></select>
+        </div>
+        <div class="ep-picker-search">
+          <i data-lucide="search" class="sm-icon"></i>
+          <input id="ep-model-filter" type="text" placeholder="搜索全部已拉取模型（如 qwen / claude / deepseek）">
+          <span id="ep-model-match-count" class="ep-match-count"></span>
+          <button id="ep-model-filter-clear" type="button" class="ep-clear-btn" aria-label="清空模型筛选" hidden><i data-lucide="x" class="sm-icon"></i></button>
+        </div>
+        <div id="ep-fetched-chips" class="fetched-models-grid" role="listbox" aria-label="可用模型列表"></div>
+      </div>
+      <div id="ep-status" class="ep-status" hidden></div>
+      <div class="ep-actions">
+        <button id="ep-delete-btn" class="danger-btn" type="button" hidden>删除</button>
+        <div class="spacer"></div>
+        <button id="ep-test-btn" class="ghost-btn" type="button"><i data-lucide="activity"></i>测试连通性</button>
+        <button id="ep-save-btn" class="primary-btn" type="button"><i data-lucide="check"></i>保存端点</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<!-- TOC Drawer Dialog -->
+<dialog id="toc-dialog" class="modal" aria-label="教材目录与搜索">
+  <div class="modal-head">
+    <h2>教材目录与检索</h2>
+    <button class="icon-close" data-close="toc-dialog" aria-label="关闭"><i data-lucide="x"></i></button>
+  </div>
+  <label class="search-box"><i data-lucide="search"></i><input id="toc-search" type="search" placeholder="搜索章节标题、概念或页码"></label>
+  <div id="toc-results" class="toc-results"></div>
+</dialog>
+
+<div id="toast" role="status" hidden></div>
+<script src="./app.js"></script>
+</body>
+</html>
